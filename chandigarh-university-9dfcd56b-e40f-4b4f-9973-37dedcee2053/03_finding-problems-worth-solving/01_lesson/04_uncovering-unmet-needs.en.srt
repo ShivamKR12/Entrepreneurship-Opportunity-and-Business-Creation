@@ -1,0 +1,335 @@
+1
+00:00:00,000 --> 00:00:10,420
+Have you ever used a product and thought, this is great, but I wish it did this?
+
+2
+00:00:10,420 --> 00:00:14,640
+Or maybe you've noticed a gap in the market, a product or service you'd love to use but
+
+3
+00:00:14,640 --> 00:00:16,639
+simply can't find.
+
+4
+00:00:16,639 --> 00:00:20,200
+That's the spark that ignites innovation.
+
+5
+00:00:20,200 --> 00:00:25,600
+As product managers, our job is to uncover those unmet needs and market gaps, transforming
+
+6
+00:00:25,600 --> 00:00:32,439
+them into opportunities for creating products that not only meet, but exceed customer expectations.
+
+7
+00:00:32,439 --> 00:00:36,720
+That's the key to building products that truly resonate with users and stand out from the
+
+8
+00:00:36,720 --> 00:00:38,279
+crowd.
+
+9
+00:00:38,279 --> 00:00:39,919
+How do you achieve this?
+
+10
+00:00:39,919 --> 00:00:44,240
+By the end of this video, you'll be able to list methods for gathering customer feedback
+
+11
+00:00:44,240 --> 00:00:46,599
+and conducting market research.
+
+12
+00:00:46,599 --> 00:00:51,279
+Most importantly, you'll be able to use strategies for uncovering unmet needs by identifying
+
+13
+00:00:51,279 --> 00:00:57,720
+potential areas for improvement or innovation with a product or market scenario.
+
+14
+00:00:57,720 --> 00:01:00,919
+Your customers are a treasure trove of insights.
+
+15
+00:01:00,919 --> 00:01:04,519
+They're the ones using your product day in and day out, experiencing its strengths and
+
+16
+00:01:04,519 --> 00:01:06,440
+weaknesses firsthand.
+
+17
+00:01:06,440 --> 00:01:10,440
+Pay close attention to their feedback through various channels, surveys, reviews on app
+
+18
+00:01:10,440 --> 00:01:15,279
+stores or websites, social media comments, and even direct interactions with your customer
+
+19
+00:01:15,279 --> 00:01:18,199
+support team.
+
+20
+00:01:18,199 --> 00:01:21,220
+What are they praising about your product or similar ones?
+
+21
+00:01:21,220 --> 00:01:23,940
+What are their pain points and frustrations?
+
+22
+00:01:23,940 --> 00:01:27,099
+Are there features they're requesting or problems they're encountering?
+
+23
+00:01:27,099 --> 00:01:31,980
+By actively listening, you gain direct access to their unmet needs and desires.
+
+24
+00:01:31,980 --> 00:01:37,019
+However, it's important to remember that not all feedback is created equal.
+
+25
+00:01:37,019 --> 00:01:41,839
+Some customers might be more vocal than others, and some might have specific agendas.
+
+26
+00:01:41,839 --> 00:01:45,900
+The challenge lies in sifting through the noise and identifying the underlying patterns
+
+27
+00:01:45,900 --> 00:01:47,459
+and trends.
+
+28
+00:01:47,459 --> 00:01:51,779
+Look for recurring themes and prioritize feedback that aligns with your product vision and target
+
+29
+00:01:51,779 --> 00:01:52,779
+audience.
+
+30
+00:01:52,779 --> 00:01:56,620
+Don't rely solely on what your existing customers are telling you.
+
+31
+00:01:56,620 --> 00:02:01,779
+It's crucial to go beyond your current user base and conduct comprehensive market research
+
+32
+00:02:01,779 --> 00:02:06,540
+to gather data about the broader market and potential customer segments.
+
+33
+00:02:06,540 --> 00:02:11,660
+This might involve surveys, interviews, focus groups, or analyzing industry reports, trends,
+
+34
+00:02:11,660 --> 00:02:14,460
+and even social media conversations.
+
+35
+00:02:14,460 --> 00:02:16,660
+Keep a close eye on your competition.
+
+36
+00:02:16,660 --> 00:02:21,580
+Regularly assess their products, marketing strategies, and customer reviews.
+
+37
+00:02:21,580 --> 00:02:25,220
+Identify their strengths and weaknesses, and look for areas where they might be falling
+
+38
+00:02:25,220 --> 00:02:26,460
+short.
+
+39
+00:02:26,460 --> 00:02:30,740
+By understanding the competitive landscape, you can identify opportunities to differentiate
+
+40
+00:02:30,740 --> 00:02:35,679
+your product and offer something truly unique and valuable to customers.
+
+41
+00:02:35,679 --> 00:02:39,139
+But competitive analysis isn't about copying your rivals.
+
+42
+00:02:39,139 --> 00:02:43,740
+It's about learning from them and finding ways to outperform them.
+
+43
+00:02:43,740 --> 00:02:48,600
+Look for gaps in their offerings, areas where they're not meeting customer needs, or opportunities
+
+44
+00:02:48,600 --> 00:02:52,899
+to innovate and improve upon existing solutions.
+
+45
+00:02:52,899 --> 00:02:53,979
+Here's an example.
+
+46
+00:02:53,979 --> 00:03:00,080
+A popular PC game reigned supreme, dominating the market, when a competitor saw an opportunity.
+
+47
+00:03:00,080 --> 00:03:05,779
+The competitor offered better terms for developers, luring them and gamers with exclusive titles.
+
+48
+00:03:05,779 --> 00:03:11,539
+This forced the original PC gaming company to adapt, benefiting everyone in the industry.
+
+49
+00:03:11,539 --> 00:03:14,020
+The challenge of competitive analysis?
+
+50
+00:03:14,020 --> 00:03:17,380
+The competitive landscape can change rapidly.
+
+51
+00:03:17,380 --> 00:03:22,059
+New competitors can emerge, and existing ones can pivot their strategies.
+
+52
+00:03:22,059 --> 00:03:26,460
+That's why competitive analysis should be a regular activity that the whole organization
+
+53
+00:03:26,460 --> 00:03:27,460
+engages in.
+
+54
+00:03:27,460 --> 00:03:33,500
+Sometimes, the most valuable insights come not from what customers say, but from what
+
+55
+00:03:33,500 --> 00:03:35,259
+they do.
+
+56
+00:03:35,259 --> 00:03:40,940
+By observing their behavior, you can uncover hidden opportunities and unmet needs.
+
+57
+00:03:40,940 --> 00:03:46,100
+This could involve analyzing how they use your product, tracking their online interactions,
+
+58
+00:03:46,100 --> 00:03:51,399
+or conducting user testing to see how they interact with prototypes or new features.
+
+59
+00:03:51,399 --> 00:03:56,820
+Look for patterns in their behavior, identify pain points or areas of friction, and consider
+
+60
+00:03:56,820 --> 00:04:00,899
+how your product could address these issues.
+
+61
+00:04:00,899 --> 00:04:05,460
+Observing customer behavior can be challenging, as it requires careful data collection and
+
+62
+00:04:05,460 --> 00:04:06,660
+analysis.
+
+63
+00:04:06,860 --> 00:04:12,899
+However, the insights gained can be incredibly powerful, revealing opportunities for innovation
+
+64
+00:04:12,899 --> 00:04:16,579
+that you might not have discovered otherwise.
+
+65
+00:04:16,579 --> 00:04:22,059
+It's also a common practice for product managers to obtain information from third-party sources
+
+66
+00:04:22,059 --> 00:04:28,420
+such as published reports, commercial databases, websites, and agencies.
+
+67
+00:04:28,420 --> 00:04:33,739
+Remember though, it's important that research methods such as these should come from a trusted
+
+68
+00:04:33,739 --> 00:04:36,540
+or valid source.
+
+69
+00:04:36,540 --> 00:04:40,420
+Inspiration can also strike from the most unexpected places.
+
+70
+00:04:40,420 --> 00:04:43,779
+Don't limit your focus to your immediate industry.
+
+71
+00:04:43,779 --> 00:04:49,140
+Look at trends in other sectors, technological advancements, and even societal shifts.
+
+72
+00:04:49,140 --> 00:04:53,380
+These can spark new ideas and lead to innovative solutions that address unmet needs in your
+
+73
+00:04:53,380 --> 00:04:56,179
+own market.
+
+74
+00:04:56,179 --> 00:05:00,820
+Uncovering unmet needs and market gaps is an ongoing process that requires a multifaceted
+
+75
+00:05:00,820 --> 00:05:02,059
+approach.
+
+76
+00:05:02,059 --> 00:05:08,260
+By actively listening to your customers, conducting thorough market research, analyzing your competitors,
+
+77
+00:05:08,260 --> 00:05:12,420
+observing customer behavior, and looking beyond your industry, you'll be well-equipped to
+
+78
+00:05:12,420 --> 00:05:17,260
+identify opportunities, anticipate customer needs, and create products that truly stand
+
+79
+00:05:17,260 --> 00:05:19,779
+out in the marketplace.
+
+80
+00:05:19,779 --> 00:05:24,820
+The most successful products often solve problems that customers didn't even know they had.
+
+81
+00:05:24,820 --> 00:05:30,380
+So keep your eyes and ears open, stay curious, and never stop exploring the vast landscape
+
+82
+00:05:30,380 --> 00:05:32,260
+of possibilities.
+
+83
+00:05:32,260 --> 00:05:36,700
+By proactively seeking out unmet needs, you can position yourself and your products for
+
+84
+00:05:36,700 --> 00:05:38,459
+long-term success.

@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[ÂM NHẠC]
+
+2
+00:00:07,237 --> 00:00:09,031
+Chào mừng đến với Sáng tạo Giá trị.
+
+3
+00:00:09,031 --> 00:00:13,922
+Sau khi xem video này, bạn sẽ có thể giải thích khái niệm tạo ra giá trị,
+
+4
+00:00:13,922 --> 00:00:17,138
+mô tả các phương pháp phát triển được sử dụng để tạo ra giá trị và
+
+5
+00:00:17,138 --> 00:00:21,435
+thảo luận về vị trí người quản lý sản phẩm phù hợp trong quá trình tạo giá trị.
+
+6
+00:00:21,435 --> 00:00:24,597
+Tạo ra giá trị đòi hỏi sự phát triển của sản phẩm
+
+7
+00:00:24,597 --> 00:00:28,072
+có giá trị lớn hơn tổng các nguồn lực được sử dụng để sản xuất nó.
+
+8
+00:00:28,072 --> 00:00:32,794
+Giá trị của sản phẩm được xác định bởi cả khách hàng và công ty.
+
+9
+00:00:32,794 --> 00:00:36,237
+Một sản phẩm mới mang lại giá trị gia tăng cho khách hàng nhưng
+
+10
+00:00:36,237 --> 00:00:39,028
+không phải cho công ty là không khả thi và ngược lại.
+
+11
+00:00:39,028 --> 00:00:43,438
+Khách hàng tìm kiếm giá trị của sản phẩm trong giá cả, lợi ích
+
+12
+00:00:43,438 --> 00:00:45,247
+, chức năng và tính năng của nó.
+
+13
+00:00:45,247 --> 00:00:49,752
+Một công ty nhìn vào nó trong doanh số bán hàng, doanh thu và thị phần của nó.
+
+14
+00:00:49,752 --> 00:00:53,043
+Một nhà quản lý sản phẩm phải hiểu cả hai quan điểm giá trị.
+
+15
+00:00:53,043 --> 00:00:56,671
+Để hiểu được việc tạo ra giá trị, bạn phải hiểu giá trị.
+
+16
+00:00:56,671 --> 00:01:01,262
+Để hiểu giá trị, bạn phải hiểu ai xác định giá trị là gì.
+
+17
+00:01:01,262 --> 00:01:05,273
+Nó bắt đầu với khách hàng bởi vì họ quyết định những gì có giá trị.
+
+18
+00:01:05,273 --> 00:01:07,924
+Nếu không có khách hàng của bạn, bạn sẽ không có kinh doanh.
+
+19
+00:01:07,924 --> 00:01:12,388
+Nói cách khác, các doanh nghiệp đang cố gắng thu hẹp khoảng cách giữa những gì thị trường
+
+20
+00:01:12,388 --> 00:01:15,052
+hiện đang thiếu và những gì khách hàng cần.
+
+21
+00:01:15,052 --> 00:01:19,097
+Thị trường hoạt động dựa trên những gì nhóm khách hàng tập thể muốn.
+
+22
+00:01:19,097 --> 00:01:22,744
+Để tạo ra giá trị, các đội từ nhiều lĩnh vực kết hợp với nhau.
+
+23
+00:01:22,744 --> 00:01:27,081
+Một khi một nhóm tổ chức, nó quyết định cách họ sẽ hiểu thị trường và
+
+24
+00:01:27,081 --> 00:01:28,900
+xác định nhu cầu của khách hàng.
+
+25
+00:01:28,900 --> 00:01:33,056
+Dựa trên điều này, nó tạo ra một tập hợp các yêu cầu có thể được lên kế hoạch,
+
+26
+00:01:33,056 --> 00:01:38,730
+thiết kế, phát triển, thử nghiệm, tiếp thị và trình bày cho người tiêu dùng hoặc doanh nghiệp.
+
+27
+00:01:38,730 --> 00:01:42,657
+Quá trình tạo ra giá trị này thường được quản lý như một dự án với
+
+28
+00:01:42,657 --> 00:01:47,028
+cách tiếp cận truyền thống, nơi các yêu cầu được thu thập và một sản phẩm tuân theo một kế hoạch để giao hàng.
+
+29
+00:01:47,028 --> 00:01:50,977
+Theo cách tiếp cận truyền thống, các kỹ sư và nhà phát triển cung cấp tầm nhìn và
+
+30
+00:01:50,977 --> 00:01:53,601
+xác định các bước trong quá trình tạo ra giá trị.
+
+31
+00:01:53,601 --> 00:01:58,187
+Tuy nhiên, các ngành công nghiệp gần đây đã chuyển sang cách tiếp cận mà người quản lý sản phẩm xác định các
+
+32
+00:01:58,187 --> 00:01:59,266
+tiêu chí thành công.
+
+33
+00:01:59,266 --> 00:02:02,209
+Nhiều ngành công nghiệp đã chuyển sang cách tiếp cận lặp đi lặp lại cho
+
+34
+00:02:02,209 --> 00:02:04,968
+phép nhóm phát triển tập trung vào tầm nhìn và
+
+35
+00:02:04,968 --> 00:02:08,292
+giảm thiểu rủi ro thay đổi yêu cầu trong quá trình phát triển.
+
+36
+00:02:08,292 --> 00:02:12,787
+Có ba loại quy trình tạo giá trị, nối tiếp, lặp lại
+
+37
+00:02:12,787 --> 00:02:16,080
+và lặp lại/tăng dần.
+
+38
+00:02:16,080 --> 00:02:19,476
+Cách tiếp cận nối tiếp còn được gọi là phương pháp tiếp cận thác nước vì
+
+39
+00:02:19,476 --> 00:02:23,368
+các yêu cầu được phát triển theo cách giống như tầng từ trên xuống dưới.
+
+40
+00:02:23,368 --> 00:02:26,122
+Nói cách khác, các yêu cầu được thiết lập và
+
+41
+00:02:26,122 --> 00:02:30,231
+phát triển phải được phê duyệt tại các điểm thu phí trước khi chuyển sang giai đoạn tiếp theo. Cách
+
+42
+00:02:30,231 --> 00:02:35,224
+tiếp cận truyền thống và tuyến tính này tuân theo
+
+43
+00:02:35,224 --> 00:02:36,376
+trình tự thiết kế, phát triển, xác minh và khởi chạy.
+
+44
+00:02:36,376 --> 00:02:39,986
+Cách tiếp cận lặp đi lặp lại tuân theo một loạt các chu kỳ lặp đi lặp lại và
+
+45
+00:02:39,986 --> 00:02:42,925
+cố gắng hoàn thành các bước nhỏ của một dự án.
+
+46
+00:02:42,925 --> 00:02:46,188
+Tại mỗi lần lặp lại, các nhà phát triển có thể sửa đổi thiết kế dựa trên
+
+47
+00:02:46,188 --> 00:02:49,590
+học hỏi từ các chu kỳ trước và phản hồi của khách hàng.
+
+48
+00:02:49,590 --> 00:02:51,219
+Không giống như cách tiếp cận nối tiếp,
+
+49
+00:02:51,219 --> 00:02:55,338
+thử nghiệm được thực hiện trong mỗi lần lặp thay vì khi hệ thống hoàn thành.
+
+50
+00:02:55,338 --> 00:03:00,008
+Quy trình hợp nhất hợp lý, hay RUP, là một trong những khuôn khổ nổi tiếng nhất cho
+
+51
+00:03:00,008 --> 00:03:02,290
+quá trình phát triển lặp đi lặp lại.
+
+52
+00:03:02,290 --> 00:03:07,544
+Nó sử dụng các yếu tố nội dung mô tả cách phát triển xảy ra, bao gồm vai trò
+
+53
+00:03:07,544 --> 00:03:11,617
+, sản phẩm công việc và nhiệm vụ giải thích ai, cái gì và như thế nào.
+
+54
+00:03:11,617 --> 00:03:13,882
+Trong cách tiếp cận lặp lần/gia tăng,
+
+55
+00:03:13,882 --> 00:03:17,439
+sản phẩm được phát hành dần dần thông qua các chu kỳ lặp đi lặp lại.
+
+56
+00:03:17,439 --> 00:03:21,766
+Cách tiếp cận này sử dụng các phương pháp như Lean, Agile, Scrum và
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming hoặc XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Các phương pháp này cung cấp giá trị cho khách hàng sau mỗi lần lặp lại.
+
+59
+00:03:27,702 --> 00:03:31,012
+Vì cách tiếp cận nối tiếp đòi hỏi một chu kỳ phát triển dài hơn,
+
+60
+00:03:31,012 --> 00:03:34,666
+nó có thể trì hoãn việc tạo ra giá trị cho đến khi sản phẩm cuối cùng đã sẵn sàng.
+
+61
+00:03:34,666 --> 00:03:39,642
+Ngược lại, việc tạo ra giá trị trực tiếp và tức thì hơn với cách tiếp cận lặp đi lặp lại.
+
+62
+00:03:39,642 --> 00:03:44,703
+Trong cách tiếp cận lặp lần/gia tăng, mỗi lần lặp tạo ra giá trị tăng dần
+
+63
+00:03:44,703 --> 00:03:47,774
+và sản phẩm có thể thích ứng với hoàn cảnh thay đổi.
+
+64
+00:03:47,774 --> 00:03:51,870
+Tuy nhiên, mỗi cách tiếp cận đều hữu ích trong các tình huống khác nhau tùy thuộc vào
+
+65
+00:03:51,870 --> 00:03:55,906
+tốc độ thay đổi yêu cầu đối với sản phẩm và những gì doanh nghiệp thích.
+
+66
+00:03:55,906 --> 00:03:59,654
+Người quản lý sản phẩm cần thách thức và xác nhận các giả định và
+
+67
+00:03:59,654 --> 00:04:02,432
+hợp tác hiệu quả với cả quản lý và
+
+68
+00:04:02,432 --> 00:04:06,696
+khách hàng để hiểu định nghĩa của họ về giá trị và hiểu rủi ro và
+
+69
+00:04:06,696 --> 00:04:09,425
+hạn chế có thể ảnh hưởng đến việc đạt được giá trị.
+
+70
+00:04:09,425 --> 00:04:10,419
+Trong video này,
+
+71
+00:04:10,419 --> 00:04:14,936
+bạn đã học được rằng việc tạo ra giá trị ngụ ý tạo ra lợi ích.
+
+72
+00:04:19,181 --> 00:04:19,734
+Cách tiếp cận nối tiếp bao gồm các yêu cầu được phát triển theo cách giống như tầng.
+
+73
+00:04:19,734 --> 00:04:23,050
+Cách tiếp cận lặp đi lặp lại là một loạt các chu kỳ lặp đi lặp lại.
+
+74
+00:04:27,659 --> 00:04:29,208
+Phương pháp tiếp cận lặp lục/gia tăng sử dụng Lean, Agile, Scrum và Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Người quản lý sản phẩm tạo điều kiện cho sự phân chia, nhưng cũng cung cấp quyền tự chủ cho nhóm.
+
+76
+00:04:34,064 --> 00:04:34,564
+[ÂM NHẠC]

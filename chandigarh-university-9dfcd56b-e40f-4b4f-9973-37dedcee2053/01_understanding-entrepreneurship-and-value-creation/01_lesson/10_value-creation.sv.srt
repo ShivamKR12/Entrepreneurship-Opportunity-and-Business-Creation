@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSIK]
+
+2
+00:00:07,237 --> 00:00:09,031
+Välkommen till värdeskapande.
+
+3
+00:00:09,031 --> 00:00:13,922
+Efter att ha sett den här videon kommer du att kunna förklara begreppet värdeskapande,
+
+4
+00:00:13,922 --> 00:00:17,138
+beskriva utvecklingsmetoder som används för att skapa värde och
+
+5
+00:00:17,138 --> 00:00:21,435
+diskutera var produktchefen passar in, i värdeskapandeprocessen.
+
+6
+00:00:21,435 --> 00:00:24,597
+Värdeskapande kräver att utvecklingen av produkten
+
+7
+00:00:24,597 --> 00:00:28,072
+har större värde än summan av de resurser som används för att producera den.
+
+8
+00:00:28,072 --> 00:00:32,794
+Produktens värde bestäms av både kunden och företaget.
+
+9
+00:00:32,794 --> 00:00:36,237
+En ny produkt som ger mervärde till kunden men
+
+10
+00:00:36,237 --> 00:00:39,028
+inte företaget är inte livskraftig och vice versa.
+
+11
+00:00:39,028 --> 00:00:43,438
+En kund letar efter produktens värde i dess pris, fördelar
+
+12
+00:00:43,438 --> 00:00:45,247
+, funktioner och funktioner.
+
+13
+00:00:45,247 --> 00:00:49,752
+Ett företag tittar på det i sin försäljning, omsättning och marknadsandel.
+
+14
+00:00:49,752 --> 00:00:53,043
+En produktchef måste förstå båda värdeperspektiven.
+
+15
+00:00:53,043 --> 00:00:56,671
+För att förstå värdeskapande måste du förstå värde.
+
+16
+00:00:56,671 --> 00:01:01,262
+För att förstå värde måste du förstå vem som bestämmer vad värde är.
+
+17
+00:01:01,262 --> 00:01:05,273
+Det börjar med kunden eftersom de bestämmer vad som är värdefullt.
+
+18
+00:01:05,273 --> 00:01:07,924
+Utan din kund har du inga affärer.
+
+19
+00:01:07,924 --> 00:01:12,388
+Med andra ord försöker företag överbrygga klyftan mellan vad marknaden
+
+20
+00:01:12,388 --> 00:01:15,052
+för närvarande saknar och vad kunden behöver.
+
+21
+00:01:15,052 --> 00:01:19,097
+Marknaden beter sig baserat på vad den kollektiva kundgruppen vill ha.
+
+22
+00:01:19,097 --> 00:01:22,744
+För att skapa värde samlas team från många discipliner.
+
+23
+00:01:22,744 --> 00:01:27,081
+När ett team organiserar sig bestämmer det hur det ska förstå marknaden och
+
+24
+00:01:27,081 --> 00:01:28,900
+definiera kundens behov.
+
+25
+00:01:28,900 --> 00:01:33,056
+Baserat på detta skapar det en uppsättning krav som kan planeras,
+
+26
+00:01:33,056 --> 00:01:38,730
+designas, utvecklas, testas, marknadsföras och presenteras för konsumenter eller företag.
+
+27
+00:01:38,730 --> 00:01:42,657
+Denna värdeskapande process hanteras ofta som ett projekt med ett traditionellt
+
+28
+00:01:42,657 --> 00:01:47,028
+förhållningssätt där krav samlas och en produkt följer en plan till leverans.
+
+29
+00:01:47,028 --> 00:01:50,977
+I ett traditionellt tillvägagångssätt tillhandahåller ingenjörer och utvecklare visionen och
+
+30
+00:01:50,977 --> 00:01:53,601
+definierar stegen i processen för värdeskapande. Brans@@
+
+31
+00:01:53,601 --> 00:01:58,187
+cher har dock nyligen flyttat till ett tillvägagångssätt där produktchefen definierar
+
+32
+00:01:58,187 --> 00:01:59,266
+framgångskriterier.
+
+33
+00:01:59,266 --> 00:02:02,209
+Många branscher har gått över till ett iterativt tillvägagångssätt som
+
+34
+00:02:02,209 --> 00:02:04,968
+gör det möjligt för utvecklingsteamet att fokusera på visionen och
+
+35
+00:02:04,968 --> 00:02:08,292
+minimera risken för kravförändringar under utvecklingen.
+
+36
+00:02:08,292 --> 00:02:12,787
+Det finns tre typer av värdeskapande processer, seriell,
+
+37
+00:02:12,787 --> 00:02:16,080
+iterativ och iterativ/inkrementell.
+
+38
+00:02:16,080 --> 00:02:19,476
+Den seriella metoden kallas också vattenfallsmetoden eftersom
+
+39
+00:02:19,476 --> 00:02:23,368
+kraven utvecklas på ett kaskadliknande sätt från topp till botten.
+
+40
+00:02:23,368 --> 00:02:26,122
+Med andra ord ställs krav och
+
+41
+00:02:26,122 --> 00:02:30,231
+utveckling måste godkännas vid vägtullar innan man går vidare till nästa fas.
+
+42
+00:02:30,231 --> 00:02:35,224
+Detta traditionella och linjära tillvägagångssätt följer design, utveckling, verifiering och
+
+43
+00:02:35,224 --> 00:02:36,376
+lanseringssekvens.
+
+44
+00:02:36,376 --> 00:02:39,986
+Den iterativa metoden följer en serie upprepade cykler och
+
+45
+00:02:39,986 --> 00:02:42,925
+försök att slutföra små delsteg i ett projekt.
+
+46
+00:02:42,925 --> 00:02:46,188
+Vid varje iteration kan utvecklare ändra designen baserat på
+
+47
+00:02:46,188 --> 00:02:49,590
+lärdomar från tidigare cykler och kundfeedback.
+
+48
+00:02:49,590 --> 00:02:51,219
+Till skillnad från den seriella metoden
+
+49
+00:02:51,219 --> 00:02:55,338
+görs testning i varje iteration snarare än när systemet är klart.
+
+50
+00:02:55,338 --> 00:03:00,008
+Rational Unified Process, eller RUP, är en av de mest kända ramarna för
+
+51
+00:03:00,008 --> 00:03:02,290
+den iterativa utvecklingsprocessen.
+
+52
+00:03:02,290 --> 00:03:07,544
+Den använder innehållselement som beskriver hur utveckling sker, inklusive roller
+
+53
+00:03:07,544 --> 00:03:11,617
+, arbetsprodukter och uppgifter som förklarar vem, vad och hur.
+
+54
+00:03:11,617 --> 00:03:13,882
+I det iterativa/inkrementella tillvägagångssättet
+
+55
+00:03:13,882 --> 00:03:17,439
+släpps produkten stegvis genom repetitiva cykler.
+
+56
+00:03:17,439 --> 00:03:21,766
+Detta tillvägagångssätt använder metoder som Lean, Agile, Scrum och
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming eller XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Dessa metoder levererar värde till kunden efter varje iteration.
+
+59
+00:03:27,702 --> 00:03:31,012
+Eftersom ett seriellt tillvägagångssätt kräver en längre utvecklingscykel
+
+60
+00:03:31,012 --> 00:03:34,666
+kan det fördröja värdeskapandet tills slutprodukten är klar.
+
+61
+00:03:34,666 --> 00:03:39,642
+Däremot är värdeskapandet mer direkt och omedelbart med ett iterativt tillvägagångssätt.
+
+62
+00:03:39,642 --> 00:03:44,703
+I en iterativ/inkrementell metod skapar varje iteration värde stegvis,
+
+63
+00:03:44,703 --> 00:03:47,774
+och produkten kan anpassa sig till förändrade omständigheter.
+
+64
+00:03:47,774 --> 00:03:51,870
+Varje tillvägagångssätt är dock användbart i olika situationer beroende på hur
+
+65
+00:03:51,870 --> 00:03:55,906
+snabbt kraven för en produkt ändras och vad verksamheten föredrar.
+
+66
+00:03:55,906 --> 00:03:59,654
+Produktchefen måste utmana och validera antaganden och
+
+67
+00:03:59,654 --> 00:04:02,432
+samarbeta effektivt med både ledning och
+
+68
+00:04:02,432 --> 00:04:06,696
+kunder för att förstå deras definition av värde och förstå risker och
+
+69
+00:04:06,696 --> 00:04:09,425
+begränsningar som kan påverka värdeuppnåendet.
+
+70
+00:04:09,425 --> 00:04:10,419
+I
+
+71
+00:04:10,419 --> 00:04:14,936
+den här videon lärde du dig att värdeskapande innebär generering av fördelar.
+
+72
+00:04:19,181 --> 00:04:19,734
+Den seriella metoden består av krav utvecklade på ett kaskadliknande sätt.
+
+73
+00:04:19,734 --> 00:04:23,050
+Den iterativa metoden är en serie upprepade cykler.
+
+74
+00:04:27,659 --> 00:04:29,208
+Den iterativa/inkrementella metoden använder Lean, Agile, Scrum och Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Produktchefen underlättar uppdelningen, men ger också teamautonomi.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MUSIK]

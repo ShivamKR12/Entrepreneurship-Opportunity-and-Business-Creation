@@ -1,0 +1,531 @@
+1
+00:00:01,830 --> 00:00:03,032
+Det här är session nio.
+
+2
+00:00:03,032 --> 00:00:06,633
+Jag vill prata med er om hur man kan vara kreativ när man arbetar för
+
+3
+00:00:06,633 --> 00:00:08,500
+ett stort företag.
+
+4
+00:00:08,500 --> 00:00:14,110
+Sanningen är att många av er troligen kommer att arbeta för en stor organisation.
+
+5
+00:00:14,110 --> 00:00:16,720
+Du kanske till och med väljer att arbeta för regeringen.
+
+6
+00:00:16,720 --> 00:00:17,560
+Stadsförvaltning.
+
+7
+00:00:17,560 --> 00:00:18,260
+Lokal förvaltning.
+
+8
+00:00:18,260 --> 00:00:19,360
+Statsförvaltning.
+
+9
+00:00:19,360 --> 00:00:20,730
+Federal förvaltning.
+
+10
+00:00:20,730 --> 00:00:24,770
+Det finns mycket utrymme för kreativitet, särskilt inom förvaltningen,
+
+11
+00:00:24,770 --> 00:00:28,030
+som verkligen behöver kreativa idéer.
+
+12
+00:00:28,030 --> 00:00:31,980
+Men det är lite annorlunda att vara en intraprenör.
+
+13
+00:00:31,980 --> 00:00:37,200
+Att vara en kreativ idéspruta i en stor organisation.
+
+14
+00:00:37,200 --> 00:00:37,979
+Hur gör man det?
+
+15
+00:00:39,880 --> 00:00:44,450
+Jag skulle vilja berätta om en bok, en ganska gammal bok,
+
+16
+00:00:44,450 --> 00:00:48,330
+den är skriven av Gifford Pinchot och heter Intrapreneuring.
+
+17
+00:00:49,490 --> 00:00:54,490
+Varför du inte behöver lämna företaget för att bli en intraprenör?
+
+18
+00:00:54,490 --> 00:00:58,390
+Och Gifford Pinchot är fortfarande den bästa boken om detta ämne, tycker jag.
+
+19
+00:00:59,520 --> 00:01:04,014
+Han definierar intraprenörskap som att agera som en entreprenör inom
+
+20
+00:01:04,014 --> 00:01:05,680
+en mogen organisation.
+
+21
+00:01:06,690 --> 00:01:10,580
+Låt mig berätta om de 10 budord som Pinchot ger.
+
+22
+00:01:10,580 --> 00:01:13,880
+De 10 saker du måste göra för att bli en intraprenör.
+
+23
+00:01:13,880 --> 00:01:18,535
+Och sedan ska jag ge dig en riktigt intressant fallstudie om
+
+24
+00:01:18,535 --> 00:01:23,390
+en intraprenör på Hewlett-Packard, HP, som hette Chuck House.
+
+25
+00:01:23,390 --> 00:01:29,790
+Innan jag gör det, senare eller kanske tidigare [COUGH] har vi visat dig eller
+
+26
+00:01:29,790 --> 00:01:35,103
+kommer att visa dig ett litet klipp där min medförfattare Arie Ruttenberg
+
+27
+00:01:35,103 --> 00:01:40,510
+förklarar varför stora organisationer har så svårt att vara kreativa och innovativa.
+
+28
+00:01:40,510 --> 00:01:43,140
+De pratar alla om innovation.
+
+29
+00:01:43,140 --> 00:01:45,370
+Men stora företag gör det inte särskilt bra.
+
+30
+00:01:45,370 --> 00:01:48,810
+Det är därför de betalar miljarder dollar för att köpa uppstartsbolag
+
+31
+00:01:48,810 --> 00:01:50,550
+bara för att köpa deras idéer.
+
+32
+00:01:50,550 --> 00:01:51,460
+Varför behöver de göra det?
+
+33
+00:01:51,460 --> 00:01:54,030
+Varför kan de inte komma på idéer själva?
+
+34
+00:01:54,030 --> 00:01:58,780
+Och svaret är att stora företag till sin natur är konservativa.
+
+35
+00:01:58,780 --> 00:02:02,510
+De tar inte risker, de satsar inte hela företaget.
+
+36
+00:02:02,510 --> 00:02:07,860
+Eftersom en VD som satsar företaget på en riskabel idé naturligtvis kan förlora jobbet.
+
+37
+00:02:09,480 --> 00:02:12,690
+Startups har alltså inget att förlora.
+
+38
+00:02:12,690 --> 00:02:16,190
+De är nya företag och för att konkurrera måste de ha vilda idéer.
+
+39
+00:02:16,190 --> 00:02:18,170
+Stora företag kan bara köra på
+
+40
+00:02:19,410 --> 00:02:23,160
+och använda i stort sett samma gamla grejer, mer eller mindre.
+
+41
+00:02:23,160 --> 00:02:26,030
+Det är inte alltid sant, men det är delvis sant.
+
+42
+00:02:26,030 --> 00:02:31,730
+Också inom ett stort företag kan man komma med nya idéer.
+
+43
+00:02:31,730 --> 00:02:34,200
+Här är de tio budorden i korthet.
+
+44
+00:02:35,480 --> 00:02:37,205
+Kom till jobbet och var beredd på att få sparken.
+
+45
+00:02:37,205 --> 00:02:40,680
+[Skratt] Inte många av oss är villiga att följa den idén.
+
+46
+00:02:40,680 --> 00:02:45,270
+Men ibland när du har radikala idéer kan det skada din karriär.
+
+47
+00:02:46,280 --> 00:02:49,260
+Kringgå order som stoppar din dröm.
+
+48
+00:02:49,260 --> 00:02:52,850
+Jag ska strax berätta en historia om hur en ingenjör på HP.
+
+49
+00:02:52,850 --> 00:02:57,400
+Chuck House trotsade en direkt order från företagets chef,
+
+50
+00:02:57,400 --> 00:03:00,780
+grundaren David Packard.
+
+51
+00:03:00,780 --> 00:03:02,040
+Gör allt jobb som behövs.
+
+52
+00:03:02,040 --> 00:03:05,220
+Du måste lära dig att skapa prototyper och
+
+53
+00:03:05,220 --> 00:03:07,880
+göra de saker du behöver för att utveckla din idé.
+
+54
+00:03:07,880 --> 00:03:10,300
+Kan inte bara skriva ner den på papper.
+
+55
+00:03:10,300 --> 00:03:12,700
+Finn människor som hjälper dig, kan inte göra det ensam.
+
+56
+00:03:12,700 --> 00:03:17,460
+Finn människor som tror på din idé och vill vara med i ditt team.
+
+57
+00:03:17,460 --> 00:03:19,940
+Arbeta med de allra bästa.
+
+58
+00:03:19,940 --> 00:03:24,260
+I en stor organisation kan du hitta de människor som är kreativa.
+
+59
+00:03:24,260 --> 00:03:27,370
+Och som verkligen kan hjälpa dig och ta reda på vilka de är.
+
+60
+00:03:27,370 --> 00:03:29,310
+Bygg upp ditt nätverk inom företaget.
+
+61
+00:03:30,700 --> 00:03:33,200
+Arbeta under jord så länge du kan.
+
+62
+00:03:33,200 --> 00:03:39,780
+Om du exponerar din idé för tidigt kommer den att födas för tidigt, den kommer inte att lyckas.
+
+63
+00:03:41,070 --> 00:03:43,670
+Teamet som designade Macintosh-datorn för Apple,
+
+64
+00:03:45,140 --> 00:03:49,410
+de arbetade underjordiskt, de visade sin idé, den avbröts.
+
+65
+00:03:49,410 --> 00:03:53,570
+Den avbröts vid tre tillfällen av högsta ledningen, de trodde på den,
+
+66
+00:03:53,570 --> 00:03:55,550
+de fortsatte att arbeta på den.
+
+67
+00:03:55,550 --> 00:03:59,110
+Och Macintosh blev naturligtvis en enorm framgång.
+
+68
+00:04:00,690 --> 00:04:02,400
+Kontrollera ditt öde.
+
+69
+00:04:02,400 --> 00:04:03,900
+Jag är inte helt säker på vad det betyder.
+
+70
+00:04:05,050 --> 00:04:09,850
+Men jag tror att det betyder ta kontroll över ditt projekt och se till att du driver det.
+
+71
+00:04:11,260 --> 00:04:14,170
+Bett om förlåtelse i stället för att få tillstånd.
+
+72
+00:04:14,170 --> 00:04:19,000
+Testa saker och visa dem för folk i stället för att fråga dem, får jag göra detta?
+
+73
+00:04:20,500 --> 00:04:23,090
+Var trogen dina mål, ha en vision.
+
+74
+00:04:23,090 --> 00:04:26,360
+Men var realistisk när det gäller hur du ska uppnå dem.
+
+75
+00:04:26,360 --> 00:04:31,170
+Det kanske viktigaste av allt, som jag verkligen tror på, hedra dina sponsorer.
+
+76
+00:04:31,170 --> 00:04:35,230
+Personer som hjälper dig, som deltar i ditt projekt, ge dem kredit.
+
+77
+00:04:35,230 --> 00:04:41,180
+Ibland måste du kanske ta din babyidé och lägga upp den för adoption.
+
+78
+00:04:41,180 --> 00:04:47,540
+Låt någon äldre person göra anspråk på idén som sin egen.
+
+79
+00:04:47,540 --> 00:04:51,880
+Ibland måste man göra det för att få idén att utvecklas.
+
+80
+00:04:51,880 --> 00:04:53,890
+Och om du tror på idén,
+
+81
+00:04:53,890 --> 00:04:59,120
+kan du ibland vara villig, kanske tvungen, att ge upp den för adoption.
+
+82
+00:04:59,120 --> 00:05:04,730
+Så här kommer snabbt historien om Chuck House som intraprenör.
+
+83
+00:05:05,880 --> 00:05:10,230
+Chuck House var 26 år gammal, han hade varit på HP i bara några år,
+
+84
+00:05:10,230 --> 00:05:11,280
+han var mycket junior.
+
+85
+00:05:13,280 --> 00:05:17,530
+Han observerade att folk använde HP:s oscilloskop.
+
+86
+00:05:17,530 --> 00:05:22,520
+Oscilloskop, det är enheter som tar en elektrisk signal och
+
+87
+00:05:22,520 --> 00:05:25,810
+visar den på en skärm, och vi har sett dem.
+
+88
+00:05:25,810 --> 00:05:30,500
+Och han upptäckte att folk använde dem som bildskärmar för
+
+89
+00:05:30,500 --> 00:05:31,930
+datorer.
+
+90
+00:05:31,930 --> 00:05:33,870
+Ett intressant fall av observation.
+
+91
+00:05:33,870 --> 00:05:36,360
+Vi talade om detta tidigare.
+
+92
+00:05:36,360 --> 00:05:38,890
+Han trodde att detta kunde bli en riktigt stor marknad.
+
+93
+00:05:38,890 --> 00:05:46,000
+Nu hade HP en teknik vid den tiden som elektroniskt fokuserade ett katodstrålerör.
+
+94
+00:05:46,000 --> 00:05:51,190
+Så man behövde inte de här stora katodstrålerören med kanoner som sköt
+
+95
+00:05:52,380 --> 00:05:57,910
+mot en skärm och på så sätt skapade bilden på skärmen.
+
+96
+00:05:59,220 --> 00:06:02,710
+Så han försökte bygga en prototypmonitor.
+
+97
+00:06:02,710 --> 00:06:06,650
+De drev ett projekt för den federala luftfartsmyndigheten.
+
+98
+00:06:06,650 --> 00:06:09,140
+Det fungerade inte, det var ett misslyckande.
+
+99
+00:06:09,140 --> 00:06:10,530
+House trodde på idén.
+
+100
+00:06:11,900 --> 00:06:14,375
+Han byggde en stor prototypskärm.
+
+101
+00:06:14,375 --> 00:06:18,810
+[COUGH] Han rev ut framsätet på sin Volkswagen, stoppade in den i bilen och
+
+102
+00:06:18,810 --> 00:06:20,810
+därefter åkte han ut för att göra marknadsundersökningar.
+
+103
+00:06:20,810 --> 00:06:24,080
+Han visade den här saken [COUGH] för kunder.
+
+104
+00:06:24,080 --> 00:06:29,620
+Och det här var emot reglerna på HP, eftersom HP:s regel var att man aldrig visar
+
+105
+00:06:29,620 --> 00:06:35,200
+en prototyp för en kund förrän man har en absolut vacker färdig produkt.
+
+106
+00:06:35,200 --> 00:06:37,920
+Och han upptäckte att det fanns en verkligt stor efterfrågan.
+
+107
+00:06:37,920 --> 00:06:41,470
+Om vi gör de här bildskärmarna kommer folk att köpa dem.
+
+108
+00:06:42,700 --> 00:06:48,220
+Kom tillbaka till sitt labb och vid den årliga produktgenomgången besökte Packard,
+
+109
+00:06:48,220 --> 00:06:52,770
+som grundade företaget tillsammans med William Hewlett, Hewlett Packard,
+
+110
+00:06:52,770 --> 00:06:58,180
+de labbet, tittade på den här
+
+111
+00:06:58,180 --> 00:07:04,300
+enheten som Chuck House hade gjort och gav en direktbeställning.
+
+112
+00:07:04,300 --> 00:07:07,510
+Nästa år vill jag inte se det projektet i labbet.
+
+113
+00:07:08,580 --> 00:07:10,990
+Med andra ord, avbryt det.
+
+114
+00:07:10,990 --> 00:07:13,202
+Chuck House lydde ordern.
+
+115
+00:07:13,202 --> 00:07:18,230
+House sa, om vi sätter den här saken i produktion kommer den inte att vara i labbet.
+
+116
+00:07:20,060 --> 00:07:22,100
+Det låter som ett ödesdigert beslut.
+
+117
+00:07:23,750 --> 00:07:29,570
+Den producerades, den blev en omedelbar hit på marknaden, många enheter såldes.
+
+118
+00:07:29,570 --> 00:07:34,860
+Och till slut vann Chuck House ett pris som innovatör för
+
+119
+00:07:34,860 --> 00:07:39,260
+HP genom att trotsa en direkt order från företagets grundare.
+
+120
+00:07:40,570 --> 00:07:44,150
+Det här är ett ganska extremt fall av intraprenörskap.
+
+121
+00:07:44,150 --> 00:07:49,760
+Hur många av oss skulle ha modet att genomföra våra kreativa idéer,
+
+122
+00:07:50,940 --> 00:07:57,610
+sätta vår karriär på spel genom att direkt trotsa företagets grundare.
+
+123
+00:07:58,710 --> 00:08:00,690
+Så var du än befinner dig är detta budskapet.
+
+124
+00:08:00,690 --> 00:08:04,590
+Var du än befinner dig i regeringen, stadsregeringen, lokala myndigheter, statliga
+
+125
+00:08:04,590 --> 00:08:10,286
+regeringar, stora organisationer, ideella organisationer, akademier, universitet, var du än befinner dig.
+
+126
+00:08:10,286 --> 00:08:11,080
+Du kan vara kreativ.
+
+127
+00:08:11,080 --> 00:08:14,790
+Du kan vara en innovatör.
+
+128
+00:08:14,790 --> 00:08:19,770
+Och ibland i en stor organisation krävs det en hel del skicklighet och
+
+129
+00:08:19,770 --> 00:08:22,650
+mod för att lyckas med detta.
+
+130
+00:08:22,650 --> 00:08:27,205
+För ju större organisation, desto mer konservativ och
+
+131
+00:08:27,205 --> 00:08:30,490
+antiradikal tenderar den att vara.
+
+132
+00:08:32,650 --> 00:08:34,990
+Därmed avslutas session nio, vi har ytterligare en session.
+
+133
+00:08:34,990 --> 00:08:37,590
+Välkomna tillbaka, jag tror du kommer tycka att det är intressant.

@@ -1,0 +1,64 @@
+[MUSIC] Welcome to Value Creation. After watching this video, you'll be able
+to explain the concept of value creation, describe development methods
+used to create value, and discuss where the product manager fits in,
+in the value creation process. Value creation requires that
+the development of the product has greater value than the sum of
+the resources used to produce it. The value of the product is determined
+by both the customer and the company. A new product that offers added
+value to the customer but not the company is not viable and
+vice versa. A customer looks for the value of
+the product in its price, benefits, functions, and features. A company looks at it in its sales,
+turnover, and market share. A product manager must understand
+both value perspectives. To understand value creation,
+you must understand value. To understand value, you have to
+understand who determines what value is. It starts with the customer because
+they decide what is valuable. Without your customer,
+you will have no business. In other words, businesses are trying to
+bridge the gap between what the market is currently lacking and
+what the customer needs. The market behaves based on what
+the collective group of customers wants. To create value,
+teams from many disciplines come together. Once a team organizes, it decides how
+it will understand the market and define the customer's needs. Based on this, it creates a set of
+requirements that can be planned, designed, developed, tested, marketed, and
+presented to the consumers or businesses. This value creation process is often
+managed as a project with a traditional approach where requirements are gathered
+and a product follows a plan to delivery. In a traditional approach, engineers and
+developers provide the vision and define the steps in
+the process of value creation. However, industries recently moved to an
+approach where the product manager defines success criteria. Many industries have moved to
+an iterative approach that allows the development team
+to focus on the vision and minimize the risk of requirement
+changes during development. There are three kinds of value
+creation processes, serial, iterative, and iterative/ incremental. The serial approach is also called
+the waterfall approach because the requirements are developed in
+a cascade-like manner from top to bottom. In other words,
+requirements are established and development must be approved at toll
+boots before moving to the next phase. This traditional and linear approach
+follows the design, develop, verify, and launch sequence. The iterative approach follows
+a series of repeated cycles and attempts to complete small
+substeps of a project. At each iteration,
+developers may modify the design based on the learnings from the previous cycles and
+customer feedback. Unlike the serial approach, testing is done in each iteration rather
+than when the system is complete. The Rational Unified Process, or RUP,
+is one of the best known frameworks for the iterative development process. It uses content elements that describe
+how development occurs, including roles, work products, and
+tasks that explain the who, what, and how. In the iterative/incremental approach, the product is released incrementally
+through repetitive cycles. This approach uses methods such as Lean,
+Agile, Scrum, and Extreme Programming, or XP. These methods deliver value to
+the customer after each iteration. As a serial approach requires
+a longer development cycle, it may delay the value creation
+until the final product is ready. In contrast, value creation is more direct
+and immediate with an iterative approach. In an iterative/incremental approach, each
+iteration creates value incrementally, and the product can adapt
+to changing circumstances. However, each approach is useful in
+different situations depending on how quickly requirements for a product
+change and what the business prefers. The product manager needs to challenge and
+validate assumptions and collaborate effectively
+with both management and customers to understand their definition
+of value, and understand risks and constraints that may
+impact value achievement. In this video, you learned that value creation
+implies the generation of benefits. The serial approach consists of
+requirements developed in a cascade-like manner. The iterative approach is
+a series of repeated cycles. The iterative/incremental approach
+uses Lean, Agile, Scrum, and Extreme Programming. The product manager facilitates division,
+yet also provides team autonomy. [MUSIC]

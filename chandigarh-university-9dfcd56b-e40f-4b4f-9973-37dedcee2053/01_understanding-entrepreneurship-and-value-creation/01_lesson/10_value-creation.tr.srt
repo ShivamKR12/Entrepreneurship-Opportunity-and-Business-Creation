@@ -1,0 +1,299 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MÜZİK] Değer
+
+2
+00:00:07,237 --> 00:00:09,031
+Yaratmaya Hoş Geldiniz.
+
+3
+00:00:09,031 --> 00:00:13,922
+Bu videoyu izledikten sonra değer yaratma kavramını açıklayabilecek, değer yarat
+
+4
+00:00:13,922 --> 00:00:17,138
+mak için kullanılan geliştirme yöntemlerini açıklayabilecek ve
+
+5
+00:00:17,138 --> 00:00:21,435
+ürün yöneticisinin değer yaratma sürecinde nereye uyduğunu tartışabileceksiniz.
+
+6
+00:00:21,435 --> 00:00:24,597
+Değer yaratma, ürünün geliştirilmesinin, onu
+
+7
+00:00:24,597 --> 00:00:28,072
+üretmek için kullanılan kaynakların toplamından daha büyük bir değere sahip olmasını gerektirir.
+
+8
+00:00:28,072 --> 00:00:32,794
+Ürünün değeri hem müşteri hem de şirket tarafından belirlenir. Müşteriye katma
+
+9
+00:00:32,794 --> 00:00:36,237
+değer sunan ancak şirkete katmayan yeni bir ürün
+
+10
+00:00:36,237 --> 00:00:39,028
+uygulanabilir değildir ve bunun tersi de geçerlidir.
+
+11
+00:00:39,028 --> 00:00:43,438
+Bir müşteri, ürünün fiyatında, faydalarında,
+
+12
+00:00:43,438 --> 00:00:45,247
+işlevlerinde ve özelliklerinde değerini arar.
+
+13
+00:00:45,247 --> 00:00:49,752
+Bir şirket buna satışları, cirosu ve pazar payı açısından bakar.
+
+14
+00:00:49,752 --> 00:00:53,043
+Bir ürün yöneticisi her iki değer perspektifini de anlamalıdır.
+
+15
+00:00:53,043 --> 00:00:56,671
+Değer yaratmayı anlamak için değeri anlamalısınız.
+
+16
+00:00:56,671 --> 00:01:01,262
+Değeri anlamak için, değerin ne olduğunu kimin belirlediğini anlamalısınız.
+
+17
+00:01:01,262 --> 00:01:05,273
+Müşteriyle başlar çünkü neyin değerli olduğuna karar verir.
+
+18
+00:01:05,273 --> 00:01:07,924
+Müşteriniz olmadan işiniz olmayacak.
+
+19
+00:01:07,924 --> 00:01:12,388
+Başka bir deyişle, işletmeler pazarın
+
+20
+00:01:12,388 --> 00:01:15,052
+şu anda eksik olduğu ile müşterinin ihtiyaç duyduğu arasındaki boşluğu kapatmaya çalışıyor.
+
+21
+00:01:15,052 --> 00:01:19,097
+Pazar, kolektif müşteri grubunun ne istediğine göre davranır.
+
+22
+00:01:19,097 --> 00:01:22,744
+Değer yaratmak için birçok disiplinden ekipler bir araya gelir.
+
+23
+00:01:22,744 --> 00:01:27,081
+Bir ekip organize olduktan sonra, pazarı nasıl anlayacağına ve
+
+24
+00:01:27,081 --> 00:01:28,900
+müşterinin ihtiyaçlarını nasıl tanımlayacağına karar verir.
+
+25
+00:01:28,900 --> 00:01:33,056
+Buna dayanarak, planlanabilecek,
+
+26
+00:01:33,056 --> 00:01:38,730
+tasarlanabilecek, geliştirilebilecek, test edilebilecek, pazarlanabilecek ve tüketicilere veya işletmelere sunulabilecek bir dizi gereksinim yaratır.
+
+27
+00:01:38,730 --> 00:01:42,657
+Bu değer yaratma süreci genellikle
+
+28
+00:01:42,657 --> 00:01:47,028
+gereksinimlerin toplandığı ve bir ürünün teslimat planını takip ettiği geleneksel bir yaklaşıma sahip bir proje olarak yönetilir.
+
+29
+00:01:47,028 --> 00:01:50,977
+Geleneksel bir yaklaşımda, mühendisler ve geliştiriciler vizyonu sağlar ve
+
+30
+00:01:50,977 --> 00:01:53,601
+değer yaratma sürecindeki adımları tanımlar.
+
+31
+00:01:53,601 --> 00:01:58,187
+Bununla birlikte, endüstriler son zamanlarda ürün yöneticisinin
+
+32
+00:01:58,187 --> 00:01:59,266
+başarı kriterlerini tanımladığı bir yaklaşıma geçti.
+
+33
+00:01:59,266 --> 00:02:02,209
+Birçok endüstri, geliştirme
+
+34
+00:02:02,209 --> 00:02:04,968
+ekibinin vizyona odaklanmasına ve
+
+35
+00:02:04,968 --> 00:02:08,292
+geliştirme sırasında gereksinim değişikliği riskini en aza indirmesine olanak tanıyan yinelemeli bir yaklaşıma geçti.
+
+36
+00:02:08,292 --> 00:02:12,787
+Üç tür değer yaratma süreci vardır: seri, yinelemeli
+
+37
+00:02:12,787 --> 00:02:16,080
+ve yinelemeli/artımlı.
+
+38
+00:02:16,080 --> 00:02:19,476
+Seri yaklaşıma şelale yaklaşımı da denir, çünkü
+
+39
+00:02:19,476 --> 00:02:23,368
+gereksinimler yukarıdan aşağıya basamaklı bir şekilde geliştirilir.
+
+40
+00:02:23,368 --> 00:02:26,122
+Başka bir deyişle, gereksinimler belirlenir ve
+
+41
+00:02:26,122 --> 00:02:30,231
+bir sonraki aşamaya geçmeden önce geçiş ücretlerinde geliştirme onaylanmalıdır.
+
+42
+00:02:30,231 --> 00:02:35,224
+Bu geleneksel ve doğrusal yaklaşım tasarım, geliştirme, doğrulama ve
+
+43
+00:02:35,224 --> 00:02:36,376
+başlatma sırasını takip eder.
+
+44
+00:02:36,376 --> 00:02:39,986
+Yinelemeli yaklaşım, bir dizi tekrarlanan döngüyü takip eder ve bir
+
+45
+00:02:39,986 --> 00:02:42,925
+projenin küçük alt adımlarını tamamlamaya çalışır.
+
+46
+00:02:42,925 --> 00:02:46,188
+Her yinelemede geliştiriciler,
+
+47
+00:02:46,188 --> 00:02:49,590
+önceki döngülerden elde edilen öğrenmelere ve müşteri geri bildirimlerine dayanarak tasarımı değiştirebilir.
+
+48
+00:02:49,590 --> 00:02:51,219
+Seri yaklaşımın aksine,
+
+49
+00:02:51,219 --> 00:02:55,338
+test sistem tamamlandığında değil, her yinelemede yapılır.
+
+50
+00:02:55,338 --> 00:03:00,008
+Rasyonel Birleşik Süreç veya RUP, yinelemeli
+
+51
+00:03:00,008 --> 00:03:02,290
+geliştirme süreci için en iyi bilinen çerçevelerden biridir.
+
+52
+00:03:02,290 --> 00:03:07,544
+Roller,
+
+53
+00:03:07,544 --> 00:03:11,617
+iş ürünleri ve kim, ne ve nasıl olduğunu açıklayan görevler dahil olmak üzere geliştirmenin nasıl gerçekleştiğini açıklayan içerik öğelerini kullanır.
+
+54
+00:03:11,617 --> 00:03:13,882
+Yinelemeli/artımlı yaklaşımda,
+
+55
+00:03:13,882 --> 00:03:17,439
+ürün tekrarlayan döngülerle aşamalı olarak serbest bırakılır.
+
+56
+00:03:17,439 --> 00:03:21,766
+Bu yaklaşım Lean, Agile, Scrum ve
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming veya XP gibi yöntemleri kullanır.
+
+58
+00:03:24,023 --> 00:03:27,702
+Bu yöntemler, her yinelemeden sonra müşteriye değer sağlar.
+
+59
+00:03:27,702 --> 00:03:31,012
+Seri yaklaşım daha uzun bir geliştirme döngüsü gerektir
+
+60
+00:03:31,012 --> 00:03:34,666
+diğinden, nihai ürün hazır olana kadar değer yaratmayı geciktirebilir.
+
+61
+00:03:34,666 --> 00:03:39,642
+Buna karşılık, değer yaratma, yinelemeli bir yaklaşımla daha doğrudan ve anında gerçekleşir.
+
+62
+00:03:39,642 --> 00:03:44,703
+Yinelemeli/artımlı bir yaklaşımda, her yineleme aşamalı olarak değer yaratır
+
+63
+00:03:44,703 --> 00:03:47,774
+ve ürün değişen koşullara uyum sağlayabilir.
+
+64
+00:03:47,774 --> 00:03:51,870
+Bununla birlikte, her yaklaşım,
+
+65
+00:03:51,870 --> 00:03:55,906
+bir ürün için gereksinimlerin ne kadar hızlı değiştiğine ve işletmenin neyi tercih ettiğine bağlı olarak farklı durumlarda yararlıdır.
+
+66
+00:03:55,906 --> 00:03:59,654
+Ürün yöneticisinin, değer
+
+67
+00:04:02,432 --> 00:04:06,696
+tanımlarını anlamak ve
+
+68
+00:04:06,696 --> 00:04:09,425
+değer başarısını etkileyebilecek riskleri ve kısıtlamaları anlamak için varsayımlara meydan okuması ve doğrulaması ve hem yönetim hem de müşterilerle etkili bir şekilde işbirliği yapması gerekir.
+
+69
+00:04:09,425 --> 00:04:10,419
+Bu videoda,
+
+70
+00:04:10,419 --> 00:04:14,936
+değer yaratmanın fayda yaratmayı ima ettiğini öğrendiniz.
+
+71
+00:04:19,181 --> 00:04:19,734
+Seri yaklaşım, basamaklı bir şekilde geliştirilen gereksinimlerden oluşur.
+
+72
+00:04:19,734 --> 00:04:23,050
+Yinelemeli yaklaşım, bir dizi tekrarlanan döngüdür.
+
+73
+00:04:27,659 --> 00:04:29,208
+Yinelemeli/artımlı yaklaşım Lean, Agile, Scrum ve Extreme Programlamayı kullanır.
+
+74
+00:04:29,208 --> 00:04:34,064
+Ürün yöneticisi bölünmeyi kolaylaştırır, ancak aynı zamanda ekip özerkliği sağlar.
+
+75
+00:04:34,064 --> 00:04:34,564
+[MÜZIK]

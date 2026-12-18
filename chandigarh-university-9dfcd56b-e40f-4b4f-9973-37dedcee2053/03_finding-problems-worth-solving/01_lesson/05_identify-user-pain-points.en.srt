@@ -1,0 +1,513 @@
+1
+00:00:00,470 --> 00:00:03,600
+Welcome back. Earlier, you
+
+2
+00:00:03,600 --> 00:00:06,450
+learned why empathizing
+is so important.
+
+3
+00:00:06,450 --> 00:00:08,085
+As a UX designer,
+
+4
+00:00:08,085 --> 00:00:10,890
+empathizing is your
+number one superpower
+
+5
+00:00:10,890 --> 00:00:13,365
+because it helps you
+spot user problems.
+
+6
+00:00:13,365 --> 00:00:17,565
+Solving user problems is the
+ultimate goal of UX design.
+
+7
+00:00:17,565 --> 00:00:19,950
+But how do you even
+know if a problem is
+
+8
+00:00:19,950 --> 00:00:22,560
+really a problem?
+Let's jump right in.
+
+9
+00:00:22,560 --> 00:00:24,810
+Think about New
+Year's resolutions.
+
+10
+00:00:24,810 --> 00:00:27,615
+Most of us set goals at
+the beginning of the year,
+
+11
+00:00:27,615 --> 00:00:30,000
+but how many of us
+keep those goals?
+
+12
+00:00:30,000 --> 00:00:32,490
+Well, it turns out not many.
+
+13
+00:00:32,490 --> 00:00:34,710
+Eighty percent of New
+Year's resolutions
+
+14
+00:00:34,710 --> 00:00:35,750
+fail because they are
+
+15
+00:00:35,750 --> 00:00:39,025
+not clear or we set
+unrealistic expectations.
+
+16
+00:00:40,025 --> 00:00:43,235
+UX designers face similar
+challenges when setting goals.
+
+17
+00:00:43,235 --> 00:00:46,160
+To make sure you are tackling
+something you can impact,
+
+18
+00:00:46,160 --> 00:00:48,305
+set clear and actionable goals
+
+19
+00:00:48,305 --> 00:00:50,765
+by focusing on user problems.
+
+20
+00:00:50,765 --> 00:00:53,750
+So, let's identify those
+user problems.
+
+21
+00:00:53,750 --> 00:00:57,030
+By now one thing should
+be pretty clear:
+
+22
+00:00:57,030 --> 00:00:59,850
+UX design is all about the user.
+
+23
+00:00:59,850 --> 00:01:03,410
+You're always, always designing
+for the user.
+
+24
+00:01:03,410 --> 00:01:06,395
+But who is the user and
+what are their struggles?
+
+25
+00:01:06,395 --> 00:01:10,225
+To find out, you need to
+be a bit of a mind reader.
+
+26
+00:01:10,225 --> 00:01:13,025
+Okay, you don't exactly
+have to read minds,
+
+27
+00:01:13,025 --> 00:01:15,245
+but you do need to
+use your superpower:
+
+28
+00:01:15,245 --> 00:01:17,269
+your ability to empathize.
+
+29
+00:01:17,269 --> 00:01:19,310
+You need to do
+research to get into
+
+30
+00:01:19,310 --> 00:01:22,460
+the user's head and understand
+where they're coming from.
+
+31
+00:01:22,460 --> 00:01:25,520
+You also have to anticipate
+both the needs that users
+
+32
+00:01:25,520 --> 00:01:28,850
+know they have and the needs
+they don't know they have.
+
+33
+00:01:28,850 --> 00:01:32,645
+That's weird, right? How do users
+not know what they need?
+
+34
+00:01:32,645 --> 00:01:34,760
+Well, here's an example.
+
+35
+00:01:34,760 --> 00:01:36,950
+In the heyday of flip phones,
+
+36
+00:01:36,950 --> 00:01:38,510
+customers might have thought they
+
+37
+00:01:38,510 --> 00:01:40,430
+needed a longer battery life,
+
+38
+00:01:40,430 --> 00:01:43,580
+a bigger interface, an
+easier way to text.
+
+39
+00:01:43,580 --> 00:01:47,300
+But they had no idea
+they needed smartphones.
+
+40
+00:01:47,300 --> 00:01:50,240
+Most of us didn't even know
+smartphones were possible.
+
+41
+00:01:50,240 --> 00:01:52,250
+So when Apple introduced
+
+42
+00:01:52,250 --> 00:01:55,490
+the first modernized
+smartphone in 2007,
+
+43
+00:01:55,490 --> 00:01:58,210
+we were dazzled by
+all it could do.
+
+44
+00:01:58,210 --> 00:02:00,200
+Having a smartphone
+quickly turned
+
+45
+00:02:00,200 --> 00:02:02,115
+into a need for so many of us.
+
+46
+00:02:03,115 --> 00:02:05,000
+So if you narrow down
+everything that
+
+47
+00:02:05,000 --> 00:02:07,790
+a UX designer does
+into a single role,
+
+48
+00:02:07,790 --> 00:02:10,130
+that role would be
+problem-solver,
+
+49
+00:02:10,130 --> 00:02:12,080
+and solving user struggles or
+
+50
+00:02:12,080 --> 00:02:15,200
+pain points is number
+one on the list.
+
+51
+00:02:15,200 --> 00:02:17,900
+Pain points are
+any UX issues that
+
+52
+00:02:17,900 --> 00:02:19,340
+frustrate the user and
+
+53
+00:02:19,340 --> 00:02:21,440
+block the user from
+getting what they need.
+
+54
+00:02:21,440 --> 00:02:23,270
+Remember the Norman Door?
+
+55
+00:02:23,270 --> 00:02:25,310
+If you expect a door to open,
+
+56
+00:02:25,310 --> 00:02:27,540
+it should open.
+If it doesn't,
+
+57
+00:02:27,540 --> 00:02:29,160
+that's a user pain point.
+
+58
+00:02:29,160 --> 00:02:30,630
+Or how about this one?
+
+59
+00:02:30,630 --> 00:02:32,510
+Ever gone on a company's website
+
+60
+00:02:32,510 --> 00:02:34,535
+to find their customer
+service info?
+
+61
+00:02:34,535 --> 00:02:36,530
+You click tab after tab,
+
+62
+00:02:36,530 --> 00:02:38,435
+scroll page after page,
+
+63
+00:02:38,435 --> 00:02:40,400
+and you still can't find it?
+
+64
+00:02:40,400 --> 00:02:41,960
+That's a user pain point.
+
+65
+00:02:41,960 --> 00:02:45,905
+Most pain points fall into
+one of four categories.
+
+66
+00:02:45,905 --> 00:02:49,325
+Financial pain points are
+user problems related to,
+
+67
+00:02:49,325 --> 00:02:51,135
+you guessed it, money.
+
+68
+00:02:51,135 --> 00:02:54,170
+If you've ever gotten lost
+in an online article,
+
+69
+00:02:54,170 --> 00:02:56,915
+only to be rudely
+interrupted by a paywall,
+
+70
+00:02:56,915 --> 00:02:58,705
+you know all about these.
+
+71
+00:02:58,705 --> 00:03:01,095
+There are also
+product pain points.
+
+72
+00:03:01,095 --> 00:03:04,400
+These are usually quality
+issues related to the product.
+
+73
+00:03:04,400 --> 00:03:06,555
+Norman Doors fall
+into this category.
+
+74
+00:03:07,555 --> 00:03:09,675
+Next up, there are
+process pain points.
+
+75
+00:03:09,675 --> 00:03:11,540
+These are frustrations that stop
+
+76
+00:03:11,540 --> 00:03:14,525
+the user going from
+point A to point B.
+
+77
+00:03:14,525 --> 00:03:17,600
+For example, have you
+ever shopped online and
+
+78
+00:03:17,600 --> 00:03:20,460
+struggled to get the item
+you want to check out?
+
+79
+00:03:20,460 --> 00:03:22,095
+That's a process pain point,
+
+80
+00:03:22,095 --> 00:03:25,070
+and that could mean the
+business loses a customer.
+
+81
+00:03:25,070 --> 00:03:27,730
+And finally, there are
+support pain points.
+
+82
+00:03:27,730 --> 00:03:29,915
+When users interact
+with your product,
+
+83
+00:03:29,915 --> 00:03:31,295
+they might have questions.
+
+84
+00:03:31,295 --> 00:03:33,755
+If they can't find answers
+to their questions,
+
+85
+00:03:33,755 --> 00:03:35,315
+they won't feel supported.
+
+86
+00:03:35,315 --> 00:03:37,700
+Customer service
+information that's hidden
+
+87
+00:03:37,700 --> 00:03:40,420
+on a website falls
+into this category.
+
+88
+00:03:40,420 --> 00:03:43,670
+Remember when I said
+designers need to read minds?
+
+89
+00:03:43,670 --> 00:03:45,580
+Well, we also need
+to read hearts.
+
+90
+00:03:46,580 --> 00:03:48,140
+I think it's safe to
+say that we've all
+
+91
+00:03:48,140 --> 00:03:50,555
+experienced these
+kinds of pain points.
+
+92
+00:03:50,555 --> 00:03:52,255
+We know how it feels.
+
+93
+00:03:52,255 --> 00:03:53,900
+As a designer, you need to
+
+94
+00:03:53,900 --> 00:03:55,850
+know how it feels for your user.
+
+95
+00:03:55,850 --> 00:03:59,255
+In other words, you need to
+have empathy for your user.
+
+96
+00:03:59,255 --> 00:04:01,805
+Think back to the
+door experiment.
+
+97
+00:04:01,805 --> 00:04:04,730
+Opening the door may
+not always be easy.
+
+98
+00:04:04,730 --> 00:04:06,830
+What if our user is
+in a wheelchair?
+
+99
+00:04:06,830 --> 00:04:08,660
+What if they can't
+reach the knob?
+
+100
+00:04:08,660 --> 00:04:10,685
+What if they don't
+have enough strength?
+
+101
+00:04:10,685 --> 00:04:13,625
+You want to account
+for all users.
+
+102
+00:04:13,625 --> 00:04:16,175
+Let's think back
+to an empathy map.
+
+103
+00:04:16,175 --> 00:04:18,960
+Empathy maps show us
+what the user thinks,
+
+104
+00:04:18,960 --> 00:04:21,730
+says, does, and feels.
+
+105
+00:04:21,730 --> 00:04:24,770
+Empathy maps help us get
+into the user's mindset,
+
+106
+00:04:24,770 --> 00:04:27,440
+allowing us to identify
+their pain points.
+
+107
+00:04:27,440 --> 00:04:28,925
+This is just the beginning.
+
+108
+00:04:28,925 --> 00:04:31,595
+We really want to get
+to know our users,
+
+109
+00:04:31,595 --> 00:04:34,810
+and that's why designers
+create user personas.
+
+110
+00:04:34,810 --> 00:04:38,040
+Let's find out what
+personas are all about.

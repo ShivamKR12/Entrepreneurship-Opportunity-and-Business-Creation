@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Biznes proseslərinin xəritələnməsinə xoş gəlmisiniz.
+
+2
+00:00:08,290 --> 00:00:10,150
+Bu videonu izlədikdən sonra,
+
+3
+00:00:10,150 --> 00:00:13,255
+siz biznes prosesini izah edə biləcəksiniz,
+
+4
+00:00:13,255 --> 00:00:16,570
+biznes prosesinin xəritələşdirilməsinin faydalarını araşdırın,
+
+5
+00:00:16,570 --> 00:00:20,050
+səmərəli proses xəritələşdirmə üçün məsləhətləri müzakirə etmək və qaçınmaq
+
+6
+00:00:20,050 --> 00:00:23,330
+darboğazları və BA yoxlama siyahısını araşdırın.
+
+7
+00:00:23,330 --> 00:00:25,610
+biznes prosesinin xəritələşdirilməsi üçün.
+
+8
+00:00:25,610 --> 00:00:28,550
+Gündəlik sifarişlərin axdığı böyüyən bir e-ticarət şirkətini təsəvvür edin
+
+9
+00:00:28,550 --> 00:00:30,510
+sifarişlərin hər gün yağdığı,
+
+10
+00:00:30,510 --> 00:00:33,050
+və komanda sifarişləri yerinə yetirmək üçün yorulmadan çalışır
+
+11
+00:00:33,050 --> 00:00:36,250
+biznes məqsədlərini təmin edir və problemsiz əməliyyatları təmin edir.
+
+12
+00:00:36,250 --> 00:00:40,090
+Amma bir gün texniki nasazlıq ciddi gecikməyə səbəb olur,
+
+13
+00:00:40,090 --> 00:00:41,970
+müştəriləri məyus vəziyyətdə qoyur
+
+14
+00:00:41,970 --> 00:00:43,930
+və sizi şikayətlərlə boğur.
+
+15
+00:00:43,930 --> 00:00:46,690
+Komanda problemi həll etmək üçün çabalayır,
+
+16
+00:00:46,690 --> 00:00:50,170
+amma problemin harada olduğunu heç kim dəqiq bilmir.
+
+17
+00:00:50,170 --> 00:00:52,770
+Bu ssenari vacibliyi vurğulayır
+
+18
+00:00:52,770 --> 00:00:54,990
+yaxşı müəyyən edilmiş biznes prosesinin aydın vizual xəritəsinə sahib olmağı təsəvvür edin.
+
+19
+00:00:54,990 --> 00:00:58,310
+İndi isə aydın vizual xəritəyə sahib olmağı təsəvvür edin
+
+20
+00:00:58,310 --> 00:01:00,530
+sifarişlərin yerinə yetirilməsi prosesinizin.
+
+21
+00:01:00,530 --> 00:01:04,990
+Bu xəritə səmərəlilik itkilərini dəqiq müəyyən etməyə imkan verər,
+
+22
+00:01:04,990 --> 00:01:09,715
+əməliyyatları optimallaşdırmaq və davamlı təkmilləşdirməni təmin etmək.
+
+23
+00:01:09,715 --> 00:01:11,840
+Hər bir addımı vizuallaşdırmaqla
+
+24
+00:01:11,840 --> 00:01:14,680
+sifarişin qəbulundan müştəri rəylərinin istənilməsinə qədər hər bir addımı vizuallaşdıraraq, problemləri proaktiv şəkildə həll edə bilərsiniz.
+
+25
+00:01:14,680 --> 00:01:17,140
+problemləri proaktiv şəkildə həll edə və
+
+26
+00:01:17,140 --> 00:01:20,660
+prosesləriniz üzərində nəzarəti onların böyüməzdən əvvəl ələ keçirin.
+
+27
+00:01:20,660 --> 00:01:23,080
+Gəlin nəzarəti necə ələ keçirməyi araşdıraq
+
+28
+00:01:23,080 --> 00:01:26,135
+problemlər yaranmazdan əvvəl biznes proseslərinizi necə idarə edə biləcəyinizi araşdıraq.
+
+29
+00:01:26,135 --> 00:01:29,450
+Biznes prosesi fəaliyyətlər toplusu və ya
+
+30
+00:01:29,450 --> 00:01:31,530
+təşkilatın yerinə yetirdiyi addımlar
+
+31
+00:01:31,530 --> 00:01:33,510
+müəyyən bir məqsədə nail olmaq üçün.
+
+32
+00:01:33,510 --> 00:01:35,910
+Biznes təhlilində xəritələmə
+
+33
+00:01:35,910 --> 00:01:38,150
+bu proseslərin xəritələnməsi təşkilatlara imkan verir
+
+34
+00:01:38,150 --> 00:01:40,650
+təşkilatlara əldə etməyə imkan verir
+
+35
+00:01:40,650 --> 00:01:43,070
+fəaliyyətlərini aydın şəkildə anlamağa imkan verir,
+
+36
+00:01:43,070 --> 00:01:46,750
+səmərəsizlikləri və ya təkmilləşdirmə sahələrini müəyyən etməyə imkan verir,
+
+37
+00:01:46,750 --> 00:01:49,190
+müxtəlif şöbə və funksiyaları koordinasiya etmək,
+
+38
+00:01:49,190 --> 00:01:52,970
+məsələn satış, müştəri xidməti, istehsalat və maliyyə.
+
+39
+00:01:52,970 --> 00:01:56,430
+Təşkilatlar iş axınlarını optimallaşdıra və təkmilləşdirə bilərlər
+
+40
+00:01:56,430 --> 00:01:58,830
+ümumi səmərəliliyi vizuallaşdırmaqla
+
+41
+00:01:58,830 --> 00:02:00,830
+bu proseslərin necə birlikdə işlədiyini.
+
+42
+00:02:00,830 --> 00:02:04,550
+Məsələn, sadə bir sifarişin yerinə yetirilməsi prosesini nəzərdən keçirin
+
+43
+00:02:04,550 --> 00:02:06,250
+Onlayn mağazada.
+
+44
+00:02:06,250 --> 00:02:09,070
+Bu proses sifarişin qəbul edilməsini əhatə edə bilər,
+
+45
+00:02:09,070 --> 00:02:11,570
+ödənişi emal etmək, sifarişi qablaşdırmaq,
+
+46
+00:02:11,570 --> 00:02:14,050
+göndərmə və müştəri rəylərinin toplanması.
+
+47
+00:02:14,050 --> 00:02:16,370
+Hər bir addım sifarişi effektiv şəkildə yerinə yetirməyə töhfə verir
+
+48
+00:02:16,370 --> 00:02:19,770
+sifarişi yerinə yetirmək ümumi məqsədinə çatmaq.
+
+49
+00:02:19,770 --> 00:02:23,590
+Biznes prosesinin xəritələndirilməsi aşağıdakı faydaları təklif edir,
+
+50
+00:02:23,590 --> 00:02:26,050
+necə baş verdiyini aydın şəkildə başa düşməyə imkan verir
+
+51
+00:02:26,050 --> 00:02:29,010
+təşkilat daxilində tapşırıqların necə yerinə yetirildiyini,
+
+52
+00:02:29,010 --> 00:02:32,990
+iş axınlarında gecikmələri və səmərəlilik çatışmazlıqlarını aşkar etməyə kömək edir,
+
+53
+00:02:32,990 --> 00:02:35,330
+prosedurlarda ardıcıllığı təmin edir
+
+54
+00:02:35,330 --> 00:02:37,795
+və keyfiyyət və etibarlılığı artırır.
+
+55
+00:02:37,795 --> 00:02:41,170
+Yeni işçilərin işə başlama prosesini vizual bələdçi təqdim etməklə asanlaşdırır
+
+56
+00:02:41,170 --> 00:02:43,770
+yeni işçilər üçün vizual bələdçi təqdim etməklə işə başlama prosesini asanlaşdırır və imkan verir
+
+57
+00:02:43,770 --> 00:02:45,730
+təhlili və optimallaşdırılması
+
+58
+00:02:45,730 --> 00:02:47,910
+prosesləri performansın artırılması üçün asanlaşdırır.
+
+59
+00:02:47,910 --> 00:02:50,190
+İndi biznes prosesinin nə olduğunu bildiyinizə görə
+
+60
+00:02:50,190 --> 00:02:51,630
+nə olduğunu və onun faydalarını,
+
+61
+00:02:51,630 --> 00:02:54,130
+gəlin biznes prosesini xəritələməyin addımlarına nəzər salaq.
+
+62
+00:02:54,130 --> 00:02:56,190
+Biznes prosesini xəritələmək üçün,
+
+63
+00:02:56,190 --> 00:02:58,850
+xəritələmək istədiyiniz konkret prosesi müəyyən edin,
+
+64
+00:02:58,850 --> 00:03:00,770
+məsələn, sifarişin yerinə yetirilməsi.
+
+65
+00:03:00,770 --> 00:03:04,370
+Əməkdaşlarla müsahibə apararaq müvafiq məlumat toplayın,
+
+66
+00:03:04,370 --> 00:03:05,790
+iş axınlarını müşahidə etməklə,
+
+67
+00:03:05,790 --> 00:03:08,170
+və mövcud sənədləri nəzərdən keçirin.
+
+68
+00:03:08,170 --> 00:03:11,805
+Prosesin başlanğıc və son nöqtələrini aydın şəkildə müəyyən edin.
+
+69
+00:03:11,805 --> 00:03:14,980
+Məsələn, sifarişin yerinə yetirilməsi prosesində,
+
+70
+00:03:14,980 --> 00:03:17,920
+başlanğıc nöqtəsi müştərinin sifariş verməsi,
+
+71
+00:03:17,920 --> 00:03:20,540
+və son nöqtə isə sifarişi aldıqları zamandır.
+
+72
+00:03:20,540 --> 00:03:24,560
+Prosesi fərdi tapşırıqlara və ya mərhələlərə ayırın,
+
+73
+00:03:24,560 --> 00:03:27,200
+və hər bir tapşırıq üçün məsuliyyəti təyin edin
+
+74
+00:03:27,200 --> 00:03:30,600
+şöbəyə və ya müəyyən iş rollarına.
+
+75
+00:03:30,600 --> 00:03:34,130
+Sonra axın diaqramları kimi bir xəritələmə aləti seçin,
+
+76
+00:03:34,130 --> 00:03:36,820
+swimlane diaqramları və ya proqram təminatı kimi
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio və ya Lucidchart kimi proqramlardan istifadə edərək proses xəritəsini yaradın.
+
+78
+00:03:41,040 --> 00:03:42,980
+prosesin addımlarını vizual olaraq təmsil edin
+
+79
+00:03:42,980 --> 00:03:46,420
+prosesin addımlarını tapşırıqlar üçün düzbucaqlılar kimi formalarla vizual olaraq təsvir edin,
+
+80
+00:03:46,420 --> 00:03:48,180
+qərar nöqtələri üçün romblar,
+
+81
+00:03:48,180 --> 00:03:51,185
+və fəaliyyətlərin axınını göstərmək üçün oxlardan istifadə edərəkprosesin addımlarını vizual olaraq təmsil edin.Qaralama xəritə hazır olduqda,
+
+82
+00:03:51,185 --> 00:03:53,210
+Qabaqcadan hazırlanmış xəritə hazır olduqda,
+
+83
+00:03:53,210 --> 00:03:54,910
+maraqlı tərəflərlə nəzərdən keçirin
+
+84
+00:03:54,910 --> 00:03:57,340
+dəqiqliyini təmin edin və təkmilləşdirin.
+
+85
+00:03:57,340 --> 00:03:59,010
+Nəhayət, təhlil edin
+
+86
+00:03:59,010 --> 00:04:01,370
+potensial təkmilləşdirmələr üçün tamamlanmış xəritəni təhlil edin,
+
+87
+00:04:01,370 --> 00:04:03,610
+optimizasiya edilə biləcək addımları axtararaq,
+
+88
+00:04:03,610 --> 00:04:07,070
+avtomatlaşdırıla və ya aradan qaldırıla biləcək addımları müəyyən edərək səmərəliliyi artırmaq.
+
+89
+00:04:07,070 --> 00:04:08,670
+üçün əsas axın diaqramı
+
+90
+00:04:08,670 --> 00:04:10,390
+sifarişin yerinə yetirilməsi prosesi
+
+91
+00:04:10,390 --> 00:04:12,810
+belə təsvir edilə bilər.
+
+92
+00:04:12,810 --> 00:04:15,270
+Bu axın diaqramında oxlar birləşdirir
+
+93
+00:04:15,270 --> 00:04:17,830
+hər bir addımı hərəkətlərin ardıcıllığını göstərmək üçün birləşdirir.
+
+94
+00:04:17,830 --> 00:04:20,270
+Qərar nöqtələri, məsələn, yoxlama
+
+95
+00:04:20,270 --> 00:04:23,530
+ödənişin uğurunun romb formalı işarələrlə göstərildiyi.
+
+96
+00:04:23,530 --> 00:04:26,130
+Səmərəli proses xəritələri yaratmaq üçün,
+
+97
+00:04:26,130 --> 00:04:28,270
+aşağıdakı alətlərdən istifadə edə bilərsiniz.
+
+98
+00:04:28,270 --> 00:04:32,130
+Microsoft Visio və Lucidchart kimi proqram vasitələri
+
+99
+00:04:32,130 --> 00:04:35,050
+detallı axın diaqramları yaratmağınıza kömək edəcək.
+
+100
+00:04:35,050 --> 00:04:39,690
+Biznes proses modeli və notası və ya BPMN
+
+101
+00:04:39,690 --> 00:04:42,610
+standartlaşdırılmış qrafik təsvir təqdim edir
+
+102
+00:04:42,610 --> 00:04:44,790
+biznes proseslərinin modelləşdirilməsi üçün.
+
+103
+00:04:44,790 --> 00:04:47,710
+Bundan əlavə, swimlane diaqramları kömək edir
+
+104
+00:04:47,710 --> 00:04:49,410
+tapşırıqları ayırmaqla təşkil etmək
+
+105
+00:04:49,410 --> 00:04:51,310
+fərqli iştirakçıları və ya şöbələri ayırmaqla tapşırıqları təşkil etməyə kömək edir.
+
+106
+00:04:51,310 --> 00:04:53,950
+rol və məsuliyyətləri aydınlaşdırır.
+
+107
+00:04:53,950 --> 00:04:56,310
+Səmərəli proses xəritələşdirmə üçün,
+
+108
+00:04:56,310 --> 00:04:59,370
+Bütün iştirakçılar üçün aydınlığı təmin etmək üçün sadə saxlayın.
+
+109
+00:04:59,370 --> 00:05:02,130
+Proseslə işləyən maraqlı tərəfləri cəlb edin
+
+110
+00:05:02,130 --> 00:05:06,075
+hər gün yeniləyərək dəyərli məlumatlar əldə edin və dəqiqliyi təmin edin.
+
+111
+00:05:06,075 --> 00:05:07,950
+Xəritələrinizi yeniləməyə hazır olun
+
+112
+00:05:07,950 --> 00:05:10,730
+çünki proseslər zamanla dəyişə bilər,
+
+113
+00:05:10,730 --> 00:05:12,590
+və aydın etiketlərdən istifadə edin
+
+114
+00:05:12,590 --> 00:05:15,690
+hər bir addım və qərar nöqtəsi çaşqınlığın qarşısını almaq üçün.
+
+115
+00:05:15,690 --> 00:05:17,550
+Prosesləri xəritələndirərkən,
+
+116
+00:05:17,550 --> 00:05:19,350
+biznes analitikləri riayət etməlidir
+
+117
+00:05:19,350 --> 00:05:21,630
+səmərəliliyi təmin etmək üçün yoxlama siyahısı.
+
+118
+00:05:21,630 --> 00:05:25,390
+Əvvəlcə xəritələmə işinin məqsədini müəyyənləşdirin,
+
+119
+00:05:25,390 --> 00:05:27,390
+istər səmərəliliyi artırmaq,
+
+120
+00:05:27,390 --> 00:05:30,890
+yeni işçiləri təlim keçmək və ya tıxanmaları müəyyən etmək.
+
+121
+00:05:30,890 --> 00:05:32,850
+aidiyyəti tərəfdaşları cəlb edin
+
+122
+00:05:32,850 --> 00:05:36,055
+müxtəlif şöbələri cəlb edərək əhatəli anlayış əldə etmək.
+
+123
+00:05:36,055 --> 00:05:39,420
+Prosesin başlanğıc və son nöqtələrini müəyyən edin
+
+124
+00:05:39,420 --> 00:05:42,810
+onun həcmini müəyyən etmək və qarşılıqlı anlaşmanı təmin etmək üçün.
+
+125
+00:05:42,810 --> 00:05:46,380
+Prosesi bütün müvafiq mərhələlərə ayırın.
+
+126
+00:05:46,380 --> 00:05:49,880
+Hətta kiçik tapşırıqların belə qaçırılmaması vacibdir.
+
+127
+00:05:49,880 --> 00:05:53,460
+BPMN və ya kimi standart notasiyalardan istifadə edin
+
+128
+00:05:53,460 --> 00:05:55,480
+UML-dən ardıcıl istifadə edin
+
+129
+00:05:55,480 --> 00:05:57,890
+aydınlıq və asan şərh edilmə.
+
+130
+00:05:57,890 --> 00:06:00,420
+Nəhayət, proses xəritəsinin
+
+131
+00:06:00,420 --> 00:06:03,220
+müvafiq formalarla vizual olaraq aydın olmasını təmin edin,
+
+132
+00:06:03,220 --> 00:06:05,360
+tapşırıqları, qərarları və axınları fərqləndirmək üçün uyğun fiqurlar, rənglər və xətlərdən istifadə edərək proses xəritəsinin vizual baxımdan aydın olmasını təmin edin.
+
+133
+00:06:05,360 --> 00:06:08,160
+tapşırıqlar, qərarlar və axınlar arasında.
+
+134
+00:06:08,160 --> 00:06:10,220
+Bu videoda siz öyrəndiniz
+
+135
+00:06:10,220 --> 00:06:11,900
+bir biznes prosesinin ibarət olduğunu
+
+136
+00:06:11,900 --> 00:06:13,360
+müəyyən bir məqsədə çatmaq üçün atılan addımlar və təşkilatlanma
+
+137
+00:06:13,360 --> 00:06:15,755
+müəyyən bir məqsədə çatmaq üçün atılan addımlardır.
+
+138
+00:06:15,755 --> 00:06:17,620
+Bu proseslərin xəritələnməsi
+
+139
+00:06:17,620 --> 00:06:20,060
+əməliyyatları anlamaq üçün vacibdir,
+
+140
+00:06:20,060 --> 00:06:21,880
+səmərəsizlikləri müəyyən etmək,
+
+141
+00:06:21,880 --> 00:06:24,160
+və müxtəlif şöbələri koordinasiya etmək üçün vacibdir.
+
+142
+00:06:24,160 --> 00:06:26,280
+Proses xəritələşdirmənin faydaları
+
+143
+00:06:26,280 --> 00:06:29,060
+tapşırıqların daha aydın başa düşülməsi,
+
+144
+00:06:29,060 --> 00:06:31,980
+gecikmələri aşkar etmək, ardıcıllığı təmin etmək,
+
+145
+00:06:31,980 --> 00:06:33,460
+təlimləri sadələşdirmək,
+
+146
+00:06:33,460 --> 00:06:35,750
+və performansın yaxşılaşdırılmasına imkan vermək.
+
+147
+00:06:35,750 --> 00:06:39,360
+Bir prosesi xəritələşdirmək üçün konkret prosesi müəyyən edin,
+
+148
+00:06:39,360 --> 00:06:42,865
+məlumat toplayın, başlanğıc və son nöqtələri müəyyənləşdirin,
+
+149
+00:06:42,865 --> 00:06:44,760
+tapşırıqları bölmək, təyin etmək
+
+150
+00:06:44,760 --> 00:06:46,340
+məsuliyyətləri müəyyən edib seçin
+
+151
+00:06:46,340 --> 00:06:48,440
+Microsoft Visio kimi xəritələmə alətini seçin,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart və ya BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Aydın etiketlərdən və vizual aydınlıqdan istifadə edin
+
+154
+00:06:54,240 --> 00:06:56,300
+xəritəni başa düşülən etmək və nəzərdən keçirmək.
+
+155
+00:06:56,300 --> 00:06:59,380
+dəyişiklikləri əhatə etmək üçün onu mütəmadi olaraq nəzərdən keçirin.

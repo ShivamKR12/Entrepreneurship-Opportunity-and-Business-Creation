@@ -1,0 +1,547 @@
+1
+00:00:00,240 --> 00:00:02,573
+[ZENE]
+
+2
+00:00:02,573 --> 00:00:06,605
+Ezen a foglalkozáson pedig a kudarcról és a
+
+3
+00:00:06,605 --> 00:00:10,500
+sikerről fogunk beszélni, tanulni a kudarcokból és a sikerekből.
+
+4
+00:00:10,500 --> 00:00:15,390
+Mielőtt belemerülnénk az anyagba, Dadi, a barátom
+
+5
+00:00:15,390 --> 00:00:20,669
+meglehetősen szerény, de azt hiszem, ezt csak azért tudom megemlíteni, hogy igazoljam a hitelesítő adatait. Szerinte@@
+
+6
+00:00:22,210 --> 00:00:27,338
+m 2008-ban lett vezérigazgató alelnök, igaz?
+
+7
+00:00:27,338 --> 00:00:32,168
+Az öt év alatt, amikor az Intel,
+
+8
+00:00:32,168 --> 00:00:38,720
+egy nagyvállalat ügyvezető alelnöke volt, az Intel eladásai évente 35 milliárdról 50 milliárd dollárra emelkedtek.
+
+9
+00:00:38,720 --> 00:00:44,869
+Maga Dadi világszerte 35 000 embert irányított, ami az Intel munkaerejének egyharmada.
+
+10
+00:00:44,869 --> 00:00:50,401
+És megvásárolt néhány startupot is, amelynek értéke mintegy 2,5 milliárd dollár volt.
+
+11
+00:00:50,401 --> 00:00:54,061
+Tehát ismeri a startup jelenetet a másik oldal
+
+12
+00:00:54,061 --> 00:00:59,042
+ról, egy felvásárló oldaláról, és nem csak az innovátor oldaláról.
+
+13
+00:00:59,042 --> 00:01:00,942
+Szóval Dadi, üdvözlöm, üdvözlöm vissza.
+
+14
+00:01:00,942 --> 00:01:02,161
+>> Köszönöm.
+
+15
+00:01:02,161 --> 00:01:09,160
+>> Hozzáadás Kezdjük azzal, hogy tanuljunk a sikerből és a kudarcból. A@@
+
+16
+00:01:09,160 --> 00:01:14,646
+kik menedzsmentet tanítunk, sokat tanulhatunk a katonaságtól.
+
+17
+00:01:14,646 --> 00:01:18,880
+Néha úgy gondoljuk, hogy a katonaság nem túl jól működik.
+
+18
+00:01:18,880 --> 00:01:20,890
+De valójában
+
+19
+00:01:20,890 --> 00:01:26,790
+a legtöbb hadsereg, tapasztalataim szerint, valójában nagyon hatékony és jól működtetett.
+
+20
+00:01:26,790 --> 00:01:30,420
+És az egyik dolog, amit a katonaság általában tesz,
+
+21
+00:01:30,420 --> 00:01:32,670
+az a beszámoló gyakorlata.
+
+22
+00:01:32,670 --> 00:01:37,140
+Amikor gyakorlást, edzési epizódot, műveletet vagy akár csatát is végeznek,
+
+23
+00:01:38,240 --> 00:01:44,230
+mindig elemzik azt, és fontos tanulságokat vonnak le a jövőbeli fejlesztéshez.
+
+24
+00:01:44,230 --> 00:01:46,900
+Tudjuk, hogy a szervezetek és az indul
+
+25
+00:01:46,900 --> 00:01:51,230
+ó vállalkozások néha beszámolnak, ha kudarc történik.
+
+26
+00:01:51,230 --> 00:01:52,620
+Miért ment ez rosszul?
+
+27
+00:01:52,620 --> 00:01:54,390
+Mit rontottunk össze?
+
+28
+00:01:54,390 --> 00:01:56,030
+De veled folytatott beszélgetések során
+
+29
+00:01:56,030 --> 00:02:01,310
+arra a következtetésre jutottál, hogy akkor is beszélned kell, ha sikerrel jársz.
+
+30
+00:02:01,310 --> 00:02:05,780
+Meg kell határoznia és pontosan meg kell határoznia a siker okait.
+
+31
+00:02:05,780 --> 00:02:06,842
+Miért sikerült nekünk?
+
+32
+00:02:06,842 --> 00:02:11,570
+Tehát Dadi, tudnál mesélni nekünk egy kicsit a saját tapasztalataidról, valamint a kudarcokból és sikerekből való
+
+33
+00:02:11,570 --> 00:02:16,080
+tanulásról szóló nézeteidről?
+
+34
+00:02:16,080 --> 00:02:18,230
+Mi a legjobb módja a beszámolónak?
+
+35
+00:02:20,160 --> 00:02:24,660
+>> Ez az egyik legfontosabb dolog, ami vonatkozik az innovátorokra, a
+
+36
+00:02:24,660 --> 00:02:28,990
+vállalkozókra,
+
+37
+00:02:28,990 --> 00:02:32,020
+de a normális emberekre, a normális emberekre is életük során.
+
+38
+00:02:33,160 --> 00:02:36,122
+Sok esetben, az emberek szeretik a rövidítést postmortemnek nevezni.
+
+39
+00:02:36,122 --> 00:02:40,550
+Utálom a postmortem szót, mert azt jelenti, hogy valami meghalt.
+
+40
+00:02:40,550 --> 00:02:44,810
+De a halál utáni gyakorlat nagyrészt annak a tanulásának gyakorlata, amelyet az orvostudom
+
+41
+00:02:44,810 --> 00:02:48,430
+ány alkalmaz annak megértésére, hogy mi történt, mi ment rosszul, és
+
+42
+00:02:48,430 --> 00:02:52,600
+hogyan lehet alkalmazni a tanulást az életmentés érdekében a jövőben.
+
+43
+00:02:54,000 --> 00:02:57,968
+Tetszik a beszámoló, ezt a kifejezést használja a katonaság.
+
+44
+00:02:57,968 --> 00:03:03,600
+És egy jó beszámoló alapvetően két részre vonatkozik, az egyiket gyakorlati résznek nevezek.
+
+45
+00:03:04,810 --> 00:03:07,085
+Ahhoz, hogy jó áttekin
+
+46
+00:03:12,727 --> 00:03:17,553
+tést készítsen, meg kell határoznia az adatok gyűjtésének módját menet közben, a projekt vagy a művelet során, és elemeznie és összefoglalnia kell a dolgokat menet közben.
+
+47
+00:03:17,553 --> 00:03:21,730
+Mert mire elvégzi a beszámolót, sok információval kell rendelkeznie, és
+
+48
+00:03:21,730 --> 00:03:24,130
+nem kell újrafeltalálnia az információkat.
+
+49
+00:03:24,130 --> 00:03:25,979
+Ez nagyon kritikus, nagyon fontos.
+
+50
+00:03:25,979 --> 00:03:31,411
+És tudom, hogy néhány hadseregben a
+
+51
+00:03:31,411 --> 00:03:36,462
+számítógépes adatok, videó adatok gyűjtésének tudományába vették, bármi, ami szükséges az
+
+52
+00:03:36,462 --> 00:03:40,780
+események legpontosabb elemzéséhez és rekonstrukciójához.
+
+53
+00:03:42,110 --> 00:03:46,070
+A fontosabb rész az, amit érzelmi résznek neveznek.
+
+54
+00:03:46,070 --> 00:03:54,010
+Az emberek hajlamosak a beszámolót úgy tekinteni, mint annak lehetőségére, hogy megtalálják a büntetendő személyt.
+
+55
+00:03:55,510 --> 00:03:57,610
+De ez nem igazságügyi rendszer.
+
+56
+00:03:57,610 --> 00:03:59,050
+Ez egy tanulási élmény.
+
+57
+00:04:00,380 --> 00:04:03,210
+És ebben a szabályai nagyon alapvetőek.
+
+58
+00:04:03,210 --> 00:04:06,300
+Először is, nem alkalmazható büntetés.
+
+59
+00:04:07,530 --> 00:04:12,666
+Másodszor, mindenki egyenlő, a nagy főnökök,
+
+60
+00:04:12,666 --> 00:04:16,972
+a hadnagyok és a munkásbázisuk.
+
+61
+00:04:16,972 --> 00:04:21,452
+Mindenkinek van módja arra, hogy kritizáljon, bárkit kritiz
+
+62
+00:04:21,452 --> 00:04:23,770
+áljon, és nyitott legyen.
+
+63
+00:04:23,770 --> 00:04:28,410
+A tábornokok vagy a főnökök nagy szerepe az,
+
+64
+00:04:28,410 --> 00:04:34,140
+hogy megbizonyosodjanak arról, hogy megnyíljanak a kritika előtt, és ne ijesztsenek meg mindenki mást.
+
+65
+00:04:34,140 --> 00:04:38,670
+Meg fog lepődni, hogy sokkal több adat sokkal jobb módon jön ki így,
+
+66
+00:04:38,670 --> 00:04:41,386
+mert az emberek szeretik megvédeni magukat.
+
+67
+00:04:41,386 --> 00:04:44,417
+És ha megteszik, elhomályosítják az adatokat.
+
+68
+00:04:44,417 --> 00:04:47,350
+Elhomályosították az eseményeket, és semmit sem tanulsz az eredményekből.
+
+69
+00:04:48,380 --> 00:04:52,802
+Azért, amiért korábban említettem, Shlomo, hogy a siker ugyanolyan fontos, és
+
+70
+00:04:52,802 --> 00:04:57,167
+néha fontosabb, mint a kudarc, az emberek hajlamosak elemezni a kudarcokat.
+
+71
+00:04:57,167 --> 00:05:01,200
+De nem feltétlenül értik a sikereket is. És
+
+72
+00:05:01,200 --> 00:05:05,900
+meglátja, mennyit csinálta a világon, hány ember csinálta egyszer, míg hányan
+
+73
+00:05:05,900 --> 00:05:09,690
+tudták újra és újra megtenni.
+
+74
+00:05:09,690 --> 00:05:13,615
+Azok, akik újra és újra tudták csinálni, valószínűleg azok, akik
+
+75
+00:05:13,615 --> 00:05:18,085
+megértették, miért sikerült nekik, és megértették, miért kudarcot vallottak.
+
+76
+00:05:18,085 --> 00:05:22,020
+És képesek voltak létrehozni és megtartani azokat a dolgokat, amelyek jól működnek.
+
+77
+00:05:22,020 --> 00:05:25,896
+>> Úgy gondolom, hogy ez kulcsfontosságú pont, az innováció folyamatos,
+
+78
+00:05:25,896 --> 00:05:28,213
+fenntartható, tartós folyamat.
+
+79
+00:05:28,213 --> 00:05:32,415
+És hacsak nincs világosan megérted, mi működik, és
+
+80
+00:05:32,415 --> 00:05:36,270
+hogyan kell újra és újra megtenni, egyszer nem elég.
+
+81
+00:05:36,270 --> 00:05:37,840
+Ritkán elég egyszer.
+
+82
+00:05:37,840 --> 00:05:43,000
+Szóval, Dadi, sok nagy sikert tapasztaltál a karriered során.
+
+83
+00:05:43,000 --> 00:05:45,100
+Megemlítettem néhány számot.
+
+84
+00:05:45,100 --> 00:05:50,070
+De te is ismertétek igazán nagy kudarcokat, fájdalmas kudarcokat.
+
+85
+00:05:50,070 --> 00:05:55,800
+És az egyik sikereid valójában közvetlenül egy hatalmas kudarcból származott. El
+
+86
+00:05:55,800 --> 00:06:00,720
+tudnád mesélni nekünk, hogy a Timna projekt, amely kudarcot vallott, hogyan vált
+
+87
+00:06:00,720 --> 00:06:04,190
+sikeres Centrino projektté?
+
+88
+00:06:05,540 --> 00:06:10,250
+>> Igen, szerintem ez egy kritikus eset, amikor a projekt kudarcot vallott.
+
+89
+00:06:10,250 --> 00:06:11,132
+Törölték.
+
+90
+00:06:11,132 --> 00:06:15,790
+Több tízmillió dollárt költöttünk egy olyan termékre, amely
+
+91
+00:06:15,790 --> 00:06:20,090
+soha nem került piacra, ami óriási kudarc.
+
+92
+00:06:20,090 --> 00:06:25,260
+Mindazonáltal, azt is meg tudtuk választani, hogy mi jól sikerült
+
+93
+00:06:25,260 --> 00:06:29,230
+a sikertelen projektben, amit általában az emberek hajlamosak eldobni minden mást.
+
+94
+00:06:30,780 --> 00:06:36,325
+A hosszú történet rövidítése érdekében a Timna
+
+95
+00:06:36,325 --> 00:06:41,900
+olyan termék volt, amellyel igyekszünk nagymértékben csökkenteni a mikroprocesszor költségeit egy PC-re.
+
+96
+00:06:42,980 --> 00:06:48,390
+Véleményem szerint ez volt az egyik első, amit ma rendszernek neveznek a chipen.
+
+97
+00:06:48,390 --> 00:06:56,290
+Abban az időben ez nem volt valami, amit korábban a mikroprocesszoros üzletágban végeztek.
+
+98
+00:06:57,680 --> 00:07:01,963
+És úgy döntöttünk, hogy gazdaságos, a csökken
+
+99
+00:07:01,963 --> 00:07:05,566
+ő megtérülés szabályait alkalmazzuk.
+
+100
+00:07:05,566 --> 00:07:10,643
+És amit az Intelnél észrevettünk, a teljesítmény egyre nagyobb mértékű növelésével való
+
+101
+00:07:10,643 --> 00:07:16,380
+jában jelentősen megnövelte a mikroprocesszor szerszámának területét.
+
+102
+00:07:16,380 --> 00:07:22,950
+És rájöttünk, hogy ha valahogy megállsz a görbe térdé
+
+103
+00:07:22,950 --> 00:07:27,600
+nél, óriási költségcsökkentést kapsz.
+
+104
+00:07:29,470 --> 00:07:32,090
+És ezt alkalmaztuk erre a termékre.
+
+105
+00:07:32,090 --> 00:07:35,078
+>> Dadi, megállíthatlak egy másodpercre, és meg
+
+106
+00:07:35,078 --> 00:07:39,741
+mutathatnám ezt a kis grafikont a nézőinknek, ha ezt be tudnánk érni?
+
+107
+00:07:39,741 --> 00:07:43,449
+Tehát a csökkenő megtérülés egyszerűen azt jelenti, hogy ahogy egyre
+
+108
+00:07:43,449 --> 00:07:47,012
+több erőfeszítést fektetsz valamibe, az ebből visszaszerezett hozam, amit mi
+
+109
+00:07:47,012 --> 00:07:51,830
+marginális terméknek nevezzük, csökken, ahogy haladsz a görbe mentén.
+
+110
+00:07:51,830 --> 00:07:56,397
+És a lényeg rendben van, szóval mi van, ha hátrafelé haladsz a görbén?
+
+111
+00:07:56,397 --> 00:08:00,430
+Definíció szerint növekvő marginális terméket kap.
+
+112
+00:08:00,430 --> 00:08:02,120
+És ez a történeted lényege.
+
+113
+00:08:02,120 --> 00:08:07,330
+>> Ez a történet lényege, mert rájöttünk, hogy sok ingatlant
+
+114
+00:08:07,330 --> 00:08:08,940
+takarítunk meg.
+
+115
+00:08:08,940 --> 00:08:11,490
+És a félvezető ingatlanjai sok pénzbe kerülnek.
+
+116
+00:08:13,560 --> 00:08:18,210
+Nem sikerült, mert rossz memóriatechnológiát választottunk
+
+117
+00:08:18,210 --> 00:08:22,060
+, amely nem sikerült átmenni a költségcsökkentési görbén, ahogy azt vártuk.
+
+118
+00:08:22,060 --> 00:08:26,020
+Ennek eredményeként nem teljesítettük az általános rendszerköltségi célokat.
+
+119
+00:08:26,020 --> 00:08:30,350
+Mindazonáltal kidobhattuk volna a teljes tudást arról, hogy mi működött.
+
+120
+00:08:30,350 --> 00:08:33,920
+Amit a felmérés részeként jöttünk rá, először az volt, hogy
+
+121
+00:08:33,920 --> 00:08:35,980
+a termék meghibásodott a memóriatechnológia miatt,
+
+122
+00:08:35,980 --> 00:08:39,432
+nem pedig az alaprendszer chipen történő végrehajtása miatt.
+
+123
+00:08:40,450 --> 00:08:44,580
+A második dolog, amire rájöttünk, hogy nemcsak erőfeszítéseket takarítottunk meg, és
+
+124
+00:08:44,580 --> 00:08:50,640
+nem csak a szerszámterületen takarítottunk meg, hanem az energia mintegy 50% -át takarítottuk meg a
+
+125
+00:08:50,640 --> 00:08:56,160
+teljes processzor teljesítményének elhanyagolható csökkentése érdekében.
+
+126
+00:08:57,790 --> 00:09:02,455
+Ennek eredménye azt mondja, aha, ezt az
+
+127
+00:09:02,455 --> 00:09:07,015
+ötletet egy nagy teljesítményű mobil alkatrész létrehozására használhatnánk,
+
+128
+00:09:07,015 --> 00:09:12,864
+amely nem támaszkodhat erre az egyedülálló memóriatechnológiára.
+
+129
+00:09:12,864 --> 00:09:16,280
+És sok tanulságot tanultunk arról, hogy mit ne tegyünk a csapat
+
+130
+00:09:16,280 --> 00:09:17,439
+részeként ezzel kapcsolatban.
+
+131
+00:09:17,439 --> 00:09:20,430
+Végül ez lett a Centrino.
+
+132
+00:09:20,430 --> 00:09:25,485
+És amiről később egy későbbi leckében fogunk beszélni, az az, hogy ami számun
+
+133
+00:09:25,485 --> 00:09:31,263
+kra nyilvánvaló volt, amit alkalmazhatunk a mobilra, nem volt olyan nyilvánvaló az
+
+134
+00:09:31,263 --> 00:09:36,893
+Intel többi része számára, amely még mindig a teljesítmény minden áron történő növelésének kultúrájában állt.
+
+135
+00:09:36,893 --> 00:09:39,051
+>> Még mindig el kellett adnia az ötletet -
+
+136
+00:09:39,051 --> 00:09:39,784
+>> Abszolút.
+
+137
+00:09:39,784 --> 00:09:40,920
+>> Ez rögtön logikusnak tűnt.

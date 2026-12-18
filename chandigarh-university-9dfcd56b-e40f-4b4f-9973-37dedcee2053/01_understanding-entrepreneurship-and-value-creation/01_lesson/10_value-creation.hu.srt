@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[ZENE]
+
+2
+00:00:07,237 --> 00:00:09,031
+Üdvözöljük az Értékteremtésben. A
+
+3
+00:00:09,031 --> 00:00:13,922
+videó megtekintése után elmagyarázhatja az értékteremtés fogalmát, le
+
+4
+00:00:13,922 --> 00:00:17,138
+írhatja az értékteremtéshez használt fejlesztési módszereket, és meg
+
+5
+00:00:17,138 --> 00:00:21,435
+vitathatja, hogy a termékmenedzser hol illeszkedik az értékteremtési folyamatban.
+
+6
+00:00:21,435 --> 00:00:24,597
+Az értékteremtés megköveteli, hogy a termék fejlesztése
+
+7
+00:00:24,597 --> 00:00:28,072
+nagyobb értékű legyen, mint az előállításához felhasznált erőforrások összege.
+
+8
+00:00:28,072 --> 00:00:32,794
+A termék értékét mind az ügyfél, mind a vállalat határozza meg.
+
+9
+00:00:32,794 --> 00:00:36,237
+Egy új termék, amely hozzáadott értéket kínál az ügyfélnek,
+
+10
+00:00:36,237 --> 00:00:39,028
+de nem a vállalat számára, nem életképes és fordítva.
+
+11
+00:00:39,028 --> 00:00:43,438
+Az ügyfél a termék értékét keresi annak árában, előnyeiben
+
+12
+00:00:43,438 --> 00:00:45,247
+, funkcióiban és jellemzőiben.
+
+13
+00:00:45,247 --> 00:00:49,752
+A vállalat értékesítésében, forgalmában és piaci részesedésében tekint rá.
+
+14
+00:00:49,752 --> 00:00:53,043
+A termékmenedzsernek meg kell értenie mindkét értékperspektívát.
+
+15
+00:00:53,043 --> 00:00:56,671
+Ahhoz, hogy megértsük az értékteremtést, meg kell értenie az értéket.
+
+16
+00:00:56,671 --> 00:01:01,262
+Ahhoz, hogy megértsük az értéket, meg kell értened, ki határozza meg, mi az érték. Az
+
+17
+00:01:01,262 --> 00:01:05,273
+ügyféllel kezdődik, mert ők döntik el, mi értékes.
+
+18
+00:01:05,273 --> 00:01:07,924
+Ügyfele nélkül nem lesz üzleted.
+
+19
+00:01:07,924 --> 00:01:12,388
+Más szavakkal, a vállalkozások megpróbálják áthidalni a szakadékot a piacon
+
+20
+00:01:12,388 --> 00:01:15,052
+jelenleg hiányzó és az ügyfélnek szüksége.
+
+21
+00:01:15,052 --> 00:01:19,097
+A piac azon alapul, hogy mit akar az ügyfelek kollektív csoportja. Az
+
+22
+00:01:19,097 --> 00:01:22,744
+érték megteremtése érdekében számos tudományág csapatai találkoznak össze.
+
+23
+00:01:22,744 --> 00:01:27,081
+Miután egy csapat megszerveződik, eldönti, hogyan fogja megérteni a piacot és
+
+24
+00:01:27,081 --> 00:01:28,900
+meghatározni az ügyfél igényeit.
+
+25
+00:01:28,900 --> 00:01:33,056
+Ennek alapján olyan követelményeket hoz létre, amelyeket meg lehet tervezni,
+
+26
+00:01:33,056 --> 00:01:38,730
+tervezni, fejleszteni, tesztelni, forgalmazni és bemutatni a fogyasztóknak vagy a vállalkozásoknak.
+
+27
+00:01:38,730 --> 00:01:42,657
+Ezt az értékteremtési folyamatot gyakran hagyományos
+
+28
+00:01:42,657 --> 00:01:47,028
+megközelítésű projektként kezelik, ahol összegyűjtik a követelményeket, és a termék egy tervet követi a szállításig.
+
+29
+00:01:47,028 --> 00:01:50,977
+Hagyományos megközelítésben a mérnökök és a fejlesztők biztosítják a jövőké
+
+30
+00:01:50,977 --> 00:01:53,601
+pet és meghatározzák az értékteremtés folyamatának lépéseit. Az i@@
+
+31
+00:01:53,601 --> 00:01:58,187
+parágak azonban nemrégiben áttértek egy olyan megközelítésre, ahol a termékmenedzser meghatározza a
+
+32
+00:01:58,187 --> 00:01:59,266
+sikerkritériumokat.
+
+33
+00:01:59,266 --> 00:02:02,209
+Számos iparág áttért egy iteratív megközelítésre, amely
+
+34
+00:02:02,209 --> 00:02:04,968
+lehetővé teszi a fejlesztőcsapat számára, hogy a jövőképre összpontosítson, és
+
+35
+00:02:04,968 --> 00:02:08,292
+minimalizálja a fejlesztés során fellépő követelményváltozások kockázatát.
+
+36
+00:02:08,292 --> 00:02:12,787
+Háromféle értékteremtési folyamat létezik: soros, iteratív
+
+37
+00:02:12,787 --> 00:02:16,080
+és iteratív/inkrementális.
+
+38
+00:02:16,080 --> 00:02:19,476
+A soros megközelítést vízesési megközelítésnek is nevezik, mivel
+
+39
+00:02:19,476 --> 00:02:23,368
+a követelményeket felülről lefelé lépcsőzetes módon fejlesztik ki.
+
+40
+00:02:23,368 --> 00:02:26,122
+Más szavakkal, a
+
+41
+00:02:26,122 --> 00:02:30,231
+következő szakaszba való áttérés előtt követelményeket állapítanak meg, és a fejlesztést jóvá kell hagyni az útdíjfizetésnél.
+
+42
+00:02:30,231 --> 00:02:35,224
+Ez a hagyományos és lineáris megközelítés követi a tervezési, fejlesztési, ellenőrzési és
+
+43
+00:02:35,224 --> 00:02:36,376
+indítási sorrendjét.
+
+44
+00:02:36,376 --> 00:02:39,986
+Az iteratív megközelítés ismételt ciklusok sorozatát követi, és
+
+45
+00:02:39,986 --> 00:02:42,925
+megpróbálja végrehajtani a projekt kis allépéseit.
+
+46
+00:02:42,925 --> 00:02:46,188
+Minden iterációban a fejlesztők módosíthatják a tervezést az elő
+
+47
+00:02:46,188 --> 00:02:49,590
+ző ciklusokból származó tanulságok és az ügyfelek visszajelzései alapján.
+
+48
+00:02:49,590 --> 00:02:51,219
+A soros megközelítéssel ellentét
+
+49
+00:02:51,219 --> 00:02:55,338
+ben a tesztelést minden iterációban végezzük, nem pedig a rendszer befejezésekor.
+
+50
+00:02:55,338 --> 00:03:00,008
+A Rational Unified Process vagy RUP az
+
+51
+00:03:00,008 --> 00:03:02,290
+iteratív fejlesztési folyamat egyik legismertebb keretrendje. O@@
+
+52
+00:03:02,290 --> 00:03:07,544
+lyan tartalomelemeket használ, amelyek leírják, hogyan történik a fejlődés, beleértve a szerepeket
+
+53
+00:03:07,544 --> 00:03:11,617
+, a munkaterméket és a feladatokat, amelyek megmagyarázzák, hogy ki, mit és hogyan.
+
+54
+00:03:11,617 --> 00:03:13,882
+Az iteratív/inkrementális megközelítésben a
+
+55
+00:03:13,882 --> 00:03:17,439
+termék fokozatosan ismétlődő ciklusokon keresztül szabadul fel.
+
+56
+00:03:17,439 --> 00:03:21,766
+Ez a megközelítés olyan módszereket használ, mint a Lean, az Agile, a Scrum és
+
+57
+00:03:21,766 --> 00:03:24,023
+az Extreme Programming vagy az XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Ezek a módszerek értéket biztosítanak az ügyfélnek minden iteráció után.
+
+59
+00:03:27,702 --> 00:03:31,012
+Mivel a soros megközelítés hosszabb fejlesztési ciklust igényel
+
+60
+00:03:31,012 --> 00:03:34,666
+, késleltetheti az értékteremtést, amíg a végtermék készen áll.
+
+61
+00:03:34,666 --> 00:03:39,642
+Ezzel szemben az értékteremtés közvetlenebb és közvetlenebb iteratív megközelítéssel.
+
+62
+00:03:39,642 --> 00:03:44,703
+Iteratív/inkrementális megközelítésben minden iteráció fokozatosan teremt értéket, és a
+
+63
+00:03:44,703 --> 00:03:47,774
+termék alkalmazkodhat a változó körülményekhez.
+
+64
+00:03:47,774 --> 00:03:51,870
+Mindegyik megközelítés azonban hasznos különböző helyzetekben, attól függően, hogy milyen
+
+65
+00:03:51,870 --> 00:03:55,906
+gyorsan változnak a termék követelményei és mit részesít előnyben a vállalkozás.
+
+66
+00:03:55,906 --> 00:03:59,654
+A termékmenedzsernek meg kell kérdőjeleznie és validálnia kell a feltételezéseket, és
+
+67
+00:03:59,654 --> 00:04:02,432
+hatékonyan kell együttműködnie mind a vezetőséggel, mind az
+
+68
+00:04:02,432 --> 00:04:06,696
+ügyfelekkel, hogy megértse értékmeghatározásukat, és megértse azokat a kockázatokat és
+
+69
+00:04:06,696 --> 00:04:09,425
+korlátokat, amelyek befolyásolhatják az érték elérését.
+
+70
+00:04:09,425 --> 00:04:10,419
+Ebben a videóban meg
+
+71
+00:04:10,419 --> 00:04:14,936
+tudta, hogy az értékteremtés előnyök generálását jelenti.
+
+72
+00:04:19,181 --> 00:04:19,734
+A soros megközelítés kaszkádszerű módon kidolgozott követelményekből áll.
+
+73
+00:04:19,734 --> 00:04:23,050
+Az iteratív megközelítés ismétlődő ciklusok sorozata.
+
+74
+00:04:27,659 --> 00:04:29,208
+Az iteratív/inkrementális megközelítés Lean, Agile, Scrum és Extreme Programming alkalmazást használ.
+
+75
+00:04:29,208 --> 00:04:34,064
+A termékmenedzser megkönnyíti a megosztást, ugyanakkor biztosítja a csapat autonómiáját is.
+
+76
+00:04:34,064 --> 00:04:34,564
+[ZENE]

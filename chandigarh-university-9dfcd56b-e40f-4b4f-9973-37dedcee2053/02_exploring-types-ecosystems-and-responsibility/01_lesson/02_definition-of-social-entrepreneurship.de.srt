@@ -1,0 +1,827 @@
+1
+00:00:00,100 --> 00:00:04,010
+Willkommen zurück zum MOOC zum Thema Social Entrepreneurship.
+
+2
+00:00:04,010 --> 00:00:08,070
+Mein Name ist Kai Hockerts und ich freue mich sehr, dass du diese Woche wieder hier bist.
+
+3
+00:00:08,070 --> 00:00:12,030
+Ich hatte ein bisschen Angst, dass wir Sie mit dem Entwurf, den wir Ihnen
+
+4
+00:00:12,030 --> 00:00:17,070
+letzte Woche gegeben haben und in dem wir vorschlagen, dass Sie in den
+
+5
+00:00:17,070 --> 00:00:22,470
+nächsten 15 Wochen tatsächlich ein Sozialunternehmen gründen werden, verschreckt haben könnten.
+
+6
+00:00:22,470 --> 00:00:26,020
+Was wir in der Einführungswoche gemacht haben, zeigen Ihnen
+
+7
+00:00:26,020 --> 00:00:28,670
+einige Sozialunternehmer.
+
+8
+00:00:28,750 --> 00:00:32,160
+Wir haben Andreas Møller getroffen, der ein Sozialunternehmen namens
+
+9
+00:00:32,160 --> 00:00:39,220
+Bangura Bags gegründet hat, das Spenden für das Masanga-Krankenhaus in Sierra Leone sammelt.
+
+10
+00:00:39,320 --> 00:00:43,560
+Wir haben auch von meiner Kollegin Ester Barinaga gehört, die an einem sozialen
+
+11
+00:00:43,560 --> 00:00:47,470
+Innovationsprojekt in Schweden beteiligt war, das dazu beiträgt, Wandbilder zu malen und
+
+12
+00:00:47,470 --> 00:00:50,200
+so Gemeinschaften zusammenzubringen.
+
+13
+00:00:50,200 --> 00:00:52,850
+Und wir sind Johanna Mair,
+
+14
+00:00:52,850 --> 00:00:56,510
+der Herausgeberin des Stanford Social Innovation Review, begegnet.
+
+15
+00:00:56,580 --> 00:01:00,110
+Diese verschiedenen Geschichten haben Ihnen nun gezeigt
+
+16
+00:01:00,310 --> 00:01:04,210
+, dass soziales Unternehmertum auf verschiedene Weise genutzt werden kann.
+
+17
+00:01:04,970 --> 00:01:11,940
+Genau hier kam die Aufgabe zur Peer-Evaluationsprüfung von letzter Woche ins Spiel.
+
+18
+00:01:11,940 --> 00:01:15,509
+Als wir Sie gebeten haben, Ihre Meinung zu sozialem Unternehmertum zu definieren.
+
+19
+00:01:15,509 --> 00:01:21,169
+Ich hoffe sehr, dass Sie sich die Zeit genommen haben, einige Ideen darüber hochzuladen, was Sie
+
+20
+00:01:21,169 --> 00:01:23,210
+als soziales Unternehmertum betrachten.
+
+21
+00:01:23,210 --> 00:01:26,890
+Und hoffentlich sind Sie auch zurückgegangen, um sich
+
+22
+00:01:26,890 --> 00:01:29,440
+einige der Beiträge Ihrer Kollegen anzusehen und zu bewerten.
+
+23
+00:01:29,440 --> 00:01:33,480
+Wie ich letzte Woche schon sagte, geht es nicht so sehr um das Abschlusszertifikat, sondern
+
+24
+00:01:33,480 --> 00:01:37,510
+eher darum, dir bei deinem eigenen Lernprozess zu helfen.
+
+25
+00:01:37,510 --> 00:01:39,310
+Um Ihnen zu helfen, sich
+
+26
+00:01:39,310 --> 00:01:41,990
+auf die Diskussionen vorzubereiten, die wir jede Woche führen werden.
+
+27
+00:01:41,990 --> 00:01:45,930
+Wenn Sie also letzte Woche keine Zeit für die Peer-Evaluationsprüfung hatten,
+
+28
+00:01:45,930 --> 00:01:50,109
+versuchen Sie bitte, sich in den kommenden Wochen etwas Zeit zu nehmen.
+
+29
+00:01:50,460 --> 00:01:51,220
+Komm zurück,
+
+30
+00:01:51,220 --> 00:01:56,150
+sieh dir an, was deine Kollegen geschrieben haben, bewerte ihre Beiträge.
+
+31
+00:01:56,150 --> 00:02:00,250
+In dieser Woche beginnen wir mit einer Diskussion
+
+32
+00:02:00,250 --> 00:02:06,050
+unserer Studierenden über die Frage, wie soziales Unternehmertum definiert werden kann.
+
+33
+00:02:06,050 --> 00:02:09,650
+Wir können uns also ein wenig anhören, was sie als soziales
+
+34
+00:02:09,650 --> 00:02:14,189
+Unternehmertum betrachten und wie sich diese Ansichten voneinander unterscheiden.
+
+35
+00:02:14,750 --> 00:02:19,070
+Danach werde ich Ihnen eine Reihe von Definitionen von sozialem Unternehmertum geben und
+
+36
+00:02:19,070 --> 00:02:22,530
+Ihnen zeigen, wie sie sich unterscheiden und warum das wichtig ist.
+
+37
+00:02:23,160 --> 00:02:27,050
+Im Anschluss an diesen Teil werden wir eine Reihe von Gastrednern haben.
+
+38
+00:02:27,150 --> 00:02:31,510
+Und dann werden wir auch schon mit unserer Projektarbeit beginnen.
+
+39
+00:02:31,530 --> 00:02:36,220
+Zu diesem Zweck habe ich ein besonders interessantes Projekt, das
+
+40
+00:02:36,220 --> 00:02:39,500
+mir am Herzen liegt, die Seven Day Challenge.
+
+41
+00:02:39,500 --> 00:02:42,344
+Wenn ihr diese Woche nicht viel Zeit habt, um euch die Videos anzusehen,
+
+42
+00:02:42,344 --> 00:02:46,802
+schaut euch bitte unbedingt das Video zur Seven Day Challenge an.
+
+43
+00:02:46,802 --> 00:02:49,950
+Ich glaube, das ist der wichtigste Teil dieser Woche.
+
+44
+00:02:50,060 --> 00:02:53,170
+In der Seven Day Challenge bitten wir dich, dies zu tun.
+
+45
+00:02:53,170 --> 00:02:57,280
+Schließen Sie sich zunächst mit anderen MOOC-Teilnehmern in Gruppen zusammen.
+
+46
+00:02:57,280 --> 00:03:00,270
+Beginnen Sie zweitens mit der Erforschung einer sozialen Sache und
+
+47
+00:03:00,270 --> 00:03:04,876
+starten Sie eine Online-Sensibilisierungskampagne zu diesem Thema.
+
+48
+00:03:04,876 --> 00:03:09,370
+Viertens, auch wenn Sie derzeit nicht vorhaben, ein soziales Unternehmen zu gründen,
+
+49
+00:03:09,370 --> 00:03:13,200
+schließen Sie sich bitte einer dieser Gruppen an und engagieren Sie sich auf kleine Weise.
+
+50
+00:03:13,510 --> 00:03:17,710
+Wir werden die Videos diese Woche mit zwei Aufgaben beenden.
+
+51
+00:03:17,710 --> 00:03:20,920
+Erstens die Peer-Evaluationsprüfung.
+
+52
+00:03:21,310 --> 00:03:25,720
+Zweitens werden wir diese Woche mit den optionalen Fallzuweisungen beginnen.
+
+53
+00:03:25,720 --> 00:03:29,520
+Denken Sie daran, dass für die Fallzuweisungen keine Einreichung erfolgt.
+
+54
+00:03:29,520 --> 00:03:33,410
+Wir bitten Sie lediglich, die Fallorganisation zu beobachten und
+
+55
+00:03:33,410 --> 00:03:36,090
+die vorbereitenden Fragen zu durchdenken.
+
+56
+00:03:36,540 --> 00:03:39,780
+Dies bereitet Sie auf die Fallbesprechungen nächste Woche vor.
+
+57
+00:03:40,120 --> 00:03:44,230
+Die Fallstudie dieser Woche befasst sich mit zwei Organisationen namens Ashoka und
+
+58
+00:03:44,230 --> 00:03:49,120
+Unlimited, die beide mit Sozialunternehmern zusammenarbeiten.
+
+59
+00:03:49,120 --> 00:03:50,910
+Wie Sie sehen werden,
+
+60
+00:03:50,910 --> 00:03:54,950
+haben sie jedoch unterschiedliche Vorstellungen davon, was ein Sozialunternehmer ist.
+
+61
+00:03:54,950 --> 00:03:59,562
+Sie können sich kurze Interviews mit Mitarbeitern von Ashoka und Unlimited ansehen,
+
+62
+00:03:59,962 --> 00:04:01,660
+um aus erster Hand zu erfahren,
+
+63
+00:04:01,660 --> 00:04:05,190
+wie sie mit der Frage des sozialen Unternehmertums umgehen.
+
+64
+00:04:05,560 --> 00:04:10,582
+Aber lassen Sie uns jetzt über die Peer-Evaluationsprüfung von letzter Woche sprechen.
+
+65
+00:04:10,582 --> 00:04:14,532
+Wir hören uns zunächst an, was unsere Studierenden
+
+66
+00:04:14,532 --> 00:04:19,051
+der Copenhagen Business School zu der Prüfungsfrage zu sagen haben, nämlich
+
+67
+00:04:19,051 --> 00:04:21,920
+wie definiert man soziales Unternehmertum?
+
+68
+00:04:21,920 --> 00:04:24,830
+>> Ich denke, Einzelpersonen können Sozialunternehmer sein.
+
+69
+00:04:24,830 --> 00:04:30,400
+Und ich denke auch,
+
+70
+00:04:30,400 --> 00:04:35,170
+dass Sozialunternehmen Organisationen sind, die versuchen, sozialen Wandel durch den Einsatz von Geschäftsinstrumenten zu erreichen.
+
+71
+00:04:41,643 --> 00:04:44,701
+Meiner Meinung nach ist es das, was ein Sozialunternehmen ausmacht, indem Arbeitseinkommen zur Erreichung sozialer Ziele verwendet wird.
+
+72
+00:04:44,701 --> 00:04:45,340
+>> Hm-hm.
+
+73
+00:04:45,340 --> 00:04:48,620
+>> Aber ich stimme auch zu, dass Einzelpersonen ohne eine große Organisation
+
+74
+00:04:48,620 --> 00:04:52,010
+Sozialunternehmer sein könnten.
+
+75
+00:04:52,010 --> 00:04:56,550
+>> Sie müssen zwischen Sozialunternehmern und
+
+76
+00:04:56,550 --> 00:04:58,100
+Sozialunternehmen unterscheiden.
+
+77
+00:04:58,100 --> 00:05:02,190
+Wenn wir keine formellen Strukturen haben, haben wir einen Sozialunternehmer, wenn Sie
+
+78
+00:05:02,190 --> 00:05:05,610
+formelle formelle Strukturen haben, dann könnte es ein soziales Unternehmen sein.
+
+79
+00:05:05,610 --> 00:05:07,420
+Was denkst du?
+
+80
+00:05:07,420 --> 00:05:11,260
+>> Ich denke, es ist zwar anders, wie wir sie bezeichnen, aber
+
+81
+00:05:11,260 --> 00:05:17,920
+es ist alles ein großer Topf von Menschen, die Probleme sehen und Veränderungen bewirken wollen.
+
+82
+00:05:17,920 --> 00:05:20,970
+Und wir definieren gerade, auf welcher Ebene wir uns befinden.
+
+83
+00:05:21,570 --> 00:05:25,770
+Und ich bin mir nicht sicher, ob ich die Person als Sozialunternehmer bezeichnen würde,
+
+84
+00:05:25,770 --> 00:05:27,280
+das hängt davon ab, was sie tut.
+
+85
+00:05:27,280 --> 00:05:31,500
+Aber das ist für mich auch eine Definition des Wortes Unternehmer selbst.
+
+86
+00:05:31,500 --> 00:05:33,277
+Wann sind Sie Unternehmer?
+
+87
+00:05:33,277 --> 00:05:35,800
+Und ich bin nicht der Meinung, dass Sie Unternehmer sind
+
+88
+00:05:35,800 --> 00:05:42,010
+, nur weil Sie ein gewisses Einkommen erzielen oder etwas in der lokalen Gesellschaft tun.
+
+89
+00:05:42,310 --> 00:05:45,740
+Ich denke, wir müssen, um wirklich Unternehmer
+
+90
+00:05:45,740 --> 00:05:48,210
+zu sein, etwas Innovatives tun.
+
+91
+00:05:48,410 --> 00:05:53,130
+Und etwas Neues, das wir noch nie zuvor oder in einem neuen Kontext gesehen haben.
+
+92
+00:05:53,130 --> 00:05:55,419
+Also eine neue Art, Veränderung herbeizuführen.
+
+93
+00:05:55,810 --> 00:06:00,350
+Und das gilt sowohl für einen normalen Unternehmer als auch für den Sozialunternehmer.
+
+94
+00:06:00,350 --> 00:06:05,270
+Ich denke, was du erwähnt hast, für mich und meine Art zu definieren,
+
+95
+00:06:05,270 --> 00:06:10,520
+wäre wahrscheinlich einfach eine Person mit einem großartigen,
+
+96
+00:06:13,290 --> 00:06:14,750
+wie nennst du das?
+
+97
+00:06:15,250 --> 00:06:19,170
+Große Anerkennung dessen, was um sie herum vor sich geht und wer diese Initiative hat, welches
+
+98
+00:06:19,170 --> 00:06:22,530
+Gefühl der Eigeninitiative hat und wer Veränderungen in der lokalen Gesellschaft bewirken will, aber
+
+99
+00:06:22,530 --> 00:06:25,230
+sie werden wahrscheinlich nie darüber hinausgehen.
+
+100
+00:06:25,230 --> 00:06:28,823
+Sie werden also niemals zu Sozialunternehmern werden, die ein
+
+101
+00:06:29,023 --> 00:06:30,736
+Sozialunternehmen gründen.
+
+102
+00:06:30,936 --> 00:06:34,896
+>> Denken Sie nicht, dass diese Art der Definition
+
+103
+00:06:34,896 --> 00:06:39,540
+die Menschen, in denen sie nicht wirklich gut arbeiten wollen, gefährdet, für die Gesellschaft,
+
+104
+00:06:39,540 --> 00:06:44,890
+anstatt sie zu ermutigen, einfach weiterzumachen und sie anzuerkennen?
+
+105
+00:06:45,290 --> 00:06:47,940
+>> Durchgehende Anerkennung.
+
+106
+00:06:47,940 --> 00:06:50,230
+Ich würde sie einfach nicht als Sozialunternehmer definieren.
+
+107
+00:06:50,230 --> 00:06:53,350
+Aber ich denke, viele der Leute, die diese Projekte tatsächlich durchführen,
+
+108
+00:06:53,350 --> 00:06:55,510
+sehen sich nicht als Sozialunternehmer.
+
+109
+00:06:55,510 --> 00:06:58,860
+Viele Menschen denken nicht einmal über die Begriffe nach, die wir verwenden, oder über
+
+110
+00:06:58,860 --> 00:07:01,560
+die Etiketten, die wir anbringen.
+
+111
+00:07:01,560 --> 00:07:04,220
+Sie wissen einfach, dass sie etwas tun, weil sie ein Problem sehen und
+
+112
+00:07:04,220 --> 00:07:09,506
+eine Lösung dafür finden wollen, besonders wenn es sich nur um ein individuelles Problem handelt.
+
+113
+00:07:09,506 --> 00:07:12,540
+Und dann kommen Sie zu den Unternehmen, in denen Sie die organisiertere Struktur haben,
+
+114
+00:07:12,540 --> 00:07:14,780
+und dann erkennen Sie, dass wir Rollen haben.
+
+115
+00:07:14,780 --> 00:07:17,600
+Wir kommen zusammen, um das stärkste Team zu bilden,
+
+116
+00:07:17,600 --> 00:07:23,220
+um tatsächlich mehr Menschen zu erreichen und hoffentlich eine größere Wirkung zu erzielen.
+
+117
+00:07:23,220 --> 00:07:26,120
+Und dann haben Sie auch die vollständige Struktur, die Unterstützungsstruktur,
+
+118
+00:07:26,120 --> 00:07:29,904
+auch für diese Unternehmen, wo Sie beispielsweise über die volle Finanzierung verfügen. Zum
+
+119
+00:07:29,904 --> 00:07:33,900
+Beispiel Unlimited und Ashoka, die reingehen, und
+
+120
+00:07:33,900 --> 00:07:36,180
+in Ashokas Fall suchen Sie sich zum Beispiel jemanden aus, einen Kollegen, und sagen:
+
+121
+00:07:36,180 --> 00:07:40,350
+Wir können wirklich sehen, dass das, was Sie tun, Veränderungen bewirken wird.
+
+122
+00:07:40,350 --> 00:07:44,188
+Das wollen wir also unterstützen, damit Sie sich nicht um alles andere auf der Welt kümmern müssen.
+
+123
+00:07:44,188 --> 00:07:47,100
+Jetzt geben wir Ihnen die Finanzierung, verteilen Sie das.
+
+124
+00:07:47,170 --> 00:07:49,860
+>> Bei der Betrachtung von Definitionen für
+
+125
+00:07:49,960 --> 00:07:54,870
+soziales Unternehmertum müssen wir zwei Dimensionen berücksichtigen.
+
+126
+00:07:55,070 --> 00:08:00,470
+Die Art des sozialen Unternehmertums und das Analyseniveau.
+
+127
+00:08:01,180 --> 00:08:05,270
+Betrachten wir zunächst die drei Analyseebenen.
+
+128
+00:08:06,240 --> 00:08:11,018
+Auf individueller Ebene bezieht sich soziales Unternehmertum
+
+129
+00:08:11,018 --> 00:08:17,991
+auf Sozialunternehmer, die als Menschen definiert sind, die
+
+130
+00:08:17,991 --> 00:08:22,560
+Unternehmergeist nutzen, um sozialen Wandel zu erreichen.
+
+131
+00:08:23,080 --> 00:08:27,973
+Auf organisatorischer Ebene beziehen sich Sozialunternehmen
+
+132
+00:08:27,973 --> 00:08:34,599
+auf Organisationen, die Geschäftsinstrumente einsetzen, um soziale Ziele zu erreichen.
+
+133
+00:08:35,299 --> 00:08:38,697
+Und drittens
+
+134
+00:08:38,697 --> 00:08:45,798
+stellen Social Impact-Investoren und soziale Inkubator-Netzwerke auf interorganisatorischer Ebene Kapital und
+
+135
+00:08:45,798 --> 00:08:48,929
+Beratung für Startups mit sozialem Unternehmertum bereit.
+
+136
+00:08:50,080 --> 00:08:54,910
+Zweitens können wir zwei Arten des sozialen Unternehmertums unterscheiden.
+
+137
+00:08:55,210 --> 00:09:01,540
+Der Modus Social Enterprise bezieht sich auf die Gründung
+
+138
+00:09:01,540 --> 00:09:05,909
+, Verwaltung und Wachstum von Sozialunternehmen.
+
+139
+00:09:06,180 --> 00:09:08,530
+In der täglichen Praxis würden wir
+
+140
+00:09:08,530 --> 00:09:13,800
+einen Unternehmer als eine Person betrachten, die ein kleines Unternehmen gründet oder leitet.
+
+141
+00:09:14,300 --> 00:09:19,080
+Wenn Sie also eine Bäckerei eröffnen, gelten Sie als Unternehmer.
+
+142
+00:09:19,880 --> 00:09:21,580
+Nach dieser Logik
+
+143
+00:09:21,580 --> 00:09:27,130
+können die Gründer und Manager kleiner Sozialunternehmen als Sozialunternehmer betrachtet werden.
+
+144
+00:09:28,570 --> 00:09:36,460
+Der zweite Modus des sozialen Unternehmertums wird als Modus für soziale Innovation bezeichnet.
+
+145
+00:09:37,190 --> 00:09:40,330
+Es stützt sich auf die Arbeit von Joseph Schumpeter.
+
+146
+00:09:41,030 --> 00:09:46,029
+Schumpeter sagt, dass es nicht ausreicht, ein eigenes Unternehmen zu gründen.
+
+147
+00:09:47,229 --> 00:09:50,869
+Tatsächlich muss man, um Unternehmer
+
+148
+00:09:50,869 --> 00:09:56,000
+zu sein, eine bisher ungenutzte Gelegenheit identifizieren.
+
+149
+00:09:56,200 --> 00:10:01,695
+Dementsprechend wird der soziale Innovationsmodus bei der Entdeckung und
+
+150
+00:10:01,795 --> 00:10:07,814
+nachhaltigen Nutzung von Möglichkeiten zur Schaffung öffentlicher Güter
+
+151
+00:10:07,814 --> 00:10:15,146
+durch die Erzeugung von Ungleichgewichten im Markt- und Nichtmarktumfeld berücksichtigt.
+
+152
+00:10:17,043 --> 00:10:22,251
+Im Modus der sozialen Innovation benötigen wir also drei Dinge.
+
+153
+00:10:23,854 --> 00:10:29,518
+Die Entdeckung bisher unbekannter Möglichkeiten zur Schaffung
+
+154
+00:10:29,518 --> 00:10:35,510
+öffentlicher Güter verpflichtet Sozialunternehmer zum Erfindergeist.
+
+155
+00:10:37,061 --> 00:10:41,981
+Die nachhaltige Nutzung dieser Chance setzt voraus
+
+156
+00:10:41,981 --> 00:10:45,815
+, dass sie ein finanziell tragfähiges Geschäftsmodell finden, das
+
+157
+00:10:45,815 --> 00:10:49,584
+es ihnen ermöglicht, die Idee finanziell zu unterstützen.
+
+158
+00:10:50,384 --> 00:10:55,224
+Und schließlich impliziert die Entstehung von Ungleichgewichten,
+
+159
+00:10:55,224 --> 00:10:58,379
+dass Sozialunternehmer im Sinne von Schumpeter
+
+160
+00:10:59,279 --> 00:11:03,412
+ihr Markt- und Marktumfeld stören,
+
+161
+00:11:04,212 --> 00:11:08,850
+indem sie ihre Kollegen dazu veranlassen, ihre Ideen zu kopieren und zu replizieren.
+
+162
+00:11:08,850 --> 00:11:11,400
+Lassen Sie mich Ihnen hier ein Beispiel geben.
+
+163
+00:11:11,400 --> 00:11:17,080
+Ich bin mir ziemlich sicher, dass Sie von Professor Muhammad Yunus gehört haben, dem Gründer
+
+164
+00:11:17,080 --> 00:11:22,230
+der Grameen Bank, einem sozialen Mikrofinanzunternehmen in Bangladesch.
+
+165
+00:11:22,930 --> 00:11:26,440
+Professor Yunus hat den Friedensnobelpreis für
+
+166
+00:11:26,440 --> 00:11:32,390
+seinen Beitrag auf dem Gebiet der Mikrofinanzierung erhalten.
+
+167
+00:11:32,880 --> 00:11:37,590
+Betrachten wir dieses Beispiel sowohl aus der Perspektive der Sozialunternehmen als auch aus der
+
+168
+00:11:37,590 --> 00:11:39,900
+Perspektive der sozialen Innovation.
+
+169
+00:11:40,246 --> 00:11:44,742
+Hat Muhammad Yunus den Nobelpreis erhalten, weil er
+
+170
+00:11:44,742 --> 00:11:49,857
+ein Sozialunternehmen namens Grameen Bank gegründet, geleitet und aufgebaut hat?
+
+171
+00:11:50,857 --> 00:11:53,500
+Ich glaube nicht.
+
+172
+00:11:53,950 --> 00:11:57,230
+Meiner Meinung nach wurde er mit dem Preis ausgezeichnet, weil sich
+
+173
+00:11:57,230 --> 00:12:02,250
+so viele Menschen auf der ganzen Welt von seiner Arbeit inspirieren ließen.
+
+174
+00:12:02,550 --> 00:12:09,030
+Das Modell der Grameen Bank wurde in zahlreichen Ländern kopiert und repliziert.
+
+175
+00:12:09,510 --> 00:12:13,099
+Heute haben gewinnorientierte Banken wie die Deutsche Bank oder die
+
+176
+00:12:13,199 --> 00:12:17,850
+Société Générale in Mikrofinanz investiert.
+
+177
+00:12:17,950 --> 00:12:22,740
+Gleichzeitig hat die Idee der Mikrofinanzierung
+
+178
+00:12:22,740 --> 00:12:30,390
+Entwicklungsorganisationen wie die Weltbank oder DANIDA, die dänische Hilfsorganisation, revolutioniert.
+
+179
+00:12:31,180 --> 00:12:36,360
+Muhammad Yunus hat sowohl ein Sozialunternehmen gegründet als auch
+
+180
+00:12:36,360 --> 00:12:39,630
+eine globale soziale Innovation eingeleitet.
+
+181
+00:12:40,030 --> 00:12:45,549
+Denken Sie jedoch daran, dass Sie nicht beides tun müssen.
+
+182
+00:12:45,560 --> 00:12:48,320
+Nicht alle Sozialunternehmen sind innovativ,
+
+183
+00:12:48,320 --> 00:12:53,840
+und nicht alle sozialen Innovatoren gründen Sozialunternehmen.
+
+184
+00:12:54,620 --> 00:12:59,560
+Lassen Sie mich Ihnen ein Beispiel dafür geben, warum der Unterschied zwischen dem Modus des sozialen Unternehmertums
+
+185
+00:12:59,560 --> 00:13:02,590
+und dem Modus der sozialen Innovation wichtig ist.
+
+186
+00:13:02,990 --> 00:13:08,520
+In den 90er Jahren entwickelte die Umweltaktivistenorganisation Greenpeace
+
+187
+00:13:08,520 --> 00:13:15,110
+eine umweltfreundliche Kühlschranktechnologie namens Greenfreeze.
+
+188
+00:13:15,970 --> 00:13:21,495
+Der ostdeutsche Hersteller Foron entwickelte einen Prototyp, und
+
+189
+00:13:21,495 --> 00:13:27,600
+Greenpeace half Foron durch Werbung, 70.000 Vorbestellungen zu erhalten.
+
+190
+00:13:27,600 --> 00:13:32,340
+Foron wurde schnell zum Aushängeschild der deutschen Sozialunternehmen.
+
+191
+00:13:32,940 --> 00:13:36,870
+Es hatte eine revolutionäre neue grüne Technologie.
+
+192
+00:13:36,870 --> 00:13:42,340
+Es schuf Arbeitsplätze in einer Region Ostdeutschlands mit hoher Arbeitslosigkeit und
+
+193
+00:13:42,340 --> 00:13:45,510
+verfügte über ein finanziell attraktives Produkt.
+
+194
+00:13:46,030 --> 00:13:50,620
+Als Greenpeace die Greenfreeze-Technologie der
+
+195
+00:13:50,620 --> 00:13:57,710
+Öffentlichkeit zugänglich machte, folgten viele Wettbewerber diesem Beispiel, und Foron
+
+196
+00:13:57,710 --> 00:14:02,520
+ging schließlich in Konkurs, nachdem es seinen großen Differenzierungsvorteil verloren hatte.
+
+197
+00:14:02,910 --> 00:14:08,515
+Heute verwenden über 300 Millionen Kühlschränke die Greenfreeze-Technologie.
+
+198
+00:14:08,515 --> 00:14:14,330
+Sie wurden in Europa, Asien und Südamerika von führenden Marken wie
+
+199
+00:14:14,330 --> 00:14:20,320
+Whirlpool, Bosch, Haier, Panasonic, LG, Miele, Electrolux und Siemens verkauft.
+
+200
+00:14:20,610 --> 00:14:25,538
+Sollten wir die Geschichte von Foron als Erfolg oder Misserfolg betrachten?
+
+201
+00:14:25,690 --> 00:14:30,199
+Aus Sicht des Sozialunternehmens ist Foron gescheitert.
+
+202
+00:14:30,860 --> 00:14:33,810
+Aus Sicht der sozialen Innovation
+
+203
+00:14:33,810 --> 00:14:37,840
+hat Greenfreeze eine ganze Branche verändert.
+
+204
+00:14:38,770 --> 00:14:43,177
+Sie können also sehen, dass es einen ziemlichen Unterschied zwischen der
+
+205
+00:14:43,177 --> 00:14:48,804
+Sichtweise des Sozialunternehmens, die sich auf eine bestimmte Organisation konzentriert, und
+
+206
+00:14:48,804 --> 00:14:56,483
+der Sichtweise der sozialen Innovation gibt, bei der hauptsächlich Branchen transformiert und
+
+207
+00:14:56,483 --> 00:15:00,497
+andere Menschen dazu gebracht werden sollen, Ihre Ideen zu kopieren und zu replizieren.

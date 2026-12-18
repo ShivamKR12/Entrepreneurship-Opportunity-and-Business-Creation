@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Bienvenidos al mundo del mapeo de procesos empresariales.
+
+2
+00:00:08,290 --> 00:00:10,150
+Después de ver este vídeo,
+
+3
+00:00:10,150 --> 00:00:13,255
+serás capaz de explicar qué es un proceso empresarial,
+
+4
+00:00:13,255 --> 00:00:16,570
+explorar las ventajas de trazar un proceso empresarial,
+
+5
+00:00:16,570 --> 00:00:20,050
+comentar consejos para una mapeo eficaz de los procesos con el fin de evitar
+
+6
+00:00:20,050 --> 00:00:23,330
+cuellos de botella y conocer la lista de comprobación del analista de negocios
+
+7
+00:00:23,330 --> 00:00:25,610
+para trazar un proceso de negocio.
+
+8
+00:00:25,610 --> 00:00:28,550
+Imagina una empresa de comercio electrónico en expansión
+
+9
+00:00:28,550 --> 00:00:30,510
+en la que los pedidos llegan a raudales cada día,
+
+10
+00:00:30,510 --> 00:00:33,050
+y el equipo trabaja sin descanso para cumplir
+
+11
+00:00:33,050 --> 00:00:36,250
+los objetivos empresariales y garantizar un funcionamiento fluido.
+
+12
+00:00:36,250 --> 00:00:40,090
+Pero un día, un fallo técnico provoca un retraso considerable,
+
+13
+00:00:40,090 --> 00:00:41,970
+lo que deja a los clientes frustrados
+
+14
+00:00:41,970 --> 00:00:43,930
+y te inundan de quejas.
+
+15
+00:00:43,930 --> 00:00:46,690
+El equipo se apresura a solucionar el problema,
+
+16
+00:00:46,690 --> 00:00:50,170
+pero nadie sabe con exactitud dónde está el problema.
+
+17
+00:00:50,170 --> 00:00:52,770
+Esta situación pone de relieve la importancia
+
+18
+00:00:52,770 --> 00:00:54,990
+de contar con un proceso empresarial bien definido.
+
+19
+00:00:54,990 --> 00:00:58,310
+Ahora, imagina disponer de un mapa visual claro
+
+20
+00:00:58,310 --> 00:01:00,530
+de tu proceso de gestión de pedidos.
+
+21
+00:01:00,530 --> 00:01:04,990
+Este mapa te permitiría identificar las ineficiencias,
+
+22
+00:01:04,990 --> 00:01:09,715
+optimizar las operaciones e impulsar la mejora continua.
+
+23
+00:01:09,715 --> 00:01:11,840
+Al visualizar cada paso, desde
+
+24
+00:01:11,840 --> 00:01:14,680
+la recepción de un pedido hasta la solicitud de comentarios al cliente,
+
+25
+00:01:14,680 --> 00:01:17,140
+podrás abordar los problemas de forma proactiva y
+
+26
+00:01:17,140 --> 00:01:20,660
+tomar el control de tus procesos antes de que se agraven.
+
+27
+00:01:20,660 --> 00:01:23,080
+Veamos cómo tomar el control de
+
+28
+00:01:23,080 --> 00:01:26,135
+tus procesos empresariales antes de que surjan problemas.
+
+29
+00:01:26,135 --> 00:01:29,450
+Un proceso empresarial es un conjunto de actividades o
+
+30
+00:01:29,450 --> 00:01:31,530
+pasos que lleva a cabo una organización
+
+31
+00:01:31,530 --> 00:01:33,510
+para alcanzar un objetivo específico.
+
+32
+00:01:33,510 --> 00:01:35,910
+En el análisis empresarial, la representación
+
+33
+00:01:35,910 --> 00:01:38,150
+estos procesos es fundamental, ya que
+
+34
+00:01:38,150 --> 00:01:40,650
+permite a las organizaciones obtener
+
+35
+00:01:40,650 --> 00:01:43,070
+una visión clara de sus operaciones,
+
+36
+00:01:43,070 --> 00:01:46,750
+identificar ineficiencias o áreas de mejora,
+
+37
+00:01:46,750 --> 00:01:49,190
+coordinar los distintos departamentos y funciones,
+
+38
+00:01:49,190 --> 00:01:52,970
+como ventas, atención al cliente, producción y finanzas.
+
+39
+00:01:52,970 --> 00:01:56,430
+Las organizaciones pueden optimizar los flujos de trabajo y mejorar
+
+40
+00:01:56,430 --> 00:01:58,830
+la eficiencia general al visualizar
+
+41
+00:01:58,830 --> 00:02:00,830
+cómo interactúan estos procesos.
+
+42
+00:02:00,830 --> 00:02:04,550
+Por ejemplo, pensemos en un proceso sencillo de gestión de pedidos
+
+43
+00:02:04,550 --> 00:02:06,250
+en una tienda en línea.
+
+44
+00:02:06,250 --> 00:02:09,070
+El proceso puede incluir la recepción de un pedido,
+
+45
+00:02:09,070 --> 00:02:11,570
+el procesamiento del pago, el embalaje del pedido,
+
+46
+00:02:11,570 --> 00:02:14,050
+el envío y la recopilación de opiniones de los clientes.
+
+47
+00:02:14,050 --> 00:02:16,370
+Cada paso contribuye a
+
+48
+00:02:16,370 --> 00:02:19,770
+alcanzar el objetivo general de tramitar un pedido.
+
+49
+00:02:19,770 --> 00:02:23,590
+La representación de un proceso empresarial ofrece las siguientes ventajas,
+
+50
+00:02:23,590 --> 00:02:26,050
+proporciona una comprensión clara de cómo
+
+51
+00:02:26,050 --> 00:02:29,010
+se llevan a cabo las tareas dentro de la organización,
+
+52
+00:02:29,010 --> 00:02:32,990
+ayuda a detectar retrasos e ineficiencias en los flujos de trabajo,
+
+53
+00:02:32,990 --> 00:02:35,330
+garantiza la coherencia en los procedimientos
+
+54
+00:02:35,330 --> 00:02:37,795
+y mejora la calidad y la fiabilidad.
+
+55
+00:02:37,795 --> 00:02:41,170
+Simplifica la incorporación al ofrecer una guía visual para
+
+56
+00:02:41,170 --> 00:02:43,770
+los nuevos empleados y permite
+
+57
+00:02:43,770 --> 00:02:45,730
+el análisis y la optimización de
+
+58
+00:02:45,730 --> 00:02:47,910
+los procesos para mejorar el rendimiento.
+
+59
+00:02:47,910 --> 00:02:50,190
+Ahora que ya sabes qué es un proceso empresarial
+
+60
+00:02:50,190 --> 00:02:51,630
+y cuáles son sus ventajas,
+
+61
+00:02:51,630 --> 00:02:54,130
+profundicemos en los pasos para trazar uno.
+
+62
+00:02:54,130 --> 00:02:56,190
+Para trazar un proceso empresarial,
+
+63
+00:02:56,190 --> 00:02:58,850
+identifica el proceso específico que quieres mapear,
+
+64
+00:02:58,850 --> 00:03:00,770
+como, por ejemplo, la gestión de pedidos.
+
+65
+00:03:00,770 --> 00:03:04,370
+Recopila información relevante entrevistando al personal,
+
+66
+00:03:04,370 --> 00:03:05,790
+observando los flujos de trabajo,
+
+67
+00:03:05,790 --> 00:03:08,170
+y revisando la documentación existente.
+
+68
+00:03:08,170 --> 00:03:11,805
+Defina claramente el punto de inicio y el punto final del proceso.
+
+69
+00:03:11,805 --> 00:03:14,980
+Por ejemplo, en el proceso de gestión de pedidos,
+
+70
+00:03:14,980 --> 00:03:17,920
+el punto de inicio es cuando un cliente realiza un pedido,
+
+71
+00:03:17,920 --> 00:03:20,540
+y el punto final es cuando la recibe.
+
+72
+00:03:20,540 --> 00:03:24,560
+Desglosa el proceso en tareas o pasos individuales,
+
+73
+00:03:24,560 --> 00:03:27,200
+y asigna la responsabilidad de cada tarea
+
+74
+00:03:27,200 --> 00:03:30,600
+a un departamento o a puestos de trabajo específicos.
+
+75
+00:03:30,600 --> 00:03:34,130
+A continuación, elige una herramienta de representación, como diagramas de flujo,
+
+76
+00:03:34,130 --> 00:03:36,820
+diagramas de carriles o programas como
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio o Lucidchart para crear el mapa del proceso.
+
+78
+00:03:41,040 --> 00:03:42,980
+Representa visualmente los pasos del
+
+79
+00:03:42,980 --> 00:03:46,420
+proceso utilizando figuras como rectángulos para las tareas,
+
+80
+00:03:46,420 --> 00:03:48,180
+rombos para los puntos de decisión,
+
+81
+00:03:48,180 --> 00:03:51,185
+y flechas para indicar el flujo de actividades.
+
+82
+00:03:51,185 --> 00:03:53,210
+Una vez que el borrador del diagrama esté listo,
+
+83
+00:03:53,210 --> 00:03:54,910
+revisarlo con las partes interesadas para
+
+84
+00:03:54,910 --> 00:03:57,340
+garantizar su precisión y perfeccionarlo.
+
+85
+00:03:57,340 --> 00:03:59,010
+Por último, analiza
+
+86
+00:03:59,010 --> 00:04:01,370
+el mapa finalizado en busca de posibles mejoras,
+
+87
+00:04:01,370 --> 00:04:03,610
+buscando pasos que puedan optimizarse,
+
+88
+00:04:03,610 --> 00:04:07,070
+automatizar o eliminar para aumentar la eficiencia.
+
+89
+00:04:07,070 --> 00:04:08,670
+Un diagrama de flujo básico para
+
+90
+00:04:08,670 --> 00:04:10,390
+el proceso de gestión de pedidos
+
+91
+00:04:10,390 --> 00:04:12,810
+podría representarse de la siguiente manera.
+
+92
+00:04:12,810 --> 00:04:15,270
+En este diagrama de flujo, las flechas conectan
+
+93
+00:04:15,270 --> 00:04:17,830
+cada paso para mostrar la secuencia de acciones.
+
+94
+00:04:17,830 --> 00:04:20,270
+Los puntos de decisión, como la verificación
+
+95
+00:04:20,270 --> 00:04:23,530
+el éxito del pago, se indican mediante rombos.
+
+96
+00:04:23,530 --> 00:04:26,130
+Para crear mapas de procesos eficaces,
+
+97
+00:04:26,130 --> 00:04:28,270
+puedes utilizar las siguientes herramientas.
+
+98
+00:04:28,270 --> 00:04:32,130
+Herramientas de software como Microsoft Visio y Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+te ayudarán a crear diagramas de flujo detallados.
+
+100
+00:04:35,050 --> 00:04:39,690
+El Modelo y Notación de Procesos de Negocio (BPMN)
+
+101
+00:04:39,690 --> 00:04:42,610
+ofrece una representación gráfica estandarizada
+
+102
+00:04:42,610 --> 00:04:44,790
+para modelar procesos de negocio.
+
+103
+00:04:44,790 --> 00:04:47,710
+Además, los diagramas de carriles ayudan a
+
+104
+00:04:47,710 --> 00:04:49,410
+organizar las tareas separando
+
+105
+00:04:49,410 --> 00:04:51,310
+los distintos participantes o departamentos,
+
+106
+00:04:51,310 --> 00:04:53,950
+lo que permite definir con claridad las funciones y responsabilidades.
+
+107
+00:04:53,950 --> 00:04:56,310
+Para realizar un mapeo eficaz de los procesos,
+
+108
+00:04:56,310 --> 00:04:59,370
+procura que sea sencillo para garantizar la claridad para todos los implicados.
+
+109
+00:04:59,370 --> 00:05:02,130
+Involucre a las partes interesadas que trabajan con el proceso
+
+110
+00:05:02,130 --> 00:05:06,075
+a diario para obtener información valiosa y garantizar la precisión.
+
+111
+00:05:06,075 --> 00:05:07,950
+Esté preparado para actualizar sus mapas
+
+112
+00:05:07,950 --> 00:05:10,730
+con regularidad, ya que los procesos pueden cambiar con el tiempo,
+
+113
+00:05:10,730 --> 00:05:12,590
+y utiliza etiquetas claras para
+
+114
+00:05:12,590 --> 00:05:15,690
+cada paso y punto de decisión para evitar confusiones.
+
+115
+00:05:15,690 --> 00:05:17,550
+A la hora de trazar diagramas de procesos,
+
+116
+00:05:17,550 --> 00:05:19,350
+los analistas de negocios deben seguir
+
+117
+00:05:19,350 --> 00:05:21,630
+una lista de comprobación para garantizar la eficacia.
+
+118
+00:05:21,630 --> 00:05:25,390
+Empieza por definir el objetivo del ejercicio de mapeo,
+
+119
+00:05:25,390 --> 00:05:27,390
+ya sea para mejorar la eficiencia,
+
+120
+00:05:27,390 --> 00:05:30,890
+formar a los nuevos empleados o identificar cuellos de botella.
+
+121
+00:05:30,890 --> 00:05:32,850
+Involucre a las partes interesadas pertinentes de
+
+122
+00:05:32,850 --> 00:05:36,055
+los distintos departamentos para obtener una visión global.
+
+123
+00:05:36,055 --> 00:05:39,420
+Identifique los puntos de inicio y fin del proceso
+
+124
+00:05:39,420 --> 00:05:42,810
+para definir su alcance y garantizar un entendimiento común.
+
+125
+00:05:42,810 --> 00:05:46,380
+Desglose el proceso en todos los pasos relevantes.
+
+126
+00:05:46,380 --> 00:05:49,880
+Evita omisiones, ya que incluso las tareas más pequeñas pueden ser cruciales.
+
+127
+00:05:49,880 --> 00:05:53,460
+Utiliza notaciones estándar, como BPMN o
+
+128
+00:05:53,460 --> 00:05:55,480
+UML de forma coherente para mantener
+
+129
+00:05:55,480 --> 00:05:57,890
+la claridad y facilitar la interpretación.
+
+130
+00:05:57,890 --> 00:06:00,420
+Por último, asegúrate de que el mapa del proceso sea
+
+131
+00:06:00,420 --> 00:06:03,220
+visualmente claro utilizando formas,
+
+132
+00:06:03,220 --> 00:06:05,360
+colores y líneas adecuadas para diferenciar
+
+133
+00:06:05,360 --> 00:06:08,160
+entre tareas, decisiones y flujos.
+
+134
+00:06:08,160 --> 00:06:10,220
+En este vídeo, has aprendido
+
+135
+00:06:10,220 --> 00:06:11,900
+que un proceso empresarial consta
+
+136
+00:06:11,900 --> 00:06:13,360
+de pasos y de la organización
+
+137
+00:06:13,360 --> 00:06:15,755
+que se llevan a cabo para alcanzar un objetivo específico.
+
+138
+00:06:15,755 --> 00:06:17,620
+Trazar un mapa de estos procesos es
+
+139
+00:06:17,620 --> 00:06:20,060
+esencial para comprender las operaciones,
+
+140
+00:06:20,060 --> 00:06:21,880
+identificar ineficiencias,
+
+141
+00:06:21,880 --> 00:06:24,160
+y coordinar los distintos departamentos.
+
+142
+00:06:24,160 --> 00:06:26,280
+Las ventajas de la representación de procesos
+
+143
+00:06:26,280 --> 00:06:29,060
+incluyen una comprensión más clara de las tareas,
+
+144
+00:06:29,060 --> 00:06:31,980
+detectar retrasos, garantizar la coherencia,
+
+145
+00:06:31,980 --> 00:06:33,460
+simplificar la formación,
+
+146
+00:06:33,460 --> 00:06:35,750
+y facilitar la mejora del rendimiento.
+
+147
+00:06:35,750 --> 00:06:39,360
+Para trazar un proceso, identifica el proceso concreto,
+
+148
+00:06:39,360 --> 00:06:42,865
+recopilar información, definir los puntos de inicio y fin,
+
+149
+00:06:42,865 --> 00:06:44,760
+desglosar las tareas, asignar
+
+150
+00:06:44,760 --> 00:06:46,340
+responsabilidades y elegir
+
+151
+00:06:46,340 --> 00:06:48,440
+una herramienta de mapeo como Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart o BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Utiliza etiquetas claras y una presentación visual nítida para que
+
+154
+00:06:54,240 --> 00:06:56,300
+que el diagrama resulte comprensible y revísalo
+
+155
+00:06:56,300 --> 00:06:59,380
+periódicamente para incorporar los cambios.

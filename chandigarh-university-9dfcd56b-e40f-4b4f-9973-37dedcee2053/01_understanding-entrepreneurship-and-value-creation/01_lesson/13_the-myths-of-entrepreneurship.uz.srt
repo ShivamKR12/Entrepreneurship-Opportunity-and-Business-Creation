@@ -1,0 +1,855 @@
+1
+00:00:04,370 --> 00:00:06,435
+Endi biz
+
+2
+00:00:06,435 --> 00:00:08,940
+tadbirkorlikni
+
+3
+00:00:10,410 --> 00:00:13,020
+takrorlanadigan va miqyosli biznes modelini topish uchun qidiruv va tadqiqot jarayoni sifatida belgilaganmiz,
+
+4
+00:00:13,020 --> 00:00:15,615
+ushbu videoning maqsadi sizga tadbirkorlik
+
+5
+00:00:15,615 --> 00:00:18,930
+haqida ba'zi faktlar va raqamlarni taqdim etishdir.
+
+6
+00:00:18,930 --> 00:00:22,110
+Bu shunchaki sizni bu
+
+7
+00:00:22,110 --> 00:00:23,850
+erda band qilish yoki
+
+8
+00:00:23,850 --> 00:00:26,205
+do'stlaringizni taassurot qoldirish uchun sizni viktorina o'yiniga tayyorlash uchun emas.
+
+9
+00:00:26,205 --> 00:00:28,130
+Tadbir
+
+10
+00:00:28,130 --> 00:00:29,900
+korlik haqiqatini yaxshiroq tushunish orqali
+
+11
+00:00:29,900 --> 00:00:31,280
+siz o'zingizning taxminlaringizni
+
+12
+00:00:31,280 --> 00:00:33,770
+to'g'ri belgilashingiz va tadbir
+
+13
+00:00:35,660 --> 00:00:38,300
+korlik haqida nimani o'rganishimiz mumkinligini va nimani yo'qligini yaxshiroq tushunishingiz mumkin bo'ladi. Ishni
+
+14
+00:00:38,300 --> 00:00:40,280
+boshlash
+
+15
+00:00:40,280 --> 00:00:43,820
+dan oldin, men sizni bir soniya pauza qilib,
+
+16
+00:00:47,240 --> 00:00:48,660
+tadbirkor bo'lishni istashingizning kamida uchta sababini va
+
+17
+00:00:48,660 --> 00:00:52,420
+kamida uchta sababni yozib qo'yishingizni istardim.
+
+18
+00:01:02,600 --> 00:01:06,080
+Ajoyib. Endi bizda
+
+19
+00:01:06,080 --> 00:01:08,965
+tadbirkorlik sizni jalb qilishi mumkin va nima uchun emas, balki ba'zi sabablar bor, deb,
+
+20
+00:01:08,965 --> 00:01:10,510
+shuningdek,
+
+21
+00:01:10,510 --> 00:01:12,850
+tadbirkorlik haqida o'z e'tiqodlaringizni aytib ayting.
+
+22
+00:01:12,850 --> 00:01:15,790
+Imkoniyat siz
+
+23
+00:01:15,790 --> 00:01:19,495
+quyidagi elementlar haqida biror narsa zikr qilgan bo'ladi, deb juda ehtimol: xavf,
+
+24
+00:01:19,495 --> 00:01:23,495
+pul, g'oyalar, va ko'nikmalar.
+
+25
+00:01:23,495 --> 00:01:25,870
+Keling, ko'pchilik odamlar
+
+26
+00:01:25,870 --> 00:01:29,170
+bu elementlar haqida nimani o'ylashini va keyin ular haqida haqiqatan ham nimani bilishimizni ko'rib chiqaylik.
+
+27
+00:01:29,170 --> 00:01:32,320
+Ko'pchilikka ega bo'lgan birinchi e'tiqod
+
+28
+00:01:32,320 --> 00:01:36,095
+shundaki, tadbirkor bo'lish boy bo'lishning yo'lidir.
+
+29
+00:01:38,740 --> 00:01:42,070
+Ko'pchilikning tadbirkorlik borasidagi ambitsiyalari
+
+30
+00:01:42,070 --> 00:01:44,410
+Mark Sukerberg,
+
+31
+00:01:44,410 --> 00:01:46,735
+Bill Geyts, Anita Roddik,
+
+32
+00:01:46,735 --> 00:01:48,940
+Elon Musk, Arianna Huffington, Stiv Jobs va yana ko'plab narsalar haqida orzu qilishdan boshlanadi. E'@@
+
+33
+00:01:48,940 --> 00:01:52,760
+tiqod shundaki, bu odamlar ajoyib g'oya,
+
+34
+00:01:52,760 --> 00:01:56,150
+biznes-reja bilan vizyonerlik tushunchaga ega edi
+
+35
+00:01:56,150 --> 00:01:58,400
+va sarmoyadorlardan pul mablag'
+
+36
+00:01:58,400 --> 00:01:59,750
+lari, ular o'sha vahiyni qurishga muvaffaq bo'lish
+
+37
+00:01:59,750 --> 00:02:02,285
+gan va mashaqqatli mehnat orqali
+
+38
+00:02:02,285 --> 00:02:06,725
+juda boy bo'lishga muvaffaq bo'lishdi.
+
+39
+00:02:06,725 --> 00:02:09,140
+Afsuski,
+
+40
+00:02:09,140 --> 00:02:12,425
+tadbirkorlikning haqiqati kamroq qizg'in.
+
+41
+00:02:12,425 --> 00:02:15,829
+Boshlang'ich omon qolish istisnodir.
+
+42
+00:02:15,829 --> 00:02:18,530
+Startapning muvaffaqiyatlari va
+
+43
+00:02:18,530 --> 00:02:21,815
+muvaffaqiyatsiz
+
+44
+00:02:21,815 --> 00:02:24,350
+liklari haqidagi statistika shuni ko'rsatadiki, yangi korxonalarning
+
+45
+00:02:24,350 --> 00:02:26,540
+faqat yarmi dastlabki besh yil ichida omon qoldi va boshlang'ichlarning uchdan bir qismi
+
+46
+00:02:26,540 --> 00:02:29,525
+etti yildan keyin hali ham mavjud.
+
+47
+00:02:29,525 --> 00:02:33,695
+Shunga o'xshash statistikani yangi mahsulotni ishga tushirish uchun ko'rsatilishi mumkin.
+
+48
+00:02:33,695 --> 00:02:35,780
+Tashkil
+
+49
+00:02:35,780 --> 00:02:38,050
+etilgan kompaniyalarda yangi mahsulotlarni ishga tushirishlarning qariyb yarmi muvaffaqiyatsiz.
+
+50
+00:02:38,050 --> 00:02:42,890
+Muhimi, bu bu korxonalar
+
+51
+00:02:45,110 --> 00:02:48,710
+tadbirkor tomonidan katta yo'qotishlar bilan dahshatli bankrotlik hikoyalari degani emas.
+
+52
+00:02:48,710 --> 00:02:52,070
+Ko'pgina hollarda tadbirkorlar
+
+53
+00:02:52,070 --> 00:02:54,290
+dastlabki sarmoyalarini qaytarib olgan yoki
+
+54
+00:02:54,290 --> 00:02:56,830
+yo'qotishlarini juda kichik saqlagan bo'lishi mumkin.
+
+55
+00:02:56,830 --> 00:03:00,920
+Ammo afsuski, tadbirkorlarning aksariyati O'rta
+
+56
+00:03:00,920 --> 00:03:05,530
+dengizdagi yaxtada katta sigaralar bilan yakunlanmaydi.
+
+57
+00:03:05,530 --> 00:03:07,625
+Xo'sh, aytishingiz mumkin
+
+58
+00:03:07,625 --> 00:03:09,530
+, ehtimol, ular
+
+59
+00:03:09,530 --> 00:03:11,765
+bu super ajoyib ta'limga amal qilmaganligi
+
+60
+00:03:11,765 --> 00:03:14,420
+yoki ularning mahorati etishmasligi sababli.
+
+61
+00:03:14,420 --> 00:03:16,430
+Albatta, muvaffaqiyatning
+
+62
+00:03:16,430 --> 00:03:19,869
+ko'rsatkichlari yoki bashoratchilari bo'lishi kerak.
+
+63
+00:03:19,869 --> 00:03:22,695
+Bu juda adolatli nuqta,
+
+64
+00:03:22,695 --> 00:03:24,590
+shuning uchun g'olib
+
+65
+00:03:24,590 --> 00:03:29,615
+tadbirkorlarni topish uchun to'lanayotgan odamlarga bizning istiqbollarimizni aylantiraylik.
+
+66
+00:03:29,615 --> 00:03:34,850
+Ular venchur kapitalistlari yoki VC deb ataladi.
+
+67
+00:03:34,850 --> 00:03:37,580
+Ular o'z
+
+68
+00:03:43,340 --> 00:03:47,065
+larining nomidan boshqa startaplarga investitsiya kiritish va u bilan ko'proq pul ishlash uchun boshqa investorlardan pul oladigan professional investorlardir.
+
+69
+00:03:47,065 --> 00:03:49,445
+Ular
+
+70
+00:03:51,110 --> 00:03:53,695
+tadbirkorlik haqida gap ketganda eng malakali va eng tajribali kishilardir.
+
+71
+00:03:53,695 --> 00:03:57,620
+Ularga g'oliblarni tanlash uchun pul to'lanayotgani
+
+72
+00:03:57,620 --> 00:03:59,630
+uchun, albatta, ular kim
+
+73
+00:03:59,630 --> 00:04:02,165
+g'olib bo'lishini va kim yo'qligini aniqlay olishlari kerak.
+
+74
+00:04:02,165 --> 00:04:03,920
+Endi keyinroq ko'rib turganimizdek,
+
+75
+00:04:03,920 --> 00:04:06,080
+aslida bu turdagi
+
+76
+00:04:06,080 --> 00:04:08,780
+investorlardan pul oladigan startaplar soni juda kam.
+
+77
+00:04:08,780 --> 00:04:11,660
+Ammo bu aynan VClar
+
+78
+00:04:11,660 --> 00:04:15,455
+juda yuqori daromad va muvaffaqiyatlarni qidirganligi sababli.
+
+79
+00:04:15,455 --> 00:04:18,575
+Biroq, bu investorlarga qaraganimizda
+
+80
+00:04:18,575 --> 00:04:20,000
+, ular
+
+81
+00:04:20,000 --> 00:04:22,700
+muvaffaqiyatni ham bashorat qilish qiyin kechgan ko'rinadi.
+
+82
+00:04:22,700 --> 00:04:25,250
+Ular
+
+83
+00:04:25,250 --> 00:04:27,515
+o'z kapitalining deyarli yarmini
+
+84
+00:04:29,750 --> 00:04:32,600
+investitsiya kiritganidan kamroq yoki hatto hech narsaga qaytaradigan startaplarga qo'yayotgandek tuyuladi.
+
+85
+00:04:32,600 --> 00:04:35,360
+Ularning
+
+86
+00:04:35,360 --> 00:04:39,780
+investitsiya qilingan kapitalining atigi 10 foizi pullarini besh barobar yoki undan ortiq qaytaradi.
+
+87
+00:04:39,780 --> 00:04:43,630
+Istisno muvaffaqiyatli investor
+
+88
+00:04:43,630 --> 00:04:45,860
+lar yomon tikish jihatidan hech yaxshi adolatli.
+
+89
+00:04:45,860 --> 00:04:50,770
+Faqat ular g'oliblaridan ko'proq pul ishlashadi.
+
+90
+00:04:50,770 --> 00:04:54,350
+Hatto professional investorlar ham kim
+
+91
+00:04:54,350 --> 00:04:56,330
+g'olib bo'lishini bashorat qila olmaydigan ko'rinadi.
+
+92
+00:04:56,330 --> 00:04:59,555
+Agar noaniqlik tadbirkorlikning makoni
+
+93
+00:04:59,555 --> 00:05:01,880
+bo'lsa, bu ham
+
+94
+00:05:01,880 --> 00:05:05,405
+qaytishlar bo'yicha noaniqlikka olib kelishini aniq ko'rishingiz mumkin.
+
+95
+00:05:05,405 --> 00:05:08,840
+Muvaffaqiyat istisno emas,
+
+96
+00:05:08,840 --> 00:05:11,785
+muvaffaqiyat ham oldindan aytib bo'lmaydi.
+
+97
+00:05:11,785 --> 00:05:14,000
+Muvaffaqi
+
+98
+00:05:14,000 --> 00:05:17,765
+yatli bo'ladigan tadbirkorning CV-ni yozish mumkin emas.
+
+99
+00:05:17,765 --> 00:05:22,415
+Shunday qilib, tadbirkorlik siz bo'lgan narsa emas,
+
+100
+00:05:22,415 --> 00:05:25,710
+balki siz qiladigan narsadir.
+
+101
+00:05:25,760 --> 00:05:28,925
+Keling, ikkinchi e'tiqodga murojaat qilaylik.
+
+102
+00:05:28,925 --> 00:05:31,085
+Ko'pchilik ular taxmin qilinadigan
+
+103
+00:05:31,085 --> 00:05:33,920
+daromadga ega bo'lmaganligi uchun tavakkalchilik
+
+104
+00:05:33,920 --> 00:05:36,095
+ni qabul qilishdan qo'rqishadi, chunki ular tadbirkor
+
+105
+00:05:36,095 --> 00:05:39,350
+bo'lish uchun qilingan emas, deb hisoblashadi.
+
+106
+00:05:42,680 --> 00:05:46,040
+2009 yilda Eurobarometer tomonidan amalga oshirilgan tadqiqot shuni ko'rsatdiki, evropalik
+
+107
+00:05:46,040 --> 00:05:48,875
+lar
+
+108
+00:05:48,875 --> 00:05:52,715
+tadbirkor bo'lishdan ko'ra xodim bo'lishni afzal nima sabablari haqida so'ralganida, Dey
+
+109
+00:05:52,715 --> 00:05:56,630
+arli yarmi
+
+110
+00:05:59,149 --> 00:06:02,945
+pul topish yoki yo'q noaniqligiga qarshi tartibsiz va barqaror daromadga ega bo'lishni afzal deb javob berdi.
+
+111
+00:06:02,945 --> 00:06:06,515
+Bu tartibga soluvchi to'siqlar emas. Ko'@@
+
+112
+00:06:06,515 --> 00:06:08,075
+nikmalarning etishmasligi, ularni
+
+113
+00:06:08,075 --> 00:06:11,345
+orqaga ushlab turadigan resurslar yoki imkoniyatlarning etishmasligi,
+
+114
+00:06:11,345 --> 00:06:14,855
+ammo noaniqlikdan qo'rqish.
+
+115
+00:06:14,855 --> 00:06:19,340
+Qisqacha,
+
+116
+00:06:21,470 --> 00:06:24,170
+muvaffaqiyat ehtimoli sizning foydasiga bo'lmagan sarguzashtga sakrab faqat aqldan ozgan odamlar bo'lishi kerak.
+
+117
+00:06:24,170 --> 00:06:26,990
+Biroq, tadbirkorlarning aksari
+
+118
+00:06:26,990 --> 00:06:29,420
+yati ertalab turmaydi va
+
+119
+00:06:29,420 --> 00:06:32,285
+barcha pullarini yo'qotishi mumkin bo'lgan xavfni xohlashadi.
+
+120
+00:06:32,285 --> 00:06:36,500
+Ular boshqalar kabi muvaffaqiyatsizlikka uchraganidan qo'rqishadi.
+
+121
+00:06:36,500 --> 00:06:38,210
+Tadbir
+
+122
+00:06:38,210 --> 00:06:41,090
+korlarni kuzatish va o'rganish orqali bilib olganimiz sh
+
+123
+00:06:41,090 --> 00:06:43,580
+undan iboratki, ular uchun muvaffaqiyatsizlik ularni muvaffaqiyat
+
+124
+00:06:43,580 --> 00:06:47,585
+sari olib boradigan jarayonning faqat bir qismidir.
+
+125
+00:06:47,585 --> 00:06:49,550
+Ular xarajatlarni va
+
+126
+00:06:49,550 --> 00:06:52,610
+bunday muvaffaqiyatsizlik xavfini boshqarishlari uchun.
+
+127
+00:06:52,610 --> 00:06:54,260
+Biz
+
+128
+00:06:54,260 --> 00:06:57,079
+aqlli tadbirkorlarning bu sinov va
+
+129
+00:06:57,079 --> 00:07:00,545
+xato jarayonini qanday boshqarganligi haqida ko'p narsalarni bilib oldik.
+
+130
+00:07:00,545 --> 00:07:02,480
+Tashqi tomondan
+
+131
+00:07:02,480 --> 00:07:06,140
+ular ahmoqona tavakkalchilik qiluvchilar ekanligi ko'rinib tursa-da,
+
+132
+00:07:06,140 --> 00:07:08,900
+ko'plab tadbirkorlar
+
+133
+00:07:08,900 --> 00:07:11,255
+bu xavfni juda aqlli tarzda boshqarmoqdalar.
+
+134
+00:07:13,610 --> 00:07:16,400
+Bu xavf bilan shug'ullanishda siz tasavvur qilganingizdan ko'ra ancha ehtiyotkor ekanliklari.
+
+135
+00:07:16,400 --> 00:07:18,275
+Aslida,
+
+136
+00:07:20,000 --> 00:07:23,585
+tadbirkorlikning tadqiqot jarayonining ko'p qismi xavf-xatardan xalos bo'lish haqida, albatta, uni
+
+137
+00:07:23,585 --> 00:07:26,090
+izlash haqida emas.
+
+138
+00:07:26,090 --> 00:07:28,640
+Odamlarning tez-tez eshitadigan uchinchi bayonot
+
+139
+00:07:28,640 --> 00:07:31,565
+shundaki, ular tadbirkor bo'lishni yaxshi ko'rishadi
+
+140
+00:07:31,565 --> 00:07:35,960
+, lekin ular faqat to'g'ri fikrni kutmoqdalar.
+
+141
+00:07:35,960 --> 00:07:38,690
+Tadbirkor bo'lish shundan so'ng boshlang'
+
+142
+00:07:38,690 --> 00:07:41,315
+ich nuqtasi bartaraf,
+
+143
+00:07:41,315 --> 00:07:43,775
+dahoning chirog'i degan ma'noni anglatadi.
+
+144
+00:07:43,775 --> 00:07:46,385
+Bunda qandaydir haqiqat bor.
+
+145
+00:07:46,385 --> 00:07:48,320
+Ko'pgina tadbirkorlar nim
+
+146
+00:07:48,320 --> 00:07:51,470
+aga erishmoqchi ekanliklari haqida noaniq tushunchadan boshlaydilar.
+
+147
+00:07:51,470 --> 00:07:53,854
+Biroq, aksariyat hollarda
+
+148
+00:07:53,854 --> 00:07:56,540
+tadbirkorlar
+
+149
+00:07:56,540 --> 00:08:00,155
+dastlab amalga oshirishni rejalashtirgan narsalardan juda boshqacha ish qilishadi.
+
+150
+00:08:00,155 --> 00:08:04,260
+Ularning dastlabki g'oyalari muvaffaqiyatga olib kelmaydigan bo'lib chiqadi.
+
+151
+00:08:04,260 --> 00:08:08,109
+Statistika shuni ko'rsatadiki, muvaffaqi
+
+152
+00:08:08,109 --> 00:08:10,780
+yatli tadbirkorlar dastlabki g'oyalariga qat'iy yopishib
+
+153
+00:08:10,780 --> 00:08:13,195
+qolganlardan ko'ra, o'z
+
+154
+00:08:15,010 --> 00:08:17,970
+g'oyalarini bozor mulohazalariga bir necha marta moslashtirganlar.
+
+155
+00:08:17,970 --> 00:08:21,890
+Eng yorqin va eng namunali tadbirkorlar
+
+156
+00:08:21,890 --> 00:08:23,390
+va novatorlarning ko'pchiligi ham
+
+157
+00:08:23,390 --> 00:08:25,880
+bir nuqtada noto'g'ri tushunishdi.
+
+158
+00:08:25,880 --> 00:08:28,580
+Misol uchun Mark Sukerbergni olaylik.
+
+159
+00:08:28,580 --> 00:08:31,430
+Facebook tarixining juda erta davrida u Facebook foydalan
+
+160
+00:08:31,430 --> 00:08:33,380
+uvchilarining
+
+161
+00:08:35,780 --> 00:08:39,215
+faqat o'sha maktabdagi do'stlari bilan bog'lanish qobiliyatini cheklash muhim deb hisoblagan.
+
+162
+00:08:39,215 --> 00:08:42,350
+Hammaga qadar Facebook OPP ochish sifatida,
+
+163
+00:08:42,350 --> 00:08:46,115
+Agar baham edi ma'lumot miqdorini kamaytiradi.
+
+164
+00:08:46,115 --> 00:08:50,150
+Biz ishlar boshqacha bo'lib ketganini ko'rdik.
+
+165
+00:08:50,150 --> 00:08:53,705
+Stiv Jobs iPhone 4 bilan chiqqanida, u
+
+166
+00:08:53,705 --> 00:08:56,510
+Samsung'ning
+
+167
+00:08:56,510 --> 00:08:59,539
+katta telefon ekranlari uchun surish g'oyalari ahmoqona ekanligiga ishon
+
+168
+00:08:59,539 --> 00:09:02,870
+gan, chunki siz o'sha telefonlar atrofida qo'lingizni ololmasligingiz mumkin edi.
+
+169
+00:09:02,870 --> 00:09:05,240
+Ikkala holatda ham ular
+
+170
+00:09:05,240 --> 00:09:08,930
+noto'g'ri edilar va keyinchalik shunga mos ravishda sozladilar.
+
+171
+00:09:08,930 --> 00:09:12,515
+G'oyalar boshlang'ich nuqtalar bo'lishi mumkin, lekin ko'pincha,
+
+172
+00:09:12,515 --> 00:09:17,915
+g'oyalar tadbirkorlik jarayonida paydo bo'ladi.
+
+173
+00:09:17,915 --> 00:09:20,120
+Yakuniy bayonot sifatida,
+
+174
+00:09:20,120 --> 00:09:24,875
+ba'zi odamlar ko'pincha eng katta g'oyalarga ega ekanliklarini aytishadi.
+
+175
+00:09:24,875 --> 00:09:27,395
+Ular, shuningdek, afsuslanarli tarzda
+
+176
+00:09:27,395 --> 00:09:31,010
+boshqa odamlarni yodda tutgan narsani qilishlarini ko'rdilar,
+
+177
+00:09:31,010 --> 00:09:32,840
+ammo ular bu g'oyalar
+
+178
+00:09:34,340 --> 00:09:37,070
+bilan hech narsa qilish uchun to'g'ri ko'nikmalarga yoki pulga ega emaslar.
+
+179
+00:09:37,070 --> 00:09:38,915
+Xuddi shu tarzda, avval
+
+180
+00:09:38,915 --> 00:09:40,625
+gi bayonotdagidek,
+
+181
+00:09:40,625 --> 00:09:42,590
+ko'plab tadbirkorlar
+
+182
+00:09:42,590 --> 00:09:44,435
+o'z korxonalarini ko'p pul bilan boshlamay
+
+183
+00:09:44,435 --> 00:09:47,540
+dilar va ularni o'zlari boshlamaydilar.
+
+184
+00:09:47,540 --> 00:09:50,720
+Noam Wassermanning AQShning
+
+185
+00:09:50,720 --> 00:09:53,855
+6 mingdan ortiq tadbirkorlari ustidan o'tkazgan tadqiqotida
+
+186
+00:09:53,855 --> 00:09:57,110
+startap asoschilarining 70 foizdan ortig'i 25 ming dollardan
+
+187
+00:09:57,110 --> 00:10:00,995
+kam hissa qo'shgan.
+
+188
+00:10:00,995 --> 00:10:04,880
+Bundan tashqari, muvaffaqiyatli startaplarning aksariyati boshq
+
+189
+00:10:04,880 --> 00:10:07,985
+alarning ko'
+
+190
+00:10:15,410 --> 00:10:18,185
+nikmalari va resurslaridagi bo'shliqlarni qoplash uchun turli xil asoslari, qobiliyatlari va tarmoqlarini birlashtirgan bir nechta hammuassislarning jamoaviy harakatlaridir.
+
+191
+00:10:18,185 --> 00:10:21,860
+Xavf va sarmoyalarni almashish
+
+192
+00:10:21,860 --> 00:10:26,734
+uchun hamkorlik har bir tadbirkor uchun asosiy mahoratdir.
+
+193
+00:10:26,734 --> 00:10:28,625
+Xulosa qilib ay
+
+194
+00:10:28,625 --> 00:10:32,150
+tganda, tadbirkorlik haqidagi qarashimiz ko'pincha uni boshlashdir.
+
+195
+00:10:32,150 --> 00:10:34,640
+Odamlar boshliq asoschilariga aylan
+
+196
+00:10:34,640 --> 00:10:37,055
+adilar, chunki ular
+
+197
+00:10:37,055 --> 00:10:38,825
+xo'jayinga ega emas, avtonomiyaga intiladilar.
+
+198
+00:10:38,825 --> 00:10:41,570
+Ammo odamlar yana bir
+
+199
+00:10:41,570 --> 00:10:43,670
+qancha vaziyatlarda tadbirkorlikka aylanishadi.
+
+200
+00:10:43,670 --> 00:10:46,160
+Ayniqsa,
+
+201
+00:10:46,160 --> 00:10:50,045
+yangi qiymat bo'lishi mumkin bo'lgan yoki yaratilishi kerak bo'lgan vaziyatlarda. Bu star@@
+
+202
+00:10:50,045 --> 00:10:51,710
+tapda
+
+203
+00:10:51,710 --> 00:10:54,065
+yoki mavjud tashkilotda bo'ladimi.
+
+204
+00:10:54,065 --> 00:10:56,614
+Bu harakat tadqiqotni talab qiladi
+
+205
+00:10:56,614 --> 00:11:00,290
+, chunki uni qanday muvaffaqiyatli amalga oshirish kerakligi noma'lum.
+
+206
+00:11:00,290 --> 00:11:01,940
+Ushbu videoning maqsadi
+
+207
+00:11:01,940 --> 00:11:03,710
+sizni
+
+208
+00:11:04,970 --> 00:11:07,655
+muvaffaqiyatli tadbirkor haqidagi jurnallardan tez-tez oladigan rasmdan olib tashlash edi.
+
+209
+00:11:07,655 --> 00:11:10,925
+Bu tadbirkorlik garajlar,
+
+210
+00:11:10,925 --> 00:11:15,530
+pul, biznes rejalar va alohida muvaffaqiyatlar haqida.
+
+211
+00:11:15,530 --> 00:11:18,230
+Biroq, tadbirkorlik sinov
+
+212
+00:11:18,230 --> 00:11:21,110
+va xato orqali g'oyalarni rivojlantirish,
+
+213
+00:11:21,110 --> 00:11:24,095
+xavfni aqlli boshqarish va hamkorlik qilishdan iborat.
+
+214
+00:11:24,095 --> 00:11:27,900
+Bu biz keyingi videolarda o'rganamiz.

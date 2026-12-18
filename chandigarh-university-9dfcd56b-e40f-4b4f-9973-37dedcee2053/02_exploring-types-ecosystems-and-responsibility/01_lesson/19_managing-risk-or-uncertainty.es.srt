@@ -1,0 +1,351 @@
+1
+00:00:00,840 --> 00:00:02,924
+[MÚSICA]
+
+2
+00:00:02,924 --> 00:00:05,910
+Hola.
+
+3
+00:00:05,910 --> 00:00:09,733
+Bienvenido a nuestra tercera lección del curso de gestión de la innovación.
+
+4
+00:00:09,733 --> 00:00:11,637
+Hasta ahora hemos visto la historia y la
+
+5
+00:00:11,637 --> 00:00:14,969
+estructura de nuestras organizaciones en funcionamiento en la India.
+
+6
+00:00:14,969 --> 00:00:18,940
+En esta lección, analizaremos un concepto clave en la gestión de la innovación.
+
+7
+00:00:18,940 --> 00:00:21,140
+Ellos guiarán el resto de nuestro curso.
+
+8
+00:00:21,140 --> 00:00:23,840
+Gestión de riesgos e incertidumbres.
+
+9
+00:00:23,840 --> 00:00:27,450
+Pongámonos manos a la obra: gestionar proyectos de innovación es una tarea difícil.
+
+10
+00:00:27,450 --> 00:00:28,374
+Como hemos visto,
+
+11
+00:00:28,374 --> 00:00:32,748
+hay diferentes tipos de innovación que requieren enfoques diferentes.
+
+12
+00:00:32,748 --> 00:00:35,847
+Cuando gestionamos las innovaciones incrementales, este modelo y
+
+13
+00:00:35,847 --> 00:00:38,290
+los cambios graduales en los productos o servicios.
+
+14
+00:00:38,290 --> 00:00:41,940
+Podemos basar nuestras decisiones en datos de proyectos anteriores.
+
+15
+00:00:41,940 --> 00:00:45,321
+Un gerente a cargo del nuevo modelo de iPhone, por ejemplo,
+
+16
+00:00:45,321 --> 00:00:47,115
+tiene todos los datos anteriores sobre las ventas.
+
+17
+00:00:47,115 --> 00:00:51,411
+Y conocimientos previos sobre las tecnologías que se utilizan para ayudar a guiar sus
+
+18
+00:00:51,411 --> 00:00:52,180
+decisiones.
+
+19
+00:00:52,180 --> 00:00:56,850
+Sin embargo, este no fue el caso cuando se lanzó el primer iPhone.
+
+20
+00:00:56,850 --> 00:00:59,830
+Para el nuevo iPhone, que es el iPhone 13.
+
+21
+00:00:59,830 --> 00:01:03,422
+Los gerentes tienen muchos conocimientos sobre el mercado de los teléfonos inteligentes.
+
+22
+00:01:03,422 --> 00:01:06,386
+Los números de ventas, cómo afectan los nuevos precios,
+
+23
+00:01:06,386 --> 00:01:07,997
+el número de teléfonos vendidos y
+
+24
+00:01:07,997 --> 00:01:13,040
+muchos otros datos que pueden ayudarlos a entender lo que quieren los clientes.
+
+25
+00:01:13,040 --> 00:01:18,000
+Una cámara nueva y mejorada, un mejor conjunto de chips, pantallas más resistentes, etc.
+
+26
+00:01:18,000 --> 00:01:20,356
+Sin embargo, no siempre fue así.
+
+27
+00:01:20,356 --> 00:01:23,357
+Cuando Apple lanzó el iPhone por primera vez en 2007,
+
+28
+00:01:23,357 --> 00:01:28,035
+no había datos disponibles sobre las ventas de teléfonos inteligentes simplemente porque los teléfonos inteligentes
+
+29
+00:01:28,035 --> 00:01:30,540
+como el iPhone aún no existían.
+
+30
+00:01:30,540 --> 00:01:34,260
+Y la gestión de la innovación utilizará sus cuatro nombres diferentes para abordar
+
+31
+00:01:34,260 --> 00:01:35,071
+las innovaciones.
+
+32
+00:01:35,071 --> 00:01:39,220
+Porque algunas son innovaciones incrementales y otras, innovaciones radicales.
+
+33
+00:01:39,220 --> 00:01:41,742
+Las innovaciones incrementales, como su nombre lo indica,
+
+34
+00:01:41,742 --> 00:01:45,180
+se caracterizan por pequeñas mejoras y cambios en las funciones.
+
+35
+00:01:45,180 --> 00:01:49,360
+La innovación radical, por otro lado, es la que se debe al mundo.
+
+36
+00:01:49,360 --> 00:01:53,140
+Tienen tecnologías, características o modelos de negocio radicalmente nuevos.
+
+37
+00:01:53,140 --> 00:01:57,340
+Pero, ¿cómo sabemos si estamos ante un proyecto radical o incremental?
+
+38
+00:01:57,340 --> 00:02:00,813
+La respuesta depende del nivel de incertidumbre asociado a
+
+39
+00:02:00,813 --> 00:02:01,810
+la innovación.
+
+40
+00:02:01,810 --> 00:02:04,561
+Eche un vistazo a esta imagen, haga un rompecabezas en su vídeo e
+
+41
+00:02:04,561 --> 00:02:07,459
+intente adivinar cuál es la innovación radical.
+
+42
+00:02:07,459 --> 00:02:11,862
+Espere a que la nueva generación de computadoras portátiles tenga muchos más componentes tecnológicos
+
+43
+00:02:11,862 --> 00:02:13,270
+que se publican fácilmente.
+
+44
+00:02:13,270 --> 00:02:17,440
+En realidad, se trata de una innovación incremental y ¿cómo podemos saberlo?
+
+45
+00:02:17,440 --> 00:02:22,352
+Podemos observar el nivel de incertidumbre asociado con él cuando se
+
+46
+00:02:22,352 --> 00:02:23,154
+lanzó por primera vez.
+
+47
+00:02:23,154 --> 00:02:28,127
+Pero lo que es incertidumbre incierta se define formalmente como la ausencia de una
+
+48
+00:02:28,127 --> 00:02:31,240
+distribución no probabilística para un evento.
+
+49
+00:02:31,240 --> 00:02:35,691
+Esta es una forma académica de decir que un evento determinado, como el lanzamiento de
+
+50
+00:02:35,691 --> 00:02:39,845
+un producto innovador, no tiene datos anteriores que guíen nuestras decisiones.
+
+51
+00:02:39,845 --> 00:02:44,421
+Y están haciendo un análisis matemático de su probabilidad de éxito, que es
+
+52
+00:02:44,421 --> 00:02:45,890
+realmente imposible.
+
+53
+00:02:45,890 --> 00:02:50,340
+Cuando nos ocupamos de las innovaciones incrementales, estábamos en un territorio de riesgo.
+
+54
+00:02:50,340 --> 00:02:54,180
+Puede que no conozcamos el empate, pero conocemos la distribución de probabilidad.
+
+55
+00:02:54,180 --> 00:02:59,780
+Por ejemplo, cuando lanzamos una moneda no sabemos si el resultado será
+
+56
+00:02:59,780 --> 00:03:05,010
+cara o cruz, pero sí sabemos que tenemos un 50% de probabilidades de obtener cualquiera de los dos resultados.
+
+57
+00:03:05,010 --> 00:03:07,450
+Los mismos grandes proyectos de innovación en materia de cumplimiento.
+
+58
+00:03:07,450 --> 00:03:11,862
+Cuando nos ocupamos de innovaciones incrementales, no siempre sabemos el resultado, pero
+
+59
+00:03:11,862 --> 00:03:13,375
+podemos calcular nuestro riesgo y
+
+60
+00:03:13,375 --> 00:03:17,738
+usar modelos matemáticos que nos ayuden a tomar decisiones para continuar con el proyecto.
+
+61
+00:03:17,738 --> 00:03:21,840
+Y para entender cuánto puede invertir y aun así esperar obtener ganancias.
+
+62
+00:03:21,840 --> 00:03:25,540
+Sin embargo, las innovaciones radicales son, por definición, inciertas.
+
+63
+00:03:25,540 --> 00:03:29,688
+No conocemos la probabilidad de éxito en el mercado, la viabilidad técnica
+
+64
+00:03:29,688 --> 00:03:33,260
+ni cuánto podemos esperar de sus ganancias al invertir en este proyecto.
+
+65
+00:03:33,260 --> 00:03:37,840
+Cuando Three M, lanzó por primera vez la publicación, fue una innovación radical.
+
+66
+00:03:37,840 --> 00:03:42,234
+No había mercado para pequeños cuadrados de papel que pudieran usarse para tomar notas y que
+
+67
+00:03:42,234 --> 00:03:45,340
+se pudieran pegar y pegar fácilmente en las superficies.
+
+68
+00:03:45,340 --> 00:03:49,570
+Era un mercado completamente nuevo y el proyecto se caracterizaba por la incertidumbre.
+
+69
+00:03:49,570 --> 00:03:51,050
+Sin embargo, la gestión del riesgo
+
+70
+00:03:51,050 --> 00:03:56,050
+se basa en el uso de las herramientas matemáticas adecuadas en el caso de los proyectos de innovación.
+
+71
+00:03:56,050 --> 00:04:00,614
+Utilizar los métodos adecuados de estimación del valor futuro para evaluar la viabilidad de la
+
+72
+00:04:00,614 --> 00:04:01,840
+innovación.
+
+73
+00:04:01,840 --> 00:04:06,066
+La gestión de la incertidumbre consiste en aprender a experimentar, probar y
+
+74
+00:04:06,066 --> 00:04:08,830
+cometer errores, un enfoque completamente diferente.
+
+75
+00:04:08,830 --> 00:04:12,336
+Las empresas innovadoras saben que deben invertir tanto en
+
+76
+00:04:12,336 --> 00:04:13,490
+innovaciones incrementales como radicales.
+
+77
+00:04:13,490 --> 00:04:16,599
+Y también saben que deben utilizar diferentes enfoques para
+
+78
+00:04:16,599 --> 00:04:19,839
+los proyectos en función del nivel de incertidumbre.
+
+79
+00:04:19,839 --> 00:04:24,240
+Durante este curso, aprenderemos las principales herramientas para gestionar el riesgo y la incertidumbre.
+
+80
+00:04:24,240 --> 00:04:28,154
+Ambos utilizan grandes organizaciones y departamentos de I+D.
+
+81
+00:04:28,154 --> 00:04:33,670
+Ambos tienen su valor para los gerentes, pero la clave está en saber cuándo usarlo.
+
+82
+00:04:33,670 --> 00:04:37,086
+Durante las próximas dos semanas profundizaremos en la
+
+83
+00:04:37,086 --> 00:04:38,940
+innovación incremental y radical.
+
+84
+00:04:38,940 --> 00:04:42,210
+Pero antes de hacerlo, tenemos el vídeo final de este módulo.
+
+85
+00:04:42,210 --> 00:04:45,430
+En ese vídeo, mostraré por qué es importante la incertidumbre y
+
+86
+00:04:45,430 --> 00:04:48,310
+cómo la experimentación es clave para ayudarnos a gestionarla.
+
+87
+00:04:48,310 --> 00:04:51,804
+Nos vemos allí.
+
+88
+00:04:51,804 --> 00:04:53,551
+[MÚSICA]

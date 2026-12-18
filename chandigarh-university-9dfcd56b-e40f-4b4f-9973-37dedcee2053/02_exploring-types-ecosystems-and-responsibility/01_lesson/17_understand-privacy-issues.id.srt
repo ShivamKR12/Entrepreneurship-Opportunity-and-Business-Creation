@@ -1,0 +1,379 @@
+1
+00:00:00,220 --> 00:00:03,300
+Halo lagi. Aku Michael.
+
+2
+00:00:03,300 --> 00:00:06,100
+Anda mungkin ingat saya dari kursus sebelumnya.
+
+3
+00:00:06,100 --> 00:00:07,760
+Saya secara singkat mengisi
+
+4
+00:00:07,760 --> 00:00:10,980
+Jason untuk berbicara lebih banyak tentang masalah privasi.
+
+5
+00:00:10,980 --> 00:00:13,480
+Apakah Anda siap? Mari kita mulai.
+
+6
+00:00:13,480 --> 00:00:16,520
+Ingat di video terakhir ketika Anda mengetahui
+
+7
+00:00:16,520 --> 00:00:20,000
+betapa pentingnya menerima persetujuan pengguna untuk mengumpulkan data?
+
+8
+00:00:20,000 --> 00:00:22,960
+Nah, ada kelompok orang tertentu yang memiliki
+
+9
+00:00:22,960 --> 00:00:24,780
+kemampuan terbatas untuk memberikan
+
+10
+00:00:24,780 --> 00:00:27,920
+persetujuan mereka atau memiliki masalah privasi khusus.
+
+11
+00:00:27,920 --> 00:00:31,300
+Kelompok-kelompok ini disebut populasi rentan.
+
+12
+00:00:31,300 --> 00:00:33,480
+Tidak ada daftar
+
+13
+00:00:33,480 --> 00:00:35,700
+populasi yang rentan dan orang-orang mungkin
+
+14
+00:00:35,700 --> 00:00:38,450
+memiliki kerentanan yang tidak Anda sadari.
+
+15
+00:00:38,450 --> 00:00:40,300
+Populasi yang berbeda dapat
+
+16
+00:00:40,300 --> 00:00:42,160
+rentan tergantung pada
+
+17
+00:00:42,160 --> 00:00:43,600
+jenis penelitian yang Anda lakukan dan
+
+18
+00:00:43,600 --> 00:00:45,920
+berbagai budaya yang berinteraksi dengan Anda.
+
+19
+00:00:45,920 --> 00:00:48,220
+Beberapa populasi yang mungkin dianggap
+
+20
+00:00:48,220 --> 00:00:52,200
+rentan termasuk anak di bawah umur, penyandang cacat,
+
+21
+00:00:52,200 --> 00:00:53,820
+orang tua,
+
+22
+00:00:53,820 --> 00:00:55,980
+orang yang saat ini dipenjara,
+
+23
+00:00:55,980 --> 00:00:57,900
+dan individu yang merupakan anggota komunitas
+
+24
+00:00:57,900 --> 00:01:01,560
+LGBTQIA+.
+
+25
+00:01:01,560 --> 00:01:03,460
+Jika Anda berencana untuk melakukan penelitian
+
+26
+00:01:03,460 --> 00:01:05,260
+dengan peserta yang rentan,
+
+27
+00:01:05,260 --> 00:01:09,380
+tanyakan kepada pakar penelitian apa langkah tambahan yang perlu Anda
+
+28
+00:01:09,380 --> 00:01:11,280
+ambil untuk tetap etis
+
+29
+00:01:11,280 --> 00:01:14,400
+dan mematuhi undang-undang dan pedoman privasi.
+
+30
+00:01:14,400 --> 00:01:17,680
+Selain mempertimbangkan populasi yang rentan,
+
+31
+00:01:17,680 --> 00:01:21,540
+kita juga perlu mempertimbangkan keamanan data penelitian,
+
+32
+00:01:21,540 --> 00:01:24,270
+yang mencakup tiga masalah utama.
+
+33
+00:01:24,270 --> 00:01:27,080
+Perhatian pertama adalah perekaman data.
+
+34
+00:01:27,080 --> 00:01:29,360
+Sangat penting untuk mendokumentasikan studi dan
+
+35
+00:01:29,360 --> 00:01:31,000
+hasil Anda dengan cara yang
+
+36
+00:01:31,000 --> 00:01:33,520
+konsisten dengan standar riset UX.
+
+37
+00:01:33,520 --> 00:01:36,000
+Dokumentasi yang konsisten
+
+38
+00:01:36,000 --> 00:01:38,040
+memudahkan untuk membandingkan hasil
+
+39
+00:01:38,040 --> 00:01:40,720
+studi masa depan dan membantu melindungi
+
+40
+00:01:40,720 --> 00:01:44,000
+Anda dan perusahaan Anda jika terjadi audit.
+
+41
+00:01:44,000 --> 00:01:48,420
+Audit adalah tinjauan dari pihak luar untuk memeriksa dan
+
+42
+00:01:48,420 --> 00:01:50,920
+memverifikasi bahwa penelitian yang melibatkan orang
+
+43
+00:01:50,920 --> 00:01:54,200
+adalah etis dan mengikuti protokol studi.
+
+44
+00:01:54,200 --> 00:01:57,420
+Perhatian kedua adalah penyimpanan data.
+
+45
+00:01:57,420 --> 00:02:00,980
+Ini tentang memastikan bahwa data Anda disimpan dengan
+
+46
+00:02:00,980 --> 00:02:02,440
+cara yang aman dari
+
+47
+00:02:02,440 --> 00:02:05,215
+peretasan dan aman dari kerusakan fisik.
+
+48
+00:02:05,215 --> 00:02:08,040
+Kekhawatiran ketiga adalah retensi data.
+
+49
+00:02:08,040 --> 00:02:10,820
+Dalam hal ini, retensi berarti berapa
+
+50
+00:02:10,820 --> 00:02:14,520
+lama Anda dan perusahaan Anda menyimpan data penelitian.
+
+51
+00:02:14,520 --> 00:02:18,640
+Beberapa perusahaan membatasi jumlah catatan waktu yang disimpan.
+
+52
+00:02:18,640 --> 00:02:21,640
+Dalam kasus lain, Anda mungkin harus mematuhi
+
+53
+00:02:21,640 --> 00:02:23,820
+peraturan tentang menyimpan catatan
+
+54
+00:02:23,820 --> 00:02:25,500
+untuk jangka waktu tertentu.
+
+55
+00:02:25,500 --> 00:02:27,900
+Akhirnya, Anda harus memiliki perjanjian
+
+56
+00:02:27,900 --> 00:02:30,600
+dengan perusahaan tempat Anda bekerja,
+
+57
+00:02:30,600 --> 00:02:32,040
+yang menjabarkan siapa
+
+58
+00:02:32,040 --> 00:02:35,200
+yang menyimpan data penelitian jika Anda meninggalkan perusahaan.
+
+59
+00:02:35,200 --> 00:02:39,280
+Sekarang setelah kami menyentuh beberapa masalah privasi khusus,
+
+60
+00:02:39,280 --> 00:02:41,240
+mari kita lihat beberapa alat yang
+
+61
+00:02:41,240 --> 00:02:43,580
+dapat Anda gunakan untuk menjaga privasi.
+
+62
+00:02:43,580 --> 00:02:46,890
+Yang pertama adalah de-identifikasi.
+
+63
+00:02:46,890 --> 00:02:51,470
+De-identifikasi adalah menghapus informasi pengen
+
+64
+00:02:51,470 --> 00:02:55,070
+al apa pun dari data pengguna yang Anda kumpulkan selama penelitian.
+
+65
+00:02:55,070 --> 00:02:58,370
+Misalnya, saat berbagi wawasan dengan tim, alih-
+
+66
+00:02:58,370 --> 00:03:01,630
+alih menghubungkan kutipan ke peserta berdasarkan nama,
+
+67
+00:03:01,630 --> 00:03:03,800
+Anda mungkin mengatakan Peserta 1
+
+68
+00:03:03,800 --> 00:03:06,520
+dan mengubah semua kata ganti menjadi kata ganti.
+
+69
+00:03:06,520 --> 00:03:08,530
+Ini dapat membantu mengurangi jumlah
+
+70
+00:03:08,530 --> 00:03:11,030
+informasi yang dapat diidentifikasi tentang peserta
+
+71
+00:03:11,030 --> 00:03:12,970
+yang dibagikan dengan orang lain.
+
+72
+00:03:12,970 --> 00:03:14,990
+Pilihan lain adalah mengizinkan
+
+73
+00:03:14,990 --> 00:03:17,710
+peserta memilih nama fiktif mereka sendiri.
+
+74
+00:03:17,710 --> 00:03:20,230
+Ini membantu menjaga elemen manusia alih-
+
+75
+00:03:20,230 --> 00:03:22,800
+alih menomori peserta seperti Peserta 1.
+
+76
+00:03:22,800 --> 00:03:24,910
+Alat kedua membantu melindungi
+
+77
+00:03:24,910 --> 00:03:27,050
+data Anda sendiri dan data perusahaan Anda.
+
+78
+00:03:27,050 --> 00:03:30,825
+Ini disebut perjanjian kerahasiaan atau NDA.
+
+79
+00:03:30,825 --> 00:03:34,030
+Perjanjian kerahasiaan adalah kontrak yang memberikan
+
+80
+00:03:34,030 --> 00:03:35,750
+perlindungan hukum kepada satu pihak
+
+81
+00:03:35,750 --> 00:03:38,210
+terhadap pihak lain yang mencuri ide-ide mereka.
+
+82
+00:03:38,210 --> 00:03:40,430
+Ketika Anda meminta peserta penelitian Anda
+
+83
+00:03:40,430 --> 00:03:43,150
+menguji produk baru atau fitur baru,
+
+84
+00:03:43,150 --> 00:03:44,510
+Anda membiarkan mereka mengalami
+
+85
+00:03:44,510 --> 00:03:46,270
+sesuatu sebelum dipublikasikan.
+
+86
+00:03:46,270 --> 00:03:49,730
+Ini menempatkan Anda pada risiko ide-ide Anda dicuri.
+
+87
+00:03:49,730 --> 00:03:52,030
+Tetapi jika Anda membuat peserta Anda menandatangani
+
+88
+00:03:52,030 --> 00:03:55,430
+perjanjian non-pengungkapan sebelum studi Anda dimulai,
+
+89
+00:03:55,430 --> 00:03:58,530
+Anda kemudian memiliki perlindungan hukum terhadap risiko itu.
+
+90
+00:03:58,530 --> 00:04:00,430
+NDA adalah kontrak,
+
+91
+00:04:00,430 --> 00:04:02,430
+dan jika seseorang melanggar kontrak itu,
+
+92
+00:04:02,430 --> 00:04:03,950
+mereka mungkin harus memberi kompensasi kepada
+
+93
+00:04:03,950 --> 00:04:05,670
+Anda atas hilangnya ide Anda
+
+94
+00:04:05,670 --> 00:04:07,430
+dan keuntungan apa pun yang mungkin hilang
+
+95
+00:04:07,430 --> 00:04:10,430
+karena ide itu dicuri.

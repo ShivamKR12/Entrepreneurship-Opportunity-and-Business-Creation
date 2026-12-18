@@ -1,0 +1,551 @@
+1
+00:00:09,040 --> 00:00:10,265
+Yana salom. Tad@@
+
+2
+00:00:10,265 --> 00:00:14,486
+birkorlarning ay
+
+3
+00:00:14,486 --> 00:00:18,340
+tayotganini eshitgan narsalardan biri shundaki, tadbirkorlik qanday qilib juda yolg'iz sayohat va
+
+4
+00:00:18,340 --> 00:00:23,661
+shuning uchun to'g'ri ko asoschisini yoki ko ta'sischi jamoasini topish juda
+
+5
+00:00:23,661 --> 00:00:28,730
+muhimdir, chunki siz bu sayohatni birgalikda o'tishingiz kerak.
+
+6
+00:00:28,730 --> 00:00:33,957
+Ushbu modulda men sizga tadbirkorlik
+
+7
+00:00:33,957 --> 00:00:38,645
+ekotizimining elementlari haqida gapirib beraman, ayniqsa texnologiya startaplari borasida.
+
+8
+00:00:38,645 --> 00:00:41,534
+Va ishoning, u xuddi shunchalik yolg'iz emas.
+
+9
+00:00:41,534 --> 00:00:46,764
+Qo'llab-quvvatlashi mumkin bo'lgan turli xil odamlar bor, lekin, albatta, tadbirkor va
+
+10
+00:00:46,764 --> 00:00:50,143
+uning asoschisi qarorlarni kim qabul qiladi va startapni
+
+11
+00:00:50,143 --> 00:00:53,515
+motivatsiya bilan ushlab turishi kerak.
+
+12
+00:00:53,515 --> 00:00:59,148
+Sizga aytadigan bo'lsak, bu tadbirkorlar o'tadigan yoki startaplarning boshidan kechi
+
+13
+00:00:59,148 --> 00:01:01,203
+radigan startap sayohati.
+
+14
+00:01:01,203 --> 00:01:04,831
+Shunday qilib, Y o'qida ishga tushirish bosqichi hisoblanadi.
+
+15
+00:01:04,831 --> 00:01:10,849
+Aslida men boshlang'ich bosqichlarini chapdan o'ngga qarab toifalab qo'ydim.
+
+16
+00:01:10,849 --> 00:01:14,451
+Shunday qilib, sodir bo'ladigan birinchi qism asosiy yoki amaliy tadqiqotlardir.
+
+17
+00:01:14,451 --> 00:01:17,948
+Ko'pchiligingiz bu erdan boshlamasligingiz mumkin, chunki asosiy tadqiqotlar
+
+18
+00:01:17,948 --> 00:01:19,151
+boshqa birov tomonidan amalga oshirilgan bo'lishi mumkin va
+
+19
+00:01:19,151 --> 00:01:22,323
+ehtimol siz barchangiz uning faqat amaliy tadqiqot qismini qilyapsiz.
+
+20
+00:01:22,323 --> 00:01:26,330
+Keyingi bosqich aslida mahsulotni ishlab chiqish bosqichi bo'lib,
+
+21
+00:01:26,330 --> 00:01:30,657
+men aytganimdek, yaratilgan kontseptsiyaning isboti, yaratiladigan prototip va
+
+22
+00:01:30,657 --> 00:01:31,709
+keyin u sinovdan o'tkaziladi.
+
+23
+00:01:31,709 --> 00:01:35,033
+Shunday qilib, ikkinchi bosqich mahsulotni ishlab chiqish haqida.
+
+24
+00:01:35,033 --> 00:01:37,649
+Uchinchi bosqich - mahsulot bozoriga mos keladi.
+
+25
+00:01:37,649 --> 00:01:42,629
+Va biz o'sha iterativ doiralarni ko'rdik, shuning uchun bularning barchasi mijozlarga borib, bozorga borishni davom et
+
+26
+00:01:42,629 --> 00:01:45,735
+tiradi va sinovdan o'tishni davom ettiradi. B@@
+
+27
+00:01:45,735 --> 00:01:50,765
+ularning hech biri faqat laboratoriyalarda amalga oshirilmaydi, ehtimol, asosiy tadqiqotlardan boshqa.
+
+28
+00:01:50,765 --> 00:01:55,956
+Shunday qilib, asosiy va amaliy tadqiqotlar bo'lgan birinchi bosqich, ikkinchi bosqich, bu
+
+29
+00:01:55,956 --> 00:02:00,856
+prototip yaratilgan va uchinchi bosqich uchun sinovdan o'tkaziladigan mahsulot ishlab chiqish
+
+30
+00:02:00,856 --> 00:02:05,753
+mahsulot bozori mos deb ataladigan narsadir, bu erda siz birinchi mijozingizni topasiz yoki siz
+
+31
+00:02:05,753 --> 00:02:10,957
+yaratgan mahsulot yoki echimni sotib oladigan mijozlarning birinchi to'plamini topasiz.
+
+32
+00:02:10,957 --> 00:02:15,813
+Bu uchun mijoz mavjud bo'lsa, faqat mahsulot bozori mos bor.
+
+33
+00:02:15,813 --> 00:02:18,085
+Shunday qilib, bu so'z juda aniq.
+
+34
+00:02:18,085 --> 00:02:21,856
+Prototip va sinov bo'lgan ikkinchi bosqichda ishlatiladigan so'zlar
+
+35
+00:02:21,856 --> 00:02:24,208
+siz minimal hayotiy mahsulot bilan kelasiz.
+
+36
+00:02:24,208 --> 00:02:27,796
+Va bu minimal hayotiy mahsulot mijoz tomonidan qabul qil
+
+37
+00:02:27,796 --> 00:02:31,699
+inganida va to'langanda, uni mahsulot bozoriga mos kelishi deb ataladi.
+
+38
+00:02:31,699 --> 00:02:35,158
+Ushbu bosqichda siz ham mijozlar bazasini kengaytirishni boshlay
+
+39
+00:02:35,158 --> 00:02:38,972
+siz va tijorat ishlab chiqarishni yoki tijorat ishlab chiqarishni boshlaysiz.
+
+40
+00:02:38,972 --> 00:02:41,796
+Siz endi kichik partiya o'lchamlarida ishlab chiqarmayapsiz, lekin
+
+41
+00:02:41,796 --> 00:02:45,144
+siz tijorat ishlab chiqarishni qilyapsiz, bu uchinchi bosqich.
+
+42
+00:02:45,144 --> 00:02:48,661
+To'rtinchisi shunchaki mijozlar bazasini kengaytirishdir.
+
+43
+00:02:48,661 --> 00:02:51,117
+Va mijozlar bazasi kengayib borar ekan,
+
+44
+00:02:51,117 --> 00:02:54,680
+ishlab chiqarish ham tempni ushlab turish uchun kengayishi kerak. Y@@
+
+45
+00:02:54,680 --> 00:02:57,950
+akuniy bosqich
+
+46
+00:02:57,950 --> 00:03:02,895
+da, bir startap bilan bog'liq ekan, biz uni marketing orqali savdo kanallarini davom kengaytirish,
+
+47
+00:03:02,895 --> 00:03:05,822
+yaxshiroq mahsulot ishlab chiqish va yaxshiroq R va D. deb atadi. va bu
+
+48
+00:03:05,822 --> 00:03:09,654
+yerdan keyin u
+
+49
+00:03:09,654 --> 00:03:13,955
+tashkilot yoki
+
+50
+00:03:13,955 --> 00:03:18,549
+katta tashkilotga aylanishi uchun etarli oyoq yoki kuchli asoslarga erishgan bo'ladi va endi boshlang'ich yorlig'i yo'q.
+
+51
+00:03:18,549 --> 00:03:23,840
+Yaxshi, shuning uchun bu siz g'oyani ishlab chiqishingiz va texnologik startapni
+
+52
+00:03:23,840 --> 00:03:25,613
+yaratganingizda o'tadigan bosqichlardir.
+
+53
+00:03:25,613 --> 00:03:27,493
+Birinchi bosqichdan boshlamasligingiz mumkin.
+
+54
+00:03:27,493 --> 00:03:32,057
+Siz to'g'ridan-to'g'ri ikkinchi bosqichdan boshlashingiz mumkin edi, bilasizmi, patentlarga yoki
+
+55
+00:03:32,057 --> 00:03:35,250
+IP-ga yoki birinchi bosqichda allaqachon mavjud bo'lgan tadqiqotlarga qarab.
+
+56
+00:03:35,250 --> 00:03:41,827
+Ushbu keyingi slaydda biz ushbu bosqichlar bo'ylab daromad grafikasini chizdik.
+
+57
+00:03:41,827 --> 00:03:43,130
+Bosqichlar bir xil.
+
+58
+00:03:43,130 --> 00:03:46,670
+Turli bosqichlar uchun ishlatiladigan so'zlarda farq yo'q.
+
+59
+00:03:46,670 --> 00:03:50,271
+X o'qi vaqt, y o'qi esa daromad. Ko'rib
+
+60
+00:03:54,664 --> 00:03:59,132
+turganingizdek, daromad uchinchi bosqichda boshlanadi, bu sizning minimal hayotiy mahsulotingizni MVP ishlab chiqqaningizda va sizning mahsulot bozoringizga
+
+61
+00:03:59,132 --> 00:04:03,955
+mos kelasiz, chunki sizning birinchi mijozingiz yoki sizning birinchi mijozlar to'plamingiz bu uchun to'langan.
+
+62
+00:04:03,955 --> 00:04:06,010
+Shu payt daromad liniyasi boshlanadi.
+
+63
+00:04:06,010 --> 00:04:09,089
+Va startaplar ushbu escamdan o'tishadi, bu esa bu boshlanishdadir.
+
+64
+00:04:09,089 --> 00:04:13,748
+Va bu eksponensial o'sish ekan, chunki siz A yoki 0 bazasidan boshlay
+
+65
+00:04:13,748 --> 00:04:17,787
+siz va siz yaxshi mahsulot bozorga mos keladigan fikrni topdingiz.
+
+66
+00:04:17,787 --> 00:04:19,147
+Shunday qilib, tobora ko'proq mijozlar.
+
+67
+00:04:19,147 --> 00:04:21,627
+Shunday qilib, bu daromadning keskin oshishi.
+
+68
+00:04:21,627 --> 00:04:25,006
+Sizning mijozlar bazasi ko'tarilganidek, u keskinroq bo'lishini ko'rishingiz mumkin.
+
+69
+00:04:25,006 --> 00:04:29,651
+Egri chiziq tekislanadi va egri chiziqlar
+
+70
+00:04:29,651 --> 00:04:34,311
+Hindu o'sish sur'ati yoki makroiqtisodiy o'sish sur'ati deb ataladigan narsaga tekislanadi.
+
+71
+00:04:34,311 --> 00:04:38,272
+Qaysi yirik kompaniyalar iqtisodiyot o'sgan sari yoki
+
+72
+00:04:38,272 --> 00:04:40,500
+aholi o'sib borgan sari o'sadi.
+
+73
+00:04:40,500 --> 00:04:45,594
+Ammo startaplar daromadlar o'sishining keskin S egri chizig'iga rioya qilishadi.
+
+74
+00:04:45,594 --> 00:04:51,247
+Shunday qilib, bu erda bu slaydda men boshlang'ichning har bir bosqichiga qarshi siz uchun plot qildim, siz ku
+
+75
+00:04:51,247 --> 00:04:54,836
+tishingiz mumkin bo'lgan ekotizim yordami nima.
+
+76
+00:04:54,836 --> 00:05:00,492
+Shunday qilib, asosiy va amaliy tadqiqotlarda barcha tadbirkorlar akademik
+
+77
+00:05:00,492 --> 00:05:06,075
+tadqiqotlarga yoki tadqiqot laboratoriyalarida va korporativ R va D.da olib boriladigan tadqiqotlar
+
+78
+00:05:06,075 --> 00:05:11,280
+va akademik tadqiqotlarga kirish imkoniyatiga ega bo'lib, ular ko'pincha nashrlarda yoki
+
+79
+00:05:11,280 --> 00:05:14,431
+patronlarda yoki intellektual mulkda mavjud.
+
+80
+00:05:14,431 --> 00:05:19,393
+Ushbu tadqiqotni tadbirkorlar uchun taqdim etishning ikki yo'li mavjud.
+
+81
+00:05:19,393 --> 00:05:23,358
+Bu tadbirkorga o'tkazilgan texnologiya bo'lishi mumkin yoki tadbirkor
+
+82
+00:05:23,358 --> 00:05:28,315
+fakultet a'zosi yoki tadqiqotchi bilan ishlashi va tadqiqotni birgal
+
+83
+00:05:28,315 --> 00:05:31,050
+ikda tijoratlashtirishi mumkin.
+
+84
+00:05:31,050 --> 00:05:35,878
+Iltimos, iltimos, akademik institutda bo'lgan narsalarga kirish mumkin emasligiga ishonmang,
+
+85
+00:05:35,878 --> 00:05:40,373
+chunki siz o'sha akademik institutga kirmaysiz, bu umuman to'g'ri emas.
+
+86
+00:05:40,373 --> 00:05:44,745
+Buni amalga oshirishning ikkita usuli mavjud, bu
+
+87
+00:05:44,745 --> 00:05:50,743
+tadqiqotchi yoki akademik fakultet a'zosi bilan birgalikda texnologiya transferi va tijoratlashtirishdir.
+
+88
+00:05:50,743 --> 00:05:54,955
+Mahsulotingizni va prototipingizni ishlab chiqayotganingizda laboratoriyalarga muhtoj
+
+89
+00:05:54,955 --> 00:05:58,512
+siz, laboratoriyalarga kirishingiz kerak, ba'zi kapitalga ki
+
+90
+00:05:58,512 --> 00:06:03,031
+rishingiz kerak, birgalikda ishlash uchun ba'zi joylarga kirish va ba'zi bir mentorlik kerak.
+
+91
+00:06:03,031 --> 00:06:07,143
+B@@
+
+92
+00:06:07,143 --> 00:06:08,654
+ularning barchasi sizga inkubatorlar, murabbiylar va davlat dasturlari orqali taqdim etiladi.
+
+93
+00:06:08,654 --> 00:06:13,550
+Inkubatorlar, yana, faqat o'z institutlariga qaratilgan emas.
+
+94
+00:06:13,550 --> 00:06:18,896
+Inkubatorlar o'z institutidan tashqaridagi tadbirkorlarning g'oyalarini qabul qilishadi.
+
+95
+00:06:18,896 --> 00:06:22,161
+Ularga kerak bo'lgan narsa yaxshi fikr va bundan ham muhimi, ehtirosli, g'
+
+96
+00:06:22,161 --> 00:06:26,097
+ayratli, muammolarni hal qiluvchi tadbirkor.
+
+97
+00:06:26,097 --> 00:06:29,800
+Ular sizga kosmosga kirish imkonini beradi, ular sizga laboratoriyalarga kirish imkonini berishi mumkin.
+
+98
+00:06:29,800 --> 00:06:35,410
+Ular, albatta, sizga murabbiylar, shuningdek mijozlar va
+
+99
+00:06:35,410 --> 00:06:36,325
+investorlar bilan tarmoqlarga kirish imkonini beradi.
+
+100
+00:06:36,325 --> 00:06:41,168
+Va bu erda
+
+101
+00:06:41,168 --> 00:06:42,943
+siz kabi tadbirkorlarga o'z startapingizni qilish uchun grantlar beradigan davlat dasturlari mavjud.
+
+102
+00:06:42,943 --> 00:06:45,366
+Agar mahsulot bozorga mos kelgan
+
+103
+00:06:45,366 --> 00:06:48,319
+ingizda va siz mijozlar bazasini qurishni boshlay
+
+104
+00:06:48,319 --> 00:06:53,411
+siz, siz boshqa mijozlarga sizga tarmoqlarni berishi mumkin bo'lgan mijozlaringizga kirish imkoniyatiga ega bo'lasiz.
+
+105
+00:06:53,411 --> 00:06:56,286
+Bundan tashqari, tezlatgichlarga kirishingiz mumkin.
+
+106
+00:06:56,286 --> 00:07:01,615
+Shunday qilib, bu sizning texnologik boshlang'ichni amalga oshirayotganda siz uchun mavjud bo'lgan ekotizim.
+
+107
+00:07:01,615 --> 00:07:06,678
+Ushbu slaydda men sizga ko'rsatdim, siz olgan ekotizim yordamidan tashqari
+
+108
+00:07:06,678 --> 00:07:12,233
+, har bir bosqichda mavjud bo'lgan moliyalashtirish manbalari qanday.
+
+109
+00:07:12,233 --> 00:07:17,289
+Aytish kerakki, birinchi bosqichda siz oila va do'stlaringiz kirishingiz mumkin.
+
+110
+00:07:17,289 --> 00:07:20,767
+Mavjud bo'lgan ba'zi davlat grantlari bo'lishi mumkin, lekin
+
+111
+00:07:20,767 --> 00:07:23,137
+ko'pincha ikkinchi bosqichda keladi.
+
+112
+00:07:23,137 --> 00:07:27,880
+Oila
+
+113
+00:07:27,880 --> 00:07:32,753
+, do'stlaringiz yoki mijozlar yoki murabbiylar tomonidan moliyalashtirishingiz mumkin, shuning uchun sizning fikringizni qurishingizga qiziqadigan mijozlar bo'lishi mumkin.
+
+114
+00:07:32,753 --> 00:07:36,478
+Ikkinchi bosqichda, qaysi siz mahsulot ishlab chiqish qilyapmiz qachon, bu
+
+115
+00:07:36,478 --> 00:07:38,857
+erda rivojlanish tashkilotlari bor.
+
+116
+00:07:38,857 --> 00:07:44,095
+Bundan tashqari, erta bosqich korxona fondlari bor, sizda farishta mablag'
+
+117
+00:07:44,095 --> 00:07:51,145
+lari bor, sizda barchangiz kirish imkoniga ega bo'lish uchun ushbu bosqichda mavjud bo'lgan urug 'fondlari bor.
+
+118
+00:07:51,145 --> 00:07:54,958
+Uchinchi bosqich, bu mahsulot bozori uyg'unligi boshlanadi q
+
+119
+00:07:54,958 --> 00:07:58,361
+aerda, siz mijozlar bazasini kengaytirishni boshlayapsiz.
+
+120
+00:07:58,361 --> 00:08:02,500
+Va bu erda sizga mijozlarga erishish uchun juda ko'p pul kerak,
+
+121
+00:08:02,500 --> 00:08:05,361
+yo marketing pul yoki savdo pullari.
+
+122
+00:08:05,361 --> 00:08:08,027
+Bu erda venchor kapitalistlari kirib keladi va
+
+123
+00:08:08,027 --> 00:08:10,173
+ular o'sish venchor kapitalistlari yoki
+
+124
+00:08:10,173 --> 00:08:14,289
+ular dastlabki bosqichdagi venchor kapitalistlari va ular shu bosqichda kiradilar.
+
+125
+00:08:14,289 --> 00:08:20,193
+Mijozlar bazasini kengaytirganingizdek, siz o'sish korxona kapitalistlarini topasiz.
+
+126
+00:08:20,193 --> 00:08:24,545
+Shunday qilib, uchinchi va to'rtinchi bosqichlar odatda VC tomonidan moliyalashtiriladi. Beshin@@
+
+127
+00:08:24,545 --> 00:08:30,471
+chi bosqich, bu siz katta tashkilot bo'lishni boshla
+
+128
+00:08:30,471 --> 00:08:35,099
+yotganingizda, siz
+
+129
+00:08:35,099 --> 00:08:39,191
+IPOga ega bo'lish orqali bank mablag'lariga, VC fondlariga, shuningdek ochiq jamoat kapital fondlariga kirish imkoniga ega ekanligingizni topasiz.
+
+130
+00:08:39,191 --> 00:08:44,600
+Shunday qilib, hozir meni tinglayotgan har bir kishiga maslahatim shundaki,
+
+131
+00:08:44,600 --> 00:08:49,750
+sizda ehtiros bor ekan va muammoni hal qilish fikringiz
+
+132
+00:08:49,750 --> 00:08:53,618
+bor ekan, etarli va ko'proq qo'llab-quvvatlash mavjud.
+
+133
+00:08:53,618 --> 00:08:57,992
+Siz inkubatorlar, tezlatgichlar, murab
+
+134
+00:08:57,992 --> 00:09:02,535
+biylar, akademiklar, korporativ R va D va boshqalar kabi ekotizim elementlariga murojaat qilishingiz mumkin.
+
+135
+00:09:02,535 --> 00:09:06,495
+Va moliyalashtirish manbalari do'stlar va oilalar va
+
+136
+00:09:06,495 --> 00:09:10,457
+mijozlar va sotuvchilardan tortib to banklar va venchor kapitaliga qadar.
+
+137
+00:09:10,457 --> 00:09:13,969
+Va yakuniy shaklda, IPO orqali davlat xoliyati.
+
+138
+00:09:13,969 --> 00:09:14,469
+[MUSIQA]

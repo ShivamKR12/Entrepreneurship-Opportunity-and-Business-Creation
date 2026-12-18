@@ -1,0 +1,591 @@
+1
+00:00:09,000 --> 00:00:12,276
+Hozirgacha men innovatsiyalar haqida gapirdim va
+
+2
+00:00:12,276 --> 00:00:16,041
+ushbu moduldagi innovatsiyalar turlariga e'tibor qaratdim.
+
+3
+00:00:16,041 --> 00:00:19,482
+Men siz bilan qanday boshlang'ich bo'lishiga va
+
+4
+00:00:19,482 --> 00:00:22,425
+biz ko'rgan startaplar qanday ekanligi haqida gaplashaman.
+
+5
+00:00:22,425 --> 00:00:26,575
+Xo'sh, boshlang'ich nima bilan boshlaylik?
+
+6
+00:00:26,575 --> 00:00:31,001
+Bu ölçeklenebilir bo'lishi kerak va biz uni vaqtinchalik tashkilot deb ataymiz, chunki u
+
+7
+00:00:31,001 --> 00:00:35,359
+katta bo'lib, u daromad hosil qildi va u mijozlarga ega bo'lsa, u holda
+
+8
+00:00:35,359 --> 00:00:40,079
+tashkilot yoki kompaniya yoki ijtimoiy korxona deb ataladi yoki holat bo'lganda.
+
+9
+00:00:40,079 --> 00:00:41,967
+Shunday qilib, bu vaqtinchalik tashkilot.
+
+10
+00:00:41,967 --> 00:00:46,847
+Startap esa uchta narsani qidiruvchi vaqtinchalik tashkilotdir.
+
+11
+00:00:46,847 --> 00:00:50,739
+Bu miqyoslashuvchanlikni qidirmoqda, takrorlanuvchanlikni qidirmoqda va rentab
+
+12
+00:00:50,739 --> 00:00:52,927
+ellikni qidirmoqda.
+
+13
+00:00:52,927 --> 00:00:54,941
+Va nima uchun takrorlanuvchanlik deymiz? C@@
+
+14
+00:00:54,941 --> 00:00:58,547
+hunki har safar uni boshqa bozorga yoki boshqa
+
+15
+00:00:58,547 --> 00:01:02,816
+mijozlar segmentiga olib chiqsangiz, mvp,
+
+16
+00:01:02,816 --> 00:01:07,454
+minimal hayotiy mahsulotni yoki biz kattar
+
+17
+00:01:07,454 --> 00:01:10,781
+oq tashkilotlarimizda chaqirganimizdek marketing aralashmasini qayta yaratishingiz kerak bo'lsa, unda takrorlanmaydi.
+
+18
+00:01:10,781 --> 00:01:11,997
+Keyin bu boshlang'ich emas.
+
+19
+00:01:11,997 --> 00:01:13,781
+Keyin bu 10 ta startapga o'xshaydi. Siz
+
+20
+00:01:13,781 --> 00:01:16,810
+allaqachon yaratgan narsalarni takrorlash imkoniyatiga ega bo'lish o'rniga,
+
+21
+00:01:16,810 --> 00:01:18,381
+siz har safar yaratmoqdasiz.
+
+22
+00:01:18,381 --> 00:01:21,715
+Bu bir nechta startapga ega bo'lishga o'xshaydi, bu startapga ega bo'lishga o'xshamaydi.
+
+23
+00:01:21,715 --> 00:01:27,091
+Shunday qilib, birinchi narsa kichik ekotizimda, kichik
+
+24
+00:01:27,091 --> 00:01:31,227
+segmentda, kichik jamoada ishlashi kerak.
+
+25
+00:01:31,227 --> 00:01:35,415
+Bu takrorlanadigan bo'lishi kerak, ya'ni siz yangi bo
+
+26
+00:01:35,415 --> 00:01:38,754
+zorga, yangi segmentga yoki yangi jamoaga biroz o'zgarish bilan bir xil olishingiz mumkin va
+
+27
+00:01:38,754 --> 00:01:40,331
+keyin u ölçeklenebilir bo'lishi kerak.
+
+28
+00:01:40,331 --> 00:01:43,467
+Shunday qilib, uni takrorlashingiz mumkin bo'lgan marta soni yuqori bo'lishi kerak.
+
+29
+00:01:48,902 --> 00:01:53,979
+Bu mahsulot yoki xizmatni sotib olishni istagan yoki kirish mumkin bo'lgan mijozlar soni katta bo'lishi kerak va u foydali bo'lishi kerak.
+
+30
+00:01:53,979 --> 00:01:58,151
+Shunday qilib, men faqat turdagi sizning fikringizda embed uchun so'rash mumkin bo'lsa, bu uch so'z, qaysi u
+
+31
+00:01:58,151 --> 00:02:02,699
+takrorlanadigan bo'lishi kerak, deb, u ölçeklenebilir bo'lishi kerak va u foydali bo'lishi kerak.
+
+32
+00:02:02,699 --> 00:02:06,659
+Demak, bu boshlang'ich va shunchaki nima emasligini tushunish.
+
+33
+00:02:06,659 --> 00:02:12,843
+Bu MSME emas, garchi MSME startap bo'lishi mumkin bo'lsa-da, lekin u kichik biznes emas.
+
+34
+00:02:12,843 --> 00:02:15,125
+Bu ilgari qilingan narsa emas.
+
+35
+00:02:15,125 --> 00:02:20,045
+Ba'zan kichik korxonalar bo'lishi mumkin yoki bo'lmasligi mumkin bo'lgan yangilikka ega bo'lishi kerak.
+
+36
+00:02:20,045 --> 00:02:21,985
+Bu o'z-o'zini ishga joylashtirish va shi
+
+37
+00:02:21,985 --> 00:02:26,085
+fokor yoki advokat yoki boshqa narsalar kabi o'z-o'zidan ishlaydigan mutaxassis bo'lish haqida emas.
+
+38
+00:02:26,085 --> 00:02:30,273
+Shunday qilib, u yangi narsaga ega bo'lishi kerak, unga tashkilot bo'lishi kerak va u
+
+39
+00:02:30,273 --> 00:02:33,437
+takrorlanadigan, ölçeklenebilir, foydali bo'lishi kerak.
+
+40
+00:02:33,437 --> 00:02:36,047
+Demak, bu ixtiro emas, bu sheriklik
+
+41
+00:02:36,047 --> 00:02:37,781
+emas, bu katta tashkilot emas.
+
+42
+00:02:37,781 --> 00:02:42,435
+Shunday qilib, u nima bo'lgani yoki nima bo'lishi kerakligi emas, deb ko'p narsalar.
+
+43
+00:02:42,435 --> 00:02:48,167
+Bir boshlang'ich bo'lishi kerak bo'lgan narsa, u minimal hayotiy
+
+44
+00:02:48,167 --> 00:02:54,419
+mahsulot yoki mahsulot bozori mos yoki aralashmasidan takrorlanadigan bo'lishi kerak, nima bo'lishidan qat'iy nazar, siz bilan oson bo'lgan so'zdan.
+
+45
+00:02:54,419 --> 00:02:57,315
+Va u erdan kichik o'zgarishlar bilan takrorlanishi kerak.
+
+46
+00:02:57,315 --> 00:03:00,763
+Bu katta koinotga murojaat qilishi kerak va u foydali bo'lishi kerak.
+
+47
+00:03:00,763 --> 00:03:02,995
+Startap bu nima.
+
+48
+00:03:02,995 --> 00:03:04,571
+Ular qanday boshlashadi? Siz il@@
+
+49
+00:03:04,571 --> 00:03:08,292
+gari ko'rganingiz kabi, ular asl g'oyadan kelib chiqishi
+
+50
+00:03:08,292 --> 00:03:12,195
+mumkin, ular ilmiy kashfiyotdan yoki texnologiya yutug'idan kelib chiqishi mumkin.
+
+51
+00:03:12,195 --> 00:03:14,803
+Ular juda ehtirosdan kelib chiqishi mumkin.
+
+52
+00:03:14,803 --> 00:03:18,735
+Shunday qilib, bu va bu va
+
+53
+00:03:18,735 --> 00:03:23,603
+faqat bu muammoni hal qilishni istagan tadbirkorlar bor va ular unda ishlashni davom ettirish uchun o'zlari haqida uni qabul qilishadi.
+
+54
+00:03:23,603 --> 00:03:26,395
+mRNK vaktsinasi bunga misoldir.
+
+55
+00:03:26,395 --> 00:03:29,841
+Bu ikki tadqiqotchi bor edi, ular
+
+56
+00:03:29,841 --> 00:03:33,416
+15 yil davomida laboratoriyada ishlayotgan bu va faqat Covid sodir bo'lganida ba'zilarini qildi va
+
+57
+00:03:33,416 --> 00:03:37,448
+bu holda bu tadbirkor emas, balki
+
+58
+00:03:37,448 --> 00:03:41,847
+siz va men kabi mijozlarga olib kelgan va hayotimizni saqlab qolgan katta tashkilotdagi tadbirkorlik.
+
+59
+00:03:41,847 --> 00:03:46,854
+Shunday qilib, ehtiros, zakov
+
+60
+00:03:46,854 --> 00:03:51,399
+at, men mijozlar bor bir muammo topish qaratilgan bo'lishi uchun so'z muammo ta'rifi foydalangan ayting.
+
+61
+00:03:51,399 --> 00:03:56,107
+Va menimcha, yirik tashkilotlarda ishlagan holda, yaxshiroq sichqonchani qo'ltiq,
+
+62
+00:03:56,107 --> 00:04:01,647
+albatta, tadbirkorlar bilan bir qatorda tadbirkorlar bilan ishlashi mumkin bo'lgan narsadir. Bu
+
+63
+00:04:01,647 --> 00:04:03,557
+har doim mahsulotlar mavjud degan ma'noni anglatadi.
+
+64
+00:04:03,557 --> 00:04:05,701
+Mahsulotlar bor, ular mening ehtiyojimga xizmat qiladi.
+
+65
+00:04:05,701 --> 00:04:08,029
+Ammo biror narsa bizning ehtiyojlarimizga yaxshiroq xizmat qila oladimi?
+
+66
+00:04:08,029 --> 00:04:10,101
+Va ha, bunga javob ha. Bu erda
+
+67
+00:04:10,101 --> 00:04:13,789
+mening misolimda yaxshiroq sichqoncha qopqog'i deb ataladi.
+
+68
+00:04:13,789 --> 00:04:18,640
+Shunday qilib, sizda yaxshiroq sichqon qurishi bor va siz yaxshiroq va yaxshiroq qurishda davom etar ekan
+
+69
+00:04:18,640 --> 00:04:21,901
+, sizda abadiy kompaniya bo'ladi.
+
+70
+00:04:21,901 --> 00:04:25,765
+Shunday qilib, bularning barchasi startaplarni boshlash usullari.
+
+71
+00:04:25,765 --> 00:04:28,848
+Men chap qo'l
+
+72
+00:04:28,848 --> 00:04:33,632
+tomonida bir kompaniyada bir startap o'rtasida farq nima birgalikda qo'yish uchun harakat ayting, qaysi qidiru
+
+73
+00:04:33,632 --> 00:04:37,041
+v, qaysi startaplar qilish manfaatdor nima.
+
+74
+00:04:37,041 --> 00:04:40,253
+Ular miqyosli,
+
+75
+00:04:40,253 --> 00:04:45,137
+takrorlanadigan, foydali biznes g'oyasi va modelini qidirmoqdalar.
+
+76
+00:04:45,137 --> 00:04:49,489
+Korporatsiya yoki ijtimoiy korxona bo'lgan va u
+
+77
+00:04:49,489 --> 00:04:53,329
+katta va u erda bo'lgan tashkilot har doim ijro rejimida bo'ladi.
+
+78
+00:04:53,329 --> 00:04:55,873
+Bu har doim qidiruv rejimida emas.
+
+79
+00:04:55,873 --> 00:05:00,991
+Bir qator xodimlari uchun qidiruv rejimida bo'lgan tashkilotlar mavjud.
+
+80
+00:05:00,991 --> 00:05:05,371
+Shunday qilib, ishonchim komilki, ko'pchiligingiz mandat berilgan jamoalarda ishlaysiz,
+
+81
+00:05:05,371 --> 00:05:08,503
+bu yangi imkoniyat bor, buni aniqlang.
+
+82
+00:05:08,503 --> 00:05:13,333
+Va juda tez-tez katta tashkilot ichidagi yangi imkoniyat
+
+83
+00:05:13,333 --> 00:05:14,943
+boshqa odamlarga beriladi yoki
+
+84
+00:05:14,943 --> 00:05:18,759
+ba'zan u kunduzgi ishlarga ega bo'lgan odamlarga beriladi.
+
+85
+00:05:18,759 --> 00:05:23,537
+Ammo ko'pincha kompaniyalar uni boshqa yangi odamlar to'plamiga berishni afzal ko'rishadi.
+
+86
+00:05:23,537 --> 00:05:28,252
+Shunday qilib, men uchun chap qo'l tomonida, tadbirkorlik yoki tadbir
+
+87
+00:05:28,252 --> 00:05:32,009
+korlik yoki Startup barcha qidiruv maydonida deb hisoblayman.
+
+88
+00:05:32,009 --> 00:05:34,857
+Xo'sh, startap uchun strategiya qanday?
+
+89
+00:05:34,857 --> 00:05:38,049
+Bu biznes modeli deb ataladi va u gipotezalarga asoslangan.
+
+90
+00:05:38,049 --> 00:05:43,115
+Va biz bunga uchinchi modulda kelamiz, bu haqiqatan ham moliya va
+
+91
+00:05:43,115 --> 00:05:45,065
+biznesni rejalashtirish haqida.
+
+92
+00:05:45,065 --> 00:05:49,293
+To'rtinchi modulda men sizga biznes modeli
+
+93
+00:05:49,293 --> 00:05:53,425
+tuvali deb ataladigan narsalar haqida o'rgataman, bu startaplar o'z biznes-rejalashtirishlarini qanday amalga oshiradi.
+
+94
+00:05:53,425 --> 00:05:56,317
+Boshqa tomondan yirik kompaniyalar operatsion rejalarga ega,
+
+95
+00:05:56,317 --> 00:06:00,174
+ular keyingi besh yil uchun moliyaviy prognozlarga ega, ulardan ba'zilari
+
+96
+00:06:00,174 --> 00:06:04,249
+keyingi 15 yil uchun bor, bu ularning strategik tasavvur oldinga borish nima.
+
+97
+00:06:04,249 --> 00:06:05,761
+Shunday qilib, juda boshqacha.
+
+98
+00:06:05,761 --> 00:06:12,209
+Bu boshlang'ich biri ko'proq so'zlar va niyat va farazlar hisoblanadi.
+
+99
+00:06:12,209 --> 00:06:16,681
+Katta kompaniya juda ko'p raqamlarga asoslangan. Starta@@
+
+100
+00:06:16,681 --> 00:06:19,669
+plar qanday jarayon kuzatib boradi?
+
+101
+00:06:19,669 --> 00:06:22,493
+Ular mijozlarni ishlab chiqadilar va mahsulotni ishlab chiqadilar.
+
+102
+00:06:22,493 --> 00:06:25,245
+Bu mijozlarni rivojlantirish va tezkor rivojlanish deb ataladi.
+
+103
+00:06:25,245 --> 00:06:29,405
+Shunday qilib, ular minimal hayotiy mahsulot MVP deb ataladigan mahsulotni ishlab chiqadilar.
+
+104
+00:06:29,405 --> 00:06:32,581
+Ular birinchi bo'lib borib, mijozlarning birinchi to'plamini olishadi.
+
+105
+00:06:32,581 --> 00:06:34,525
+Bunga mijozlarni rivojlantirish deyiladi.
+
+106
+00:06:34,525 --> 00:06:39,365
+Katta tashkilotda xuddi shu narsa mahsulotni boshqarish deb ataladi.
+
+107
+00:06:39,365 --> 00:06:40,701
+Bu rivojlanish emas.
+
+108
+00:06:40,701 --> 00:06:42,301
+Biz hozir mahsulotlarni boshqarmoqdamiz.
+
+109
+00:06:42,301 --> 00:06:46,754
+Shunday qilib, mahsulot yoki ta'minot zanjirini boshqarish yoki ishlab chiqarish boshqaruvi yoki
+
+110
+00:06:46,754 --> 00:06:51,581
+tovar boshqaruvi, mayli, va ishlab chiqarish epchil yoki palapartishdir.
+
+111
+00:06:51,581 --> 00:06:54,525
+Bular dasturiy ta'minot sohasida juda odatiy.
+
+112
+00:06:54,525 --> 00:06:59,285
+Ammo shuni aytish kifoya, birida biz rivojlanayotgan va
+
+113
+00:06:59,285 --> 00:07:01,899
+yaratayotgan startaplarda, ikkinchisida biz boshqarayotgan.
+
+114
+00:07:01,899 --> 00:07:06,293
+Katta tashkilotlardagi startaplarni qanday tashkilotlar xarakterlaydi?
+
+115
+00:07:06,293 --> 00:07:10,657
+Katta tashkilotlar funktsiyalarga asoslangan, shuning uchun inson resurslari
+
+116
+00:07:10,657 --> 00:07:16,265
+, moliya, marketing, savdo, ishlab chiqarish, ta'minot zanjiri va shunga o'xshash.
+
+117
+00:07:16,265 --> 00:07:17,916
+Kontrastli savdo,
+
+118
+00:07:17,916 --> 00:07:22,633
+startap tashkilotlar esa bularning barchasini ta'sis jamoalarining o'zi ichida qilishadi.
+
+119
+00:07:22,633 --> 00:07:25,763
+Shunday qilib, u asoschilarga asoslangan yoki jamoaga asoslangan va mijoz
+
+120
+00:07:25,763 --> 00:07:28,745
+larni rivojlantirishga qaratilgan.
+
+121
+00:07:28,745 --> 00:07:32,788
+Shunday qilib, sizning o'rganishingizga kelsak, biz chap
+
+122
+00:07:32,788 --> 00:07:37,364
+tomonda yozilgan narsalarga e'tibor qaratamiz, bu biznes modeli, bu mijozlar qiymati taklifi, mijozlarni
+
+123
+00:07:37,364 --> 00:07:42,229
+rivojlantirish, tadbirkorlikni moliyalashtirish va ijrosi.
+
+124
+00:07:42,229 --> 00:07:47,465
+Katta tashkilotlarda biz tashkiliy xatti-harakatlar va HRni ko'rib chiqamiz, bu esa
+
+125
+00:07:47,465 --> 00:07:52,245
+OBHR deb ataladi, bu biznes natijalari kartalari va boshqalar haqida.
+
+126
+00:07:52,245 --> 00:07:57,365
+Shunday qilib, biz ushbu kursning qolgan qismi uchun chap qo'l tomoniga e'tibor qaratamiz.
+
+127
+00:07:57,365 --> 00:08:02,228
+Ushbu modulda sizga aytmoqchi bo'lgan oxirgi bit, asoschi
+
+128
+00:08:02,228 --> 00:08:06,317
+asl g'oya bilan chiqadi evangelizes co asoschilarini olish uchun.
+
+129
+00:08:06,317 --> 00:08:09,603
+Tashkil etuvchi jamoa startapni qurishning poydevori hisoblanadi.
+
+130
+00:08:09,603 --> 00:08:11,579
+Ular to'ldiruvchi ko'nikmalarni keltiradilar.
+
+131
+00:08:11,579 --> 00:08:13,099
+Ular turli xil bo'lishi kerak.
+
+132
+00:08:13,099 --> 00:08:17,129
+IITda talabalarimga o'rgatishim kerak bo'lgan narsalardan biri shundaki, siz bo'lmasligingiz kerak yoki
+
+133
+00:08:17,129 --> 00:08:22,027
+keyingi eshik qo'shningizni yoki eng yaxshi do'stingizni topishdan ko'ra yaxshiroq qarashingiz kerak.
+
+134
+00:08:22,027 --> 00:08:26,483
+Agar ular turli xil to'ldiruvchi ko'nikmalarni keltirmasa, ular ehtirosga ega bo'lishlari kerak. Ta'sis qiluvchi
+
+135
+00:08:26,483 --> 00:08:30,086
+jamoaning har biri o'z individual ishtiyoqlariga ega bo'lishi kerak, ammo
+
+136
+00:08:30,086 --> 00:08:32,219
+bir-biriga o'zaro hurmat bilan ishlashi kerak.
+
+137
+00:08:32,219 --> 00:08:33,091
+Va bu shunday ishlaydi.
+
+138
+00:08:33,091 --> 00:08:38,697
+Ta'sis qiluvchi jamoa sifatida ko'pincha co asoschilaridan biri asoschi bosh direktorga aylanadi.
+
+139
+00:08:38,697 --> 00:08:43,340
+Ba'zan startaplar, dastlabki bosqichda emas, balki keyingi bosqich
+
+140
+00:08:43,340 --> 00:08:45,769
+da professional bosh direktorni olish borishlari kerak.
+
+141
+00:08:45,769 --> 00:08:50,737
+Ammo asoschi bosh direktor - bu tasavvur, ishtiyoq, mahorat
+
+142
+00:08:50,737 --> 00:08:51,809
+va fikrga ega shaxs.
+
+143
+00:08:51,809 --> 00:08:56,800
+Ular xavfni qabul qilmoqdalar, qarorlarni tezda qabul qilishadi, tuzilmagan mu
+
+144
+00:08:56,800 --> 00:09:01,010
+hitda rivojlanadi va startapni to'g'ri foyda,
+
+145
+00:09:01,010 --> 00:09:03,685
+to'g'ri mahsulot va biznes modeli sari yo'naltiradi.
+
+146
+00:09:03,685 --> 00:09:07,515
+Va siz bularning barchasiga mos kelasizmi yoki bu odam bo'lish uchun rivojlana olasizmi,
+
+147
+00:09:07,515 --> 00:09:11,585
+qaysi holda siz tadbirkor bo'lish uchun to'g'ri yo'lda ekansiz?
+
+148
+00:09:11,585 --> 00:09:12,085
+[MUSIQA]

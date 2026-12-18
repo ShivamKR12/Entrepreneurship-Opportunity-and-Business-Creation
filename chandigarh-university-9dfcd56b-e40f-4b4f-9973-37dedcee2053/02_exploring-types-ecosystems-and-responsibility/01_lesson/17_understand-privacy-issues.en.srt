@@ -1,0 +1,444 @@
+1
+00:00:00,220 --> 00:00:03,300
+Hello again. I'm Michael.
+
+2
+00:00:03,300 --> 00:00:06,100
+You may remember me
+from an earlier course.
+
+3
+00:00:06,100 --> 00:00:07,760
+I'm briefly filling in for
+
+4
+00:00:07,760 --> 00:00:10,980
+Jason to talk more
+about privacy concerns.
+
+5
+00:00:10,980 --> 00:00:13,480
+Are you ready?
+Let's get started.
+
+6
+00:00:13,480 --> 00:00:16,520
+Remember in the last video
+when you learned how
+
+7
+00:00:16,520 --> 00:00:20,000
+important it is to receive
+user consent to collect data?
+
+8
+00:00:20,000 --> 00:00:22,960
+Well, there are certain
+groups of people who have
+
+9
+00:00:22,960 --> 00:00:24,780
+limited ability to provide
+
+10
+00:00:24,780 --> 00:00:27,920
+their consent or have
+special privacy concerns.
+
+11
+00:00:27,920 --> 00:00:31,300
+These groups are called
+vulnerable populations.
+
+12
+00:00:31,300 --> 00:00:33,480
+There is not an
+established list of
+
+13
+00:00:33,480 --> 00:00:35,700
+vulnerable populations
+and people might
+
+14
+00:00:35,700 --> 00:00:38,450
+have vulnerabilities that
+you're not aware of.
+
+15
+00:00:38,450 --> 00:00:40,300
+Different populations can be
+
+16
+00:00:40,300 --> 00:00:42,160
+vulnerable depending on the type
+
+17
+00:00:42,160 --> 00:00:43,600
+of research you're doing and
+
+18
+00:00:43,600 --> 00:00:45,920
+the various cultures
+you're interacting with.
+
+19
+00:00:45,920 --> 00:00:48,220
+Some populations that
+might be considered
+
+20
+00:00:48,220 --> 00:00:52,200
+vulnerable include minors,
+people with disabilities,
+
+21
+00:00:52,200 --> 00:00:53,820
+people who are elderly,
+
+22
+00:00:53,820 --> 00:00:55,980
+people who are
+currently incarcerated,
+
+23
+00:00:55,980 --> 00:00:57,900
+and individuals that are members
+
+24
+00:00:57,900 --> 00:01:01,560
+of the LGBTQIA+ community.
+
+25
+00:01:01,560 --> 00:01:03,460
+If you're planning
+to do research
+
+26
+00:01:03,460 --> 00:01:05,260
+with vulnerable participants,
+
+27
+00:01:05,260 --> 00:01:09,380
+ask a research expert what
+additional steps you need to
+
+28
+00:01:09,380 --> 00:01:11,280
+take to remain ethical and
+
+29
+00:01:11,280 --> 00:01:14,400
+compliant with privacy
+law and guidelines.
+
+30
+00:01:14,400 --> 00:01:17,680
+In addition to considering
+vulnerable populations,
+
+31
+00:01:17,680 --> 00:01:21,540
+we also need to consider the
+safety of research data,
+
+32
+00:01:21,540 --> 00:01:24,270
+which includes three
+main concerns.
+
+33
+00:01:24,270 --> 00:01:27,080
+The first concern
+is data recording.
+
+34
+00:01:27,080 --> 00:01:29,360
+It's important to
+document your study and
+
+35
+00:01:29,360 --> 00:01:31,000
+results in a way that's
+
+36
+00:01:31,000 --> 00:01:33,520
+consistent with UX
+research standards.
+
+37
+00:01:33,520 --> 00:01:36,000
+Consistent
+documentation makes it
+
+38
+00:01:36,000 --> 00:01:38,040
+easier to compare the results of
+
+39
+00:01:38,040 --> 00:01:40,720
+any future studies
+and helps protect
+
+40
+00:01:40,720 --> 00:01:44,000
+you and your company
+in case of an audit.
+
+41
+00:01:44,000 --> 00:01:48,420
+An audit is a review from an
+outside party to inspect and
+
+42
+00:01:48,420 --> 00:01:50,920
+verify that research
+involving people
+
+43
+00:01:50,920 --> 00:01:54,200
+is ethical and follows
+the study protocol.
+
+44
+00:01:54,200 --> 00:01:57,420
+The second concern
+is data storage.
+
+45
+00:01:57,420 --> 00:02:00,980
+This is about making sure
+that your data is held in
+
+46
+00:02:00,980 --> 00:02:02,440
+a way that is safe from
+
+47
+00:02:02,440 --> 00:02:05,215
+hacking and safe from
+physical damage.
+
+48
+00:02:05,215 --> 00:02:08,040
+The third concern
+is data retention.
+
+49
+00:02:08,040 --> 00:02:10,820
+In this case,
+retention means how
+
+50
+00:02:10,820 --> 00:02:14,520
+long you and your company
+hold onto research data.
+
+51
+00:02:14,520 --> 00:02:18,640
+Some companies limit the amount
+of time records are kept.
+
+52
+00:02:18,640 --> 00:02:21,640
+In other cases, you might
+have to comply with
+
+53
+00:02:21,640 --> 00:02:23,820
+regulations on keeping records
+
+54
+00:02:23,820 --> 00:02:25,500
+for a certain amount of time.
+
+55
+00:02:25,500 --> 00:02:27,900
+Finally, you should
+have an agreement in
+
+56
+00:02:27,900 --> 00:02:30,600
+place with the
+company you work for,
+
+57
+00:02:30,600 --> 00:02:32,040
+that lays out who keeps
+
+58
+00:02:32,040 --> 00:02:35,200
+the research data if
+you leave the company.
+
+59
+00:02:35,200 --> 00:02:39,280
+Now that we've touched on a
+few special privacy concerns,
+
+60
+00:02:39,280 --> 00:02:41,240
+let's check out a
+couple of tools you
+
+61
+00:02:41,240 --> 00:02:43,580
+can use to maintain privacy.
+
+62
+00:02:43,580 --> 00:02:46,890
+The first of these is
+de-identification.
+
+63
+00:02:46,890 --> 00:02:51,470
+De-identification is removing
+any identifying information
+
+64
+00:02:51,470 --> 00:02:55,070
+from a user's data that you
+collect during a study.
+
+65
+00:02:55,070 --> 00:02:58,370
+For example, when sharing
+insights with the team,
+
+66
+00:02:58,370 --> 00:03:01,630
+rather than attributing a quote
+to a participant by name,
+
+67
+00:03:01,630 --> 00:03:03,800
+you might say Participant 1
+
+68
+00:03:03,800 --> 00:03:06,520
+and change all pronouns to they.
+
+69
+00:03:06,520 --> 00:03:08,530
+This can help reduce
+the amount of
+
+70
+00:03:08,530 --> 00:03:11,030
+identifiable information
+about the participant
+
+71
+00:03:11,030 --> 00:03:12,970
+that's shared with other people.
+
+72
+00:03:12,970 --> 00:03:14,990
+Another option is to allow
+
+73
+00:03:14,990 --> 00:03:17,710
+participants to choose
+their own fictitious name.
+
+74
+00:03:17,710 --> 00:03:20,230
+This helps keep the
+human element instead
+
+75
+00:03:20,230 --> 00:03:22,800
+of numbering participants
+like Participant 1.
+
+76
+00:03:22,800 --> 00:03:24,910
+The second tool helps protect
+
+77
+00:03:24,910 --> 00:03:27,050
+your own data and
+your company's data.
+
+78
+00:03:27,050 --> 00:03:30,825
+This is called a non-disclosure
+agreement or an NDA.
+
+79
+00:03:30,825 --> 00:03:34,030
+A non-disclosure agreement
+is a contract that gives
+
+80
+00:03:34,030 --> 00:03:35,750
+one party legal protection
+
+81
+00:03:35,750 --> 00:03:38,210
+against another party
+stealing their ideas.
+
+82
+00:03:38,210 --> 00:03:40,430
+When you have your
+research participants
+
+83
+00:03:40,430 --> 00:03:43,150
+test out a new product
+or a new feature,
+
+84
+00:03:43,150 --> 00:03:44,510
+you're letting them experience
+
+85
+00:03:44,510 --> 00:03:46,270
+something before it's public.
+
+86
+00:03:46,270 --> 00:03:49,730
+This puts you at risk of
+having your ideas stolen.
+
+87
+00:03:49,730 --> 00:03:52,030
+But if you get your
+participants to sign
+
+88
+00:03:52,030 --> 00:03:55,430
+non-disclosure agreements
+before your study begins,
+
+89
+00:03:55,430 --> 00:03:58,530
+you then have legal
+protection against that risk.
+
+90
+00:03:58,530 --> 00:04:00,430
+An NDA is a contract,
+
+91
+00:04:00,430 --> 00:04:02,430
+and if someone breaks
+that contract,
+
+92
+00:04:02,430 --> 00:04:03,950
+they might have to compensate
+
+93
+00:04:03,950 --> 00:04:05,670
+you for the loss of your idea
+
+94
+00:04:05,670 --> 00:04:07,430
+and any profit you may have lost
+
+95
+00:04:07,430 --> 00:04:10,430
+out on because the
+idea was stolen.

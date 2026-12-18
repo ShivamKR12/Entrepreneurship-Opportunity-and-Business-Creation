@@ -1,0 +1,215 @@
+1
+00:00:00,620 --> 00:00:04,760
+Tamam, bu ilk hafta bir girişimin ne olduğu hakkında konuşacağız,
+
+2
+00:00:04,760 --> 00:00:07,210
+bir girişimin iş modeli
+
+3
+00:00:07,210 --> 00:00:11,340
+nedir ve bir startup ile olgun bir işletme arasındaki fark nedir.
+
+4
+00:00:13,740 --> 00:00:18,646
+Bence burada bahsettiğimiz metodolojiyi besleyen bir şey,
+
+5
+00:00:18,646 --> 00:00:21,270
+bir girişimin sadece küçük bir işletme olmadığıdır.
+
+6
+00:00:21,270 --> 00:00:26,380
+Bir işletmenin bir ürünü veya hizmeti vardır, bir müşterisi veya müşterileri
+
+7
+00:00:26,380 --> 00:00:32,200
+vardır, müşterilerin ürün veya
+
+8
+00:00:32,200 --> 00:00:37,470
+hizmetleri satın aldığı bir pazarı vardır,
+
+9
+00:00:37,470 --> 00:00:39,029
+müşterilerine ürün veya hizmet sağlayan bir tür organizasyonu vardır.
+
+10
+00:00:40,140 --> 00:00:45,469
+Ve bu nedenle, bir iş planının yapıldığı malzemelere sahiptir.
+
+11
+00:00:45,469 --> 00:00:49,070
+Bir iş planı, bir
+
+12
+00:00:49,070 --> 00:00:54,300
+pazardaki müşterilere bir ürün veya hizmeti etkin bir şekilde sunmak için kuruluşunuzu kullanmaya yönelik bir şemadır.
+
+13
+00:00:54,300 --> 00:00:55,760
+Bir işletmenin ihtiyacı olan şey budur.
+
+14
+00:00:55,760 --> 00:00:59,420
+İş modelini genişletmek için bir iş planına ihtiyacınız var.
+
+15
+00:01:00,630 --> 00:01:03,740
+Startup'ların maalesef henüz bir iş modeli yok.
+
+16
+00:01:03,740 --> 00:01:05,470
+Onları böyle tanımlarsın.
+
+17
+00:01:05,470 --> 00:01:08,320
+Bu nedenle, genel olarak konuşursak, ürünün
+
+18
+00:01:08,320 --> 00:01:11,290
+parçaları ve parçaları olsalar da, bir ürünleri yoktur.
+
+19
+00:01:11,290 --> 00:01:14,480
+Müşterileri yok, bir tane arıyor olmalarına rağmen. O
+
+20
+00:01:18,320 --> 00:01:20,580
+müşteriye bir ürün veya hizmet satabilecekleri bir pazarları bile yok.
+
+21
+00:01:20,580 --> 00:01:25,710
+Ve model yok, o ürünü veya
+
+22
+00:01:25,710 --> 00:01:27,440
+hizmeti o müşteriye teslim edecek bir kuruluş yok.
+
+23
+00:01:27,440 --> 00:01:32,880
+Yani dünyada bir iş planına ihtiyaç duyan son organizasyon onlar.
+
+24
+00:01:32,880 --> 00:01:36,510
+İş planları, tüm bunlara zaten sahip olan ve
+
+25
+00:01:36,510 --> 00:01:38,730
+bunları güvenilir bir şekilde teslim etmek isteyen şirketler içindir.
+
+26
+00:01:38,730 --> 00:01:42,770
+Başlangıç, bir iş arayan ve
+
+27
+00:01:42,770 --> 00:01:44,440
+dolayısıyla bir iş planı arayan bir kuruluştur.
+
+28
+00:01:46,510 --> 00:01:51,840
+Aslında bir başlangıç, bir
+
+29
+00:01:51,840 --> 00:01:52,800
+iş modeli arayan geçici bir organizasyon olarak tanımlayabiliriz.
+
+30
+00:01:54,160 --> 00:01:56,520
+Bir iş modeli nedir diye sorabilirsiniz.
+
+31
+00:01:56,520 --> 00:02:00,270
+Ama bir iş modeli, burada bir
+
+32
+00:02:00,270 --> 00:02:02,686
+ürün-pazar uyumundan yararlanmanın bir aracı olarak tanımlayacağız.
+
+33
+00:02:02,686 --> 00:02:05,510
+Ürün-pazar uyumu,
+
+34
+00:02:05,510 --> 00:02:06,410
+sonraki derslerde bahsedeceğimiz bir şeydir.
+
+35
+00:02:06,410 --> 00:02:09,360
+Yani şimdi sadece hafife alabilirsin.
+
+36
+00:02:10,690 --> 00:02:16,235
+Dolayısıyla bir girişim, hayattaki temel amacı
+
+37
+00:02:16,235 --> 00:02:17,250
+ürün-pazar uyumunu aramak olan geçici bir organizasyondur.
+
+38
+00:02:18,330 --> 00:02:20,600
+Ve sonra iş modelinin diğer unsurları.
+
+39
+00:02:20,600 --> 00:02:25,580
+Ve onları bulduktan
+
+40
+00:02:25,580 --> 00:02:28,760
+sonra, eğer şanslıysanız, bir iş haline gelir ve bu nedenle bir iş planı gerektirmeye başlar.
+
+41
+00:02:28,760 --> 00:02:34,000
+Yani bir startup, bir iş modeli arayan bir organizasyondur, henüz orada değildir.
+
+42
+00:02:35,760 --> 00:02:36,800
+Şimdi, iş modeli nedir?
+
+43
+00:02:36,800 --> 00:02:41,320
+Bir iş modeli
+
+44
+00:02:41,320 --> 00:02:43,330
+, girişiminizi başlatırken şu ana kadar cevaplamadığınız tüm soruları yanıtlar.
+
+45
+00:02:43,330 --> 00:02:47,340
+Bir iş modeli size yeni müşterileri nasıl bulacağınızı ve kazanacağınızı anlatır.
+
+46
+00:02:47,340 --> 00:02:50,420
+Size bu müşterilerin kim olduğunu bile söyler.
+
+47
+00:02:50,420 --> 00:02:53,970
+Onlara bir ürün veya hizmeti nasıl satacağınızı anlatır.
+
+48
+00:02:53,970 --> 00:02:58,070
+Size bunu onlara nasıl teslim edeceğinizi söyler ve
+
+49
+00:02:58,070 --> 00:03:01,400
+tüm bunları yapan organizasyonu nasıl yöneteceğinizi anlatır. Daha
+
+50
+00:03:01,400 --> 00:03:05,020
+önce de söylediğimiz gibi, bunun kalbi ürün pazarına uygun.
+
+51
+00:03:05,020 --> 00:03:07,840
+Ürün pazarı uyumu
+
+52
+00:03:07,840 --> 00:03:12,330
+, bir grup müşterinin istediği satış için sunduğunuz bir şeyin olduğu
+
+53
+00:03:12,330 --> 00:03:15,950
+ve cüzdanlarını çıkarıp ödeyecek kadar kötü istiyorlarsa.
+
+54
+00:03:15,950 --> 00:03:17,750
+İlerledikçe bunun hakkında çok daha fazla konuşacağız.

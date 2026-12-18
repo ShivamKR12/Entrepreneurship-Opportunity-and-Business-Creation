@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSIK]
+
+2
+00:00:07,237 --> 00:00:09,031
+Selamat datang di Penciptaan Nilai.
+
+3
+00:00:09,031 --> 00:00:13,922
+Setelah menonton video ini, Anda akan dapat menjelaskan konsep penciptaan nilai,
+
+4
+00:00:13,922 --> 00:00:17,138
+menjelaskan metode pengembangan yang digunakan untuk menciptakan nilai, dan
+
+5
+00:00:17,138 --> 00:00:21,435
+mendiskusikan di mana manajer produk cocok, dalam proses penciptaan nilai.
+
+6
+00:00:21,435 --> 00:00:24,597
+Penciptaan nilai mensyaratkan bahwa pengembangan produk
+
+7
+00:00:24,597 --> 00:00:28,072
+memiliki nilai yang lebih besar daripada jumlah sumber daya yang digunakan untuk memproduksinya.
+
+8
+00:00:28,072 --> 00:00:32,794
+Nilai produk ditentukan oleh pelanggan dan perusahaan.
+
+9
+00:00:32,794 --> 00:00:36,237
+Produk baru yang menawarkan nilai tambah kepada pelanggan tetapi
+
+10
+00:00:36,237 --> 00:00:39,028
+bukan perusahaan tidak layak dan sebaliknya.
+
+11
+00:00:39,028 --> 00:00:43,438
+Pelanggan mencari nilai produk dalam harga, manfaat,
+
+12
+00:00:43,438 --> 00:00:45,247
+fungsi, dan fiturnya.
+
+13
+00:00:45,247 --> 00:00:49,752
+Sebuah perusahaan melihatnya dalam penjualan, omset, dan pangsa pasarnya.
+
+14
+00:00:49,752 --> 00:00:53,043
+Seorang manajer produk harus memahami kedua perspektif nilai.
+
+15
+00:00:53,043 --> 00:00:56,671
+Untuk memahami penciptaan nilai, Anda harus memahami nilai.
+
+16
+00:00:56,671 --> 00:01:01,262
+Untuk memahami nilai, Anda harus memahami siapa yang menentukan nilai apa itu.
+
+17
+00:01:01,262 --> 00:01:05,273
+Ini dimulai dengan pelanggan karena mereka memutuskan apa yang berharga.
+
+18
+00:01:05,273 --> 00:01:07,924
+Tanpa pelanggan Anda, Anda tidak akan memiliki bisnis.
+
+19
+00:01:07,924 --> 00:01:12,388
+Dengan kata lain, bisnis mencoba menjembatani kesenjangan antara apa yang
+
+20
+00:01:12,388 --> 00:01:15,052
+kurang di pasar saat ini dan apa yang dibutuhkan pelanggan.
+
+21
+00:01:15,052 --> 00:01:19,097
+Pasar berperilaku berdasarkan apa yang diinginkan kelompok pelanggan kolektif.
+
+22
+00:01:19,097 --> 00:01:22,744
+Untuk menciptakan nilai, tim dari berbagai disiplin ilmu berkumpul.
+
+23
+00:01:22,744 --> 00:01:27,081
+Setelah tim mengatur, ia memutuskan bagaimana ia akan memahami pasar dan
+
+24
+00:01:27,081 --> 00:01:28,900
+menentukan kebutuhan pelanggan.
+
+25
+00:01:28,900 --> 00:01:33,056
+Berdasarkan hal ini, ia menciptakan seperangkat persyaratan yang dapat direncanakan,
+
+26
+00:01:33,056 --> 00:01:38,730
+dirancang, dikembangkan, diuji, dipasarkan, dan disajikan kepada konsumen atau bisnis.
+
+27
+00:01:38,730 --> 00:01:42,657
+Proses penciptaan nilai ini sering dikelola sebagai proyek dengan
+
+28
+00:01:42,657 --> 00:01:47,028
+pendekatan tradisional di mana persyaratan dikumpulkan dan produk mengikuti rencana pengiriman.
+
+29
+00:01:47,028 --> 00:01:50,977
+Dalam pendekatan tradisional, insinyur dan pengembang memberikan visi dan
+
+30
+00:01:50,977 --> 00:01:53,601
+menentukan langkah-langkah dalam proses penciptaan nilai.
+
+31
+00:01:53,601 --> 00:01:58,187
+Namun, industri baru-baru ini pindah ke pendekatan di mana manajer produk mendefinisikan
+
+32
+00:01:58,187 --> 00:01:59,266
+kriteria keberhasilan.
+
+33
+00:01:59,266 --> 00:02:02,209
+Banyak industri telah beralih ke pendekatan berulang yang
+
+34
+00:02:02,209 --> 00:02:04,968
+memungkinkan tim pengembangan untuk fokus pada visi dan
+
+35
+00:02:04,968 --> 00:02:08,292
+meminimalkan risiko perubahan kebutuhan selama pengembangan.
+
+36
+00:02:08,292 --> 00:02:12,787
+Ada tiga jenis proses penciptaan nilai, serial,
+
+37
+00:02:12,787 --> 00:02:16,080
+iteratif, dan iteratif/incremental.
+
+38
+00:02:16,080 --> 00:02:19,476
+Pendekatan serial juga disebut pendekatan air terjun karena
+
+39
+00:02:19,476 --> 00:02:23,368
+persyaratan dikembangkan dengan cara seperti kaskade dari atas ke bawah.
+
+40
+00:02:23,368 --> 00:02:26,122
+Dengan kata lain, persyaratan ditetapkan dan
+
+41
+00:02:26,122 --> 00:02:30,231
+pengembangan harus disetujui di sepatu tol sebelum pindah ke tahap berikutnya.
+
+42
+00:02:30,231 --> 00:02:35,224
+Pendekatan tradisional dan linier ini mengikuti
+
+43
+00:02:35,224 --> 00:02:36,376
+urutan desain, pengembangan, verifikasi, dan peluncuran.
+
+44
+00:02:36,376 --> 00:02:39,986
+Pendekatan iteratif mengikuti serangkaian siklus berulang dan
+
+45
+00:02:39,986 --> 00:02:42,925
+upaya untuk menyelesaikan sublangkah kecil dari sebuah proyek.
+
+46
+00:02:42,925 --> 00:02:46,188
+Pada setiap iterasi, pengembang dapat memodifikasi desain berdasarkan
+
+47
+00:02:46,188 --> 00:02:49,590
+pembelajaran dari siklus sebelumnya dan umpan balik pelanggan.
+
+48
+00:02:49,590 --> 00:02:51,219
+Berbeda dengan pendekatan serial,
+
+49
+00:02:51,219 --> 00:02:55,338
+pengujian dilakukan di setiap iterasi daripada ketika sistem selesai.
+
+50
+00:02:55,338 --> 00:03:00,008
+Proses Terpadu Rasional, atau RUP, adalah salah satu kerangka kerja paling terkenal untuk
+
+51
+00:03:00,008 --> 00:03:02,290
+proses pengembangan berulang.
+
+52
+00:03:02,290 --> 00:03:07,544
+Ini menggunakan elemen konten yang menggambarkan bagaimana pengembangan terjadi, termasuk peran,
+
+53
+00:03:07,544 --> 00:03:11,617
+produk kerja, dan tugas yang menjelaskan siapa, apa, dan bagaimana.
+
+54
+00:03:11,617 --> 00:03:13,882
+Dalam pendekatan iteratif/inkremental,
+
+55
+00:03:13,882 --> 00:03:17,439
+produk dilepaskan secara bertahap melalui siklus berulang.
+
+56
+00:03:17,439 --> 00:03:21,766
+Pendekatan ini menggunakan metode seperti Lean, Agile, Scrum, dan
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming, atau XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Metode ini memberikan nilai kepada pelanggan setelah setiap iterasi.
+
+59
+00:03:27,702 --> 00:03:31,012
+Karena pendekatan serial membutuhkan siklus pengembangan yang lebih lama,
+
+60
+00:03:31,012 --> 00:03:34,666
+itu dapat menunda penciptaan nilai sampai produk akhir siap.
+
+61
+00:03:34,666 --> 00:03:39,642
+Sebaliknya, penciptaan nilai lebih langsung dan langsung dengan pendekatan berulang.
+
+62
+00:03:39,642 --> 00:03:44,703
+Dalam pendekatan iteratif/inkremental, setiap iterasi menciptakan nilai secara bertahap,
+
+63
+00:03:44,703 --> 00:03:47,774
+dan produk dapat beradaptasi dengan keadaan yang berubah.
+
+64
+00:03:47,774 --> 00:03:51,870
+Namun, setiap pendekatan berguna dalam situasi yang berbeda tergantung pada seberapa
+
+65
+00:03:51,870 --> 00:03:55,906
+cepat persyaratan untuk perubahan produk dan apa yang disukai bisnis.
+
+66
+00:03:55,906 --> 00:03:59,654
+Manajer produk perlu menantang dan memvalidasi asumsi dan
+
+67
+00:03:59,654 --> 00:04:02,432
+berkolaborasi secara efektif dengan manajemen dan
+
+68
+00:04:02,432 --> 00:04:06,696
+pelanggan untuk memahami definisi nilai mereka, dan memahami risiko dan
+
+69
+00:04:06,696 --> 00:04:09,425
+kendala yang dapat memengaruhi pencapaian nilai.
+
+70
+00:04:09,425 --> 00:04:10,419
+Dalam video ini,
+
+71
+00:04:10,419 --> 00:04:14,936
+Anda belajar bahwa penciptaan nilai menyiratkan menghasilkan manfaat.
+
+72
+00:04:19,181 --> 00:04:19,734
+Pendekatan serial terdiri dari persyaratan yang dikembangkan dengan cara seperti kaskade.
+
+73
+00:04:19,734 --> 00:04:23,050
+Pendekatan iteratif adalah serangkaian siklus berulang.
+
+74
+00:04:27,659 --> 00:04:29,208
+Pendekatan iteratif/incremental menggunakan Lean, Agile, Scrum, dan Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Manajer produk memfasilitasi pembagian, namun juga memberikan otonomi tim.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MUSIK]

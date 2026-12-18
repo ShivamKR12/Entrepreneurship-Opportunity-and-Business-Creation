@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Bienvenue dans la cartographie des processus métier.
+
+2
+00:00:08,290 --> 00:00:10,150
+Après avoir visionné cette vidéo,
+
+3
+00:00:10,150 --> 00:00:13,255
+vous serez en mesure d'expliquer un processus métier, d'
+
+4
+00:00:13,255 --> 00:00:16,570
+explorer les avantages de la cartographie d'un processus métier, de
+
+5
+00:00:16,570 --> 00:00:20,050
+discuter de conseils pour une cartographie efficace des processus afin d'éviter les
+
+6
+00:00:20,050 --> 00:00:23,330
+goulots d'étranglement et d'explorer la liste de contrôle BA
+
+7
+00:00:23,330 --> 00:00:25,610
+pour cartographier un processus métier.
+
+8
+00:00:25,610 --> 00:00:28,550
+Imaginez une entreprise de commerce électronique
+
+9
+00:00:28,550 --> 00:00:30,510
+en pleine croissance où les commandes affluent quotidiennement
+
+10
+00:00:30,510 --> 00:00:33,050
+et où l'équipe travaille sans relâche pour atteindre les
+
+11
+00:00:33,050 --> 00:00:36,250
+objectifs commerciaux et assurer le bon fonctionnement des opérations.
+
+12
+00:00:36,250 --> 00:00:40,090
+Mais un jour, un problème entraîne un retard important,
+
+13
+00:00:40,090 --> 00:00:41,970
+frustrant les clients
+
+14
+00:00:41,970 --> 00:00:43,930
+et vous inondant de plaintes.
+
+15
+00:00:43,930 --> 00:00:46,690
+L'équipe s'efforce de résoudre le problème,
+
+16
+00:00:46,690 --> 00:00:50,170
+mais personne ne sait exactement où il se situe.
+
+17
+00:00:50,170 --> 00:00:52,770
+Ce scénario met en évidence l'importance
+
+18
+00:00:52,770 --> 00:00:54,990
+d'un processus métier bien défini.
+
+19
+00:00:54,990 --> 00:00:58,310
+Maintenant, imaginez avoir une carte visuelle claire
+
+20
+00:00:58,310 --> 00:01:00,530
+de votre processus de traitement des commandes.
+
+21
+00:01:00,530 --> 00:01:04,990
+Cette carte vous permettra d'identifier les inefficacités, de
+
+22
+00:01:04,990 --> 00:01:09,715
+rationaliser les opérations et de favoriser l'amélioration continue.
+
+23
+00:01:09,715 --> 00:01:11,840
+En visualisant chaque étape, de la
+
+24
+00:01:11,840 --> 00:01:14,680
+réception d'une commande à la demande de feedback client,
+
+25
+00:01:14,680 --> 00:01:17,140
+vous pouvez résoudre les problèmes de manière proactive et
+
+26
+00:01:17,140 --> 00:01:20,660
+prendre le contrôle de vos processus avant qu'ils ne s'aggravent.
+
+27
+00:01:20,660 --> 00:01:23,080
+Voyons comment prendre le contrôle de
+
+28
+00:01:23,080 --> 00:01:26,135
+vos processus métier avant que des problèmes ne surviennent.
+
+29
+00:01:26,135 --> 00:01:29,450
+Un processus métier est un ensemble d'activités ou de
+
+30
+00:01:29,450 --> 00:01:31,530
+mesures qu'une organisation entreprend
+
+31
+00:01:31,530 --> 00:01:33,510
+pour atteindre un objectif spécifique.
+
+32
+00:01:33,510 --> 00:01:35,910
+Dans l'analyse commerciale, la cartographie de
+
+33
+00:01:35,910 --> 00:01:38,150
+ces processus est cruciale car elle
+
+34
+00:01:38,150 --> 00:01:40,650
+permet aux organisations de
+
+35
+00:01:40,650 --> 00:01:43,070
+bien comprendre leurs opérations, d'
+
+36
+00:01:43,070 --> 00:01:46,750
+identifier les inefficacités ou les domaines à améliorer, d'
+
+37
+00:01:46,750 --> 00:01:49,190
+aligner les différents départements et fonctions,
+
+38
+00:01:49,190 --> 00:01:52,970
+tels que les ventes, le service client, la production et les finances.
+
+39
+00:01:52,970 --> 00:01:56,430
+Les organisations peuvent rationaliser les flux de travail et améliorer
+
+40
+00:01:56,430 --> 00:01:58,830
+l'efficacité globale en visualisant la
+
+41
+00:01:58,830 --> 00:02:00,830
+manière dont ces processus fonctionnent ensemble.
+
+42
+00:02:00,830 --> 00:02:04,550
+Par exemple, considérez un simple processus de traitement des commandes
+
+43
+00:02:04,550 --> 00:02:06,250
+dans une boutique en ligne.
+
+44
+00:02:06,250 --> 00:02:09,070
+Le processus peut impliquer la réception d'une commande, le
+
+45
+00:02:09,070 --> 00:02:11,570
+traitement du paiement, l'emballage de la commande, l'
+
+46
+00:02:11,570 --> 00:02:14,050
+expédition et la collecte des commentaires des clients.
+
+47
+00:02:14,050 --> 00:02:16,370
+Chaque étape contribue à atteindre
+
+48
+00:02:16,370 --> 00:02:19,770
+efficacement l'objectif global d'exécution d'une commande. La
+
+49
+00:02:19,770 --> 00:02:23,590
+cartographie d'un processus métier présente les avantages suivants : elle
+
+50
+00:02:23,590 --> 00:02:26,050
+permet de comprendre clairement comment les
+
+51
+00:02:26,050 --> 00:02:29,010
+tâches sont exécutées au sein de l'organisation, elle permet de
+
+52
+00:02:29,010 --> 00:02:32,990
+détecter les retards et les problèmes d'efficacité dans les flux de travail, elle
+
+53
+00:02:32,990 --> 00:02:35,330
+garantit la cohérence des procédures
+
+54
+00:02:35,330 --> 00:02:37,795
+et améliore la qualité et la fiabilité.
+
+55
+00:02:37,795 --> 00:02:41,170
+Simplifie l'intégration en proposant un guide visuel aux
+
+56
+00:02:41,170 --> 00:02:43,770
+nouveaux employés et permet
+
+57
+00:02:43,770 --> 00:02:45,730
+l'analyse et l'optimisation des
+
+58
+00:02:45,730 --> 00:02:47,910
+processus pour améliorer les performances.
+
+59
+00:02:47,910 --> 00:02:50,190
+Maintenant que vous connaissez ce qu'
+
+60
+00:02:50,190 --> 00:02:51,630
+est un processus métier et ses avantages,
+
+61
+00:02:51,630 --> 00:02:54,130
+examinons les étapes à suivre pour en cartographier un.
+
+62
+00:02:54,130 --> 00:02:56,190
+Pour cartographier un processus métier,
+
+63
+00:02:56,190 --> 00:02:58,850
+identifiez le processus spécifique que vous souhaitez mapper,
+
+64
+00:02:58,850 --> 00:03:00,770
+tel que le traitement des commandes.
+
+65
+00:03:00,770 --> 00:03:04,370
+Recueillez des informations pertinentes en interrogeant le personnel,
+
+66
+00:03:04,370 --> 00:03:05,790
+en observant les flux de travail
+
+67
+00:03:05,790 --> 00:03:08,170
+et en examinant la documentation existante.
+
+68
+00:03:08,170 --> 00:03:11,805
+Définissez clairement les points de début et de fin du processus.
+
+69
+00:03:11,805 --> 00:03:14,980
+Par exemple, dans le processus de traitement des commandes,
+
+70
+00:03:14,980 --> 00:03:17,920
+le point de départ est le moment où un client passe une commande
+
+71
+00:03:17,920 --> 00:03:20,540
+et le point final est le moment où il la reçoit.
+
+72
+00:03:20,540 --> 00:03:24,560
+Divisez le processus en tâches ou étapes individuelles
+
+73
+00:03:24,560 --> 00:03:27,200
+et attribuez la responsabilité de chaque tâche
+
+74
+00:03:27,200 --> 00:03:30,600
+à un service ou à des rôles professionnels spécifiques.
+
+75
+00:03:30,600 --> 00:03:34,130
+Ensuite, sélectionnez un outil de mappage tel que des organigrammes, des
+
+76
+00:03:34,130 --> 00:03:36,820
+diagrammes swimlane ou un logiciel tel que
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio ou Lucidchart pour créer la carte des processus.
+
+78
+00:03:41,040 --> 00:03:42,980
+Représentez visuellement les étapes du
+
+79
+00:03:42,980 --> 00:03:46,420
+processus à l'aide de formes telles que des rectangles pour les tâches, des
+
+80
+00:03:46,420 --> 00:03:48,180
+losanges pour les points de décision
+
+81
+00:03:48,180 --> 00:03:51,185
+et des flèches pour indiquer le flux des activités.
+
+82
+00:03:51,185 --> 00:03:53,210
+Une fois que le projet de carte est prêt,
+
+83
+00:03:53,210 --> 00:03:54,910
+examinez-le avec les parties prenantes pour vous
+
+84
+00:03:54,910 --> 00:03:57,340
+assurer de son exactitude et peaufinez-le.
+
+85
+00:03:57,340 --> 00:03:59,010
+Enfin, analysez
+
+86
+00:03:59,010 --> 00:04:01,370
+la carte complète pour identifier les améliorations potentielles, en
+
+87
+00:04:01,370 --> 00:04:03,610
+recherchant les étapes qui peuvent être
+
+88
+00:04:03,610 --> 00:04:07,070
+optimisées, automatisées ou supprimées pour augmenter l'efficacité.
+
+89
+00:04:07,070 --> 00:04:08,670
+Un organigramme de base pour
+
+90
+00:04:08,670 --> 00:04:10,390
+le processus d'exécution des commandes
+
+91
+00:04:10,390 --> 00:04:12,810
+peut être représenté comme suit.
+
+92
+00:04:12,810 --> 00:04:15,270
+Dans cet organigramme, des flèches relient
+
+93
+00:04:15,270 --> 00:04:17,830
+chaque étape pour indiquer la séquence des actions.
+
+94
+00:04:17,830 --> 00:04:20,270
+Les points de décision, tels que la vérification du
+
+95
+00:04:20,270 --> 00:04:23,530
+succès du paiement, sont indiqués par des losanges.
+
+96
+00:04:23,530 --> 00:04:26,130
+Pour créer des cartes de processus efficaces,
+
+97
+00:04:26,130 --> 00:04:28,270
+vous pouvez utiliser les outils suivants.
+
+98
+00:04:28,270 --> 00:04:32,130
+Des outils logiciels tels que Microsoft Visio et Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+vous aideront à créer des organigrammes détaillés.
+
+100
+00:04:35,050 --> 00:04:39,690
+Le modèle et la notation des processus métier ou BPMN
+
+101
+00:04:39,690 --> 00:04:42,610
+fournissent une représentation graphique normalisée
+
+102
+00:04:42,610 --> 00:04:44,790
+pour la modélisation des processus métier.
+
+103
+00:04:44,790 --> 00:04:47,710
+De plus, les diagrammes de répartition aident à
+
+104
+00:04:47,710 --> 00:04:49,410
+organiser les tâches en séparant
+
+105
+00:04:49,410 --> 00:04:51,310
+les différents participants ou départements,
+
+106
+00:04:51,310 --> 00:04:53,950
+ce qui permet de clarifier les rôles et les responsabilités.
+
+107
+00:04:53,950 --> 00:04:56,310
+Pour une cartographie efficace des processus,
+
+108
+00:04:56,310 --> 00:04:59,370
+restez simple afin de garantir la clarté pour toutes les personnes impliquées.
+
+109
+00:04:59,370 --> 00:05:02,130
+Impliquez les parties prenantes qui travaillent
+
+110
+00:05:02,130 --> 00:05:06,075
+quotidiennement sur le processus pour obtenir des informations précieuses et garantir l'exactitude.
+
+111
+00:05:06,075 --> 00:05:07,950
+Préparez-vous à mettre
+
+112
+00:05:07,950 --> 00:05:10,730
+régulièrement à jour vos cartes, car les processus peuvent changer au fil du temps,
+
+113
+00:05:10,730 --> 00:05:12,590
+et utilisez des étiquettes claires pour
+
+114
+00:05:12,590 --> 00:05:15,690
+chaque étape et chaque point de décision afin d'éviter toute confusion.
+
+115
+00:05:15,690 --> 00:05:17,550
+Lors de la cartographie des processus,
+
+116
+00:05:17,550 --> 00:05:19,350
+les analystes commerciaux doivent suivre
+
+117
+00:05:19,350 --> 00:05:21,630
+une liste de contrôle pour garantir leur efficacité.
+
+118
+00:05:21,630 --> 00:05:25,390
+Commencez par définir l'objectif de l'exercice de cartographie,
+
+119
+00:05:25,390 --> 00:05:27,390
+qu'il s'agisse d'améliorer l'efficacité, de
+
+120
+00:05:27,390 --> 00:05:30,890
+former de nouveaux employés ou d'identifier les goulots d'étranglement.
+
+121
+00:05:30,890 --> 00:05:32,850
+Impliquez les parties prenantes concernées des
+
+122
+00:05:32,850 --> 00:05:36,055
+différents départements pour obtenir des informations complètes.
+
+123
+00:05:36,055 --> 00:05:39,420
+Identifiez les points de départ et d'arrivée du processus
+
+124
+00:05:39,420 --> 00:05:42,810
+afin d'en définir la portée et d'assurer une compréhension mutuelle.
+
+125
+00:05:42,810 --> 00:05:46,380
+Divisez le processus en toutes les étapes pertinentes. Il peut être crucial d'
+
+126
+00:05:46,380 --> 00:05:49,880
+éviter les omissions car même les tâches mineures peuvent être cruciales.
+
+127
+00:05:49,880 --> 00:05:53,460
+Utilisez
+
+128
+00:05:53,460 --> 00:05:55,480
+régulièrement des notations standard, telles que BPMN ou UML, pour garantir la
+
+129
+00:05:55,480 --> 00:05:57,890
+clarté et la facilité d'interprétation.
+
+130
+00:05:57,890 --> 00:06:00,420
+Enfin, assurez-vous que la carte des processus est
+
+131
+00:06:00,420 --> 00:06:03,220
+visuellement claire en utilisant des formes, des
+
+132
+00:06:03,220 --> 00:06:05,360
+couleurs et des lignes appropriées pour
+
+133
+00:06:05,360 --> 00:06:08,160
+différencier les tâches, les décisions et les flux.
+
+134
+00:06:08,160 --> 00:06:10,220
+Dans cette vidéo, vous avez appris
+
+135
+00:06:10,220 --> 00:06:11,900
+qu'un processus métier se compose
+
+136
+00:06:11,900 --> 00:06:13,360
+d'étapes et d'une organisation nécessaires
+
+137
+00:06:13,360 --> 00:06:15,755
+pour atteindre un objectif spécifique.
+
+138
+00:06:15,755 --> 00:06:17,620
+La cartographie de ces processus est
+
+139
+00:06:17,620 --> 00:06:20,060
+essentielle pour comprendre les opérations,
+
+140
+00:06:20,060 --> 00:06:21,880
+identifier les inefficacités
+
+141
+00:06:21,880 --> 00:06:24,160
+et aligner les différents services.
+
+142
+00:06:24,160 --> 00:06:26,280
+Les avantages de la cartographie des processus
+
+143
+00:06:26,280 --> 00:06:29,060
+incluent une meilleure compréhension des tâches, la détection
+
+144
+00:06:29,060 --> 00:06:31,980
+des retards, la garantie de la cohérence, la
+
+145
+00:06:31,980 --> 00:06:33,460
+simplification de l'entraînement
+
+146
+00:06:33,460 --> 00:06:35,750
+et l'amélioration des performances.
+
+147
+00:06:35,750 --> 00:06:39,360
+Pour cartographier un processus, identifiez le processus spécifique,
+
+148
+00:06:39,360 --> 00:06:42,865
+collectez des informations, définissez les points de départ et d'arrivée,
+
+149
+00:06:42,865 --> 00:06:44,760
+répartissez les tâches, attribuez des
+
+150
+00:06:44,760 --> 00:06:46,340
+responsabilités et choisissez
+
+151
+00:06:46,340 --> 00:06:48,440
+un outil de mappage tel que Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart ou BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Utilisez des étiquettes claires et une clarté visuelle pour rendre
+
+154
+00:06:54,240 --> 00:06:56,300
+la carte compréhensible et
+
+155
+00:06:56,300 --> 00:06:59,380
+révisez-la régulièrement pour y intégrer les modifications.

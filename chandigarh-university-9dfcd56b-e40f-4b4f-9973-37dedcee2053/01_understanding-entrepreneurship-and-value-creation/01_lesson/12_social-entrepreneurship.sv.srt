@@ -1,0 +1,811 @@
+1
+00:00:11,160 --> 00:00:14,410
+Strategier för socialt entreprenörskap,
+
+2
+00:00:14,410 --> 00:00:16,380
+även kallat social innovation och ekoprenörskap,
+
+3
+00:00:16,380 --> 00:00:17,640
+får stor uppmärksamhet i områdena
+
+4
+00:00:17,640 --> 00:00:19,870
+hållbar affärsverksamhet och hållbar utveckling.
+
+5
+00:00:19,870 --> 00:00:22,149
+Vad är socialt entreprenörskap?
+
+6
+00:00:22,149 --> 00:00:24,095
+Tja, en användbar utgångspunkt
+
+7
+00:00:24,095 --> 00:00:25,550
+är definitionen som tillhandahålls av
+
+8
+00:00:25,550 --> 00:00:27,230
+Wendy Phillips och kollegor i
+
+9
+00:00:27,230 --> 00:00:29,810
+deras artikel i Group and Organization Management.
+
+10
+00:00:29,810 --> 00:00:32,900
+”Den underliggande drivkraften för socialt entreprenörskap är
+
+11
+00:00:32,900 --> 00:00:34,520
+skapandet av socialt värde i
+
+12
+00:00:34,520 --> 00:00:36,875
+motsats till personlig eller aktieägarförmögenhet.
+
+13
+00:00:36,875 --> 00:00:39,650
+Aktiviteten för sådan social skapelse
+
+14
+00:00:39,650 --> 00:00:42,200
+kännetecknas av mönsterbrytande förändring eller innovation
+
+15
+00:00:42,200 --> 00:00:44,630
+genom att skapa nya kombinationer av
+
+16
+00:00:44,630 --> 00:00:45,920
+till exempel produkter,
+
+17
+00:00:45,920 --> 00:00:48,830
+tjänster, organisation eller produktion.
+
+18
+00:00:48,830 --> 00:00:52,400
+Som förändringsagenter utnyttjar sociala entreprenörer
+
+19
+00:00:52,400 --> 00:00:54,380
+innovation på systemnivå för att
+
+20
+00:00:54,380 --> 00:00:57,469
+åstadkomma en förändring i social jämvikt.
+
+21
+00:00:57,469 --> 00:01:00,440
+Detta citat pekar på flera element som
+
+22
+00:01:00,440 --> 00:01:03,415
+dyker upp i diskussioner om socialt entreprenörskap.
+
+23
+00:01:03,415 --> 00:01:06,085
+Först
+
+24
+00:01:06,085 --> 00:01:08,780
+definierar begreppen innovation, kreativitet och nyhet ämnet.
+
+25
+00:01:08,780 --> 00:01:11,840
+Liksom det bredare området entreprenörskapsstudier
+
+26
+00:01:13,820 --> 00:01:16,430
+tenderar diskussioner om socialt entreprenörskap att kretsa kring berättelser om begåvade,
+
+27
+00:01:16,430 --> 00:01:19,520
+kreativa, drivna individer som spricker genom
+
+28
+00:01:19,520 --> 00:01:21,500
+tidigare svårlösta problem genom
+
+29
+00:01:21,500 --> 00:01:24,475
+ren viljestyrka och kreativt geni.
+
+30
+00:01:27,125 --> 00:01:29,450
+För det andra
+
+31
+00:01:29,450 --> 00:01:31,505
+genomsyrar en optimistisk, nästan utopisk ton diskussioner om socialt entreprenörskap.
+
+32
+00:01:31,505 --> 00:01:34,355
+Det finns en hel del spänning kring idén om att
+
+33
+00:01:34,355 --> 00:01:37,250
+släppa loss entreprenörsaktiviteter snarare än att
+
+34
+00:01:37,250 --> 00:01:39,155
+till exempel tillhandahålla statligt stöd
+
+35
+00:01:39,155 --> 00:01:41,615
+kan lösa de stora problemen med fattigdom,
+
+36
+00:01:41,615 --> 00:01:44,045
+ekologisk förödelse och liknande.
+
+37
+00:01:46,715 --> 00:01:48,830
+För det tredje, allierad med ovanstående,
+
+38
+00:01:48,830 --> 00:01:51,755
+sägs den sociala entreprenören
+
+39
+00:01:51,755 --> 00:01:53,210
+kanalisera missnöje och otålighet
+
+40
+00:01:53,210 --> 00:01:55,550
+med handlingarna och förmågorna hos
+
+41
+00:01:55,550 --> 00:01:58,850
+både vinstmaximerande företag och ideella statliga och
+
+42
+00:01:58,850 --> 00:02:01,790
+icke-statliga myndigheter för att ta itu med sociala och ekologiska frågor.
+
+43
+00:02:01,790 --> 00:02:04,010
+Socialt entreprenörskap ses
+
+44
+00:02:04,010 --> 00:02:05,885
+som något av en dygdig hybrid, som
+
+45
+00:02:05,885 --> 00:02:08,300
+kombinerar entreprenörernas kreativitet,
+
+46
+00:02:08,300 --> 00:02:10,790
+energin i en marknadsbaserad ekonomisk modell
+
+47
+00:02:10,790 --> 00:02:12,185
+och den sociala oro,
+
+48
+00:02:12,185 --> 00:02:13,400
+som mer traditionellt är
+
+49
+00:02:13,400 --> 00:02:16,165
+fokus för den ideella sektorn.
+
+50
+00:02:16,165 --> 00:02:18,600
+Som Dacin och kollegor har skrivit,
+
+51
+00:02:18,600 --> 00:02:20,030
+”Det växande tilltalet av
+
+52
+00:02:20,030 --> 00:02:24,020
+socialt entreprenörskap verkar vara särskilt starkt
+
+53
+00:02:24,020 --> 00:02:26,245
+bland en grupp socialt medvetna människor
+
+54
+00:02:26,245 --> 00:02:28,910
+som har blivit mer skeptiska till
+
+55
+00:02:28,910 --> 00:02:30,890
+regeringarnas och företagens förmåga att
+
+56
+00:02:30,890 --> 00:02:32,360
+meningsfullt ta itu med pressande
+
+57
+00:02:32,360 --> 00:02:34,130
+sociala problem som fattigdom,
+
+58
+00:02:34,130 --> 00:02:37,250
+social utslagning och miljö.”
+
+59
+00:02:37,250 --> 00:02:39,365
+I de flesta diskussioner då,
+
+60
+00:02:39,365 --> 00:02:41,060
+det finns en de-betoning av
+
+61
+00:02:41,060 --> 00:02:42,725
+personlig eller aktieägares förmögenhet
+
+62
+00:02:42,725 --> 00:02:44,240
+som allt-och-slut-alla
+
+63
+00:02:44,240 --> 00:02:46,160
+affärer och ett privilegiering av
+
+64
+00:02:46,160 --> 00:02:49,915
+socialt värdeskapande över det finansiella.
+
+65
+00:02:52,955 --> 00:02:54,860
+Som Wendy Phillips och kollegor har observerat,
+
+66
+00:02:54,860 --> 00:02:56,630
+socialt entreprenörskap kastade
+
+67
+00:02:56,630 --> 00:02:58,550
+hållbarhetsdebatten lite
+
+68
+00:02:58,550 --> 00:03:00,739
+annorlunda än både klassiska föreställningar om företag och entreprenörskap.
+
+69
+00:03:00,739 --> 00:03:03,170
+Det representerar också något som
+
+70
+00:03:03,170 --> 00:03:05,480
+skiljer sig från företagens sociala ansvar,
+
+71
+00:03:05,480 --> 00:03:07,915
+som vi tittade på i en tidigare video.
+
+72
+00:03:07,915 --> 00:03:10,010
+För medan CSR främjar
+
+73
+00:03:10,010 --> 00:03:12,050
+praxis hos ett företag som tar hand om
+
+74
+00:03:12,050 --> 00:03:14,060
+sociala eller miljömässiga frågor
+
+75
+00:03:14,060 --> 00:03:16,414
+och bredare intressentintressen,
+
+76
+00:03:16,414 --> 00:03:18,410
+är det fortfarande knutet till vinstmotivet
+
+77
+00:03:18,410 --> 00:03:21,080
+som det primära och övergripande målet.
+
+78
+00:03:24,530 --> 00:03:26,420
+Trots denna skillnad, för Philips och hennes medförfattare,
+
+79
+00:03:26,420 --> 00:03:27,845
+socialt entreprenörskap har fortfarande
+
+80
+00:03:27,845 --> 00:03:30,770
+några användbara saker att bidra
+
+81
+00:03:30,770 --> 00:03:33,200
+med, även till vinstmaximerande företag som vill maximera
+
+82
+00:03:33,200 --> 00:03:35,200
+den strategiska och sociala effekten av sina CSR-strategier.
+
+83
+00:03:35,200 --> 00:03:37,160
+”Det som är uppenbart är
+
+84
+00:03:37,160 --> 00:03:39,140
+den enorma outnyttjade möjlighet
+
+85
+00:03:39,140 --> 00:03:42,200
+som social innovation ger företag.
+
+86
+00:03:42,200 --> 00:03:44,450
+Om chefer för organisationer ska
+
+87
+00:03:44,450 --> 00:03:46,970
+leverera mer värde från deras CSR,
+
+88
+00:03:46,970 --> 00:03:49,340
+måste de förstå hur de bättre kan integrera
+
+89
+00:03:49,340 --> 00:03:52,405
+sociala innovationer i sina CSR-agendor,
+
+90
+00:03:52,405 --> 00:03:54,270
+potentiellt lära av studier av
+
+91
+00:03:54,270 --> 00:03:56,510
+sociala entreprenörer som strävar efter att hantera
+
+92
+00:03:56,510 --> 00:03:58,130
+dualiteten att tillämpa
+
+93
+00:03:58,130 --> 00:04:01,840
+en affärsmetod för att få till stånd ett socialt resultat. Det
+
+94
+00:04:04,760 --> 00:04:08,645
+som också är uppenbart är att socialt entreprenörskap
+
+95
+00:04:08,645 --> 00:04:10,160
+representerar något annat än
+
+96
+00:04:10,160 --> 00:04:12,695
+den traditionella icke-vinstdrivande sektorn.
+
+97
+00:04:12,695 --> 00:04:14,930
+Socialt entreprenörskap är fortfarande
+
+98
+00:04:14,930 --> 00:04:17,195
+inbäddat i en marknadsrationalitet.
+
+99
+00:04:17,195 --> 00:04:19,850
+Ja, det kan sträva efter en annan balans mellan
+
+100
+00:04:19,850 --> 00:04:21,230
+socialt och ekonomiskt värde än det
+
+101
+00:04:21,230 --> 00:04:24,435
+vinstmaximerande samarbetet, men
+
+102
+00:04:24,435 --> 00:04:25,550
+det syftar fortfarande till att leverera
+
+103
+00:04:25,550 --> 00:04:27,620
+socialt värde samtidigt som det genererar
+
+104
+00:04:27,620 --> 00:04:29,750
+tillräcklig monetär avkastning för att göra
+
+105
+00:04:29,750 --> 00:04:33,605
+strävan till ett minimum ekonomiskt hållbar.
+
+106
+00:04:33,605 --> 00:04:36,190
+Med tanke på kombinationen av affärs-
+
+107
+00:04:36,190 --> 00:04:37,670
+, entreprenörs- och
+
+108
+00:04:37,670 --> 00:04:39,770
+sociala miljöhänsyn, färdigheter
+
+109
+00:04:39,770 --> 00:04:41,405
+och värderingar som det balanserar, är det
+
+110
+00:04:41,405 --> 00:04:43,640
+förmodligen inte förvånande att det inte
+
+111
+00:04:43,640 --> 00:04:44,930
+bara finns en modell över
+
+112
+00:04:44,930 --> 00:04:47,800
+ett framgångsrikt socialt entreprenörskap kan se ut.
+
+113
+00:04:51,815 --> 00:04:54,680
+Liz Walley och David Taylor har ritat en användbar topologi,
+
+114
+00:04:54,680 --> 00:04:56,930
+olika strategiska inriktningar beroende på
+
+115
+00:04:56,930 --> 00:04:59,645
+ekonomisk hållbarhetsfokus och svar på strukturella förhållanden.
+
+116
+00:04:59,645 --> 00:05:02,645
+Den ad hoc sociala entreprenören
+
+117
+00:05:02,645 --> 00:05:05,525
+är en oavsiktlig grön entreprenör.
+
+118
+00:05:05,525 --> 00:05:08,555
+Deras drivkraft är finansiell snarare än värderingsdriven.
+
+119
+00:05:08,555 --> 00:05:10,460
+Även om de påverkas mest av
+
+120
+00:05:10,460 --> 00:05:12,920
+mjuka strukturella förhållanden som vänner, familj
+
+121
+00:05:12,920 --> 00:05:16,190
+och personliga nätverk,
+
+122
+00:05:16,190 --> 00:05:17,330
+verkar dessa sociala entreprenörer falla i
+
+123
+00:05:17,330 --> 00:05:20,674
+sociala eller miljömässiga affärsmöjligheter.
+
+124
+00:05:20,674 --> 00:05:23,390
+Den innovativa opportunisten.
+
+125
+00:05:23,390 --> 00:05:24,860
+Mycket påverkad främst av
+
+126
+00:05:24,860 --> 00:05:26,600
+strukturella finansiella drivkrafter
+
+127
+00:05:26,600 --> 00:05:28,870
+som statliga incitament och reglering.
+
+128
+00:05:28,870 --> 00:05:31,910
+Baserat på en möjlighet att använda innovativa processer eller
+
+129
+00:05:31,910 --> 00:05:33,470
+teknik för att dra nytta av
+
+130
+00:05:33,470 --> 00:05:36,850
+en ny social eller miljömässig regel eller krav.
+
+131
+00:05:36,850 --> 00:05:39,150
+Den etiska mavericken.
+
+132
+00:05:39,150 --> 00:05:41,240
+Dessa kännetecknas främst av
+
+133
+00:05:41,240 --> 00:05:43,529
+deras starka hållbarhetsorientering
+
+134
+00:05:43,529 --> 00:05:45,590
+och deras mjuka strukturella inflytande som
+
+135
+00:05:45,590 --> 00:05:48,530
+främst kommer från vänner, familj, personliga nätverk.
+
+136
+00:05:48,530 --> 00:05:50,060
+Denna typ av sociala
+
+137
+00:05:50,060 --> 00:05:51,830
+entreprenörer är mer benägna att starta
+
+138
+00:05:51,830 --> 00:05:53,630
+alternativa företag för att verka i
+
+139
+00:05:53,630 --> 00:05:57,280
+utrymmen och utkanter av det vanliga affärssamhället.
+
+140
+00:05:57,280 --> 00:05:59,835
+Den visionära mästaren.
+
+141
+00:05:59,835 --> 00:06:03,200
+Dessa är potentiellt transformativa sociala entreprenörer som
+
+142
+00:06:03,200 --> 00:06:05,780
+drivs både av ett starkt visionärt engagemang för
+
+143
+00:06:05,780 --> 00:06:08,150
+hållbarhet och ett uppdrag att förändra
+
+144
+00:06:08,150 --> 00:06:09,350
+de strukturella förhållandena i
+
+145
+00:06:09,350 --> 00:06:12,870
+samhället för att manifestera sin vision.
+
+146
+00:06:20,450 --> 00:06:22,460
+Trots denna fyrvägstopologi
+
+147
+00:06:22,460 --> 00:06:24,040
+av socialt entreprenörskap är
+
+148
+00:06:24,040 --> 00:06:25,445
+det dominerande övergripande fokuset på
+
+149
+00:06:25,445 --> 00:06:27,440
+idén om den sociala entreprenören
+
+150
+00:06:27,440 --> 00:06:29,780
+som visionär mästare,
+
+151
+00:06:29,780 --> 00:06:31,820
+heroiska, världsförändrande,
+
+152
+00:06:31,820 --> 00:06:32,930
+regelbrytande, fattigdom eller klimatförändringslösande
+
+153
+00:06:32,930 --> 00:06:35,865
+aktörer som har fått mest uppmärksamhet i media och regering och mest kritik.
+
+154
+00:06:41,480 --> 00:06:43,100
+Kritiker har argumenterat för denna roll till
+
+155
+00:06:43,100 --> 00:06:45,395
+social entreprenör som en messiansk frälsare,
+
+156
+00:06:45,395 --> 00:06:48,380
+en som genom individuell
+
+157
+00:06:48,380 --> 00:06:50,510
+entreprenörsdrift,
+
+158
+00:06:50,510 --> 00:06:53,155
+viljestyrka, karisma och obestridlig etisk beslutsamhet
+
+159
+00:06:53,155 --> 00:06:54,440
+kan lösa svårlösta problem med fattigdom,
+
+160
+00:06:54,440 --> 00:06:56,790
+social utestängning, miljöförstörelse som varken regeringar eller företag har kunnat hantera.
+
+161
+00:06:59,430 --> 00:07:02,000
+Som Dacin och kollegor skriver,
+
+162
+00:07:02,000 --> 00:07:04,250
+”Ett antal inflytelserika organisationer och
+
+163
+00:07:04,250 --> 00:07:06,350
+föreningar främjar noggrant
+
+164
+00:07:06,350 --> 00:07:08,390
+socialt entreprenörskap genom att tillhandahålla
+
+165
+00:07:08,390 --> 00:07:10,895
+övertygande anekdotiska bevis på heroiska individer som förändrar världen.
+
+166
+00:07:10,895 --> 00:07:12,605
+Vem skulle kunna argumentera med bilderna av
+
+167
+00:07:12,605 --> 00:07:14,885
+altruistiska och passionerade individer som
+
+168
+00:07:14,885 --> 00:07:17,510
+skickligt fångats genom utmärkelser, filmer
+
+169
+00:07:17,510 --> 00:07:19,640
+och fallstudier som firades av
+
+170
+00:07:19,640 --> 00:07:22,130
+mäktiga mellanhänder som Ashoka,
+
+171
+00:07:22,130 --> 00:07:23,560
+Skoll-stiftelsen,
+
+172
+00:07:23,560 --> 00:07:26,755
+Schwab Foundation och Fast Company?”
+
+173
+00:07:26,755 --> 00:07:29,200
+Även om det är användbart som ett sätt att
+
+174
+00:07:29,200 --> 00:07:31,764
+främja och humanisera socialt entreprenörskap,
+
+175
+00:07:34,570 --> 00:07:36,700
+representerar den messianska individualistiska idén om den sociala entreprenören
+
+176
+00:07:36,700 --> 00:07:39,680
+ett misslyckande med att tillämpa kritiska resonemang på ämnet.
+
+177
+00:07:39,680 --> 00:07:41,710
+Detta misslyckande riskerar att reproducera
+
+178
+00:07:41,710 --> 00:07:43,795
+ett antal problematiska effekter.
+
+179
+00:07:43,795 --> 00:07:46,150
+Dessa inkluderar förskjutande argument för
+
+180
+00:07:46,150 --> 00:07:48,535
+mer strukturella eller systemiska förändringar
+
+181
+00:07:48,535 --> 00:07:51,400
+i samhällets politiska ekonomiska ordning.
+
+182
+00:07:51,400 --> 00:07:53,050
+Varför trots allt driva på
+
+183
+00:07:53,050 --> 00:07:56,050
+smärtsamma strukturella eller ekonomiska förändringar när den ensamma,
+
+184
+00:07:56,050 --> 00:07:57,820
+heroiska sociala entreprenören kan
+
+185
+00:07:57,820 --> 00:08:00,310
+lösa fattigdom eller rädda miljön.
+
+186
+00:08:00,310 --> 00:08:03,040
+För det andra, agera som en ursäkt
+
+187
+00:08:03,040 --> 00:08:04,850
+för marknaden och för kapitalismen,
+
+188
+00:08:04,850 --> 00:08:07,140
+ompositionera dem som krafter
+
+189
+00:08:07,140 --> 00:08:08,950
+för socialt gott genom denna figur
+
+190
+00:08:08,950 --> 00:08:10,840
+av den heroiska sociala entreprenören som
+
+191
+00:08:10,840 --> 00:08:13,285
+balanserar vinst och det sociala.
+
+192
+00:08:13,285 --> 00:08:16,120
+Till sist, det firar också
+
+193
+00:08:16,120 --> 00:08:18,474
+individualism hos sociala entreprenörer.
+
+194
+00:08:20,170 --> 00:08:23,530
+Som Paul Light hävdar,
+
+195
+00:08:23,530 --> 00:08:25,180
+”Socialt entreprenörskap har kommit att vara synonymt med
+
+196
+00:08:25,180 --> 00:08:26,830
+den enskilda visionären -
+
+197
+00:08:26,830 --> 00:08:28,855
+risktagaren som går emot
+
+198
+00:08:28,855 --> 00:08:31,405
+tidvattnet för att starta en ny organisation för att skapa dramatisk social förändring.
+
+199
+00:08:31,405 --> 00:08:34,180
+Problemet med att fokusera så mycket uppmärksamhet på
+
+200
+00:08:34,180 --> 00:08:36,790
+den enskilda entreprenören är att det försummar
+
+201
+00:08:36,790 --> 00:08:39,400
+att känna igen och stödja tusentals andra individer
+
+202
+00:08:39,400 --> 00:08:41,140
+, grupper och organisationer som
+
+203
+00:08:41,140 --> 00:08:44,660
+skapar lösningar på problem runt om i världen.

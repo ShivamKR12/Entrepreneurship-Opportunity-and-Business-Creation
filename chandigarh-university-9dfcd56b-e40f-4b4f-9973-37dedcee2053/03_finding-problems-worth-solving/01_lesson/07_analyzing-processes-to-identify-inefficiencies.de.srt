@@ -1,0 +1,691 @@
+1
+00:00:04,340 --> 00:00:07,215
+Willkommen bei der Analyse von Prozessen
+
+2
+00:00:07,215 --> 00:00:09,610
+zur Identifizierung von Ineffizienzen.
+
+3
+00:00:09,610 --> 00:00:11,560
+Nachdem Sie sich dieses Video angesehen
+
+4
+00:00:11,560 --> 00:00:14,680
+haben, können Sie die häufigsten Ineffizienzen in
+
+5
+00:00:14,680 --> 00:00:17,080
+Geschäftsprozessen identifizieren und erklären,
+
+6
+00:00:17,080 --> 00:00:19,240
+wie Geschäftsprozesse analysiert,
+
+7
+00:00:19,240 --> 00:00:22,685
+Ineffizienzen identifiziert und behoben werden können.
+
+8
+00:00:22,685 --> 00:00:25,830
+Stellen Sie sich ein Unternehmen vor, das langsam voranschreitet,
+
+9
+00:00:25,830 --> 00:00:28,690
+genau wie beim Laufen auf einem Laufband, und es geht nirgendwohin schnell.
+
+10
+00:00:28,690 --> 00:00:30,370
+Wenn der Fortschritt langsam voranschreitet, ist
+
+11
+00:00:30,370 --> 00:00:32,850
+es möglicherweise an der Zeit, dass das Unternehmen
+
+12
+00:00:32,850 --> 00:00:34,630
+seine Prozesse überprüft und
+
+13
+00:00:34,630 --> 00:00:37,130
+Ineffizienzen aufdeckt, die sie behindern könnten.
+
+14
+00:00:37,130 --> 00:00:38,710
+Lassen Sie uns einige der
+
+15
+00:00:38,710 --> 00:00:41,530
+häufigsten Ineffizienzen in Geschäftsprozessen untersuchen.
+
+16
+00:00:41,530 --> 00:00:43,790
+Eine der häufigsten Ineffizienzen
+
+17
+00:00:43,790 --> 00:00:45,250
+sind redundante Prozesse,
+
+18
+00:00:45,250 --> 00:00:48,860
+unnötige Schritte oder Aufgaben, die keinen Mehrwert bieten.
+
+19
+00:00:48,860 --> 00:00:51,770
+Zum Beispiel, wenn mehrere Genehmigungen
+
+20
+00:00:51,770 --> 00:00:53,755
+für eine Aufgabe erforderlich sind, obwohl eine ausreichen würde.
+
+21
+00:00:53,755 --> 00:00:55,750
+Als nächstes kommen Engpässe.
+
+22
+00:00:55,750 --> 00:00:57,990
+Dies sind Punkte im Prozess, an denen der Fluss
+
+23
+00:00:57,990 --> 00:01:01,290
+aufgrund begrenzter Kapazitäten oder Ressourcen verlangsamt wird.
+
+24
+00:01:01,290 --> 00:01:03,990
+Instanz
+
+25
+00:01:03,990 --> 00:01:06,205
+kann ein langsamer Genehmigungsprozess die Projektzeitpläne verzögern.
+
+26
+00:01:06,205 --> 00:01:09,790
+Probleme entstehen, wenn Aufgaben viele Hände wechseln.
+
+27
+00:01:09,790 --> 00:01:12,510
+Die Übertragung von Aufgaben zwischen mehreren Personen oder
+
+28
+00:01:12,510 --> 00:01:16,250
+Abteilungen kann zu Missverständnissen und Verzögerungen führen.
+
+29
+00:01:16,250 --> 00:01:19,630
+Beispiel: Ein Kundenauftrag, der
+
+30
+00:01:19,630 --> 00:01:21,650
+vor der Erfüllung von mehreren Abteilungen bestätigt werden muss, verzögert
+
+31
+00:01:21,650 --> 00:01:23,405
+sich wahrscheinlich.
+
+32
+00:01:23,405 --> 00:01:26,460
+Inkonsistente Verfahren und Praktiken in
+
+33
+00:01:26,460 --> 00:01:30,140
+verschiedenen Teams oder Abteilungen können ebenfalls zu Verwirrung führen.
+
+34
+00:01:30,140 --> 00:01:32,540
+Beispielsweise
+
+35
+00:01:32,540 --> 00:01:35,840
+können unterschiedliche Formate für die teamübergreifende Berichterstattung zu Fehlern führen.
+
+36
+00:01:35,840 --> 00:01:38,340
+Schlechte Kommunikation, oft
+
+37
+00:01:38,340 --> 00:01:40,540
+aufgrund ineffektiver Kommunikationskanäle,
+
+38
+00:01:40,540 --> 00:01:42,360
+kann zu Missverständnissen und
+
+39
+00:01:42,360 --> 00:01:44,300
+Verzögerungen im Informationsfluss führen.
+
+40
+00:01:44,300 --> 00:01:46,580
+Instanz
+
+41
+00:01:46,580 --> 00:01:49,380
+werden wichtige Updates nicht umgehend zwischen den Teammitgliedern geteilt. Wenn Sie
+
+42
+00:01:49,380 --> 00:01:51,960
+sich stark auf manuelle Aufgaben verlassen, kann
+
+43
+00:01:51,960 --> 00:01:53,240
+dies die Wahrscheinlichkeit von
+
+44
+00:01:53,240 --> 00:01:55,240
+Fehlern erhöhen und den Betrieb verlangsamen.
+
+45
+00:01:55,240 --> 00:01:57,900
+Zum Beispiel die manuelle Eingabe von Daten
+
+46
+00:01:57,900 --> 00:02:01,435
+in Tabellenkalkulationen, anstatt automatisierte Systeme zu verwenden.
+
+47
+00:02:01,435 --> 00:02:04,130
+Darüber hinaus
+
+48
+00:02:04,130 --> 00:02:06,530
+können Mitarbeiter, die nicht richtig geschult sind, mit Prozessen zu kämpfen haben,
+
+49
+00:02:06,530 --> 00:02:09,095
+was zu Fehlern und Ineffizienzen führt.
+
+50
+00:02:09,095 --> 00:02:11,570
+Beispielsweise fehlt es neuen Mitarbeitern möglicherweise an
+
+51
+00:02:11,570 --> 00:02:13,210
+Wissen über bestimmte
+
+52
+00:02:13,210 --> 00:02:15,030
+Softwaretools, die in ihren Rollen verwendet werden.
+
+53
+00:02:15,030 --> 00:02:18,510
+Schließlich
+
+54
+00:02:18,510 --> 00:02:21,610
+ist es ohne klare Kennzahlen zur Erfolgsmessung schwierig zu erkennen, wo Verbesserungen vorgenommen werden können. Wenn Sie
+
+55
+00:02:21,610 --> 00:02:25,010
+beispielsweise Projektzeitpläne und
+
+56
+00:02:25,010 --> 00:02:26,810
+Budgets nicht verfolgen, kann dies dazu führen, dass
+
+57
+00:02:26,810 --> 00:02:30,230
+Termine nicht eingehalten werden, ohne den zugrunde liegenden Grund zu verstehen. Die
+
+58
+00:02:30,230 --> 00:02:33,810
+Analyse von Geschäftsprozessen hilft Unternehmen dabei,
+
+59
+00:02:33,810 --> 00:02:35,490
+Bereiche zu identifizieren, in denen sie
+
+60
+00:02:35,490 --> 00:02:37,970
+Effizienz und Effektivität verbessern können.
+
+61
+00:02:37,970 --> 00:02:41,130
+Durch die Rationalisierung von Prozessen können Unternehmen
+
+62
+00:02:41,130 --> 00:02:45,310
+Kosten senken und Geld für unnötige Ausgaben sparen.
+
+63
+00:02:45,310 --> 00:02:48,545
+Effiziente Prozesse ermöglichen es den Mitarbeitern, sich auf
+
+64
+00:02:48,545 --> 00:02:52,310
+wertschöpfende Aktivitäten zu konzentrieren, anstatt sich wiederholende Aufgaben zu erledigen.
+
+65
+00:02:52,310 --> 00:02:55,290
+Dies führt zu schnelleren und genaueren Ergebnissen
+
+66
+00:02:55,290 --> 00:02:57,995
+und letztendlich zu zufriedeneren Kunden.
+
+67
+00:02:57,995 --> 00:03:00,340
+Lassen Sie uns untersuchen, wie
+
+68
+00:03:00,340 --> 00:03:03,400
+Geschäftsprozesse analysiert werden können, um Ineffizienzen zu identifizieren.
+
+69
+00:03:03,400 --> 00:03:07,320
+Identifizieren Sie zunächst den Prozess, den Sie analysieren möchten.
+
+70
+00:03:07,320 --> 00:03:10,500
+Wählen Sie zunächst einen bestimmten Geschäftsprozess aus
+
+71
+00:03:10,500 --> 00:03:11,950
+, den Sie verbessern möchten.
+
+72
+00:03:11,950 --> 00:03:13,480
+Es kann alles sein, von der
+
+73
+00:03:13,480 --> 00:03:16,865
+Auftragsabwicklung bis hin zum Onboarding von Mitarbeitern.
+
+74
+00:03:16,865 --> 00:03:19,340
+Ordnen Sie als Nächstes den Prozess zu.
+
+75
+00:03:19,340 --> 00:03:21,760
+Erstellen Sie eine visuelle Darstellung
+
+76
+00:03:21,760 --> 00:03:24,880
+des Prozesses mithilfe von Flussdiagrammen oder Diagrammen.
+
+77
+00:03:24,880 --> 00:03:27,860
+Dies hilft Ihnen, jeden Schritt klar zu sehen.
+
+78
+00:03:27,860 --> 00:03:30,720
+Beispielsweise
+
+79
+00:03:30,720 --> 00:03:32,900
+könnten Sie im Kundenbestellprozess ein Flussdiagramm erstellen, das zeigt,
+
+80
+00:03:32,900 --> 00:03:35,880
+wie sich eine Bestellung von einem Schritt zum anderen bewegt.
+
+81
+00:03:35,880 --> 00:03:39,720
+Sammeln Sie Daten darüber, wie der Prozess derzeit abläuft.
+
+82
+00:03:39,720 --> 00:03:41,580
+Dies kann Kennzahlen
+
+83
+00:03:41,580 --> 00:03:43,800
+wie die für jeden Schritt benötigte Zeit, die
+
+84
+00:03:43,800 --> 00:03:45,820
+Anzahl der Fehler oder Defekte
+
+85
+00:03:45,820 --> 00:03:49,045
+und die mit jeder Aktivität verbundenen Kosten beinhalten.
+
+86
+00:03:49,045 --> 00:03:52,190
+Analysieren Sie dann den Prozessablauf.
+
+87
+00:03:52,190 --> 00:03:55,970
+Achten Sie auf Ineffizienzen wie Engpässe oder Verzögerungen.
+
+88
+00:03:55,970 --> 00:03:59,510
+Wenn Instanz die Zahlungsabwicklung zu lange dauert,
+
+89
+00:03:59,510 --> 00:04:01,530
+kann dies die Auftragsabwicklung verzögern und
+
+90
+00:04:01,530 --> 00:04:03,930
+zu unzufriedenen Kunden führen.
+
+91
+00:04:03,930 --> 00:04:07,370
+Identifizieren Sie redundante Schritte, die vermieden werden können.
+
+92
+00:04:07,370 --> 00:04:09,690
+Achten Sie auf verschwendete Ressourcen wie Zeit,
+
+93
+00:04:09,690 --> 00:04:12,490
+Geld oder Materialien, die nicht effektiv genutzt werden.
+
+94
+00:04:12,490 --> 00:04:15,170
+Zum Beispiel ist es
+
+95
+00:04:15,170 --> 00:04:17,210
+Geldverschwendung, mehr Inventar zu kaufen als verkauft wird. Die
+
+96
+00:04:17,210 --> 00:04:19,170
+Wartezeit zwischen den Schritten
+
+97
+00:04:19,170 --> 00:04:21,510
+kann als Ineffizienz angesehen werden. Das
+
+98
+00:04:21,510 --> 00:04:25,315
+Warten auf Genehmigungen kann den gesamten Prozess verlängern.
+
+99
+00:04:25,315 --> 00:04:28,020
+Binden Sie Prozessbeteiligte ein
+
+100
+00:04:28,020 --> 00:04:30,860
+, indem Sie Mitarbeiter einbeziehen, die innerhalb des Prozesses arbeiten.
+
+101
+00:04:30,860 --> 00:04:32,800
+Sie haben möglicherweise wertvolle
+
+102
+00:04:32,800 --> 00:04:35,060
+Erkenntnisse darüber, was gut funktioniert und was nicht.
+
+103
+00:04:35,060 --> 00:04:38,660
+Führen Sie Interviews oder Umfragen durch, um ihr Feedback einzuholen.
+
+104
+00:04:38,660 --> 00:04:41,540
+Sobald Sie Ineffizienzen identifiziert haben, überlegen Sie,
+
+105
+00:04:41,540 --> 00:04:43,740
+wie Sie diese verbessern können.
+
+106
+00:04:43,740 --> 00:04:46,680
+Zu den gängigen Strategien gehören Automatisierung
+
+107
+00:04:46,680 --> 00:04:48,855
+, Training und Rationalisierung.
+
+108
+00:04:48,855 --> 00:04:52,020
+Die Automatisierung beinhaltet die Implementierung von Softwaretools
+
+109
+00:04:52,020 --> 00:04:53,770
+, um bestimmte Schritte zu beschleunigen.
+
+110
+00:04:53,770 --> 00:04:56,640
+Beispielsweise
+
+111
+00:04:56,640 --> 00:04:58,840
+kann die Automatisierung der Zahlungsabwicklung Fehler reduzieren und Zeit sparen.
+
+112
+00:04:58,840 --> 00:05:01,260
+Bei der Training werden die Mitarbeiter
+
+113
+00:05:01,260 --> 00:05:02,540
+angemessen geschult,
+
+114
+00:05:02,540 --> 00:05:05,100
+um ihre Effizienz und Effektivität zu verbessern. Die
+
+115
+00:05:05,100 --> 00:05:07,800
+Rationalisierung von Schritten bedeutet,
+
+116
+00:05:07,800 --> 00:05:10,140
+unnötige Schritte zu vermeiden oder
+
+117
+00:05:10,140 --> 00:05:12,540
+Aufgaben zu kombinieren, um den Prozess zu beschleunigen.
+
+118
+00:05:12,540 --> 00:05:14,340
+Implementieren Sie Änderungen, indem
+
+119
+00:05:14,340 --> 00:05:16,620
+Sie Ihre Verbesserungsstrategien in die Tat umsetzen.
+
+120
+00:05:16,620 --> 00:05:18,580
+Stellen Sie sicher, dass Sie Änderungen
+
+121
+00:05:18,580 --> 00:05:21,080
+allen Beteiligten klar und deutlich mitteilen.
+
+122
+00:05:21,080 --> 00:05:25,240
+Überwachen Sie die Ergebnisse nach der Implementierung der Änderungen genau.
+
+123
+00:05:25,240 --> 00:05:27,560
+Erfassen Sie erneut Daten, um festzustellen, ob
+
+124
+00:05:27,560 --> 00:05:30,120
+Effizienz und Effektivität verbessert wurden.
+
+125
+00:05:30,120 --> 00:05:33,535
+Seien Sie bereit, bei Bedarf weitere Anpassungen vorzunehmen.
+
+126
+00:05:33,535 --> 00:05:37,205
+Schauen wir uns die Geschäftsprozessanalyse in Aktion an.
+
+127
+00:05:37,205 --> 00:05:40,230
+Stellen Sie sich ein kleines Online-Einzelhandelsunternehmen vor
+
+128
+00:05:40,230 --> 00:05:43,410
+, das sein Retourenbearbeitungssystem analysieren möchte.
+
+129
+00:05:43,410 --> 00:05:45,730
+So könnten sie es angehen.
+
+130
+00:05:45,730 --> 00:05:48,450
+Zunächst identifizieren sie den Prozess.
+
+131
+00:05:48,450 --> 00:05:52,150
+Das Rücksendebearbeitungssystem umfasst den Empfang von Rücksendungen, die
+
+132
+00:05:52,150 --> 00:05:54,670
+Inspektion von Artikeln, die Wiederauffüllung des Inventars
+
+133
+00:05:54,670 --> 00:05:56,530
+und die Erstattung von Rückerstattungen.
+
+134
+00:05:56,530 --> 00:05:58,930
+Als Nächstes bilden sie den Prozess ab.
+
+135
+00:05:58,930 --> 00:06:01,390
+Sie erstellen ein Flussdiagramm, das
+
+136
+00:06:01,390 --> 00:06:04,070
+jeden Schritt der Bearbeitung von Rücksendungen zeigt.
+
+137
+00:06:04,070 --> 00:06:05,830
+Anschließend sammeln sie Daten und
+
+138
+00:06:05,830 --> 00:06:08,690
+verfolgen, wie lange jeder Schritt im Durchschnitt dauert
+
+139
+00:06:08,690 --> 00:06:11,905
+und wie viele Rücksendungen wöchentlich bearbeitet werden.
+
+140
+00:06:11,905 --> 00:06:14,820
+Bei der Analyse des Prozessablaufs
+
+141
+00:06:14,820 --> 00:06:17,500
+stellen sie fest, dass die Inspektion von Artikeln
+
+142
+00:06:17,500 --> 00:06:20,300
+aufgrund des unzureichenden Personals länger dauert als erwartet.
+
+143
+00:06:20,300 --> 00:06:23,740
+Sie identifizieren Ineffizienzen, z. B. Artikel, die
+
+144
+00:06:23,740 --> 00:06:25,760
+aufgrund schlechter Beschreibungen auf
+
+145
+00:06:25,760 --> 00:06:28,340
+der Website zurückgegeben werden, was zu Unzufriedenheit führt.
+
+146
+00:06:28,340 --> 00:06:31,320
+Sie arbeiten mit Kundendienstmitarbeitern zusammen
+
+147
+00:06:31,320 --> 00:06:34,345
+, die auf häufig auftretende Probleme bei Rücksendungen hinweisen.
+
+148
+00:06:34,345 --> 00:06:37,320
+Um die festgestellten Ineffizienzen zu beheben,
+
+149
+00:06:37,320 --> 00:06:39,700
+entwickeln sie Verbesserungsstrategien.
+
+150
+00:06:39,700 --> 00:06:41,680
+Sie stellen in
+
+151
+00:06:41,680 --> 00:06:43,060
+Zeiten mit hoher Rendite saisonales Personal ein und
+
+152
+00:06:43,060 --> 00:06:46,300
+verbessern die Produktbeschreibungen auf ihrer Website.
+
+153
+00:06:46,510 --> 00:06:49,150
+Sie setzen die Änderungen um, indem sie den
+
+154
+00:06:49,150 --> 00:06:52,150
+Inhalt ihrer Website anpassen und zusätzliches Personal einstellen.
+
+155
+00:06:52,150 --> 00:06:54,490
+Schließlich überwachen und überprüfen sie
+
+156
+00:06:54,490 --> 00:06:57,370
+die Ergebnisse dieser Änderungen in den nächsten Monaten.
+
+157
+00:06:57,370 --> 00:07:00,050
+Sie stellen fest, dass sich die Bearbeitungszeiten für Rücksendungen
+
+158
+00:07:00,050 --> 00:07:01,630
+erheblich verbessert haben,
+
+159
+00:07:01,630 --> 00:07:04,110
+was zu zufriedeneren Kunden geführt hat.
+
+160
+00:07:07,190 --> 00:07:08,830
+In diesem Video haben Sie erfahren, dass einige
+
+161
+00:07:08,830 --> 00:07:12,280
+der häufigsten Ineffizienzen in
+
+162
+00:07:12,280 --> 00:07:15,830
+Geschäftsprozessen redundante Schritte, Engpässe,
+
+163
+00:07:15,830 --> 00:07:19,310
+wechselnde Aufgaben, Inkonsistenzen,
+
+164
+00:07:19,310 --> 00:07:22,370
+schlechte Kommunikation, fehleranfällige manuelle Aufgaben, mangelnde Training und unklare Kennzahlen sind. Die
+
+165
+00:07:22,370 --> 00:07:25,690
+Analyse von Geschäftsprozessen hilft Unternehmen dabei,
+
+166
+00:07:25,690 --> 00:07:27,470
+Bereiche zu identifizieren, in denen sie
+
+167
+00:07:27,470 --> 00:07:30,280
+Effizienz und Effektivität verbessern können. Die
+
+168
+00:07:30,280 --> 00:07:33,090
+Analyse von Geschäftsprozessen umfasst
+
+169
+00:07:33,090 --> 00:07:36,515
+die folgenden Schritte: Identifizieren Sie den Prozess,
+
+170
+00:07:36,515 --> 00:07:40,960
+bilden Sie den Prozess ab, sammeln Sie Daten über den aktuellen Betrieb,
+
+171
+00:07:40,960 --> 00:07:45,590
+analysieren Sie den Prozessablauf, binden Sie Prozessbeteiligte ein,
+
+172
+00:07:45,590 --> 00:07:49,870
+identifizieren Sie Verbesserungsstrategien, implementieren Sie Änderungen
+
+173
+00:07:49,870 --> 00:07:53,570
+und überwachen und überprüfen Sie die Ergebnisse.

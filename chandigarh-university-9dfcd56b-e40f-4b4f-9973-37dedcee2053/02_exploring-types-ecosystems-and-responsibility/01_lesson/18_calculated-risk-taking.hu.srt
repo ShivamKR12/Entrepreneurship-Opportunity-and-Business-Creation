@@ -1,0 +1,791 @@
+1
+00:00:05,588 --> 00:00:07,410
+Szia, üdvözlöm újra.
+
+2
+00:00:07,410 --> 00:00:10,090
+Vállalkozás indításáról szóló
+
+3
+00:00:10,090 --> 00:00:12,080
+kurzusunkon folytatjuk az önértékelés felé vezető utat.
+
+4
+00:00:12,080 --> 00:00:15,460
+Ebben a leckében arról fogunk beszélni, hogyan fogadja el a kockázatot. A
+
+5
+00:00:15,460 --> 00:00:17,920
+gondolkodásmód témájával foglalkoztunk, és arról, hogy
+
+6
+00:00:17,920 --> 00:00:20,920
+mi teszi általában egyedülállóvá a vállalkozót.
+
+7
+00:00:22,250 --> 00:00:23,590
+Az egyik: hajtják őket.
+
+8
+00:00:23,590 --> 00:00:25,930
+Másodszor, mély ipari ismeretekkel rendelkeznek.
+
+9
+00:00:25,930 --> 00:00:28,170
+És három, számított kockázatvállalók.
+
+10
+00:00:28,170 --> 00:00:32,430
+A lecke célja a kockázat szerepének meghatározása az új
+
+11
+00:00:32,430 --> 00:00:33,540
+vállalkozások létrehozásában.
+
+12
+00:00:33,540 --> 00:00:37,330
+A kockázat fedezésének témájában sokféleképpen járhat el.
+
+13
+00:00:37,330 --> 00:00:40,850
+Szeretek néhányra összpontosítani, amelyek szerintem nagyon fontosak lesznek számodra.
+
+14
+00:00:40,850 --> 00:00:45,540
+Az egyik, a meggondolatlanság elmélete és a számítás a kockázatvállalás tekintetében.
+
+15
+00:00:45,540 --> 00:00:48,830
+A második pont, amelyről beszélni fogunk, a kockázat versus jutalom. B@@
+
+16
+00:00:48,830 --> 00:00:52,870
+eszélni fogunk egy kicsit arról, hogyan határozhatja meg kényelmi szint
+
+17
+00:00:52,870 --> 00:00:54,110
+jét az új vállalkozás előrehaladtásakor.
+
+18
+00:00:54,110 --> 00:00:57,200
+És végül beszélgetni fogunk arról, hogyan csökkentheti kockázatát az
+
+19
+00:00:57,200 --> 00:00:59,260
+új vállalkozás megkezdésének folyamatát. Besz@@
+
+20
+00:00:59,260 --> 00:01:01,590
+éljünk ismét a meggondolatlanságról és
+
+21
+00:01:01,590 --> 00:01:03,770
+a számításról az üzletteremtés folyamatában.
+
+22
+00:01:03,770 --> 00:01:05,810
+Azt hiszem, ekkorra valószínűleg érzi,
+
+23
+00:01:05,810 --> 00:01:09,370
+mennyire fontos a megfelelő gondolkodásmód fejlesztése a sikeres vállalkozás elindításához.
+
+24
+00:01:09,370 --> 00:01:12,250
+Olyan sok különböző akadály akadályozhatja az
+
+25
+00:01:12,250 --> 00:01:14,090
+álmai vállalkozásával kapcsolatos intézkedéseket. Az
+
+26
+00:01:14,090 --> 00:01:16,020
+egyik, amiről rutinszerűen beszélnek, a kockáz
+
+27
+00:01:19,200 --> 00:01:22,520
+at, nem tudom megmondani, hányszor találkoztam potenciális vállalkozóval vagy ügyféllel, vagy talán valakivel, akinek valóban érdekes ötlete van.
+
+28
+00:01:22,520 --> 00:01:25,455
+Ennek ellenére úgy tűnik, hogy még mindig nem tudják leküzdeni az
+
+29
+00:01:25,455 --> 00:01:27,135
+előttük álló akadályokat, amikor kockázatról van szó.
+
+30
+00:01:27,135 --> 00:01:28,095
+Félnek a kudarctól,
+
+31
+00:01:28,095 --> 00:01:33,195
+félnek a pénzvesztéstől, félnek a sikertől.
+
+32
+00:01:33,195 --> 00:01:34,745
+Ez valami furcsa dolog.
+
+33
+00:01:34,745 --> 00:01:38,455
+A kockázat a vállalkozásalapítási folyamat rutinszerűen beszélt része.
+
+34
+00:01:38,455 --> 00:01:40,325
+A kockázattal való elégedettség kulc
+
+35
+00:01:40,325 --> 00:01:43,045
+sa a számított kockázatvállalás állapotába való áttérés.
+
+36
+00:01:43,045 --> 00:01:45,115
+Első lépés, azt akarom, hogy fontolja meg, ne légy túl érzelmes.
+
+37
+00:01:45,115 --> 00:01:48,205
+Nagyon szórakoztató lehet az első lépés
+
+38
+00:01:48,205 --> 00:01:49,175
+megtétele a vállalkozás létrehozásában egy epifánia után.
+
+39
+00:01:49,175 --> 00:01:49,890
+Igaz?
+
+40
+00:01:49,890 --> 00:01:53,440
+Lehet, hogy ez a nagyszerű üzleti ötlet támadt a zuhany alatt, vagy
+
+41
+00:01:53,440 --> 00:01:56,630
+éjjel ébren fekszel az ágyban, és kitaláltad a következő nagyszerű dolgot, amivel folytatni akarsz.
+
+42
+00:01:56,630 --> 00:01:59,190
+Nem léphet be ebbe a mezőbe bekapcsolva.
+
+43
+00:01:59,190 --> 00:02:01,970
+Szánjon időt arra, hogy megbizonyosodjon arról, hogy van cselekvé
+
+44
+00:02:01,970 --> 00:02:02,940
+si terve, és készen áll a folytatásra.
+
+45
+00:02:02,940 --> 00:02:06,350
+Nem akarsz most elkövetni azokat a hibákat, amelyek problémákat okoznak az úton, amint a
+
+46
+00:02:06,350 --> 00:02:09,060
+ragyogás elpusztítja ezt a nagyszerű új ötletet.
+
+47
+00:02:09,060 --> 00:02:09,780
+Második lépés.
+
+48
+00:02:09,780 --> 00:02:10,980
+Fejlessze ki ezt a tervet.
+
+49
+00:02:10,980 --> 00:02:14,000
+Ebben a kérdésben nem üzleti tervről vagy üzleti stratégiáról beszélek.
+
+50
+00:02:14,000 --> 00:02:16,150
+Inkább egyfajta életterv.
+
+51
+00:02:16,150 --> 00:02:18,606
+Nem fogok sablonként megadni Önt az ilyen típusú tervekhez.
+
+52
+00:02:18,606 --> 00:02:21,930
+De magában foglalhatja azokat a fontos mérföldköveket, amelyek lehetővé
+
+53
+00:02:21,930 --> 00:02:26,130
+teszik, hogy előrelépést érjen el céljai felé, miközben nem teszi életét teljes felfordulásba.
+
+54
+00:02:26,130 --> 00:02:27,250
+Harmadik lépés.
+
+55
+00:02:27,250 --> 00:02:30,210
+Gyakran előfordul, hogy amikor egy új üzlet
+
+56
+00:02:30,210 --> 00:02:32,780
+et fejleszt, a végcél felé vonzódik, az észlelt
+
+57
+00:02:32,780 --> 00:02:36,310
+siker elképzelése felé, amely az utazás végén vár.
+
+58
+00:02:36,310 --> 00:02:38,200
+Ez teljesen érthető, és
+
+59
+00:02:38,200 --> 00:02:41,185
+fontos, hogy megbizonyosodjon arról, hogy szenvedélyesen viselkedik vállalkozása iránt.
+
+60
+00:02:41,185 --> 00:02:42,345
+De légy óvatos. A
+
+61
+00:02:42,345 --> 00:02:44,525
+kockázatot elkerüljük a részletekre való odafigyeléssel.
+
+62
+00:02:44,525 --> 00:02:47,465
+Tehát keressen olyan kis nyereményeket, amelyek előrelépítik a projektet, és
+
+63
+00:02:47,465 --> 00:02:49,475
+lehetővé teszik, hogy továbbra is szemmel kísér
+
+64
+00:02:49,475 --> 00:02:51,885
+je a jövőt, miközben tartsa irányítását a jelenben lévő események felett.
+
+65
+00:02:51,885 --> 00:02:54,645
+Nagy kockázattal jár nagy jutalom.
+
+66
+00:02:54,645 --> 00:02:56,145
+Nem tudom, ki alkotta meg a kifejezést, de minden
+
+67
+00:02:56,145 --> 00:02:59,116
+bizonnyal a kollektív üzleti név részévé vált.
+
+68
+00:02:59,116 --> 00:03:01,490
+És ez 100% -ban igaz.
+
+69
+00:03:01,490 --> 00:03:05,140
+Ugyanakkor, mint minden befektetés, a diverzifikáció is a játék neve.
+
+70
+00:03:05,140 --> 00:03:06,410
+Még a vállalkozói tevékenységben is.
+
+71
+00:03:06,410 --> 00:03:10,510
+Néhányan készen állnak a távozásra, idézet nélkül, a kezdetektől fogva beléphetnek.
+
+72
+00:03:10,510 --> 00:03:12,980
+Elég a dolgod, tedd a megtakarításokat.
+
+73
+00:03:12,980 --> 00:03:15,270
+Ez rendben van, ha ez a kockázati tolerancia.
+
+74
+00:03:15,270 --> 00:03:17,870
+De van egy egészen más csapat, aki nem lesz
+
+75
+00:03:17,870 --> 00:03:18,860
+a játék pillanatában.
+
+76
+00:03:18,860 --> 00:03:22,562
+Bármelyik utat választja, ne feledje, hogy a sebesség néha a
+
+77
+00:03:22,562 --> 00:03:25,140
+legjobb barátod lehet, máskor pedig a legrosszabb ellenséged.
+
+78
+00:03:25,140 --> 00:03:28,040
+Minden bizonnyal nem akarsz új üzletbe ugrani szellemi játék nélkül.
+
+79
+00:03:28,040 --> 00:03:31,720
+És azt sem akarja, hogy a projektje olyan
+
+80
+00:03:31,720 --> 00:03:34,090
+lassú ütemben gyengüljön, hogy kihagyja a lehetőségek ablakát. A
+
+81
+00:03:34,090 --> 00:03:37,920
+véletlen parafrázálása kedvez a felkészülteknek.
+
+82
+00:03:37,920 --> 00:03:41,100
+Tehát itt az ideje, hogy megbirkózzon a kockázat és a jutalom küszöbértékével. B@@
+
+83
+00:03:41,100 --> 00:03:44,260
+eszéljünk csak néhány széles kockázati kategóriáról, amelyeket
+
+84
+00:03:44,260 --> 00:03:46,140
+figyelembe kell vennie a vállalkozása előrehaladásakor.
+
+85
+00:03:46,140 --> 00:03:48,340
+Először is beszéljünk a monetáris kérdésről.
+
+86
+00:03:48,340 --> 00:03:51,050
+Ez mindig olyan dolog jut eszembe, amikor az emberek
+
+87
+00:03:51,050 --> 00:03:51,780
+új vállalkozás indítására gondolnak.
+
+88
+00:03:51,780 --> 00:03:53,790
+Nyilvánvaló, hogy a pénz fontos dolog.
+
+89
+00:03:53,790 --> 00:03:56,780
+És meg akarod győződni arról, hogy abban a helyzetben vagy,
+
+90
+00:03:56,780 --> 00:03:57,880
+ha szükséges, veszteséggel sétálhat el.
+
+91
+00:03:57,880 --> 00:04:00,760
+Másodszor, szeretnék átgondolni az üzlettel
+
+92
+00:04:00,760 --> 00:04:01,520
+kapcsolatos alternatív költségeket.
+
+93
+00:04:01,520 --> 00:04:04,320
+Ezúttal nem monetáris lehetőségköltségekről beszélek, hanem azok
+
+94
+00:04:04,320 --> 00:04:07,240
+ról az lehetőségköltségekről, amelyek az életed személyes oldalán járnak, vagy tal
+
+95
+00:04:07,240 --> 00:04:08,445
+án az életed társadalmi oldalán.
+
+96
+00:04:08,445 --> 00:04:11,450
+És végül szeretnék egy kicsit beszélni azokról a pszichológiai kockázatokról, amelyeket
+
+97
+00:04:11,450 --> 00:04:13,390
+figyelembe kell vennie egy új vállalkozás indításakor.
+
+98
+00:04:13,390 --> 00:04:15,360
+Bár a pénz természetesen nem minden, a
+
+99
+00:04:15,360 --> 00:04:17,550
+fontosságával sem szabad elrontanunk magunkat.
+
+100
+00:04:17,550 --> 00:04:20,570
+Tehát hogyan lehet megbékélni a pénzvesztés kockázatával?
+
+101
+00:04:20,570 --> 00:04:22,860
+Gondoljunk néhány kérdésre adott válaszokra.
+
+102
+00:04:22,860 --> 00:04:24,500
+Szeretném, ha ezen a ponton dolgoznál együtt,
+
+103
+00:04:24,500 --> 00:04:26,800
+és talán feljegyezné az ezekre adott válaszokat.
+
+104
+00:04:26,800 --> 00:04:31,320
+Első kérdés: milyen összeg elvesztése veszélyezteti életmódját?
+
+105
+00:04:32,470 --> 00:04:34,190
+Ez egy furcsa kérdés,
+
+106
+00:04:34,190 --> 00:04:36,560
+mert mindenkinek más küszöbértéke van.
+
+107
+00:04:37,770 --> 00:04:41,630
+Ha 100 000 dollárt vesztett el, el kell adnia az otthonát?
+
+108
+00:04:41,630 --> 00:04:44,230
+Kell költözni egy lakásba?
+
+109
+00:04:44,230 --> 00:04:45,390
+Nem mehetnek a gyerekek egyetemre?
+
+110
+00:04:46,510 --> 00:04:48,410
+Mindenkinek megvan a saját küszöbértéke.
+
+111
+00:04:48,410 --> 00:04:52,190
+De fontos tudni, hogy még azok is, akiknek lehetőségük van
+
+112
+00:04:52,190 --> 00:04:53,590
+100 000 dollárt veszíteni,
+
+113
+00:04:53,590 --> 00:04:56,680
+nem csak hajlandóak lesznek ezerrel elválni egy új vállalkozás létrehozásakor.
+
+114
+00:04:56,680 --> 00:04:59,840
+És valaki, akinek csak ezer dollárja van a nevére, hajlandó lenne
+
+115
+00:04:59,840 --> 00:05:01,970
+vállalni a kockázatot, hogy második jelzálogot köt az otthonuk
+
+116
+00:05:01,970 --> 00:05:03,740
+ra, hogy elkezdhesse a vállalkozást.
+
+117
+00:05:03,740 --> 00:05:06,720
+Ez teljesen személyes, de most itt az ideje az
+
+118
+00:05:06,720 --> 00:05:09,070
+önreflexiónak és ennek tényleges teljes megértésének.
+
+119
+00:05:10,100 --> 00:05:11,180
+Egy másik kérdés, amelyet fel kell ten
+
+120
+00:05:11,180 --> 00:05:15,480
+nie magadnak, van-e pénze az életmódjának támogatására, ha fizetés nélkül kell mennie?
+
+121
+00:05:15,480 --> 00:05:17,490
+Ez egy nagy kérdés, amelyet fel kell tenni.
+
+122
+00:05:17,490 --> 00:05:19,990
+Egyes vállalkozások cash flow-on működnek.
+
+123
+00:05:19,990 --> 00:05:21,890
+Talán az első naptól jövedelmezővé válnak, vagy legal
+
+124
+00:05:21,890 --> 00:05:23,640
+ábbis megadják, honnan származnak az első naptól.
+
+125
+00:05:25,160 --> 00:05:28,790
+Más vállalkozások előzetesen tőkét igényelnek, és tőkeigényesek.
+
+126
+00:05:28,790 --> 00:05:31,460
+Talán a befektetés hosszú távú megtérülésével.
+
+127
+00:05:31,460 --> 00:05:35,710
+Az ilyen típusú vállalkozások gyakran hosszú távon a legjövedelmezőbbek, de időközben
+
+128
+00:05:35,710 --> 00:05:38,960
+hajlandónak kell lenned fizetés nélkül menni.
+
+129
+00:05:38,960 --> 00:05:43,080
+A harmadik kérdés, amit szeretnék feltenni Önnek, hogy meghatározott-e befektetési küszöbértéket?
+
+130
+00:05:43,080 --> 00:05:44,890
+Mennyit jelent túl sok ahhoz, hogy belefoglaljon a játékba?
+
+131
+00:05:44,890 --> 00:05:47,910
+Itt is mindannyiunknak különböző szintje van.
+
+132
+00:05:47,910 --> 00:05:49,460
+De nem akarjuk, hogy megtörténjen, ha kitalál
+
+133
+00:05:49,460 --> 00:05:52,680
+sz egy üzleti koncepciót, folytatod azt, és folytasd a
+
+134
+00:05:52,680 --> 00:05:56,910
+megtakarításaidból származó pénzt egy olyan harcba, amelyet nem érdemes megnyerni. E@@
+
+135
+00:05:57,910 --> 00:06:01,190
+zzel azt értem, ha a vállalkozásod val
+
+136
+00:06:01,190 --> 00:06:03,700
+amikor nem válik nyereségesé, ha nincs gondolod a végjátékot, vagy
+
+137
+00:06:03,700 --> 00:06:05,660
+ha kezded látni, hogy vállalkozása küzd.
+
+138
+00:06:05,660 --> 00:06:09,460
+Vagy a piaca nem valósul meg, hajlandónak kell lennie arra, hogy kihúzza a dugó
+
+139
+00:06:09,460 --> 00:06:13,530
+t, és a befektetési küszöbértékek előzetes beállítása nagyon hasznos lehet ebben a folyamatban.
+
+140
+00:06:13,530 --> 00:06:16,560
+Legtöbben ismerjük az alternatív költségek fogalmát, amikor
+
+141
+00:06:16,560 --> 00:06:18,160
+monetáris döntésekről van szó.
+
+142
+00:06:18,160 --> 00:06:21,520
+Ha nincs pénzed a tőzsdén, az megtakarításokban van.
+
+143
+00:06:21,520 --> 00:06:22,750
+Ott van egy lehetőségköltség.
+
+144
+00:06:22,750 --> 00:06:27,270
+Ha a tőzsde fel
+
+145
+00:06:27,270 --> 00:06:29,670
+felé megy, elvesztette a lehetőséget arra, hogy nyereséget szerezzen, de ugyanakkor ha a piac csökken,
+
+146
+00:06:29,670 --> 00:06:32,950
+akkor biztonságosan tárolta a pénzét egy későbbi időpontra.
+
+147
+00:06:32,950 --> 00:06:35,880
+De kezdjünk gondolkodni egy fontosabb lehetőségköltségről.
+
+148
+00:06:37,020 --> 00:06:39,980
+Nagyon, nagyon nehéz saját vállalkozást indítani.
+
+149
+00:06:39,980 --> 00:06:41,130
+Mindannyian halljuk ezt.
+
+150
+00:06:41,130 --> 00:06:44,000
+Nagyon időigényes, nagyon munkaigényes. És
+
+151
+00:06:44,000 --> 00:06:47,030
+a folyamat első pár évében nagyon valószínű, hogy
+
+152
+00:06:47,030 --> 00:06:51,480
+Ön vagy talán családtag vagy néhány közeli barát, aki az üzleten dolgozik.
+
+153
+00:06:51,480 --> 00:06:55,060
+Tudod, mennyi időt vagy hajlandó feladni a folyamat során?
+
+154
+00:06:55,060 --> 00:06:58,920
+Készen áll lemondani fontos társadalmi és családi eseményekről?
+
+155
+00:06:58,920 --> 00:07:00,380
+Támogatja Önt a közösségi hálózata?
+
+156
+00:07:00,380 --> 00:07:03,630
+Van olyan házastársa, aki teljesen megérti,
+
+157
+00:07:03,630 --> 00:07:05,500
+mennyi ideig és mennyi órás lesz ez?
+
+158
+00:07:05,500 --> 00:07:08,490
+Itt az ideje, hogy őszinte legyél önmagaddal ezen a fronton.
+
+159
+00:07:08,490 --> 00:07:09,610
+Amit nem akarunk látni, hogy megtörténjen,
+
+160
+00:07:09,610 --> 00:07:14,110
+az nyilvánvalóan a személyes életed összeomlik egy vállalkozás létrehozásával szemben.
+
+161
+00:07:14,110 --> 00:07:17,290
+De ismét képesnek kell lennie arra, hogy feltedd magadnak ezeket a nehéz kérdéseket.
+
+162
+00:07:17,290 --> 00:07:20,650
+Az utolsó dolog, amiről szeretnék beszélni, a vállalkozás ind
+
+163
+00:07:20,650 --> 00:07:21,690
+ításával kapcsolatos pszichológiai kockázatok. A
+
+164
+00:07:21,690 --> 00:07:26,000
+legfontosabb: elégedett vagy a kudarcban, és készen állsz a kudarcra?
+
+165
+00:07:26,000 --> 00:07:29,950
+Mindenkinek nagyon, nagyon különböző egói vannak, és rendkívül nehéz szabványosítani őket. V@@
+
+166
+00:07:31,230 --> 00:07:33,590
+annak, akik ku
+
+167
+00:07:33,590 --> 00:07:37,930
+darcot vallanak, továbbléphetnek és nagyszerű dolgokat csinálhatnak, míg mások, akik kudarcot vallanak, a múlttal foglalkoznak,
+
+168
+00:07:37,930 --> 00:07:40,200
+mi lehetett volna, mi lett volna, ha más döntést hoztam volna.
+
+169
+00:07:40,200 --> 00:07:42,670
+Ezt nagyon fontos figyelembe venni. Azok,
+
+170
+00:07:42,670 --> 00:07:47,040
+akik sikeres vállalkozók, képesek elviselni a kudarcokat, hátra
+
+171
+00:07:47,040 --> 00:07:49,440
+hagyni őket és továbblépni vállalkozásaikban.
+
+172
+00:07:49,440 --> 00:07:53,920
+Ha nem vagy ilyen típusú ember, keményen kell dolgoznod ennek a gondolkodásmódnak a fejlesztése érdekében.
+
+173
+00:07:53,920 --> 00:07:56,690
+Vedd körül magad olyan emberekkel, akik segíthetnek leküzdeni ezeket a kudarco
+
+174
+00:07:56,690 --> 00:07:57,480
+kat és továbblépni.
+
+175
+00:07:57,480 --> 00:08:00,740
+Szintén, jól érzi magát, hogy kemény döntéseket kell hoznia,
+
+176
+00:08:00,740 --> 00:08:04,885
+nemcsak a saját személyes életéért, hanem talán az alkalmazottaihoz is?
+
+177
+00:08:04,885 --> 00:08:08,835
+Ne felejtsd el, hogy alkalmazottai nemcsak a vezetésért, hanem a
+
+178
+00:08:08,835 --> 00:08:10,125
+fizetésért is támaszkodnak rád.
+
+179
+00:08:10,125 --> 00:08:12,895
+Ezeknek a kérdéseknek a megválaszolása segít eligazodni Önt az üzlet típus
+
+180
+00:08:12,895 --> 00:08:16,717
+ához, amelyet birtokolni szeretne, és milyen ütemben kényelmesen érzi magát fejlesztésében.
+
+181
+00:08:16,717 --> 00:08:18,827
+Az utolsó téma, amire szeretnék foglalkozni, a kockázatmentesítés.
+
+182
+00:08:18,827 --> 00:08:22,457
+Most, hogy őszinte válaszokat adott néhány nagyon nehéz kérdésre,
+
+183
+00:08:22,457 --> 00:08:25,557
+készen áll arra, hogy megítéljön arról, hogy eljöt-e az ideje arra,
+
+184
+00:08:25,557 --> 00:08:27,487
+hogy továbblépjen üzleti vállalkozásában.
+
+185
+00:08:27,487 --> 00:08:30,047
+Ha most rájössz, hogy a pénz szűkös lesz, tal
+
+186
+00:08:30,047 --> 00:08:32,297
+án megtalál
+
+187
+00:08:32,297 --> 00:08:35,287
+ja a módját arra, hogy egy üzletet indítson el, amikor elkezdesz egy fészketojást spórolni, hogy előre lépjen a teljes terved szerint.
+
+188
+00:08:35,287 --> 00:08:38,540
+Ha rájön, hogy jelenlegi családi dinamikája nem zavarható meg,
+
+189
+00:08:38,540 --> 00:08:42,030
+gondolja át, hogyan vonhatja be családját az üzleti alapítási folyamatba.
+
+190
+00:08:42,030 --> 00:08:43,480
+Talán egy otthoni iroda.
+
+191
+00:08:43,480 --> 00:08:46,350
+Talán ez egy üzlet a jelentős másikkal vagy házastársával.
+
+192
+00:08:46,350 --> 00:08:48,860
+Ezek mind azok a módok, amelyekkel továbbra is előreléphet az üzleti vállalkozásban,
+
+193
+00:08:48,860 --> 00:08:51,670
+de alkalmazkodjon jelenlegi életkörülményeihez.
+
+194
+00:08:51,670 --> 00:08:55,220
+Bármilyen akadályt fedeztél fel ebben a folyamatban, tudd, hogy nem vagy egyedül.
+
+195
+00:08:55,220 --> 00:08:57,509
+Ezek azok a dolgok, amelyekkel minden vállalkozó küzd.
+
+196
+00:08:58,710 --> 00:09:02,541
+De most már olyan helyzetben vagy, hogy kezelje őket olyan módon, amely segít, és nem árt a kis
+
+197
+00:09:02,541 --> 00:09:04,590
+vállalkozások tulajdonjogával kapcsolatos céljainak.
+
+198
+00:09:04,590 --> 00:09:07,499
+[ZENE]

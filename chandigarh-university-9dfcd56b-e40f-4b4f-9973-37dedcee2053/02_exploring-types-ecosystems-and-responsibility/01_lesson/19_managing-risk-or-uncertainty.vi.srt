@@ -1,0 +1,351 @@
+1
+00:00:00,840 --> 00:00:02,924
+[Âm nhạc]
+
+2
+00:00:02,924 --> 00:00:05,910
+Này.
+
+3
+00:00:05,910 --> 00:00:09,733
+Chào mừng bạn đến với bài học thứ ba của chúng tôi cho khóa học quản lý đổi mới.
+
+4
+00:00:09,733 --> 00:00:11,637
+Cho đến nay, chúng ta đã thấy lịch sử và
+
+5
+00:00:11,637 --> 00:00:14,969
+cấu trúc của các tổ chức hoạt động của Ấn Độ.
+
+6
+00:00:14,969 --> 00:00:18,940
+Trong bài học này, chúng ta sẽ xem xét một khái niệm chính trong quản lý đổi mới.
+
+7
+00:00:18,940 --> 00:00:21,140
+Họ sẽ hướng dẫn phần còn lại của khóa học của chúng tôi. Quản
+
+8
+00:00:21,140 --> 00:00:23,840
+lý rủi ro và sự không chắc chắn.
+
+9
+00:00:23,840 --> 00:00:27,450
+Hãy làm cho nó quản lý các dự án đổi mới là một nhiệm vụ khó khăn.
+
+10
+00:00:27,450 --> 00:00:28,374
+Như chúng ta đã thấy,
+
+11
+00:00:28,374 --> 00:00:32,748
+có nhiều loại đổi mới khác nhau đòi hỏi các cách tiếp cận khác nhau.
+
+12
+00:00:32,748 --> 00:00:35,847
+Khi chúng tôi quản lý các đổi mới gia tăng, mô hình này và
+
+13
+00:00:35,847 --> 00:00:38,290
+thay đổi dần dần đối với sản phẩm hoặc dịch vụ.
+
+14
+00:00:38,290 --> 00:00:41,940
+Chúng tôi có thể đưa ra quyết định dựa trên dữ liệu từ các dự án trước đó.
+
+15
+00:00:41,940 --> 00:00:45,321
+Ví dụ, một người quản lý phụ trách mẫu iPhone mới
+
+16
+00:00:45,321 --> 00:00:47,115
+có tất cả dữ liệu trước đây về doanh số.
+
+17
+00:00:47,115 --> 00:00:51,411
+Và kiến thức trước đây về các công nghệ đang được sử dụng để giúp hướng dẫn các
+
+18
+00:00:51,411 --> 00:00:52,180
+quyết định của anh ấy.
+
+19
+00:00:52,180 --> 00:00:56,850
+Tuy nhiên, đây không phải là trường hợp khi iphone đầu tiên được ra mắt.
+
+20
+00:00:56,850 --> 00:00:59,830
+Đối với iPhone mới, đó là iPhone 13.
+
+21
+00:00:59,830 --> 00:01:03,422
+Các nhà quản lý có rất nhiều kiến thức về thị trường điện thoại thông minh.
+
+22
+00:01:03,422 --> 00:01:06,386
+Số lượng bán hàng, các điểm giá mới ảnh hưởng như thế nào,
+
+23
+00:01:06,386 --> 00:01:07,997
+số lượng điện thoại được bán và
+
+24
+00:01:07,997 --> 00:01:13,040
+nhiều thông tin khác có thể giúp họ hiểu những gì khách hàng muốn.
+
+25
+00:01:13,040 --> 00:01:18,000
+Một máy ảnh mới và cải tiến, một bộ chip tốt hơn, màn hình chống chịu cao hơn, v.v.
+
+26
+00:01:18,000 --> 00:01:20,356
+Tuy nhiên, điều này không phải lúc nào cũng đúng.
+
+27
+00:01:20,356 --> 00:01:23,357
+Khi Apple lần đầu tiên ra mắt iPhone vào năm 2007,
+
+28
+00:01:23,357 --> 00:01:28,035
+không có dữ liệu về doanh số bán điện thoại thông minh có sẵn đơn giản vì điện thoại thông minh
+
+29
+00:01:28,035 --> 00:01:30,540
+như iPhone chưa tồn tại.
+
+30
+00:01:30,540 --> 00:01:34,260
+Và quản lý đổi mới để sử dụng bốn tên khác nhau của họ để giải quyết các
+
+31
+00:01:34,260 --> 00:01:35,071
+đổi mới.
+
+32
+00:01:35,071 --> 00:01:39,220
+Bởi vì một số trong số đó là những đổi mới gia tăng và khác, đổi mới triệt để. Những
+
+33
+00:01:39,220 --> 00:01:41,742
+đổi mới gia tăng, như tên gọi của nó, được
+
+34
+00:01:41,742 --> 00:01:45,180
+đặc trưng bởi những cải tiến nhỏ và thay đổi đối với các tính năng.
+
+35
+00:01:45,180 --> 00:01:49,360
+Mặt khác, sự đổi mới triệt để là do thế giới.
+
+36
+00:01:49,360 --> 00:01:53,140
+Họ có các công nghệ, tính năng hoặc mô hình kinh doanh hoàn toàn mới.
+
+37
+00:01:53,140 --> 00:01:57,340
+Nhưng làm thế nào để chúng ta biết khi nào chúng ta đang đối mặt với một dự án cấp tiến hoặc gia tăng?
+
+38
+00:01:57,340 --> 00:02:00,813
+Câu trả lời phụ thuộc vào mức độ không chắc chắn liên quan đến
+
+39
+00:02:00,813 --> 00:02:01,810
+sự đổi mới.
+
+40
+00:02:01,810 --> 00:02:04,561
+Hãy xem hình ảnh này, giải đố video của bạn và
+
+41
+00:02:04,561 --> 00:02:07,459
+cố gắng đoán xem cái nào là sự đổi mới triệt để.
+
+42
+00:02:07,459 --> 00:02:11,862
+Chờ đợi trong khi thế hệ máy tính xách tay mới có nhiều thành phần
+
+43
+00:02:11,862 --> 00:02:13,270
+công nghệ hơn được đăng đơn giản.
+
+44
+00:02:13,270 --> 00:02:17,440
+Nó thực sự là một sự đổi mới gia tăng và làm thế nào chúng ta có thể biết được?
+
+45
+00:02:17,440 --> 00:02:22,352
+Chúng ta có thể xem xét mức độ không chắc chắn liên quan đến nó khi nó được tung
+
+46
+00:02:22,352 --> 00:02:23,154
+ra lần đầu tiên.
+
+47
+00:02:23,154 --> 00:02:28,127
+Nhưng những gì là sự không chắc chắn được định nghĩa chính thức là sự vắng mặt của một phân
+
+48
+00:02:28,127 --> 00:02:31,240
+phối không xác suất cho một sự kiện.
+
+49
+00:02:31,240 --> 00:02:35,691
+Đây là một cách học thuật để nói rằng một sự kiện nhất định như ra mắt
+
+50
+00:02:35,691 --> 00:02:39,845
+một sản phẩm sáng tạo không có dữ liệu trong quá khứ để hướng dẫn các quyết định của chúng tôi.
+
+51
+00:02:39,845 --> 00:02:44,421
+Và họ đang thực hiện một phân tích toán học về khả năng thành công của nó
+
+52
+00:02:44,421 --> 00:02:45,890
+thực sự là không thể.
+
+53
+00:02:45,890 --> 00:02:50,340
+Khi chúng ta đối phó với những đổi mới gia tăng đều nằm trên lãnh thổ rủi ro.
+
+54
+00:02:50,340 --> 00:02:54,180
+Chúng ta có thể không biết kết quả hòa, nhưng chúng ta biết phân phối xác suất.
+
+55
+00:02:54,180 --> 00:02:59,780
+Ví dụ, khi chúng ta ném một đồng xu, chúng ta không biết kết quả sẽ là đầu hay
+
+56
+00:02:59,780 --> 00:03:05,010
+đuôi nhưng chúng ta biết rằng chúng ta có 50% cơ hội nhận được một trong hai kết quả.
+
+57
+00:03:05,010 --> 00:03:07,450
+Các dự án đổi mới tuân thủ lớn tương tự.
+
+58
+00:03:07,450 --> 00:03:11,862
+Khi chúng ta đối phó với những đổi mới gia tăng, chúng ta không phải lúc nào cũng biết kết quả, nhưng
+
+59
+00:03:11,862 --> 00:03:13,375
+chúng ta có thể tính toán rủi ro của mình và
+
+60
+00:03:13,375 --> 00:03:17,738
+sử dụng các mô hình toán học để giúp chúng ta trong các quyết định tiếp tục với dự án.
+
+61
+00:03:17,738 --> 00:03:21,840
+Và để hiểu bạn có thể đầu tư bao nhiêu và vẫn mong đợi kiếm được lợi nhuận.
+
+62
+00:03:21,840 --> 00:03:25,540
+Tuy nhiên, những đổi mới triệt để, theo định nghĩa là không chắc chắn.
+
+63
+00:03:25,540 --> 00:03:29,688
+Chúng tôi không biết khả năng thành công trên thị trường, tính khả thi về kỹ thuật
+
+64
+00:03:29,688 --> 00:03:33,260
+cũng như chúng tôi có thể mong đợi lợi nhuận của bạn bao nhiêu từ việc đầu tư vào dự án này.
+
+65
+00:03:33,260 --> 00:03:37,840
+Khi ba M, lần đầu tiên tung ra bài đăng đó là một sự đổi mới triệt để.
+
+66
+00:03:37,840 --> 00:03:42,234
+Không có thị trường cho những ô vuông giấy nhỏ có thể được sử dụng để ghi chú và
+
+67
+00:03:42,234 --> 00:03:45,340
+có thể dễ dàng dán và dán lên bề mặt.
+
+68
+00:03:45,340 --> 00:03:49,570
+Đó là một thị trường hoàn toàn mới và dự án được đặc trưng bởi sự không chắc chắn.
+
+69
+00:03:49,570 --> 00:03:51,050
+Tuy nhiên, quản lý rủi
+
+70
+00:03:51,050 --> 00:03:56,050
+ro dựa trên việc sử dụng các công cụ toán học phù hợp trong trường hợp các dự án đổi mới.
+
+71
+00:03:56,050 --> 00:04:00,614
+Sử dụng các phương pháp thích hợp để ước tính giá trị trong tương lai để đánh giá khả năng tồn tại của
+
+72
+00:04:00,614 --> 00:04:01,840
+đổi mới.
+
+73
+00:04:01,840 --> 00:04:06,066
+Quản lý sự không chắc chắn là học thử nghiệm, thử và
+
+74
+00:04:06,066 --> 00:04:08,830
+sai, một cách tiếp cận hoàn toàn khác.
+
+75
+00:04:08,830 --> 00:04:12,336
+Các công ty sáng tạo biết rằng họ phải đầu tư cả vào những đổi mới gia tăng và tri
+
+76
+00:04:12,336 --> 00:04:13,490
+ệt để.
+
+77
+00:04:13,490 --> 00:04:16,599
+Và họ cũng biết rằng họ phải sử dụng các cách tiếp cận khác nhau cho
+
+78
+00:04:16,599 --> 00:04:19,839
+các dự án dựa trên mức độ không chắc chắn.
+
+79
+00:04:19,839 --> 00:04:24,240
+Trong khóa học này, chúng tôi sẽ tìm hiểu các công cụ chính để quản lý rủi ro và sự không chắc chắn.
+
+80
+00:04:24,240 --> 00:04:28,154
+Cả hai đều sử dụng các tổ chức lớn và các bộ phận R và D.
+
+81
+00:04:28,154 --> 00:04:33,670
+Cả hai đều có giá trị của họ đối với các nhà quản lý nhưng chìa khóa là rất quan trọng để biết khi nào nên sử dụng nó.
+
+82
+00:04:33,670 --> 00:04:37,086
+Trong hai tuần tới, chúng tôi sẽ đi sâu vào sự
+
+83
+00:04:37,086 --> 00:04:38,940
+đổi mới gia tăng và triệt để.
+
+84
+00:04:38,940 --> 00:04:42,210
+Nhưng trước khi chúng tôi làm điều đó, chúng tôi có video cuối cùng của mô-đun này.
+
+85
+00:04:42,210 --> 00:04:45,430
+Trong video đó, tôi sẽ chỉ ra lý do tại sao sự không chắc chắn lại quan trọng và
+
+86
+00:04:45,430 --> 00:04:48,310
+thử nghiệm là chìa khóa để giúp chúng tôi quản lý nó như thế nào.
+
+87
+00:04:48,310 --> 00:04:51,804
+Hẹn gặp lại ở đó.
+
+88
+00:04:51,804 --> 00:04:53,551
+[ÂM NHẠC]

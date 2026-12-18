@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MÚSICA]
+
+2
+00:00:07,237 --> 00:00:09,031
+Bienvenido a Value Creation.
+
+3
+00:00:09,031 --> 00:00:13,922
+Después de ver este vídeo, podrás explicar el concepto de creación de valor,
+
+4
+00:00:13,922 --> 00:00:17,138
+describir los métodos de desarrollo utilizados para crear valor y
+
+5
+00:00:17,138 --> 00:00:21,435
+analizar dónde encaja el gerente de producto en el proceso de creación de valor. La
+
+6
+00:00:21,435 --> 00:00:24,597
+creación de valor requiere que el desarrollo del producto
+
+7
+00:00:24,597 --> 00:00:28,072
+tenga un valor mayor que la suma de los recursos utilizados para producirlo.
+
+8
+00:00:28,072 --> 00:00:32,794
+El valor del producto lo determinan tanto el cliente como la empresa.
+
+9
+00:00:32,794 --> 00:00:36,237
+Un nuevo producto que ofrezca un valor añadido al cliente pero
+
+10
+00:00:36,237 --> 00:00:39,028
+no a la empresa no es viable y viceversa.
+
+11
+00:00:39,028 --> 00:00:43,438
+Un cliente busca el valor del producto en su precio, beneficios
+
+12
+00:00:43,438 --> 00:00:45,247
+, funciones y características.
+
+13
+00:00:45,247 --> 00:00:49,752
+Una empresa lo considera en términos de ventas, facturación y cuota de mercado.
+
+14
+00:00:49,752 --> 00:00:53,043
+Un gerente de producto debe entender ambas perspectivas de valor.
+
+15
+00:00:53,043 --> 00:00:56,671
+Para entender la creación de valor, debes entender el valor.
+
+16
+00:00:56,671 --> 00:01:01,262
+Para entender el valor, hay que entender quién determina qué es el valor.
+
+17
+00:01:01,262 --> 00:01:05,273
+Empieza con el cliente porque él decide qué es lo valioso.
+
+18
+00:01:05,273 --> 00:01:07,924
+Sin su cliente, no tendrá ningún negocio.
+
+19
+00:01:07,924 --> 00:01:12,388
+En otras palabras, las empresas están intentando cerrar la brecha entre lo que
+
+20
+00:01:12,388 --> 00:01:15,052
+le falta actualmente al mercado y lo que el cliente necesita.
+
+21
+00:01:15,052 --> 00:01:19,097
+El mercado se comporta en función de lo que quiere el grupo colectivo de clientes.
+
+22
+00:01:19,097 --> 00:01:22,744
+Para crear valor, se unen equipos de muchas disciplinas.
+
+23
+00:01:22,744 --> 00:01:27,081
+Una vez que un equipo se organiza, decide cómo va a entender el mercado y
+
+24
+00:01:27,081 --> 00:01:28,900
+definir las necesidades del cliente.
+
+25
+00:01:28,900 --> 00:01:33,056
+En base a esto, crea un conjunto de requisitos que pueden planificarse,
+
+26
+00:01:33,056 --> 00:01:38,730
+diseñarse, desarrollarse, probarse, comercializarse y presentarse a los consumidores o las empresas.
+
+27
+00:01:38,730 --> 00:01:42,657
+Este proceso de creación de valor a menudo se gestiona como un proyecto con un
+
+28
+00:01:42,657 --> 00:01:47,028
+enfoque tradicional en el que se recopilan los requisitos y el producto sigue un plan hasta la entrega.
+
+29
+00:01:47,028 --> 00:01:50,977
+En un enfoque tradicional, los ingenieros y desarrolladores proporcionan la visión y
+
+30
+00:01:50,977 --> 00:01:53,601
+definen los pasos del proceso de creación de valor.
+
+31
+00:01:53,601 --> 00:01:58,187
+Sin embargo, las industrias adoptaron recientemente un enfoque en el que el gerente de producto define
+
+32
+00:01:58,187 --> 00:01:59,266
+los criterios de éxito.
+
+33
+00:01:59,266 --> 00:02:02,209
+Muchos sectores han adoptado un enfoque iterativo que
+
+34
+00:02:02,209 --> 00:02:04,968
+permite al equipo de desarrollo centrarse en la visión y
+
+35
+00:02:04,968 --> 00:02:08,292
+minimizar el riesgo de cambios en los requisitos durante el desarrollo.
+
+36
+00:02:08,292 --> 00:02:12,787
+Hay tres tipos de procesos de creación de valor: seriales,
+
+37
+00:02:12,787 --> 00:02:16,080
+iterativos e iterativos/incrementales.
+
+38
+00:02:16,080 --> 00:02:19,476
+El enfoque en serie también se denomina enfoque en cascada porque
+
+39
+00:02:19,476 --> 00:02:23,368
+los requisitos se desarrollan en forma de cascada de arriba a abajo.
+
+40
+00:02:23,368 --> 00:02:26,122
+En otras palabras, los requisitos están establecidos y
+
+41
+00:02:26,122 --> 00:02:30,231
+el desarrollo debe aprobarse en las cabinas de peaje antes de pasar a la siguiente fase.
+
+42
+00:02:30,231 --> 00:02:35,224
+Este enfoque tradicional y lineal sigue la
+
+43
+00:02:35,224 --> 00:02:36,376
+secuencia de diseño, desarrollo, verificación y lanzamiento.
+
+44
+00:02:36,376 --> 00:02:39,986
+El enfoque iterativo sigue una serie de ciclos repetidos e
+
+45
+00:02:39,986 --> 00:02:42,925
+intenta completar pequeños subpasos de un proyecto.
+
+46
+00:02:42,925 --> 00:02:46,188
+En cada iteración, los desarrolladores pueden modificar el diseño basándose en lo
+
+47
+00:02:46,188 --> 00:02:49,590
+aprendido en los ciclos anteriores y en los comentarios de los clientes.
+
+48
+00:02:49,590 --> 00:02:51,219
+A diferencia del enfoque en serie,
+
+49
+00:02:51,219 --> 00:02:55,338
+las pruebas se realizan en cada iteración y no cuando el sistema está completo.
+
+50
+00:02:55,338 --> 00:03:00,008
+El Proceso Unificado Racional, o RUP, es uno de los marcos más conocidos para
+
+51
+00:03:00,008 --> 00:03:02,290
+el proceso de desarrollo iterativo.
+
+52
+00:03:02,290 --> 00:03:07,544
+Utiliza elementos de contenido que describen cómo se produce el desarrollo, incluidos los roles
+
+53
+00:03:07,544 --> 00:03:11,617
+, los productos de trabajo y las tareas que explican quién, qué y cómo.
+
+54
+00:03:11,617 --> 00:03:13,882
+En el enfoque iterativo/incremental,
+
+55
+00:03:13,882 --> 00:03:17,439
+el producto se lanza de forma incremental a través de ciclos repetitivos.
+
+56
+00:03:17,439 --> 00:03:21,766
+Este enfoque utiliza métodos como Lean, Agile, Scrum y
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming, o XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Estos métodos ofrecen valor al cliente después de cada iteración.
+
+59
+00:03:27,702 --> 00:03:31,012
+Como un enfoque en serie requiere un ciclo de desarrollo más largo,
+
+60
+00:03:31,012 --> 00:03:34,666
+puede retrasar la creación de valor hasta que el producto final esté listo.
+
+61
+00:03:34,666 --> 00:03:39,642
+Por el contrario, la creación de valor es más directa e inmediata con un enfoque iterativo.
+
+62
+00:03:39,642 --> 00:03:44,703
+En un enfoque iterativo/incremental, cada iteración crea valor de forma incremental
+
+63
+00:03:44,703 --> 00:03:47,774
+y el producto puede adaptarse a las circunstancias cambiantes.
+
+64
+00:03:47,774 --> 00:03:51,870
+Sin embargo, cada enfoque es útil en diferentes situaciones, según la
+
+65
+00:03:51,870 --> 00:03:55,906
+rapidez con la que cambien los requisitos de un producto y las preferencias de la empresa.
+
+66
+00:03:55,906 --> 00:03:59,654
+El gerente de producto debe cuestionar y validar las suposiciones y
+
+67
+00:03:59,654 --> 00:04:02,432
+colaborar de manera efectiva tanto con la administración como con
+
+68
+00:04:02,432 --> 00:04:06,696
+los clientes para comprender su definición de valor y comprender los riesgos y
+
+69
+00:04:06,696 --> 00:04:09,425
+las limitaciones que pueden afectar la obtención de valor.
+
+70
+00:04:09,425 --> 00:04:10,419
+En este video,
+
+71
+00:04:10,419 --> 00:04:14,936
+aprendió que la creación de valor implica la generación de beneficios.
+
+72
+00:04:19,181 --> 00:04:19,734
+El enfoque en serie consiste en requisitos desarrollados en forma de cascada.
+
+73
+00:04:19,734 --> 00:04:23,050
+El enfoque iterativo es una serie de ciclos repetidos.
+
+74
+00:04:27,659 --> 00:04:29,208
+El enfoque iterativo/incremental utiliza programación Lean, Agile, Scrum y Extreme.
+
+75
+00:04:29,208 --> 00:04:34,064
+El gerente de producto facilita la división, pero también proporciona autonomía al equipo.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MÚSICA]

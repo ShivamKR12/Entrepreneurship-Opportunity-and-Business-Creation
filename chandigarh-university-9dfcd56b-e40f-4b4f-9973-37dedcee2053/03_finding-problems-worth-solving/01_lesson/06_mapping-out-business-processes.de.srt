@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Willkommen bei der Kartierung von Geschäftsprozessen.
+
+2
+00:00:08,290 --> 00:00:10,150
+Nachdem Sie sich dieses Video angesehen
+
+3
+00:00:10,150 --> 00:00:13,255
+haben, können Sie einen Geschäftsprozess erklären,
+
+4
+00:00:13,255 --> 00:00:16,570
+die Vorteile der Abbildung eines Geschäftsprozesses erkunden,
+
+5
+00:00:16,570 --> 00:00:20,050
+Tipps für eine effektive Prozessabbildung zur Vermeidung von
+
+6
+00:00:20,050 --> 00:00:23,330
+Engpässen besprechen und die BA-Checkliste
+
+7
+00:00:23,330 --> 00:00:25,610
+zur Abbildung eines Geschäftsprozesses erkunden.
+
+8
+00:00:25,610 --> 00:00:28,550
+Stellen Sie sich ein wachsendes E-Commerce-Unternehmen vor
+
+9
+00:00:28,550 --> 00:00:30,510
+, in dem täglich Bestellungen eingehen
+
+10
+00:00:30,510 --> 00:00:33,050
+und das Team unermüdlich daran arbeitet, die
+
+11
+00:00:33,050 --> 00:00:36,250
+Geschäftsziele zu erreichen und einen reibungslosen Betrieb sicherzustellen.
+
+12
+00:00:36,250 --> 00:00:40,090
+Aber eines Tages führt eine Panne zu einer erheblichen Verzögerung, was
+
+13
+00:00:40,090 --> 00:00:41,970
+die Kunden frustriert
+
+14
+00:00:41,970 --> 00:00:43,930
+und Sie mit Beschwerden überflutet.
+
+15
+00:00:43,930 --> 00:00:46,690
+Das Team bemüht sich, das Problem zu lösen,
+
+16
+00:00:46,690 --> 00:00:50,170
+doch niemand weiß genau, wo das Problem liegt.
+
+17
+00:00:50,170 --> 00:00:52,770
+Dieses Szenario unterstreicht die Bedeutung
+
+18
+00:00:52,770 --> 00:00:54,990
+eines klar definierten Geschäftsprozesses.
+
+19
+00:00:54,990 --> 00:00:58,310
+Stellen Sie sich nun vor, Sie haben eine klare visuelle Karte
+
+20
+00:00:58,310 --> 00:01:00,530
+Ihres Auftragserfüllungsprozesses.
+
+21
+00:01:00,530 --> 00:01:04,990
+Diese Karte würde es Ihnen ermöglichen, Ineffizienzen zu
+
+22
+00:01:04,990 --> 00:01:09,715
+lokalisieren, Abläufe zu rationalisieren und kontinuierliche Verbesserungen voranzutreiben.
+
+23
+00:01:09,715 --> 00:01:11,840
+Indem Sie jeden Schritt vom
+
+24
+00:01:11,840 --> 00:01:14,680
+Eingang einer Bestellung bis zur Anforderung von Kundenfeedback visualisieren,
+
+25
+00:01:14,680 --> 00:01:17,140
+können Sie Probleme proaktiv angehen und die
+
+26
+00:01:17,140 --> 00:01:20,660
+Kontrolle über Ihre Prozesse erlangen, bevor sie eskalieren.
+
+27
+00:01:20,660 --> 00:01:23,080
+Lassen Sie uns untersuchen, wie Sie die Kontrolle über
+
+28
+00:01:23,080 --> 00:01:26,135
+Ihre Geschäftsprozesse übernehmen können, bevor Probleme auftreten.
+
+29
+00:01:26,135 --> 00:01:29,450
+Ein Geschäftsprozess ist eine Reihe von Aktivitäten oder
+
+30
+00:01:29,450 --> 00:01:31,530
+Schritten, die eine Organisation unternimmt
+
+31
+00:01:31,530 --> 00:01:33,510
+, um ein bestimmtes Ziel zu erreichen.
+
+32
+00:01:33,510 --> 00:01:35,910
+In der Geschäftsanalyse
+
+33
+00:01:35,910 --> 00:01:38,150
+ist die Abbildung dieser Prozesse von entscheidender Bedeutung, da sie es
+
+34
+00:01:38,150 --> 00:01:40,650
+Unternehmen ermöglicht,
+
+35
+00:01:40,650 --> 00:01:43,070
+ein klares Verständnis ihrer Abläufe zu gewinnen,
+
+36
+00:01:43,070 --> 00:01:46,750
+Ineffizienzen oder Verbesserungsbereiche zu identifizieren und
+
+37
+00:01:46,750 --> 00:01:49,190
+verschiedene Abteilungen und Funktionen
+
+38
+00:01:49,190 --> 00:01:52,970
+wie Vertrieb, Kundenservice, Produktion und Finanzen aufeinander abzustimmen.
+
+39
+00:01:52,970 --> 00:01:56,430
+Unternehmen können Arbeitsabläufe optimieren und die
+
+40
+00:01:56,430 --> 00:01:58,830
+Gesamteffizienz steigern, indem sie visualisieren,
+
+41
+00:01:58,830 --> 00:02:00,830
+wie diese Prozesse zusammenarbeiten.
+
+42
+00:02:00,830 --> 00:02:04,550
+Stellen Sie sich zum Instanz einen einfachen Bestellungsabwicklungsprozess
+
+43
+00:02:04,550 --> 00:02:06,250
+in einem Online-Shop vor.
+
+44
+00:02:06,250 --> 00:02:09,070
+Der Vorgang kann den Empfang einer Bestellung, die
+
+45
+00:02:09,070 --> 00:02:11,570
+Bearbeitung der Zahlung, das Verpacken der Bestellung, den
+
+46
+00:02:11,570 --> 00:02:14,050
+Versand und das Einholen von Kundenfeedback umfassen.
+
+47
+00:02:14,050 --> 00:02:16,370
+Jeder Schritt trägt dazu bei,
+
+48
+00:02:16,370 --> 00:02:19,770
+das Gesamtziel der Auftragserfüllung effizient zu erreichen. Die
+
+49
+00:02:19,770 --> 00:02:23,590
+Abbildung eines Geschäftsprozesses bietet die folgenden Vorteile: Sie
+
+50
+00:02:23,590 --> 00:02:26,050
+bietet ein klares Verständnis dafür, wie
+
+51
+00:02:26,050 --> 00:02:29,010
+Aufgaben innerhalb des Unternehmens ausgeführt werden,
+
+52
+00:02:29,010 --> 00:02:32,990
+hilft dabei, Verzögerungen und Ineffizienzen in Arbeitsabläufen zu erkennen,
+
+53
+00:02:32,990 --> 00:02:35,330
+gewährleistet die Konsistenz der Verfahren
+
+54
+00:02:35,330 --> 00:02:37,795
+und verbessert die Qualität und Reliabilität.
+
+55
+00:02:37,795 --> 00:02:41,170
+Vereinfacht das Onboarding durch eine visuelle Anleitung für
+
+56
+00:02:41,170 --> 00:02:43,770
+neue Mitarbeiter und ermöglicht die
+
+57
+00:02:43,770 --> 00:02:45,730
+Analyse und Optimierung von
+
+58
+00:02:45,730 --> 00:02:47,910
+Prozessen zur Leistungssteigerung. Nachdem
+
+59
+00:02:47,910 --> 00:02:50,190
+Sie nun wissen, was ein Geschäftsprozess
+
+60
+00:02:50,190 --> 00:02:51,630
+ist und welche Vorteile er hat,
+
+61
+00:02:51,630 --> 00:02:54,130
+wollen wir uns mit den Schritten befassen, um einen solchen abzubilden.
+
+62
+00:02:54,130 --> 00:02:56,190
+Um einen Geschäftsprozess abzubilden,
+
+63
+00:02:56,190 --> 00:02:58,850
+identifizieren Sie den spezifischen Prozess, den Sie abbilden möchten,
+
+64
+00:02:58,850 --> 00:03:00,770
+z. B. die Auftragserfüllung.
+
+65
+00:03:00,770 --> 00:03:04,370
+Sammeln Sie relevante Informationen, indem Sie Mitarbeiter befragen
+
+66
+00:03:04,370 --> 00:03:05,790
+, Arbeitsabläufe beobachten
+
+67
+00:03:05,790 --> 00:03:08,170
+und die vorhandene Dokumentation überprüfen.
+
+68
+00:03:08,170 --> 00:03:11,805
+Definieren Sie klar die Start- und Endpunkte des Prozesses.
+
+69
+00:03:11,805 --> 00:03:14,980
+Im Bestellabwicklungsprozess
+
+70
+00:03:14,980 --> 00:03:17,920
+ist beispielsweise der Startpunkt, wenn ein Kunde eine Bestellung aufgibt,
+
+71
+00:03:17,920 --> 00:03:20,540
+und der Endpunkt ist, wenn er sie erhält.
+
+72
+00:03:20,540 --> 00:03:24,560
+Teilen Sie den Prozess in einzelne Aufgaben oder Schritte auf
+
+73
+00:03:24,560 --> 00:03:27,200
+und weisen Sie die Verantwortung für jede Aufgabe
+
+74
+00:03:27,200 --> 00:03:30,600
+einer Abteilung oder bestimmten Jobrollen zu.
+
+75
+00:03:30,600 --> 00:03:34,130
+Wählen Sie als Nächstes ein Mapping-Tool wie Flussdiagramme,
+
+76
+00:03:34,130 --> 00:03:36,820
+Swimlane-Diagramme oder Software wie
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio oder Lucidchart aus, um die Prozesslandkarte zu erstellen. Stellen Sie
+
+78
+00:03:41,040 --> 00:03:42,980
+die Schritte
+
+79
+00:03:42,980 --> 00:03:46,420
+des Prozesses visuell dar, indem Sie Formen wie Rechtecke für Aufgaben,
+
+80
+00:03:46,420 --> 00:03:48,180
+Diamanten für Entscheidungspunkte
+
+81
+00:03:48,180 --> 00:03:51,185
+und Pfeile verwenden, um den Ablauf der Aktivitäten anzuzeigen.
+
+82
+00:03:51,185 --> 00:03:53,210
+Sobald der Kartenentwurf fertig ist,
+
+83
+00:03:53,210 --> 00:03:54,910
+überprüfen Sie ihn mit den Beteiligten, um die
+
+84
+00:03:54,910 --> 00:03:57,340
+Richtigkeit sicherzustellen und ihn zu verfeinern.
+
+85
+00:03:57,340 --> 00:03:59,010
+Analysieren Sie abschließend
+
+86
+00:03:59,010 --> 00:04:01,370
+die fertige Karte auf potenzielle Verbesserungen und
+
+87
+00:04:01,370 --> 00:04:03,610
+suchen Sie nach Schritten, die optimiert,
+
+88
+00:04:03,610 --> 00:04:07,070
+automatisiert oder eliminiert werden können, um die Effizienz zu steigern.
+
+89
+00:04:07,070 --> 00:04:08,670
+Ein grundlegendes Flussdiagramm für
+
+90
+00:04:08,670 --> 00:04:10,390
+den Auftragserfüllungsprozess
+
+91
+00:04:10,390 --> 00:04:12,810
+könnte wie folgt dargestellt werden.
+
+92
+00:04:12,810 --> 00:04:15,270
+In diesem Flussdiagramm verbinden Pfeile die
+
+93
+00:04:15,270 --> 00:04:17,830
+einzelnen Schritte, um die Reihenfolge der Aktionen anzuzeigen.
+
+94
+00:04:17,830 --> 00:04:20,270
+Die Entscheidungspunkte, wie z. B. die Überprüfung des
+
+95
+00:04:20,270 --> 00:04:23,530
+Zahlungserfolgs, sind durch Diamantformen gekennzeichnet.
+
+96
+00:04:23,530 --> 00:04:26,130
+Um effektive Prozesslandkarten zu erstellen,
+
+97
+00:04:26,130 --> 00:04:28,270
+können Sie die folgenden Tools verwenden.
+
+98
+00:04:28,270 --> 00:04:32,130
+Softwaretools wie Microsoft Visio und Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+helfen Ihnen bei der Erstellung detaillierter Flussdiagramme.
+
+100
+00:04:35,050 --> 00:04:39,690
+Business Process Modell and Notation oder BPMN
+
+101
+00:04:39,690 --> 00:04:42,610
+bietet eine standardisierte grafische Darstellung
+
+102
+00:04:42,610 --> 00:04:44,790
+für die Modellierung von Geschäftsprozessen.
+
+103
+00:04:44,790 --> 00:04:47,710
+Darüber hinaus helfen Swimlane-Diagramme bei der
+
+104
+00:04:47,710 --> 00:04:49,410
+Organisation von Aufgaben
+
+105
+00:04:49,410 --> 00:04:51,310
+, indem sie verschiedene Teilnehmer oder Abteilungen trennen und
+
+106
+00:04:51,310 --> 00:04:53,950
+so Rollen und Verantwortlichkeiten deutlich machen.
+
+107
+00:04:53,950 --> 00:04:56,310
+Für eine effektive Prozessabbildung
+
+108
+00:04:56,310 --> 00:04:59,370
+sollten Sie es einfach halten, um Klarheit für alle Beteiligten zu gewährleisten. Binden
+
+109
+00:04:59,370 --> 00:05:02,130
+Sie Stakeholder ein, die
+
+110
+00:05:02,130 --> 00:05:06,075
+täglich mit dem Prozess arbeiten, um wertvolle Erkenntnisse zu gewinnen und die Genauigkeit sicherzustellen.
+
+111
+00:05:06,075 --> 00:05:07,950
+Seien Sie darauf vorbereitet, Ihre Karten
+
+112
+00:05:07,950 --> 00:05:10,730
+regelmäßig zu aktualisieren, da sich die Prozesse im Laufe der Zeit ändern können,
+
+113
+00:05:10,730 --> 00:05:12,590
+und verwenden Sie klare Beschriftungen für
+
+114
+00:05:12,590 --> 00:05:15,690
+jeden Schritt und für jeden Entscheidungspunkt, um Verwirrung zu vermeiden.
+
+115
+00:05:15,690 --> 00:05:17,550
+Bei der Abbildung von Prozessen
+
+116
+00:05:17,550 --> 00:05:19,350
+sollten Geschäftsanalysten
+
+117
+00:05:19,350 --> 00:05:21,630
+eine Checkliste befolgen, um die Effektivität sicherzustellen.
+
+118
+00:05:21,630 --> 00:05:25,390
+Definieren Sie zunächst den Zweck der Bestandsaufnahme,
+
+119
+00:05:25,390 --> 00:05:27,390
+ob es nun darum geht, die Effizienz zu verbessern,
+
+120
+00:05:27,390 --> 00:05:30,890
+neue Mitarbeiter zu schulen oder Engpässe zu identifizieren.
+
+121
+00:05:30,890 --> 00:05:32,850
+Binden Sie relevante Stakeholder aus
+
+122
+00:05:32,850 --> 00:05:36,055
+verschiedenen Abteilungen ein, um umfassende Einblicke zu erhalten.
+
+123
+00:05:36,055 --> 00:05:39,420
+Identifizieren Sie die Start- und Endpunkte des Prozesses
+
+124
+00:05:39,420 --> 00:05:42,810
+, um seinen Umfang zu definieren und das gegenseitige Verständnis sicherzustellen.
+
+125
+00:05:42,810 --> 00:05:46,380
+Teilen Sie den Prozess in alle relevanten Schritte auf. Es kann entscheidend sein,
+
+126
+00:05:46,380 --> 00:05:49,880
+Auslassungen zu vermeiden, auch wenn es sich um kleinere Aufgaben handelt.
+
+127
+00:05:49,880 --> 00:05:53,460
+Verwenden Sie Standardnotationen wie BPMN oder
+
+128
+00:05:53,460 --> 00:05:55,480
+UML konsistent, um
+
+129
+00:05:55,480 --> 00:05:57,890
+Klarheit und einfache Interpretation zu gewährleisten. Stellen Sie
+
+130
+00:05:57,890 --> 00:06:00,420
+abschließend sicher, dass die Prozesslandkarte
+
+131
+00:06:00,420 --> 00:06:03,220
+visuell klar ist, indem Sie geeignete Formen
+
+132
+00:06:03,220 --> 00:06:05,360
+, Farben und Linien verwenden, um
+
+133
+00:06:05,360 --> 00:06:08,160
+zwischen Aufgaben, Entscheidungen und Abläufen zu unterscheiden.
+
+134
+00:06:08,160 --> 00:06:10,220
+In diesem Video haben Sie gelernt,
+
+135
+00:06:10,220 --> 00:06:11,900
+dass ein Geschäftsprozess aus
+
+136
+00:06:11,900 --> 00:06:13,360
+Schritten und Organisationsschritten besteht, die
+
+137
+00:06:13,360 --> 00:06:15,755
+erforderlich sind, um ein bestimmtes Ziel zu erreichen.
+
+138
+00:06:15,755 --> 00:06:17,620
+Die Abbildung dieser Prozesse ist
+
+139
+00:06:17,620 --> 00:06:20,060
+unerlässlich, um Abläufe zu verstehen,
+
+140
+00:06:20,060 --> 00:06:21,880
+Ineffizienzen zu identifizieren
+
+141
+00:06:21,880 --> 00:06:24,160
+und verschiedene Abteilungen aufeinander abzustimmen. Zu den
+
+142
+00:06:24,160 --> 00:06:26,280
+Vorteilen der Prozessabbildung
+
+143
+00:06:26,280 --> 00:06:29,060
+gehören ein klareres Verständnis der Aufgaben, das
+
+144
+00:06:29,060 --> 00:06:31,980
+Erkennen von Verzögerungen, die Sicherstellung der Einheitlichkeit, die
+
+145
+00:06:31,980 --> 00:06:33,460
+Vereinfachung von Training
+
+146
+00:06:33,460 --> 00:06:35,750
+und die Ermöglichen von Leistungsverbesserungen.
+
+147
+00:06:35,750 --> 00:06:39,360
+Um einen Prozess abzubilden, identifizieren Sie den spezifischen Prozess,
+
+148
+00:06:39,360 --> 00:06:42,865
+sammeln Informationen, definieren Sie Start- und Endpunkte,
+
+149
+00:06:42,865 --> 00:06:44,760
+unterteilen Sie Aufgaben, weisen Sie
+
+150
+00:06:44,760 --> 00:06:46,340
+Verantwortlichkeiten zu und wählen Sie
+
+151
+00:06:46,340 --> 00:06:48,440
+ein Mapping-Tool wie Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart oder BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Verwenden Sie klare Beschriftungen und visuelle Klarheit, um
+
+154
+00:06:54,240 --> 00:06:56,300
+die Karte verständlich zu machen, und überprüfen
+
+155
+00:06:56,300 --> 00:06:59,380
+Sie sie regelmäßig, um Änderungen zu berücksichtigen.

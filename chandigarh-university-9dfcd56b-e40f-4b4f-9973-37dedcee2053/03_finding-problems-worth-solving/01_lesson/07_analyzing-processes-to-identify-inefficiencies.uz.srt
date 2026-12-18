@@ -1,0 +1,651 @@
+1
+00:00:04,340 --> 00:00:07,215
+Samarasizlikni aniqlash uchun jarayonlarni tahlil
+
+2
+00:00:07,215 --> 00:00:09,610
+qilishga xush kelibsiz.
+
+3
+00:00:09,610 --> 00:00:11,560
+Ushbu videoni tomosha qilgandan so'ng,
+
+4
+00:00:11,560 --> 00:00:14,680
+siz biznes jarayonlaridagi keng tarqalgan samarasizliklarni aniqlay olasiz
+
+5
+00:00:14,680 --> 00:00:17,080
+va biznes jarayonlarini
+
+6
+00:00:17,080 --> 00:00:19,240
+qanday tahlil qilish, samarasiz
+
+7
+00:00:19,240 --> 00:00:22,685
+liklarni aniqlash va ularni hal qilishni tushuntira olasiz.
+
+8
+00:00:22,685 --> 00:00:25,830
+Tasavvur qiling, biznes sekin rivojlanmoqda,
+
+9
+00:00:25,830 --> 00:00:28,690
+xuddi yugurish yo'lida yugurish kabi, hech qayerga tez ketmaydi.
+
+10
+00:00:28,690 --> 00:00:30,370
+Taraqqiyot sekin
+
+11
+00:00:30,370 --> 00:00:32,850
+bo'lganida, kompaniya
+
+12
+00:00:32,850 --> 00:00:34,630
+o'z jarayonlarini tekshirish va ularni ush
+
+13
+00:00:34,630 --> 00:00:37,130
+lab turishi mumkin bo'lgan samarasizliklarni aniqlashi vaqti kelishi mumkin.
+
+14
+00:00:37,130 --> 00:00:38,710
+Keling,
+
+15
+00:00:38,710 --> 00:00:41,530
+biznes jarayonlaridagi keng tarqalgan samarasizliklarni ko'rib chiqaylik.
+
+16
+00:00:41,530 --> 00:00:43,790
+Eng keng tarqalgan samarasizliklardan biri ortiq
+
+17
+00:00:43,790 --> 00:00:45,250
+cha jarayonlar,
+
+18
+00:00:45,250 --> 00:00:48,860
+keraksiz qadamlar yoki qiymat qo'shmaydigan vazifalardir.
+
+19
+00:00:48,860 --> 00:00:51,770
+Misol uchun, topshiriq
+
+20
+00:00:51,770 --> 00:00:53,755
+uchun bir nechta tasdiqlashni talab qilish kifoya qilganda.
+
+21
+00:00:53,755 --> 00:00:55,750
+Keyinchalik darboğazalar mavjud.
+
+22
+00:00:55,750 --> 00:00:57,990
+Bu
+
+23
+00:00:57,990 --> 00:01:01,290
+cheklangan quvvat yoki resurslar tufayli oqim sekinlashgan jarayondagi nuqtalardir.
+
+24
+00:01:01,290 --> 00:01:03,990
+Masalan, asta-sekin tasdiqlash jarayoni
+
+25
+00:01:03,990 --> 00:01:06,205
+loyihaning vaqt jadvallarini kechiktirishi mumkin.
+
+26
+00:01:06,205 --> 00:01:09,790
+Vazifalar ko'plab qo'llarni o'zgartirganda muammolar paydo bo'ladi. Bir
+
+27
+00:01:09,790 --> 00:01:12,510
+nechta odamlar yoki
+
+28
+00:01:12,510 --> 00:01:16,250
+bo'limlar o'rtasida vazifalarni o'tkazish noto'g'ri aloqa va kechikishlarga olib kelishi mumkin.
+
+29
+00:01:16,250 --> 00:01:19,630
+Masalan,
+
+30
+00:01:19,630 --> 00:01:21,650
+bajarilishidan oldin bir nechta bo'limlardan imzo chekishga muhtoj bo'lgan savdo buyurtmasi kechik
+
+31
+00:01:21,650 --> 00:01:23,405
+ishi mumkin.
+
+32
+00:01:23,405 --> 00:01:26,460
+Turli
+
+33
+00:01:26,460 --> 00:01:30,140
+jamoalar yoki bo'limlar bo'ylab nomuvofiq tartib-qoidalar va amaliyotlar ham tartibsizlikni keltirib chiqarishi mumkin.
+
+34
+00:01:30,140 --> 00:01:32,540
+Misol uchun,
+
+35
+00:01:32,540 --> 00:01:35,840
+jamoalar bo'ylab xarajatlar haqida hisobot berishning turli formatlari xatolarga olib kelishi mumkin.
+
+36
+00:01:35,840 --> 00:01:38,340
+Yomon aloqa, ko'pincha
+
+37
+00:01:38,340 --> 00:01:40,540
+samarasiz aloqa kanallari tufayli,
+
+38
+00:01:42,360 --> 00:01:44,300
+axborot oqimida tushunmovchiliklar va kechikishlarga olib kelishi mumkin.
+
+39
+00:01:44,300 --> 00:01:46,580
+Masalan, muhim yangilanishlar jam
+
+40
+00:01:46,580 --> 00:01:49,380
+oa a'zolari o'rtasida zudlik bilan almashtirilmaydi. Qo'l
+
+41
+00:01:49,380 --> 00:01:51,960
+vazifalariga katta tayanish
+
+42
+00:01:53,240 --> 00:01:55,240
+xatolar ehtimolini oshirishi va operatsiyalarni sekinlashtirishi mumkin.
+
+43
+00:01:55,240 --> 00:01:57,900
+Masalan,
+
+44
+00:01:57,900 --> 00:02:01,435
+avtomatlashtirilgan tizimlardan foydalanish o'rniga elektron jadvallarga ma'lumotlarni qo'lda kiritish.
+
+45
+00:02:01,435 --> 00:02:04,130
+Bundan tashqari, to'g'ri o'qitilmagan xodim
+
+46
+00:02:04,130 --> 00:02:06,530
+lar jarayonlar bilan kurashishi mumkin, bu
+
+47
+00:02:06,530 --> 00:02:09,095
+xatolar va samarasizlikka olib keladi.
+
+48
+00:02:09,095 --> 00:02:11,570
+Misol uchun, yangi ishga qabul qiluvchilar o'z
+
+49
+00:02:13,210 --> 00:02:15,030
+rollarida ishlatiladigan aniq dasturiy vositalar haqida bilim etishmasligi mumkin.
+
+50
+00:02:15,030 --> 00:02:18,510
+Va nihoyat, muvaffaqiyatni o'lchash uchun aniq metrikalar
+
+51
+00:02:18,510 --> 00:02:21,610
+siz, yaxshilanishlarni qaerda amalga oshirish mumkinligini aniqlash qiyin.
+
+52
+00:02:21,610 --> 00:02:25,010
+Masalan, loyiha vaqt jadvallari va byudjetlarini kuzatib bor
+
+53
+00:02:25,010 --> 00:02:26,810
+maslik asosiy sababni
+
+54
+00:02:26,810 --> 00:02:30,230
+tushunmasdan muddatlarni o'tkazib yuborishga olib kelishi mumkin.
+
+55
+00:02:30,230 --> 00:02:33,810
+Biznes jarayonlarini tahlil qilish tashkilotlarga samarador
+
+56
+00:02:33,810 --> 00:02:35,490
+lik
+
+57
+00:02:35,490 --> 00:02:37,970
+va samaradorlikni oshirishi mumkin bo'lgan sohalarni aniqlashga yordam beradi.
+
+58
+00:02:37,970 --> 00:02:41,130
+Jarayonlarni soddalashtirish orqali korxonalar xarajatlarni
+
+59
+00:02:41,130 --> 00:02:45,310
+kamaytirishi va keraksiz xarajatlarga pul tejashlari mumkin.
+
+60
+00:02:45,310 --> 00:02:48,545
+Samarali jarayonlar xodimlarga
+
+61
+00:02:48,545 --> 00:02:52,310
+takrorlanadigan vazifalardan ko'ra qo'shilgan qiymatli faoliyatga e'tibor qaratishga imkon beradi.
+
+62
+00:02:52,310 --> 00:02:55,290
+Bu tezroq va aniqroq natijalarga va oxir-
+
+63
+00:02:55,290 --> 00:02:57,995
+oqibat baxtli mijozlarga olib keladi.
+
+64
+00:02:57,995 --> 00:03:00,340
+Keling, samarasizliklarni aniqlash uchun
+
+65
+00:03:00,340 --> 00:03:03,400
+biznes jarayonlarini qanday tahlil qilishni o'rganaylik.
+
+66
+00:03:03,400 --> 00:03:07,320
+Birinchidan, tahlil qilmoqchi bo'lgan jarayonni aniqlang.
+
+67
+00:03:07,320 --> 00:03:10,500
+Yaxshilamoqchi bo'lgan muayyan biznes jarayon
+
+68
+00:03:10,500 --> 00:03:11,950
+ini tanlash orqali boshlang.
+
+69
+00:03:11,950 --> 00:03:13,480
+Bu buyurtmani
+
+70
+00:03:13,480 --> 00:03:16,865
+qayta ishlashdan tortib xodimlarni ishga tushirishgacha bo'lgan har qanday narsa bo'lishi mumkin.
+
+71
+00:03:16,865 --> 00:03:19,340
+Keyin, jarayonni xaritalang. Oq@@
+
+72
+00:03:19,340 --> 00:03:21,760
+im diagrammalari
+
+73
+00:03:21,760 --> 00:03:24,880
+yoki diagrammalar yordamida jarayonning vizual tasvirini yarating.
+
+74
+00:03:24,880 --> 00:03:27,860
+Bu sizga har bir qadamni aniq ko'rishga yordam beradi.
+
+75
+00:03:27,860 --> 00:03:30,720
+Masalan, mijozlarga buyurtma berish jarayonida buyurtmaning
+
+76
+00:03:32,900 --> 00:03:35,880
+bir qadamdan ikkinchisiga qanday o'tishini ko'rsatadigan oqim diagrammasini yaratishingiz mumkin.
+
+77
+00:03:35,880 --> 00:03:39,720
+Jarayonning hozirda qanday ishlashi haqida ma'lumotlarni to'plang.
+
+78
+00:03:39,720 --> 00:03:41,580
+Bu har bir q
+
+79
+00:03:41,580 --> 00:03:43,800
+adam uchun olingan vaqt,
+
+80
+00:03:43,800 --> 00:03:45,820
+xatolar yoki nuqsonlar soni va har bir
+
+81
+00:03:45,820 --> 00:03:49,045
+faoliyat bilan bog'liq xarajatlar kabi metrikalarni o'z ichiga olishi mumkin.
+
+82
+00:03:49,045 --> 00:03:52,190
+Keyin jarayon oqimini tahlil qiling.
+
+83
+00:03:52,190 --> 00:03:55,970
+Darbosliklar yoki kechikishlar kabi samarasizliklarni qidiring.
+
+84
+00:03:55,970 --> 00:03:59,510
+Masalan, agar to'lovlarni qayta ishlash juda uzoq davom etsa, u buyurtmani
+
+85
+00:03:59,510 --> 00:04:01,530
+bajarishni kechiktirishi mumkin, bu
+
+86
+00:04:01,530 --> 00:04:03,930
+esa norozi mijozlarga olib keladi.
+
+87
+00:04:03,930 --> 00:04:07,370
+Bartaraf etilishi mumkin bo'lgan ortiqcha qadamlarni aniqlang.
+
+88
+00:04:07,370 --> 00:04:09,690
+Vaqt,
+
+89
+00:04:09,690 --> 00:04:12,490
+pul yoki samarali ishlatilmaydigan materiallar kabi isrof qilingan resurslarni qidiring.
+
+90
+00:04:12,490 --> 00:04:15,170
+Misol uchun, sotilganidan ko'ra
+
+91
+00:04:15,170 --> 00:04:17,210
+ko'proq inventar sotib olish isrof puldir.
+
+92
+00:04:17,210 --> 00:04:19,170
+Qadamlar orasidagi kutish
+
+93
+00:04:19,170 --> 00:04:21,510
+vaqti samarasizlik deb hisoblanishi mumkin.
+
+94
+00:04:21,510 --> 00:04:25,315
+Tasdiqlashni kutish butun jarayonni uzaytirishi mumkin.
+
+95
+00:04:25,315 --> 00:04:28,020
+Jarayon
+
+96
+00:04:28,020 --> 00:04:30,860
+doirasida ishlaydigan xodimlarni jalb qilish orqali jarayon manfaatdor tomonlarini jalb qiling.
+
+97
+00:04:30,860 --> 00:04:32,800
+Ular nima
+
+98
+00:04:32,800 --> 00:04:35,060
+yaxshi ishlaydi va nima qilmaydi haqida qimmatli tushunchalarga ega bo'lishi mumkin.
+
+99
+00:04:35,060 --> 00:04:38,660
+Ularning fikr-mulohazalarini to'plash uchun intervyu yoki so'rovlar o'tkazing.
+
+100
+00:04:38,660 --> 00:04:41,540
+Samarasizliklarni aniqlaganingizdan so'ng, ularni yaxshilash
+
+101
+00:04:41,540 --> 00:04:43,740
+usullarini miya oching.
+
+102
+00:04:43,740 --> 00:04:46,680
+Ba'zi umumiy strategiyalarga avtomatlashtirish, o'qi
+
+103
+00:04:46,680 --> 00:04:48,855
+tish va soddalashtirish bosqichlari kiradi.
+
+104
+00:04:48,855 --> 00:04:52,020
+Avtomatlashtirish
+
+105
+00:04:52,020 --> 00:04:53,770
+ma'lum qadamlarni tezlashtirish uchun dasturiy vositalarni amalga oshirishni o'z ichiga oladi.
+
+106
+00:04:53,770 --> 00:04:56,640
+Misol uchun, to'lovlarni qayta ishlashni avtomatlashtirish
+
+107
+00:04:56,640 --> 00:04:58,840
+xatolarni kamaytirishi va vaqtni tejashi mumkin.
+
+108
+00:04:58,840 --> 00:05:01,260
+O'qitish xodimlarga ularning samaradorligi
+
+109
+00:05:02,540 --> 00:05:05,100
+va samaradorligini oshirishi mumkin bo'lgan to'g'ri mashg'ulotlar bilan ta'minlashni o'z ichiga oladi.
+
+110
+00:05:05,100 --> 00:05:07,800
+Qadamlarni soddalashtirish
+
+111
+00:05:07,800 --> 00:05:10,140
+keraksiz qadamlarni bartaraf etish yoki
+
+112
+00:05:10,140 --> 00:05:12,540
+jarayonni tezroq qilish uchun vazifalarni birlashtirishni anglatadi. Tak@@
+
+113
+00:05:14,340 --> 00:05:16,620
+omillashtirish strategiyalaringizni harakatga keltirib, o'zgarishlarni amalga oshiring.
+
+114
+00:05:16,620 --> 00:05:18,580
+O'zgarishlarni ishtirok etadigan
+
+115
+00:05:18,580 --> 00:05:21,080
+barcha manfaatdor tomonlarga aniq xabar berishingizga ishonch hosil qiling.
+
+116
+00:05:21,080 --> 00:05:25,240
+O'zgarishlarni amalga oshirganingizdan so'ng, natijalarni yaqindan kuzatib boring. Samaradorlik
+
+117
+00:05:27,560 --> 00:05:30,120
+va samaradorlikning yaxshilanishi mavjudligini ko'rish uchun yana ma'lumotlarni to'plang.
+
+118
+00:05:30,120 --> 00:05:33,535
+Kerak bo'lganda qo'shimcha tuzatishlar kiritishga tayyor bo'ling.
+
+119
+00:05:33,535 --> 00:05:37,205
+Keling, biznes jarayonini tahlil qilishni ko'rib chiqaylik.
+
+120
+00:05:37,205 --> 00:05:40,230
+Qaytishni
+
+121
+00:05:40,230 --> 00:05:43,410
+qayta ishlash tizimini tahlil qilishni istagan kichik onlayn chakana savdo kompaniyasini tasavvur qiling.
+
+122
+00:05:43,410 --> 00:05:45,730
+Mana, ular bunga qanday yondashishlari mumkin.
+
+123
+00:05:45,730 --> 00:05:48,450
+Birinchidan, ular jarayonni aniqlaydilar.
+
+124
+00:05:48,450 --> 00:05:52,150
+Qaytishni qayta ishlash tizimi qaytarib olishni, narsalarni tekshirishni
+
+125
+00:05:52,150 --> 00:05:54,670
+, inventarizatsiyani qayta tiklashni
+
+126
+00:05:54,670 --> 00:05:56,530
+va qaytarib berishni o'z ichiga oladi.
+
+127
+00:05:56,530 --> 00:05:58,930
+Keyin ular jarayonni xaritalashadi.
+
+128
+00:05:58,930 --> 00:06:01,390
+Ular
+
+129
+00:06:01,390 --> 00:06:04,070
+qaytishlarni ishlov berishda ishtirok etadigan har bir qadamni ko'rsatadigan oqim diagrammasini yaratadilar.
+
+130
+00:06:04,070 --> 00:06:05,830
+Keyinchalik ular
+
+131
+00:06:05,830 --> 00:06:08,690
+har bir qadam o'rtacha qancha vaqt ketishini kuzatib, ma'lumotlarni to'playdilar
+
+132
+00:06:08,690 --> 00:06:11,905
+va haftalik qancha qaytarib ishlov berilishini kuzatishadi.
+
+133
+00:06:11,905 --> 00:06:14,820
+Jarayon oqimini tahlil qilgach,
+
+134
+00:06:17,500 --> 00:06:20,300
+xodimlarning etarli emasligi sababli buyumlarni tekshirish kutilganidan ko'proq vaqt talab qilishini sezishadi.
+
+135
+00:06:20,300 --> 00:06:23,740
+Ular
+
+136
+00:06:25,760 --> 00:06:28,340
+veb-saytdagi yomon tavsiflar tufayli qaytariladigan narsalar kabi samarasizliklarni aniqlaydilar, bu esa norozilikka olib keladi.
+
+137
+00:06:28,340 --> 00:06:31,320
+Ular
+
+138
+00:06:31,320 --> 00:06:34,345
+qaytish bilan umumiy masalalarni ta'kidlaydigan mijozlarga xizmat ko'rsatish vakillari bilan shug'ullanadi.
+
+139
+00:06:34,345 --> 00:06:37,320
+Aniqlangan samarasizliklarni bartaraf etish uchun ular
+
+140
+00:06:37,320 --> 00:06:39,700
+takomillashtirish strategiyalarini ishlab chiqadilar.
+
+141
+00:06:39,700 --> 00:06:41,680
+Ular eng yuqori
+
+142
+00:06:41,680 --> 00:06:43,060
+qaytish davrlarida mavsumiy xodimlarni yollashadi va
+
+143
+00:06:43,060 --> 00:06:46,300
+o'z veb-saytida mahsulot tavsiflarini yaxshilaydi.
+
+144
+00:06:46,510 --> 00:06:49,150
+Ular o'z
+
+145
+00:06:49,150 --> 00:06:52,150
+larining veb-sayt mazmunini sozlash va qo'shimcha xodimlarni yollash orqali o'zgarishlarni amalga oshiradilar.
+
+146
+00:06:52,150 --> 00:06:54,490
+Nihoyat, ular
+
+147
+00:06:54,490 --> 00:06:57,370
+keyingi bir necha oy mobaynida ushbu o'zgarishlar natijalarini kuzatib boradilar va ko'rib chiqadilar.
+
+148
+00:06:57,370 --> 00:07:00,050
+Ular qaytishni qayta ishlash vaqtlari sezil
+
+149
+00:07:00,050 --> 00:07:01,630
+arli darajada yaxshilanganligini topadilar,
+
+150
+00:07:01,630 --> 00:07:04,110
+bu esa baxtli mijozlarga olib keladi.
+
+151
+00:07:07,190 --> 00:07:08,830
+Ushbu videoda siz
+
+152
+00:07:12,280 --> 00:07:15,830
+biznes jarayonlaridagi keng tarqalgan samarasizliklarning ba'zilari ortiqcha qadamlar, darboğazlar,
+
+153
+00:07:15,830 --> 00:07:19,310
+ko'plab qo'llarni o'zgartiradigan vazifalar, nomuvofiqliklar,
+
+154
+00:07:19,310 --> 00:07:22,370
+yomon aloqa, xatolarga moyil qo'lda vazifalar, ta'lim etishmasligi va aniq bo'lmagan metrikalar ekanligini bilib oldingiz.
+
+155
+00:07:22,370 --> 00:07:25,690
+Biznes jarayonlarini tahlil qilish tashkilotlarga samarador
+
+156
+00:07:25,690 --> 00:07:27,470
+lik
+
+157
+00:07:27,470 --> 00:07:30,280
+va samaradorlikni oshirishi mumkin bo'lgan sohalarni aniqlashga yordam beradi.
+
+158
+00:07:30,280 --> 00:07:33,090
+Biznes jarayonlarini tahlil qilish
+
+159
+00:07:33,090 --> 00:07:36,515
+quyidagi bosqichlarni o'z ichiga oladi: jarayonni aniqlash, jarayonni
+
+160
+00:07:36,515 --> 00:07:40,960
+xaritalash, joriy operatsiyalar bo'yicha ma'lumotlarni to'plash, jarayon
+
+161
+00:07:40,960 --> 00:07:45,590
+oqimini tahlil qilish, jarayon manfaatdor tomonlarini jalb qilish,
+
+162
+00:07:45,590 --> 00:07:49,870
+takomillashtirish strategiyalarini aniqlash, o'zgarishlarni amalga oshirish
+
+163
+00:07:49,870 --> 00:07:53,570
+va natijalarni kuzatish va ko'rib chiqish.

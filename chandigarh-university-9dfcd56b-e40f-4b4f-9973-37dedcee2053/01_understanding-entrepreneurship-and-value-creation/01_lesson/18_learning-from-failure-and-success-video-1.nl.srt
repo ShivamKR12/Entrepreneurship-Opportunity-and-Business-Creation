@@ -1,0 +1,551 @@
+1
+00:00:00,240 --> 00:00:02,573
+[MUZIEK]
+
+2
+00:00:02,573 --> 00:00:06,605
+En in deze sessie gaan we het hebben over mislukking en
+
+3
+00:00:06,605 --> 00:00:10,500
+succes, leren van mislukkingen en successen.
+
+4
+00:00:10,500 --> 00:00:15,390
+Voordat we ons op het materiaal storten, Dadi,
+
+5
+00:00:15,390 --> 00:00:20,669
+is mijn vriend vrij bescheiden, maar ik denk dat ik dit kan vermelden om zijn geloofsbrieven vast te stellen.
+
+6
+00:00:22,210 --> 00:00:27,338
+Hij werd volgens mij Executive Vice President in 2008, klopt dat?
+
+7
+00:00:27,338 --> 00:00:32,168
+In de vijf jaar dat hij Executive Vice President was van Intel,
+
+8
+00:00:32,168 --> 00:00:38,720
+een grote onderneming, steeg de omzet van Intel van 35 miljard naar $50 miljard per jaar.
+
+9
+00:00:38,720 --> 00:00:44,869
+Dadi gaf zelf leiding aan 35.000 mensen wereldwijd, een derde van het personeelsbestand van Intel.
+
+10
+00:00:44,869 --> 00:00:50,401
+En hij nam ook enkele startups over ter waarde van ongeveer 2,5 miljard dollar.
+
+11
+00:00:50,401 --> 00:00:54,061
+Hij kent de start-upscene dus van de andere kant,
+
+12
+00:00:54,061 --> 00:00:59,042
+van de kant van een overnemende partij, en niet alleen van de kant van een innovator.
+
+13
+00:00:59,042 --> 00:01:00,942
+Dus Dadi, welkom, welkom terug.
+
+14
+00:01:00,942 --> 00:01:02,161
+>> Bedankt.
+
+15
+00:01:02,161 --> 00:01:09,160
+>> Voeg toe, laten we beginnen met leren van succes en mislukking.
+
+16
+00:01:09,160 --> 00:01:14,646
+Degenen onder ons die managementonderwijs geven, kunnen veel leren van het leger.
+
+17
+00:01:14,646 --> 00:01:18,880
+Soms denken we dat het leger niet erg goed bestuurd wordt.
+
+18
+00:01:18,880 --> 00:01:20,890
+Maar in feite
+
+19
+00:01:20,890 --> 00:01:26,790
+zijn de meeste militairen, naar mijn ervaring, in feite heel efficiënt en goed bestuurd.
+
+20
+00:01:26,790 --> 00:01:30,420
+En een van de dingen die het leger in het algemeen doet,
+
+21
+00:01:30,420 --> 00:01:32,670
+is debriefing.
+
+22
+00:01:32,670 --> 00:01:37,140
+Wanneer ze een oefening, een training, een operatie of zelfs een gevecht hebben,
+
+23
+00:01:38,240 --> 00:01:44,230
+analyseren ze die altijd en trekken ze belangrijke lessen voor toekomstige verbeteringen.
+
+24
+00:01:44,230 --> 00:01:46,900
+Nu weten we dat organisaties en
+
+25
+00:01:46,900 --> 00:01:51,230
+startups soms debriefen als er een storing is.
+
+26
+00:01:51,230 --> 00:01:52,620
+Waarom ging dit mis?
+
+27
+00:01:52,620 --> 00:01:54,390
+Wat hebben we verpest?
+
+28
+00:01:54,390 --> 00:01:56,030
+Maar in gesprekken met jou
+
+29
+00:01:56,030 --> 00:02:01,310
+heb je erop gewezen dat je ook moet debriefen als je een succes hebt.
+
+30
+00:02:01,310 --> 00:02:05,780
+U moet de redenen voor succes identificeren en vaststellen.
+
+31
+00:02:05,780 --> 00:02:06,842
+Waarom is het ons gelukt?
+
+32
+00:02:06,842 --> 00:02:11,570
+Dus Dadi, kun je ons iets vertellen over je eigen ervaringen en
+
+33
+00:02:11,570 --> 00:02:16,080
+je visie op debriefing en het leren van mislukkingen en successen?
+
+34
+00:02:16,080 --> 00:02:18,230
+Wat is de beste manier om te debriefen?
+
+35
+00:02:20,160 --> 00:02:24,660
+>> Dit is een van de meest cruciale zaken die geldt voor vernieuwers, voor
+
+36
+00:02:24,660 --> 00:02:28,990
+ondernemers, maar ook voor normale mensen,
+
+37
+00:02:28,990 --> 00:02:32,020
+normale mensen in de loop van hun leven.
+
+38
+00:02:33,160 --> 00:02:36,122
+In veel gevallen noemen mensen de opdracht graag een postmortem.
+
+39
+00:02:36,122 --> 00:02:40,550
+Ik haat het woord postmortem omdat het betekent dat er iets is gestorven.
+
+40
+00:02:40,550 --> 00:02:44,810
+Maar de autopsie is vooral een leeroefening die de medische
+
+41
+00:02:44,810 --> 00:02:48,430
+wetenschap toepast om te begrijpen wat er is gebeurd, wat er mis is gegaan en
+
+42
+00:02:48,430 --> 00:02:52,600
+hoe leren kan worden toegepast om levens te redden in de toekomst.
+
+43
+00:02:54,000 --> 00:02:57,968
+Ik vind de debrief goed, dit is de term die het leger gebruikt.
+
+44
+00:02:57,968 --> 00:03:03,600
+En een goede debrief bestaat in principe uit twee delen, een wat ik het praktische deel noem.
+
+45
+00:03:04,810 --> 00:03:07,085
+Om tot een goede debriefing te komen,
+
+46
+00:03:07,085 --> 00:03:12,727
+moet je een manier bedenken om onderweg gegevens te verzamelen, tijdens het project of tijdens
+
+47
+00:03:12,727 --> 00:03:17,553
+de operatie, en gaandeweg de zaken analyseren en samenvatten.
+
+48
+00:03:17,553 --> 00:03:21,730
+Want tegen de tijd dat je de debrief doet, moet je veel informatie hebben en
+
+49
+00:03:21,730 --> 00:03:24,130
+niet opnieuw informatie uitvinden.
+
+50
+00:03:24,130 --> 00:03:25,979
+Dit is heel belangrijk, heel belangrijk.
+
+51
+00:03:25,979 --> 00:03:31,411
+En in sommige legers, ik weet dat ze dat hebben gebruikt in een wetenschap van het verzamelen van
+
+52
+00:03:31,411 --> 00:03:36,462
+computergegevens, videogegevens, alles wat nodig is om
+
+53
+00:03:36,462 --> 00:03:40,780
+de gebeurtenissen op de meest nauwkeurige manier te analyseren en te reconstrueren.
+
+54
+00:03:42,110 --> 00:03:46,070
+Het belangrijkste deel is het zogenaamde emotionele deel.
+
+55
+00:03:46,070 --> 00:03:54,010
+Mensen hebben de neiging om de debrief te beschouwen als een mogelijkheid om de persoon te vinden die ze kunnen straffen.
+
+56
+00:03:55,510 --> 00:03:57,610
+Maar dit is geen rechtssysteem.
+
+57
+00:03:57,610 --> 00:03:59,050
+Dit is een leerervaring.
+
+58
+00:04:00,380 --> 00:04:03,210
+En daarin zijn de regels van deze erg basaal.
+
+59
+00:04:03,210 --> 00:04:06,300
+Ten eerste zal er geen straf van toepassing zijn.
+
+60
+00:04:07,530 --> 00:04:12,666
+Ten tweede is iedereen gelijk, de grote bazen,
+
+61
+00:04:12,666 --> 00:04:16,972
+de luitenants en hun arbeidersbasis.
+
+62
+00:04:16,972 --> 00:04:21,452
+Iedereen heeft een manier om zijn kritiek te uiten en iemand te bekritiseren en
+
+63
+00:04:21,452 --> 00:04:23,770
+om open te kunnen zijn.
+
+64
+00:04:23,770 --> 00:04:28,410
+De grote rol van de generaals of de bazen is
+
+65
+00:04:28,410 --> 00:04:34,140
+ervoor te zorgen dat ze zich openstellen voor kritiek en niet iedereen bang maken.
+
+66
+00:04:34,140 --> 00:04:38,670
+Je zult versteld staan hoeveel meer data op een veel betere manier naar buiten komt,
+
+67
+00:04:38,670 --> 00:04:41,386
+omdat mensen zichzelf graag verdedigen.
+
+68
+00:04:41,386 --> 00:04:44,417
+En als ze dat doen, zullen ze de gegevens verdoezelen.
+
+69
+00:04:44,417 --> 00:04:47,350
+Ze zullen de gebeurtenissen verdoezeld hebben, en je leert niets van de resultaten.
+
+70
+00:04:48,380 --> 00:04:52,802
+De reden die ik eerder noemde, Shlomo, dat succes even belangrijk en
+
+71
+00:04:52,802 --> 00:04:57,167
+soms belangrijker is dan falen, is dat mensen de neiging hebben om mislukkingen te analyseren.
+
+72
+00:04:57,167 --> 00:05:01,200
+Maar ze begrijpen niet noodzakelijk ook successen.
+
+73
+00:05:01,200 --> 00:05:05,900
+En je zult zien hoeveel in de wereld, hoeveel mensen het ooit
+
+74
+00:05:05,900 --> 00:05:09,690
+hebben gedaan versus hoeveel mensen het steeds opnieuw en opnieuw hebben kunnen doen.
+
+75
+00:05:09,690 --> 00:05:13,615
+Degenen die steeds opnieuw wisten hoe ze het moesten doen, zijn waarschijnlijk degenen die
+
+76
+00:05:13,615 --> 00:05:18,085
+begrepen waarom ze erin geslaagd zijn, evenals ze begrepen waarom ze faalden.
+
+77
+00:05:18,085 --> 00:05:22,020
+En ze hebben de dingen die goed werken kunnen vaststellen en behouden.
+
+78
+00:05:22,020 --> 00:05:25,896
+>> Ik denk dat dit een cruciaal punt is, innovatie is een continu
+
+79
+00:05:25,896 --> 00:05:28,213
+, duurzaam en duurzaam proces.
+
+80
+00:05:28,213 --> 00:05:32,415
+En tenzij je een duidelijk beeld hebt van wat werkt en
+
+81
+00:05:32,415 --> 00:05:36,270
+hoe je het steeds opnieuw moet doen, is één keer niet genoeg.
+
+82
+00:05:36,270 --> 00:05:37,840
+Zelden is één keer genoeg.
+
+83
+00:05:37,840 --> 00:05:43,000
+Dus, Dadi, je hebt veel grote successen geboekt in je carrière.
+
+84
+00:05:43,000 --> 00:05:45,100
+Ik heb enkele cijfers genoemd.
+
+85
+00:05:45,100 --> 00:05:50,070
+Maar je hebt ook echt grote mislukkingen gekend, pijnlijke mislukkingen.
+
+86
+00:05:50,070 --> 00:05:55,800
+En een van je successen kwam eigenlijk rechtstreeks voort uit een enorme mislukking.
+
+87
+00:05:55,800 --> 00:06:00,720
+Kun je ons vertellen hoe het Timna-project, een mislukking,
+
+88
+00:06:00,720 --> 00:06:04,190
+een succesvol Centrino-project werd?
+
+89
+00:06:05,540 --> 00:06:10,250
+>> Ja, ik denk dat dit een kritiek geval is waarin het project is mislukt.
+
+90
+00:06:10,250 --> 00:06:11,132
+Het werd geannuleerd.
+
+91
+00:06:11,132 --> 00:06:15,790
+We hebben tientallen en honderden miljoenen dollars uitgegeven aan een product dat
+
+92
+00:06:15,790 --> 00:06:20,090
+nooit op de markt is gekomen, wat een enorme mislukking is.
+
+93
+00:06:20,090 --> 00:06:25,260
+Toch hebben we ook kunnen kiezen wat het goed heeft gedaan met
+
+94
+00:06:25,260 --> 00:06:29,230
+het mislukte project, waarbij mensen meestal de neiging hebben om al het andere weg te gooien.
+
+95
+00:06:30,780 --> 00:06:36,325
+Om het lange verhaal kort te maken, Timna was een product
+
+96
+00:06:36,325 --> 00:06:41,900
+waarmee we de kosten van een microprocessor naar een pc sterk proberen te verlagen.
+
+97
+00:06:42,980 --> 00:06:48,390
+Dat was naar mijn mening een van de eerste wat nu bekend staat als een systeem op de chip. In
+
+98
+00:06:48,390 --> 00:06:56,290
+die tijd was dat niet iets dat vroeger in de microprocessorbranche werd gedaan.
+
+99
+00:06:57,680 --> 00:07:01,963
+En we hebben besloten om een economische regel toe te passen,
+
+100
+00:07:01,963 --> 00:07:05,566
+de regel van het dalende rendement.
+
+101
+00:07:05,566 --> 00:07:10,643
+En wat we bij Intel realiseerden, door de prestaties steeds verder te
+
+102
+00:07:10,643 --> 00:07:16,380
+verhogen, heeft in feite het oppervlak van de chip van de microprocessor aanzienlijk vergroot.
+
+103
+00:07:16,380 --> 00:07:22,950
+En we realiseerden ons dat als je bij de knie van de bocht stopt,
+
+104
+00:07:22,950 --> 00:07:27,600
+je een enorme kostenbesparing behaalt.
+
+105
+00:07:29,470 --> 00:07:32,090
+En deze hebben we in dit product toegepast.
+
+106
+00:07:32,090 --> 00:07:35,078
+>> Dadi, mag ik je even stoppen en
+
+107
+00:07:35,078 --> 00:07:39,741
+deze kleine grafiek aan onze kijkers laten zien, als we daarop kunnen inzoomen?
+
+108
+00:07:39,741 --> 00:07:43,449
+Een dalend rendement betekent dus simpelweg dat naarmate u meer en
+
+109
+00:07:43,449 --> 00:07:47,012
+meer moeite in iets investeert, het rendement dat u ervan terugkrijgt,
+
+110
+00:07:47,012 --> 00:07:51,830
+we noemen het het marginale product, daalt naarmate u zich verder ontwikkelt.
+
+111
+00:07:51,830 --> 00:07:56,397
+En je punt is oké, dus wat als je achteruit gaat in de bocht?
+
+112
+00:07:56,397 --> 00:08:00,430
+Per definitie krijg je een toenemend marginaal product.
+
+113
+00:08:00,430 --> 00:08:02,120
+En dat is de essentie van je verhaal.
+
+114
+00:08:02,120 --> 00:08:07,330
+>> Dat is de essentie van het verhaal, want we realiseerden ons dat we
+
+115
+00:08:07,330 --> 00:08:08,940
+veel onroerend goed besparen.
+
+116
+00:08:08,940 --> 00:08:11,490
+En het vastgoed van de halfgeleider kost veel geld.
+
+117
+00:08:13,560 --> 00:08:18,210
+We hebben gefaald omdat we de verkeerde geheugentechnologie hebben gekozen
+
+118
+00:08:18,210 --> 00:08:22,060
+die de kostenbesparingscurve niet heeft doorstaan zoals we hadden verwacht.
+
+119
+00:08:22,060 --> 00:08:26,020
+En als gevolg daarvan hebben we de algemene doelstellingen voor systeemkosten niet gehaald.
+
+120
+00:08:26,020 --> 00:08:30,350
+Toch hadden we alle kennis over wat werkte kunnen weggooien.
+
+121
+00:08:30,350 --> 00:08:33,920
+Wat we ons als onderdeel van de debrief realiseerden, was dat
+
+122
+00:08:33,920 --> 00:08:35,980
+het product niet werkte vanwege de geheugentechnologie,
+
+123
+00:08:35,980 --> 00:08:39,432
+niet vanwege de uitvoering van het basissysteem op een chip.
+
+124
+00:08:40,450 --> 00:08:44,580
+Het tweede dat we ons realiseerden, is dat we niet alleen moeite hebben bespaard, en
+
+125
+00:08:44,580 --> 00:08:50,640
+niet alleen op het gebied, we hebben ook ongeveer 50% van het vermogen bespaard, wat neerkomt op
+
+126
+00:08:50,640 --> 00:08:56,160
+een verwaarloosbare vermindering van de totale processorprestaties.
+
+127
+00:08:57,790 --> 00:09:02,455
+Het resultaat hiervan is, aha, we zouden dit
+
+128
+00:09:02,455 --> 00:09:07,015
+idee kunnen gebruiken om een goed presterend mobiel onderdeel
+
+129
+00:09:07,015 --> 00:09:12,864
+te creëren, dat niet zou kunnen vertrouwen op deze unieke geheugentechnologie.
+
+130
+00:09:12,864 --> 00:09:16,280
+En we hebben veel geleerd over wat we niet moeten doen als onderdeel van het team
+
+131
+00:09:16,280 --> 00:09:17,439
+met betrekking tot dit project.
+
+132
+00:09:17,439 --> 00:09:20,430
+Uiteindelijk werd dit de Centrino.
+
+133
+00:09:20,430 --> 00:09:25,485
+En waar we het later in een volgende les over zullen hebben, is dat wat voor
+
+134
+00:09:25,485 --> 00:09:31,263
+ons duidelijk was, dat je het op mobiel zou kunnen toepassen, niet zo duidelijk was voor de rest
+
+135
+00:09:31,263 --> 00:09:36,893
+van Intel, die nog steeds bezig was met het verbeteren van prestaties tegen elke prijs.
+
+136
+00:09:36,893 --> 00:09:39,051
+>> Je moest het idee nog steeds verkopen, hoewel-
+
+137
+00:09:39,051 --> 00:09:39,784
+>> Absoluut.
+
+138
+00:09:39,784 --> 00:09:40,920
+>> Het leek bijna logisch.

@@ -1,0 +1,695 @@
+1
+00:00:04,340 --> 00:00:07,215
+Benvenuti al corso “Analisi dei processi”
+
+2
+00:00:07,215 --> 00:00:09,610
+per individuare le inefficienze.
+
+3
+00:00:09,610 --> 00:00:11,560
+Dopo aver guardato questo video,
+
+4
+00:00:11,560 --> 00:00:14,680
+sarete in grado di individuare le inefficienze più comuni nei
+
+5
+00:00:14,680 --> 00:00:17,080
+processi aziendali e a spiegare
+
+6
+00:00:17,080 --> 00:00:19,240
+come analizzare i processi aziendali,
+
+7
+00:00:19,240 --> 00:00:22,685
+individuare le inefficienze e porvi rimedio.
+
+8
+00:00:22,685 --> 00:00:25,830
+Immagina un'azienda che procede a rilento,
+
+9
+00:00:25,830 --> 00:00:28,690
+proprio come se si corresse su un tapis roulant, senza andare da nessuna parte.
+
+10
+00:00:28,690 --> 00:00:30,370
+Quando i progressi sono lenti,
+
+11
+00:00:30,370 --> 00:00:32,850
+potrebbe essere il momento per l’azienda di esaminare
+
+12
+00:00:32,850 --> 00:00:34,630
+i propri processi e scoprire
+
+13
+00:00:34,630 --> 00:00:37,130
+le inefficienze che potrebbero ostacolarne la crescita.
+
+14
+00:00:37,130 --> 00:00:38,710
+Approfondiamo alcune delle
+
+15
+00:00:38,710 --> 00:00:41,530
+le inefficienze più comuni nei processi aziendali.
+
+16
+00:00:41,530 --> 00:00:43,790
+Una delle inefficienze più comuni
+
+17
+00:00:43,790 --> 00:00:45,250
+è rappresentata dai processi ridondanti,
+
+18
+00:00:45,250 --> 00:00:48,860
+passaggi o attività superflui che non aggiungono valore.
+
+19
+00:00:48,860 --> 00:00:51,770
+Ad esempio, richiedere più approvazioni
+
+20
+00:00:51,770 --> 00:00:53,755
+per un'attività quando ne basterebbe una sola.
+
+21
+00:00:53,755 --> 00:00:55,750
+Seguono poi i colli di bottiglia.
+
+22
+00:00:55,750 --> 00:00:57,990
+Si tratta di punti del processo in cui il flusso è
+
+23
+00:00:57,990 --> 00:01:01,290
+rallenta a causa di capacità o risorse limitate.
+
+24
+00:01:01,290 --> 00:01:03,990
+Ad esempio, un processo di approvazione lento
+
+25
+00:01:03,990 --> 00:01:06,205
+può ritardare le tempistiche del progetto.
+
+26
+00:01:06,205 --> 00:01:09,790
+I problemi sorgono quando le attività passano di mano troppe volte.
+
+27
+00:01:09,790 --> 00:01:12,510
+Il trasferimento delle attività tra più persone o
+
+28
+00:01:12,510 --> 00:01:16,250
+reparti può portare a malintesi e ritardi.
+
+29
+00:01:16,250 --> 00:01:19,630
+Ad esempio, un ordine di vendita che richiede l’approvazione da parte di
+
+30
+00:01:19,630 --> 00:01:21,650
+più reparti prima dell’evasione
+
+31
+00:01:21,650 --> 00:01:23,405
+rischia di subire ritardi.
+
+32
+00:01:23,405 --> 00:01:26,460
+Procedure e prassi non uniformi tra
+
+33
+00:01:26,460 --> 00:01:30,140
+i diversi team o reparti possono inoltre creare confusione.
+
+34
+00:01:30,140 --> 00:01:32,540
+Ad esempio, l’utilizzo di formati diversi per la
+
+35
+00:01:32,540 --> 00:01:35,840
+rendicontazione delle spese tra i vari team può portare a errori.
+
+36
+00:01:35,840 --> 00:01:38,340
+Una comunicazione inadeguata, spesso dovuta
+
+37
+00:01:38,340 --> 00:01:40,540
+a canali di comunicazione inefficaci,
+
+38
+00:01:40,540 --> 00:01:42,360
+può causare malintesi e
+
+39
+00:01:42,360 --> 00:01:44,300
+ritardi nel flusso delle informazioni.
+
+40
+00:01:44,300 --> 00:01:46,580
+Ad esempio, gli aggiornamenti importanti
+
+41
+00:01:46,580 --> 00:01:49,380
+non vengono condivisi tempestivamente tra i membri del team.
+
+42
+00:01:49,380 --> 00:01:51,960
+Affidarsi eccessivamente alle attività manuali può
+
+43
+00:01:51,960 --> 00:01:53,240
+aumentare la probabilità di
+
+44
+00:01:53,240 --> 00:01:55,240
+errori e rallentare le operazioni.
+
+45
+00:01:55,240 --> 00:01:57,900
+Ad esempio, l’inserimento manuale dei dati
+
+46
+00:01:57,900 --> 00:02:01,435
+nei fogli di calcolo anziché utilizzare sistemi automatizzati.
+
+47
+00:02:01,435 --> 00:02:04,130
+Inoltre, i dipendenti che non sono
+
+48
+00:02:04,130 --> 00:02:06,530
+adeguatamente formati potrebbero avere difficoltà con i processi,
+
+49
+00:02:06,530 --> 00:02:09,095
+causando errori e inefficienze.
+
+50
+00:02:09,095 --> 00:02:11,570
+Ad esempio, i neoassunti potrebbero non avere
+
+51
+00:02:11,570 --> 00:02:13,210
+conoscenze relative a specifici software
+
+52
+00:02:13,210 --> 00:02:15,030
+utilizzati nel loro ruolo.
+
+53
+00:02:15,030 --> 00:02:18,510
+Infine, in assenza di parametri chiari per misurare il successo,
+
+54
+00:02:18,510 --> 00:02:21,610
+è difficile individuare dove sia possibile apportare miglioramenti.
+
+55
+00:02:21,610 --> 00:02:25,010
+Ad esempio, il mancato monitoraggio delle tempistiche dei progetti e dei
+
+56
+00:02:25,010 --> 00:02:26,810
+budget dei progetti può portare a non rispettare
+
+57
+00:02:26,810 --> 00:02:30,230
+scadenze senza comprenderne il motivo alla base.
+
+58
+00:02:30,230 --> 00:02:33,810
+L’analisi dei processi aziendali aiuta le organizzazioni a
+
+59
+00:02:33,810 --> 00:02:35,490
+a individuare le aree in cui possono
+
+60
+00:02:35,490 --> 00:02:37,970
+migliorare l’efficienza e l’efficacia.
+
+61
+00:02:37,970 --> 00:02:41,130
+Ottimizzando i processi, le aziende possono
+
+62
+00:02:41,130 --> 00:02:45,310
+ridurre i costi e risparmiare sulle spese superflue.
+
+63
+00:02:45,310 --> 00:02:48,545
+Processi efficienti consentono ai dipendenti di concentrarsi su
+
+64
+00:02:48,545 --> 00:02:52,310
+attività a valore aggiunto anziché su compiti ripetitivi.
+
+65
+00:02:52,310 --> 00:02:55,290
+Ciò porta a risultati più rapidi e accurati
+
+66
+00:02:55,290 --> 00:02:57,995
+e, in definitiva, a clienti più soddisfatti.
+
+67
+00:02:57,995 --> 00:03:00,340
+Vediamo come analizzare
+
+68
+00:03:00,340 --> 00:03:03,400
+i processi aziendali per individuare le inefficienze.
+
+69
+00:03:03,400 --> 00:03:07,320
+Per prima cosa, individuate il processo che intendete analizzare.
+
+70
+00:03:07,320 --> 00:03:10,500
+Inizia selezionando un processo aziendale specifico
+
+71
+00:03:10,500 --> 00:03:11,950
+che si desidera migliorare.
+
+72
+00:03:11,950 --> 00:03:13,480
+Potrebbe trattarsi di qualsiasi cosa, dall’
+
+73
+00:03:13,480 --> 00:03:16,865
+l'elaborazione degli ordini all'inserimento dei nuovi dipendenti.
+
+74
+00:03:16,865 --> 00:03:19,340
+Successivamente, mappa il processo.
+
+75
+00:03:19,340 --> 00:03:21,760
+Crea una rappresentazione visiva del
+
+76
+00:03:21,760 --> 00:03:24,880
+processo utilizzando diagrammi di flusso o schemi.
+
+77
+00:03:24,880 --> 00:03:27,860
+Questo ti aiuta a vedere chiaramente ogni fase.
+
+78
+00:03:27,860 --> 00:03:30,720
+Ad esempio, nel processo di gestione degli ordini dei clienti,
+
+79
+00:03:30,720 --> 00:03:32,900
+potresti creare un diagramma di flusso che mostri
+
+80
+00:03:32,900 --> 00:03:35,880
+come un ordine passa da una fase all’altra.
+
+81
+00:03:35,880 --> 00:03:39,720
+Raccogli i dati su come funziona attualmente il processo.
+
+82
+00:03:39,720 --> 00:03:41,580
+Questi possono includere metriche,
+
+83
+00:03:41,580 --> 00:03:43,800
+come il tempo impiegato per ogni fase,
+
+84
+00:03:43,800 --> 00:03:45,820
+il numero di errori o difetti,
+
+85
+00:03:45,820 --> 00:03:49,045
+e i costi associati a ciascuna attività.
+
+86
+00:03:49,045 --> 00:03:52,190
+Analizzare quindi il flusso del processo.
+
+87
+00:03:52,190 --> 00:03:55,970
+Cerca eventuali inefficienze, come colli di bottiglia o ritardi.
+
+88
+00:03:55,970 --> 00:03:59,510
+Ad esempio, se l'elaborazione del pagamento richiede troppo tempo,
+
+89
+00:03:59,510 --> 00:04:01,530
+può ritardare l’evasione dell’ordine,
+
+90
+00:04:01,530 --> 00:04:03,930
+con conseguente insoddisfazione dei clienti.
+
+91
+00:04:03,930 --> 00:04:07,370
+Individua le fasi ridondanti che possono essere eliminate.
+
+92
+00:04:07,370 --> 00:04:09,690
+Cerca risorse sprecate come tempo,
+
+93
+00:04:09,690 --> 00:04:12,490
+denaro o materiali non utilizzati in modo efficace.
+
+94
+00:04:12,490 --> 00:04:15,170
+Ad esempio, acquistare più scorte
+
+95
+00:04:15,170 --> 00:04:17,210
+di quanto se ne venda è uno spreco di denaro.
+
+96
+00:04:17,210 --> 00:04:19,170
+Il tempo di attesa tra una fase e l’altra
+
+97
+00:04:19,170 --> 00:04:21,510
+può essere considerato un'inefficienza.
+
+98
+00:04:21,510 --> 00:04:25,315
+L'attesa delle approvazioni può prolungare l’intero processo.
+
+99
+00:04:25,315 --> 00:04:28,020
+Coinvolgere le parti interessate al processo
+
+100
+00:04:28,020 --> 00:04:30,860
+coinvolgendo i dipendenti che operano all’interno del processo.
+
+101
+00:04:30,860 --> 00:04:32,800
+Potrebbero fornire preziose informazioni
+
+102
+00:04:32,800 --> 00:04:35,060
+su ciò che funziona bene e ciò che non funziona.
+
+103
+00:04:35,060 --> 00:04:38,660
+Conduci interviste o sondaggi per raccogliere il loro feedback.
+
+104
+00:04:38,660 --> 00:04:41,540
+Una volta individuate le inefficienze,
+
+105
+00:04:41,540 --> 00:04:43,740
+pensate a come migliorarle.
+
+106
+00:04:43,740 --> 00:04:46,680
+Alcune strategie comuni includono l’automazione,
+
+107
+00:04:46,680 --> 00:04:48,855
+la formazione e la semplificazione delle procedure.
+
+108
+00:04:48,855 --> 00:04:52,020
+L'automazione comporta l'implementazione di strumenti software
+
+109
+00:04:52,020 --> 00:04:53,770
+per velocizzare determinate fasi.
+
+110
+00:04:53,770 --> 00:04:56,640
+Ad esempio, l’automazione dell’elaborazione dei pagamenti
+
+111
+00:04:56,640 --> 00:04:58,840
+può ridurre gli errori e far risparmiare tempo.
+
+112
+00:04:58,840 --> 00:05:01,260
+La formazione consiste nel fornire ai dipendenti
+
+113
+00:05:01,260 --> 00:05:02,540
+una formazione adeguata in grado di
+
+114
+00:05:02,540 --> 00:05:05,100
+migliori la loro efficienza ed efficacia.
+
+115
+00:05:05,100 --> 00:05:07,800
+Snellire le fasi significa eliminare
+
+116
+00:05:07,800 --> 00:05:10,140
+passaggi superflui o combinare
+
+117
+00:05:10,140 --> 00:05:12,540
+attività per velocizzare il processo.
+
+118
+00:05:12,540 --> 00:05:14,340
+Attuare i cambiamenti mettendo
+
+119
+00:05:14,340 --> 00:05:16,620
+le vostre strategie di miglioramento in pratica.
+
+120
+00:05:16,620 --> 00:05:18,580
+Assicurati di comunicare i cambiamenti
+
+121
+00:05:18,580 --> 00:05:21,080
+in modo chiaro a tutte le parti interessate coinvolte.
+
+122
+00:05:21,080 --> 00:05:25,240
+Dopo aver implementato i cambiamenti, monitorate attentamente i risultati.
+
+123
+00:05:25,240 --> 00:05:27,560
+Raccogli nuovamente i dati per verificare se vi siano
+
+124
+00:05:27,560 --> 00:05:30,120
+miglioramenti in termini di efficienza ed efficacia.
+
+125
+00:05:30,120 --> 00:05:33,535
+Siate pronti ad apportare ulteriori adeguamenti, se necessario.
+
+126
+00:05:33,535 --> 00:05:37,205
+Vediamo come funziona l’analisi dei processi aziendali nella pratica.
+
+127
+00:05:37,205 --> 00:05:40,230
+Immaginate una piccola azienda di vendita al dettaglio online
+
+128
+00:05:40,230 --> 00:05:43,410
+che voglia analizzare il proprio sistema di gestione dei resi.
+
+129
+00:05:43,410 --> 00:05:45,730
+Ecco come potrebbe procedere.
+
+130
+00:05:45,730 --> 00:05:48,450
+In primo luogo, identifica il processo.
+
+131
+00:05:48,450 --> 00:05:52,150
+Il sistema di gestione dei resi prevede la ricezione dei resi,
+
+132
+00:05:52,150 --> 00:05:54,670
+l'ispezione degli articoli, il reinserimento in magazzino
+
+133
+00:05:54,670 --> 00:05:56,530
+ed emettere i rimborsi.
+
+134
+00:05:56,530 --> 00:05:58,930
+Successivamente, mappano il processo.
+
+135
+00:05:58,930 --> 00:06:01,390
+Creano un diagramma di flusso che illustra
+
+136
+00:06:01,390 --> 00:06:04,070
+ogni fase coinvolta nella gestione dei resi.
+
+137
+00:06:04,070 --> 00:06:05,830
+Raccolgono quindi i dati,
+
+138
+00:06:05,830 --> 00:06:08,690
+monitorando la durata media di ciascuna fase,
+
+139
+00:06:08,690 --> 00:06:11,905
+e quanti resi vengono gestiti ogni settimana.
+
+140
+00:06:11,905 --> 00:06:14,820
+Dopo aver analizzato il flusso del processo,
+
+141
+00:06:14,820 --> 00:06:17,500
+si accorgono che l’ispezione degli articoli richiede più tempo
+
+142
+00:06:17,500 --> 00:06:20,300
+del previsto a causa della carenza di personale.
+
+143
+00:06:20,300 --> 00:06:23,740
+Hanno individuato alcune inefficienze, come ad esempio articoli
+
+144
+00:06:23,740 --> 00:06:25,760
+a causa di descrizioni inadeguate sul
+
+145
+00:06:25,760 --> 00:06:28,340
+sito web, con conseguente insoddisfazione.
+
+146
+00:06:28,340 --> 00:06:31,320
+Si mettono in contatto con gli addetti al servizio clienti
+
+147
+00:06:31,320 --> 00:06:34,345
+che evidenziano i problemi più ricorrenti relativi ai resi.
+
+148
+00:06:34,345 --> 00:06:37,320
+Per risolvere le inefficienze individuate,
+
+149
+00:06:37,320 --> 00:06:39,700
+sviluppano strategie di miglioramento.
+
+150
+00:06:39,700 --> 00:06:41,680
+Assumono personale stagionale durante
+
+151
+00:06:41,680 --> 00:06:43,060
+periodi di picco dei resi e
+
+152
+00:06:43,060 --> 00:06:46,300
+migliorano le descrizioni dei prodotti sul proprio sito web.
+
+153
+00:06:46,510 --> 00:06:49,150
+Attuano i cambiamenti modificando
+
+154
+00:06:49,150 --> 00:06:52,150
+i contenuti del proprio sito web e assumendo personale aggiuntivo.
+
+155
+00:06:52,150 --> 00:06:54,490
+Infine, monitorano e valutano
+
+156
+00:06:54,490 --> 00:06:57,370
+i risultati di tali modifiche nei mesi successivi.
+
+157
+00:06:57,370 --> 00:07:00,050
+Hanno riscontrato che i tempi di elaborazione dei resi
+
+158
+00:07:00,050 --> 00:07:01,630
+sono migliorati in modo significativo,
+
+159
+00:07:01,630 --> 00:07:04,110
+con conseguente maggiore soddisfazione dei clienti.
+
+160
+00:07:04,110 --> 00:07:07,190
+In questo video avete appreso che alcune delle
+
+161
+00:07:07,190 --> 00:07:08,830
+le inefficienze più comuni nei
+
+162
+00:07:08,830 --> 00:07:12,280
+processi aziendali sono le fasi ridondanti, i colli di bottiglia,
+
+163
+00:07:12,280 --> 00:07:15,830
+passaggi che passano di mano in mano, incongruenze,
+
+164
+00:07:15,830 --> 00:07:19,310
+scarsa comunicazione, attività manuali soggette a errori,
+
+165
+00:07:19,310 --> 00:07:22,370
+mancanza di formazione e metriche poco chiare.
+
+166
+00:07:22,370 --> 00:07:25,690
+L’analisi dei processi aziendali aiuta le organizzazioni a
+
+167
+00:07:25,690 --> 00:07:27,470
+a identificare le aree in cui possono
+
+168
+00:07:27,470 --> 00:07:30,280
+migliorare l’efficienza e l’efficacia.
+
+169
+00:07:30,280 --> 00:07:33,090
+L’analisi dei processi aziendali comporta
+
+170
+00:07:33,090 --> 00:07:36,515
+le seguenti fasi: identificare il processo,
+
+171
+00:07:36,515 --> 00:07:40,960
+mappare il processo, raccogliere dati sulle operazioni attuali,
+
+172
+00:07:40,960 --> 00:07:45,590
+analizzare il flusso del processo, coinvolgere le parti interessate,
+
+173
+00:07:45,590 --> 00:07:49,870
+identificare le strategie di miglioramento, attuare i cambiamenti,
+
+174
+00:07:49,870 --> 00:07:53,570
+nonché monitorare e valutare i risultati.

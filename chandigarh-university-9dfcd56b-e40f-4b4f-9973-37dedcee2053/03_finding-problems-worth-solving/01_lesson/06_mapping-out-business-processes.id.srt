@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Selamat datang di sesi pemetaan proses bisnis.
+
+2
+00:00:08,290 --> 00:00:10,150
+Setelah menonton video ini,
+
+3
+00:00:10,150 --> 00:00:13,255
+Anda akan dapat menjelaskan proses bisnis,
+
+4
+00:00:13,255 --> 00:00:16,570
+mempelajari manfaat pemetaan proses bisnis,
+
+5
+00:00:16,570 --> 00:00:20,050
+membahas tips untuk pemetaan proses yang efektif guna menghindari
+
+6
+00:00:20,050 --> 00:00:23,330
+kemacetan, serta mempelajari daftar periksa BA
+
+7
+00:00:23,330 --> 00:00:25,610
+untuk memetakan proses bisnis.
+
+8
+00:00:25,610 --> 00:00:28,550
+Bayangkan sebuah perusahaan e-commerce yang sedang berkembang
+
+9
+00:00:28,550 --> 00:00:30,510
+di mana pesanan berdatangan setiap hari,
+
+10
+00:00:30,510 --> 00:00:33,050
+dan tim bekerja tanpa henti untuk memenuhi
+
+11
+00:00:33,050 --> 00:00:36,250
+tujuan bisnis dan memastikan kelancaran operasional.
+
+12
+00:00:36,250 --> 00:00:40,090
+Namun suatu hari, sebuah gangguan menyebabkan penundaan yang signifikan,
+
+13
+00:00:40,090 --> 00:00:41,970
+sehingga membuat pelanggan frustrasi
+
+14
+00:00:41,970 --> 00:00:43,930
+dan membanjiri Anda dengan keluhan.
+
+15
+00:00:43,930 --> 00:00:46,690
+Tim tersebut berupaya keras untuk memperbaiki masalah tersebut,
+
+16
+00:00:46,690 --> 00:00:50,170
+namun tak ada yang tahu persis di mana letak masalahnya.
+
+17
+00:00:50,170 --> 00:00:52,770
+Skenario ini menyoroti pentingnya
+
+18
+00:00:52,770 --> 00:00:54,990
+proses bisnis yang terdefinisi dengan baik.
+
+19
+00:00:54,990 --> 00:00:58,310
+Sekarang, bayangkan memiliki peta visual yang jelas
+
+20
+00:00:58,310 --> 00:01:00,530
+tentang proses pemenuhan pesanan Anda.
+
+21
+00:01:00,530 --> 00:01:04,990
+Peta ini akan memungkinkan Anda mengidentifikasi inefisiensi,
+
+22
+00:01:04,990 --> 00:01:09,715
+merampingkan operasi, dan mendorong perbaikan berkelanjutan.
+
+23
+00:01:09,715 --> 00:01:11,840
+Dengan memvisualisasikan setiap langkah mulai dari
+
+24
+00:01:11,840 --> 00:01:14,680
+menerima pesanan hingga meminta umpan balik pelanggan,
+
+25
+00:01:14,680 --> 00:01:17,140
+Anda dapat menangani masalah secara proaktif dan
+
+26
+00:01:17,140 --> 00:01:20,660
+mengendalikan proses Anda sebelum masalah tersebut memburuk.
+
+27
+00:01:20,660 --> 00:01:23,080
+Mari kita pelajari cara mengendalikan
+
+28
+00:01:23,080 --> 00:01:26,135
+proses bisnis Anda sebelum masalah muncul.
+
+29
+00:01:26,135 --> 00:01:29,450
+Proses bisnis adalah serangkaian aktivitas atau
+
+30
+00:01:29,450 --> 00:01:31,530
+langkah yang dilakukan oleh suatu organisasi
+
+31
+00:01:31,530 --> 00:01:33,510
+untuk mencapai tujuan tertentu.
+
+32
+00:01:33,510 --> 00:01:35,910
+Dalam analisis bisnis, pemetaan
+
+33
+00:01:35,910 --> 00:01:38,150
+proses-proses ini sangat penting karena
+
+34
+00:01:38,150 --> 00:01:40,650
+memungkinkan organisasi memperoleh
+
+35
+00:01:40,650 --> 00:01:43,070
+pemahaman yang jelas mengenai operasional mereka,
+
+36
+00:01:43,070 --> 00:01:46,750
+mengidentifikasi inefisiensi atau area yang perlu ditingkatkan,
+
+37
+00:01:46,750 --> 00:01:49,190
+menyelaraskan berbagai departemen dan fungsi,
+
+38
+00:01:49,190 --> 00:01:52,970
+seperti penjualan, layanan pelanggan, produksi, dan keuangan.
+
+39
+00:01:52,970 --> 00:01:56,430
+Organisasi dapat merampingkan alur kerja dan meningkatkan
+
+40
+00:01:56,430 --> 00:01:58,830
+efisiensi secara keseluruhan dengan memvisualisasikan
+
+41
+00:01:58,830 --> 00:02:00,830
+bagaimana proses-proses ini bekerja sama.
+
+42
+00:02:00,830 --> 00:02:04,550
+Sebagai contoh, perhatikan proses pemenuhan pesanan sederhana
+
+43
+00:02:04,550 --> 00:02:06,250
+di sebuah toko online.
+
+44
+00:02:06,250 --> 00:02:09,070
+Proses tersebut mungkin mencakup penerimaan pesanan,
+
+45
+00:02:09,070 --> 00:02:11,570
+memproses pembayaran, mengemas pesanan,
+
+46
+00:02:11,570 --> 00:02:14,050
+pengiriman, serta mengumpulkan umpan balik pelanggan.
+
+47
+00:02:14,050 --> 00:02:16,370
+Setiap langkah berkontribusi secara efisien
+
+48
+00:02:16,370 --> 00:02:19,770
+mencapai tujuan keseluruhan dalam memenuhi pesanan.
+
+49
+00:02:19,770 --> 00:02:23,590
+Pemetaan proses bisnis menawarkan manfaat-manfaat berikut,
+
+50
+00:02:23,590 --> 00:02:26,050
+memberikan pemahaman yang jelas tentang bagaimana
+
+51
+00:02:26,050 --> 00:02:29,010
+tugas-tugas dilaksanakan di dalam organisasi,
+
+52
+00:02:29,010 --> 00:02:32,990
+membantu mengidentifikasi keterlambatan dan inefisiensi dalam alur kerja,
+
+53
+00:02:32,990 --> 00:02:35,330
+memastikan konsistensi dalam prosedur
+
+54
+00:02:35,330 --> 00:02:37,795
+serta meningkatkan kualitas dan keandalan.
+
+55
+00:02:37,795 --> 00:02:41,170
+Menyederhanakan proses orientasi dengan menyediakan panduan visual bagi
+
+56
+00:02:41,170 --> 00:02:43,770
+karyawan baru serta memungkinkan
+
+57
+00:02:43,770 --> 00:02:45,730
+analisis dan optimalisasi
+
+58
+00:02:45,730 --> 00:02:47,910
+proses untuk meningkatkan kinerja.
+
+59
+00:02:47,910 --> 00:02:50,190
+Sekarang setelah Anda mengetahui apa itu proses bisnis
+
+60
+00:02:50,190 --> 00:02:51,630
+dan manfaatnya,
+
+61
+00:02:51,630 --> 00:02:54,130
+mari kita pelajari langkah-langkah untuk memetakan proses tersebut.
+
+62
+00:02:54,130 --> 00:02:56,190
+Untuk memetakan proses bisnis,
+
+63
+00:02:56,190 --> 00:02:58,850
+identifikasi proses spesifik yang ingin Anda petakan,
+
+64
+00:02:58,850 --> 00:03:00,770
+seperti pemenuhan pesanan.
+
+65
+00:03:00,770 --> 00:03:04,370
+Kumpulkan informasi yang relevan dengan mewawancarai staf,
+
+66
+00:03:04,370 --> 00:03:05,790
+mengamati alur kerja,
+
+67
+00:03:05,790 --> 00:03:08,170
+dan meninjau dokumentasi yang ada.
+
+68
+00:03:08,170 --> 00:03:11,805
+Tentukan dengan jelas titik awal dan titik akhir dari proses tersebut.
+
+69
+00:03:11,805 --> 00:03:14,980
+Misalnya, dalam proses pemenuhan pesanan,
+
+70
+00:03:14,980 --> 00:03:17,920
+titik awalnya adalah saat pelanggan melakukan pemesanan,
+
+71
+00:03:17,920 --> 00:03:20,540
+dan titik akhir adalah saat mereka menerimanya.
+
+72
+00:03:20,540 --> 00:03:24,560
+Pecah proses tersebut menjadi tugas atau langkah-langkah individual,
+
+73
+00:03:24,560 --> 00:03:27,200
+dan tetapkan tanggung jawab untuk setiap tugas
+
+74
+00:03:27,200 --> 00:03:30,600
+kepada suatu departemen atau peran pekerjaan tertentu.
+
+75
+00:03:30,600 --> 00:03:34,130
+Selanjutnya, pilih alat pemetaan seperti diagram alur,
+
+76
+00:03:34,130 --> 00:03:36,820
+diagram jalur, atau perangkat lunak seperti
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio atau Lucidchart untuk membuat peta proses.
+
+78
+00:03:41,040 --> 00:03:42,980
+Gambarkan langkah-langkah
+
+79
+00:03:42,980 --> 00:03:46,420
+proses tersebut secara visual menggunakan bentuk seperti persegi panjang untuk tugas,
+
+80
+00:03:46,420 --> 00:03:48,180
+bentuk berlian untuk titik keputusan,
+
+81
+00:03:48,180 --> 00:03:51,185
+dan panah untuk menunjukkan alur aktivitas.
+
+82
+00:03:51,185 --> 00:03:53,210
+Setelah draf peta siap,
+
+83
+00:03:53,210 --> 00:03:54,910
+tinjau bersama para pemangku kepentingan untuk
+
+84
+00:03:54,910 --> 00:03:57,340
+memastikan keakuratan dan menyempurnakannya.
+
+85
+00:03:57,340 --> 00:03:59,010
+Terakhir, analisis
+
+86
+00:03:59,010 --> 00:04:01,370
+peta yang telah selesai untuk mencari potensi perbaikan,
+
+87
+00:04:01,370 --> 00:04:03,610
+dengan mencari langkah-langkah yang dapat dioptimalkan,
+
+88
+00:04:03,610 --> 00:04:07,070
+diotomatisasi, atau dihilangkan guna meningkatkan efisiensi.
+
+89
+00:04:07,070 --> 00:04:08,670
+Diagram alur dasar untuk
+
+90
+00:04:08,670 --> 00:04:10,390
+proses pemenuhan pesanan
+
+91
+00:04:10,390 --> 00:04:12,810
+dapat digambarkan sebagai berikut.
+
+92
+00:04:12,810 --> 00:04:15,270
+Dalam diagram alur ini, panah menghubungkan
+
+93
+00:04:15,270 --> 00:04:17,830
+setiap langkah untuk menunjukkan urutan tindakan.
+
+94
+00:04:17,830 --> 00:04:20,270
+Titik-titik keputusan, seperti verifikasi
+
+95
+00:04:20,270 --> 00:04:23,530
+keberhasilan pembayaran, ditandai dengan bentuk berlian.
+
+96
+00:04:23,530 --> 00:04:26,130
+Untuk membuat peta proses yang efektif,
+
+97
+00:04:26,130 --> 00:04:28,270
+Anda dapat menggunakan alat-alat berikut ini.
+
+98
+00:04:28,270 --> 00:04:32,130
+Alat perangkat lunak seperti Microsoft Visio dan Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+akan membantu Anda membuat diagram alur yang terperinci.
+
+100
+00:04:35,050 --> 00:04:39,690
+Model dan Notasi Proses Bisnis (BPMN)
+
+101
+00:04:39,690 --> 00:04:42,610
+menyediakan representasi grafis yang terstandarisasi
+
+102
+00:04:42,610 --> 00:04:44,790
+untuk memodelkan proses bisnis.
+
+103
+00:04:44,790 --> 00:04:47,710
+Selain itu, diagram jalur (swimlane) membantu
+
+104
+00:04:47,710 --> 00:04:49,410
+mengatur tugas dengan memisahkan
+
+105
+00:04:49,410 --> 00:04:51,310
+berbagai peserta atau departemen,
+
+106
+00:04:51,310 --> 00:04:53,950
+sehingga peran dan tanggung jawab menjadi jelas.
+
+107
+00:04:53,950 --> 00:04:56,310
+Untuk pemetaan proses yang efektif,
+
+108
+00:04:56,310 --> 00:04:59,370
+buatlah sesederhana mungkin untuk memastikan kejelasan bagi semua pihak yang terlibat.
+
+109
+00:04:59,370 --> 00:05:02,130
+Libatkan pemangku kepentingan yang bekerja dengan proses tersebut
+
+110
+00:05:02,130 --> 00:05:06,075
+setiap hari untuk memperoleh wawasan berharga dan memastikan keakuratan.
+
+111
+00:05:06,075 --> 00:05:07,950
+Siapkan diri untuk memperbarui peta Anda
+
+112
+00:05:07,950 --> 00:05:10,730
+secara teratur karena proses dapat berubah seiring waktu,
+
+113
+00:05:10,730 --> 00:05:12,590
+dan gunakan label yang jelas untuk
+
+114
+00:05:12,590 --> 00:05:15,690
+setiap langkah dan titik keputusan untuk menghindari kebingungan.
+
+115
+00:05:15,690 --> 00:05:17,550
+Saat memetakan proses,
+
+116
+00:05:17,550 --> 00:05:19,350
+analis bisnis sebaiknya mengikuti
+
+117
+00:05:19,350 --> 00:05:21,630
+daftar periksa untuk memastikan keefektifannya.
+
+118
+00:05:21,630 --> 00:05:25,390
+Mulailah dengan menentukan tujuan dari kegiatan pemetaan ini,
+
+119
+00:05:25,390 --> 00:05:27,390
+apakah itu untuk meningkatkan efisiensi,
+
+120
+00:05:27,390 --> 00:05:30,890
+melatih karyawan baru, atau mengidentifikasi hambatan.
+
+121
+00:05:30,890 --> 00:05:32,850
+Libatkan pemangku kepentingan yang relevan dari
+
+122
+00:05:32,850 --> 00:05:36,055
+berbagai departemen untuk mendapatkan wawasan yang komprehensif.
+
+123
+00:05:36,055 --> 00:05:39,420
+Tentukan titik awal dan akhir dari proses tersebut
+
+124
+00:05:39,420 --> 00:05:42,810
+untuk menentukan ruang lingkupnya dan memastikan pemahaman bersama.
+
+125
+00:05:42,810 --> 00:05:46,380
+Pecah proses tersebut menjadi semua langkah yang relevan.
+
+126
+00:05:46,380 --> 00:05:49,880
+Hindari kelalaian karena tugas sekecil apa pun pun bisa menjadi sangat penting.
+
+127
+00:05:49,880 --> 00:05:53,460
+Gunakan notasi standar, seperti BPMN atau
+
+128
+00:05:53,460 --> 00:05:55,480
+UML secara konsisten untuk menjaga
+
+129
+00:05:55,480 --> 00:05:57,890
+kejelasan dan kemudahan interpretasi.
+
+130
+00:05:57,890 --> 00:06:00,420
+Terakhir, pastikan peta proses tersebut
+
+131
+00:06:00,420 --> 00:06:03,220
+secara visual jelas dengan menggunakan bentuk,
+
+132
+00:06:03,220 --> 00:06:05,360
+warna, dan garis yang tepat untuk membedakan
+
+133
+00:06:05,360 --> 00:06:08,160
+antara tugas, keputusan, dan alur.
+
+134
+00:06:08,160 --> 00:06:10,220
+Dalam video ini, Anda telah mempelajari
+
+135
+00:06:10,220 --> 00:06:11,900
+bahwa suatu proses bisnis terdiri
+
+136
+00:06:11,900 --> 00:06:13,360
+dari langkah-langkah dan struktur organisasi
+
+137
+00:06:13,360 --> 00:06:15,755
+yang dilakukan organisasi untuk mencapai tujuan tertentu.
+
+138
+00:06:15,755 --> 00:06:17,620
+Pemetaan proses-proses ini
+
+139
+00:06:17,620 --> 00:06:20,060
+sangat penting untuk memahami operasional,
+
+140
+00:06:20,060 --> 00:06:21,880
+mengidentifikasi ketidakefisienan,
+
+141
+00:06:21,880 --> 00:06:24,160
+serta menyelaraskan berbagai departemen.
+
+142
+00:06:24,160 --> 00:06:26,280
+Manfaat pemetaan proses
+
+143
+00:06:26,280 --> 00:06:29,060
+antara lain pemahaman yang lebih jelas mengenai tugas,
+
+144
+00:06:29,060 --> 00:06:31,980
+mendeteksi keterlambatan, memastikan konsistensi,
+
+145
+00:06:31,980 --> 00:06:33,460
+menyederhanakan pelatihan,
+
+146
+00:06:33,460 --> 00:06:35,750
+serta memungkinkan peningkatan kinerja.
+
+147
+00:06:35,750 --> 00:06:39,360
+Untuk memetakan suatu proses, identifikasi proses yang spesifik,
+
+148
+00:06:39,360 --> 00:06:42,865
+kumpulkan informasi, tentukan titik awal dan akhir,
+
+149
+00:06:42,865 --> 00:06:44,760
+uraikan tugas-tugas, tetapkan
+
+150
+00:06:44,760 --> 00:06:46,340
+tanggung jawab, dan pilih
+
+151
+00:06:46,340 --> 00:06:48,440
+alat pemetaan seperti Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart, atau BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Gunakan label yang jelas dan kejelasan visual agar
+
+154
+00:06:54,240 --> 00:06:56,300
+peta tersebut mudah dipahami dan tinjau
+
+155
+00:06:56,300 --> 00:06:59,380
+secara berkala untuk memasukkan perubahan.

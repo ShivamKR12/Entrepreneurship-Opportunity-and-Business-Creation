@@ -1,0 +1,531 @@
+1
+00:00:01,830 --> 00:00:03,032
+Esta es la sesión nueve.
+
+2
+00:00:03,032 --> 00:00:06,633
+Quiero hablarles de cómo ser creativo cuando se trabaja para
+
+3
+00:00:06,633 --> 00:00:08,500
+una gran empresa.
+
+4
+00:00:08,500 --> 00:00:14,110
+La verdad es que lo más probable es que muchos de ustedes trabajen para una gran organización.
+
+5
+00:00:14,110 --> 00:00:16,720
+Incluso puede que decidan trabajar para el gobierno.
+
+6
+00:00:16,720 --> 00:00:17,560
+Gobierno municipal.
+
+7
+00:00:17,560 --> 00:00:18,260
+Gobierno local.
+
+8
+00:00:18,260 --> 00:00:19,360
+Gobierno estatal.
+
+9
+00:00:19,360 --> 00:00:20,730
+Gobierno federal.
+
+10
+00:00:20,730 --> 00:00:24,770
+Hay mucho espacio para la creatividad, especialmente en el gobierno,
+
+11
+00:00:24,770 --> 00:00:28,030
+que realmente necesita ideas creativas.
+
+12
+00:00:28,030 --> 00:00:31,980
+Pero es un poco diferente ser un intraemprendedor.
+
+13
+00:00:31,980 --> 00:00:37,200
+Ser un creador de ideas en una gran organización.
+
+14
+00:00:37,200 --> 00:00:37,979
+¿Cómo se hace esto?
+
+15
+00:00:39,880 --> 00:00:44,450
+Me gustaría hablar de un libro, una especie de libro antiguo,
+
+16
+00:00:44,450 --> 00:00:48,330
+es de Gifford Pinchot, llamado Intrapreneuring.
+
+17
+00:00:49,490 --> 00:00:54,490
+¿Por qué no tiene que dejar la empresa para convertirse en un Intrapreneur?
+
+18
+00:00:54,490 --> 00:00:58,390
+Y creo que Gifford Pinchot sigue siendo el mejor libro sobre este tema.
+
+19
+00:00:59,520 --> 00:01:04,014
+Define el Intrapreneurship como actuar como un emprendedor dentro de
+
+20
+00:01:04,014 --> 00:01:05,680
+una organización madura.
+
+21
+00:01:06,690 --> 00:01:10,580
+Déjenme contarles los 10 mandamientos que Pinchot proporciona.
+
+22
+00:01:10,580 --> 00:01:13,880
+Las 10 cosas que hay que hacer, para ser un Intrapreneur.
+
+23
+00:01:13,880 --> 00:01:18,535
+Y luego les daré un caso de estudio realmente interesante sobre
+
+24
+00:01:18,535 --> 00:01:23,390
+un Intrapreneur en Hewlett-Packard, HP llamado Chuck House.
+
+25
+00:01:23,390 --> 00:01:29,790
+Antes de hacerlo, más tarde o quizás antes [COUGH] les hemos mostrado o
+
+26
+00:01:29,790 --> 00:01:35,103
+mostraremos un pequeño clip en el que se entrevista a mi coautor Arie Ruttenberg
+
+27
+00:01:35,103 --> 00:01:40,510
+explicando por qué las grandes organizaciones tienen tantos problemas para ser creativas e innovadoras.
+
+28
+00:01:40,510 --> 00:01:43,140
+Todas hablan de innovación de boquilla.
+
+29
+00:01:43,140 --> 00:01:45,370
+Pero las grandes empresas no lo hacen muy bien.
+
+30
+00:01:45,370 --> 00:01:48,810
+Por eso pagan miles de millones de dólares para comprar empresas emergentes
+
+31
+00:01:48,810 --> 00:01:50,550
+sólo para comprar sus ideas.
+
+32
+00:01:50,550 --> 00:01:51,460
+¿Por qué necesitan hacer eso?
+
+33
+00:01:51,460 --> 00:01:54,030
+¿Por qué no pueden tener ideas por sí mismas?
+
+34
+00:01:54,030 --> 00:01:58,780
+Y la respuesta es que las grandes empresas son conservadoras por naturaleza.
+
+35
+00:01:58,780 --> 00:02:02,510
+No asumen riesgos, no apuestan toda la empresa.
+
+36
+00:02:02,510 --> 00:02:07,860
+Porque el director general que apuesta la empresa por una idea arriesgada, por supuesto, puede perder el trabajo.
+
+37
+00:02:09,480 --> 00:02:12,690
+Así que las empresas de nueva creación no tienen nada que perder.
+
+38
+00:02:12,690 --> 00:02:16,190
+Son empresas nuevas y para competir tienen que tener ideas descabelladas.
+
+39
+00:02:16,190 --> 00:02:18,170
+Las grandes empresas pueden simplemente ir de crucero
+
+40
+00:02:19,410 --> 00:02:23,160
+utilizando más o menos lo mismo de siempre.
+
+41
+00:02:23,160 --> 00:02:26,030
+No siempre es cierto, pero lo es en parte.
+
+42
+00:02:26,030 --> 00:02:31,730
+Así que puede aportar nuevas ideas a una gran empresa, dentro de la empresa.
+
+43
+00:02:31,730 --> 00:02:34,200
+Aquí tiene los diez mandamientos muy rápidamente.
+
+44
+00:02:35,480 --> 00:02:37,205
+Venga a trabajar dispuesto a que le despidan.
+
+45
+00:02:37,205 --> 00:02:40,680
+[RISAS] No muchos de nosotros estamos dispuestos a seguir esa idea.
+
+46
+00:02:40,680 --> 00:02:45,270
+Pero a veces, cuando tienes ideas radicales, puede ser perjudicial para tu carrera.
+
+47
+00:02:46,280 --> 00:02:49,260
+Cumple las órdenes que frenan tu sueño.
+
+48
+00:02:49,260 --> 00:02:52,850
+Les contaré una historia dentro de un momento sobre cómo un ingeniero de HP.
+
+49
+00:02:52,850 --> 00:02:57,400
+Chuck House desafió una orden directa del jefe de la empresa,
+
+50
+00:02:57,400 --> 00:03:00,780
+el fundador David Packard.
+
+51
+00:03:00,780 --> 00:03:02,040
+Haga cualquier trabajo que sea necesario.
+
+52
+00:03:02,040 --> 00:03:05,220
+Tiene que aprender a crear prototipos y
+
+53
+00:03:05,220 --> 00:03:07,880
+hacer las cosas que necesite para hacer avanzar su idea.
+
+54
+00:03:07,880 --> 00:03:10,300
+No puede limitarse a escribirla en un papel.
+
+55
+00:03:10,300 --> 00:03:12,700
+Encuentre gente que le ayude, no puede hacerlo solo.
+
+56
+00:03:12,700 --> 00:03:17,460
+Encuentre gente que crea en su idea y quiera unirse a su equipo.
+
+57
+00:03:17,460 --> 00:03:19,940
+Trabaje con la mejor gente.
+
+58
+00:03:19,940 --> 00:03:24,260
+En una gran organización puede encontrar a la gente que es creativa.
+
+59
+00:03:24,260 --> 00:03:27,370
+Y eso puede ayudarle mucho y averiguar quiénes son.
+
+60
+00:03:27,370 --> 00:03:29,310
+Construya su red de contactos dentro de la empresa.
+
+61
+00:03:30,700 --> 00:03:33,200
+Trabaje en la clandestinidad todo el tiempo que pueda.
+
+62
+00:03:33,200 --> 00:03:39,780
+Si expone su idea demasiado pronto, nacerá prematuramente, no tendrá éxito.
+
+63
+00:03:41,070 --> 00:03:43,670
+El equipo que diseñó el ordenador Macintosh para Apple,
+
+64
+00:03:45,140 --> 00:03:49,410
+en cierto modo trabajaron en la clandestinidad, expusieron su idea que fue cancelada.
+
+65
+00:03:49,410 --> 00:03:53,570
+Fue cancelada en tres ocasiones por la alta dirección, ellos creyeron en ella,
+
+66
+00:03:53,570 --> 00:03:55,550
+siguieron trabajando en ella.
+
+67
+00:03:55,550 --> 00:03:59,110
+Y Macintosh, por supuesto, finalmente fue un gran éxito.
+
+68
+00:04:00,690 --> 00:04:02,400
+Controlar su destino.
+
+69
+00:04:02,400 --> 00:04:03,900
+No estoy muy seguro de lo que eso significa.
+
+70
+00:04:05,050 --> 00:04:09,850
+Pero creo que significa tomar el control de su proyecto y asegurarse de que lo dirige.
+
+71
+00:04:11,260 --> 00:04:14,170
+Pida perdón en lugar de obtener permiso.
+
+72
+00:04:14,170 --> 00:04:19,000
+Pruebe cosas y luego enséñeselas a la gente en lugar de preguntarles, ¿puedo hacer esto?
+
+73
+00:04:20,500 --> 00:04:23,090
+Sea fiel a sus objetivos, tenga una visión.
+
+74
+00:04:23,090 --> 00:04:26,360
+Pero sea realista sobre cómo alcanzarlos.
+
+75
+00:04:26,360 --> 00:04:31,170
+Quizás lo más importante de todo, en lo que creo de verdad, honre a sus patrocinadores.
+
+76
+00:04:31,170 --> 00:04:35,230
+A las personas que le ayudan, que se unen a su proyecto, deles crédito.
+
+77
+00:04:35,230 --> 00:04:41,180
+A veces incluso tendrá que coger su idea bebé y darla en adopción.
+
+78
+00:04:41,180 --> 00:04:47,540
+Deje que alguien mayor reclame la idea como suya.
+
+79
+00:04:47,540 --> 00:04:51,880
+A veces tiene que hacer eso para que la idea avance.
+
+80
+00:04:51,880 --> 00:04:53,890
+Y si usted cree en la idea,
+
+81
+00:04:53,890 --> 00:04:59,120
+a veces puede estar dispuesto, quizá tenga que, darla en adopción.
+
+82
+00:04:59,120 --> 00:05:04,730
+Así que, muy rápidamente, he aquí la historia de Chuck House como intraemprendedor.
+
+83
+00:05:05,880 --> 00:05:10,230
+Chuck House tenía 26 años, llevaba pocos años en HP,
+
+84
+00:05:10,230 --> 00:05:11,280
+era muy junior.
+
+85
+00:05:13,280 --> 00:05:17,530
+Observó que la gente utilizaba osciloscopios HP.
+
+86
+00:05:17,530 --> 00:05:22,520
+Osciloscopios, son dispositivos que toman una señal eléctrica y
+
+87
+00:05:22,520 --> 00:05:25,810
+la muestran en una pantalla, y los hemos visto.
+
+88
+00:05:25,810 --> 00:05:30,500
+Y descubrió que la gente los estaba utilizando para usarlos realmente como monitores para
+
+89
+00:05:30,500 --> 00:05:31,930
+ordenadores.
+
+90
+00:05:31,930 --> 00:05:33,870
+Un caso interesante de observación.
+
+91
+00:05:33,870 --> 00:05:36,360
+Hablamos de esto antes.
+
+92
+00:05:36,360 --> 00:05:38,890
+Pensó que esto podría ser un mercado realmente grande.
+
+93
+00:05:38,890 --> 00:05:46,000
+Ahora HP tenía una tecnología en ese momento que enfocaba electrónicamente un tubo de rayos catódicos.
+
+94
+00:05:46,000 --> 00:05:51,190
+Así que no necesitabas estos grandes tubos de rayos catódicos con cañones que disparaban
+
+95
+00:05:52,380 --> 00:05:57,910
+a una pantalla, y de esa forma, creaban la imagen en la pantalla.
+
+96
+00:05:59,220 --> 00:06:02,710
+Así que intentó construir un prototipo de monitor.
+
+97
+00:06:02,710 --> 00:06:06,650
+Ejecutaron un proyecto para la administración federal de aviación.
+
+98
+00:06:06,650 --> 00:06:09,140
+No funcionó, fue un fracaso.
+
+99
+00:06:09,140 --> 00:06:10,530
+House creyó en la idea.
+
+100
+00:06:11,900 --> 00:06:14,375
+Construyó un gran prototipo de monitor.
+
+101
+00:06:14,375 --> 00:06:18,810
+[COUGH] Arrancó el asiento delantero de su Volkswagen, lo metió en el coche y
+
+102
+00:06:18,810 --> 00:06:20,810
+luego salió a hacer un estudio de mercado.
+
+103
+00:06:20,810 --> 00:06:24,080
+Mostrando esta cosa [COUGH] a los clientes.
+
+104
+00:06:24,080 --> 00:06:29,620
+Y esto iba en contra de las reglas en HP, porque la regla de HP era que nunca se mostraba
+
+105
+00:06:29,620 --> 00:06:35,200
+un prototipo a un cliente hasta que se tuviera un producto acabado absolutamente hermoso.
+
+106
+00:06:35,200 --> 00:06:37,920
+Y descubrió que había una gran demanda real.
+
+107
+00:06:37,920 --> 00:06:41,470
+Si fabricamos estos monitores, la gente los va a comprar.
+
+108
+00:06:42,700 --> 00:06:48,220
+Volvió a su laboratorio, y en la revisión anual de productos Packard,
+
+109
+00:06:48,220 --> 00:06:52,770
+fundador de la empresa junto con William Hewlett, Hewlett Packard,
+
+110
+00:06:52,770 --> 00:06:58,180
+visitó el laboratorio, observó este
+
+111
+00:06:58,180 --> 00:07:04,300
+dispositivo que había fabricado Chuck House y dio una orden directa.
+
+112
+00:07:04,300 --> 00:07:07,510
+El año que viene, no quiero ver ese proyecto en el laboratorio.
+
+113
+00:07:08,580 --> 00:07:10,990
+En otras palabras, cancélelo.
+
+114
+00:07:10,990 --> 00:07:13,202
+Bueno, Chuck House obedeció la orden.
+
+115
+00:07:13,202 --> 00:07:18,230
+House dijo, si ponemos esta cosa en producción, no estará en el laboratorio.
+
+116
+00:07:20,060 --> 00:07:22,100
+Esa parece una decisión fatal.
+
+117
+00:07:23,750 --> 00:07:29,570
+Se produjo, fue un éxito instantáneo en el mercado se vendieron muchas unidades.
+
+118
+00:07:29,570 --> 00:07:34,860
+Y finalmente Chuck House ganó un premio como innovador para
+
+119
+00:07:34,860 --> 00:07:39,260
+HP desafiando una orden directa del fundador de la empresa.
+
+120
+00:07:40,570 --> 00:07:44,150
+Este es un caso bastante extremo de Intrapreneurship.
+
+121
+00:07:44,150 --> 00:07:49,760
+¿Cuántos de nosotros tendríamos el valor de poner en práctica nuestras ideas creativas,
+
+122
+00:07:50,940 --> 00:07:57,610
+poniendo en peligro nuestra carrera desafiando directamente al fundador de la empresa.
+
+123
+00:07:58,710 --> 00:08:00,690
+Así que, dondequiera que esté, este es el mensaje.
+
+124
+00:08:00,690 --> 00:08:04,590
+Dondequiera que esté en el gobierno, en el gobierno de la ciudad, en el gobierno local, en el gobierno
+
+125
+00:08:04,590 --> 00:08:10,286
+estatal, en grandes organizaciones, sin ánimo de lucro, en el mundo académico, en las universidades, dondequiera que esté.
+
+126
+00:08:10,286 --> 00:08:11,080
+Usted puede ser creativo.
+
+127
+00:08:11,080 --> 00:08:14,790
+Usted puede ser un innovador.
+
+128
+00:08:14,790 --> 00:08:19,770
+Y a veces en una gran organización, se necesita mucha habilidad y
+
+129
+00:08:19,770 --> 00:08:22,650
+coraje para poder hacerlo con éxito.
+
+130
+00:08:22,650 --> 00:08:27,205
+Porque cuanto más grande es la organización, más conservadora y
+
+131
+00:08:27,205 --> 00:08:30,490
+anti-radical tiende a ser.
+
+132
+00:08:32,650 --> 00:08:34,990
+Con esto termina la sesión nueve, tenemos una sesión más.
+
+133
+00:08:34,990 --> 00:08:37,590
+Por favor, vuelva, creo que la encontrará interesante.

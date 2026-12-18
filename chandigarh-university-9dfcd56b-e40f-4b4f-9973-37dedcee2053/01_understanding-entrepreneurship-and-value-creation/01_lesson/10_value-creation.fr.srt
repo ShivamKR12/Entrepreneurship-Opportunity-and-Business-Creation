@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSIQUE]
+
+2
+00:00:07,237 --> 00:00:09,031
+Bienvenue chez Value Creation.
+
+3
+00:00:09,031 --> 00:00:13,922
+Après avoir visionné cette vidéo, vous serez en mesure d'expliquer le concept de création de valeur, de
+
+4
+00:00:13,922 --> 00:00:17,138
+décrire les méthodes de développement utilisées pour créer de la valeur et de
+
+5
+00:00:17,138 --> 00:00:21,435
+discuter de la place du chef de produit dans le processus de création de valeur. La
+
+6
+00:00:21,435 --> 00:00:24,597
+création de valeur exige que le développement du produit
+
+7
+00:00:24,597 --> 00:00:28,072
+ait une valeur supérieure à la somme des ressources utilisées pour le produire.
+
+8
+00:00:28,072 --> 00:00:32,794
+La valeur du produit est déterminée à la fois par le client et par l'entreprise.
+
+9
+00:00:32,794 --> 00:00:36,237
+Un nouveau produit qui apporte une valeur ajoutée au client mais
+
+10
+00:00:36,237 --> 00:00:39,028
+pas à l'entreprise n'est pas viable et vice versa.
+
+11
+00:00:39,028 --> 00:00:43,438
+Un client recherche la valeur du produit dans son prix, ses avantages, ses
+
+12
+00:00:43,438 --> 00:00:45,247
+fonctions et ses caractéristiques.
+
+13
+00:00:45,247 --> 00:00:49,752
+Une entreprise l'examine sous l'angle de ses ventes, de son chiffre d'affaires et de sa part de marché.
+
+14
+00:00:49,752 --> 00:00:53,043
+Un chef de produit doit comprendre les deux points de vue de la valeur.
+
+15
+00:00:53,043 --> 00:00:56,671
+Pour comprendre la création de valeur, vous devez comprendre la valeur.
+
+16
+00:00:56,671 --> 00:01:01,262
+Pour comprendre la valeur, vous devez comprendre qui détermine ce qu'est la valeur.
+
+17
+00:01:01,262 --> 00:01:05,273
+Cela commence par le client, car c'est lui qui décide de ce qui a de la valeur.
+
+18
+00:01:05,273 --> 00:01:07,924
+Sans votre client, vous n'aurez aucune activité.
+
+19
+00:01:07,924 --> 00:01:12,388
+En d'autres termes, les entreprises tentent de combler le fossé entre ce qui
+
+20
+00:01:12,388 --> 00:01:15,052
+fait actuellement défaut sur le marché et les besoins des clients.
+
+21
+00:01:15,052 --> 00:01:19,097
+Le marché se comporte en fonction de ce que souhaite le groupe collectif de clients.
+
+22
+00:01:19,097 --> 00:01:22,744
+Pour créer de la valeur, des équipes issues de nombreuses disciplines se réunissent.
+
+23
+00:01:22,744 --> 00:01:27,081
+Une fois qu'une équipe s'est organisée, elle décide de la manière dont elle va comprendre le marché et
+
+24
+00:01:27,081 --> 00:01:28,900
+définir les besoins du client.
+
+25
+00:01:28,900 --> 00:01:33,056
+Sur cette base, il crée un ensemble d'exigences qui peuvent être planifiées,
+
+26
+00:01:33,056 --> 00:01:38,730
+conçues, développées, testées, commercialisées et présentées aux consommateurs ou aux entreprises.
+
+27
+00:01:38,730 --> 00:01:42,657
+Ce processus de création de valeur est souvent géré comme un projet selon une
+
+28
+00:01:42,657 --> 00:01:47,028
+approche traditionnelle où les exigences sont collectées et un produit suit un plan jusqu'à la livraison.
+
+29
+00:01:47,028 --> 00:01:50,977
+Dans une approche traditionnelle, les ingénieurs et les développeurs fournissent la vision et
+
+30
+00:01:50,977 --> 00:01:53,601
+définissent les étapes du processus de création de valeur.
+
+31
+00:01:53,601 --> 00:01:58,187
+Cependant, les industries ont récemment adopté une approche dans laquelle le chef de produit définit les
+
+32
+00:01:58,187 --> 00:01:59,266
+critères de réussite.
+
+33
+00:01:59,266 --> 00:02:02,209
+De nombreux secteurs ont adopté une approche itérative qui
+
+34
+00:02:02,209 --> 00:02:04,968
+permet à l'équipe de développement de se concentrer sur la vision et de
+
+35
+00:02:04,968 --> 00:02:08,292
+minimiser le risque de modification des exigences au cours du développement.
+
+36
+00:02:08,292 --> 00:02:12,787
+Il existe trois types de processus de création de valeur : en série,
+
+37
+00:02:12,787 --> 00:02:16,080
+itératif et itératif/incrémental.
+
+38
+00:02:16,080 --> 00:02:19,476
+L'approche en série est également appelée approche en cascade car
+
+39
+00:02:19,476 --> 00:02:23,368
+les exigences sont développées en cascade de haut en bas.
+
+40
+00:02:23,368 --> 00:02:26,122
+En d'autres termes, les exigences sont établies et
+
+41
+00:02:26,122 --> 00:02:30,231
+le développement doit être approuvé aux postes de péage avant de passer à la phase suivante.
+
+42
+00:02:30,231 --> 00:02:35,224
+Cette approche traditionnelle et linéaire suit la
+
+43
+00:02:35,224 --> 00:02:36,376
+séquence de conception, de développement, de vérification et de lancement.
+
+44
+00:02:36,376 --> 00:02:39,986
+L'approche itérative suit une série de cycles répétés et
+
+45
+00:02:39,986 --> 00:02:42,925
+tente de réaliser de petites sous-étapes d'un projet.
+
+46
+00:02:42,925 --> 00:02:46,188
+À chaque itération, les développeurs peuvent modifier la conception en fonction
+
+47
+00:02:46,188 --> 00:02:49,590
+des enseignements des cycles précédents et des commentaires des clients.
+
+48
+00:02:49,590 --> 00:02:51,219
+Contrairement à l'approche en série,
+
+49
+00:02:51,219 --> 00:02:55,338
+les tests sont effectués à chaque itération plutôt que lorsque le système est terminé.
+
+50
+00:02:55,338 --> 00:03:00,008
+Le processus unifié rationnel, ou RUP, est l'un des frameworks les plus connus pour
+
+51
+00:03:00,008 --> 00:03:02,290
+le processus de développement itératif.
+
+52
+00:03:02,290 --> 00:03:07,544
+Il utilise des éléments de contenu qui décrivent comment se déroule le développement, notamment les rôles
+
+53
+00:03:07,544 --> 00:03:11,617
+, les produits du travail et les tâches qui expliquent qui, quoi et comment.
+
+54
+00:03:11,617 --> 00:03:13,882
+Dans l'approche itérative/incrémentielle,
+
+55
+00:03:13,882 --> 00:03:17,439
+le produit est lancé progressivement au cours de cycles répétitifs.
+
+56
+00:03:17,439 --> 00:03:21,766
+Cette approche utilise des méthodes telles que Lean, Agile, Scrum et
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming, ou XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Ces méthodes apportent de la valeur au client après chaque itération.
+
+59
+00:03:27,702 --> 00:03:31,012
+Comme une approche en série nécessite un cycle de développement plus long,
+
+60
+00:03:31,012 --> 00:03:34,666
+elle peut retarder la création de valeur jusqu'à ce que le produit final soit prêt.
+
+61
+00:03:34,666 --> 00:03:39,642
+En revanche, la création de valeur est plus directe et immédiate avec une approche itérative.
+
+62
+00:03:39,642 --> 00:03:44,703
+Dans une approche itérative/incrémentielle, chaque itération crée de la valeur de manière incrémentielle
+
+63
+00:03:44,703 --> 00:03:47,774
+et le produit peut s'adapter à l'évolution des circonstances.
+
+64
+00:03:47,774 --> 00:03:51,870
+Cependant, chaque approche est utile dans différentes situations, en fonction de la
+
+65
+00:03:51,870 --> 00:03:55,906
+rapidité avec laquelle les exigences relatives à un produit évoluent et des préférences de l'entreprise.
+
+66
+00:03:55,906 --> 00:03:59,654
+Le chef de produit doit remettre en question et valider les hypothèses et
+
+67
+00:03:59,654 --> 00:04:02,432
+collaborer efficacement avec la direction et les
+
+68
+00:04:02,432 --> 00:04:06,696
+clients pour comprendre leur définition de la valeur et comprendre les risques et les
+
+69
+00:04:06,696 --> 00:04:09,425
+contraintes qui peuvent avoir un impact sur la réalisation de la valeur.
+
+70
+00:04:09,425 --> 00:04:10,419
+Dans cette vidéo,
+
+71
+00:04:10,419 --> 00:04:14,936
+vous avez appris que la création de valeur implique la génération d'avantages.
+
+72
+00:04:19,181 --> 00:04:19,734
+L'approche en série consiste en des exigences développées en cascade.
+
+73
+00:04:19,734 --> 00:04:23,050
+L'approche itérative consiste en une série de cycles répétés.
+
+74
+00:04:27,659 --> 00:04:29,208
+L'approche itérative/incrémentielle utilise la programmation Lean, Agile, Scrum et Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Le chef de produit facilite la division, tout en garantissant l'autonomie de l'équipe.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MUSIQUE]

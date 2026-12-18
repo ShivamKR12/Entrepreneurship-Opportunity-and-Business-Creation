@@ -1,0 +1,375 @@
+1
+00:00:00,220 --> 00:00:03,300
+Hallo nochmal. Ich bin Michael.
+
+2
+00:00:03,300 --> 00:00:06,100
+Sie erinnern sich vielleicht an mich aus einem früheren Kurs.
+
+3
+00:00:06,100 --> 00:00:07,760
+Ich vertrete kurz
+
+4
+00:00:07,760 --> 00:00:10,980
+Jason, um mehr über Datenschutzbedenken zu sprechen.
+
+5
+00:00:10,980 --> 00:00:13,480
+Bist du bereit? Lass uns anfangen.
+
+6
+00:00:13,480 --> 00:00:16,520
+Erinnern Sie sich an das letzte Video, als Sie erfahren haben, wie
+
+7
+00:00:16,520 --> 00:00:20,000
+wichtig es ist, die Zustimmung der Nutzer zur Datenerfassung einzuholen?
+
+8
+00:00:20,000 --> 00:00:22,960
+Nun, es gibt bestimmte Personengruppen, die
+
+9
+00:00:22,960 --> 00:00:24,780
+nur eingeschränkt in der Lage sind,
+
+10
+00:00:24,780 --> 00:00:27,920
+ihre Zustimmung zu geben, oder die besondere Bedenken hinsichtlich des Datenschutzes haben.
+
+11
+00:00:27,920 --> 00:00:31,300
+Diese Gruppen werden als gefährdete Bevölkerungsgruppen bezeichnet.
+
+12
+00:00:31,300 --> 00:00:33,480
+Es gibt keine festgelegte Liste
+
+13
+00:00:33,480 --> 00:00:35,700
+gefährdeter Bevölkerungsgruppen, und Menschen
+
+14
+00:00:35,700 --> 00:00:38,450
+haben möglicherweise Schwachstellen, von denen Sie nichts wissen.
+
+15
+00:00:40,300 --> 00:00:42,160
+Abhängig
+
+16
+00:00:42,160 --> 00:00:43,600
+von der Art der Forschung, die Sie durchführen, und
+
+17
+00:00:43,600 --> 00:00:45,920
+den verschiedenen Kulturen, mit denen Sie interagieren, können unterschiedliche Bevölkerungsgruppen gefährdet sein.
+
+18
+00:00:45,920 --> 00:00:48,220
+Einige Bevölkerungsgruppen, die als
+
+19
+00:00:48,220 --> 00:00:52,200
+gefährdet angesehen werden könnten, umfassen Minderjährige, Menschen mit Behinderungen,
+
+20
+00:00:52,200 --> 00:00:53,820
+ältere Menschen,
+
+21
+00:00:53,820 --> 00:00:55,980
+Personen, die derzeit inhaftiert sind,
+
+22
+00:00:55,980 --> 00:00:57,900
+und Personen, die Mitglieder
+
+23
+00:00:57,900 --> 00:01:01,560
+der LGBTQIA+-Gemeinschaft sind.
+
+24
+00:01:01,560 --> 00:01:03,460
+Wenn Sie vorhaben,
+
+25
+00:01:03,460 --> 00:01:05,260
+mit gefährdeten Teilnehmern zu forschen,
+
+26
+00:01:05,260 --> 00:01:09,380
+fragen Sie einen Forschungsexperten, welche zusätzlichen Schritte Sie
+
+27
+00:01:09,380 --> 00:01:11,280
+ergreifen müssen, um ethisch zu bleiben und die
+
+28
+00:01:11,280 --> 00:01:14,400
+Datenschutzgesetze und -richtlinien einzuhalten.
+
+29
+00:01:14,400 --> 00:01:17,680
+Neben der Berücksichtigung gefährdeter Bevölkerungsgruppen
+
+30
+00:01:17,680 --> 00:01:21,540
+müssen wir auch die Sicherheit von Forschungsdaten berücksichtigen,
+
+31
+00:01:21,540 --> 00:01:24,270
+was drei Hauptprobleme beinhaltet.
+
+32
+00:01:24,270 --> 00:01:27,080
+Das erste Problem ist die Datenaufzeichnung.
+
+33
+00:01:27,080 --> 00:01:29,360
+Es ist wichtig, dass Sie Ihre Studie und Ihre
+
+34
+00:01:29,360 --> 00:01:31,000
+Ergebnisse so dokumentieren, dass sie den
+
+35
+00:01:31,000 --> 00:01:33,520
+UX-Forschungsstandards entsprechen. Eine
+
+36
+00:01:33,520 --> 00:01:36,000
+konsistente Dokumentation
+
+37
+00:01:36,000 --> 00:01:38,040
+erleichtert den Vergleich der Ergebnisse
+
+38
+00:01:38,040 --> 00:01:40,720
+zukünftiger Studien und schützt
+
+39
+00:01:40,720 --> 00:01:44,000
+Sie und Ihr Unternehmen im Falle eines Audits.
+
+40
+00:01:44,000 --> 00:01:48,420
+Ein Audit ist eine Überprüfung durch eine externe Partei, um zu
+
+41
+00:01:48,420 --> 00:01:50,920
+überprüfen und zu überprüfen, ob Forschungsarbeiten, an denen Personen beteiligt sind,
+
+42
+00:01:50,920 --> 00:01:54,200
+ethisch vertretbar sind und dem Studienprotokoll entsprechen.
+
+43
+00:01:54,200 --> 00:01:57,420
+Das zweite Problem ist die Datenspeicherung.
+
+44
+00:01:57,420 --> 00:02:00,980
+Es geht darum sicherzustellen, dass Ihre Daten
+
+45
+00:02:00,980 --> 00:02:02,440
+so aufbewahrt werden, dass sie vor
+
+46
+00:02:02,440 --> 00:02:05,215
+Hackern und vor physischen Schäden geschützt sind.
+
+47
+00:02:05,215 --> 00:02:08,040
+Das dritte Problem ist die Datenspeicherung.
+
+48
+00:02:08,040 --> 00:02:10,820
+In diesem Fall bedeutet Aufbewahrung, wie
+
+49
+00:02:10,820 --> 00:02:14,520
+lange Sie und Ihr Unternehmen Forschungsdaten aufbewahren.
+
+50
+00:02:14,520 --> 00:02:18,640
+Einige Unternehmen begrenzen die Zeitdauer, in der Aufzeichnungen geführt werden.
+
+51
+00:02:18,640 --> 00:02:21,640
+In anderen Fällen müssen Sie möglicherweise die
+
+52
+00:02:21,640 --> 00:02:23,820
+Vorschriften zur Aufbewahrung
+
+53
+00:02:23,820 --> 00:02:25,500
+von Aufzeichnungen für eine bestimmte Zeit einhalten.
+
+54
+00:02:25,500 --> 00:02:27,900
+Schließlich sollten Sie
+
+55
+00:02:27,900 --> 00:02:30,600
+mit dem Unternehmen, für das Sie arbeiten, eine Vereinbarung getroffen haben,
+
+56
+00:02:30,600 --> 00:02:32,040
+die festlegt, wer
+
+57
+00:02:32,040 --> 00:02:35,200
+die Forschungsdaten aufbewahrt, wenn Sie das Unternehmen verlassen.
+
+58
+00:02:35,200 --> 00:02:39,280
+Nachdem wir nun einige spezielle Datenschutzprobleme angesprochen haben,
+
+59
+00:02:39,280 --> 00:02:41,240
+schauen wir uns einige Tools an, mit denen Sie
+
+60
+00:02:41,240 --> 00:02:43,580
+die Privatsphäre schützen können.
+
+61
+00:02:43,580 --> 00:02:46,890
+Die erste davon ist die Anonymisierung. Bei der
+
+62
+00:02:46,890 --> 00:02:51,470
+Anonymisierung werden alle identifizierenden Informationen
+
+63
+00:02:51,470 --> 00:02:55,070
+aus den Daten eines Benutzers entfernt, die Sie während einer Studie sammeln.
+
+64
+00:02:55,070 --> 00:02:58,370
+Wenn Sie beispielsweise Erkenntnisse mit dem Team teilen,
+
+65
+00:02:58,370 --> 00:03:01,630
+anstatt einem Teilnehmer ein Zitat namentlich zuzuordnen,
+
+66
+00:03:01,630 --> 00:03:03,800
+könnten Sie Teilnehmer 1 sagen
+
+67
+00:03:03,800 --> 00:03:06,520
+und alle Pronomen in „sie“ ändern.
+
+68
+00:03:06,520 --> 00:03:08,530
+Dies kann dazu beitragen, die Menge an
+
+69
+00:03:08,530 --> 00:03:11,030
+identifizierbaren Informationen über den Teilnehmer zu reduzieren
+
+70
+00:03:11,030 --> 00:03:12,970
+, die mit anderen Personen geteilt werden.
+
+71
+00:03:12,970 --> 00:03:14,990
+Eine andere Möglichkeit besteht darin, den
+
+72
+00:03:14,990 --> 00:03:17,710
+Teilnehmern zu ermöglichen, ihren eigenen fiktiven Namen zu wählen.
+
+73
+00:03:17,710 --> 00:03:20,230
+Dies hilft, das menschliche Element beizubehalten,
+
+74
+00:03:20,230 --> 00:03:22,800
+anstatt Teilnehmer wie Teilnehmer 1 zu nummerieren.
+
+75
+00:03:22,800 --> 00:03:24,910
+Das zweite Tool hilft,
+
+76
+00:03:24,910 --> 00:03:27,050
+Ihre eigenen Daten und die Ihres Unternehmens zu schützen.
+
+77
+00:03:27,050 --> 00:03:30,825
+Dies wird als Vertraulichkeitsvereinbarung oder NDA bezeichnet.
+
+78
+00:03:30,825 --> 00:03:34,030
+Eine Vertraulichkeitsvereinbarung ist ein Vertrag, der
+
+79
+00:03:34,030 --> 00:03:35,750
+einer Partei rechtlichen
+
+80
+00:03:35,750 --> 00:03:38,210
+Schutz vor dem Diebstahl ihrer Ideen durch eine andere Partei bietet.
+
+81
+00:03:38,210 --> 00:03:40,430
+Wenn Sie Ihre Forschungsteilnehmer
+
+82
+00:03:40,430 --> 00:03:43,150
+ein neues Produkt oder eine neue Funktion testen lassen,
+
+83
+00:03:43,150 --> 00:03:44,510
+lassen Sie sie
+
+84
+00:03:44,510 --> 00:03:46,270
+etwas erleben, bevor es veröffentlicht wird.
+
+85
+00:03:46,270 --> 00:03:49,730
+Dadurch besteht die Gefahr, dass Ihre Ideen gestohlen werden.
+
+86
+00:03:49,730 --> 00:03:52,030
+Wenn Sie Ihre Teilnehmer jedoch dazu bringen,
+
+87
+00:03:52,030 --> 00:03:55,430
+vor Beginn Ihrer Studie Geheimhaltungsvereinbarungen zu unterzeichnen,
+
+88
+00:03:55,430 --> 00:03:58,530
+sind Sie gegen dieses Risiko rechtlich geschützt.
+
+89
+00:03:58,530 --> 00:04:00,430
+Eine NDA ist ein Vertrag,
+
+90
+00:04:00,430 --> 00:04:02,430
+und wenn jemand diesen Vertrag bricht,
+
+91
+00:04:02,430 --> 00:04:03,950
+muss er
+
+92
+00:04:03,950 --> 00:04:05,670
+Sie möglicherweise für den Verlust Ihrer Idee
+
+93
+00:04:05,670 --> 00:04:07,430
+und für jeden Gewinn entschädigen, den Sie möglicherweise verloren haben,
+
+94
+00:04:07,430 --> 00:04:10,430
+weil die Idee gestohlen wurde.

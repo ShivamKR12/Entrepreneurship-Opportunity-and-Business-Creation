@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Bem-vindo ao mapeamento de processos de negócios.
+
+2
+00:00:08,290 --> 00:00:10,150
+Depois de assistir a este vídeo,
+
+3
+00:00:10,150 --> 00:00:13,255
+você será capaz de explicar o que é um processo de negócios,
+
+4
+00:00:13,255 --> 00:00:16,570
+explorar os benefícios do mapeamento de um processo de negócios,
+
+5
+00:00:16,570 --> 00:00:20,050
+discutir dicas para um mapeamento eficaz de processos a fim de evitar
+
+6
+00:00:20,050 --> 00:00:23,330
+gargalos e conhecer a lista de verificação do analista de negócios
+
+7
+00:00:23,330 --> 00:00:25,610
+para mapear um processo de negócios.
+
+8
+00:00:25,610 --> 00:00:28,550
+Imagine uma empresa de comércio eletrônico em crescimento
+
+9
+00:00:28,550 --> 00:00:30,510
+onde os pedidos chegam diariamente,
+
+10
+00:00:30,510 --> 00:00:33,050
+e a equipe trabalha incansavelmente para cumprir
+
+11
+00:00:33,050 --> 00:00:36,250
+metas de negócios e garantir operações tranquilas.
+
+12
+00:00:36,250 --> 00:00:40,090
+Mas, um dia, uma falha causa um atraso significativo,
+
+13
+00:00:40,090 --> 00:00:41,970
+deixando os clientes frustrados
+
+14
+00:00:41,970 --> 00:00:43,930
+e inundando você com reclamações.
+
+15
+00:00:43,930 --> 00:00:46,690
+A equipe está se esforçando para resolver o problema,
+
+16
+00:00:46,690 --> 00:00:50,170
+mas ninguém sabe exatamente onde está o problema.
+
+17
+00:00:50,170 --> 00:00:52,770
+Esse cenário destaca a importância
+
+18
+00:00:52,770 --> 00:00:54,990
+de um processo de negócios bem definido.
+
+19
+00:00:54,990 --> 00:00:58,310
+Agora, imagine ter um mapa visual claro
+
+20
+00:00:58,310 --> 00:01:00,530
+do seu processo de atendimento de pedidos.
+
+21
+00:01:00,530 --> 00:01:04,990
+Esse mapa permitiria identificar ineficiências,
+
+22
+00:01:04,990 --> 00:01:09,715
+otimizar as operações e promover a melhoria contínua.
+
+23
+00:01:09,715 --> 00:01:11,840
+Ao visualizar cada etapa, desde
+
+24
+00:01:11,840 --> 00:01:14,680
+o recebimento de um pedido até a solicitação de feedback do cliente,
+
+25
+00:01:14,680 --> 00:01:17,140
+você pode resolver problemas de forma proativa e
+
+26
+00:01:17,140 --> 00:01:20,660
+assumir o controle de seus processos antes que eles se agravem.
+
+27
+00:01:20,660 --> 00:01:23,080
+Vamos explorar como assumir o controle de
+
+28
+00:01:23,080 --> 00:01:26,135
+seus processos de negócios antes que os problemas surjam.
+
+29
+00:01:26,135 --> 00:01:29,450
+Um processo de negócios é um conjunto de atividades ou
+
+30
+00:01:29,450 --> 00:01:31,530
+etapas que uma organização realiza
+
+31
+00:01:31,530 --> 00:01:33,510
+para atingir um objetivo específico.
+
+32
+00:01:33,510 --> 00:01:35,910
+Na análise de negócios, mapear
+
+33
+00:01:35,910 --> 00:01:38,150
+esses processos é crucial, pois
+
+34
+00:01:38,150 --> 00:01:40,650
+permite que as organizações obtenham
+
+35
+00:01:40,650 --> 00:01:43,070
+uma compreensão clara de suas operações,
+
+36
+00:01:43,070 --> 00:01:46,750
+identificar ineficiências ou áreas que precisam de melhorias,
+
+37
+00:01:46,750 --> 00:01:49,190
+alinhar diferentes departamentos e funções,
+
+38
+00:01:49,190 --> 00:01:52,970
+como vendas, atendimento ao cliente, produção e finanças.
+
+39
+00:01:52,970 --> 00:01:56,430
+As organizações podem otimizar os fluxos de trabalho e aumentar
+
+40
+00:01:56,430 --> 00:01:58,830
+a eficiência geral ao visualizar
+
+41
+00:01:58,830 --> 00:02:00,830
+como esses processos funcionam em conjunto.
+
+42
+00:02:00,830 --> 00:02:04,550
+Por exemplo, considere um processo simples de atendimento de pedidos
+
+43
+00:02:04,550 --> 00:02:06,250
+em uma loja online.
+
+44
+00:02:06,250 --> 00:02:09,070
+O processo pode envolver o recebimento de um pedido,
+
+45
+00:02:09,070 --> 00:02:11,570
+o processamento do pagamento, a embalagem do pedido,
+
+46
+00:02:11,570 --> 00:02:14,050
+envio e coleta de feedback do cliente.
+
+47
+00:02:14,050 --> 00:02:16,370
+Cada etapa contribui para
+
+48
+00:02:16,370 --> 00:02:19,770
+alcançar o objetivo geral de atender a um pedido.
+
+49
+00:02:19,770 --> 00:02:23,590
+O mapeamento de um processo de negócios oferece os seguintes benefícios,
+
+50
+00:02:23,590 --> 00:02:26,050
+proporciona uma compreensão clara de como
+
+51
+00:02:26,050 --> 00:02:29,010
+as tarefas são executadas dentro da organização,
+
+52
+00:02:29,010 --> 00:02:32,990
+ajuda a identificar atrasos e ineficiências nos fluxos de trabalho,
+
+53
+00:02:32,990 --> 00:02:35,330
+garante a consistência nos procedimentos
+
+54
+00:02:35,330 --> 00:02:37,795
+e melhora a qualidade e a confiabilidade.
+
+55
+00:02:37,795 --> 00:02:41,170
+Simplifica a integração, oferecendo um guia visual para
+
+56
+00:02:41,170 --> 00:02:43,770
+novos funcionários e possibilita
+
+57
+00:02:43,770 --> 00:02:45,730
+a análise e a otimização dos
+
+58
+00:02:45,730 --> 00:02:47,910
+processos para impulsionar o desempenho.
+
+59
+00:02:47,910 --> 00:02:50,190
+Agora que você sabe o que é um processo de negócios
+
+60
+00:02:50,190 --> 00:02:51,630
+e quais são seus benefícios,
+
+61
+00:02:51,630 --> 00:02:54,130
+vamos nos aprofundar nas etapas para mapear um.
+
+62
+00:02:54,130 --> 00:02:56,190
+Para mapear um processo de negócios,
+
+63
+00:02:56,190 --> 00:02:58,850
+identifique o processo específico que você deseja mapear,
+
+64
+00:02:58,850 --> 00:03:00,770
+como, por exemplo, o atendimento de pedidos.
+
+65
+00:03:00,770 --> 00:03:04,370
+Reúna informações relevantes entrevistando a equipe,
+
+66
+00:03:04,370 --> 00:03:05,790
+observando os fluxos de trabalho,
+
+67
+00:03:05,790 --> 00:03:08,170
+e analisando a documentação existente.
+
+68
+00:03:08,170 --> 00:03:11,805
+Defina claramente os pontos de início e fim do processo.
+
+69
+00:03:11,805 --> 00:03:14,980
+Por exemplo, no processo de atendimento de pedidos,
+
+70
+00:03:14,980 --> 00:03:17,920
+o ponto inicial é quando um cliente faz um pedido,
+
+71
+00:03:17,920 --> 00:03:20,540
+e o ponto final é quando ele a recebe.
+
+72
+00:03:20,540 --> 00:03:24,560
+Divida o processo em tarefas ou etapas individuais,
+
+73
+00:03:24,560 --> 00:03:27,200
+e atribua a responsabilidade por cada tarefa
+
+74
+00:03:27,200 --> 00:03:30,600
+a um departamento ou a funções específicas.
+
+75
+00:03:30,600 --> 00:03:34,130
+Em seguida, escolha uma ferramenta de mapeamento, como fluxogramas,
+
+76
+00:03:34,130 --> 00:03:36,820
+diagramas de raias ou softwares como
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio ou Lucidchart para criar o mapa do processo.
+
+78
+00:03:41,040 --> 00:03:42,980
+Represente visualmente as etapas do
+
+79
+00:03:42,980 --> 00:03:46,420
+processo usando formas como retângulos para tarefas,
+
+80
+00:03:46,420 --> 00:03:48,180
+losangos para pontos de decisão,
+
+81
+00:03:48,180 --> 00:03:51,185
+e setas para indicar o fluxo das atividades.
+
+82
+00:03:51,185 --> 00:03:53,210
+Quando o rascunho do mapa estiver pronto,
+
+83
+00:03:53,210 --> 00:03:54,910
+revisá-lo com as partes interessadas para
+
+84
+00:03:54,910 --> 00:03:57,340
+garantir a precisão e aperfeiçoá-lo.
+
+85
+00:03:57,340 --> 00:03:59,010
+Por fim, analise
+
+86
+00:03:59,010 --> 00:04:01,370
+o mapa finalizado em busca de possíveis melhorias,
+
+87
+00:04:01,370 --> 00:04:03,610
+procurando etapas que possam ser otimizadas,
+
+88
+00:04:03,610 --> 00:04:07,070
+automatizadas ou eliminadas para aumentar a eficiência.
+
+89
+00:04:07,070 --> 00:04:08,670
+Um fluxograma básico para
+
+90
+00:04:08,670 --> 00:04:10,390
+o processo de atendimento de pedidos
+
+91
+00:04:10,390 --> 00:04:12,810
+pode ser representado da seguinte forma.
+
+92
+00:04:12,810 --> 00:04:15,270
+Nesse fluxograma, as setas conectam
+
+93
+00:04:15,270 --> 00:04:17,830
+cada etapa para mostrar a sequência de ações.
+
+94
+00:04:17,830 --> 00:04:20,270
+Os pontos de decisão, como a verificação
+
+95
+00:04:20,270 --> 00:04:23,530
+se o pagamento foi bem-sucedido, são indicados por losangos.
+
+96
+00:04:23,530 --> 00:04:26,130
+Para criar mapas de processo eficazes,
+
+97
+00:04:26,130 --> 00:04:28,270
+você pode usar as seguintes ferramentas.
+
+98
+00:04:28,270 --> 00:04:32,130
+Ferramentas de software como o Microsoft Visio e o Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+ajudarão você a criar fluxogramas detalhados.
+
+100
+00:04:35,050 --> 00:04:39,690
+O Modelo e Notação de Processos de Negócios (BPMN)
+
+101
+00:04:39,690 --> 00:04:42,610
+oferece uma representação gráfica padronizada
+
+102
+00:04:42,610 --> 00:04:44,790
+para a modelagem de processos de negócios.
+
+103
+00:04:44,790 --> 00:04:47,710
+Além disso, os diagramas de raias ajudam a
+
+104
+00:04:47,710 --> 00:04:49,410
+organizar tarefas, separando
+
+105
+00:04:49,410 --> 00:04:51,310
+diferentes participantes ou departamentos,
+
+106
+00:04:51,310 --> 00:04:53,950
+deixando claras as funções e responsabilidades.
+
+107
+00:04:53,950 --> 00:04:56,310
+Para um mapeamento eficaz dos processos,
+
+108
+00:04:56,310 --> 00:04:59,370
+mantenha a simplicidade para garantir clareza para todos os envolvidos.
+
+109
+00:04:59,370 --> 00:05:02,130
+Envolva as partes interessadas que trabalham com o processo
+
+110
+00:05:02,130 --> 00:05:06,075
+diariamente para obter insights valiosos e garantir a precisão.
+
+111
+00:05:06,075 --> 00:05:07,950
+Esteja preparado para atualizar seus mapas
+
+112
+00:05:07,950 --> 00:05:10,730
+regularmente, já que os processos podem mudar com o tempo,
+
+113
+00:05:10,730 --> 00:05:12,590
+e use legendas claras para
+
+114
+00:05:12,590 --> 00:05:15,690
+cada etapa e ponto de decisão para evitar confusão.
+
+115
+00:05:15,690 --> 00:05:17,550
+Ao mapear processos,
+
+116
+00:05:17,550 --> 00:05:19,350
+os analistas de negócios devem seguir
+
+117
+00:05:19,350 --> 00:05:21,630
+uma lista de verificação para garantir a eficácia.
+
+118
+00:05:21,630 --> 00:05:25,390
+Comece definindo o objetivo do exercício de mapeamento,
+
+119
+00:05:25,390 --> 00:05:27,390
+seja para melhorar a eficiência,
+
+120
+00:05:27,390 --> 00:05:30,890
+treinar novos funcionários ou identificar gargalos.
+
+121
+00:05:30,890 --> 00:05:32,850
+Envolva as partes interessadas relevantes de
+
+122
+00:05:32,850 --> 00:05:36,055
+vários departamentos para obter uma visão abrangente.
+
+123
+00:05:36,055 --> 00:05:39,420
+Identifique os pontos inicial e final do processo
+
+124
+00:05:39,420 --> 00:05:42,810
+para definir seu escopo e garantir um entendimento mútuo.
+
+125
+00:05:42,810 --> 00:05:46,380
+Divida o processo em todas as etapas relevantes.
+
+126
+00:05:46,380 --> 00:05:49,880
+Evite omissões, pois mesmo tarefas menores podem ser cruciais.
+
+127
+00:05:49,880 --> 00:05:53,460
+Utilize notações padrão, como BPMN ou
+
+128
+00:05:53,460 --> 00:05:55,480
+UML de forma consistente para manter
+
+129
+00:05:55,480 --> 00:05:57,890
+clareza e facilidade de interpretação.
+
+130
+00:05:57,890 --> 00:06:00,420
+Por fim, certifique-se de que o mapa do processo seja
+
+131
+00:06:00,420 --> 00:06:03,220
+visualmente claro, utilizando formas,
+
+132
+00:06:03,220 --> 00:06:05,360
+cores e linhas adequadas para diferenciar
+
+133
+00:06:05,360 --> 00:06:08,160
+entre tarefas, decisões e fluxos.
+
+134
+00:06:08,160 --> 00:06:10,220
+Neste vídeo, você aprendeu
+
+135
+00:06:10,220 --> 00:06:11,900
+que um processo de negócios consiste
+
+136
+00:06:11,900 --> 00:06:13,360
+de etapas e da organização
+
+137
+00:06:13,360 --> 00:06:15,755
+necessárias para atingir um objetivo específico.
+
+138
+00:06:15,755 --> 00:06:17,620
+Mapeá-los é
+
+139
+00:06:17,620 --> 00:06:20,060
+essencial para compreender as operações,
+
+140
+00:06:20,060 --> 00:06:21,880
+identificar ineficiências,
+
+141
+00:06:21,880 --> 00:06:24,160
+e alinhar os diferentes departamentos.
+
+142
+00:06:24,160 --> 00:06:26,280
+Os benefícios do mapeamento de processos
+
+143
+00:06:26,280 --> 00:06:29,060
+incluem uma compreensão mais clara das tarefas,
+
+144
+00:06:29,060 --> 00:06:31,980
+identificação de atrasos, garantia de consistência,
+
+145
+00:06:31,980 --> 00:06:33,460
+simplificar o treinamento,
+
+146
+00:06:33,460 --> 00:06:35,750
+e possibilitar a melhoria do desempenho.
+
+147
+00:06:35,750 --> 00:06:39,360
+Para mapear um processo, identifique o processo específico,
+
+148
+00:06:39,360 --> 00:06:42,865
+reúna informações, defina os pontos de início e fim,
+
+149
+00:06:42,865 --> 00:06:44,760
+divida as tarefas, atribua
+
+150
+00:06:44,760 --> 00:06:46,340
+responsabilidades e escolher
+
+151
+00:06:46,340 --> 00:06:48,440
+uma ferramenta de mapeamento como o Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart ou BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Use rótulos claros e clareza visual para tornar
+
+154
+00:06:54,240 --> 00:06:56,300
+o mapa seja compreensível e revise-o
+
+155
+00:06:56,300 --> 00:06:59,380
+-o regularmente para incorporar as alterações.

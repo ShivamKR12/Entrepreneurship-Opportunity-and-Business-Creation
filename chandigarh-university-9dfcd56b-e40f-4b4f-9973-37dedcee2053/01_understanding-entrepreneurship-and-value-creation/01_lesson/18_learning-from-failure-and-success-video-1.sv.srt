@@ -1,0 +1,551 @@
+1
+00:00:00,240 --> 00:00:02,573
+[MUSIK]
+
+2
+00:00:02,573 --> 00:00:06,605
+Och i den här sessionen kommer vi att prata om misslyckande och
+
+3
+00:00:06,605 --> 00:00:10,500
+framgång, lära av misslyckanden och framgångar.
+
+4
+00:00:10,500 --> 00:00:15,390
+Innan vi kastar oss in i materialet, Dadi, min vän
+
+5
+00:00:15,390 --> 00:00:20,669
+är ganska blygsam, men jag tror att jag kan nämna detta bara för att fastställa hans referenser.
+
+6
+00:00:22,210 --> 00:00:27,338
+Han blev Executive Vice President tror jag 2008, stämmer det?
+
+7
+00:00:27,338 --> 00:00:32,168
+Under de fem år som han var Executive Vice President för Intel,
+
+8
+00:00:32,168 --> 00:00:38,720
+ett stort företag, gick Intels försäljning från 35 miljarder till 50 miljarder dollar årligen.
+
+9
+00:00:38,720 --> 00:00:44,869
+Dadi själv hanterade 35 000 människor över hela världen, en tredjedel av Intels arbetskraft.
+
+10
+00:00:44,869 --> 00:00:50,401
+Och han förvärvade också några startups värda cirka 2.5 miljarder dollar.
+
+11
+00:00:50,401 --> 00:00:54,061
+Så han känner till startscenen från andra sidan,
+
+12
+00:00:54,061 --> 00:00:59,042
+från en förvärvares sida, och inte bara sidan av en innovatör.
+
+13
+00:00:59,042 --> 00:01:00,942
+Så Dadi, välkommen, välkommen tillbaka.
+
+14
+00:01:00,942 --> 00:01:02,161
+>> Tack.
+
+15
+00:01:02,161 --> 00:01:09,160
+>> Lägg till låt oss börja med att lära av framgång och misslyckande.
+
+16
+00:01:09,160 --> 00:01:14,646
+De av oss som undervisar ledning, vi kan lära oss mycket av militären.
+
+17
+00:01:14,646 --> 00:01:18,880
+Ibland tänker vi på militären som inte särskilt välskött.
+
+18
+00:01:18,880 --> 00:01:20,890
+Men faktiskt är de flesta militärer,
+
+19
+00:01:20,890 --> 00:01:26,790
+enligt min erfarenhet, faktiskt mycket effektiva och välskött.
+
+20
+00:01:26,790 --> 00:01:30,420
+Och en av de saker som militären gör i allmänhet
+
+21
+00:01:30,420 --> 00:01:32,670
+är praxis med debriefing.
+
+22
+00:01:32,670 --> 00:01:37,140
+När de har en övning, en träningsepisod, en operation, till och med en strid,
+
+23
+00:01:38,240 --> 00:01:44,230
+analyserar de alltid den och drar viktiga lärdomar för framtida förbättringar.
+
+24
+00:01:44,230 --> 00:01:46,900
+Nu vet vi att organisationer och
+
+25
+00:01:46,900 --> 00:01:51,230
+startups, de ibland debriefar när det finns ett misslyckande.
+
+26
+00:01:51,230 --> 00:01:52,620
+Varför gick detta fel?
+
+27
+00:01:52,620 --> 00:01:54,390
+Vad gjorde vi till?
+
+28
+00:01:54,390 --> 00:01:56,030
+Men i samtal med dig
+
+29
+00:01:56,030 --> 00:02:01,310
+har du gjort poängen att du måste debriefa också när du har en framgång.
+
+30
+00:02:01,310 --> 00:02:05,780
+Du måste identifiera och fastställa orsakerna till framgång.
+
+31
+00:02:05,780 --> 00:02:06,842
+Varför lyckades vi?
+
+32
+00:02:06,842 --> 00:02:11,570
+Så Dadi, kan du berätta lite om dina egna erfarenheter och
+
+33
+00:02:11,570 --> 00:02:16,080
+dina åsikter om debriefing och lärande av misslyckanden och framgångar?
+
+34
+00:02:16,080 --> 00:02:18,230
+Vad är det bästa sättet att debrief?
+
+35
+00:02:20,160 --> 00:02:24,660
+>> Detta är en av de mest avgörande sakerna som gäller för innovatörer
+
+36
+00:02:24,660 --> 00:02:28,990
+, entreprenörer, men också för
+
+37
+00:02:28,990 --> 00:02:32,020
+normala människor, normala människor under deras liv.
+
+38
+00:02:33,160 --> 00:02:36,122
+I många fall, folk gillar att kalla kortfattningen en postmortem.
+
+39
+00:02:36,122 --> 00:02:40,550
+Jag hatar ordet postmortem eftersom det betyder att något dog.
+
+40
+00:02:40,550 --> 00:02:44,810
+Men postmortem är i hög grad en övning av lärande som den medicinska
+
+41
+00:02:44,810 --> 00:02:48,430
+vetenskapen tillämpar för att förstå vad som hände, vad som gick fel och
+
+42
+00:02:48,430 --> 00:02:52,600
+hur man tillämpar lärande för att rädda liv i framtiden.
+
+43
+00:02:54,000 --> 00:02:57,968
+Jag gillar debriefen, det här är termen som militären använder.
+
+44
+00:02:57,968 --> 00:03:03,600
+Och en bra debrief gäller i princip två delar, en vad jag kallar den praktiska delen.
+
+45
+00:03:04,810 --> 00:03:07,085
+För att göra en bra debrief
+
+46
+00:03:07,085 --> 00:03:12,727
+måste du skapa ett sätt att samla in data när du går, under projektet eller
+
+47
+00:03:12,727 --> 00:03:17,553
+operationen och också analysera och sammanfatta saker när du går.
+
+48
+00:03:17,553 --> 00:03:21,730
+För när du gör debriefen måste du ha mycket information och
+
+49
+00:03:21,730 --> 00:03:24,130
+inte uppfinna information igen.
+
+50
+00:03:24,130 --> 00:03:25,979
+Detta är mycket kritiskt, mycket viktigt.
+
+51
+00:03:25,979 --> 00:03:31,411
+Och i vissa militärer vet jag att de lägger in det i en vetenskap om att samla in
+
+52
+00:03:31,411 --> 00:03:36,462
+datordata, videodata, vad som behövs för att analysera och
+
+53
+00:03:36,462 --> 00:03:40,780
+rekonstruera händelserna på det mest exakta sättet.
+
+54
+00:03:42,110 --> 00:03:46,070
+Den viktigaste delen är vad som kallas den känslomässiga delen.
+
+55
+00:03:46,070 --> 00:03:54,010
+Människor tenderar att se på debriefen som en potential att hitta personen att straffa.
+
+56
+00:03:55,510 --> 00:03:57,610
+Men detta är inte ett rättssystem.
+
+57
+00:03:57,610 --> 00:03:59,050
+Detta är en inlärningsupplevelse.
+
+58
+00:04:00,380 --> 00:04:03,210
+Och i det att reglerna för den här är mycket grundläggande.
+
+59
+00:04:03,210 --> 00:04:06,300
+För det första kommer inget straff att gälla.
+
+60
+00:04:07,530 --> 00:04:12,666
+För det andra är alla lika, de stora cheferna,
+
+61
+00:04:12,666 --> 00:04:16,972
+löjtnanterna och deras arbetarbas.
+
+62
+00:04:16,972 --> 00:04:21,452
+Alla har ett sätt att uttrycka sin kritik och att kritisera vem som helst och
+
+63
+00:04:21,452 --> 00:04:23,770
+att kunna vara öppen.
+
+64
+00:04:23,770 --> 00:04:28,410
+Generalernas eller chefernas stora roll är
+
+65
+00:04:28,410 --> 00:04:34,140
+att se till att de öppnar sig för kritik och inte skrämmer alla andra.
+
+66
+00:04:34,140 --> 00:04:38,670
+Du kommer att bli förvånad över hur mycket mer data på ett mycket bättre sätt kommer ut på det sättet
+
+67
+00:04:38,670 --> 00:04:41,386
+eftersom människor gillar att försvara sig.
+
+68
+00:04:41,386 --> 00:04:44,417
+Och om de gör det kommer de att dölja uppgifterna.
+
+69
+00:04:44,417 --> 00:04:47,350
+De kommer att ha dolt händelserna, och du lär dig ingenting av resultaten.
+
+70
+00:04:48,380 --> 00:04:52,802
+Anledningen till att jag nämnde tidigare, Shlomo, att framgång är lika viktig, och
+
+71
+00:04:52,802 --> 00:04:57,167
+ibland viktigare än misslyckande, tenderar människor att analysera misslyckanden.
+
+72
+00:04:57,167 --> 00:05:01,200
+Men de förstår inte nödvändigtvis framgångar också.
+
+73
+00:05:01,200 --> 00:05:05,900
+Och du kommer att se hur mycket i världen, hur många som gjorde det en gång kontra
+
+74
+00:05:05,900 --> 00:05:09,690
+hur många som har kunnat göra det om och om igen och igen.
+
+75
+00:05:09,690 --> 00:05:13,615
+De som visste hur man gör det om och om igen är förmodligen de som
+
+76
+00:05:13,615 --> 00:05:18,085
+förstod varför de har lyckats såväl som de förstod varför de misslyckades.
+
+77
+00:05:18,085 --> 00:05:22,020
+Och de har kunnat etablera och behålla de saker som fungerar bra.
+
+78
+00:05:22,020 --> 00:05:25,896
+>> Jag tror att detta är en avgörande punkt, innovation är en fortsatt
+
+79
+00:05:25,896 --> 00:05:28,213
+, hållbar och hållbar process.
+
+80
+00:05:28,213 --> 00:05:32,415
+Och om du inte har en klar förståelse för vad som fungerar och
+
+81
+00:05:32,415 --> 00:05:36,270
+hur man gör det om och om igen, räcker det inte med en gång.
+
+82
+00:05:36,270 --> 00:05:37,840
+Sällan räcker det med en gång.
+
+83
+00:05:37,840 --> 00:05:43,000
+Så, Dadi, du har upplevt många stora framgångar i din karriär.
+
+84
+00:05:43,000 --> 00:05:45,100
+Jag nämnde några av siffrorna.
+
+85
+00:05:45,100 --> 00:05:50,070
+Men du har också känt riktigt stora misslyckanden, smärtsamma misslyckanden.
+
+86
+00:05:50,070 --> 00:05:55,800
+Och en av dina framgångar kom faktiskt direkt ur ett stort misslyckande.
+
+87
+00:05:55,800 --> 00:06:00,720
+Kan du berätta historien om hur Timna-projektet, ett misslyckande,
+
+88
+00:06:00,720 --> 00:06:04,190
+blev ett framgångsrikt Centrino-projekt?
+
+89
+00:06:05,540 --> 00:06:10,250
+>> Ja, jag tror att detta är ett kritiskt fall där projektet misslyckades.
+
+90
+00:06:10,250 --> 00:06:11,132
+Det avbröts.
+
+91
+00:06:11,132 --> 00:06:15,790
+Vi spenderade tiotals och hundratals miljoner dollar av en produkt som
+
+92
+00:06:15,790 --> 00:06:20,090
+aldrig kom in på marknaden vilket är ett stort misslyckande.
+
+93
+00:06:20,090 --> 00:06:25,260
+Ändå kunde vi också välja vad som har gjort bra
+
+94
+00:06:25,260 --> 00:06:29,230
+på det misslyckade projektet, som vanligtvis tenderar människor att kasta bort allt annat.
+
+95
+00:06:30,780 --> 00:06:36,325
+För att göra den långa historien kort var Timna en produkt
+
+96
+00:06:36,325 --> 00:06:41,900
+som vi försöker minska kostnaderna för en mikroprocessor till en PC.
+
+97
+00:06:42,980 --> 00:06:48,390
+Det var enligt min mening ett av de första som nu kallas ett system på chipet.
+
+98
+00:06:48,390 --> 00:06:56,290
+Den gången var det inte något som brukade göras i mikroprocessorbranschen.
+
+99
+00:06:57,680 --> 00:07:01,963
+Och vi har beslutat att tillämpa en ekonomisk,
+
+100
+00:07:01,963 --> 00:07:05,566
+regeln om den minskande avkastningen.
+
+101
+00:07:05,566 --> 00:07:10,643
+Och vad vi insåg på Intel, genom att driva prestanda mer och mer
+
+102
+00:07:10,643 --> 00:07:16,380
+, ökade faktiskt området för mikroprocessorns munstycke på ett betydande sätt.
+
+103
+00:07:16,380 --> 00:07:22,950
+Och vi insåg att om du stannar vid kurvans knä
+
+104
+00:07:22,950 --> 00:07:27,600
+får du enorm kostnadsminskning.
+
+105
+00:07:29,470 --> 00:07:32,090
+Och vi applicerade den här i den här produkten.
+
+106
+00:07:32,090 --> 00:07:35,078
+>> Dadi, kan jag bara stoppa dig i en sekund och
+
+107
+00:07:35,078 --> 00:07:39,741
+visa den här lilla grafen för våra tittare, om vi kunde nollställa det?
+
+108
+00:07:39,741 --> 00:07:43,449
+Så minskande avkastning betyder helt enkelt att när du investerar mer och
+
+109
+00:07:43,449 --> 00:07:47,012
+mer ansträngning i något,
+
+110
+00:07:47,012 --> 00:07:51,830
+minskar avkastningen du får tillbaka från det, vi kallar det marginalprodukten, när du rör dig längs kurvan.
+
+111
+00:07:51,830 --> 00:07:56,397
+Och din poäng är okej, så tänk om du går bakåt på kurvan?
+
+112
+00:07:56,397 --> 00:08:00,430
+Per definition får du ökande marginalprodukt.
+
+113
+00:08:00,430 --> 00:08:02,120
+Och det är kärnan i din berättelse.
+
+114
+00:08:02,120 --> 00:08:07,330
+>> Det är kärnan i historien eftersom det vi insåg att vi sparar mycket
+
+115
+00:08:07,330 --> 00:08:08,940
+fastigheter.
+
+116
+00:08:08,940 --> 00:08:11,490
+Och halvledarens fastigheter kostar mycket pengar.
+
+117
+00:08:13,560 --> 00:08:18,210
+Vi misslyckades eftersom vi valde fel minneteknik
+
+118
+00:08:18,210 --> 00:08:22,060
+som inte lyckades gå igenom kostnadsminskningskurvan som vi förväntade oss.
+
+119
+00:08:22,060 --> 00:08:26,020
+Och som ett resultat uppfyllde vi inte de övergripande systemkostnadsmålen.
+
+120
+00:08:26,020 --> 00:08:30,350
+Ändå kunde vi ha kastat hela kunskapen om vad som fungerade.
+
+121
+00:08:30,350 --> 00:08:33,920
+Vad vi har insett som en del av debriefen var först,
+
+122
+00:08:33,920 --> 00:08:35,980
+produkten misslyckades på grund av minnetekniken,
+
+123
+00:08:35,980 --> 00:08:39,432
+inte på grund av exekveringen av grundsystemet på ett chip.
+
+124
+00:08:40,450 --> 00:08:44,580
+Det andra som vi har insett, att vi inte bara sparade ansträngningar, och
+
+125
+00:08:44,580 --> 00:08:50,640
+inte bara vi sparade på matrisområdet, vi sparade cirka 50% av kraften för
+
+126
+00:08:50,640 --> 00:08:56,160
+en försumbar minskning av den totala processorns prestanda.
+
+127
+00:08:57,790 --> 00:09:02,455
+Resultatet av den här säger, aha, vi kunde ta denna
+
+128
+00:09:02,455 --> 00:09:07,015
+idé till att skapa en högpresterande mobildel,
+
+129
+00:09:07,015 --> 00:09:12,864
+som inte skulle kunna förlita sig på denna unika minneteknik.
+
+130
+00:09:12,864 --> 00:09:16,280
+Och vi lärde oss mycket av lärdomarna om vad man inte ska göra som en del av teamet
+
+131
+00:09:16,280 --> 00:09:17,439
+som rör den här.
+
+132
+00:09:17,439 --> 00:09:20,430
+Så småningom blev detta Centrino.
+
+133
+00:09:20,430 --> 00:09:25,485
+Och vad vi kommer att prata om senare i en framtida lektion är att det
+
+134
+00:09:25,485 --> 00:09:31,263
+som var uppenbart för oss, att du kunde tillämpa på mobil, inte var så uppenbart för resten
+
+135
+00:09:31,263 --> 00:09:36,893
+av Intel som fortfarande var i kulturen att driva prestanda till varje pris.
+
+136
+00:09:36,893 --> 00:09:39,051
+>> Du var fortfarande tvungen att sälja idén trots-
+
+137
+00:09:39,051 --> 00:09:39,784
+>> Absolut.
+
+138
+00:09:39,784 --> 00:09:40,920
+>> Det verkade omedelbart logiskt.

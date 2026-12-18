@@ -1,0 +1,379 @@
+1
+00:00:00,220 --> 00:00:03,300
+Bonjour encore une fois. Je m'appelle Michael.
+
+2
+00:00:03,300 --> 00:00:06,100
+Vous vous souvenez peut-être de moi lors d'un cours précédent.
+
+3
+00:00:06,100 --> 00:00:07,760
+Je vais brièvement remplacer
+
+4
+00:00:07,760 --> 00:00:10,980
+Jason pour qu'il parle davantage des problèmes de confidentialité.
+
+5
+00:00:10,980 --> 00:00:13,480
+Es-tu prêt ? Allons-y. Vous
+
+6
+00:00:13,480 --> 00:00:16,520
+souvenez-vous que dans la dernière vidéo, vous avez appris à quel point
+
+7
+00:00:16,520 --> 00:00:20,000
+il est important de recevoir le consentement de l'utilisateur pour collecter des données ?
+
+8
+00:00:20,000 --> 00:00:22,960
+Eh bien, certains groupes de personnes ont une
+
+9
+00:00:22,960 --> 00:00:24,780
+capacité limitée à donner
+
+10
+00:00:24,780 --> 00:00:27,920
+leur consentement ou ont des préoccupations particulières en matière de confidentialité.
+
+11
+00:00:27,920 --> 00:00:31,300
+Ces groupes sont appelés populations vulnérables. Il
+
+12
+00:00:31,300 --> 00:00:33,480
+n'existe pas de liste établie de
+
+13
+00:00:33,480 --> 00:00:35,700
+populations vulnérables et certaines personnes peuvent
+
+14
+00:00:35,700 --> 00:00:38,450
+présenter des vulnérabilités dont vous n'êtes pas au courant.
+
+15
+00:00:38,450 --> 00:00:40,300
+Différentes populations peuvent être
+
+16
+00:00:40,300 --> 00:00:42,160
+vulnérables selon le type
+
+17
+00:00:42,160 --> 00:00:43,600
+de recherche que vous menez et
+
+18
+00:00:43,600 --> 00:00:45,920
+les différentes cultures avec lesquelles vous interagissez.
+
+19
+00:00:45,920 --> 00:00:48,220
+Certaines populations pouvant être considérées comme
+
+20
+00:00:48,220 --> 00:00:52,200
+vulnérables comprennent les mineurs, les personnes handicapées,
+
+21
+00:00:52,200 --> 00:00:53,820
+les personnes âgées,
+
+22
+00:00:53,820 --> 00:00:55,980
+les personnes actuellement incarcérées
+
+23
+00:00:55,980 --> 00:00:57,900
+et les personnes membres
+
+24
+00:00:57,900 --> 00:01:01,560
+de la communauté LGBTQIA+.
+
+25
+00:01:01,560 --> 00:01:03,460
+Si vous envisagez d'effectuer des recherches
+
+26
+00:01:03,460 --> 00:01:05,260
+auprès de participants vulnérables,
+
+27
+00:01:05,260 --> 00:01:09,380
+demandez à un expert en recherche quelles mesures supplémentaires vous devez
+
+28
+00:01:09,380 --> 00:01:11,280
+prendre pour rester éthique et
+
+29
+00:01:11,280 --> 00:01:14,400
+conforme aux lois et directives en matière de protection de la vie privée.
+
+30
+00:01:14,400 --> 00:01:17,680
+Outre la prise en compte des populations vulnérables,
+
+31
+00:01:17,680 --> 00:01:21,540
+nous devons également tenir compte de la sécurité des données de recherche,
+
+32
+00:01:21,540 --> 00:01:24,270
+qui comprend trois préoccupations principales.
+
+33
+00:01:24,270 --> 00:01:27,080
+La première préoccupation concerne l'enregistrement des données.
+
+34
+00:01:27,080 --> 00:01:29,360
+Il est important de documenter votre étude et
+
+35
+00:01:29,360 --> 00:01:31,000
+ses résultats d'une manière
+
+36
+00:01:31,000 --> 00:01:33,520
+conforme aux normes de recherche UX.
+
+37
+00:01:33,520 --> 00:01:36,000
+Une documentation cohérente
+
+38
+00:01:36,000 --> 00:01:38,040
+facilite la comparaison des résultats de
+
+39
+00:01:38,040 --> 00:01:40,720
+toute étude future et contribue à
+
+40
+00:01:40,720 --> 00:01:44,000
+votre protection et à celle de votre entreprise en cas d'audit.
+
+41
+00:01:44,000 --> 00:01:48,420
+Un audit est un examen effectué par un tiers pour inspecter et
+
+42
+00:01:48,420 --> 00:01:50,920
+vérifier que la recherche impliquant des personnes
+
+43
+00:01:50,920 --> 00:01:54,200
+est éthique et respecte le protocole de l'étude.
+
+44
+00:01:54,200 --> 00:01:57,420
+La deuxième préoccupation concerne le stockage des données. Il s'
+
+45
+00:01:57,420 --> 00:02:00,980
+agit de s'assurer que vos données sont conservées de
+
+46
+00:02:00,980 --> 00:02:02,440
+manière à ne pas être
+
+47
+00:02:02,440 --> 00:02:05,215
+piratées et à l'abri de tout dommage physique.
+
+48
+00:02:05,215 --> 00:02:08,040
+La troisième préoccupation concerne la conservation des données.
+
+49
+00:02:08,040 --> 00:02:10,820
+Dans ce cas, la conservation désigne la
+
+50
+00:02:10,820 --> 00:02:14,520
+durée pendant laquelle vous et votre entreprise conservez les données de recherche.
+
+51
+00:02:14,520 --> 00:02:18,640
+Certaines entreprises limitent la durée de conservation des enregistrements.
+
+52
+00:02:18,640 --> 00:02:21,640
+Dans d'autres cas, vous devrez peut-être vous conformer à
+
+53
+00:02:21,640 --> 00:02:23,820
+la réglementation sur la conservation des dossiers
+
+54
+00:02:23,820 --> 00:02:25,500
+pendant un certain temps.
+
+55
+00:02:25,500 --> 00:02:27,900
+Enfin, vous devez avoir conclu un accord
+
+56
+00:02:27,900 --> 00:02:30,600
+avec l'entreprise pour laquelle vous travaillez,
+
+57
+00:02:30,600 --> 00:02:32,040
+qui précise qui conserve
+
+58
+00:02:32,040 --> 00:02:35,200
+les données de recherche si vous quittez l'entreprise.
+
+59
+00:02:35,200 --> 00:02:39,280
+Maintenant que nous avons abordé quelques problèmes particuliers en matière de confidentialité,
+
+60
+00:02:39,280 --> 00:02:41,240
+examinons quelques outils que vous
+
+61
+00:02:41,240 --> 00:02:43,580
+pouvez utiliser pour préserver la confidentialité.
+
+62
+00:02:43,580 --> 00:02:46,890
+La première est la désidentification. La
+
+63
+00:02:46,890 --> 00:02:51,470
+désidentification consiste à supprimer toutes les informations
+
+64
+00:02:51,470 --> 00:02:55,070
+d'identification des données d'un utilisateur que vous collectez au cours d'une étude.
+
+65
+00:02:55,070 --> 00:02:58,370
+Par exemple, lorsque vous partagez des informations avec l'équipe,
+
+66
+00:02:58,370 --> 00:03:01,630
+plutôt que d'attribuer une citation à un participant par son nom,
+
+67
+00:03:01,630 --> 00:03:03,800
+vous pouvez dire Participant 1
+
+68
+00:03:03,800 --> 00:03:06,520
+et changer tous les pronoms correspondants.
+
+69
+00:03:06,520 --> 00:03:08,530
+Cela peut contribuer à réduire la quantité d'
+
+70
+00:03:08,530 --> 00:03:11,030
+informations identifiables sur le participant
+
+71
+00:03:11,030 --> 00:03:12,970
+qui sont partagées avec d'autres personnes.
+
+72
+00:03:12,970 --> 00:03:14,990
+Une autre option consiste à permettre
+
+73
+00:03:14,990 --> 00:03:17,710
+aux participants de choisir leur propre nom fictif.
+
+74
+00:03:17,710 --> 00:03:20,230
+Cela permet de conserver l'élément humain au lieu
+
+75
+00:03:20,230 --> 00:03:22,800
+de numéroter les participants comme le participant 1.
+
+76
+00:03:22,800 --> 00:03:24,910
+Le second outil permet de protéger
+
+77
+00:03:24,910 --> 00:03:27,050
+vos propres données et celles de votre entreprise.
+
+78
+00:03:27,050 --> 00:03:30,825
+C'est ce qu'on appelle un accord de non-divulgation ou une NDA.
+
+79
+00:03:30,825 --> 00:03:34,030
+Un accord de non-divulgation est un contrat qui confère à une
+
+80
+00:03:34,030 --> 00:03:35,750
+partie une protection juridique
+
+81
+00:03:35,750 --> 00:03:38,210
+contre le vol de ses idées par une autre partie.
+
+82
+00:03:38,210 --> 00:03:40,430
+Lorsque vous demandez à vos participants de
+
+83
+00:03:40,430 --> 00:03:43,150
+tester un nouveau produit ou une nouvelle fonctionnalité,
+
+84
+00:03:43,150 --> 00:03:44,510
+vous leur permettez de découvrir
+
+85
+00:03:44,510 --> 00:03:46,270
+quelque chose avant qu'il ne soit rendu public.
+
+86
+00:03:46,270 --> 00:03:49,730
+Cela vous expose au risque de vous faire voler vos idées.
+
+87
+00:03:49,730 --> 00:03:52,030
+Mais si vous demandez à vos participants de signer des
+
+88
+00:03:52,030 --> 00:03:55,430
+accords de confidentialité avant le début de votre étude,
+
+89
+00:03:55,430 --> 00:03:58,530
+vous bénéficiez alors d'une protection juridique contre ce risque.
+
+90
+00:03:58,530 --> 00:04:00,430
+Une NDA est un contrat,
+
+91
+00:04:00,430 --> 00:04:02,430
+et si quelqu'un rompt ce contrat, il
+
+92
+00:04:02,430 --> 00:04:03,950
+se peut qu'il doive
+
+93
+00:04:03,950 --> 00:04:05,670
+vous indemniser pour la perte de votre idée
+
+94
+00:04:05,670 --> 00:04:07,430
+et pour tout profit que vous pourriez avoir perdu
+
+95
+00:04:07,430 --> 00:04:10,430
+parce que l'idée a été volée.

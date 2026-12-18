@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MÚSICA]
+
+2
+00:00:07,237 --> 00:00:09,031
+Bem-vindo à criação de valor.
+
+3
+00:00:09,031 --> 00:00:13,922
+Depois de assistir a este vídeo, você poderá explicar o conceito de criação de valor,
+
+4
+00:00:13,922 --> 00:00:17,138
+descrever os métodos de desenvolvimento usados para criar valor e
+
+5
+00:00:17,138 --> 00:00:21,435
+discutir onde o gerente de produto se encaixa no processo de criação de valor. A
+
+6
+00:00:21,435 --> 00:00:24,597
+criação de valor exige que o desenvolvimento do produto
+
+7
+00:00:24,597 --> 00:00:28,072
+tenha maior valor do que a soma dos recursos usados para produzi-lo.
+
+8
+00:00:28,072 --> 00:00:32,794
+O valor do produto é determinado pelo cliente e pela empresa.
+
+9
+00:00:32,794 --> 00:00:36,237
+Um novo produto que oferece valor agregado ao cliente, mas
+
+10
+00:00:36,237 --> 00:00:39,028
+não à empresa, não é viável e vice-versa. O
+
+11
+00:00:39,028 --> 00:00:43,438
+cliente busca o valor do produto em seu preço, benefícios
+
+12
+00:00:43,438 --> 00:00:45,247
+, funções e características.
+
+13
+00:00:45,247 --> 00:00:49,752
+Uma empresa analisa isso em suas vendas, volume de negócios e participação de mercado.
+
+14
+00:00:49,752 --> 00:00:53,043
+Um gerente de produto deve entender as duas perspectivas de valor.
+
+15
+00:00:53,043 --> 00:00:56,671
+Para entender a criação de valor, você deve entender o valor.
+
+16
+00:00:56,671 --> 00:01:01,262
+Para entender o valor, você precisa entender quem determina o que é valor.
+
+17
+00:01:01,262 --> 00:01:05,273
+Tudo começa com o cliente, porque ele decide o que é valioso.
+
+18
+00:01:05,273 --> 00:01:07,924
+Sem seu cliente, você não terá negócios.
+
+19
+00:01:07,924 --> 00:01:12,388
+Em outras palavras, as empresas estão tentando preencher a lacuna entre o que
+
+20
+00:01:12,388 --> 00:01:15,052
+falta no mercado atualmente e o que o cliente precisa.
+
+21
+00:01:15,052 --> 00:01:19,097
+O mercado se comporta com base no que o grupo coletivo de clientes deseja.
+
+22
+00:01:19,097 --> 00:01:22,744
+Para criar valor, equipes de várias disciplinas se reúnem.
+
+23
+00:01:22,744 --> 00:01:27,081
+Depois que uma equipe se organiza, ela decide como entenderá o mercado e
+
+24
+00:01:27,081 --> 00:01:28,900
+definirá as necessidades do cliente.
+
+25
+00:01:28,900 --> 00:01:33,056
+Com base nisso, ele cria um conjunto de requisitos que podem ser planejados,
+
+26
+00:01:33,056 --> 00:01:38,730
+projetados, desenvolvidos, testados, comercializados e apresentados aos consumidores ou empresas.
+
+27
+00:01:38,730 --> 00:01:42,657
+Esse processo de criação de valor geralmente é gerenciado como um projeto com uma
+
+28
+00:01:42,657 --> 00:01:47,028
+abordagem tradicional em que os requisitos são reunidos e um produto segue um plano de entrega.
+
+29
+00:01:47,028 --> 00:01:50,977
+Em uma abordagem tradicional, engenheiros e desenvolvedores fornecem a visão e
+
+30
+00:01:50,977 --> 00:01:53,601
+definem as etapas do processo de criação de valor.
+
+31
+00:01:53,601 --> 00:01:58,187
+No entanto, as indústrias adotaram recentemente uma abordagem em que o gerente de produto define
+
+32
+00:01:58,187 --> 00:01:59,266
+os critérios de sucesso.
+
+33
+00:01:59,266 --> 00:02:02,209
+Muitos setores adotaram uma abordagem iterativa que
+
+34
+00:02:02,209 --> 00:02:04,968
+permite que a equipe de desenvolvimento se concentre na visão e
+
+35
+00:02:04,968 --> 00:02:08,292
+minimize o risco de mudanças nos requisitos durante o desenvolvimento.
+
+36
+00:02:08,292 --> 00:02:12,787
+Existem três tipos de processos de criação de valor: serial,
+
+37
+00:02:12,787 --> 00:02:16,080
+iterativo e iterativo/incremental.
+
+38
+00:02:16,080 --> 00:02:19,476
+A abordagem serial também é chamada de abordagem em cascata porque
+
+39
+00:02:19,476 --> 00:02:23,368
+os requisitos são desenvolvidos de forma semelhante a uma cascata, de cima para baixo.
+
+40
+00:02:23,368 --> 00:02:26,122
+Em outras palavras, os requisitos são estabelecidos e
+
+41
+00:02:26,122 --> 00:02:30,231
+o desenvolvimento deve ser aprovado nos pedágios antes de passar para a próxima fase.
+
+42
+00:02:30,231 --> 00:02:35,224
+Essa abordagem tradicional e linear segue a
+
+43
+00:02:35,224 --> 00:02:36,376
+sequência de design, desenvolvimento, verificação e lançamento.
+
+44
+00:02:36,376 --> 00:02:39,986
+A abordagem iterativa segue uma série de ciclos repetidos e
+
+45
+00:02:39,986 --> 00:02:42,925
+tenta concluir pequenas subetapas de um projeto.
+
+46
+00:02:42,925 --> 00:02:46,188
+Em cada iteração, os desenvolvedores podem modificar o design com base nos
+
+47
+00:02:46,188 --> 00:02:49,590
+aprendizados dos ciclos anteriores e no feedback dos clientes.
+
+48
+00:02:49,590 --> 00:02:51,219
+Diferentemente da abordagem serial, o
+
+49
+00:02:51,219 --> 00:02:55,338
+teste é feito em cada iteração, e não quando o sistema está completo.
+
+50
+00:02:55,338 --> 00:03:00,008
+O Rational Unified Process, ou RUP, é uma das estruturas mais conhecidas para
+
+51
+00:03:00,008 --> 00:03:02,290
+o processo de desenvolvimento iterativo.
+
+52
+00:03:02,290 --> 00:03:07,544
+Ele usa elementos de conteúdo que descrevem como o desenvolvimento ocorre, incluindo funções
+
+53
+00:03:07,544 --> 00:03:11,617
+, produtos de trabalho e tarefas que explicam quem, o quê e como.
+
+54
+00:03:11,617 --> 00:03:13,882
+Na abordagem iterativa/incremental, o
+
+55
+00:03:13,882 --> 00:03:17,439
+produto é lançado de forma incremental por meio de ciclos repetitivos.
+
+56
+00:03:17,439 --> 00:03:21,766
+Essa abordagem usa métodos como Lean, Agile, Scrum e
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming, ou XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Esses métodos agregam valor ao cliente após cada iteração.
+
+59
+00:03:27,702 --> 00:03:31,012
+Como uma abordagem serial exige um ciclo de desenvolvimento mais longo,
+
+60
+00:03:31,012 --> 00:03:34,666
+ela pode atrasar a criação de valor até que o produto final esteja pronto.
+
+61
+00:03:34,666 --> 00:03:39,642
+Em contraste, a criação de valor é mais direta e imediata com uma abordagem iterativa.
+
+62
+00:03:39,642 --> 00:03:44,703
+Em uma abordagem iterativa/incremental, cada iteração cria valor incrementalmente
+
+63
+00:03:44,703 --> 00:03:47,774
+e o produto pode se adaptar às mudanças nas circunstâncias.
+
+64
+00:03:47,774 --> 00:03:51,870
+No entanto, cada abordagem é útil em situações diferentes, dependendo da
+
+65
+00:03:51,870 --> 00:03:55,906
+rapidez com que os requisitos de um produto são alterados e do que a empresa prefere.
+
+66
+00:03:55,906 --> 00:03:59,654
+O gerente de produto precisa desafiar e validar suposições e
+
+67
+00:03:59,654 --> 00:04:02,432
+colaborar efetivamente com a gerência e os
+
+68
+00:04:02,432 --> 00:04:06,696
+clientes para entender sua definição de valor e compreender os riscos e
+
+69
+00:04:06,696 --> 00:04:09,425
+restrições que podem afetar a obtenção de valor.
+
+70
+00:04:09,425 --> 00:04:10,419
+Neste vídeo,
+
+71
+00:04:10,419 --> 00:04:14,936
+você aprendeu que a criação de valor implica na geração de benefícios.
+
+72
+00:04:19,181 --> 00:04:19,734
+A abordagem serial consiste em requisitos desenvolvidos de forma semelhante a uma cascata.
+
+73
+00:04:19,734 --> 00:04:23,050
+A abordagem iterativa é uma série de ciclos repetidos.
+
+74
+00:04:27,659 --> 00:04:29,208
+A abordagem iterativa/incremental usa Lean, Agile, Scrum e Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+O gerente de produto facilita a divisão, mas também fornece autonomia à equipe.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MÚSICA]

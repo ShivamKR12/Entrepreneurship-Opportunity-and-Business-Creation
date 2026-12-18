@@ -1,0 +1,619 @@
+1
+00:00:04,730 --> 00:00:08,290
+Benvenuti nel mondo della mappatura dei processi aziendali.
+
+2
+00:00:08,290 --> 00:00:10,150
+Dopo aver guardato questo video,
+
+3
+00:00:10,150 --> 00:00:13,255
+sarete in grado di spiegare cos'è un processo aziendale,
+
+4
+00:00:13,255 --> 00:00:16,570
+scoprire i vantaggi della mappatura di un processo aziendale,
+
+5
+00:00:16,570 --> 00:00:20,050
+discutere alcuni consigli per una mappatura efficace dei processi al fine di evitare
+
+6
+00:00:20,050 --> 00:00:23,330
+colli di bottiglia e di esaminare la checklist del BA
+
+7
+00:00:23,330 --> 00:00:25,610
+per la mappatura di un processo aziendale.
+
+8
+00:00:25,610 --> 00:00:28,550
+Immaginate un’azienda di e-commerce in crescita
+
+9
+00:00:28,550 --> 00:00:30,510
+in cui gli ordini arrivano a valanga ogni giorno,
+
+10
+00:00:30,510 --> 00:00:33,050
+e il team lavora instancabilmente per raggiungere
+
+11
+00:00:33,050 --> 00:00:36,250
+obiettivi aziendali e garantire il regolare svolgimento delle operazioni.
+
+12
+00:00:36,250 --> 00:00:40,090
+Ma un giorno, un intoppo causa un ritardo significativo,
+
+13
+00:00:40,090 --> 00:00:41,970
+lasciando i clienti frustrati
+
+14
+00:00:41,970 --> 00:00:43,930
+e inondandovi di reclami.
+
+15
+00:00:43,930 --> 00:00:46,690
+Il team si sta dando da fare per risolvere il problema,
+
+16
+00:00:46,690 --> 00:00:50,170
+ma nessuno sa con precisione dove si trovi il problema.
+
+17
+00:00:50,170 --> 00:00:52,770
+Questo scenario evidenzia l’importanza
+
+18
+00:00:52,770 --> 00:00:54,990
+di un processo aziendale ben definito.
+
+19
+00:00:54,990 --> 00:00:58,310
+Ora, immaginate di avere una mappa visiva chiara
+
+20
+00:00:58,310 --> 00:01:00,530
+del vostro processo di evasione degli ordini.
+
+21
+00:01:00,530 --> 00:01:04,990
+Questa mappa vi consentirebbe di individuare le inefficienze,
+
+22
+00:01:04,990 --> 00:01:09,715
+ottimizzare le operazioni e promuovere il miglioramento continuo.
+
+23
+00:01:09,715 --> 00:01:11,840
+Visualizzando ogni fase, dalla
+
+24
+00:01:11,840 --> 00:01:14,680
+ricezione di un ordine alla richiesta di feedback da parte del cliente,
+
+25
+00:01:14,680 --> 00:01:17,140
+potrete affrontare i problemi in modo proattivo e
+
+26
+00:01:17,140 --> 00:01:20,660
+assumere il controllo dei tuoi processi prima che la situazione si aggravi.
+
+27
+00:01:20,660 --> 00:01:23,080
+Scopriamo insieme come assumere il controllo dei
+
+28
+00:01:23,080 --> 00:01:26,135
+i processi aziendali prima che insorgano problemi.
+
+29
+00:01:26,135 --> 00:01:29,450
+Un processo aziendale è un insieme di attività o
+
+30
+00:01:29,450 --> 00:01:31,530
+fasi che un’organizzazione intraprende
+
+31
+00:01:31,530 --> 00:01:33,510
+per raggiungere un obiettivo specifico.
+
+32
+00:01:33,510 --> 00:01:35,910
+Nell’analisi aziendale, la mappatura
+
+33
+00:01:35,910 --> 00:01:38,150
+di questi processi è fondamentale poiché
+
+34
+00:01:38,150 --> 00:01:40,650
+consente alle organizzazioni di acquisire
+
+35
+00:01:40,650 --> 00:01:43,070
+una chiara comprensione delle proprie operazioni,
+
+36
+00:01:43,070 --> 00:01:46,750
+individuare le inefficienze o le aree di miglioramento,
+
+37
+00:01:46,750 --> 00:01:49,190
+allineare i diversi reparti e funzioni,
+
+38
+00:01:49,190 --> 00:01:52,970
+come vendite, assistenza clienti, produzione e finanza.
+
+39
+00:01:52,970 --> 00:01:56,430
+Le organizzazioni possono ottimizzare i flussi di lavoro e migliorare
+
+40
+00:01:56,430 --> 00:01:58,830
+l'efficienza complessiva visualizzando
+
+41
+00:01:58,830 --> 00:02:00,830
+il modo in cui questi processi interagiscono tra loro.
+
+42
+00:02:00,830 --> 00:02:04,550
+Si consideri, ad esempio, un semplice processo di evasione degli ordini
+
+43
+00:02:04,550 --> 00:02:06,250
+in un negozio online.
+
+44
+00:02:06,250 --> 00:02:09,070
+Il processo può comprendere la ricezione di un ordine,
+
+45
+00:02:09,070 --> 00:02:11,570
+l'elaborazione del pagamento, l'imballaggio dell'ordine,
+
+46
+00:02:11,570 --> 00:02:14,050
+la spedizione e la raccolta del feedback del cliente.
+
+47
+00:02:14,050 --> 00:02:16,370
+Ogni fase contribuisce a
+
+48
+00:02:16,370 --> 00:02:19,770
+raggiungere l’obiettivo generale di evadere un ordine.
+
+49
+00:02:19,770 --> 00:02:23,590
+La mappatura di un processo aziendale offre i seguenti vantaggi,
+
+50
+00:02:23,590 --> 00:02:26,050
+fornisce una chiara comprensione di come
+
+51
+00:02:26,050 --> 00:02:29,010
+vengono svolte le attività all’interno dell’organizzazione,
+
+52
+00:02:29,010 --> 00:02:32,990
+aiuta a individuare ritardi e inefficienze nei flussi di lavoro,
+
+53
+00:02:32,990 --> 00:02:35,330
+garantisce la coerenza delle procedure
+
+54
+00:02:35,330 --> 00:02:37,795
+e migliora la qualità e l’affidabilità.
+
+55
+00:02:37,795 --> 00:02:41,170
+Semplifica l’inserimento dei nuovi assunti offrendo una guida visiva ai
+
+56
+00:02:41,170 --> 00:02:43,770
+nuovi dipendenti e consente
+
+57
+00:02:43,770 --> 00:02:45,730
+l’analisi e l’ottimizzazione dei
+
+58
+00:02:45,730 --> 00:02:47,910
+processi per migliorare le prestazioni.
+
+59
+00:02:47,910 --> 00:02:50,190
+Ora che sapete cos’è un processo aziendale
+
+60
+00:02:50,190 --> 00:02:51,630
+e quali sono i suoi vantaggi,
+
+61
+00:02:51,630 --> 00:02:54,130
+approfondiamo i passaggi necessari per mapparne uno.
+
+62
+00:02:54,130 --> 00:02:56,190
+Per mappare un processo aziendale,
+
+63
+00:02:56,190 --> 00:02:58,850
+identificate il processo specifico che volete mappare,
+
+64
+00:02:58,850 --> 00:03:00,770
+come ad esempio l’evasione degli ordini.
+
+65
+00:03:00,770 --> 00:03:04,370
+Raccogli le informazioni rilevanti intervistando il personale,
+
+66
+00:03:04,370 --> 00:03:05,790
+osservando i flussi di lavoro
+
+67
+00:03:05,790 --> 00:03:08,170
+ed esaminando la documentazione esistente.
+
+68
+00:03:08,170 --> 00:03:11,805
+Definire chiaramente il punto di inizio e quello di fine del processo.
+
+69
+00:03:11,805 --> 00:03:14,980
+Ad esempio, nel processo di evasione degli ordini,
+
+70
+00:03:14,980 --> 00:03:17,920
+il punto di inizio è quando un cliente effettua un ordine,
+
+71
+00:03:17,920 --> 00:03:20,540
+mentre il punto finale è quando lo riceve.
+
+72
+00:03:20,540 --> 00:03:24,560
+Suddividere il processo in singole attività o fasi,
+
+73
+00:03:24,560 --> 00:03:27,200
+e assegnare il compito di ciascuna attività
+
+74
+00:03:27,200 --> 00:03:30,600
+a un reparto o a figure professionali specifiche.
+
+75
+00:03:30,600 --> 00:03:34,130
+Successivamente, scegli uno strumento di rappresentazione come diagrammi di flusso,
+
+76
+00:03:34,130 --> 00:03:36,820
+diagrammi a corsie o software come
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio o Lucidchart per creare la mappa del processo.
+
+78
+00:03:41,040 --> 00:03:42,980
+Rappresenta visivamente le fasi del
+
+79
+00:03:42,980 --> 00:03:46,420
+processo utilizzando forme come rettangoli per le attività,
+
+80
+00:03:46,420 --> 00:03:48,180
+rombi per i punti decisionali,
+
+81
+00:03:48,180 --> 00:03:51,185
+e frecce per indicare il flusso delle attività.
+
+82
+00:03:51,185 --> 00:03:53,210
+Una volta pronta la bozza del diagramma,
+
+83
+00:03:53,210 --> 00:03:54,910
+esaminatela con le parti interessate per
+
+84
+00:03:54,910 --> 00:03:57,340
+garantirne l’accuratezza e perfezionarla.
+
+85
+00:03:57,340 --> 00:03:59,010
+Infine, analizzate
+
+86
+00:03:59,010 --> 00:04:01,370
+la mappa completata alla ricerca di potenziali miglioramenti,
+
+87
+00:04:01,370 --> 00:04:03,610
+cercando le fasi che possono essere ottimizzate,
+
+88
+00:04:03,610 --> 00:04:07,070
+automatizzati o eliminati per aumentare l’efficienza.
+
+89
+00:04:07,070 --> 00:04:08,670
+Un diagramma di flusso di base per
+
+90
+00:04:08,670 --> 00:04:10,390
+processo di evasione degli ordini
+
+91
+00:04:10,390 --> 00:04:12,810
+potrebbe essere rappresentato come segue.
+
+92
+00:04:12,810 --> 00:04:15,270
+In questo diagramma di flusso, le frecce collegano
+
+93
+00:04:15,270 --> 00:04:17,830
+ciascuna fase per mostrare la sequenza delle azioni.
+
+94
+00:04:17,830 --> 00:04:20,270
+I punti decisionali, come la verifica
+
+95
+00:04:20,270 --> 00:04:23,530
+buona riuscita del pagamento, sono indicati da forme a rombo.
+
+96
+00:04:23,530 --> 00:04:26,130
+Per creare mappe di processo efficaci,
+
+97
+00:04:26,130 --> 00:04:28,270
+è possibile utilizzare i seguenti strumenti.
+
+98
+00:04:28,270 --> 00:04:32,130
+Strumenti software come Microsoft Visio e Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+vi aiuteranno a creare diagrammi di flusso dettagliati.
+
+100
+00:04:35,050 --> 00:04:39,690
+Il modello e la notazione dei processi aziendali (BPMN)
+
+101
+00:04:39,690 --> 00:04:42,610
+fornisce una rappresentazione grafica standardizzata
+
+102
+00:04:42,610 --> 00:04:44,790
+per la modellazione dei processi aziendali.
+
+103
+00:04:44,790 --> 00:04:47,710
+Inoltre, i diagrammi a corsie aiutano a
+
+104
+00:04:47,710 --> 00:04:49,410
+organizzare le attività separando
+
+105
+00:04:49,410 --> 00:04:51,310
+i diversi partecipanti o reparti,
+
+106
+00:04:51,310 --> 00:04:53,950
+chiarendo ruoli e responsabilità.
+
+107
+00:04:53,950 --> 00:04:56,310
+Per una mappatura efficace dei processi,
+
+108
+00:04:56,310 --> 00:04:59,370
+mantenerla semplice per garantire chiarezza a tutte le parti coinvolte.
+
+109
+00:04:59,370 --> 00:05:02,130
+Coinvolgere le parti interessate che lavorano quotidianamente con il processo
+
+110
+00:05:02,130 --> 00:05:06,075
+quotidianamente per ottenere informazioni preziose e garantire l’accuratezza.
+
+111
+00:05:06,075 --> 00:05:07,950
+Siate pronti ad aggiornare regolarmente le vostre mappe
+
+112
+00:05:07,950 --> 00:05:10,730
+regolarmente, poiché i processi possono cambiare nel tempo,
+
+113
+00:05:10,730 --> 00:05:12,590
+e utilizzare etichette chiare per
+
+114
+00:05:12,590 --> 00:05:15,690
+ogni fase e punto decisionale per evitare confusione.
+
+115
+00:05:15,690 --> 00:05:17,550
+Quando si mappano i processi,
+
+116
+00:05:17,550 --> 00:05:19,350
+gli analisti aziendali dovrebbero seguire
+
+117
+00:05:19,350 --> 00:05:21,630
+una lista di controllo per garantirne l’efficacia.
+
+118
+00:05:21,630 --> 00:05:25,390
+Iniziate definendo lo scopo dell’esercizio di mappatura,
+
+119
+00:05:25,390 --> 00:05:27,390
+che si tratti di migliorare l’efficienza,
+
+120
+00:05:27,390 --> 00:05:30,890
+formare i nuovi dipendenti o individuare i colli di bottiglia.
+
+121
+00:05:30,890 --> 00:05:32,850
+Coinvolgere le parti interessate pertinenti dei
+
+122
+00:05:32,850 --> 00:05:36,055
+vari reparti per ottenere una visione completa.
+
+123
+00:05:36,055 --> 00:05:39,420
+Identificate il punto di inizio e quello di fine del processo
+
+124
+00:05:39,420 --> 00:05:42,810
+per definirne l’ambito e garantire una comprensione condivisa.
+
+125
+00:05:42,810 --> 00:05:46,380
+Suddividere il processo in tutte le fasi rilevanti.
+
+126
+00:05:46,380 --> 00:05:49,880
+Evitare omissioni, poiché anche le attività minori possono essere cruciali.
+
+127
+00:05:49,880 --> 00:05:53,460
+Utilizzare notazioni standard, come BPMN o
+
+128
+00:05:53,460 --> 00:05:55,480
+UML, in modo coerente per garantire
+
+129
+00:05:55,480 --> 00:05:57,890
+chiarezza e facilità di interpretazione.
+
+130
+00:05:57,890 --> 00:06:00,420
+Infine, assicurati che la mappa del processo sia
+
+131
+00:06:00,420 --> 00:06:03,220
+visivamente chiara utilizzando forme,
+
+132
+00:06:03,220 --> 00:06:05,360
+colori e linee per differenziare
+
+133
+00:06:05,360 --> 00:06:08,160
+tra attività, decisioni e flussi.
+
+134
+00:06:08,160 --> 00:06:10,220
+In questo video hai imparato
+
+135
+00:06:10,220 --> 00:06:11,900
+che un processo aziendale è costituito
+
+136
+00:06:11,900 --> 00:06:13,360
+di passaggi e dell’organizzazione
+
+137
+00:06:13,360 --> 00:06:15,755
+necessarie per raggiungere un obiettivo specifico.
+
+138
+00:06:15,755 --> 00:06:17,620
+La mappatura di questi processi è
+
+139
+00:06:17,620 --> 00:06:20,060
+fondamentale per comprendere le operazioni e
+
+140
+00:06:20,060 --> 00:06:21,880
+individuare le inefficienze,
+
+141
+00:06:21,880 --> 00:06:24,160
+e allineare i diversi reparti.
+
+142
+00:06:24,160 --> 00:06:26,280
+I vantaggi della mappatura dei processi
+
+143
+00:06:26,280 --> 00:06:29,060
+includono una comprensione più chiara delle attività,
+
+144
+00:06:29,060 --> 00:06:31,980
+individuare i ritardi, garantire la coerenza,
+
+145
+00:06:31,980 --> 00:06:33,460
+semplificazione della formazione,
+
+146
+00:06:33,460 --> 00:06:35,750
+e il miglioramento delle prestazioni.
+
+147
+00:06:35,750 --> 00:06:39,360
+Per mappare un processo, occorre identificare il processo specifico,
+
+148
+00:06:39,360 --> 00:06:42,865
+raccogliere informazioni, definire i punti di inizio e di fine,
+
+149
+00:06:42,865 --> 00:06:44,760
+suddividere le attività, assegnare i compiti
+
+150
+00:06:44,760 --> 00:06:46,340
+le responsabilità e scegliere
+
+151
+00:06:46,340 --> 00:06:48,440
+uno strumento di mappatura come Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart o BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Utilizzate etichette chiare e una presentazione visiva chiara per rendere
+
+154
+00:06:54,240 --> 00:06:56,300
+la mappa comprensibile e rivedetela
+
+155
+00:06:56,300 --> 00:06:59,380
+regolarmente per incorporare eventuali modifiche.

@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSIK]
+
+2
+00:00:07,237 --> 00:00:09,031
+Willkommen bei Value Creation.
+
+3
+00:00:09,031 --> 00:00:13,922
+Nachdem Sie sich dieses Video angesehen haben, können Sie das Konzept der Wertschöpfung erklären,
+
+4
+00:00:13,922 --> 00:00:17,138
+Entwicklungsmethoden beschreiben, mit denen Werte geschaffen werden, und
+
+5
+00:00:17,138 --> 00:00:21,435
+erörtern, wo der Produktmanager im Wertschöpfungsprozess eine Rolle spielt.
+
+6
+00:00:21,435 --> 00:00:24,597
+Wertschöpfung setzt voraus, dass die Entwicklung des Produkts
+
+7
+00:00:24,597 --> 00:00:28,072
+einen höheren Wert hat als die Summe der Ressourcen, die zu seiner Herstellung verwendet werden.
+
+8
+00:00:28,072 --> 00:00:32,794
+Der Wert des Produkts wird sowohl vom Kunden als auch vom Unternehmen bestimmt.
+
+9
+00:00:32,794 --> 00:00:36,237
+Ein neues Produkt, das dem Kunden einen Mehrwert bietet, aber
+
+10
+00:00:36,237 --> 00:00:39,028
+nicht dem Unternehmen, ist nicht rentabel und umgekehrt.
+
+11
+00:00:39,028 --> 00:00:43,438
+Ein Kunde sucht nach dem Wert des Produkts in seinem Preis, seinen Vorteilen
+
+12
+00:00:43,438 --> 00:00:45,247
+, Funktionen und Merkmalen.
+
+13
+00:00:45,247 --> 00:00:49,752
+Ein Unternehmen betrachtet es anhand seines Umsatzes, Umsatzes und Marktanteils.
+
+14
+00:00:49,752 --> 00:00:53,043
+Ein Produktmanager muss beide Wertperspektiven verstehen.
+
+15
+00:00:53,043 --> 00:00:56,671
+Um Wertschöpfung zu verstehen, müssen Sie Wert verstehen.
+
+16
+00:00:56,671 --> 00:01:01,262
+Um Wert zu verstehen, muss man verstehen, wer bestimmt, was Wert ist.
+
+17
+00:01:01,262 --> 00:01:05,273
+Es beginnt beim Kunden, denn er entscheidet, was wertvoll ist.
+
+18
+00:01:05,273 --> 00:01:07,924
+Ohne Ihren Kunden haben Sie nichts zu suchen.
+
+19
+00:01:07,924 --> 00:01:12,388
+Mit anderen Worten, Unternehmen versuchen, die Lücke zwischen dem, was dem Markt
+
+20
+00:01:12,388 --> 00:01:15,052
+derzeit fehlt, und den Bedürfnissen der Kunden zu schließen.
+
+21
+00:01:15,052 --> 00:01:19,097
+Der Markt verhält sich nach den Wünschen der kollektiven Kundengruppe.
+
+22
+00:01:19,097 --> 00:01:22,744
+Um Werte zu schaffen, kommen Teams aus vielen Disziplinen zusammen.
+
+23
+00:01:22,744 --> 00:01:27,081
+Sobald sich ein Team organisiert hat, entscheidet es, wie es den Markt versteht und die
+
+24
+00:01:27,081 --> 00:01:28,900
+Bedürfnisse des Kunden definiert.
+
+25
+00:01:28,900 --> 00:01:33,056
+Auf dieser Grundlage erstellt es eine Reihe von Anforderungen, die geplant,
+
+26
+00:01:33,056 --> 00:01:38,730
+entworfen, entwickelt, getestet, vermarktet und den Verbrauchern oder Unternehmen präsentiert werden können.
+
+27
+00:01:38,730 --> 00:01:42,657
+Dieser Wertschöpfungsprozess wird oft als Projekt mit einem traditionellen
+
+28
+00:01:42,657 --> 00:01:47,028
+Ansatz verwaltet, bei dem Anforderungen erfasst werden und ein Produkt einem Plan bis zur Auslieferung folgt.
+
+29
+00:01:47,028 --> 00:01:50,977
+Bei einem traditionellen Ansatz liefern Ingenieure und Entwickler die Vision und
+
+30
+00:01:50,977 --> 00:01:53,601
+definieren die Schritte im Wertschöpfungsprozess. Die
+
+31
+00:01:53,601 --> 00:01:58,187
+Branchen sind jedoch kürzlich zu einem Ansatz übergegangen, bei dem der Produktmanager
+
+32
+00:01:58,187 --> 00:01:59,266
+Erfolgskriterien definiert.
+
+33
+00:01:59,266 --> 00:02:02,209
+Viele Branchen sind zu einem iterativen Ansatz übergegangen,
+
+34
+00:02:02,209 --> 00:02:04,968
+der es dem Entwicklungsteam ermöglicht, sich auf die Vision zu konzentrieren und
+
+35
+00:02:04,968 --> 00:02:08,292
+das Risiko von Anforderungsänderungen während der Entwicklung zu minimieren.
+
+36
+00:02:08,292 --> 00:02:12,787
+Es gibt drei Arten von Wertschöpfungsprozessen: serielle,
+
+37
+00:02:12,787 --> 00:02:16,080
+iterative und iterative/inkrementelle.
+
+38
+00:02:16,080 --> 00:02:19,476
+Der serielle Ansatz wird auch als Wasserfallansatz bezeichnet, da
+
+39
+00:02:19,476 --> 00:02:23,368
+die Anforderungen kaskadenartig von oben nach unten entwickelt werden.
+
+40
+00:02:23,368 --> 00:02:26,122
+Mit anderen Worten, die Anforderungen werden festgelegt und die
+
+41
+00:02:26,122 --> 00:02:30,231
+Entwicklung muss an den Mautstellen genehmigt werden, bevor mit der nächsten Phase begonnen wird.
+
+42
+00:02:30,231 --> 00:02:35,224
+Dieser traditionelle und lineare Ansatz folgt der Entwurfs-, Entwicklungs-, Verifizierungs- und
+
+43
+00:02:35,224 --> 00:02:36,376
+Startsequenz.
+
+44
+00:02:36,376 --> 00:02:39,986
+Der iterative Ansatz folgt einer Reihe wiederholter Zyklen und
+
+45
+00:02:39,986 --> 00:02:42,925
+versucht, kleine Teilschritte eines Projekts abzuschließen.
+
+46
+00:02:42,925 --> 00:02:46,188
+Bei jeder Iteration können Entwickler das Design auf der Grundlage der
+
+47
+00:02:46,188 --> 00:02:49,590
+Erkenntnisse aus den vorherigen Zyklen und des Kundenfeedbacks ändern.
+
+48
+00:02:49,590 --> 00:02:51,219
+Im Gegensatz zum seriellen Ansatz werden die
+
+49
+00:02:51,219 --> 00:02:55,338
+Tests bei jeder Iteration durchgeführt und nicht erst, wenn das System vollständig ist.
+
+50
+00:02:55,338 --> 00:03:00,008
+Der Rational Unified Process, kurz RUP, ist eines der bekanntesten Frameworks für
+
+51
+00:03:00,008 --> 00:03:02,290
+den iterativen Entwicklungsprozess.
+
+52
+00:03:02,290 --> 00:03:07,544
+Es verwendet Inhaltselemente, die beschreiben, wie Entwicklung abläuft, einschließlich Rollen
+
+53
+00:03:07,544 --> 00:03:11,617
+, Arbeitsergebnissen und Aufgaben, die erklären, wer, was und wie.
+
+54
+00:03:11,617 --> 00:03:13,882
+Beim iterativen/inkrementellen Ansatz wird
+
+55
+00:03:13,882 --> 00:03:17,439
+das Produkt schrittweise in sich wiederholenden Zyklen freigesetzt.
+
+56
+00:03:17,439 --> 00:03:21,766
+Dieser Ansatz verwendet Methoden wie Lean, Agile, Scrum und
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming oder XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Diese Methoden bieten dem Kunden nach jeder Iteration einen Mehrwert.
+
+59
+00:03:27,702 --> 00:03:31,012
+Da ein serieller Ansatz einen längeren Entwicklungszyklus erfordert,
+
+60
+00:03:31,012 --> 00:03:34,666
+kann dies die Wertschöpfung verzögern, bis das Endprodukt fertig ist.
+
+61
+00:03:34,666 --> 00:03:39,642
+Im Gegensatz dazu erfolgt die Wertschöpfung mit einem iterativen Ansatz direkter und unmittelbarer.
+
+62
+00:03:39,642 --> 00:03:44,703
+Bei einem iterativen/inkrementellen Ansatz schafft jede Iteration schrittweise einen Mehrwert,
+
+63
+00:03:44,703 --> 00:03:47,774
+und das Produkt kann sich an sich ändernde Umstände anpassen.
+
+64
+00:03:47,774 --> 00:03:51,870
+Jeder Ansatz ist jedoch in unterschiedlichen Situationen nützlich, je nachdem, wie
+
+65
+00:03:51,870 --> 00:03:55,906
+schnell sich die Anforderungen an ein Produkt ändern und was das Unternehmen bevorzugt.
+
+66
+00:03:55,906 --> 00:03:59,654
+Der Produktmanager muss Annahmen hinterfragen und validieren und
+
+67
+00:03:59,654 --> 00:04:02,432
+effektiv mit dem Management und den
+
+68
+00:04:02,432 --> 00:04:06,696
+Kunden zusammenarbeiten, um deren Wertdefinition zu verstehen und Risiken und
+
+69
+00:04:06,696 --> 00:04:09,425
+Einschränkungen zu verstehen, die sich auf die Wertschöpfung auswirken können.
+
+70
+00:04:09,425 --> 00:04:10,419
+In diesem Video
+
+71
+00:04:10,419 --> 00:04:14,936
+haben Sie gelernt, dass Wertschöpfung die Generierung von Vorteilen beinhaltet.
+
+72
+00:04:19,181 --> 00:04:19,734
+Der serielle Ansatz besteht aus Anforderungen, die kaskadenartig entwickelt werden.
+
+73
+00:04:19,734 --> 00:04:23,050
+Der iterative Ansatz besteht aus einer Reihe wiederholter Zyklen.
+
+74
+00:04:27,659 --> 00:04:29,208
+Der iterative/inkrementelle Ansatz verwendet Lean, Agile, Scrum und Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Der Produktmanager erleichtert die Aufteilung, sorgt aber auch für Teamautonomie.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MUSIK]

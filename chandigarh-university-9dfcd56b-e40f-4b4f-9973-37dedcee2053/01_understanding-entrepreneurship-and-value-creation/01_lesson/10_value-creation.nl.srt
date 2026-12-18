@@ -1,0 +1,311 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSIC]
+
+2
+00:00:07,237 --> 00:00:09,031
+Welkom bij Waardecreatie.
+
+3
+00:00:09,031 --> 00:00:13,922
+Na het bekijken van deze video ben je in staat om het concept van waardecreatie uit te leggen,
+
+4
+00:00:13,922 --> 00:00:17,138
+ontwikkelingsmethoden te beschrijven die gebruikt worden om waarde te creëren, en
+
+5
+00:00:17,138 --> 00:00:21,435
+te bespreken waar de productmanager in het waardecreatieproces past.
+
+6
+00:00:21,435 --> 00:00:24,597
+Waardecreatie vereist dat de ontwikkeling van het product
+
+7
+00:00:24,597 --> 00:00:28,072
+meer waarde heeft dan de som van de middelen die gebruikt zijn om het te produceren.
+
+8
+00:00:28,072 --> 00:00:32,794
+De waarde van het product wordt bepaald door zowel de klant als het bedrijf.
+
+9
+00:00:32,794 --> 00:00:36,237
+Een nieuw product dat toegevoegde waarde biedt aan de klant maar
+
+10
+00:00:36,237 --> 00:00:39,028
+niet aan het bedrijf is niet levensvatbaar en vice versa.
+
+11
+00:00:39,028 --> 00:00:43,438
+Een klant zoekt de waarde van het product in zijn prijs, voordelen,
+
+12
+00:00:43,438 --> 00:00:45,247
+functies en features.
+
+13
+00:00:45,247 --> 00:00:49,752
+Een bedrijf kijkt naar de waarde in zijn verkoop, omzet en marktaandeel.
+
+14
+00:00:49,752 --> 00:00:53,043
+Een productmanager moet beide waardeperspectieven begrijpen.
+
+15
+00:00:53,043 --> 00:00:56,671
+Om waardecreatie te begrijpen, moet je waarde begrijpen.
+
+16
+00:00:56,671 --> 00:01:01,262
+Om waarde te begrijpen, moet je begrijpen wie bepaalt wat waarde is.
+
+17
+00:01:01,262 --> 00:01:05,273
+Het begint bij de klant, want die bepaalt wat waardevol is.
+
+18
+00:01:05,273 --> 00:01:07,924
+Zonder je klant heb je geen bedrijf.
+
+19
+00:01:07,924 --> 00:01:12,388
+Met andere woorden, bedrijven proberen de kloof te overbruggen tussen wat de markt
+
+20
+00:01:12,388 --> 00:01:15,052
+momenteel ontbeert en wat de klant nodig heeft.
+
+21
+00:01:15,052 --> 00:01:19,097
+De markt gedraagt zich op basis van wat de collectieve groep klanten wil.
+
+22
+00:01:19,097 --> 00:01:22,744
+Om waarde te creëren, komen teams uit vele disciplines samen.
+
+23
+00:01:22,744 --> 00:01:27,081
+Als een team zich eenmaal heeft georganiseerd, beslist het hoe het de markt zal begrijpen en
+
+24
+00:01:27,081 --> 00:01:28,900
+de behoeften van de klant zal definiëren.
+
+25
+00:01:28,900 --> 00:01:33,056
+Op basis hiervan creëert het een set vereisten die kan worden gepland,
+
+26
+00:01:33,056 --> 00:01:38,730
+ontworpen, ontwikkeld, getest, op de markt gebracht en gepresenteerd aan consumenten of bedrijven.
+
+27
+00:01:38,730 --> 00:01:42,657
+Dit waardecreatieproces wordt vaak gemanaged als een project met een traditionele
+
+28
+00:01:42,657 --> 00:01:47,028
+aanpak waarbij vereisten worden verzameld en een product een plan volgt tot aan de levering.
+
+29
+00:01:47,028 --> 00:01:50,977
+In een traditionele aanpak leveren ingenieurs en ontwikkelaars de visie en
+
+30
+00:01:50,977 --> 00:01:53,601
+definiëren de stappen in het proces van waardecreatie.
+
+31
+00:01:53,601 --> 00:01:58,187
+Er zijn echter recentelijk industrieën overgestapt op een aanpak waarbij de productmanager
+
+32
+00:01:58,187 --> 00:01:59,266
+succescriteria definieert.
+
+33
+00:01:59,266 --> 00:02:02,209
+Veel industrieën zijn overgestapt op een iteratieve aanpak die
+
+34
+00:02:02,209 --> 00:02:04,968
+het ontwikkelteam in staat stelt zich op de visie te richten en
+
+35
+00:02:04,968 --> 00:02:08,292
+het risico van wijzigingen in vereisten tijdens de ontwikkeling te minimaliseren.
+
+36
+00:02:08,292 --> 00:02:12,787
+Er zijn drie soorten processen voor waardecreatie, serieel,
+
+37
+00:02:12,787 --> 00:02:16,080
+iteratief, en iteratief/ incrementeel.
+
+38
+00:02:16,080 --> 00:02:19,476
+De seriële aanpak wordt ook wel de watervalaanpak genoemd, omdat
+
+39
+00:02:19,476 --> 00:02:23,368
+de requirements op een cascade-achtige manier van boven naar beneden worden ontwikkeld.
+
+40
+00:02:23,368 --> 00:02:26,122
+Met andere woorden, requirements worden vastgesteld en
+
+41
+00:02:26,122 --> 00:02:30,231
+de ontwikkeling moet worden goedgekeurd bij toll boots voordat naar de volgende fase wordt gegaan.
+
+42
+00:02:30,231 --> 00:02:35,224
+Deze traditionele en lineaire aanpak volgt de volgorde van ontwerpen, ontwikkelen, verifiëren en
+
+43
+00:02:35,224 --> 00:02:36,376
+lanceren.
+
+44
+00:02:36,376 --> 00:02:39,986
+De iteratieve aanpak volgt een serie herhaalde cycli en
+
+45
+00:02:39,986 --> 00:02:42,925
+poogt kleine substappen van een project te voltooien.
+
+46
+00:02:42,925 --> 00:02:46,188
+Bij elke iteratie kunnen ontwikkelaars het ontwerp aanpassen op basis van
+
+47
+00:02:46,188 --> 00:02:49,590
+de lessen uit de vorige cycli en feedback van de klant.
+
+48
+00:02:49,590 --> 00:02:51,219
+In tegenstelling tot de seriële aanpak wordt
+
+49
+00:02:51,219 --> 00:02:55,338
+het testen in elke iteratie gedaan in plaats van wanneer het systeem klaar is.
+
+50
+00:02:55,338 --> 00:03:00,008
+Het Rational Unified Process, of RUP, is een van de bekendste raamwerken voor
+
+51
+00:03:00,008 --> 00:03:02,290
+het iteratieve ontwikkelproces.
+
+52
+00:03:02,290 --> 00:03:07,544
+Het gebruikt inhoudselementen die beschrijven hoe ontwikkeling plaatsvindt, inclusief rollen,
+
+53
+00:03:07,544 --> 00:03:11,617
+werkproducten en taken die het wie, wat en hoe uitleggen.
+
+54
+00:03:11,617 --> 00:03:13,882
+In de iteratieve/incrementele aanpak,
+
+55
+00:03:13,882 --> 00:03:17,439
+wordt het product incrementeel vrijgegeven via herhalende cycli.
+
+56
+00:03:17,439 --> 00:03:21,766
+Deze aanpak maakt gebruik van methoden zoals Lean, Agile, Scrum, en
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming, of XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Deze methoden leveren waarde aan de klant na elke iteratie.
+
+59
+00:03:27,702 --> 00:03:31,012
+Als een seriële aanpak een langere ontwikkelcyclus vereist,
+
+60
+00:03:31,012 --> 00:03:34,666
+kan het de waardecreatie uitstellen tot het eindproduct klaar is.
+
+61
+00:03:34,666 --> 00:03:39,642
+In tegenstelling hiermee is waardecreatie directer en directer met een iteratieve aanpak.
+
+62
+00:03:39,642 --> 00:03:44,703
+In een iteratieve/incrementele aanpak creëert elke iteratie incrementeel waarde,
+
+63
+00:03:44,703 --> 00:03:47,774
+en kan het product zich aanpassen aan veranderende omstandigheden.
+
+64
+00:03:47,774 --> 00:03:51,870
+Echter, elke aanpak is nuttig in verschillende situaties, afhankelijk van hoe
+
+65
+00:03:51,870 --> 00:03:55,906
+snel de eisen aan een product veranderen en wat de business verkiest.
+
+66
+00:03:55,906 --> 00:03:59,654
+De productmanager moet aannames in twijfel trekken en valideren en
+
+67
+00:03:59,654 --> 00:04:02,432
+effectief samenwerken met zowel het management als de
+
+68
+00:04:02,432 --> 00:04:06,696
+klanten om hun definitie van waarde te begrijpen en inzicht te krijgen in risico's en
+
+69
+00:04:06,696 --> 00:04:09,425
+beperkingen die van invloed kunnen zijn op het realiseren van waarde.
+
+70
+00:04:09,425 --> 00:04:10,419
+In deze video
+
+71
+00:04:10,419 --> 00:04:14,936
+leerde u dat waardecreatie het genereren van voordelen impliceert.
+
+72
+00:04:14,936 --> 00:04:19,181
+De seriële aanpak bestaat uit eisen die in een cascade-achtige
+
+73
+00:04:19,181 --> 00:04:19,734
+manier worden ontwikkeld.
+
+74
+00:04:19,734 --> 00:04:23,050
+De iteratieve aanpak is een serie herhaalde cycli.
+
+75
+00:04:23,050 --> 00:04:27,659
+De iteratieve/incrementele aanpak maakt gebruik van Lean, Agile, Scrum, en
+
+76
+00:04:27,659 --> 00:04:29,208
+Extreme Programming.
+
+77
+00:04:29,208 --> 00:04:34,064
+De productmanager faciliteert de verdeling, maar zorgt ook voor teamautonomie.
+
+78
+00:04:34,064 --> 00:04:34,564
+[MUZIEK]

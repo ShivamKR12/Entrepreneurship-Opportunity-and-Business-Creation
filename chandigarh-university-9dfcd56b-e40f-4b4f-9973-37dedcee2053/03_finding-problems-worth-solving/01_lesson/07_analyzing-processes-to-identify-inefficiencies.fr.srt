@@ -1,0 +1,691 @@
+1
+00:00:04,340 --> 00:00:07,215
+Bienvenue dans la section Analyse des processus
+
+2
+00:00:07,215 --> 00:00:09,610
+pour identifier les inefficacités.
+
+3
+00:00:09,610 --> 00:00:11,560
+Après avoir visionné cette vidéo,
+
+4
+00:00:11,560 --> 00:00:14,680
+vous serez en mesure d'identifier les inefficacités courantes des
+
+5
+00:00:14,680 --> 00:00:17,080
+processus métier et d'expliquer
+
+6
+00:00:17,080 --> 00:00:19,240
+comment analyser les processus métier,
+
+7
+00:00:19,240 --> 00:00:22,685
+identifier les inefficacités et y remédier.
+
+8
+00:00:22,685 --> 00:00:25,830
+Imaginez une entreprise qui progresse lentement,
+
+9
+00:00:25,830 --> 00:00:28,690
+comme si elle courait sur un tapis roulant sans aller nulle part rapidement.
+
+10
+00:00:28,690 --> 00:00:30,370
+Lorsque les progrès sont lents,
+
+11
+00:00:30,370 --> 00:00:32,850
+il est peut-être temps pour l'entreprise d'examiner
+
+12
+00:00:32,850 --> 00:00:34,630
+ses processus et de découvrir les
+
+13
+00:00:34,630 --> 00:00:37,130
+inefficacités qui pourraient les freiner.
+
+14
+00:00:37,130 --> 00:00:38,710
+Examinons certaines des
+
+15
+00:00:38,710 --> 00:00:41,530
+inefficacités courantes des processus métier.
+
+16
+00:00:41,530 --> 00:00:43,790
+L'une des inefficacités les plus courantes
+
+17
+00:00:43,790 --> 00:00:45,250
+concerne les processus redondants,
+
+18
+00:00:45,250 --> 00:00:48,860
+les étapes inutiles ou les tâches qui n'apportent aucune valeur ajoutée.
+
+19
+00:00:48,860 --> 00:00:51,770
+Par exemple, exiger plusieurs approbations
+
+20
+00:00:51,770 --> 00:00:53,755
+pour une tâche alors qu'une seule suffirait.
+
+21
+00:00:53,755 --> 00:00:55,750
+Viennent ensuite les goulots d'étranglement.
+
+22
+00:00:55,750 --> 00:00:57,990
+Il s'agit de points du processus où le flux est
+
+23
+00:00:57,990 --> 00:01:01,290
+ralenti en raison de capacités ou de ressources limitées.
+
+24
+00:01:01,290 --> 00:01:03,990
+Par exemple, un processus d'approbation lent
+
+25
+00:01:03,990 --> 00:01:06,205
+peut retarder les délais des projets.
+
+26
+00:01:06,205 --> 00:01:09,790
+Des problèmes surviennent lorsque plusieurs tâches changent de mains.
+
+27
+00:01:09,790 --> 00:01:12,510
+Le transfert de tâches entre plusieurs personnes ou
+
+28
+00:01:12,510 --> 00:01:16,250
+services peut entraîner des problèmes de communication et des retards.
+
+29
+00:01:16,250 --> 00:01:19,630
+Par exemple, une commande client nécessitant l'approbation de
+
+30
+00:01:19,630 --> 00:01:21,650
+plusieurs services avant d'être traitée
+
+31
+00:01:21,650 --> 00:01:23,405
+est susceptible d'être retardée. L'
+
+32
+00:01:23,405 --> 00:01:26,460
+incohérence des procédures et des pratiques au sein
+
+33
+00:01:26,460 --> 00:01:30,140
+des différentes équipes ou départements peut également créer de la confusion.
+
+34
+00:01:30,140 --> 00:01:32,540
+Par exemple, les différents formats de
+
+35
+00:01:32,540 --> 00:01:35,840
+déclaration des dépenses entre les équipes peuvent entraîner des erreurs.
+
+36
+00:01:35,840 --> 00:01:38,340
+Une mauvaise communication, souvent due
+
+37
+00:01:38,340 --> 00:01:40,540
+à des canaux de communication inefficaces,
+
+38
+00:01:40,540 --> 00:01:42,360
+peut entraîner des malentendus et des
+
+39
+00:01:42,360 --> 00:01:44,300
+retards dans la circulation de l'information.
+
+40
+00:01:44,300 --> 00:01:46,580
+Par exemple, les mises à jour importantes
+
+41
+00:01:46,580 --> 00:01:49,380
+ne sont pas partagées rapidement entre les membres de l'équipe. Le fait de
+
+42
+00:01:49,380 --> 00:01:51,960
+s'appuyer fortement sur des tâches manuelles peut
+
+43
+00:01:51,960 --> 00:01:53,240
+augmenter le risque d'
+
+44
+00:01:53,240 --> 00:01:55,240
+erreurs et ralentir les opérations.
+
+45
+00:01:55,240 --> 00:01:57,900
+Par exemple, saisir manuellement des données
+
+46
+00:01:57,900 --> 00:02:01,435
+dans des feuilles de calcul au lieu d'utiliser des systèmes automatisés.
+
+47
+00:02:01,435 --> 00:02:04,130
+De plus, les employés qui ne sont pas
+
+48
+00:02:04,130 --> 00:02:06,530
+correctement formés peuvent avoir des difficultés avec les processus,
+
+49
+00:02:06,530 --> 00:02:09,095
+ce qui peut entraîner des erreurs et des inefficacités.
+
+50
+00:02:09,095 --> 00:02:11,570
+Par exemple, les nouveaux employés peuvent ne pas avoir de
+
+51
+00:02:11,570 --> 00:02:13,210
+connaissances sur les
+
+52
+00:02:13,210 --> 00:02:15,030
+outils logiciels spécifiques utilisés dans le cadre de leurs fonctions.
+
+53
+00:02:15,030 --> 00:02:18,510
+Enfin, sans indicateurs clairs pour mesurer le succès,
+
+54
+00:02:18,510 --> 00:02:21,610
+il est difficile d'identifier les domaines dans lesquels des améliorations peuvent être apportées.
+
+55
+00:02:21,610 --> 00:02:25,010
+Par exemple, le fait de ne pas suivre les délais et
+
+56
+00:02:25,010 --> 00:02:26,810
+les budgets des projets peut entraîner le non-respect
+
+57
+00:02:26,810 --> 00:02:30,230
+des délais sans en comprendre la raison sous-jacente.
+
+58
+00:02:30,230 --> 00:02:33,810
+L'analyse des processus métier aide
+
+59
+00:02:33,810 --> 00:02:35,490
+les organisations à identifier les domaines dans lesquels elles peuvent
+
+60
+00:02:35,490 --> 00:02:37,970
+améliorer leur efficience et leur efficacité.
+
+61
+00:02:37,970 --> 00:02:41,130
+En rationalisant les processus, les entreprises peuvent
+
+62
+00:02:41,130 --> 00:02:45,310
+réduire leurs coûts et économiser de l'argent sur les dépenses inutiles.
+
+63
+00:02:45,310 --> 00:02:48,545
+Des processus efficaces permettent aux employés de se concentrer sur des
+
+64
+00:02:48,545 --> 00:02:52,310
+activités à valeur ajoutée plutôt que sur des tâches répétitives.
+
+65
+00:02:52,310 --> 00:02:55,290
+Cela conduit à des résultats plus rapides et plus précis
+
+66
+00:02:55,290 --> 00:02:57,995
+et, en fin de compte, à des clients plus satisfaits.
+
+67
+00:02:57,995 --> 00:03:00,340
+Explorons comment analyser les
+
+68
+00:03:00,340 --> 00:03:03,400
+processus métier afin d'identifier les inefficacités.
+
+69
+00:03:03,400 --> 00:03:07,320
+Tout d'abord, identifiez le processus que vous souhaitez analyser.
+
+70
+00:03:07,320 --> 00:03:10,500
+Commencez par sélectionner un processus métier spécifique
+
+71
+00:03:10,500 --> 00:03:11,950
+que vous souhaitez améliorer.
+
+72
+00:03:11,950 --> 00:03:13,480
+Cela peut aller du
+
+73
+00:03:13,480 --> 00:03:16,865
+traitement des commandes à l'intégration des employés.
+
+74
+00:03:16,865 --> 00:03:19,340
+Ensuite, cartographiez le processus.
+
+75
+00:03:19,340 --> 00:03:21,760
+Créez une représentation visuelle du
+
+76
+00:03:21,760 --> 00:03:24,880
+processus à l'aide d'organigrammes ou de diagrammes.
+
+77
+00:03:24,880 --> 00:03:27,860
+Cela vous permet de voir clairement chaque étape.
+
+78
+00:03:27,860 --> 00:03:30,720
+Par exemple, dans le processus de commande d'un client,
+
+79
+00:03:30,720 --> 00:03:32,900
+vous pouvez créer un organigramme montrant
+
+80
+00:03:32,900 --> 00:03:35,880
+comment une commande passe d'une étape à l'autre.
+
+81
+00:03:35,880 --> 00:03:39,720
+Collectez des données sur le fonctionnement actuel du processus.
+
+82
+00:03:39,720 --> 00:03:41,580
+Cela peut inclure des indicateurs,
+
+83
+00:03:41,580 --> 00:03:43,800
+tels que le temps nécessaire pour chaque étape,
+
+84
+00:03:43,800 --> 00:03:45,820
+le nombre d'erreurs ou de défauts
+
+85
+00:03:45,820 --> 00:03:49,045
+et les coûts associés à chaque activité.
+
+86
+00:03:49,045 --> 00:03:52,190
+Analysez ensuite le flux de processus.
+
+87
+00:03:52,190 --> 00:03:55,970
+Surveillez les problèmes d'efficacité, tels que les goulots d'étranglement ou les retards.
+
+88
+00:03:55,970 --> 00:03:59,510
+Par exemple, si le traitement des paiements prend trop de temps,
+
+89
+00:03:59,510 --> 00:04:01,530
+cela peut retarder l'exécution des commandes, ce qui peut
+
+90
+00:04:01,530 --> 00:04:03,930
+entraîner l'insatisfaction des clients.
+
+91
+00:04:03,930 --> 00:04:07,370
+Identifiez les étapes redondantes qui peuvent être éliminées.
+
+92
+00:04:07,370 --> 00:04:09,690
+Recherchez les ressources gaspillées comme le temps
+
+93
+00:04:09,690 --> 00:04:12,490
+, l'argent ou les matériaux mal utilisés.
+
+94
+00:04:12,490 --> 00:04:15,170
+Par exemple, acheter plus de stocks
+
+95
+00:04:15,170 --> 00:04:17,210
+que ce qui est vendu est une perte d'argent. Le
+
+96
+00:04:17,210 --> 00:04:19,170
+temps d'attente entre les étapes
+
+97
+00:04:19,170 --> 00:04:21,510
+peut être considéré comme une perte d'efficacité. L'
+
+98
+00:04:21,510 --> 00:04:25,315
+attente des approbations peut prolonger l'ensemble du processus.
+
+99
+00:04:25,315 --> 00:04:28,020
+Impliquez les parties prenantes du processus en
+
+100
+00:04:28,020 --> 00:04:30,860
+impliquant les employés qui travaillent dans le cadre du processus.
+
+101
+00:04:30,860 --> 00:04:32,800
+Ils peuvent avoir des informations
+
+102
+00:04:32,800 --> 00:04:35,060
+précieuses sur ce qui fonctionne bien et ce qui ne fonctionne pas.
+
+103
+00:04:35,060 --> 00:04:38,660
+Menez des entretiens ou des enquêtes pour recueillir leurs commentaires.
+
+104
+00:04:38,660 --> 00:04:41,540
+Une fois que vous avez identifié les inefficacités,
+
+105
+00:04:41,540 --> 00:04:43,740
+réfléchissez à des moyens de les améliorer.
+
+106
+00:04:43,740 --> 00:04:46,680
+Certaines stratégies courantes incluent l'automatisation, l'
+
+107
+00:04:46,680 --> 00:04:48,855
+entraînement et les étapes de rationalisation.
+
+108
+00:04:48,855 --> 00:04:52,020
+L'automatisation implique la mise en œuvre
+
+109
+00:04:52,020 --> 00:04:53,770
+d'outils logiciels pour accélérer certaines étapes.
+
+110
+00:04:53,770 --> 00:04:56,640
+Par exemple, l'automatisation du traitement des paiements
+
+111
+00:04:56,640 --> 00:04:58,840
+peut réduire les erreurs et gagner du temps.
+
+112
+00:04:58,840 --> 00:05:01,260
+La formation consiste à fournir aux employés
+
+113
+00:05:01,260 --> 00:05:02,540
+une formation appropriée qui peut
+
+114
+00:05:02,540 --> 00:05:05,100
+améliorer leur efficience et leur efficacité.
+
+115
+00:05:05,100 --> 00:05:07,800
+Rationaliser les étapes signifie éliminer
+
+116
+00:05:07,800 --> 00:05:10,140
+les étapes inutiles ou combiner
+
+117
+00:05:10,140 --> 00:05:12,540
+les tâches pour accélérer le processus.
+
+118
+00:05:12,540 --> 00:05:14,340
+Mettez en œuvre des changements en mettant
+
+119
+00:05:14,340 --> 00:05:16,620
+en œuvre vos stratégies d'amélioration.
+
+120
+00:05:16,620 --> 00:05:18,580
+Assurez-vous de communiquer
+
+121
+00:05:18,580 --> 00:05:21,080
+clairement les modifications à toutes les parties prenantes concernées.
+
+122
+00:05:21,080 --> 00:05:25,240
+Après la mise en œuvre des modifications, surveillez de près les résultats.
+
+123
+00:05:25,240 --> 00:05:27,560
+Recueillez à nouveau les données pour voir s'il y a
+
+124
+00:05:27,560 --> 00:05:30,120
+des améliorations en termes d'efficience et d'efficacité.
+
+125
+00:05:30,120 --> 00:05:33,535
+Soyez prêt à apporter d'autres ajustements si nécessaire.
+
+126
+00:05:33,535 --> 00:05:37,205
+Examinons l'analyse des processus métier en action.
+
+127
+00:05:37,205 --> 00:05:40,230
+Imaginez une petite entreprise de vente au détail en ligne
+
+128
+00:05:40,230 --> 00:05:43,410
+qui souhaite analyser son système de traitement des retours.
+
+129
+00:05:43,410 --> 00:05:45,730
+Voici comment ils pourraient l'aborder.
+
+130
+00:05:45,730 --> 00:05:48,450
+Tout d'abord, ils identifient le processus.
+
+131
+00:05:48,450 --> 00:05:52,150
+Le système de traitement des retours implique la réception des retours,
+
+132
+00:05:52,150 --> 00:05:54,670
+l'inspection des articles, le réapprovisionnement des stocks
+
+133
+00:05:54,670 --> 00:05:56,530
+et l'émission de remboursements.
+
+134
+00:05:56,530 --> 00:05:58,930
+Ensuite, ils cartographient le processus.
+
+135
+00:05:58,930 --> 00:06:01,390
+Ils créent un organigramme montrant
+
+136
+00:06:01,390 --> 00:06:04,070
+chaque étape de la gestion des retours.
+
+137
+00:06:04,070 --> 00:06:05,830
+Ils collectent ensuite des données,
+
+138
+00:06:05,830 --> 00:06:08,690
+suivent la durée moyenne de chaque étape
+
+139
+00:06:08,690 --> 00:06:11,905
+et le nombre de retours traités chaque semaine.
+
+140
+00:06:11,905 --> 00:06:14,820
+En analysant le flux de processus,
+
+141
+00:06:14,820 --> 00:06:17,500
+ils remarquent que l'inspection des articles prend plus de temps
+
+142
+00:06:17,500 --> 00:06:20,300
+que prévu en raison d'un manque de personnel.
+
+143
+00:06:20,300 --> 00:06:23,740
+Ils identifient les problèmes d'efficacité, tels que les articles
+
+144
+00:06:23,740 --> 00:06:25,760
+retournés en raison de mauvaises descriptions sur
+
+145
+00:06:25,760 --> 00:06:28,340
+le site Web, ce qui entraîne une insatisfaction.
+
+146
+00:06:28,340 --> 00:06:31,320
+Ils communiquent avec les représentants du service client
+
+147
+00:06:31,320 --> 00:06:34,345
+qui mettent en évidence les problèmes courants liés aux retours.
+
+148
+00:06:34,345 --> 00:06:37,320
+Pour remédier aux inefficiences identifiées,
+
+149
+00:06:37,320 --> 00:06:39,700
+ils élaborent des stratégies d'amélioration.
+
+150
+00:06:39,700 --> 00:06:41,680
+Ils recrutent du personnel saisonnier pendant les
+
+151
+00:06:41,680 --> 00:06:43,060
+périodes de pointe et
+
+152
+00:06:43,060 --> 00:06:46,300
+améliorent les descriptions des produits sur leur site Web.
+
+153
+00:06:46,510 --> 00:06:49,150
+Ils mettent en œuvre les changements en ajustant le
+
+154
+00:06:49,150 --> 00:06:52,150
+contenu de leur site Web et en embauchant du personnel supplémentaire.
+
+155
+00:06:52,150 --> 00:06:54,490
+Enfin, ils surveillent et examinent
+
+156
+00:06:54,490 --> 00:06:57,370
+les résultats de ces changements au cours des prochains mois.
+
+157
+00:06:57,370 --> 00:07:00,050
+Ils constatent que les délais de traitement des retours
+
+158
+00:07:00,050 --> 00:07:01,630
+se sont considérablement améliorés,
+
+159
+00:07:01,630 --> 00:07:04,110
+ce qui a permis de satisfaire les clients.
+
+160
+00:07:07,190 --> 00:07:08,830
+Dans cette vidéo, vous avez découvert que certaines des
+
+161
+00:07:08,830 --> 00:07:12,280
+inefficacités courantes des
+
+162
+00:07:12,280 --> 00:07:15,830
+processus métier sont les étapes redondantes, les goulots d'étranglement, les tâches qui
+
+163
+00:07:15,830 --> 00:07:19,310
+changent de nombreuses mains, les incohérences, la
+
+164
+00:07:19,310 --> 00:07:22,370
+mauvaise communication, les tâches manuelles sujettes aux erreurs, le manque d'entraînement et le manque de clarté des indicateurs.
+
+165
+00:07:22,370 --> 00:07:25,690
+L'analyse des processus métier aide
+
+166
+00:07:25,690 --> 00:07:27,470
+les organisations à identifier les domaines dans lesquels elles peuvent
+
+167
+00:07:27,470 --> 00:07:30,280
+améliorer leur efficience et leur efficacité. L'
+
+168
+00:07:30,280 --> 00:07:33,090
+analyse des processus métier implique
+
+169
+00:07:33,090 --> 00:07:36,515
+les étapes suivantes : identifier le processus,
+
+170
+00:07:36,515 --> 00:07:40,960
+cartographier le processus, collecter des données sur les opérations en cours,
+
+171
+00:07:40,960 --> 00:07:45,590
+analyser le flux des processus, impliquer les parties prenantes du processus,
+
+172
+00:07:45,590 --> 00:07:49,870
+identifier des stratégies d'amélioration, mettre en œuvre des changements
+
+173
+00:07:49,870 --> 00:07:53,570
+et suivre et examiner les résultats.

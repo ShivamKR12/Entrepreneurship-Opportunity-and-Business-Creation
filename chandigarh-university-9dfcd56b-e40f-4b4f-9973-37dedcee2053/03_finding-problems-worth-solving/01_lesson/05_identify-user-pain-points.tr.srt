@@ -1,0 +1,423 @@
+1
+00:00:00,470 --> 00:00:03,600
+Tekrar hoşgeldin. Daha önce,
+
+2
+00:00:03,600 --> 00:00:06,450
+empati kurmanın neden bu kadar önemli olduğunu öğrendiniz.
+
+3
+00:00:06,450 --> 00:00:08,085
+Bir UX tasarımcısı olarak
+
+4
+00:00:08,085 --> 00:00:10,890
+empati kurmak, kullanıcı sorunlarını tespit etmenize
+
+5
+00:00:10,890 --> 00:00:13,365
+yardımcı olduğu için bir numaralı süper gücünüzdür.
+
+6
+00:00:13,365 --> 00:00:17,565
+Kullanıcı sorunlarını çözmek, UX tasarımının nihai hedefidir.
+
+7
+00:00:17,565 --> 00:00:19,950
+Ama bir sorunun
+
+8
+00:00:19,950 --> 00:00:22,560
+gerçekten bir sorun olup olmadığını nasıl anlarsınız? Hadi hemen içeri girelim.
+
+9
+00:00:22,560 --> 00:00:24,810
+Yeni yıl kararlarını düşünün.
+
+10
+00:00:24,810 --> 00:00:27,615
+Çoğumuz yılın başında hedefler koyarız,
+
+11
+00:00:27,615 --> 00:00:30,000
+ama kaçımız bu hedefleri tutuyoruz?
+
+12
+00:00:30,000 --> 00:00:32,490
+Eh, çok fazla olmadığı ortaya çıktı.
+
+13
+00:00:32,490 --> 00:00:34,710
+Yeni Yıl kararlarının yüzde sekseni
+
+14
+00:00:35,750 --> 00:00:39,025
+net olmadığı veya gerçekçi olmayan beklentiler belirlediğimiz için başarısız oluyor.
+
+15
+00:00:40,025 --> 00:00:43,235
+UX tasarımcıları hedefler belirlerken benzer zorluklarla karşı karşıyadır.
+
+16
+00:00:43,235 --> 00:00:46,160
+Etkileyebileceğiniz bir şeyle uğraştığınızdan emin olmak için,
+
+17
+00:00:48,305 --> 00:00:50,765
+kullanıcı sorunlarına odaklanarak net ve eyleme geçirilebilir hedefler belirleyin.
+
+18
+00:00:50,765 --> 00:00:53,750
+Yani, bu kullanıcı sorunlarını tanımlayalım.
+
+19
+00:00:53,750 --> 00:00:57,030
+Şimdiye kadar bir şey oldukça açık olmalı:
+
+20
+00:00:57,030 --> 00:00:59,850
+UX tasarımı tamamen kullanıcıyla ilgilidir.
+
+21
+00:00:59,850 --> 00:01:03,410
+Her zaman, her zaman kullanıcı için tasarım yaparsınız.
+
+22
+00:01:03,410 --> 00:01:06,395
+Ama kullanıcı kimdir ve mücadeleleri nelerdir?
+
+23
+00:01:06,395 --> 00:01:10,225
+Öğrenmek için biraz zihin okuyucusu olmanız gerekir.
+
+24
+00:01:10,225 --> 00:01:13,025
+Tamam, tam olarak zihinleri okumak zorunda değilsiniz,
+
+25
+00:01:13,025 --> 00:01:15,245
+ancak süper gücünüzü kullanmanız gerekiyor: empati kurma
+
+26
+00:01:15,245 --> 00:01:17,269
+yeteneğiniz.
+
+27
+00:01:17,269 --> 00:01:19,310
+Kullanıcının
+
+28
+00:01:19,310 --> 00:01:22,460
+kafasına girmek ve nereden geldiklerini anlamak için araştırma yapmanız gerekir.
+
+29
+00:01:22,460 --> 00:01:25,520
+Ayrıca, hem kullanıcıların sahip olduklarını
+
+30
+00:01:25,520 --> 00:01:28,850
+bildikleri ihtiyaçları hem de sahip olduklarını bilmedikleri ihtiyaçları tahmin etmeniz gerekir.
+
+31
+00:01:28,850 --> 00:01:32,645
+Bu tuhaf, değil mi? Kullanıcılar neye ihtiyaç duyduklarını nasıl bilmezler?
+
+32
+00:01:32,645 --> 00:01:34,760
+İyi, işte bir örnek.
+
+33
+00:01:34,760 --> 00:01:36,950
+Flip telefonların en parlak döneminde,
+
+34
+00:01:36,950 --> 00:01:38,510
+müşteriler
+
+35
+00:01:38,510 --> 00:01:40,430
+daha uzun bir pil ömrüne, daha
+
+36
+00:01:40,430 --> 00:01:43,580
+büyük bir arayüze ve daha kolay bir mesaj göndermeye ihtiyaç duyduklarını düşünmüş olabilirler.
+
+37
+00:01:43,580 --> 00:01:47,300
+Ama akıllı telefonlara ihtiyaç duydukları hakkında hiçbir fikirleri yoktu.
+
+38
+00:01:47,300 --> 00:01:50,240
+Çoğumuz akıllı telefonların mümkün olduğunu bile bilmiyorduk.
+
+39
+00:01:50,240 --> 00:01:52,250
+Apple,
+
+40
+00:01:52,250 --> 00:01:55,490
+2007'de ilk modernize edilmiş akıllı telefonu tanıttığında,
+
+41
+00:01:55,490 --> 00:01:58,210
+yapabileceği her şey karşısında göz kamaştırdık.
+
+42
+00:01:58,210 --> 00:02:00,200
+Bir akıllı telefona sahip
+
+43
+00:02:00,200 --> 00:02:02,115
+olmak hızla çoğumuz için bir ihtiyaç haline geldi.
+
+44
+00:02:03,115 --> 00:02:05,000
+Dolayısıyla,
+
+45
+00:02:05,000 --> 00:02:07,790
+bir UX tasarımcısının yaptığı her şeyi tek bir role daraltırsanız,
+
+46
+00:02:07,790 --> 00:02:10,130
+bu rol problem çözücü olur
+
+47
+00:02:10,130 --> 00:02:12,080
+ve kullanıcı mücadelelerini veya
+
+48
+00:02:12,080 --> 00:02:15,200
+acı noktalarını çözmek listede bir numaradır.
+
+49
+00:02:15,200 --> 00:02:17,900
+Ağrı noktaları, kullanıcıyı
+
+50
+00:02:17,900 --> 00:02:19,340
+hayal kırıklığına uğratan ve kullanıcının ihtiyaç duy
+
+51
+00:02:19,340 --> 00:02:21,440
+duğu şeyi almasını engelleyen herhangi bir UX sorunudur..
+
+52
+00:02:21,440 --> 00:02:23,270
+Norman Kapısını hatırlıyor musun?
+
+53
+00:02:23,270 --> 00:02:25,310
+Bir kapının açılmasını bekliyorsanız,
+
+54
+00:02:25,310 --> 00:02:27,540
+açılmalıdır. Olmazsa,
+
+55
+00:02:27,540 --> 00:02:29,160
+bu bir kullanıcının acı noktasıdır.
+
+56
+00:02:29,160 --> 00:02:30,630
+Ya da buna ne dersin?
+
+57
+00:02:32,510 --> 00:02:34,535
+Müşteri hizmetleri bilgilerini bulmak için hiç bir şirketin web sitesine gittiniz mi?
+
+58
+00:02:34,535 --> 00:02:36,530
+Sekmeden sekmeye tıklar
+
+59
+00:02:36,530 --> 00:02:38,435
+sınız, sayfadan sayfaya kaydır
+
+60
+00:02:38,435 --> 00:02:40,400
+ırsınız ve hala bulamıyor musunuz?
+
+61
+00:02:40,400 --> 00:02:41,960
+Bu bir kullanıcı acı noktasıdır.
+
+62
+00:02:41,960 --> 00:02:45,905
+Ağrı noktalarının çoğu dört kategoriden birine girer.
+
+63
+00:02:45,905 --> 00:02:49,325
+Finansal sıkıntı noktaları,
+
+64
+00:02:49,325 --> 00:02:51,135
+tahmin ettiğiniz gibi, para ile ilgili kullanıcı sorunlarıdır.
+
+65
+00:02:51,135 --> 00:02:54,170
+Daha önce çevrimiçi bir makalede kaybolduysanız,
+
+66
+00:02:54,170 --> 00:02:56,915
+ancak bir ödeme duvarı tarafından kabaca kesintiye uğradıysanız, bunlar hakkında
+
+67
+00:02:56,915 --> 00:02:58,705
+her şeyi bilirsiniz.
+
+68
+00:02:58,705 --> 00:03:01,095
+Ürün ağrı noktaları da vardır.
+
+69
+00:03:01,095 --> 00:03:04,400
+Bunlar genellikle ürünle ilgili kalite sorunlarıdır.
+
+70
+00:03:04,400 --> 00:03:06,555
+Norman Doors bu kategoriye giriyor.
+
+71
+00:03:07,555 --> 00:03:09,675
+Sırada, süreç ağrı noktaları var.
+
+72
+00:03:09,675 --> 00:03:11,540
+Bunlar, kullanıcının A noktasından
+
+73
+00:03:11,540 --> 00:03:14,525
+B noktasına gitmesini engelleyen hayal kırıklıklarıdır.
+
+74
+00:03:14,525 --> 00:03:17,600
+Örneğin, hiç çevrimiçi alışveriş yaptınız ve
+
+75
+00:03:17,600 --> 00:03:20,460
+kontrol etmek istediğiniz ürünü almak için mücadele ettiniz mi?
+
+76
+00:03:20,460 --> 00:03:22,095
+Bu bir süreç acı noktasıdır
+
+77
+00:03:22,095 --> 00:03:25,070
+ve bu, işletmenin bir müşterisini kaybettiği anlamına gelebilir.
+
+78
+00:03:25,070 --> 00:03:27,730
+Ve son olarak, destek ağrı noktaları var.
+
+79
+00:03:27,730 --> 00:03:29,915
+Kullanıcılar ürününüzle etkileşime gir
+
+80
+00:03:29,915 --> 00:03:31,295
+diğinde soruları olabilir.
+
+81
+00:03:31,295 --> 00:03:33,755
+Sorularına cevap bulamazlarsa,
+
+82
+00:03:33,755 --> 00:03:35,315
+kendilerini desteklenmiş hissetmezler. Bir
+
+83
+00:03:37,700 --> 00:03:40,420
+web sitesinde gizlenen müşteri hizmetleri bilgileri bu kategoriye girer. Tasar@@
+
+84
+00:03:40,420 --> 00:03:43,670
+ımcıların zihinleri okuması gerektiğini söylediğimi hatırlıyor musun?
+
+85
+00:03:43,670 --> 00:03:45,580
+Kalpleri de okumalıyız.
+
+86
+00:03:46,580 --> 00:03:48,140
+Sanırım hepimizin
+
+87
+00:03:48,140 --> 00:03:50,555
+bu tür acı noktaları yaşadığımızı söylemek güvenli.
+
+88
+00:03:50,555 --> 00:03:52,255
+Nasıl hissettirdiğini biliyoruz.
+
+89
+00:03:52,255 --> 00:03:53,900
+Bir tasarımcı olarak, kullanıcılarınız
+
+90
+00:03:53,900 --> 00:03:55,850
+için nasıl hissettirdiğini bilmeniz gerekir.
+
+91
+00:03:55,850 --> 00:03:59,255
+Başka bir deyişle, kullanıcınız için empati kurmanız gerekir.
+
+92
+00:03:59,255 --> 00:04:01,805
+Kapı deneyini düşünün.
+
+93
+00:04:01,805 --> 00:04:04,730
+Kapıyı açmak her zaman kolay olmayabilir.
+
+94
+00:04:04,730 --> 00:04:06,830
+Kullanıcımız tekerlekli sandalyedeyse ne olur?
+
+95
+00:04:06,830 --> 00:04:08,660
+Ya topuza ulaşamazlarsa?
+
+96
+00:04:08,660 --> 00:04:10,685
+Ya yeteri kadar güçleri yoksa?
+
+97
+00:04:10,685 --> 00:04:13,625
+Tüm kullanıcıları hesaba katmak istiyorsunuz.
+
+98
+00:04:13,625 --> 00:04:16,175
+Bir empati haritasına geri dönelim.
+
+99
+00:04:16,175 --> 00:04:18,960
+Empati haritaları bize kullanıcının ne düşündüğünü,
+
+100
+00:04:18,960 --> 00:04:21,730
+söylediğini, yaptığını ve hissettiğini gösterir.
+
+101
+00:04:21,730 --> 00:04:24,770
+Empati haritaları, kullanıcının zihniyetine girmemize yardımcı
+
+102
+00:04:24,770 --> 00:04:27,440
+olarak onların acı noktalarını belirlememize olanak tanır.
+
+103
+00:04:27,440 --> 00:04:28,925
+Bu sadece başlangıç.
+
+104
+00:04:28,925 --> 00:04:31,595
+Kullanıcılarımızı gerçekten tanımak istiyoruz
+
+105
+00:04:31,595 --> 00:04:34,810
+ve bu yüzden tasarımcılar kullanıcı kişilikleri yaratıyor.
+
+106
+00:04:34,810 --> 00:04:38,040
+Kişilerin neyle ilgili olduğunu öğrenelim.

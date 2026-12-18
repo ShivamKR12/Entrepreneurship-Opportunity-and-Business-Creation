@@ -1,0 +1,439 @@
+1
+00:00:00,470 --> 00:00:03,600
+Selamat datang kembali. Sebelumnya, Anda
+
+2
+00:00:03,600 --> 00:00:06,450
+belajar mengapa berempati sangat penting.
+
+3
+00:00:06,450 --> 00:00:08,085
+Sebagai seorang UX designer,
+
+4
+00:00:08,085 --> 00:00:10,890
+empati adalah kekuatan super nomor satu Anda
+
+5
+00:00:10,890 --> 00:00:13,365
+karena membantu Anda menemukan masalah pengguna.
+
+6
+00:00:13,365 --> 00:00:17,565
+Memecahkan masalah pengguna adalah tujuan akhir dari desain UX.
+
+7
+00:00:17,565 --> 00:00:19,950
+Tapi bagaimana Anda tahu jika masalah
+
+8
+00:00:19,950 --> 00:00:22,560
+benar-benar masalah? Mari kita langsung masuk.
+
+9
+00:00:22,560 --> 00:00:24,810
+Pikirkan tentang resolusi Tahun Baru.
+
+10
+00:00:24,810 --> 00:00:27,615
+Sebagian besar dari kita menetapkan tujuan di awal tahun,
+
+11
+00:00:27,615 --> 00:00:30,000
+tetapi berapa banyak dari kita yang mempertahankan tujuan itu?
+
+12
+00:00:30,000 --> 00:00:32,490
+Yah, ternyata tidak banyak.
+
+13
+00:00:32,490 --> 00:00:34,710
+Delapan puluh persen resolusi Tahun Baru
+
+14
+00:00:34,710 --> 00:00:35,750
+gagal karena
+
+15
+00:00:35,750 --> 00:00:39,025
+tidak jelas atau kita menetapkan harapan yang tidak realistis.
+
+16
+00:00:40,025 --> 00:00:43,235
+Desainer UX menghadapi tantangan serupa ketika menetapkan tujuan.
+
+17
+00:00:43,235 --> 00:00:46,160
+Untuk memastikan Anda menangani sesuatu yang dapat Anda pengaruhi, tet
+
+18
+00:00:46,160 --> 00:00:48,305
+apkan tujuan yang jelas dan dapat ditindaklanjuti
+
+19
+00:00:48,305 --> 00:00:50,765
+dengan berfokus pada masalah pengguna.
+
+20
+00:00:50,765 --> 00:00:53,750
+Jadi, mari kita identifikasi masalah pengguna tersebut.
+
+21
+00:00:53,750 --> 00:00:57,030
+Sekarang satu hal harus cukup jelas:
+
+22
+00:00:57,030 --> 00:00:59,850
+desain UX adalah semua tentang pengguna.
+
+23
+00:00:59,850 --> 00:01:03,410
+Anda selalu, selalu mendesain untuk pengguna.
+
+24
+00:01:03,410 --> 00:01:06,395
+Tapi siapa pengguna dan apa perjuangan mereka?
+
+25
+00:01:06,395 --> 00:01:10,225
+Untuk mengetahuinya, Anda harus menjadi sedikit pembaca pikiran.
+
+26
+00:01:10,225 --> 00:01:13,025
+Oke, Anda tidak perlu membaca pikiran,
+
+27
+00:01:13,025 --> 00:01:15,245
+tetapi Anda perlu menggunakan kekuatan super Anda:
+
+28
+00:01:15,245 --> 00:01:17,269
+kemampuan Anda untuk berempati.
+
+29
+00:01:17,269 --> 00:01:19,310
+Anda perlu melakukan penelitian untuk masuk
+
+30
+00:01:19,310 --> 00:01:22,460
+ke kepala pengguna dan memahami dari mana mereka berasal.
+
+31
+00:01:22,460 --> 00:01:25,520
+Anda juga harus mengantisipasi kebutuhan yang
+
+32
+00:01:25,520 --> 00:01:28,850
+diketahui pengguna dan kebutuhan yang tidak mereka ketahui.
+
+33
+00:01:28,850 --> 00:01:32,645
+Itu aneh, kan? Bagaimana pengguna tidak tahu apa yang mereka butuhkan?
+
+34
+00:01:32,645 --> 00:01:34,760
+Nah, inilah contohnya.
+
+35
+00:01:34,760 --> 00:01:36,950
+Di masa kejayaan ponsel flip,
+
+36
+00:01:36,950 --> 00:01:38,510
+pelanggan mungkin berpikir mereka
+
+37
+00:01:38,510 --> 00:01:40,430
+membutuhkan masa pakai baterai yang lebih lama,
+
+38
+00:01:40,430 --> 00:01:43,580
+antarmuka yang lebih besar, cara yang lebih mudah untuk mengirim pesan teks.
+
+39
+00:01:43,580 --> 00:01:47,300
+Tapi mereka tidak tahu mereka membutuhkan smartphone.
+
+40
+00:01:47,300 --> 00:01:50,240
+Sebagian besar dari kita bahkan tidak tahu smartphone itu mungkin.
+
+41
+00:01:50,240 --> 00:01:52,250
+Jadi ketika Apple memperkenalkan
+
+42
+00:01:52,250 --> 00:01:55,490
+smartphone modern pertama pada tahun 2007,
+
+43
+00:01:55,490 --> 00:01:58,210
+kami terpesona oleh semua yang bisa dilakukannya.
+
+44
+00:01:58,210 --> 00:02:00,200
+Memiliki smartphone dengan cepat berubah
+
+45
+00:02:00,200 --> 00:02:02,115
+menjadi kebutuhan bagi banyak dari kita.
+
+46
+00:02:03,115 --> 00:02:05,000
+Jadi jika Anda mempersempit semua yang dilakukan oleh
+
+47
+00:02:05,000 --> 00:02:07,790
+seorang UX designer menjadi satu peran,
+
+48
+00:02:07,790 --> 00:02:10,130
+peran itu akan menjadi pemecah masalah, dan
+
+49
+00:02:10,130 --> 00:02:12,080
+memecahkan kesulitan pengguna atau
+
+50
+00:02:12,080 --> 00:02:15,200
+titik kesulitan adalah nomor satu dalam daftar.
+
+51
+00:02:15,200 --> 00:02:17,900
+Titik sakit adalah masalah UX yang
+
+52
+00:02:17,900 --> 00:02:19,340
+membuat pengguna frustrasi dan menghal
+
+53
+00:02:19,340 --> 00:02:21,440
+angi pengguna untuk mendapatkan apa yang mereka butuhkan.
+
+54
+00:02:21,440 --> 00:02:23,270
+Ingat Pintu Norman?
+
+55
+00:02:23,270 --> 00:02:25,310
+Jika Anda mengharapkan pintu terbuka,
+
+56
+00:02:25,310 --> 00:02:27,540
+itu harus terbuka. Jika tidak,
+
+57
+00:02:27,540 --> 00:02:29,160
+itu adalah masalah pengguna.
+
+58
+00:02:29,160 --> 00:02:30,630
+Atau bagaimana dengan yang satu ini?
+
+59
+00:02:30,630 --> 00:02:32,510
+Pernah mengunjungi situs web perusahaan
+
+60
+00:02:32,510 --> 00:02:34,535
+untuk menemukan informasi layanan pelanggan mereka?
+
+61
+00:02:34,535 --> 00:02:36,530
+Anda mengklik tab demi tab,
+
+62
+00:02:36,530 --> 00:02:38,435
+gulir halaman demi halaman,
+
+63
+00:02:38,435 --> 00:02:40,400
+dan Anda masih tidak dapat menemukannya?
+
+64
+00:02:40,400 --> 00:02:41,960
+Itu adalah titik sakit pengguna.
+
+65
+00:02:41,960 --> 00:02:45,905
+Sebagian besar titik nyeri jatuh ke dalam salah satu dari empat kategori.
+
+66
+00:02:45,905 --> 00:02:49,325
+Poin kesulitan keuangan adalah masalah pengguna yang terkait dengan,
+
+67
+00:02:49,325 --> 00:02:51,135
+Anda dapat menebaknya, uang.
+
+68
+00:02:51,135 --> 00:02:54,170
+Jika Anda pernah tersesat dalam artikel online,
+
+69
+00:02:54,170 --> 00:02:56,915
+hanya untuk terganggu dengan kasar oleh paywall,
+
+70
+00:02:56,915 --> 00:02:58,705
+Anda tahu semua tentang ini.
+
+71
+00:02:58,705 --> 00:03:01,095
+Ada juga titik nyeri produk.
+
+72
+00:03:01,095 --> 00:03:04,400
+Ini biasanya masalah kualitas yang terkait dengan produk.
+
+73
+00:03:04,400 --> 00:03:06,555
+Pintu Norman termasuk dalam kategori ini.
+
+74
+00:03:07,555 --> 00:03:09,675
+Selanjutnya, ada titik nyeri proses.
+
+75
+00:03:09,675 --> 00:03:11,540
+Ini adalah frustrasi yang menghentikan
+
+76
+00:03:11,540 --> 00:03:14,525
+pengguna pergi dari titik A ke titik B.
+
+77
+00:03:14,525 --> 00:03:17,600
+Misalnya, apakah Anda pernah berbelanja online dan
+
+78
+00:03:17,600 --> 00:03:20,460
+berjuang untuk mendapatkan barang yang ingin Anda periksa?
+
+79
+00:03:20,460 --> 00:03:22,095
+Itu adalah titik kesulitan proses,
+
+80
+00:03:22,095 --> 00:03:25,070
+dan itu bisa berarti bisnis kehilangan pelanggan.
+
+81
+00:03:25,070 --> 00:03:27,730
+Dan akhirnya, ada titik nyeri pendukung.
+
+82
+00:03:27,730 --> 00:03:29,915
+Ketika pengguna berinteraksi dengan produk Anda,
+
+83
+00:03:29,915 --> 00:03:31,295
+mereka mungkin memiliki pertanyaan.
+
+84
+00:03:31,295 --> 00:03:33,755
+Jika mereka tidak dapat menemukan jawaban atas pertanyaan mereka,
+
+85
+00:03:33,755 --> 00:03:35,315
+mereka tidak akan merasa didukung.
+
+86
+00:03:35,315 --> 00:03:37,700
+Informasi layanan pelanggan yang disembunyikan
+
+87
+00:03:37,700 --> 00:03:40,420
+di situs web termasuk dalam kategori ini.
+
+88
+00:03:40,420 --> 00:03:43,670
+Ingat ketika saya mengatakan desainer perlu membaca pikiran?
+
+89
+00:03:43,670 --> 00:03:45,580
+Nah, kita juga perlu membaca hati.
+
+90
+00:03:46,580 --> 00:03:48,140
+Saya pikir aman untuk mengatakan bahwa kita semua pernah
+
+91
+00:03:48,140 --> 00:03:50,555
+mengalami titik sakit semacam ini.
+
+92
+00:03:50,555 --> 00:03:52,255
+Kami tahu bagaimana rasanya.
+
+93
+00:03:52,255 --> 00:03:53,900
+Sebagai seorang desainer, Anda perlu
+
+94
+00:03:53,900 --> 00:03:55,850
+tahu bagaimana rasanya bagi pengguna Anda.
+
+95
+00:03:55,850 --> 00:03:59,255
+Dengan kata lain, Anda perlu memiliki empati untuk pengguna Anda.
+
+96
+00:03:59,255 --> 00:04:01,805
+Pikirkan kembali percobaan pintu.
+
+97
+00:04:01,805 --> 00:04:04,730
+Membuka pintu mungkin tidak selalu mudah.
+
+98
+00:04:04,730 --> 00:04:06,830
+Bagaimana jika pengguna kami berada di kursi roda?
+
+99
+00:04:06,830 --> 00:04:08,660
+Bagaimana jika mereka tidak bisa mencapai kenop?
+
+100
+00:04:08,660 --> 00:04:10,685
+Bagaimana jika mereka tidak memiliki kekuatan yang cukup?
+
+101
+00:04:10,685 --> 00:04:13,625
+Anda ingin memperhitungkan semua pengguna.
+
+102
+00:04:13,625 --> 00:04:16,175
+Mari kita pikirkan kembali peta empati.
+
+103
+00:04:16,175 --> 00:04:18,960
+Peta Empati menunjukkan kepada kita apa yang dipikirkan,
+
+104
+00:04:18,960 --> 00:04:21,730
+dikatakan, lakukan, dan rasakan pengguna.
+
+105
+00:04:21,730 --> 00:04:24,770
+Peta Empati membantu kita masuk ke pola pikir pengguna,
+
+106
+00:04:24,770 --> 00:04:27,440
+memungkinkan kita untuk mengidentifikasi titik sakit mereka.
+
+107
+00:04:27,440 --> 00:04:28,925
+Ini baru permulaan.
+
+108
+00:04:28,925 --> 00:04:31,595
+Kami benar-benar ingin mengenal pengguna kami,
+
+109
+00:04:31,595 --> 00:04:34,810
+dan itulah sebabnya desainer membuat persona pengguna.
+
+110
+00:04:34,810 --> 00:04:38,040
+Mari kita cari tahu tentang apa personas itu.

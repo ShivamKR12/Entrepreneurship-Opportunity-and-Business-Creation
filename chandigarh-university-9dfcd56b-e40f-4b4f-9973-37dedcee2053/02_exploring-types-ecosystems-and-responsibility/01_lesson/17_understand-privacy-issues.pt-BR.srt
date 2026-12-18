@@ -1,0 +1,379 @@
+1
+00:00:00,220 --> 00:00:03,300
+Olá de novo. Sou Michael.
+
+2
+00:00:03,300 --> 00:00:06,100
+Talvez você se lembre de mim de um curso anterior.
+
+3
+00:00:06,100 --> 00:00:07,760
+Estou substituindo brevemente
+
+4
+00:00:07,760 --> 00:00:10,980
+Jason para falar mais sobre questões de privacidade.
+
+5
+00:00:10,980 --> 00:00:13,480
+Você está pronto? Vamos começar.
+
+6
+00:00:13,480 --> 00:00:16,520
+Lembra do último vídeo quando você aprendeu o quanto
+
+7
+00:00:16,520 --> 00:00:20,000
+é importante receber o consentimento do usuário para coletar dados?
+
+8
+00:00:20,000 --> 00:00:22,960
+Bem, existem certos grupos de pessoas que têm
+
+9
+00:00:22,960 --> 00:00:24,780
+capacidade limitada de fornecer
+
+10
+00:00:24,780 --> 00:00:27,920
+seu consentimento ou têm preocupações especiais com a privacidade.
+
+11
+00:00:27,920 --> 00:00:31,300
+Esses grupos são chamados de populações vulneráveis.
+
+12
+00:00:31,300 --> 00:00:33,480
+Não há uma lista estabelecida de
+
+13
+00:00:33,480 --> 00:00:35,700
+populações vulneráveis e as pessoas podem
+
+14
+00:00:35,700 --> 00:00:38,450
+ter vulnerabilidades que você não conhece.
+
+15
+00:00:38,450 --> 00:00:40,300
+Populações diferentes podem ser
+
+16
+00:00:40,300 --> 00:00:42,160
+vulneráveis dependendo do tipo
+
+17
+00:00:42,160 --> 00:00:43,600
+de pesquisa que você está fazendo e das
+
+18
+00:00:43,600 --> 00:00:45,920
+várias culturas com as quais você está interagindo.
+
+19
+00:00:45,920 --> 00:00:48,220
+Algumas populações que podem ser consideradas
+
+20
+00:00:48,220 --> 00:00:52,200
+vulneráveis incluem menores, pessoas com deficiência,
+
+21
+00:00:52,200 --> 00:00:53,820
+pessoas idosas,
+
+22
+00:00:53,820 --> 00:00:55,980
+pessoas atualmente encarceradas
+
+23
+00:00:55,980 --> 00:00:57,900
+e indivíduos que são membros
+
+24
+00:00:57,900 --> 00:01:01,560
+da comunidade LGBTQIA +.
+
+25
+00:01:01,560 --> 00:01:03,460
+Se você planeja fazer pesquisas
+
+26
+00:01:03,460 --> 00:01:05,260
+com participantes vulneráveis,
+
+27
+00:01:05,260 --> 00:01:09,380
+pergunte a um especialista em pesquisa quais etapas adicionais você precisa
+
+28
+00:01:09,380 --> 00:01:11,280
+seguir para permanecer ético e em
+
+29
+00:01:11,280 --> 00:01:14,400
+conformidade com as leis e diretrizes de privacidade.
+
+30
+00:01:14,400 --> 00:01:17,680
+Além de considerar as populações vulneráveis,
+
+31
+00:01:17,680 --> 00:01:21,540
+também precisamos considerar a segurança dos dados da pesquisa,
+
+32
+00:01:21,540 --> 00:01:24,270
+que inclui três preocupações principais.
+
+33
+00:01:24,270 --> 00:01:27,080
+A primeira preocupação é o registro de dados.
+
+34
+00:01:27,080 --> 00:01:29,360
+É importante documentar seu estudo e seus
+
+35
+00:01:29,360 --> 00:01:31,000
+resultados de forma
+
+36
+00:01:31,000 --> 00:01:33,520
+consistente com os padrões de pesquisa de UX. A
+
+37
+00:01:33,520 --> 00:01:36,000
+documentação consistente
+
+38
+00:01:36,000 --> 00:01:38,040
+facilita a comparação dos resultados de
+
+39
+00:01:38,040 --> 00:01:40,720
+qualquer estudo futuro e ajuda a proteger
+
+40
+00:01:40,720 --> 00:01:44,000
+você e sua empresa no caso de uma auditoria.
+
+41
+00:01:44,000 --> 00:01:48,420
+Uma auditoria é uma revisão de uma parte externa para inspecionar e
+
+42
+00:01:48,420 --> 00:01:50,920
+verificar se a pesquisa envolvendo pessoas
+
+43
+00:01:50,920 --> 00:01:54,200
+é ética e segue o protocolo do estudo.
+
+44
+00:01:54,200 --> 00:01:57,420
+A segunda preocupação é o armazenamento de dados.
+
+45
+00:01:57,420 --> 00:02:00,980
+Trata-se de garantir que seus dados sejam mantidos
+
+46
+00:02:00,980 --> 00:02:02,440
+de forma protegida
+
+47
+00:02:02,440 --> 00:02:05,215
+contra hackers e danos físicos.
+
+48
+00:02:05,215 --> 00:02:08,040
+A terceira preocupação é a retenção de dados.
+
+49
+00:02:08,040 --> 00:02:10,820
+Nesse caso, retenção significa
+
+50
+00:02:10,820 --> 00:02:14,520
+por quanto tempo você e sua empresa mantêm os dados da pesquisa.
+
+51
+00:02:14,520 --> 00:02:18,640
+Algumas empresas limitam a quantidade de tempo em que os registros são mantidos.
+
+52
+00:02:18,640 --> 00:02:21,640
+Em outros casos, talvez seja necessário cumprir os
+
+53
+00:02:21,640 --> 00:02:23,820
+regulamentos de manutenção de registros
+
+54
+00:02:23,820 --> 00:02:25,500
+por um determinado período de tempo.
+
+55
+00:02:25,500 --> 00:02:27,900
+Por fim, você deve ter um acordo
+
+56
+00:02:27,900 --> 00:02:30,600
+com a empresa em que trabalha,
+
+57
+00:02:30,600 --> 00:02:32,040
+que defina quem fica com os
+
+58
+00:02:32,040 --> 00:02:35,200
+dados da pesquisa se você sair da empresa.
+
+59
+00:02:35,200 --> 00:02:39,280
+Agora que abordamos algumas questões especiais de privacidade,
+
+60
+00:02:39,280 --> 00:02:41,240
+vamos conferir algumas ferramentas que você
+
+61
+00:02:41,240 --> 00:02:43,580
+pode usar para manter a privacidade.
+
+62
+00:02:43,580 --> 00:02:46,890
+A primeira delas é a desidentificação. A
+
+63
+00:02:46,890 --> 00:02:51,470
+desidentificação é a remoção de qualquer informação
+
+64
+00:02:51,470 --> 00:02:55,070
+de identificação dos dados de um usuário que você coleta durante um estudo.
+
+65
+00:02:55,070 --> 00:02:58,370
+Por exemplo, ao compartilhar ideias com a equipe,
+
+66
+00:02:58,370 --> 00:03:01,630
+em vez de atribuir uma citação a um participante pelo nome,
+
+67
+00:03:01,630 --> 00:03:03,800
+você pode dizer Participante 1
+
+68
+00:03:03,800 --> 00:03:06,520
+e alterar todos os pronomes para ele.
+
+69
+00:03:06,520 --> 00:03:08,530
+Isso pode ajudar a reduzir a quantidade de
+
+70
+00:03:08,530 --> 00:03:11,030
+informações identificáveis sobre o participante
+
+71
+00:03:11,030 --> 00:03:12,970
+que são compartilhadas com outras pessoas.
+
+72
+00:03:12,970 --> 00:03:14,990
+Outra opção é permitir que
+
+73
+00:03:14,990 --> 00:03:17,710
+os participantes escolham seu próprio nome fictício.
+
+74
+00:03:17,710 --> 00:03:20,230
+Isso ajuda a manter o elemento humano em vez
+
+75
+00:03:20,230 --> 00:03:22,800
+de numerar os participantes, como o Participante 1.
+
+76
+00:03:22,800 --> 00:03:24,910
+A segunda ferramenta ajuda a proteger
+
+77
+00:03:24,910 --> 00:03:27,050
+seus próprios dados e os dados da sua empresa.
+
+78
+00:03:27,050 --> 00:03:30,825
+Isso é chamado de contrato de confidencialidade ou NDA.
+
+79
+00:03:30,825 --> 00:03:34,030
+Um contrato de confidencialidade é um contrato que oferece
+
+80
+00:03:34,030 --> 00:03:35,750
+proteção legal a uma parte
+
+81
+00:03:35,750 --> 00:03:38,210
+contra o roubo de ideias por outra parte.
+
+82
+00:03:38,210 --> 00:03:40,430
+Quando você faz com que os participantes da pesquisa
+
+83
+00:03:40,430 --> 00:03:43,150
+testem um novo produto ou um novo recurso,
+
+84
+00:03:43,150 --> 00:03:44,510
+você está permitindo que eles experimentem
+
+85
+00:03:44,510 --> 00:03:46,270
+algo antes que se torne público.
+
+86
+00:03:46,270 --> 00:03:49,730
+Isso coloca você em risco de ter suas ideias roubadas.
+
+87
+00:03:49,730 --> 00:03:52,030
+Mas se você conseguir que seus participantes assinem
+
+88
+00:03:52,030 --> 00:03:55,430
+acordos de confidencialidade antes do início do estudo
+
+89
+00:03:55,430 --> 00:03:58,530
+, você terá proteção legal contra esse risco.
+
+90
+00:03:58,530 --> 00:04:00,430
+Um NDA é um contrato
+
+91
+00:04:00,430 --> 00:04:02,430
+e, se alguém
+
+92
+00:04:02,430 --> 00:04:03,950
+violar esse contrato, talvez precise compensá-lo pela
+
+93
+00:04:03,950 --> 00:04:05,670
+perda de sua ideia
+
+94
+00:04:05,670 --> 00:04:07,430
+e por qualquer lucro que você possa ter perdido
+
+95
+00:04:07,430 --> 00:04:10,430
+porque a ideia foi roubada.

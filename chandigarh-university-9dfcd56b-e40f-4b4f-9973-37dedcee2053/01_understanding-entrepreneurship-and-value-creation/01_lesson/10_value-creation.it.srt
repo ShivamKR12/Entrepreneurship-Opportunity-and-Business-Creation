@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSICA]
+
+2
+00:00:07,237 --> 00:00:09,031
+Benvenuto in Value Creation.
+
+3
+00:00:09,031 --> 00:00:13,922
+Dopo aver visto questo video, sarai in grado di spiegare il concetto di creazione di valore,
+
+4
+00:00:13,922 --> 00:00:17,138
+descrivere i metodi di sviluppo utilizzati per creare valore e
+
+5
+00:00:17,138 --> 00:00:21,435
+discutere in che modo il product manager si inserisce nel processo di creazione del valore.
+
+6
+00:00:21,435 --> 00:00:24,597
+La creazione di valore richiede che lo sviluppo del prodotto
+
+7
+00:00:24,597 --> 00:00:28,072
+abbia un valore maggiore della somma delle risorse utilizzate per produrlo.
+
+8
+00:00:28,072 --> 00:00:32,794
+Il valore del prodotto è determinato sia dal cliente che dall'azienda.
+
+9
+00:00:32,794 --> 00:00:36,237
+Un nuovo prodotto che offra valore aggiunto al cliente ma
+
+10
+00:00:36,237 --> 00:00:39,028
+non all'azienda non è fattibile e viceversa.
+
+11
+00:00:39,028 --> 00:00:43,438
+Un cliente cerca il valore del prodotto in termini di prezzo, vantaggi
+
+12
+00:00:43,438 --> 00:00:45,247
+, funzioni e caratteristiche.
+
+13
+00:00:45,247 --> 00:00:49,752
+Un'azienda lo considera in termini di vendite, fatturato e quota di mercato.
+
+14
+00:00:49,752 --> 00:00:53,043
+Un product manager deve comprendere entrambe le prospettive di valore.
+
+15
+00:00:53,043 --> 00:00:56,671
+Per comprendere la creazione di valore, è necessario comprendere il valore.
+
+16
+00:00:56,671 --> 00:01:01,262
+Per capire il valore, devi capire chi determina cos'è il valore.
+
+17
+00:01:01,262 --> 00:01:05,273
+Inizia con il cliente perché decide cosa è prezioso.
+
+18
+00:01:05,273 --> 00:01:07,924
+Senza il tuo cliente, non avrai affari.
+
+19
+00:01:07,924 --> 00:01:12,388
+In altre parole, le aziende stanno cercando di colmare il divario tra ciò che
+
+20
+00:01:12,388 --> 00:01:15,052
+manca attualmente al mercato e ciò di cui il cliente ha bisogno.
+
+21
+00:01:15,052 --> 00:01:19,097
+Il mercato si comporta in base a ciò che desidera il gruppo collettivo di clienti.
+
+22
+00:01:19,097 --> 00:01:22,744
+Per creare valore, team di diverse discipline si uniscono.
+
+23
+00:01:22,744 --> 00:01:27,081
+Una volta organizzato, un team decide come comprendere il mercato e
+
+24
+00:01:27,081 --> 00:01:28,900
+definire le esigenze del cliente.
+
+25
+00:01:28,900 --> 00:01:33,056
+Sulla base di ciò, crea una serie di requisiti che possono essere pianificati,
+
+26
+00:01:33,056 --> 00:01:38,730
+progettati, sviluppati, testati, commercializzati e presentati ai consumatori o alle aziende.
+
+27
+00:01:38,730 --> 00:01:42,657
+Questo processo di creazione di valore è spesso gestito come un progetto con un
+
+28
+00:01:42,657 --> 00:01:47,028
+approccio tradizionale in cui vengono raccolti i requisiti e un prodotto segue un piano di consegna.
+
+29
+00:01:47,028 --> 00:01:50,977
+In un approccio tradizionale, ingegneri e sviluppatori forniscono la visione e
+
+30
+00:01:50,977 --> 00:01:53,601
+definiscono le fasi del processo di creazione di valore.
+
+31
+00:01:53,601 --> 00:01:58,187
+Tuttavia, recentemente le industrie sono passate a un approccio in cui il product manager definisce
+
+32
+00:01:58,187 --> 00:01:59,266
+i criteri di successo.
+
+33
+00:01:59,266 --> 00:02:02,209
+Molti settori sono passati a un approccio iterativo che
+
+34
+00:02:02,209 --> 00:02:04,968
+consente al team di sviluppo di concentrarsi sulla visione e
+
+35
+00:02:04,968 --> 00:02:08,292
+ridurre al minimo il rischio di modifiche dei requisiti durante lo sviluppo.
+
+36
+00:02:08,292 --> 00:02:12,787
+Esistono tre tipi di processi di creazione di valore, seriali,
+
+37
+00:02:12,787 --> 00:02:16,080
+iterativi e iterativi/incrementali.
+
+38
+00:02:16,080 --> 00:02:19,476
+L'approccio seriale è anche chiamato approccio a cascata perché
+
+39
+00:02:19,476 --> 00:02:23,368
+i requisiti vengono sviluppati in modo a cascata dall'alto verso il basso.
+
+40
+00:02:23,368 --> 00:02:26,122
+In altre parole, i requisiti vengono stabiliti e
+
+41
+00:02:26,122 --> 00:02:30,231
+lo sviluppo deve essere approvato a pedaggio prima di passare alla fase successiva.
+
+42
+00:02:30,231 --> 00:02:35,224
+Questo approccio tradizionale e lineare segue la
+
+43
+00:02:35,224 --> 00:02:36,376
+sequenza di progettazione, sviluppo, verifica e lancio.
+
+44
+00:02:36,376 --> 00:02:39,986
+L'approccio iterativo segue una serie di cicli ripetuti e
+
+45
+00:02:39,986 --> 00:02:42,925
+tenta di completare piccole fasi secondarie di un progetto.
+
+46
+00:02:42,925 --> 00:02:46,188
+Ad ogni iterazione, gli sviluppatori possono modificare il design in base
+
+47
+00:02:46,188 --> 00:02:49,590
+agli insegnamenti tratti dai cicli precedenti e al feedback dei clienti.
+
+48
+00:02:49,590 --> 00:02:51,219
+A differenza dell'approccio seriale,
+
+49
+00:02:51,219 --> 00:02:55,338
+il test viene eseguito in ogni iterazione anziché quando il sistema è completo.
+
+50
+00:02:55,338 --> 00:03:00,008
+Il Rational Unified Process, o RUP, è uno dei framework più noti per
+
+51
+00:03:00,008 --> 00:03:02,290
+il processo di sviluppo iterativo.
+
+52
+00:03:02,290 --> 00:03:07,544
+Utilizza elementi di contenuto che descrivono come avviene lo sviluppo, inclusi ruoli
+
+53
+00:03:07,544 --> 00:03:11,617
+, prodotti di lavoro e attività che spiegano chi, cosa e come.
+
+54
+00:03:11,617 --> 00:03:13,882
+Nell'approccio iterativo/incrementale, il
+
+55
+00:03:13,882 --> 00:03:17,439
+prodotto viene rilasciato in modo incrementale attraverso cicli ripetitivi.
+
+56
+00:03:17,439 --> 00:03:21,766
+Questo approccio utilizza metodi come Lean, Agile, Scrum ed
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming o XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Questi metodi forniscono valore al cliente dopo ogni iterazione.
+
+59
+00:03:27,702 --> 00:03:31,012
+Poiché un approccio seriale richiede un ciclo di sviluppo più lungo,
+
+60
+00:03:31,012 --> 00:03:34,666
+può ritardare la creazione di valore fino a quando il prodotto finale non sarà pronto.
+
+61
+00:03:34,666 --> 00:03:39,642
+Al contrario, la creazione di valore è più diretta e immediata con un approccio iterativo.
+
+62
+00:03:39,642 --> 00:03:44,703
+In un approccio iterativo/incrementale, ogni iterazione crea valore in modo incrementale e il prodotto può adattarsi
+
+63
+00:03:44,703 --> 00:03:47,774
+alle mutevoli circostanze.
+
+64
+00:03:47,774 --> 00:03:51,870
+Tuttavia, ogni approccio è utile in diverse situazioni a seconda della
+
+65
+00:03:51,870 --> 00:03:55,906
+rapidità con cui cambiano i requisiti di un prodotto e delle preferenze dell'azienda.
+
+66
+00:03:55,906 --> 00:03:59,654
+Il product manager deve sfidare e convalidare le ipotesi e
+
+67
+00:03:59,654 --> 00:04:02,432
+collaborare efficacemente con la direzione e
+
+68
+00:04:02,432 --> 00:04:06,696
+i clienti per comprendere la loro definizione di valore e comprendere i rischi e i
+
+69
+00:04:06,696 --> 00:04:09,425
+vincoli che possono influire sul raggiungimento del valore.
+
+70
+00:04:09,425 --> 00:04:10,419
+In questo video,
+
+71
+00:04:10,419 --> 00:04:14,936
+hai imparato che la creazione di valore implica la generazione di benefici.
+
+72
+00:04:19,181 --> 00:04:19,734
+L'approccio seriale è costituito da requisiti sviluppati a cascata.
+
+73
+00:04:19,734 --> 00:04:23,050
+L'approccio iterativo è una serie di cicli ripetuti.
+
+74
+00:04:27,659 --> 00:04:29,208
+L'approccio iterativo/incrementale utilizza Lean, Agile, Scrum ed Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Il product manager facilita la divisione, ma fornisce anche l'autonomia del team.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MUSICA]

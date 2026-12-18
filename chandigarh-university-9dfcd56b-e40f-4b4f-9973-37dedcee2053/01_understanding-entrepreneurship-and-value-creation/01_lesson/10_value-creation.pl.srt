@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUZYKA]
+
+2
+00:00:07,237 --> 00:00:09,031
+Witamy w Kreacji Wartości.
+
+3
+00:00:09,031 --> 00:00:13,922
+Po obejrzeniu tego filmu będziesz w stanie wyjaśnić koncepcję tworzenia wartości,
+
+4
+00:00:13,922 --> 00:00:17,138
+opisać metody rozwoju wykorzystywane do tworzenia wartości i
+
+5
+00:00:17,138 --> 00:00:21,435
+omówić, gdzie menedżer produktu pasuje w procesie tworzenia wartości.
+
+6
+00:00:21,435 --> 00:00:24,597
+Tworzenie wartości wymaga, aby rozwój produktu
+
+7
+00:00:24,597 --> 00:00:28,072
+miał większą wartość niż suma zasobów użytych do jego wytworzenia.
+
+8
+00:00:28,072 --> 00:00:32,794
+Wartość produktu jest określana zarówno przez klienta, jak i przez firmę.
+
+9
+00:00:32,794 --> 00:00:36,237
+Nowy produkt, który oferuje wartość dodaną klientowi, ale
+
+10
+00:00:36,237 --> 00:00:39,028
+nie firma, nie jest opłacalny i odwrotnie.
+
+11
+00:00:39,028 --> 00:00:43,438
+Klient szuka wartości produktu w jego cenie, korzyściach, funkc
+
+12
+00:00:43,438 --> 00:00:45,247
+jach i cechach.
+
+13
+00:00:45,247 --> 00:00:49,752
+Firma patrzy na to pod względem sprzedaży, obrotu i udziału w rynku.
+
+14
+00:00:49,752 --> 00:00:53,043
+Menedżer produktu musi rozumieć obie perspektywy wartości.
+
+15
+00:00:53,043 --> 00:00:56,671
+Aby zrozumieć tworzenie wartości, musisz zrozumieć wartość.
+
+16
+00:00:56,671 --> 00:01:01,262
+Aby zrozumieć wartość, musisz zrozumieć, kto określa, jaka jest wartość.
+
+17
+00:01:01,262 --> 00:01:05,273
+Zaczyna się od klienta, ponieważ decyduje, co jest cenne.
+
+18
+00:01:05,273 --> 00:01:07,924
+Bez klienta nie będziesz miał interesu.
+
+19
+00:01:07,924 --> 00:01:12,388
+Innymi słowy, firmy próbują wypełnić lukę między tym, czego
+
+20
+00:01:12,388 --> 00:01:15,052
+obecnie brakuje rynkowi, a tym, czego potrzebuje klient.
+
+21
+00:01:15,052 --> 00:01:19,097
+Rynek zachowuje się w oparciu o to, czego chce zbiorowa grupa klientów.
+
+22
+00:01:19,097 --> 00:01:22,744
+Aby stworzyć wartość, spotykają się zespoły z wielu dyscyplin.
+
+23
+00:01:22,744 --> 00:01:27,081
+Gdy zespół się zorganizuje, decyduje, w jaki sposób zrozumie rynek i
+
+24
+00:01:27,081 --> 00:01:28,900
+zdefiniuje potrzeby klienta.
+
+25
+00:01:28,900 --> 00:01:33,056
+Na tej podstawie tworzy zestaw wymagań, które można zaplanować, za
+
+26
+00:01:33,056 --> 00:01:38,730
+projektować, opracować, testować, wprowadzać na rynek i przedstawić konsumentom lub firmom.
+
+27
+00:01:38,730 --> 00:01:42,657
+Ten proces tworzenia wartości jest często zarządzany jako projekt z tradycyjnym
+
+28
+00:01:42,657 --> 00:01:47,028
+podejściem, w którym gromadzone są wymagania, a produkt podąża za planem do dostawy.
+
+29
+00:01:47,028 --> 00:01:50,977
+W tradycyjnym podejściu inżynierowie i programiści przedstawiają wizję i
+
+30
+00:01:50,977 --> 00:01:53,601
+definiują etapy w procesie tworzenia wartości.
+
+31
+00:01:53,601 --> 00:01:58,187
+Jednak branże niedawno przeszły do podejścia, w którym menedżer produktu definiuje
+
+32
+00:01:58,187 --> 00:01:59,266
+kryteria sukcesu.
+
+33
+00:01:59,266 --> 00:02:02,209
+Wiele branż przeszło na podejście iteracyjne, które
+
+34
+00:02:02,209 --> 00:02:04,968
+pozwala zespołowi programistów skupić się na wizji i
+
+35
+00:02:04,968 --> 00:02:08,292
+zminimalizować ryzyko zmian wymagań podczas rozwoju.
+
+36
+00:02:08,292 --> 00:02:12,787
+Istnieją trzy rodzaje procesów tworzenia wartości: szeregowy,
+
+37
+00:02:12,787 --> 00:02:16,080
+iteracyjny i iteracyjny/przyrostowy.
+
+38
+00:02:16,080 --> 00:02:19,476
+Podejście seryjne jest również nazywane podejściem wodospad
+
+39
+00:02:19,476 --> 00:02:23,368
+owym, ponieważ wymagania są opracowywane w sposób kaskadowy od góry do dołu.
+
+40
+00:02:23,368 --> 00:02:26,122
+Innymi słowy, wymagania są ustalane, a
+
+41
+00:02:26,122 --> 00:02:30,231
+rozwój musi zostać zatwierdzony w systemie poboru opłat przed przejściem do następnej fazy.
+
+42
+00:02:30,231 --> 00:02:35,224
+To tradycyjne i liniowe podejście jest zgodne z
+
+43
+00:02:35,224 --> 00:02:36,376
+sekwencją projektowania, opracowywania, weryfikacji i uruchamiania.
+
+44
+00:02:36,376 --> 00:02:39,986
+Podejście iteracyjne podąża za serią powtarzających się cykli i
+
+45
+00:02:39,986 --> 00:02:42,925
+próbuje ukończyć małe podetapy projektu.
+
+46
+00:02:42,925 --> 00:02:46,188
+W każdej iteracji programiści mogą modyfikować projekt na podstawie
+
+47
+00:02:46,188 --> 00:02:49,590
+wiedzy z poprzednich cykli i opinii klientów.
+
+48
+00:02:49,590 --> 00:02:51,219
+W przeciwieństwie do podejścia szere
+
+49
+00:02:51,219 --> 00:02:55,338
+gowego, testowanie odbywa się w każdej iteracji, a nie po zakończeniu systemu.
+
+50
+00:02:55,338 --> 00:03:00,008
+Rational Unified Process, czyli RUP, jest jednym z najbardziej znanych ram dla
+
+51
+00:03:00,008 --> 00:03:02,290
+iteracyjnego procesu rozwoju.
+
+52
+00:03:02,290 --> 00:03:07,544
+Wykorzystuje elementy treści opisujące sposób rozwoju, w tym role
+
+53
+00:03:07,544 --> 00:03:11,617
+, produkty pracy i zadania wyjaśniające kto, co i jak.
+
+54
+00:03:11,617 --> 00:03:13,882
+W podejściu iteracyjnym/przyrostowym
+
+55
+00:03:13,882 --> 00:03:17,439
+produkt jest uwalniany stopniowo poprzez powtarzalne cykle.
+
+56
+00:03:17,439 --> 00:03:21,766
+Takie podejście wykorzystuje metody takie jak Lean, Agile, Scrum i
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming lub XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+Metody te dostarczają klientowi wartość po każdej iteracji.
+
+59
+00:03:27,702 --> 00:03:31,012
+Ponieważ podejście seryjne wymaga dłuższego cyklu rozwojowego,
+
+60
+00:03:31,012 --> 00:03:34,666
+może opóźnić tworzenie wartości, aż produkt końcowy będzie gotowy.
+
+61
+00:03:34,666 --> 00:03:39,642
+Natomiast tworzenie wartości jest bardziej bezpośrednie i natychmiastowe dzięki podejściu iteracyjnym.
+
+62
+00:03:39,642 --> 00:03:44,703
+W podejściu iteracyjnym/przyrostowym każda iteracja tworzy wartość przyrostowo, a
+
+63
+00:03:44,703 --> 00:03:47,774
+produkt może dostosować się do zmieniających się okoliczności.
+
+64
+00:03:47,774 --> 00:03:51,870
+Jednak każde podejście jest przydatne w różnych sytuacjach w zależności od tego, jak
+
+65
+00:03:51,870 --> 00:03:55,906
+szybko zmieniają się wymagania dotyczące produktu i co preferuje firma.
+
+66
+00:03:55,906 --> 00:03:59,654
+Menedżer produktu musi kwestionować i walidować założenia oraz
+
+67
+00:03:59,654 --> 00:04:02,432
+skutecznie współpracować zarówno z kierownictwem, jak i
+
+68
+00:04:02,432 --> 00:04:06,696
+klientami, aby zrozumieć ich definicję wartości oraz zrozumieć ryzyko i
+
+69
+00:04:06,696 --> 00:04:09,425
+ograniczenia, które mogą mieć wpływ na osiągnięcie wartości.
+
+70
+00:04:09,425 --> 00:04:10,419
+W tym filmie do
+
+71
+00:04:10,419 --> 00:04:14,936
+wiedziałeś się, że tworzenie wartości oznacza generowanie korzyści.
+
+72
+00:04:19,181 --> 00:04:19,734
+Podejście seryjne składa się z wymagań opracowanych w sposób kaskadowy.
+
+73
+00:04:19,734 --> 00:04:23,050
+Podejście iteracyjne to seria powtarzających się cykli.
+
+74
+00:04:27,659 --> 00:04:29,208
+Podejście iteracyjne/przyrostowe wykorzystuje Lean, Agile, Scrum i Extreme Programming.
+
+75
+00:04:29,208 --> 00:04:34,064
+Product manager ułatwia podział, a jednocześnie zapewnia autonomię zespołu.
+
+76
+00:04:34,064 --> 00:04:34,564
+[MUZYKA]

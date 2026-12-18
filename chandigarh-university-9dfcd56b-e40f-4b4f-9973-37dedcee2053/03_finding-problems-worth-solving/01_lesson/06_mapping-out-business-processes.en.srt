@@ -1,0 +1,729 @@
+1
+00:00:04,730 --> 00:00:08,290
+Welcome to mapping out
+business processes.
+
+2
+00:00:08,290 --> 00:00:10,150
+After watching this video,
+
+3
+00:00:10,150 --> 00:00:13,255
+you will be able to explain
+a business process,
+
+4
+00:00:13,255 --> 00:00:16,570
+explore the benefits of
+mapping a business process,
+
+5
+00:00:16,570 --> 00:00:20,050
+discuss tips for effective
+process mapping to avoid
+
+6
+00:00:20,050 --> 00:00:23,330
+bottlenecks and explore
+the BA checklist
+
+7
+00:00:23,330 --> 00:00:25,610
+for mapping out a
+business process.
+
+8
+00:00:25,610 --> 00:00:28,550
+Imagine a growing
+e-commerce company
+
+9
+00:00:28,550 --> 00:00:30,510
+where orders pour in daily,
+
+10
+00:00:30,510 --> 00:00:33,050
+and the team works
+tirelessly to fulfill
+
+11
+00:00:33,050 --> 00:00:36,250
+business goals and ensure
+smooth operations.
+
+12
+00:00:36,250 --> 00:00:40,090
+But one day, a glitch
+causes a significant delay,
+
+13
+00:00:40,090 --> 00:00:41,970
+leaving the customers frustrated
+
+14
+00:00:41,970 --> 00:00:43,930
+and flooding you
+with complaints.
+
+15
+00:00:43,930 --> 00:00:46,690
+The team is scrambling
+to fix the issue,
+
+16
+00:00:46,690 --> 00:00:50,170
+yet no one precisely knows
+where the problem lies.
+
+17
+00:00:50,170 --> 00:00:52,770
+This scenario highlights
+the importance
+
+18
+00:00:52,770 --> 00:00:54,990
+of a well defined
+business process.
+
+19
+00:00:54,990 --> 00:00:58,310
+Now, imagine having
+a clear visual map
+
+20
+00:00:58,310 --> 00:01:00,530
+of your order
+fulfillment process.
+
+21
+00:01:00,530 --> 00:01:04,990
+This map would allow you to
+pinpoint inefficiencies,
+
+22
+00:01:04,990 --> 00:01:09,715
+streamline operations and
+drive continuous improvement.
+
+23
+00:01:09,715 --> 00:01:11,840
+By visualizing each step from
+
+24
+00:01:11,840 --> 00:01:14,680
+receiving an order to
+requesting customer feedback,
+
+25
+00:01:14,680 --> 00:01:17,140
+you can proactively
+address issues and
+
+26
+00:01:17,140 --> 00:01:20,660
+gain control of your processes
+before they escalate.
+
+27
+00:01:20,660 --> 00:01:23,080
+Let's explore how
+to take control of
+
+28
+00:01:23,080 --> 00:01:26,135
+your business processes
+before problems arise.
+
+29
+00:01:26,135 --> 00:01:29,450
+A business process is
+a set of activities or
+
+30
+00:01:29,450 --> 00:01:31,530
+steps an organization undertakes
+
+31
+00:01:31,530 --> 00:01:33,510
+to achieve a specific goal.
+
+32
+00:01:33,510 --> 00:01:35,910
+In business analysis, mapping
+
+33
+00:01:35,910 --> 00:01:38,150
+these processes is crucial as it
+
+34
+00:01:38,150 --> 00:01:40,650
+enables organizations to gain
+
+35
+00:01:40,650 --> 00:01:43,070
+a clear understanding
+of their operations,
+
+36
+00:01:43,070 --> 00:01:46,750
+identify inefficiencies
+or areas for improvement,
+
+37
+00:01:46,750 --> 00:01:49,190
+align different
+departments and functions,
+
+38
+00:01:49,190 --> 00:01:52,970
+such as sales, customer service,
+production, and finance.
+
+39
+00:01:52,970 --> 00:01:56,430
+Organizations can streamline
+workflows and enhance
+
+40
+00:01:56,430 --> 00:01:58,830
+overall efficiency
+by visualizing
+
+41
+00:01:58,830 --> 00:02:00,830
+how these processes
+work together.
+
+42
+00:02:00,830 --> 00:02:04,550
+For instance, consider a simple
+order fulfillment process
+
+43
+00:02:04,550 --> 00:02:06,250
+in an online store.
+
+44
+00:02:06,250 --> 00:02:09,070
+The process may involve
+receiving an order,
+
+45
+00:02:09,070 --> 00:02:11,570
+processing payment,
+packing the order,
+
+46
+00:02:11,570 --> 00:02:14,050
+shipping, and gathering
+customer feedback.
+
+47
+00:02:14,050 --> 00:02:16,370
+Each step contributes
+to efficiently
+
+48
+00:02:16,370 --> 00:02:19,770
+completing the overall goal
+of fulfilling an order.
+
+49
+00:02:19,770 --> 00:02:23,590
+Mapping a business process
+offers the following benefits,
+
+50
+00:02:23,590 --> 00:02:26,050
+provides a clear
+understanding of how
+
+51
+00:02:26,050 --> 00:02:29,010
+tasks are performed
+within the organization,
+
+52
+00:02:29,010 --> 00:02:32,990
+help spot delays and
+inefficiencies in workflows,
+
+53
+00:02:32,990 --> 00:02:35,330
+ensures consistency
+in procedures
+
+54
+00:02:35,330 --> 00:02:37,795
+and improves quality
+and reliability.
+
+55
+00:02:37,795 --> 00:02:41,170
+Simplifies on boarding by
+offering a visual guide for
+
+56
+00:02:41,170 --> 00:02:43,770
+new employees and enables
+
+57
+00:02:43,770 --> 00:02:45,730
+analysis and optimization of
+
+58
+00:02:45,730 --> 00:02:47,910
+processes to boost performance.
+
+59
+00:02:47,910 --> 00:02:50,190
+Now that you know what
+a business process
+
+60
+00:02:50,190 --> 00:02:51,630
+is and its benefits,
+
+61
+00:02:51,630 --> 00:02:54,130
+let's delve into the
+steps to map one.
+
+62
+00:02:54,130 --> 00:02:56,190
+To map a business process,
+
+63
+00:02:56,190 --> 00:02:58,850
+identify the specific
+process you want to map,
+
+64
+00:02:58,850 --> 00:03:00,770
+such as order fulfillment.
+
+65
+00:03:00,770 --> 00:03:04,370
+Gather relevant information
+by interviewing staff,
+
+66
+00:03:04,370 --> 00:03:05,790
+observing workflows,
+
+67
+00:03:05,790 --> 00:03:08,170
+and reviewing existing
+documentation.
+
+68
+00:03:08,170 --> 00:03:11,805
+Clearly define the start and
+end points of the process.
+
+69
+00:03:11,805 --> 00:03:14,980
+For example, in the order
+fulfillment process,
+
+70
+00:03:14,980 --> 00:03:17,920
+the start point is when a
+customer places an order,
+
+71
+00:03:17,920 --> 00:03:20,540
+and the end point is
+when they receive it.
+
+72
+00:03:20,540 --> 00:03:24,560
+Break down the process into
+individual tasks or steps,
+
+73
+00:03:24,560 --> 00:03:27,200
+and assign responsibility
+for each task
+
+74
+00:03:27,200 --> 00:03:30,600
+to a department or to
+specific job roles.
+
+75
+00:03:30,600 --> 00:03:34,130
+Next, select a mapping
+tool like flowcharts,
+
+76
+00:03:34,130 --> 00:03:36,820
+swimlane diagrams,
+or software like
+
+77
+00:03:36,820 --> 00:03:41,040
+Microsoft Visio or Lucidchart
+to create the process map.
+
+78
+00:03:41,040 --> 00:03:42,980
+Visually represent the steps of
+
+79
+00:03:42,980 --> 00:03:46,420
+the process using shapes
+like rectangles for tasks,
+
+80
+00:03:46,420 --> 00:03:48,180
+diamonds for decision points,
+
+81
+00:03:48,180 --> 00:03:51,185
+and arrows to indicate
+the flow of activities.
+
+82
+00:03:51,185 --> 00:03:53,210
+Once the draft map is ready,
+
+83
+00:03:53,210 --> 00:03:54,910
+review it with stakeholders to
+
+84
+00:03:54,910 --> 00:03:57,340
+ensure accuracy and refine it.
+
+85
+00:03:57,340 --> 00:03:59,010
+Finally, analyze
+
+86
+00:03:59,010 --> 00:04:01,370
+the completed map for
+potential improvements,
+
+87
+00:04:01,370 --> 00:04:03,610
+looking for steps that
+can be optimized,
+
+88
+00:04:03,610 --> 00:04:07,070
+automated, or eliminated
+to increase efficiency.
+
+89
+00:04:07,070 --> 00:04:08,670
+A basic flowchart for
+
+90
+00:04:08,670 --> 00:04:10,390
+the order fulfillment process
+
+91
+00:04:10,390 --> 00:04:12,810
+might be represented as follows.
+
+92
+00:04:12,810 --> 00:04:15,270
+In this flowchart,
+arrows connect
+
+93
+00:04:15,270 --> 00:04:17,830
+each step to show the
+sequence of actions.
+
+94
+00:04:17,830 --> 00:04:20,270
+The decision points,
+such as verifying
+
+95
+00:04:20,270 --> 00:04:23,530
+payment success are
+indicated by diamond shapes.
+
+96
+00:04:23,530 --> 00:04:26,130
+To create effective
+process maps,
+
+97
+00:04:26,130 --> 00:04:28,270
+you can use the following tools.
+
+98
+00:04:28,270 --> 00:04:32,130
+Software tools like Microsoft
+Visio and Lucidchart
+
+99
+00:04:32,130 --> 00:04:35,050
+will help you create
+detailed flow charts.
+
+100
+00:04:35,050 --> 00:04:39,690
+Business process model
+and notation or BPMN
+
+101
+00:04:39,690 --> 00:04:42,610
+provides a standardized
+graphical representation
+
+102
+00:04:42,610 --> 00:04:44,790
+for modeling business processes.
+
+103
+00:04:44,790 --> 00:04:47,710
+Additionally, swimlane
+diagrams help
+
+104
+00:04:47,710 --> 00:04:49,410
+organize tasks by separating
+
+105
+00:04:49,410 --> 00:04:51,310
+different participants
+or departments,
+
+106
+00:04:51,310 --> 00:04:53,950
+making roles and
+responsibilities clear.
+
+107
+00:04:53,950 --> 00:04:56,310
+For effective process mapping,
+
+108
+00:04:56,310 --> 00:04:59,370
+keep it simple to ensure
+clarity for all involved.
+
+109
+00:04:59,370 --> 00:05:02,130
+Engage stakeholders who
+work with the process
+
+110
+00:05:02,130 --> 00:05:06,075
+daily to gain valuable
+insights and ensure accuracy.
+
+111
+00:05:06,075 --> 00:05:07,950
+Be prepared to update your maps
+
+112
+00:05:07,950 --> 00:05:10,730
+regularly as processes
+can change over time,
+
+113
+00:05:10,730 --> 00:05:12,590
+and use clear labels for
+
+114
+00:05:12,590 --> 00:05:15,690
+each step and decision
+points to avoid confusion.
+
+115
+00:05:15,690 --> 00:05:17,550
+When mapping processes,
+
+116
+00:05:17,550 --> 00:05:19,350
+business analysts should follow
+
+117
+00:05:19,350 --> 00:05:21,630
+a checklist to ensure
+effectiveness.
+
+118
+00:05:21,630 --> 00:05:25,390
+Begin by defining the purpose
+of the mapping exercise,
+
+119
+00:05:25,390 --> 00:05:27,390
+whether it's to
+improve efficiency,
+
+120
+00:05:27,390 --> 00:05:30,890
+train new employees, or
+identify bottlenecks.
+
+121
+00:05:30,890 --> 00:05:32,850
+Involve relevant
+stakeholders from
+
+122
+00:05:32,850 --> 00:05:36,055
+various departments to gain
+comprehensive insights.
+
+123
+00:05:36,055 --> 00:05:39,420
+Identify the start and
+end points of the process
+
+124
+00:05:39,420 --> 00:05:42,810
+to define its scope and
+ensure mutual understanding.
+
+125
+00:05:42,810 --> 00:05:46,380
+Breakdown the process
+into all relevant steps.
+
+126
+00:05:46,380 --> 00:05:49,880
+Avoiding omissions as even
+minor tasks can be crucial.
+
+127
+00:05:49,880 --> 00:05:53,460
+Use standard notations,
+such as BPMN or
+
+128
+00:05:53,460 --> 00:05:55,480
+UML consistently to maintain
+
+129
+00:05:55,480 --> 00:05:57,890
+clarity and ease
+of interpretation.
+
+130
+00:05:57,890 --> 00:06:00,420
+Lastly, ensure the
+process map is
+
+131
+00:06:00,420 --> 00:06:03,220
+visually clear by employing
+appropriate shapes,
+
+132
+00:06:03,220 --> 00:06:05,360
+colors, and lines
+to differentiate
+
+133
+00:06:05,360 --> 00:06:08,160
+between tasks,
+decisions, and flows.
+
+134
+00:06:08,160 --> 00:06:10,220
+In this video, you learned
+
+135
+00:06:10,220 --> 00:06:11,900
+that a business process consists
+
+136
+00:06:11,900 --> 00:06:13,360
+of steps and organization
+
+137
+00:06:13,360 --> 00:06:15,755
+takes to achieve
+a specific goal.
+
+138
+00:06:15,755 --> 00:06:17,620
+Mapping these processes is
+
+139
+00:06:17,620 --> 00:06:20,060
+essential for
+understanding operations,
+
+140
+00:06:20,060 --> 00:06:21,880
+identifying inefficiencies,
+
+141
+00:06:21,880 --> 00:06:24,160
+and aligning different
+departments.
+
+142
+00:06:24,160 --> 00:06:26,280
+Benefits of process mapping
+
+143
+00:06:26,280 --> 00:06:29,060
+include a clearer
+understanding of tasks,
+
+144
+00:06:29,060 --> 00:06:31,980
+spotting delays,
+ensuring consistency,
+
+145
+00:06:31,980 --> 00:06:33,460
+simplifying training,
+
+146
+00:06:33,460 --> 00:06:35,750
+and enabling performance
+improvement.
+
+147
+00:06:35,750 --> 00:06:39,360
+To map a process, identify
+the specific process,
+
+148
+00:06:39,360 --> 00:06:42,865
+gather information, define
+start and end points,
+
+149
+00:06:42,865 --> 00:06:44,760
+break down tasks, assign
+
+150
+00:06:44,760 --> 00:06:46,340
+responsibilities and choose
+
+151
+00:06:46,340 --> 00:06:48,440
+a mapping tool like
+Microsoft Visio,
+
+152
+00:06:48,440 --> 00:06:50,820
+Lucidchart, or BPMN.
+
+153
+00:06:50,820 --> 00:06:54,240
+Use clear labels and
+visual clarity to make
+
+154
+00:06:54,240 --> 00:06:56,300
+the map understandable
+and review
+
+155
+00:06:56,300 --> 00:06:59,380
+it regularly to
+incorporate changes.

@@ -1,0 +1,695 @@
+1
+00:00:04,340 --> 00:00:07,215
+Selamat Datang di Analisis Proses
+
+2
+00:00:07,215 --> 00:00:09,610
+untuk Mengidentifikasi Ketidakefisienan.
+
+3
+00:00:09,610 --> 00:00:11,560
+Setelah menonton video ini,
+
+4
+00:00:11,560 --> 00:00:14,680
+Anda akan mampu mengidentifikasi ketidakefisienan umum dalam
+
+5
+00:00:14,680 --> 00:00:17,080
+proses bisnis dan menjelaskan
+
+6
+00:00:17,080 --> 00:00:19,240
+cara menganalisis proses bisnis,
+
+7
+00:00:19,240 --> 00:00:22,685
+mengidentifikasi inefisiensi, dan mengatasinya.
+
+8
+00:00:22,685 --> 00:00:25,830
+Bayangkan sebuah bisnis yang perkembangannya lambat,
+
+9
+00:00:25,830 --> 00:00:28,690
+seperti berlari di atas treadmill, tidak kemana-mana meski berlari cepat.
+
+10
+00:00:28,690 --> 00:00:30,370
+Ketika kemajuannya lambat,
+
+11
+00:00:30,370 --> 00:00:32,850
+mungkin sudah waktunya bagi perusahaan untuk memeriksa
+
+12
+00:00:32,850 --> 00:00:34,630
+proses-prosesnya dan mengungkap
+
+13
+00:00:34,630 --> 00:00:37,130
+ketidakefisienan yang mungkin menghambat kemajuannya.
+
+14
+00:00:37,130 --> 00:00:38,710
+Mari kita bahas beberapa
+
+15
+00:00:38,710 --> 00:00:41,530
+ketidakefisienan umum dalam proses bisnis.
+
+16
+00:00:41,530 --> 00:00:43,790
+Salah satu ketidakefisienan yang paling umum
+
+17
+00:00:43,790 --> 00:00:45,250
+adalah proses yang berlebihan,
+
+18
+00:00:45,250 --> 00:00:48,860
+langkah atau tugas yang tidak perlu dan tidak memberikan nilai tambah.
+
+19
+00:00:48,860 --> 00:00:51,770
+Misalnya, mengharuskan adanya beberapa persetujuan
+
+20
+00:00:51,770 --> 00:00:53,755
+untuk suatu tugas padahal satu saja sudah cukup.
+
+21
+00:00:53,755 --> 00:00:55,750
+Selanjutnya adalah titik kemacetan.
+
+22
+00:00:55,750 --> 00:00:57,990
+Ini adalah titik-titik dalam proses di mana alur kerja
+
+23
+00:00:57,990 --> 00:01:01,290
+melambat karena kapasitas atau sumber daya yang terbatas.
+
+24
+00:01:01,290 --> 00:01:03,990
+Misalnya, proses persetujuan yang lambat
+
+25
+00:01:03,990 --> 00:01:06,205
+dapat menunda jadwal proyek.
+
+26
+00:01:06,205 --> 00:01:09,790
+Masalah muncul ketika tugas berpindah dari satu orang ke orang lain berkali-kali.
+
+27
+00:01:09,790 --> 00:01:12,510
+Pengalihan tugas di antara beberapa orang atau
+
+28
+00:01:12,510 --> 00:01:16,250
+departemen dapat menyebabkan miskomunikasi dan penundaan.
+
+29
+00:01:16,250 --> 00:01:19,630
+Misalnya, pesanan penjualan yang memerlukan persetujuan dari
+
+30
+00:01:19,630 --> 00:01:21,650
+beberapa departemen sebelum diproses
+
+31
+00:01:21,650 --> 00:01:23,405
+kemungkinan besar akan tertunda.
+
+32
+00:01:23,405 --> 00:01:26,460
+Prosedur dan praktik yang tidak konsisten di antara
+
+33
+00:01:26,460 --> 00:01:30,140
+tim atau departemen yang berbeda juga dapat menimbulkan kebingungan.
+
+34
+00:01:30,140 --> 00:01:32,540
+Misalnya, perbedaan format dalam
+
+35
+00:01:32,540 --> 00:01:35,840
+pelaporan pengeluaran di berbagai tim dapat menyebabkan kesalahan.
+
+36
+00:01:35,840 --> 00:01:38,340
+Komunikasi yang buruk, seringkali disebabkan
+
+37
+00:01:38,340 --> 00:01:40,540
+saluran komunikasi yang tidak efektif,
+
+38
+00:01:40,540 --> 00:01:42,360
+dapat menyebabkan kesalahpahaman dan
+
+39
+00:01:42,360 --> 00:01:44,300
+penundaan dalam aliran informasi.
+
+40
+00:01:44,300 --> 00:01:46,580
+Misalnya, pembaruan penting
+
+41
+00:01:46,580 --> 00:01:49,380
+tidak segera dibagikan di antara anggota tim.
+
+42
+00:01:49,380 --> 00:01:51,960
+Ketergantungan yang berlebihan pada tugas-tugas manual dapat
+
+43
+00:01:51,960 --> 00:01:53,240
+meningkatkan kemungkinan terjadinya
+
+44
+00:01:53,240 --> 00:01:55,240
+terjadinya kesalahan dan memperlambat operasi.
+
+45
+00:01:55,240 --> 00:01:57,900
+Misalnya, memasukkan data secara manual
+
+46
+00:01:57,900 --> 00:02:01,435
+ke dalam spreadsheet alih-alih menggunakan sistem otomatis.
+
+47
+00:02:01,435 --> 00:02:04,130
+Selain itu, karyawan yang tidak
+
+48
+00:02:04,130 --> 00:02:06,530
+dilatih dengan baik mungkin akan kesulitan dalam menjalankan proses,
+
+49
+00:02:06,530 --> 00:02:09,095
+yang berujung pada kesalahan dan inefisiensi.
+
+50
+00:02:09,095 --> 00:02:11,570
+Misalnya, karyawan baru mungkin kurang
+
+51
+00:02:11,570 --> 00:02:13,210
+pengetahuan mengenai perangkat lunak tertentu
+
+52
+00:02:13,210 --> 00:02:15,030
+yang digunakan dalam peran mereka.
+
+53
+00:02:15,030 --> 00:02:18,510
+Terakhir, tanpa metrik yang jelas untuk mengukur keberhasilan,
+
+54
+00:02:18,510 --> 00:02:21,610
+sulit untuk mengidentifikasi di mana perbaikan dapat dilakukan.
+
+55
+00:02:21,610 --> 00:02:25,010
+Misalnya, tidak memantau jadwal proyek dan
+
+56
+00:02:25,010 --> 00:02:26,810
+anggaran dapat menyebabkan
+
+57
+00:02:26,810 --> 00:02:30,230
+tanpa memahami alasan di baliknya.
+
+58
+00:02:30,230 --> 00:02:33,810
+Menganalisis proses bisnis membantu organisasi
+
+59
+00:02:33,810 --> 00:02:35,490
+mengidentifikasi area di mana mereka dapat
+
+60
+00:02:35,490 --> 00:02:37,970
+meningkatkan efisiensi dan efektivitas.
+
+61
+00:02:37,970 --> 00:02:41,130
+Dengan merampingkan proses, perusahaan dapat
+
+62
+00:02:41,130 --> 00:02:45,310
+mengurangi biaya dan menghemat uang dari pengeluaran yang tidak perlu.
+
+63
+00:02:45,310 --> 00:02:48,545
+Proses yang efisien memungkinkan karyawan untuk fokus pada
+
+64
+00:02:48,545 --> 00:02:52,310
+kegiatan yang memberikan nilai tambah daripada tugas-tugas yang berulang.
+
+65
+00:02:52,310 --> 00:02:55,290
+Hal ini menghasilkan hasil yang lebih cepat dan lebih akurat
+
+66
+00:02:55,290 --> 00:02:57,995
+dan pada akhirnya pelanggan yang lebih puas.
+
+67
+00:02:57,995 --> 00:03:00,340
+Mari kita pelajari cara menganalisis
+
+68
+00:03:00,340 --> 00:03:03,400
+proses bisnis untuk mengidentifikasi ketidakefisienan.
+
+69
+00:03:03,400 --> 00:03:07,320
+Pertama, tentukan proses yang ingin Anda analisis.
+
+70
+00:03:07,320 --> 00:03:10,500
+Mulailah dengan memilih suatu proses bisnis tertentu
+
+71
+00:03:10,500 --> 00:03:11,950
+yang ingin Anda tingkatkan.
+
+72
+00:03:11,950 --> 00:03:13,480
+Proses tersebut bisa berupa apa saja, mulai dari
+
+73
+00:03:13,480 --> 00:03:16,865
+pemrosesan pesanan hingga orientasi karyawan.
+
+74
+00:03:16,865 --> 00:03:19,340
+Selanjutnya, buat peta proses tersebut.
+
+75
+00:03:19,340 --> 00:03:21,760
+Buatlah representasi visual dari
+
+76
+00:03:21,760 --> 00:03:24,880
+proses tersebut menggunakan diagram alur atau bagan.
+
+77
+00:03:24,880 --> 00:03:27,860
+Hal ini membantu Anda melihat setiap langkah dengan jelas.
+
+78
+00:03:27,860 --> 00:03:30,720
+Misalnya, dalam proses pesanan pelanggan,
+
+79
+00:03:30,720 --> 00:03:32,900
+Anda dapat membuat diagram alur yang menunjukkan
+
+80
+00:03:32,900 --> 00:03:35,880
+bagaimana sebuah pesanan berpindah dari satu langkah ke langkah lainnya.
+
+81
+00:03:35,880 --> 00:03:39,720
+Kumpulkan data mengenai bagaimana proses tersebut berjalan saat ini.
+
+82
+00:03:39,720 --> 00:03:41,580
+Hal ini dapat mencakup metrik,
+
+83
+00:03:41,580 --> 00:03:43,800
+seperti waktu yang dibutuhkan untuk setiap langkah,
+
+84
+00:03:43,800 --> 00:03:45,820
+jumlah kesalahan atau cacat,
+
+85
+00:03:45,820 --> 00:03:49,045
+serta biaya yang terkait dengan setiap aktivitas.
+
+86
+00:03:49,045 --> 00:03:52,190
+Kemudian, analisis alur proses.
+
+87
+00:03:52,190 --> 00:03:55,970
+Cari inefisiensi seperti kemacetan atau penundaan.
+
+88
+00:03:55,970 --> 00:03:59,510
+Misalnya, jika pemrosesan pembayaran memakan waktu terlalu lama,
+
+89
+00:03:59,510 --> 00:04:01,530
+hal itu dapat menunda pemenuhan pesanan,
+
+90
+00:04:01,530 --> 00:04:03,930
+yang berujung pada ketidakpuasan pelanggan.
+
+91
+00:04:03,930 --> 00:04:07,370
+Identifikasi langkah-langkah yang berlebihan dan dapat dihilangkan.
+
+92
+00:04:07,370 --> 00:04:09,690
+Cari sumber daya yang terbuang percuma seperti waktu,
+
+93
+00:04:09,690 --> 00:04:12,490
+uang, atau bahan yang tidak digunakan secara efektif.
+
+94
+00:04:12,490 --> 00:04:15,170
+Misalnya, membeli persediaan lebih banyak
+
+95
+00:04:15,170 --> 00:04:17,210
+daripada yang terjual merupakan pemborosan uang.
+
+96
+00:04:17,210 --> 00:04:19,170
+Waktu tunggu di antara langkah-langkah
+
+97
+00:04:19,170 --> 00:04:21,510
+dapat dianggap sebagai inefisiensi.
+
+98
+00:04:21,510 --> 00:04:25,315
+Menunggu persetujuan dapat memperpanjang keseluruhan proses.
+
+99
+00:04:25,315 --> 00:04:28,020
+Libatkan pemangku kepentingan proses dengan
+
+100
+00:04:28,020 --> 00:04:30,860
+melibatkan karyawan yang bekerja dalam proses tersebut.
+
+101
+00:04:30,860 --> 00:04:32,800
+Mereka mungkin memiliki wawasan berharga
+
+102
+00:04:32,800 --> 00:04:35,060
+tentang apa yang berjalan dengan baik dan apa yang tidak.
+
+103
+00:04:35,060 --> 00:04:38,660
+Lakukan wawancara atau survei untuk mengumpulkan masukan mereka.
+
+104
+00:04:38,660 --> 00:04:41,540
+Setelah Anda mengidentifikasi ketidakefisienan,
+
+105
+00:04:41,540 --> 00:04:43,740
+lakukan brainstorming untuk mencari cara memperbaikinya.
+
+106
+00:04:43,740 --> 00:04:46,680
+Beberapa strategi umum meliputi otomatisasi,
+
+107
+00:04:46,680 --> 00:04:48,855
+pelatihan, dan penyederhanaan langkah-langkah.
+
+108
+00:04:48,855 --> 00:04:52,020
+Otomatisasi melibatkan penerapan perangkat lunak
+
+109
+00:04:52,020 --> 00:04:53,770
+untuk mempercepat langkah-langkah tertentu.
+
+110
+00:04:53,770 --> 00:04:56,640
+Misalnya, mengotomatisasi pemrosesan pembayaran
+
+111
+00:04:56,640 --> 00:04:58,840
+dapat mengurangi kesalahan dan menghemat waktu.
+
+112
+00:04:58,840 --> 00:05:01,260
+Pelatihan melibatkan pemberian
+
+113
+00:05:01,260 --> 00:05:02,540
+pelatihan yang tepat yang dapat
+
+114
+00:05:02,540 --> 00:05:05,100
+meningkatkan efisiensi dan efektivitas mereka.
+
+115
+00:05:05,100 --> 00:05:07,800
+Merampingkan langkah-langkah berarti menghilangkan
+
+116
+00:05:07,800 --> 00:05:10,140
+langkah-langkah yang tidak perlu atau menggabungkan
+
+117
+00:05:10,140 --> 00:05:12,540
+tugas agar prosesnya menjadi lebih cepat.
+
+118
+00:05:12,540 --> 00:05:14,340
+Terapkan perubahan dengan
+
+119
+00:05:14,340 --> 00:05:16,620
+strategi perbaikan Anda ke dalam tindakan.
+
+120
+00:05:16,620 --> 00:05:18,580
+Pastikan untuk mengkomunikasikan perubahan
+
+121
+00:05:18,580 --> 00:05:21,080
+dengan jelas kepada semua pemangku kepentingan yang terlibat.
+
+122
+00:05:21,080 --> 00:05:25,240
+Setelah menerapkan perubahan, pantau hasilnya dengan cermat.
+
+123
+00:05:25,240 --> 00:05:27,560
+Kumpulkan data kembali untuk melihat apakah ada
+
+124
+00:05:27,560 --> 00:05:30,120
+peningkatan dalam efisiensi dan efektivitas.
+
+125
+00:05:30,120 --> 00:05:33,535
+Bersiaplah untuk melakukan penyesuaian lebih lanjut sesuai kebutuhan.
+
+126
+00:05:33,535 --> 00:05:37,205
+Mari kita lihat penerapan analisis proses bisnis ini.
+
+127
+00:05:37,205 --> 00:05:40,230
+Bayangkan sebuah perusahaan ritel online kecil
+
+128
+00:05:40,230 --> 00:05:43,410
+yang ingin menganalisis sistem pemrosesan pengembalian barangnya.
+
+129
+00:05:43,410 --> 00:05:45,730
+Inilah cara yang mungkin mereka lakukan.
+
+130
+00:05:45,730 --> 00:05:48,450
+Pertama, mereka mengidentifikasi prosesnya.
+
+131
+00:05:48,450 --> 00:05:52,150
+Sistem pemrosesan pengembalian barang mencakup penerimaan barang yang dikembalikan,
+
+132
+00:05:52,150 --> 00:05:54,670
+memeriksa barang, mengisi kembali stok,
+
+133
+00:05:54,670 --> 00:05:56,530
+dan mengeluarkan pengembalian dana.
+
+134
+00:05:56,530 --> 00:05:58,930
+Selanjutnya, mereka memetakan proses tersebut.
+
+135
+00:05:58,930 --> 00:06:01,390
+Mereka membuat diagram alur yang menunjukkan
+
+136
+00:06:01,390 --> 00:06:04,070
+setiap langkah yang terlibat dalam penanganan pengembalian barang.
+
+137
+00:06:04,070 --> 00:06:05,830
+Kemudian, mereka mengumpulkan data,
+
+138
+00:06:05,830 --> 00:06:08,690
+melacak berapa lama rata-rata waktu yang dibutuhkan untuk setiap langkah,
+
+139
+00:06:08,690 --> 00:06:11,905
+dan berapa banyak pengembalian barang yang diproses setiap minggu.
+
+140
+00:06:11,905 --> 00:06:14,820
+Setelah menganalisis alur proses,
+
+141
+00:06:14,820 --> 00:06:17,500
+mereka menyadari bahwa pemeriksaan barang memakan waktu lebih lama
+
+142
+00:06:17,500 --> 00:06:20,300
+dari yang diperkirakan karena kurangnya staf.
+
+143
+00:06:20,300 --> 00:06:23,740
+Mereka mengidentifikasi ketidakefisienan, seperti barang-barang yang
+
+144
+00:06:23,740 --> 00:06:25,760
+dikembalikan karena deskripsi yang kurang jelas di
+
+145
+00:06:25,760 --> 00:06:28,340
+situs web, yang menyebabkan ketidakpuasan.
+
+146
+00:06:28,340 --> 00:06:31,320
+Mereka berinteraksi dengan perwakilan layanan pelanggan
+
+147
+00:06:31,320 --> 00:06:34,345
+yang menyoroti masalah umum terkait pengembalian barang.
+
+148
+00:06:34,345 --> 00:06:37,320
+Untuk mengatasi ketidakefisienan yang telah diidentifikasi,
+
+149
+00:06:37,320 --> 00:06:39,700
+mereka mengembangkan strategi perbaikan.
+
+150
+00:06:39,700 --> 00:06:41,680
+Mereka merekrut staf musiman selama
+
+151
+00:06:41,680 --> 00:06:43,060
+periode puncak pengembalian barang dan
+
+152
+00:06:43,060 --> 00:06:46,300
+meningkatkan deskripsi produk di situs web mereka.
+
+153
+00:06:46,510 --> 00:06:49,150
+Mereka menerapkan perubahan tersebut dengan menyesuaikan
+
+154
+00:06:49,150 --> 00:06:52,150
+konten situs web mereka dan merekrut staf tambahan.
+
+155
+00:06:52,150 --> 00:06:54,490
+Terakhir, mereka memantau dan mengevaluasi
+
+156
+00:06:54,490 --> 00:06:57,370
+hasil dari perubahan tersebut selama beberapa bulan ke depan.
+
+157
+00:06:57,370 --> 00:07:00,050
+Mereka menemukan bahwa waktu pemrosesan pengembalian barang
+
+158
+00:07:00,050 --> 00:07:01,630
+telah meningkat secara signifikan,
+
+159
+00:07:01,630 --> 00:07:04,110
+sehingga pelanggan menjadi lebih puas.
+
+160
+00:07:04,110 --> 00:07:07,190
+Dalam video ini, Anda telah mempelajari bahwa beberapa
+
+161
+00:07:07,190 --> 00:07:08,830
+ketidakefisienan umum dalam
+
+162
+00:07:08,830 --> 00:07:12,280
+proses bisnis adalah langkah-langkah yang berlebihan, hambatan,
+
+163
+00:07:12,280 --> 00:07:15,830
+tugas yang berpindah-pindah tangan, ketidakkonsistenan,
+
+164
+00:07:15,830 --> 00:07:19,310
+komunikasi yang buruk, tugas manual yang rentan kesalahan,
+
+165
+00:07:19,310 --> 00:07:22,370
+kurangnya pelatihan, serta metrik yang tidak jelas.
+
+166
+00:07:22,370 --> 00:07:25,690
+Menganalisis proses bisnis membantu organisasi
+
+167
+00:07:25,690 --> 00:07:27,470
+mengidentifikasi area di mana mereka dapat
+
+168
+00:07:27,470 --> 00:07:30,280
+meningkatkan efisiensi dan efektivitas.
+
+169
+00:07:30,280 --> 00:07:33,090
+Menganalisis proses bisnis melibatkan
+
+170
+00:07:33,090 --> 00:07:36,515
+langkah-langkah berikut: mengidentifikasi proses,
+
+171
+00:07:36,515 --> 00:07:40,960
+memetakan proses, mengumpulkan data mengenai operasi saat ini,
+
+172
+00:07:40,960 --> 00:07:45,590
+menganalisis alur proses, melibatkan pemangku kepentingan proses,
+
+173
+00:07:45,590 --> 00:07:49,870
+mengidentifikasi strategi perbaikan, menerapkan perubahan,
+
+174
+00:07:49,870 --> 00:07:53,570
+serta memantau dan mengevaluasi hasilnya.

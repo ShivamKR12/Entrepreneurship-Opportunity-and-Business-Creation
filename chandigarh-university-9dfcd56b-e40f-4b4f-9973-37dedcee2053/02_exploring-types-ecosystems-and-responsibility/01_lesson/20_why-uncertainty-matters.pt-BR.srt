@@ -1,0 +1,551 @@
+1
+00:00:04,160 --> 00:00:08,490
+Olá, bem-vindo ao vídeo final da nossa primeira semana.
+
+2
+00:00:08,490 --> 00:00:10,110
+Neste vídeo, discutirei
+
+3
+00:00:10,110 --> 00:00:12,030
+um pouco sobre incerteza e como
+
+4
+00:00:12,030 --> 00:00:14,969
+esse poderoso conceito pode nos ajudar, como gerentes,
+
+5
+00:00:14,969 --> 00:00:16,290
+a promover o trabalho de inovação
+
+6
+00:00:16,290 --> 00:00:18,585
+diretamente ou não. Vamos começar.
+
+7
+00:00:18,585 --> 00:00:20,820
+A incerteza foi definida pela primeira vez em
+
+8
+00:00:20,820 --> 00:00:24,600
+1921 por um economista americano chamado Frank Knight.
+
+9
+00:00:24,600 --> 00:00:26,550
+Ele estava estudando na época os
+
+10
+00:00:26,550 --> 00:00:29,160
+diferentes sistemas econômicos propostos.
+
+11
+00:00:29,160 --> 00:00:31,650
+Lembre-se de que, em 1921,
+
+12
+00:00:31,650 --> 00:00:34,185
+a União Soviética tinha quatro anos
+
+13
+00:00:34,185 --> 00:00:36,150
+e o comunismo era visto por muitos como
+
+14
+00:00:36,150 --> 00:00:38,385
+uma alternativa poderosa ao capitalismo.
+
+15
+00:00:38,385 --> 00:00:40,290
+Knight pensava, no entanto,
+
+16
+00:00:40,290 --> 00:00:42,529
+que o principal fator por trás do sucesso
+
+17
+00:00:42,529 --> 00:00:44,150
+dos países capitalistas era
+
+18
+00:00:44,150 --> 00:00:46,470
+uma característica negligenciada das economias de mercado.
+
+19
+00:00:46,470 --> 00:00:49,915
+A mesma característica que o comunismo estava tentando eliminar.
+
+20
+00:00:49,915 --> 00:00:53,385
+Os mercados, ele argumentou, criam incertezas.
+
+21
+00:00:53,385 --> 00:00:54,860
+Empresas, empreendedores
+
+22
+00:00:54,860 --> 00:00:56,540
+e governos não sabem qual
+
+23
+00:00:56,540 --> 00:00:58,670
+será o próximo produto bem-sucedido.
+
+24
+00:00:58,670 --> 00:01:01,170
+Não há como prever isso matematicamente.
+
+25
+00:01:01,170 --> 00:01:03,390
+Isso porque não era uma situação de risco.
+
+26
+00:01:03,390 --> 00:01:05,900
+Quando conhecemos as distribuições de probabilidade e
+
+27
+00:01:05,900 --> 00:01:08,545
+podemos usar modelos estatísticos e matemáticos para nos ajudar.
+
+28
+00:01:08,545 --> 00:01:10,730
+Sob condições de incerteza e
+
+29
+00:01:10,730 --> 00:01:12,680
+economias de livre mercado estão sempre
+
+30
+00:01:12,680 --> 00:01:14,240
+sob condições de incerteza, a
+
+31
+00:01:14,240 --> 00:01:16,145
+matemática não pode prever o futuro.
+
+32
+00:01:16,145 --> 00:01:18,260
+Isso é o que explica as mudanças abruptas de
+
+33
+00:01:18,260 --> 00:01:20,915
+mercados que existem por causa de inovações radicais.
+
+34
+00:01:20,915 --> 00:01:22,655
+Nas economias de mercado, há
+
+35
+00:01:22,655 --> 00:01:24,440
+um grau de incerteza que permite que
+
+36
+00:01:24,440 --> 00:01:26,210
+empresas e empreendedores
+
+37
+00:01:26,210 --> 00:01:28,385
+criem novos produtos e, em troca,
+
+38
+00:01:28,385 --> 00:01:30,685
+reduzam os lucros associados a eles. A
+
+39
+00:01:30,685 --> 00:01:35,059
+incerteza foi o mecanismo que criou os verdadeiros profetas.
+
+40
+00:01:35,059 --> 00:01:36,560
+Foi assim porque
+
+41
+00:01:36,560 --> 00:01:39,170
+permitiu que os inovadores reduzissem os preços livremente,
+
+42
+00:01:39,170 --> 00:01:41,990
+enquanto Knight foi a primeira a abordar esse conceito.
+
+43
+00:01:41,990 --> 00:01:43,615
+Ele estava longe de ser o último,
+
+44
+00:01:43,615 --> 00:01:45,290
+seu trabalho era inflação para
+
+45
+00:01:45,290 --> 00:01:47,300
+acadêmicos e a incerteza se tornou
+
+46
+00:01:47,300 --> 00:01:48,770
+o conceito central para
+
+47
+00:01:48,770 --> 00:01:51,380
+entender como as organizações lidam com a inovação,
+
+48
+00:01:51,380 --> 00:01:53,285
+como os empreendedores obtêm lucros
+
+49
+00:01:53,285 --> 00:01:54,965
+e como o ambiente externo
+
+50
+00:01:54,965 --> 00:01:57,505
+influencia o comportamento e a estrutura organizacional.
+
+51
+00:01:57,505 --> 00:02:01,475
+Desde a década de 1920, o conceito foi revisado várias vezes,
+
+52
+00:02:01,475 --> 00:02:02,900
+mas suas definições originais são
+
+53
+00:02:02,900 --> 00:02:04,700
+as mais usadas atualmente.
+
+54
+00:02:04,700 --> 00:02:07,340
+Você pode estar se perguntando agora,
+
+55
+00:02:07,340 --> 00:02:08,750
+mas por que eu deveria me importar.
+
+56
+00:02:08,750 --> 00:02:10,670
+Ou trabalhando no departamento de P&D,
+
+57
+00:02:10,670 --> 00:02:12,500
+não sou gerente de inovação.
+
+58
+00:02:12,500 --> 00:02:15,440
+Mesmo que você não seja um gerente de inovação,
+
+59
+00:02:15,440 --> 00:02:17,330
+você pode e deve usar esse conceito
+
+60
+00:02:17,330 --> 00:02:19,700
+para orientar seu trabalho em sua organização.
+
+61
+00:02:19,700 --> 00:02:22,190
+A incerteza é uma característica do nosso mundo,
+
+62
+00:02:22,190 --> 00:02:23,915
+ela existe ao nosso redor.
+
+63
+00:02:23,915 --> 00:02:26,360
+Eventos repentinos e imprevisíveis podem
+
+64
+00:02:26,360 --> 00:02:28,795
+atrapalhar nossos negócios e nossas vidas.
+
+65
+00:02:28,795 --> 00:02:32,015
+Mas pouco é discutido sobre como gerenciá-lo.
+
+66
+00:02:32,015 --> 00:02:34,160
+A maioria dos gerentes prefere se concentrar no
+
+67
+00:02:34,160 --> 00:02:36,140
+que pode ser medido e em como
+
+68
+00:02:36,140 --> 00:02:37,730
+maximizar a produtividade ou a
+
+69
+00:02:37,730 --> 00:02:40,625
+lucratividade usando modelos matemáticos.
+
+70
+00:02:40,625 --> 00:02:41,910
+É fácil entender
+
+71
+00:02:41,910 --> 00:02:45,785
+por que os números favoritos das organizações são os dados concretos.
+
+72
+00:02:45,785 --> 00:02:48,740
+É difícil para empresas orientadas
+
+73
+00:02:48,740 --> 00:02:52,045
+ao controle admitir que há muita coisa que nossos modelos não conseguem prever.
+
+74
+00:02:52,045 --> 00:02:53,720
+Mas só porque você não pode prever
+
+75
+00:02:53,720 --> 00:02:55,910
+algo não significa que não possamos gerenciá-lo.
+
+76
+00:02:55,910 --> 00:02:57,410
+Lidar com a incerteza tem
+
+77
+00:02:57,410 --> 00:02:59,225
+tudo a ver com flexibilidade e aprendizado.
+
+78
+00:02:59,225 --> 00:03:00,440
+Trata-se de adotar
+
+79
+00:03:00,440 --> 00:03:03,715
+uma abordagem baseada em experimentação por tentativa e erro.
+
+80
+00:03:03,715 --> 00:03:05,554
+Os iniciantes, por exemplo,
+
+81
+00:03:05,554 --> 00:03:08,690
+geralmente enfrentam situações em que a incerteza está presente.
+
+82
+00:03:08,690 --> 00:03:11,900
+Eles não têm histórico, números de vendas,
+
+83
+00:03:11,900 --> 00:03:13,790
+taxa de sucesso em seus problemas
+
+84
+00:03:13,790 --> 00:03:14,930
+e geralmente trabalham com
+
+85
+00:03:14,930 --> 00:03:17,120
+novas tecnologias e modelos de negócios.
+
+86
+00:03:17,120 --> 00:03:19,220
+No entanto, alguns empreendedores gerenciam
+
+87
+00:03:19,220 --> 00:03:20,930
+a incerteza melhor do que outros. O
+
+88
+00:03:20,930 --> 00:03:23,900
+segredo deles é flexibilidade e aprendizado.
+
+89
+00:03:23,900 --> 00:03:26,690
+Usar a experimentação, portanto, não é
+
+90
+00:03:26,690 --> 00:03:30,095
+a ausência de um objetivo claro ou de uma estratégia bem definida.
+
+91
+00:03:30,095 --> 00:03:32,575
+Isso não significa que os dados não importem.
+
+92
+00:03:32,575 --> 00:03:34,100
+Na verdade, está muito mais perto de
+
+93
+00:03:34,100 --> 00:03:35,930
+dizer uma abordagem de método de defeito. Os
+
+94
+00:03:35,930 --> 00:03:37,640
+cientistas, como sabemos,
+
+95
+00:03:37,640 --> 00:03:39,485
+costumam lidar com incógnitas,
+
+96
+00:03:39,485 --> 00:03:42,060
+mas abordam isso com um método bem estruturado.
+
+97
+00:03:42,060 --> 00:03:45,585
+Primeiro, eles definem claramente sua hipótese e, em
+
+98
+00:03:45,585 --> 00:03:48,590
+seguida, criam uma metodologia para gerar e
+
+99
+00:03:48,590 --> 00:03:52,010
+analisar os dados que podem ajudá-los a testar essa hipótese.
+
+100
+00:03:52,010 --> 00:03:54,230
+Finalmente, eles coletam
+
+101
+00:03:54,230 --> 00:03:56,240
+, organizam e analisam cuidadosamente esses dados.
+
+102
+00:03:56,240 --> 00:03:59,225
+Gerenciar a incerteza requer uma abordagem científica.
+
+103
+00:03:59,225 --> 00:04:00,920
+Primeiro, precisamos identificar com
+
+104
+00:04:00,920 --> 00:04:03,290
+que tipo de incerteza estamos lidando.
+
+105
+00:04:03,290 --> 00:04:06,490
+Por exemplo, quando a Apple lançou seu primeiro iPhone,
+
+106
+00:04:06,490 --> 00:04:09,440
+havia incertezas técnicas e de mercado.
+
+107
+00:04:09,440 --> 00:04:11,405
+As pessoas comprarão esse produto?
+
+108
+00:04:11,405 --> 00:04:13,130
+Podemos construir esse produto?
+
+109
+00:04:13,130 --> 00:04:15,710
+Depois de identificar as principais incertezas,
+
+110
+00:04:15,710 --> 00:04:17,810
+podemos prosseguir com a criação e análise
+
+111
+00:04:17,810 --> 00:04:20,539
+dos dados de que precisamos para nos ajudar a tomar nossas decisões.
+
+112
+00:04:20,539 --> 00:04:22,670
+Na minha empresa, a CDA McAffee,
+
+113
+00:04:22,670 --> 00:04:24,710
+usamos essa abordagem o tempo todo para
+
+114
+00:04:24,710 --> 00:04:26,975
+tomar decisões em condições de incerteza.
+
+115
+00:04:26,975 --> 00:04:29,480
+Por exemplo, se você quiser saber
+
+116
+00:04:29,480 --> 00:04:30,800
+se há clientes que
+
+117
+00:04:30,800 --> 00:04:32,405
+gostam de um novo pacote ou não,
+
+118
+00:04:32,405 --> 00:04:34,820
+criamos um pequeno experimento para testá-lo.
+
+119
+00:04:34,820 --> 00:04:36,500
+Pode ser tão simples quanto
+
+120
+00:04:36,500 --> 00:04:38,630
+fazer um pequeno lote para o novo pacote,
+
+121
+00:04:38,630 --> 00:04:40,310
+continuar vendendo os antigos e depois
+
+122
+00:04:40,310 --> 00:04:42,775
+rastrear quais têm uma melhor taxa de conversão,
+
+123
+00:04:42,775 --> 00:04:44,280
+e permanecemos flexíveis.
+
+124
+00:04:44,280 --> 00:04:46,320
+Não investimos todo nosso dinheiro
+
+125
+00:04:46,320 --> 00:04:48,480
+em novas soluções de pacotes não testadas,
+
+126
+00:04:48,480 --> 00:04:50,100
+usamos pequenos investimentos,
+
+127
+00:04:50,100 --> 00:04:52,520
+coletamos dados e depois tomamos uma decisão.
+
+128
+00:04:52,520 --> 00:04:54,080
+Neste vídeo, conversamos
+
+129
+00:04:54,080 --> 00:04:56,210
+um pouco sobre como gerenciar a incerteza,
+
+130
+00:04:56,210 --> 00:04:58,680
+porque esse é um conceito-chave para o nosso curso,
+
+131
+00:04:58,680 --> 00:05:00,605
+eu queria apresentá-lo logo no início.
+
+132
+00:05:00,605 --> 00:05:02,370
+Mas não se preocupe, se ainda
+
+133
+00:05:02,370 --> 00:05:04,140
+parecer um pouco abstrato para você,
+
+134
+00:05:04,140 --> 00:05:06,050
+passaremos as próximas duas semanas
+
+135
+00:05:06,050 --> 00:05:08,495
+discutindo casos e técnicas específicos
+
+136
+00:05:08,495 --> 00:05:09,950
+para nos ajudar a gerenciar
+
+137
+00:05:09,950 --> 00:05:11,975
+projetos de inovação e riscos de incerteza.
+
+138
+00:05:11,975 --> 00:05:13,860
+Nos vemos lá.

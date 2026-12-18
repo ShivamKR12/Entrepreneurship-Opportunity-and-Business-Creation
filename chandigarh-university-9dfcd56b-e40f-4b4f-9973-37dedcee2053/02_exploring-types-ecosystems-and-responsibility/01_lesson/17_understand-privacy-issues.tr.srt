@@ -1,0 +1,343 @@
+1
+00:00:00,220 --> 00:00:03,300
+Tekrar merhaba. Ben Michael.
+
+2
+00:00:03,300 --> 00:00:06,100
+Beni daha önceki bir kurstan hatırlayabilirsin.
+
+3
+00:00:07,760 --> 00:00:10,980
+Jason'ın gizlilik endişeleri hakkında daha fazla konuşması için kısaca dolduruyorum.
+
+4
+00:00:10,980 --> 00:00:13,480
+Hazır mısın? Hadi başlayalım.
+
+5
+00:00:16,520 --> 00:00:20,000
+Veri toplamak için kullanıcı izni almanın ne kadar önemli olduğunu öğrendiğinizi son videoda hatırlıyor musunuz?
+
+6
+00:00:20,000 --> 00:00:22,960
+İyi, rızalarını verme
+
+7
+00:00:22,960 --> 00:00:24,780
+yetenekleri sınırlı olan
+
+8
+00:00:24,780 --> 00:00:27,920
+veya özel gizlilik endişeleri olan belirli insan grupları vardır.
+
+9
+00:00:27,920 --> 00:00:31,300
+Bu gruplara savunmasız popülasyonlar denir.
+
+10
+00:00:31,300 --> 00:00:33,480
+Savunmasız nüfusların yer
+
+11
+00:00:33,480 --> 00:00:35,700
+leşik bir listesi yoktur ve insanlar
+
+12
+00:00:35,700 --> 00:00:38,450
+farkında olmadığınız güvenlik açıklarına sahip olabilir. Yapt@@
+
+13
+00:00:38,450 --> 00:00:40,300
+ığınız
+
+14
+00:00:42,160 --> 00:00:43,600
+araştırma türüne ve
+
+15
+00:00:43,600 --> 00:00:45,920
+etkileşimde bulunduğunuz çeşitli kültürlere bağlı olarak farklı popülasyonlar savunmasız olabilir. Savun@@
+
+16
+00:00:48,220 --> 00:00:52,200
+masız olarak kabul edilebilecek bazı popülasyonlar arasında küçükler, engelli
+
+17
+00:00:52,200 --> 00:00:53,820
+insanlar, yaşlı
+
+18
+00:00:53,820 --> 00:00:55,980
+insanlar, şu anda hapsedilen insanlar
+
+19
+00:00:55,980 --> 00:00:57,900
+ve LGBTQIA+ topluluğ
+
+20
+00:00:57,900 --> 00:01:01,560
+unun üyesi olan bireyler bulunur.
+
+21
+00:01:01,560 --> 00:01:03,460
+Savun
+
+22
+00:01:03,460 --> 00:01:05,260
+masız katılımcılarla araştırma yapmayı planlıyorsanız,
+
+23
+00:01:05,260 --> 00:01:09,380
+bir araştırma uzmanına
+
+24
+00:01:09,380 --> 00:01:11,280
+etik kalmak ve
+
+25
+00:01:11,280 --> 00:01:14,400
+gizlilik yasası ve yönergelerine uygun olmak için hangi ek adımları atmanız gerektiğini sorun.
+
+26
+00:01:14,400 --> 00:01:17,680
+Savunmasız popülasyonları dikkate
+
+27
+00:01:17,680 --> 00:01:21,540
+almanın yanı sıra,
+
+28
+00:01:21,540 --> 00:01:24,270
+üç ana endişeyi içeren araştırma verilerinin güvenliğini de dikkate almamız gerekiyor.
+
+29
+00:01:24,270 --> 00:01:27,080
+İlk endişe veri kaydıdır.
+
+30
+00:01:27,080 --> 00:01:29,360
+Çalışmanızı ve
+
+31
+00:01:29,360 --> 00:01:31,000
+sonuçlarınızı
+
+32
+00:01:31,000 --> 00:01:33,520
+UX araştırma standartlarıyla tutarlı bir şekilde belgelemek önemlidir.
+
+33
+00:01:33,520 --> 00:01:36,000
+Tutarlı dokümantasyon,
+
+34
+00:01:38,040 --> 00:01:40,720
+gelecekteki çalışmaların sonuçlarını karşılaştırmayı kolaylaştırır ve bir
+
+35
+00:01:40,720 --> 00:01:44,000
+denetim durumunda sizi ve şirketinizi korumaya yardımcı olur.
+
+36
+00:01:44,000 --> 00:01:48,420
+Denetim,
+
+37
+00:01:48,420 --> 00:01:50,920
+insanları içeren araştırmanın
+
+38
+00:01:50,920 --> 00:01:54,200
+etik olduğunu ve çalışma protokolünü takip ettiğini incelemek ve doğrulamak için dış bir tarafın incelemesidir..
+
+39
+00:01:54,200 --> 00:01:57,420
+İkinci endişe veri depolamadır.
+
+40
+00:01:57,420 --> 00:02:00,980
+Bu, verilerinizin bilgisayar korsanlığına ve
+
+41
+00:02:02,440 --> 00:02:05,215
+fiziksel hasara karşı güvenli bir şekilde tutulduğundan emin olmakla ilgilidir.
+
+42
+00:02:05,215 --> 00:02:08,040
+Üçüncü endişe veri saklamadır.
+
+43
+00:02:08,040 --> 00:02:10,820
+Bu durumda sak
+
+44
+00:02:10,820 --> 00:02:14,520
+lama, sizin ve şirketinizin araştırma verilerini ne kadar süre tuttuğunuz anlamına gelir.
+
+45
+00:02:14,520 --> 00:02:18,640
+Bazı şirketler kayıtların tutulduğu süreyi sınırlar.
+
+46
+00:02:18,640 --> 00:02:21,640
+Diğer durumlarda,
+
+47
+00:02:23,820 --> 00:02:25,500
+belirli bir süre kayıtların tutulmasına ilişkin düzenlemelere uymanız gerekebilir.
+
+48
+00:02:25,500 --> 00:02:27,900
+Son olarak, çalıştığınız şirket
+
+49
+00:02:27,900 --> 00:02:30,600
+le, şirketten ayrılırsanız
+
+50
+00:02:32,040 --> 00:02:35,200
+araştırma verilerini kimin tuttuğunu belirleyen bir anlaşmanız olmalıdır.
+
+51
+00:02:35,200 --> 00:02:39,280
+Şimdi birkaç özel gizlilik endişesine değindiğimize göre, giz
+
+52
+00:02:39,280 --> 00:02:41,240
+liliği
+
+53
+00:02:41,240 --> 00:02:43,580
+korumak için kullanabileceğiniz birkaç araca göz atalım.
+
+54
+00:02:43,580 --> 00:02:46,890
+Bunlardan ilki kimlikten çıkarmadır.
+
+55
+00:02:46,890 --> 00:02:51,470
+Kimlik kaldırma, bir
+
+56
+00:02:51,470 --> 00:02:55,070
+çalışma sırasında topladığınız kullanıcının verilerinden herhangi bir tanımlayıcı bilgiyi kaldırmaktır.
+
+57
+00:02:55,070 --> 00:02:58,370
+Örneğin, ekiple içgörüleri paylaşırken, bir katılımc
+
+58
+00:02:58,370 --> 00:03:01,630
+ıya adına göre bir alıntı atfetmek yerine, Katıl
+
+59
+00:03:01,630 --> 00:03:03,800
+ımcı 1 diyebilir
+
+60
+00:03:03,800 --> 00:03:06,520
+ve tüm zamirleri bunlarla değiştirebilirsiniz.
+
+61
+00:03:06,520 --> 00:03:08,530
+Bu,
+
+62
+00:03:08,530 --> 00:03:11,030
+katılımcıyla ilgili
+
+63
+00:03:11,030 --> 00:03:12,970
+diğer kişilerle paylaşılan tanımlanabilir bilgi miktarını azaltmaya yardımcı olabilir.
+
+64
+00:03:12,970 --> 00:03:14,990
+Diğer bir seçenek de
+
+65
+00:03:14,990 --> 00:03:17,710
+katılımcıların kendi hayali isimlerini seçmelerine izin vermektir.
+
+66
+00:03:17,710 --> 00:03:20,230
+Bu, Katıl
+
+67
+00:03:20,230 --> 00:03:22,800
+ımcı 1 gibi katılımcıları numaralandırmak yerine insan unsurunun korunmasına yardımcı olur.
+
+68
+00:03:22,800 --> 00:03:24,910
+İkinci araç,
+
+69
+00:03:24,910 --> 00:03:27,050
+kendi verilerinizi ve şirketinizin verilerini korumaya yardımcı olur.
+
+70
+00:03:27,050 --> 00:03:30,825
+Buna ifşa etmezlik sözleşmesi veya NDA denir.
+
+71
+00:03:30,825 --> 00:03:34,030
+Bir gizlilik sözleşmesi, bir tarafa
+
+72
+00:03:35,750 --> 00:03:38,210
+fikirlerini çalan başka bir tarafa karşı yasal koruma sağlayan bir sözleşmedir.
+
+73
+00:03:38,210 --> 00:03:40,430
+Araştırma katılımcılarınıza yeni bir
+
+74
+00:03:40,430 --> 00:03:43,150
+ürünü veya yeni bir özelliği test ettirdiğ
+
+75
+00:03:43,150 --> 00:03:44,510
+inizde, herkese açık olmadan
+
+76
+00:03:44,510 --> 00:03:46,270
+önce bir şeyi deneyimlemelerine izin veriyorsunuz.
+
+77
+00:03:46,270 --> 00:03:49,730
+Bu sizi fikirlerinizi çalma riskine sokar.
+
+78
+00:03:49,730 --> 00:03:52,030
+Ancak, katılımcılarınızın çalışmanız başlamadan
+
+79
+00:03:52,030 --> 00:03:55,430
+önce gizlilik anlaşmaları imzalamalarını sağlar
+
+80
+00:03:55,430 --> 00:03:58,530
+sanız, bu riske karşı yasal korumanız olur.
+
+81
+00:03:58,530 --> 00:04:00,430
+NDA bir sözleşmedir,
+
+82
+00:04:00,430 --> 00:04:02,430
+ve eğer birisi bu sözleşmeyi bozar
+
+83
+00:04:02,430 --> 00:04:03,950
+sa, fikrin
+
+84
+00:04:03,950 --> 00:04:05,670
+izin kaybını
+
+85
+00:04:05,670 --> 00:04:07,430
+ve fikrin çalındığı için kaybetmiş olabileceğiniz herhangi bir kârı
+
+86
+00:04:07,430 --> 00:04:10,430
+size tazmin etmesi gerekebilir.

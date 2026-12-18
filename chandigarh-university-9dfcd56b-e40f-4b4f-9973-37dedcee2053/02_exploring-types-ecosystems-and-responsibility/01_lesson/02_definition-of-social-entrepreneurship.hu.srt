@@ -1,0 +1,823 @@
+1
+00:00:00,100 --> 00:00:04,010
+Üdvözöljük újra a szociális vállalkozói tevékenységről szóló MOOC-ban. A
+
+2
+00:00:04,010 --> 00:00:08,070
+nevem Kai Hockerts, és nagyon örülök, hogy újra itt vagy ezen a héten. Kic@@
+
+3
+00:00:08,070 --> 00:00:12,030
+sit féltem, hogy megijesztettük Önt azzal a vázlattal, amelyet a
+
+4
+00:00:12,030 --> 00:00:17,070
+múlt héten adtunk Önnek, amelyben azt javasoljuk, hogy a
+
+5
+00:00:17,070 --> 00:00:22,470
+következő 15 héten belül ténylegesen indítson szociális vállalkozást.
+
+6
+00:00:22,470 --> 00:00:26,020
+Amit a bevezető hét alatt tettünk, néhány szociális vállalkoz
+
+7
+00:00:26,020 --> 00:00:28,670
+ót mutatunk be.
+
+8
+00:00:28,750 --> 00:00:32,160
+Találkoztunk Andreas Møllerrel, aki
+
+9
+00:00:32,160 --> 00:00:39,220
+Bangura Bags nevű szociális vállalkozást indított, amely pénzt gyűjt a Sierra Leone-i Masanga Kórház számára.
+
+10
+00:00:39,320 --> 00:00:43,560
+Ester Barinaga kollégámtól is hallottunk, aki részt vett egy své
+
+11
+00:00:43,560 --> 00:00:47,470
+dországi társadalmi innovációs projektben, amely segíti a falfestmények festését és
+
+12
+00:00:47,470 --> 00:00:50,200
+ezáltal a közösségek összehozatalát.
+
+13
+00:00:50,200 --> 00:00:52,850
+És találkoztunk Johanna Mairrel,
+
+14
+00:00:52,850 --> 00:00:56,510
+a Stanford Social Innovation Review szerkesztőjével.
+
+15
+00:00:56,580 --> 00:01:00,110
+Most ezek a különböző történetek megmutatták Ön
+
+16
+00:01:00,310 --> 00:01:04,210
+nek, hogy a szociális vállalkozói szellem számos különböző módon használható.
+
+17
+00:01:04,970 --> 00:01:11,940
+Valójában itt jött be a múlt heti szakértői értékelési vizsga feladat.
+
+18
+00:01:11,940 --> 00:01:15,509
+Amikor megkértük Önt, hogy határozza meg, mi a véleménye a szociális vállalkozásról.
+
+19
+00:01:15,509 --> 00:01:21,169
+Nagyon remélem, hogy szánta időt arra, hogy feltöltsön néhány ötletet arról, amit
+
+20
+00:01:21,169 --> 00:01:23,210
+társadalmi vállalkozásnak tart.
+
+21
+00:01:23,210 --> 00:01:26,890
+És remélhetőleg Ön is visszatért, hogy megnézze és
+
+22
+00:01:26,890 --> 00:01:29,440
+értékelje kollégái néhány beadványát. A@@
+
+23
+00:01:29,440 --> 00:01:33,480
+hogy a múlt héten mondtam, ez nem annyira a végső bizonyítványra vonatkozik, hanem
+
+24
+00:01:33,480 --> 00:01:37,510
+inkább a saját tanulási folyamatának segítségére.
+
+25
+00:01:37,510 --> 00:01:39,310
+Hogy segítsünk felkészülni
+
+26
+00:01:39,310 --> 00:01:41,990
+azokra a vitákra, amelyeket minden héten folytatunk.
+
+27
+00:01:41,990 --> 00:01:45,930
+Tehát, ha nem szántál időt a múlt héten a szakértői értékelési vizsgára,
+
+28
+00:01:45,930 --> 00:01:50,109
+kérjük, próbáljon egy kis időt szánni a következő hetekben.
+
+29
+00:01:50,460 --> 00:01:51,220
+Gyere vissza,
+
+30
+00:01:51,220 --> 00:01:56,150
+nézd meg, mit írtak kollégái, értékelje beadványaikat.
+
+31
+00:01:56,150 --> 00:02:00,250
+Ezen a héten egy olyan beszélgetéssel kezdjük, amelyen
+
+32
+00:02:00,250 --> 00:02:06,050
+hallgatóink beszélnek arról a kérdésről, hogy hogyan kell meghatározni a szociális vállalkozást.
+
+33
+00:02:06,050 --> 00:02:09,650
+Tehát egy kicsit meghallgathatjuk, mit tartanak társadalmi vállalkozásnak, és hogy
+
+34
+00:02:09,650 --> 00:02:14,189
+ezek a nézetek hogyan ellentétben állnak egymással.
+
+35
+00:02:14,750 --> 00:02:19,070
+Ezt követően számos meghatározást adok a szociális vállalkozásról, és meg
+
+36
+00:02:19,070 --> 00:02:22,530
+mutatom, miben különböznek egymástól, és miért fontos ez.
+
+37
+00:02:23,160 --> 00:02:27,050
+Ezt követően számos vendégelőadónk lesz.
+
+38
+00:02:27,150 --> 00:02:31,510
+És akkor már elkezdjük a projektmunkánkat.
+
+39
+00:02:31,530 --> 00:02:36,220
+Ebből a célból egy különösen érdekes projektem van, amely
+
+40
+00:02:36,220 --> 00:02:39,500
+közel áll a szívemhez, és a Hét napos Kihívás néven hívják.
+
+41
+00:02:39,500 --> 00:02:42,344
+Most, ha ezen a héten nincs sok időd a videók megtekintésére,
+
+42
+00:02:42,344 --> 00:02:46,802
+kérjük, nézze meg a Seven Day Challenge videót.
+
+43
+00:02:46,802 --> 00:02:49,950
+Úgy gondolom, hogy ez a hét legfontosabb része.
+
+44
+00:02:50,060 --> 00:02:53,170
+A Hét napos kihívásban, arra kérjük Önt, hogy tegye meg ezt.
+
+45
+00:02:53,170 --> 00:02:57,280
+Először csatlakozzon csoportokba más MOOC résztvevőivel együtt.
+
+46
+00:02:57,280 --> 00:03:00,270
+Másodszor, kezdje el kutatni egy társadalmi ügyet, és
+
+47
+00:03:00,270 --> 00:03:04,876
+indítson online tudatossági kampányt ebben a kérdésben.
+
+48
+00:03:04,876 --> 00:03:09,370
+Negyedszer, még akkor is, ha jelenleg nem tervezi szociális vállalkozás indítását,
+
+49
+00:03:09,370 --> 00:03:13,200
+kérjük, csatlakozzon az egyik ilyen csoporthoz, és vegyen részt kis módon.
+
+50
+00:03:13,510 --> 00:03:17,710
+A videókat ezen a héten két feladattal fejezzük be.
+
+51
+00:03:17,710 --> 00:03:20,920
+Először is, a szakértői értékelési vizsga.
+
+52
+00:03:21,310 --> 00:03:25,720
+Másodszor, ezen a héten az opcionális esetfeladatokkal kezdjük.
+
+53
+00:03:25,720 --> 00:03:29,520
+Ne feledje, hogy az esetfeladatokhoz nincs benyújtás.
+
+54
+00:03:29,520 --> 00:03:33,410
+Csak annyit kérünk, hogy figyelje az ügy szervezését és
+
+55
+00:03:33,410 --> 00:03:36,090
+átgondolja az előkészítő kérdéseket.
+
+56
+00:03:36,540 --> 00:03:39,780
+Ez felkészíti Önt a jövő héten folytatandó ügyvitákra.
+
+57
+00:03:40,120 --> 00:03:44,230
+Az e heti ügyfeladat két Ashoka és
+
+58
+00:03:44,230 --> 00:03:49,120
+Unlimited nevű szervezettel foglalkozik, amelyek mindkettő szociális vállalkozókkal dolgozik.
+
+59
+00:03:49,120 --> 00:03:50,910
+Azonban, amint látni fogja,
+
+60
+00:03:50,910 --> 00:03:54,950
+különböző elképzeléseik vannak arról, hogy mi a társadalmi vállalkozó.
+
+61
+00:03:54,950 --> 00:03:59,562
+Rövid interjúkat
+
+62
+00:03:59,962 --> 00:04:01,660
+nézhet meg az Ashoka és az Unlimited embereivel, hogy első kézből képet kapjon arról,
+
+63
+00:04:01,660 --> 00:04:05,190
+hogyan közelítik meg a társadalmi vállalkozás kérdését.
+
+64
+00:04:05,560 --> 00:04:10,582
+De most beszéljünk a múlt heti szakértői értékelési vizsgáról.
+
+65
+00:04:10,582 --> 00:04:14,532
+Kezdjük azzal, hogy meghallgatjuk, mit mondanak a
+
+66
+00:04:14,532 --> 00:04:19,051
+Copenhagen Business School hallgatóink a vizsgakérdésről, nevezetesen,
+
+67
+00:04:19,051 --> 00:04:21,920
+hogyan lehet meghatározni a szociális vállalkozást?
+
+68
+00:04:21,920 --> 00:04:24,830
+>> Azt hiszem, az egyének szociális vállalkozók lehetnek.
+
+69
+00:04:24,830 --> 00:04:30,400
+És úgy gondolom, hogy a szociális vállalkozások is
+
+70
+00:04:30,400 --> 00:04:35,170
+olyan szervezetek, amelyek üzleti eszközök alkalmazásával próbálnak társadalmi változást elérni. Tehát úgy gondol@@
+
+71
+00:04:35,170 --> 00:04:41,643
+om, hogy a megszerzett jövedelmet társadalmi célok elérésére használják fel,
+
+72
+00:04:41,643 --> 00:04:44,701
+azt hiszem, ez határozza meg a szociális vállalkozást.
+
+73
+00:04:44,701 --> 00:04:45,340
+>> Mm-hm.
+
+74
+00:04:45,340 --> 00:04:48,620
+>> De egyetértek azzal is, hogy a nagy szervezet nélküli egyének
+
+75
+00:04:48,620 --> 00:04:52,010
+szociális vállalkozók lehetnek.
+
+76
+00:04:52,010 --> 00:04:56,550
+>> Különbséget kell tenni a szociális vállalkozók és a
+
+77
+00:04:56,550 --> 00:04:58,100
+szociális vállalkozások között.
+
+78
+00:04:58,100 --> 00:05:02,190
+Ha nincsenek formális struktúráink, akkor van egy szociális vállalkozónk, ha
+
+79
+00:05:02,190 --> 00:05:05,610
+formális formális struktúrák vannak, akkor társadalmi vállalkozás lehet.
+
+80
+00:05:05,610 --> 00:05:07,420
+Mit gondolsz?
+
+81
+00:05:07,420 --> 00:05:11,260
+>> Úgy gondolom, hogy bár másként címkézünk, amint
+
+82
+00:05:11,260 --> 00:05:17,920
+azt említetted, mindannyian egy nagy emberből állnak, akik problémákat látnak és változást akarnak teremteni.
+
+83
+00:05:17,920 --> 00:05:20,970
+És csak meghatározzuk, hogy melyik szinten vagyunk.
+
+84
+00:05:21,570 --> 00:05:25,770
+És nem vagyok biztos benne, hogy szociális vállalkozónak nevezném az egy
+
+85
+00:05:25,770 --> 00:05:27,280
+ént, attól függ, hogy mit csinál.
+
+86
+00:05:27,280 --> 00:05:31,500
+De ez számomra maga a vállalkozó szó meghatározása is.
+
+87
+00:05:31,500 --> 00:05:33,277
+Mikor vagy vállalkozó?
+
+88
+00:05:33,277 --> 00:05:35,800
+És nem értek egyet azzal, hogy vállalkozó vagy csak azért, mert
+
+89
+00:05:35,800 --> 00:05:42,010
+jövedelmet termelsz, vagy valamit csinálsz a helyi társadalomban.
+
+90
+00:05:42,310 --> 00:05:45,740
+Úgy gondolom, hogy tényleg ahhoz, hogy vállalkozó legyünk,
+
+91
+00:05:45,740 --> 00:05:48,210
+valami innovatív dolgot kell tennünk.
+
+92
+00:05:48,410 --> 00:05:53,130
+És valami újdonság, amit még nem láttunk igazán, vagy új kontextusban.
+
+93
+00:05:53,130 --> 00:05:55,419
+Tehát a változás megteremtésének új módja.
+
+94
+00:05:55,810 --> 00:06:00,350
+És ez mind egy normál vállalkozó számára, hanem a szociális vállalkozó számára is.
+
+95
+00:06:00,350 --> 00:06:05,270
+Azt hiszem, amit említettél számomra és a meghatározásom módjára,
+
+96
+00:06:05,270 --> 00:06:10,520
+valószínűleg csak egy nagyszerű ember lenne. H
+
+97
+00:06:13,290 --> 00:06:14,750
+ogy hívják?
+
+98
+00:06:15,250 --> 00:06:19,170
+Nagy elismerés annak,
+
+99
+00:06:22,530 --> 00:06:25,230
+hogy mi történik körülöttük, kinek van ez a kezdeményezése, kezdeményezés érzése és ki akar változást teremteni a helyi társadalomban, de valószínűleg soha nem jutnak el ezen túl.
+
+100
+00:06:25,230 --> 00:06:28,823
+Tehát soha nem fognak szociális vállalkozást indító szociális vállalkozóvá vál
+
+101
+00:06:29,023 --> 00:06:30,736
+ni.
+
+102
+00:06:30,936 --> 00:06:34,896
+Nem gondoljátok, hogy ez a fajta definíció veszélyt jelent azokra az
+
+103
+00:06:34,896 --> 00:06:39,540
+emberekre, akik nem igazán akarnak jól dolgozni, a társadalom számára, a
+
+104
+00:06:39,540 --> 00:06:44,890
+helyett, hogy arra ösztönözze őket, hogy csak folytatják, felismerjék őket?
+
+105
+00:06:45,290 --> 00:06:47,940
+>> Felismerés egészen végig.
+
+106
+00:06:47,940 --> 00:06:50,230
+Csak nem határoznám meg őket szociális vállalkozóként.
+
+107
+00:06:50,230 --> 00:06:53,350
+De azt hiszem, sokan, akik valójában ezeket a projekteket végzik,
+
+108
+00:06:53,350 --> 00:06:55,510
+nem tekintik magukat társadalmi vállalkozónak.
+
+109
+00:06:55,510 --> 00:06:58,860
+Sokan nem is gondolkodnak azon a kifejezésekre, amelyeket használunk, vagy
+
+110
+00:06:58,860 --> 00:07:01,560
+a feltüntetett címkékre.
+
+111
+00:07:01,560 --> 00:07:04,220
+Csak tudják, hogy azért csinálnak valamit, mert problémát lát
+
+112
+00:07:04,220 --> 00:07:09,506
+nak, és megoldást akarnak találni rá, különösen, ha ez csak egyéni.
+
+113
+00:07:09,506 --> 00:07:12,540
+Aztán eljutsz azokhoz a vállalkozásokhoz, ahol szervezettebb struktúrád van,
+
+114
+00:07:12,540 --> 00:07:14,780
+és elkezdi felismerni, hogy szerepünk van.
+
+115
+00:07:14,780 --> 00:07:17,600
+Összejöttünk, hogy a legerősebb csapatot hozzuk létre,
+
+116
+00:07:17,600 --> 00:07:23,220
+hogy valójában több embert érjünk el, és remélhetőleg nagyobb hatással leszünk.
+
+117
+00:07:23,220 --> 00:07:26,120
+És akkor megvan a teljes struktúra, támogatási struktúra ez
+
+118
+00:07:26,120 --> 00:07:29,904
+eknek a vállalkozásoknak is, ahol például teljes finanszírozással rendelkezik.
+
+119
+00:07:29,904 --> 00:07:33,900
+Mint például: Unlimited és Ashoka, aki bemegy, és
+
+120
+00:07:33,900 --> 00:07:36,180
+például Ashoka esetében válasszon ki valakit, egy fickót, és azt mondja: Tény
+
+121
+00:07:36,180 --> 00:07:40,350
+leg láthatjuk, hogy amit csinálsz, változást hoz létre.
+
+122
+00:07:40,350 --> 00:07:44,188
+Tehát ezt támogatni akarjuk, hogy ne kelljen aggódnia minden más miatt a világon.
+
+123
+00:07:44,188 --> 00:07:47,100
+Most, megadjuk a finanszírozást, és terjesszük el ezt.
+
+124
+00:07:47,170 --> 00:07:49,860
+>> A szociális vállalkozás meghatározásainak
+
+125
+00:07:49,960 --> 00:07:54,870
+mérlegelésekor két dimenziót kell figyelembe vennünk.
+
+126
+00:07:55,070 --> 00:08:00,470
+A szociális vállalkozás módja és az elemzés szintje.
+
+127
+00:08:01,180 --> 00:08:05,270
+Először is nézzük meg az elemzés három szintjét.
+
+128
+00:08:06,240 --> 00:08:11,018
+Egyéni szinten a szociális
+
+129
+00:08:17,991 --> 00:08:22,560
+vállalkozói szellem olyan szociális vállalkozókra utal, akiket olyan emberekként definiálnak, akik vállalkozói szellemet használnak a társadalmi változás elérése érdekében. Szervez@@
+
+130
+00:08:23,080 --> 00:08:27,973
+eti szinten a szociális vállalkozások olyan
+
+131
+00:08:27,973 --> 00:08:34,599
+szervezetekre utalnak, amelyek üzleti eszközöket alkalmaznak a társadalmi célok elérése érdekében.
+
+132
+00:08:35,299 --> 00:08:38,697
+Harmadszor, szervezeti szinten a társadalmi hatású
+
+133
+00:08:38,697 --> 00:08:45,798
+befektetők és a szociális inkubátor hálózatok tőkét és
+
+134
+00:08:45,798 --> 00:08:48,929
+tanácsokat nyújtanak a szociális vállalkozói induló vállalkozások számára.
+
+135
+00:08:50,080 --> 00:08:54,910
+Másodszor, a szociális vállalkozói szellem két módját különböztethetjük meg.
+
+136
+00:08:55,210 --> 00:09:01,540
+A szociális vállalkozás mód a szociális
+
+137
+00:09:01,540 --> 00:09:05,909
+vállalkozások alapítására, irányítására és növekedésére utal.
+
+138
+00:09:06,180 --> 00:09:08,530
+A mindennapi gyakorlatban a
+
+139
+00:09:08,530 --> 00:09:13,800
+vállalkozót olyan személynek tekintenénk, aki kisvállalkozást indít vagy vezet.
+
+140
+00:09:14,300 --> 00:09:19,080
+Így, ha pékséget nyit, vállalkozónak tekintendő.
+
+141
+00:09:19,880 --> 00:09:21,580
+Ezt a logikát követve a
+
+142
+00:09:21,580 --> 00:09:27,130
+kis szociális vállalkozások alapítói és vezetői szociális vállalkozóknak tekinthetők.
+
+143
+00:09:28,570 --> 00:09:36,460
+A szociális vállalkozás második módját szociális innovációs módnak nevezik.
+
+144
+00:09:37,190 --> 00:09:40,330
+Joseph Schumpeter munkájára támaszkodik.
+
+145
+00:09:41,030 --> 00:09:46,029
+Schumpeter szerint nem elég saját vállalkozást indítani.
+
+146
+00:09:47,229 --> 00:09:50,869
+Valójában ahhoz, hogy vállalkozó legyen, meg
+
+147
+00:09:50,869 --> 00:09:56,000
+kell azonosítania egy korábban kiaknázatlan lehetőséget.
+
+148
+00:09:56,200 --> 00:10:01,695
+Ennek megfelelően a társadalmi innovációs módot figyelembe veszik a köz
+
+149
+00:10:01,795 --> 00:10:07,814
+javak létrehozására irányuló lehetőségek felfedezésével és fenntartható kiaknázásával a
+
+150
+00:10:07,814 --> 00:10:15,146
+piaci és nem piaci környezetben egyensúlytalanságok kialakulása révén.
+
+151
+00:10:17,043 --> 00:10:22,251
+A társadalmi innovációs módban tehát három dologra van szükségünk.
+
+152
+00:10:23,854 --> 00:10:29,518
+A köz
+
+153
+00:10:29,518 --> 00:10:35,510
+javak létrehozására vonatkozó korábban azonosítatlan lehetőségek felfedezése a társadalmi vállalkozókat találékonyságra kötelezi.
+
+154
+00:10:37,061 --> 00:10:41,981
+Ennek a lehetőségnek a fenntartható kiaknázása megkövet
+
+155
+00:10:41,981 --> 00:10:45,815
+eli, hogy találjanak egy olyan pénzügyileg életképes üzleti modellt, amely
+
+156
+00:10:45,815 --> 00:10:49,584
+lehetővé teszi számukra az ötlet pénzügyi támogatását.
+
+157
+00:10:50,384 --> 00:10:55,224
+És végül, az egyensúlyhiány kialakulása azt jelenti,
+
+158
+00:10:55,224 --> 00:10:58,379
+hogy a szociális vállalkozók, Schumpeter értelemben,
+
+159
+00:10:59,279 --> 00:11:03,412
+zavarokat okoznak piaci és nem piaci környezetükben az
+
+160
+00:11:04,212 --> 00:11:08,850
+által, hogy társaikat elképzeléseik másolására és megismétlésére kezdeményezik.
+
+161
+00:11:08,850 --> 00:11:11,400
+Hadd mondjak itt egy példát.
+
+162
+00:11:11,400 --> 00:11:17,080
+Biztos vagyok benne, hogy hallott már Muhammad Yunus professzorról, a
+
+163
+00:11:17,080 --> 00:11:22,230
+Grameen Bank alapítójáról, egy bangladesi mikrofinanszírozási szociális vállalkozás alapítójáról.
+
+164
+00:11:22,930 --> 00:11:26,440
+Yunus professzor Nobel-békedíjat kapott,
+
+165
+00:11:26,440 --> 00:11:32,390
+mert hozzájárult a mikrofinanszírozáshoz.
+
+166
+00:11:32,880 --> 00:11:37,590
+Tekintsük ezt a példát mind a szociális vállalkozás szempontjából, mind
+
+167
+00:11:37,590 --> 00:11:39,900
+a társadalmi innováció szempontjából.
+
+168
+00:11:40,246 --> 00:11:44,742
+Megkapta-e Muhammad Yunus Nobel-díjat, mert elindította
+
+169
+00:11:44,742 --> 00:11:49,857
+, irányította és fejlesztette a Grameen Bank nevű szociális vállalkozást?
+
+170
+00:11:50,857 --> 00:11:53,500
+Nem hinném.
+
+171
+00:11:53,950 --> 00:11:57,230
+Véleményem szerint azért kapta meg a díjat, mert
+
+172
+00:11:57,230 --> 00:12:02,250
+világszerte oly sok embert inspirált munkája.
+
+173
+00:12:02,550 --> 00:12:09,030
+A Grameen Bank modellt számos országban másolták és megismételték.
+
+174
+00:12:09,510 --> 00:12:13,099
+Ma olyan nonprofit bankok, mint a Deutsche Bank vagy a
+
+175
+00:12:13,199 --> 00:12:17,850
+Société Générale, befektettek a mikrofinanszírozásba.
+
+176
+00:12:17,950 --> 00:12:22,740
+Ugyanakkor a mikrofinanszírozási ötlet forradalmasította az olyan fejlesztési
+
+177
+00:12:22,740 --> 00:12:30,390
+szervezeteket, mint a Világbank vagy a DANIDA, a dán segélyszervezet.
+
+178
+00:12:31,180 --> 00:12:36,360
+Muhammad Yunus egyaránt szociális vállalkozást indított, és
+
+179
+00:12:36,360 --> 00:12:39,630
+globális társadalmi innovációt indított el. Ne
+
+180
+00:12:40,030 --> 00:12:45,549
+feledje azonban, hogy valójában nem kell mindkettőt megtennie.
+
+181
+00:12:45,560 --> 00:12:48,320
+Nem minden szociális vállalkozás innovatív,
+
+182
+00:12:48,320 --> 00:12:53,840
+és nem minden társadalmi innovátor indít szociális vállalkozásokat.
+
+183
+00:12:54,620 --> 00:12:59,560
+Hadd mondjak egy
+
+184
+00:12:59,560 --> 00:13:02,590
+példát arra, hogy miért számít a különbség a szociális vállalkozási mód és a társadalmi innovációs mód között.
+
+185
+00:13:02,990 --> 00:13:08,520
+A 90-es években a Greenpeace környezetvédelmi aktivista szervezet kifejlesztette a Greenfreeze nevű
+
+186
+00:13:08,520 --> 00:13:15,110
+környezetbarát hűtőszekrény-technológiát.
+
+187
+00:13:15,970 --> 00:13:21,495
+A kelet-német Foron gyártó kifejlesztett egy prototípust, és
+
+188
+00:13:21,495 --> 00:13:27,600
+reklámozásával a Greenpeace segített a Foronnak 70 000 előrendelés megszerzésében.
+
+189
+00:13:27,600 --> 00:13:32,340
+Foron gyorsan a német szociális vállalkozások poszterfiújává vált.
+
+190
+00:13:32,940 --> 00:13:36,870
+Forradalmi új zöld technológiával rendelkezett.
+
+191
+00:13:36,870 --> 00:13:42,340
+Munkahelyeket teremtett Kelet-Németország magas munkanélküliségi régiójában,
+
+192
+00:13:42,340 --> 00:13:45,510
+és pénzügyileg vonzó termékkel rendelkezett.
+
+193
+00:13:46,030 --> 00:13:50,620
+Amikor azonban a Greenpeace
+
+194
+00:13:50,620 --> 00:13:57,710
+nyilvánosságra hozta a Greenfreeze technológiát, sok versenytárs követte a példát, és a Foron végül csődbe
+
+195
+00:13:57,710 --> 00:14:02,520
+ment, miután elvesztette fő differenciálási előnyét.
+
+196
+00:14:02,910 --> 00:14:08,515
+Napjainkban több mint 300 millió hűtőszekrény használja a Greenfreeze technológiát.
+
+197
+00:14:08,515 --> 00:14:14,330
+Európában, Ázsiában és Dél-Amerikában olyan vezető márkák értékesítették őket, mint a
+
+198
+00:14:14,330 --> 00:14:20,320
+Whirlpool, a Bosch, a Haier, a Panasonic, az LG, a Miele, az Electrolux és a Siemens.
+
+199
+00:14:20,610 --> 00:14:25,538
+Sikernek vagy kudarcnak kell tekintenünk a Foron történetét?
+
+200
+00:14:25,690 --> 00:14:30,199
+Szociális vállalkozási mód szempontjából a Foron kudarcot vallott.
+
+201
+00:14:30,860 --> 00:14:33,810
+Társadalmi innovációs mód szempontjából a
+
+202
+00:14:33,810 --> 00:14:37,840
+Greenfreeze egy egész iparágat átalakított.
+
+203
+00:14:38,770 --> 00:14:43,177
+Tehát láthatja, hogy meglehetősen különbség van a szociális
+
+204
+00:14:43,177 --> 00:14:48,804
+vállalkozások nézőpontja között, amely egy adott szervezetre összpontosít, és a
+
+205
+00:14:48,804 --> 00:14:56,483
+társadalmi innovációs szempont között, amely elsősorban az iparágakat akarja átalakítani, és
+
+206
+00:14:56,483 --> 00:15:00,497
+másokat arra ösztönözni, hogy másolják és megismételjék ötleteit.

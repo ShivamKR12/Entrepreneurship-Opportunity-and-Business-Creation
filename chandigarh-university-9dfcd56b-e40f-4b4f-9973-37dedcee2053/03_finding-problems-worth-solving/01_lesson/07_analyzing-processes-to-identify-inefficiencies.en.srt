@@ -1,0 +1,816 @@
+1
+00:00:04,340 --> 00:00:07,215
+Welcome to Analyzing Processes
+
+2
+00:00:07,215 --> 00:00:09,610
+to Identify Inefficiencies.
+
+3
+00:00:09,610 --> 00:00:11,560
+After watching this video,
+
+4
+00:00:11,560 --> 00:00:14,680
+you'll be able to identify
+the common inefficiencies in
+
+5
+00:00:14,680 --> 00:00:17,080
+business processes and explain
+
+6
+00:00:17,080 --> 00:00:19,240
+how to analyze
+business processes,
+
+7
+00:00:19,240 --> 00:00:22,685
+identify inefficiencies,
+and address them.
+
+8
+00:00:22,685 --> 00:00:25,830
+Imagine a business
+making slow progress,
+
+9
+00:00:25,830 --> 00:00:28,690
+just like running on a
+treadmill, going nowhere fast.
+
+10
+00:00:28,690 --> 00:00:30,370
+When progress is slow,
+
+11
+00:00:30,370 --> 00:00:32,850
+it might be time for
+the company to examine
+
+12
+00:00:32,850 --> 00:00:34,630
+its processes and uncover
+
+13
+00:00:34,630 --> 00:00:37,130
+inefficiencies that could
+be holding them back.
+
+14
+00:00:37,130 --> 00:00:38,710
+Let's delve into some of
+
+15
+00:00:38,710 --> 00:00:41,530
+the common inefficiencies
+in business processes.
+
+16
+00:00:41,530 --> 00:00:43,790
+One of the most
+common inefficiencies
+
+17
+00:00:43,790 --> 00:00:45,250
+is redundant processes,
+
+18
+00:00:45,250 --> 00:00:48,860
+unnecessary steps or tasks
+that do not add value.
+
+19
+00:00:48,860 --> 00:00:51,770
+For example, requiring
+multiple approvals
+
+20
+00:00:51,770 --> 00:00:53,755
+for a task when
+one would suffice.
+
+21
+00:00:53,755 --> 00:00:55,750
+Next are bottlenecks.
+
+22
+00:00:55,750 --> 00:00:57,990
+These are points in the
+process where flow is
+
+23
+00:00:57,990 --> 00:01:01,290
+slowed due to limited
+capacity or resources.
+
+24
+00:01:01,290 --> 00:01:03,990
+For instance, a slow
+approval process
+
+25
+00:01:03,990 --> 00:01:06,205
+can delay project timelines.
+
+26
+00:01:06,205 --> 00:01:09,790
+Issues arise when tasks
+change many hands.
+
+27
+00:01:09,790 --> 00:01:12,510
+Transferring tasks between
+multiple people or
+
+28
+00:01:12,510 --> 00:01:16,250
+departments can lead to
+miscommunication and delays.
+
+29
+00:01:16,250 --> 00:01:19,630
+For example, a sales order
+needing sign-offs from
+
+30
+00:01:19,630 --> 00:01:21,650
+multiple departments
+before fulfillment
+
+31
+00:01:21,650 --> 00:01:23,405
+is likely to get delayed.
+
+32
+00:01:23,405 --> 00:01:26,460
+Inconsistent procedures
+and practices across
+
+33
+00:01:26,460 --> 00:01:30,140
+different teams or departments
+can also create confusion.
+
+34
+00:01:30,140 --> 00:01:32,540
+For example,
+different formats for
+
+35
+00:01:32,540 --> 00:01:35,840
+reporting expenses across
+teams can lead to errors.
+
+36
+00:01:35,840 --> 00:01:38,340
+Poor communication, often due
+
+37
+00:01:38,340 --> 00:01:40,540
+to ineffective
+communication channels,
+
+38
+00:01:40,540 --> 00:01:42,360
+can cause misunderstandings and
+
+39
+00:01:42,360 --> 00:01:44,300
+delays in information flow.
+
+40
+00:01:44,300 --> 00:01:46,580
+For instance, important updates
+
+41
+00:01:46,580 --> 00:01:49,380
+are not shared promptly
+between team members.
+
+42
+00:01:49,380 --> 00:01:51,960
+Relying heavily on
+manual tasks can
+
+43
+00:01:51,960 --> 00:01:53,240
+increase the likelihood of
+
+44
+00:01:53,240 --> 00:01:55,240
+errors and slow down operations.
+
+45
+00:01:55,240 --> 00:01:57,900
+For example, manually
+entering data
+
+46
+00:01:57,900 --> 00:02:01,435
+into spreadsheets instead
+of using automated systems.
+
+47
+00:02:01,435 --> 00:02:04,130
+Additionally,
+employees who are not
+
+48
+00:02:04,130 --> 00:02:06,530
+properly trained may
+struggle with processes,
+
+49
+00:02:06,530 --> 00:02:09,095
+leading to mistakes
+and inefficiencies.
+
+50
+00:02:09,095 --> 00:02:11,570
+For example, new hires may lack
+
+51
+00:02:11,570 --> 00:02:13,210
+knowledge about
+specific software
+
+52
+00:02:13,210 --> 00:02:15,030
+tools used in their roles.
+
+53
+00:02:15,030 --> 00:02:18,510
+Lastly, without clear
+metrics to measure success,
+
+54
+00:02:18,510 --> 00:02:21,610
+it's hard to identify where
+improvements can be made.
+
+55
+00:02:21,610 --> 00:02:25,010
+For example, not tracking
+project timelines and
+
+56
+00:02:25,010 --> 00:02:26,810
+budgets may lead to miss
+
+57
+00:02:26,810 --> 00:02:30,230
+deadlines without understanding
+the underlying reason.
+
+58
+00:02:30,230 --> 00:02:33,810
+Analyzing business processes
+helps organizations
+
+59
+00:02:33,810 --> 00:02:35,490
+identify areas where they can
+
+60
+00:02:35,490 --> 00:02:37,970
+improve efficiency
+and effectiveness.
+
+61
+00:02:37,970 --> 00:02:41,130
+By streamlining
+processes, businesses can
+
+62
+00:02:41,130 --> 00:02:45,310
+reduce costs and save money
+on unnecessary expenses.
+
+63
+00:02:45,310 --> 00:02:48,545
+Efficient processes allow
+employees to focus on
+
+64
+00:02:48,545 --> 00:02:52,310
+value-added activities rather
+than repetitive tasks.
+
+65
+00:02:52,310 --> 00:02:55,290
+This leads to faster and
+more accurate outcomes
+
+66
+00:02:55,290 --> 00:02:57,995
+and ultimately
+happier customers.
+
+67
+00:02:57,995 --> 00:03:00,340
+Let's explore how to analyze
+
+68
+00:03:00,340 --> 00:03:03,400
+business processes to
+identify inefficiencies.
+
+69
+00:03:03,400 --> 00:03:07,320
+First, identify the process
+you intend to analyze.
+
+70
+00:03:07,320 --> 00:03:10,500
+Start by selecting a
+specific business process
+
+71
+00:03:10,500 --> 00:03:11,950
+that you want to improve.
+
+72
+00:03:11,950 --> 00:03:13,480
+It could be anything from
+
+73
+00:03:13,480 --> 00:03:16,865
+order processing to
+employee onboarding.
+
+74
+00:03:16,865 --> 00:03:19,340
+Next, map the process.
+
+75
+00:03:19,340 --> 00:03:21,760
+Create a visual
+representation of
+
+76
+00:03:21,760 --> 00:03:24,880
+the process using
+flowcharts or diagrams.
+
+77
+00:03:24,880 --> 00:03:27,860
+This helps you see
+each step clearly.
+
+78
+00:03:27,860 --> 00:03:30,720
+For example, in the
+customer order process,
+
+79
+00:03:30,720 --> 00:03:32,900
+you could create a
+flowchart showing
+
+80
+00:03:32,900 --> 00:03:35,880
+how an order moves from
+one step to another.
+
+81
+00:03:35,880 --> 00:03:39,720
+Collect data on how the
+process currently operates.
+
+82
+00:03:39,720 --> 00:03:41,580
+This can include metrics,
+
+83
+00:03:41,580 --> 00:03:43,800
+such as time taken
+for each step,
+
+84
+00:03:43,800 --> 00:03:45,820
+number of errors or defects,
+
+85
+00:03:45,820 --> 00:03:49,045
+and costs associated
+with each activity.
+
+86
+00:03:49,045 --> 00:03:52,190
+Then analyze the process flow.
+
+87
+00:03:52,190 --> 00:03:55,970
+Look for inefficiencies
+like bottlenecks or delays.
+
+88
+00:03:55,970 --> 00:03:59,510
+For instance, if payment
+processing takes too long,
+
+89
+00:03:59,510 --> 00:04:01,530
+it can delay order fulfillment,
+
+90
+00:04:01,530 --> 00:04:03,930
+leading to dissatisfied
+customers.
+
+91
+00:04:03,930 --> 00:04:07,370
+Identify redundant steps
+that can be eliminated.
+
+92
+00:04:07,370 --> 00:04:09,690
+Look for wasted
+resources like time,
+
+93
+00:04:09,690 --> 00:04:12,490
+money, or materials
+not used effectively.
+
+94
+00:04:12,490 --> 00:04:15,170
+For example, purchasing
+more inventory
+
+95
+00:04:15,170 --> 00:04:17,210
+than is sold is wasted money.
+
+96
+00:04:17,210 --> 00:04:19,170
+Waiting time between steps
+
+97
+00:04:19,170 --> 00:04:21,510
+can be considered
+an inefficiency.
+
+98
+00:04:21,510 --> 00:04:25,315
+Waiting for approvals can
+prolong the entire process.
+
+99
+00:04:25,315 --> 00:04:28,020
+Engage process stakeholders by
+
+100
+00:04:28,020 --> 00:04:30,860
+involving employees who
+work within the process.
+
+101
+00:04:30,860 --> 00:04:32,800
+They may have valuable insights
+
+102
+00:04:32,800 --> 00:04:35,060
+into what works well
+and what doesn't.
+
+103
+00:04:35,060 --> 00:04:38,660
+Conduct interviews or surveys
+to gather their feedback.
+
+104
+00:04:38,660 --> 00:04:41,540
+Once you've identified
+inefficiencies,
+
+105
+00:04:41,540 --> 00:04:43,740
+brainstorm ways to improve them.
+
+106
+00:04:43,740 --> 00:04:46,680
+Some common strategies
+include automation,
+
+107
+00:04:46,680 --> 00:04:48,855
+training, and
+streamlining steps.
+
+108
+00:04:48,855 --> 00:04:52,020
+Automation involves
+implementing software tools
+
+109
+00:04:52,020 --> 00:04:53,770
+to speed up certain steps.
+
+110
+00:04:53,770 --> 00:04:56,640
+For example, automating
+payment processing
+
+111
+00:04:56,640 --> 00:04:58,840
+can reduce errors and save time.
+
+112
+00:04:58,840 --> 00:05:01,260
+Training involves
+providing employees with
+
+113
+00:05:01,260 --> 00:05:02,540
+proper training that can
+
+114
+00:05:02,540 --> 00:05:05,100
+improve their efficiency
+and effectiveness.
+
+115
+00:05:05,100 --> 00:05:07,800
+Streamlining steps
+means eliminating
+
+116
+00:05:07,800 --> 00:05:10,140
+unnecessary steps or combining
+
+117
+00:05:10,140 --> 00:05:12,540
+tasks to make the
+process faster.
+
+118
+00:05:12,540 --> 00:05:14,340
+Implement changes by putting
+
+119
+00:05:14,340 --> 00:05:16,620
+your improvement
+strategies into action.
+
+120
+00:05:16,620 --> 00:05:18,580
+Make sure to communicate changes
+
+121
+00:05:18,580 --> 00:05:21,080
+clearly to all
+stakeholders involved.
+
+122
+00:05:21,080 --> 00:05:25,240
+After implementing changes,
+monitor the results closely.
+
+123
+00:05:25,240 --> 00:05:27,560
+Collect data again
+to see if there are
+
+124
+00:05:27,560 --> 00:05:30,120
+improvements in efficiency
+and effectiveness.
+
+125
+00:05:30,120 --> 00:05:33,535
+Be prepared to make further
+adjustments as needed.
+
+126
+00:05:33,535 --> 00:05:37,205
+Let's look at the business
+process analysis in action.
+
+127
+00:05:37,205 --> 00:05:40,230
+Imagine a small
+online retail company
+
+128
+00:05:40,230 --> 00:05:43,410
+that wants to analyze its
+return processing system.
+
+129
+00:05:43,410 --> 00:05:45,730
+Here's how they
+might approach it.
+
+130
+00:05:45,730 --> 00:05:48,450
+First, they identify
+the process.
+
+131
+00:05:48,450 --> 00:05:52,150
+The return processing system
+involves receiving returns,
+
+132
+00:05:52,150 --> 00:05:54,670
+inspecting items,
+restocking inventory,
+
+133
+00:05:54,670 --> 00:05:56,530
+and issuing refunds.
+
+134
+00:05:56,530 --> 00:05:58,930
+Next, they map the process.
+
+135
+00:05:58,930 --> 00:06:01,390
+They create a flowchart showing
+
+136
+00:06:01,390 --> 00:06:04,070
+each step involved
+in handling returns.
+
+137
+00:06:04,070 --> 00:06:05,830
+They then collect data,
+
+138
+00:06:05,830 --> 00:06:08,690
+tracking how long each
+step takes on average,
+
+139
+00:06:08,690 --> 00:06:11,905
+and how many returns
+are processed weekly.
+
+140
+00:06:11,905 --> 00:06:14,820
+Upon analyzing the process flow,
+
+141
+00:06:14,820 --> 00:06:17,500
+they notice that inspecting
+items takes longer
+
+142
+00:06:17,500 --> 00:06:20,300
+than expected due to
+insufficient staff.
+
+143
+00:06:20,300 --> 00:06:23,740
+They identify inefficiencies,
+such as items being
+
+144
+00:06:23,740 --> 00:06:25,760
+returned due to poor
+descriptions on
+
+145
+00:06:25,760 --> 00:06:28,340
+the website, leading
+to dissatisfaction.
+
+146
+00:06:28,340 --> 00:06:31,320
+They engage with customer
+service representatives
+
+147
+00:06:31,320 --> 00:06:34,345
+who highlight common
+issues with returns.
+
+148
+00:06:34,345 --> 00:06:37,320
+To address the identified
+inefficiencies,
+
+149
+00:06:37,320 --> 00:06:39,700
+they develop
+improvement strategies.
+
+150
+00:06:39,700 --> 00:06:41,680
+They hire seasonal staff during
+
+151
+00:06:41,680 --> 00:06:43,060
+peak return periods and
+
+152
+00:06:43,060 --> 00:06:46,300
+improve product descriptions
+on their website.
+
+153
+00:06:46,510 --> 00:06:49,150
+They implement the
+changes by adjusting
+
+154
+00:06:49,150 --> 00:06:52,150
+their website content and
+hiring additional staff.
+
+155
+00:06:52,150 --> 00:06:54,490
+Finally, they monitor and review
+
+156
+00:06:54,490 --> 00:06:57,370
+the results of these changes
+over the next few months.
+
+157
+00:06:57,370 --> 00:07:00,050
+They find that return
+processing times
+
+158
+00:07:00,050 --> 00:07:01,630
+have improved significantly,
+
+159
+00:07:01,630 --> 00:07:04,110
+leading to happier customers.
+
+160
+00:07:04,110 --> 00:07:07,190
+In this video, you
+learned that some of
+
+161
+00:07:07,190 --> 00:07:08,830
+the common inefficiencies in
+
+162
+00:07:08,830 --> 00:07:12,280
+business processes are
+redundant steps, bottlenecks,
+
+163
+00:07:12,280 --> 00:07:15,830
+tasks changing many
+hands, inconsistencies,
+
+164
+00:07:15,830 --> 00:07:19,310
+poor communication,
+error-prone manual tasks,
+
+165
+00:07:19,310 --> 00:07:22,370
+lack of training and
+unclear metrics.
+
+166
+00:07:22,370 --> 00:07:25,690
+Analyzing business processes
+helps organizations
+
+167
+00:07:25,690 --> 00:07:27,470
+identify areas where they can
+
+168
+00:07:27,470 --> 00:07:30,280
+improve efficiency
+and effectiveness.
+
+169
+00:07:30,280 --> 00:07:33,090
+Analyzing business
+processes involves
+
+170
+00:07:33,090 --> 00:07:36,515
+the following steps:
+identify the process,
+
+171
+00:07:36,515 --> 00:07:40,960
+map the process, collect
+data on current operations,
+
+172
+00:07:40,960 --> 00:07:45,590
+analyze process flow, engage
+process stakeholders,
+
+173
+00:07:45,590 --> 00:07:49,870
+identify improvement
+strategies, implement changes,
+
+174
+00:07:49,870 --> 00:07:53,570
+and monitor and review results.

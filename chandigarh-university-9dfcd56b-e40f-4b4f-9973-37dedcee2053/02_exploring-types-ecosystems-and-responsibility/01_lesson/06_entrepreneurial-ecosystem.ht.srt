@@ -1,0 +1,511 @@
+1
+00:00:09,040 --> 00:00:10,265
+Bonjou ankò.
+
+2
+00:00:10,265 --> 00:00:14,486
+Youn nan bagay sa yo ke mwen
+
+3
+00:00:14,486 --> 00:00:28,730
+te tande antreprenè di se ki jan antreprenarya se yon vwayaj trè solitèr ak Se poutèt sa jwenn fondatè a dwa ko oswa ekip fondatè a ki enpòtan anpil paske ou bezwen ale nan vwayaj sa a ansanm.
+
+4
+00:00:28,730 --> 00:00:33,957
+Nan modil sa a mwen pral di ou sou eleman yo nan
+
+5
+00:00:33,957 --> 00:00:38,645
+ekosistèm nan antreprenarya, espesyalman osi lwen ke demaraj teknoloji yo konsène.
+
+6
+00:00:38,645 --> 00:00:41,534
+Epi kwè m ', li pa tankou solitèr jan li ye.
+
+7
+00:00:41,534 --> 00:00:46,764
+Gen divès moun ki ka sipòte, men nan kou antreprenè a ak fondatè
+
+8
+00:00:46,764 --> 00:00:50,143
+ko li se ki moun ki pran desizyon yo e
+
+9
+00:00:50,143 --> 00:00:53,515
+ki gen kenbe demaraj la motive.
+
+10
+00:00:53,515 --> 00:00:59,148
+Se konsa, yo di ou, sa a se vwayaj la demaraj ki antreprenè ale nan
+
+11
+00:00:59,148 --> 00:01:01,203
+oswa demaraj yo ale nan.
+
+12
+00:01:01,203 --> 00:01:04,831
+Se konsa, sou aks la Y se etap nan demaraj la.
+
+13
+00:01:04,831 --> 00:01:10,849
+Aktyèlman mwen te kategorize etap sa yo nan demaraj la soti nan bò gòch a dwat.
+
+14
+00:01:10,849 --> 00:01:14,451
+Se konsa, premye pati ki rive se rechèch debaz oswa aplike.
+
+15
+00:01:14,451 --> 00:01:17,948
+Anpil nan ou ka pa kòmanse soti isit la paske rechèch debaz ta ka
+
+16
+00:01:17,948 --> 00:01:22,323
+te fè pa yon lòt moun ak petèt ou tout ap fè sèlman pati nan rechèch aplike nan li.
+
+17
+00:01:22,323 --> 00:01:26,330
+Etap nan pwochen se aktyèlman etap nan devlopman pwodwi kote gen,
+
+18
+00:01:26,330 --> 00:01:30,657
+tankou mwen te di, yon prèv konsèp ki kreye, yon pwototip ki kreye ak
+
+19
+00:01:30,657 --> 00:01:31,709
+Lè sa a, li se teste.
+
+20
+00:01:31,709 --> 00:01:35,033
+Se konsa, etap de se sou devlopman pwodwi.
+
+21
+00:01:35,033 --> 00:01:37,649
+Twazyèm etap la se anfòm mache pwodwi.
+
+22
+00:01:37,649 --> 00:01:42,629
+Apre sa, nou te wè moun ki sèk iteratif, se konsa tout bagay sa a kenbe ale nan kliyan ak kenbe
+
+23
+00:01:42,629 --> 00:01:45,735
+ale nan mache ak kenbe ap resevwa teste.
+
+24
+00:01:45,735 --> 00:01:50,765
+Okenn nan sa a se fè piman nan laboratwa yon sèl la, lòt pase rechèch debaz la petèt. Se
+
+25
+00:01:50,765 --> 00:01:55,956
+konsa, etap yon sèl, ki se rechèch debaz ak aplike, etap de, ki se dev
+
+26
+00:01:55,956 --> 00:02:05,753
+lopman an pwodwi kote pwototip a se kreye ak teste pou etap twa se sa yo rele yon mache pwodwi anfòm, kote ou jwenn premye kliyan ou oswa ou jwenn pre
+
+27
+00:02:05,753 --> 00:02:10,957
+mye seri ou nan kliyan ki pral achte pwodwi a oswa solisyon ke ou te kreye.
+
+28
+00:02:10,957 --> 00:02:15,813
+Gen yon mache pwodwi anfòm sèlman si gen yon kliyan pou li.
+
+29
+00:02:15,813 --> 00:02:18,085
+Se konsa, mo sa a trè klè.
+
+30
+00:02:18,085 --> 00:02:21,856
+Mo yo itilize nan dezyèm etap la, ki se pwototip ak tès,
+
+31
+00:02:21,856 --> 00:02:24,208
+ou vini ak yon pwodwi minimòm solid.
+
+32
+00:02:24,208 --> 00:02:27,796
+Ak lè sa a pwodwi minimòm solid vin aksepte ak peye
+
+33
+00:02:27,796 --> 00:02:31,699
+pou pa yon kliyan, li nan rele yon mache pwodwi anfòm.
+
+34
+00:02:31,699 --> 00:02:35,158
+Nan etap sa a ou tou kòmanse agrandi baz kliyan an epi
+
+35
+00:02:35,158 --> 00:02:38,972
+ou kòmanse pwodiksyon komèsyal oswa fabrikasyon komèsyal.
+
+36
+00:02:38,972 --> 00:02:41,796
+Ou pa gen okenn ankò pwodwi nan gwosè pakèt ti, men
+
+37
+00:02:41,796 --> 00:02:45,144
+ou ap fè pwodiksyon komèsyal, sa a etap twa.
+
+38
+00:02:45,144 --> 00:02:48,661
+Katriyèm lan se tou senpleman ekspansyon an nan baz kliyan.
+
+39
+00:02:48,661 --> 00:02:51,117
+Epi kòm baz kliyan an elaji,
+
+40
+00:02:51,117 --> 00:02:54,680
+manifakti tou bezwen elaji kenbe mach.
+
+41
+00:02:54,680 --> 00:02:57,950
+Nan etap final la, osi lwen ke yon demaraj se konsè
+
+42
+00:02:57,950 --> 00:03:18,549
+ne, nou te rele li ekspansyon an kontinye nan chanèl lavant atravè maketing, pi bon devlopman pwodwi ak pi bon R ak D. epi apre isit la li pral te rive nan pye ase oswa fondasyon fò pou li vin yon òganizasyon oswa yon gwo òganizasyon epi yo pa gen okenn ankò tag nan demaraj.
+
+43
+00:03:18,549 --> 00:03:23,840
+Okay, se konsa sa a se etap yo ke ou pral ale nan jan ou devlope yon lide ak
+
+44
+00:03:23,840 --> 00:03:25,613
+kreye yon demaraj teknoloji.
+
+45
+00:03:25,613 --> 00:03:27,493
+Ou ka pa kòmanse soti nan sèn sèl.
+
+46
+00:03:27,493 --> 00:03:32,057
+Ou ta ka kòmanse dirèkteman soti nan etap de, depann de, ou konnen, patant oswa
+
+47
+00:03:32,057 --> 00:03:35,250
+IP oswa rechèch ki deja egziste nan premye etap la.
+
+48
+00:03:35,250 --> 00:03:41,827
+Nan glise pwochen sa a, nou te konplote yon graf revni ansanm etap sa yo.
+
+49
+00:03:41,827 --> 00:03:43,130
+Etap yo se menm bagay la.
+
+50
+00:03:43,130 --> 00:03:46,670
+Pa gen nan pa gen diferans nan mo sa yo ke yo te itilize pou etap yo diferan.
+
+51
+00:03:46,670 --> 00:03:50,271
+X-aks la se tan ak y-aks la se revni. K@@
+
+52
+00:03:50,271 --> 00:03:54,664
+òm ou ka wè, revni kòmanse nan twazyèm etap la, ki se lè ou te
+
+53
+00:03:54,664 --> 00:03:59,132
+devlope minimòm pwodwi solid ou MVP epi ou jwenn mache pwodwi ou anfòm
+
+54
+00:03:59,132 --> 00:04:03,955
+paske premye kliyan ou oswa premye seri ou nan kliyan peye pou sa a.
+
+55
+00:04:03,955 --> 00:04:06,010
+Sa a lè liy revni an kòmanse.
+
+56
+00:04:06,010 --> 00:04:09,089
+Ak demaraj ale nan escam sa yo, ki se nan kòmansman sa a.
+
+57
+00:04:09,089 --> 00:04:13,748
+Epi li nan yon kwasans eksponansyèl
+
+58
+00:04:13,748 --> 00:04:17,787
+paske ou kòmanse Soti nan yon oswa 0 baz epi ou te jwenn yon lide ki gen yon bon mache pwodwi anfòm.
+
+59
+00:04:17,787 --> 00:04:19,147
+Se konsa, pi plis ak plis kliyan.
+
+60
+00:04:19,147 --> 00:04:21,627
+Se konsa, li se yon ogmantasyon byen file nan revni.
+
+61
+00:04:21,627 --> 00:04:25,006
+Kòm baz kliyan ou leve, ou ka wè ke li vin pi byen file.
+
+62
+00:04:25,006 --> 00:04:29,651
+Koub la pral plati soti ak koub
+
+63
+00:04:29,651 --> 00:04:34,311
+yo plati soti nan sa ki rele swa pousantaj la Endou nan kwasans oswa pousantaj la macroéconomiques nan kwasans.
+
+64
+00:04:34,311 --> 00:04:38,272
+Ki se gwo konpayi grandi kòm anpil ke ekonomi an ap grandi oswa
+
+65
+00:04:38,272 --> 00:04:40,500
+kòm anpil jan popilasyon an ap grandi.
+
+66
+00:04:40,500 --> 00:04:45,594
+Men, demaraj swiv sa a koub S byen file nan kwasans revni.
+
+67
+00:04:45,594 --> 00:04:51,247
+Se konsa, nan sa a gli
+
+68
+00:04:51,247 --> 00:04:54,836
+se isit la, mwen te konplote pou ou kont chak etap nan demaraj la, ki sa ki sipò nan ekosistèm ke ou ka atann. Se
+
+69
+00:04:54,836 --> 00:05:00,492
+konsa, nan rechèch debaz ak aplike, tout antreprenè gen aksè
+
+70
+00:05:00,492 --> 00:05:06,075
+a rechèch akademik oswa atravè rechèch fè nan laboratwa rechèch ak nan antrepriz R ak D.
+
+71
+00:05:06,075 --> 00:05:11,280
+ak rechèch akademik, ki se souvan disponib nan piblikasyon oswa
+
+72
+00:05:11,280 --> 00:05:14,431
+nan patwon oswa nan pwopriyete entelektyèl.
+
+73
+00:05:14,431 --> 00:05:19,393
+Gen de fason ki fè rechèch sa a ki disponib pou antreprenè yo.
+
+74
+00:05:19,393 --> 00:05:23,358
+Li kapab teknoloji transfere nan yon antreprenè, oswa antreprenè
+
+75
+00:05:23,358 --> 00:05:28,315
+a ka travay avèk manm fakilte a oswa chèchè a ak ansanm kom
+
+76
+00:05:28,315 --> 00:05:31,050
+èsyalize rechèch la.
+
+77
+00:05:31,050 --> 00:05:35,878
+Se konsa, tanpri pa kwè ke tou sa ki nan yon enstiti akademik pa ka jwenn aksè
+
+78
+00:05:35,878 --> 00:05:40,373
+paske ou pa fè pati nan enstiti akademik sa, sa pa vre ditou.
+
+79
+00:05:40,373 --> 00:05:44,745
+Gen de fason pou fè li, ki se transfè teknoloji ak komèsyalize ansanm ak
+
+80
+00:05:44,745 --> 00:05:50,743
+chèchè a oswa manm fakilte akademik.
+
+81
+00:05:50,743 --> 00:05:54,955
+Lè w ap devlope pwodwi ou ak pwototip, ou bezwen laboratwa,
+
+82
+00:05:54,955 --> 00:05:58,512
+ou bezwen aksè nan laboratwa, ou bezwen aksè a kèk kapital,
+
+83
+00:05:58,512 --> 00:06:03,031
+ou bezwen aksè a kèk espas pou travay ansanm ak kèk konseye.
+
+84
+00:06:03,031 --> 00:06:08,654
+Tout bagay sa yo bay ou atravè enkibatè, konseye, ak pwogram gouvènman an.
+
+85
+00:06:08,654 --> 00:06:13,550
+Enkibatè yo pa, ankò, konsantre sèlman sou enstiti pwòp yo.
+
+86
+00:06:13,550 --> 00:06:18,896
+Enkibatè akeyi lide ki soti nan antreprenè deyò nan enstiti yo.
+
+87
+00:06:18,896 --> 00:06:22,161
+Ki sa yo bezwen se yon bon lide, ak pi enpòtan, yon pasyone, ant
+
+88
+00:06:22,161 --> 00:06:26,097
+ouzyastik, antreprenè solver pwoblèm.
+
+89
+00:06:26,097 --> 00:06:29,800
+Yo ba ou aksè nan espas, yo ta ka ba ou aksè nan laboratwa yo.
+
+90
+00:06:29,800 --> 00:06:35,410
+Yo definitivman ba ou aksè a konseye kòm byen ke rezo ak kliyan ak envestisè yo
+
+91
+00:06:35,410 --> 00:06:36,325
+.
+
+92
+00:06:36,325 --> 00:06:41,168
+Epi gen pwogram gouvènman an isit la ki bay sibvansyon pou antreprenè
+
+93
+00:06:41,168 --> 00:06:42,943
+tankou ou fè demaraj pwòp ou yo.
+
+94
+00:06:42,943 --> 00:06:45,366
+Lè ou vini nan mache pwodwi anfòm epi
+
+95
+00:06:45,366 --> 00:06:48,319
+ou ap kòmanse bati baz kliyan ou,
+
+96
+00:06:48,319 --> 00:06:53,411
+ou gen aksè a kliyan ou ki ka ba ou rezo nan lòt kliyan.
+
+97
+00:06:53,411 --> 00:06:56,286
+Ou menm tou ou gen aksè a akseleratè.
+
+98
+00:06:56,286 --> 00:07:01,615
+Se konsa, sa a se ekosistèm lan ki disponib pou ou menm jan ou fè demaraj teknoloji ou.
+
+99
+00:07:01,615 --> 00:07:06,678
+Nan glise sa a mwen te montre ou tou, nan adisyon a sip
+
+100
+00:07:06,678 --> 00:07:12,233
+ò ekosistèm ke ou jwenn, ki sa yo sous finansman ki disponib nan chak etap.
+
+101
+00:07:12,233 --> 00:07:17,289
+Evidamman di, nan premye etap la, tout sa ou gen aksè a yo se fanmi ak zanmi yo.
+
+102
+00:07:17,289 --> 00:07:20,767
+Ta ka gen kèk sibvansyon gouvènman an ki disponib, men
+
+103
+00:07:20,767 --> 00:07:23,137
+pi souvan li vini nan dezyèm etap la.
+
+104
+00:07:23,137 --> 00:07:27,880
+Ta ka gen kliyan ki enterese nan ou bati lide ou pou
+
+105
+00:07:27,880 --> 00:07:32,753
+ou ta ka finanse pa fanmi, zanmi oswa pa kliyan oswa pa konseye.
+
+106
+00:07:32,753 --> 00:07:36,478
+Nan dezyèm etap la, ki se lè w ap fè devlopman pwodwi,
+
+107
+00:07:36,478 --> 00:07:38,857
+gen òganizasyon devlopman isit la.
+
+108
+00:07:38,857 --> 00:07:44,095
+Ou gen tou byen bonè etap antrepriz fon, ou gen fon zanj,
+
+109
+00:07:44,095 --> 00:07:51,145
+ou gen fon pitit pitit ki disponib nan etap sa a pou ou tout gen aksè a.
+
+110
+00:07:51,145 --> 00:07:54,958
+Etap twa, ki se kote anfòm mache a pwodwi kòmanse,
+
+111
+00:07:54,958 --> 00:07:58,361
+kote w ap kòmanse elaji baz la kliyan.
+
+112
+00:07:58,361 --> 00:08:02,500
+Ak isit la ou bezwen yon anpil lajan pou rive soti nan kliyan, swa mak
+
+113
+00:08:02,500 --> 00:08:05,361
+eting lajan oswa lavant lajan.
+
+114
+00:08:05,361 --> 00:08:08,027
+Isit la se kote kapitalis yo antrepriz vini nan epi
+
+115
+00:08:08,027 --> 00:08:10,173
+yo se kwasans antrepriz kapitalis oswa
+
+116
+00:08:10,173 --> 00:08:14,289
+yo se bonè etap antrepriz kapitalis epi yo vini nan nan etap sa a.
+
+117
+00:08:14,289 --> 00:08:20,193
+Kòm ou elaji baz ou nan kliyan, ou pral jwenn kwasans antrepriz kapitalis.
+
+118
+00:08:20,193 --> 00:08:24,545
+Se konsa, etap yo twa ak kat yo finanse tipikman pa VCs.
+
+119
+00:08:24,545 --> 00:08:39,191
+Etap senk, ki se lè w ap kòmanse vin yon gwo òganizasyon, ou pral jwenn ke ou gen aksè a fon labank, fon VC, osi byen ke louvri fon ekite piblik pa gen yon IPO. Se konsa, kon@@
+
+120
+00:08:39,191 --> 00:08:44,600
+sèy mwen nan tout moun ki nan kou
+
+121
+00:08:44,600 --> 00:08:49,750
+te m 'kounye a se ke osi lontan ke ou gen pasyon an ak osi lontan ke ou gen lide a rezoud yon pwoblèm,
+
+122
+00:08:49,750 --> 00:08:53,618
+gen ase ak plis sipò ki disponib.
+
+123
+00:08:53,618 --> 00:08:57,992
+Ou ka rive jwenn soti nan eleman yo ekosistèm, tankou enkibatè, akseleratè
+
+124
+00:08:57,992 --> 00:09:02,535
+, konseye, akademi, antrepriz R ak D ak sou sa.
+
+125
+00:09:02,535 --> 00:09:06,495
+Ak sous finansman varye soti nan zanmi ak fanmi ak
+
+126
+00:09:06,495 --> 00:09:10,457
+kliyan ak fournisseurs nan bank ak kapital antrepriz.
+
+127
+00:09:10,457 --> 00:09:13,969
+Ak nan fòm final la, ekite piblik atravè yon IPO.
+
+128
+00:09:13,969 --> 00:09:14,469
+[MIZIK]

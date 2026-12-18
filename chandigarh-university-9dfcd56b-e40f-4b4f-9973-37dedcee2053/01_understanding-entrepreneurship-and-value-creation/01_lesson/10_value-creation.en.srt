@@ -1,0 +1,374 @@
+1
+00:00:00,000 --> 00:00:07,237
+[MUSIC]
+
+2
+00:00:07,237 --> 00:00:09,031
+Welcome to Value Creation.
+
+3
+00:00:09,031 --> 00:00:13,922
+After watching this video, you'll be able
+to explain the concept of value creation,
+
+4
+00:00:13,922 --> 00:00:17,138
+describe development methods
+used to create value, and
+
+5
+00:00:17,138 --> 00:00:21,435
+discuss where the product manager fits in,
+in the value creation process.
+
+6
+00:00:21,435 --> 00:00:24,597
+Value creation requires that
+the development of the product
+
+7
+00:00:24,597 --> 00:00:28,072
+has greater value than the sum of
+the resources used to produce it.
+
+8
+00:00:28,072 --> 00:00:32,794
+The value of the product is determined
+by both the customer and the company.
+
+9
+00:00:32,794 --> 00:00:36,237
+A new product that offers added
+value to the customer but
+
+10
+00:00:36,237 --> 00:00:39,028
+not the company is not viable and
+vice versa.
+
+11
+00:00:39,028 --> 00:00:43,438
+A customer looks for the value of
+the product in its price, benefits,
+
+12
+00:00:43,438 --> 00:00:45,247
+functions, and features.
+
+13
+00:00:45,247 --> 00:00:49,752
+A company looks at it in its sales,
+turnover, and market share.
+
+14
+00:00:49,752 --> 00:00:53,043
+A product manager must understand
+both value perspectives.
+
+15
+00:00:53,043 --> 00:00:56,671
+To understand value creation,
+you must understand value.
+
+16
+00:00:56,671 --> 00:01:01,262
+To understand value, you have to
+understand who determines what value is.
+
+17
+00:01:01,262 --> 00:01:05,273
+It starts with the customer because
+they decide what is valuable.
+
+18
+00:01:05,273 --> 00:01:07,924
+Without your customer,
+you will have no business.
+
+19
+00:01:07,924 --> 00:01:12,388
+In other words, businesses are trying to
+bridge the gap between what the market is
+
+20
+00:01:12,388 --> 00:01:15,052
+currently lacking and
+what the customer needs.
+
+21
+00:01:15,052 --> 00:01:19,097
+The market behaves based on what
+the collective group of customers wants.
+
+22
+00:01:19,097 --> 00:01:22,744
+To create value,
+teams from many disciplines come together.
+
+23
+00:01:22,744 --> 00:01:27,081
+Once a team organizes, it decides how
+it will understand the market and
+
+24
+00:01:27,081 --> 00:01:28,900
+define the customer's needs.
+
+25
+00:01:28,900 --> 00:01:33,056
+Based on this, it creates a set of
+requirements that can be planned,
+
+26
+00:01:33,056 --> 00:01:38,730
+designed, developed, tested, marketed, and
+presented to the consumers or businesses.
+
+27
+00:01:38,730 --> 00:01:42,657
+This value creation process is often
+managed as a project with a traditional
+
+28
+00:01:42,657 --> 00:01:47,028
+approach where requirements are gathered
+and a product follows a plan to delivery.
+
+29
+00:01:47,028 --> 00:01:50,977
+In a traditional approach, engineers and
+developers provide the vision and
+
+30
+00:01:50,977 --> 00:01:53,601
+define the steps in
+the process of value creation.
+
+31
+00:01:53,601 --> 00:01:58,187
+However, industries recently moved to an
+approach where the product manager defines
+
+32
+00:01:58,187 --> 00:01:59,266
+success criteria.
+
+33
+00:01:59,266 --> 00:02:02,209
+Many industries have moved to
+an iterative approach that
+
+34
+00:02:02,209 --> 00:02:04,968
+allows the development team
+to focus on the vision and
+
+35
+00:02:04,968 --> 00:02:08,292
+minimize the risk of requirement
+changes during development.
+
+36
+00:02:08,292 --> 00:02:12,787
+There are three kinds of value
+creation processes, serial,
+
+37
+00:02:12,787 --> 00:02:16,080
+iterative, and iterative/ incremental.
+
+38
+00:02:16,080 --> 00:02:19,476
+The serial approach is also called
+the waterfall approach because
+
+39
+00:02:19,476 --> 00:02:23,368
+the requirements are developed in
+a cascade-like manner from top to bottom.
+
+40
+00:02:23,368 --> 00:02:26,122
+In other words,
+requirements are established and
+
+41
+00:02:26,122 --> 00:02:30,231
+development must be approved at toll
+boots before moving to the next phase.
+
+42
+00:02:30,231 --> 00:02:35,224
+This traditional and linear approach
+follows the design, develop, verify, and
+
+43
+00:02:35,224 --> 00:02:36,376
+launch sequence.
+
+44
+00:02:36,376 --> 00:02:39,986
+The iterative approach follows
+a series of repeated cycles and
+
+45
+00:02:39,986 --> 00:02:42,925
+attempts to complete small
+substeps of a project.
+
+46
+00:02:42,925 --> 00:02:46,188
+At each iteration,
+developers may modify the design based on
+
+47
+00:02:46,188 --> 00:02:49,590
+the learnings from the previous cycles and
+customer feedback.
+
+48
+00:02:49,590 --> 00:02:51,219
+Unlike the serial approach,
+
+49
+00:02:51,219 --> 00:02:55,338
+testing is done in each iteration rather
+than when the system is complete.
+
+50
+00:02:55,338 --> 00:03:00,008
+The Rational Unified Process, or RUP,
+is one of the best known frameworks for
+
+51
+00:03:00,008 --> 00:03:02,290
+the iterative development process.
+
+52
+00:03:02,290 --> 00:03:07,544
+It uses content elements that describe
+how development occurs, including roles,
+
+53
+00:03:07,544 --> 00:03:11,617
+work products, and
+tasks that explain the who, what, and how.
+
+54
+00:03:11,617 --> 00:03:13,882
+In the iterative/incremental approach,
+
+55
+00:03:13,882 --> 00:03:17,439
+the product is released incrementally
+through repetitive cycles.
+
+56
+00:03:17,439 --> 00:03:21,766
+This approach uses methods such as Lean,
+Agile, Scrum, and
+
+57
+00:03:21,766 --> 00:03:24,023
+Extreme Programming, or XP.
+
+58
+00:03:24,023 --> 00:03:27,702
+These methods deliver value to
+the customer after each iteration.
+
+59
+00:03:27,702 --> 00:03:31,012
+As a serial approach requires
+a longer development cycle,
+
+60
+00:03:31,012 --> 00:03:34,666
+it may delay the value creation
+until the final product is ready.
+
+61
+00:03:34,666 --> 00:03:39,642
+In contrast, value creation is more direct
+and immediate with an iterative approach.
+
+62
+00:03:39,642 --> 00:03:44,703
+In an iterative/incremental approach, each
+iteration creates value incrementally,
+
+63
+00:03:44,703 --> 00:03:47,774
+and the product can adapt
+to changing circumstances.
+
+64
+00:03:47,774 --> 00:03:51,870
+However, each approach is useful in
+different situations depending on how
+
+65
+00:03:51,870 --> 00:03:55,906
+quickly requirements for a product
+change and what the business prefers.
+
+66
+00:03:55,906 --> 00:03:59,654
+The product manager needs to challenge and
+validate assumptions and
+
+67
+00:03:59,654 --> 00:04:02,432
+collaborate effectively
+with both management and
+
+68
+00:04:02,432 --> 00:04:06,696
+customers to understand their definition
+of value, and understand risks and
+
+69
+00:04:06,696 --> 00:04:09,425
+constraints that may
+impact value achievement.
+
+70
+00:04:09,425 --> 00:04:10,419
+In this video,
+
+71
+00:04:10,419 --> 00:04:14,936
+you learned that value creation
+implies the generation of benefits.
+
+72
+00:04:14,936 --> 00:04:19,181
+The serial approach consists of
+requirements developed in a cascade-like
+
+73
+00:04:19,181 --> 00:04:19,734
+manner.
+
+74
+00:04:19,734 --> 00:04:23,050
+The iterative approach is
+a series of repeated cycles.
+
+75
+00:04:23,050 --> 00:04:27,659
+The iterative/incremental approach
+uses Lean, Agile, Scrum, and
+
+76
+00:04:27,659 --> 00:04:29,208
+Extreme Programming.
+
+77
+00:04:29,208 --> 00:04:34,064
+The product manager facilitates division,
+yet also provides team autonomy.
+
+78
+00:04:34,064 --> 00:04:34,564
+[MUSIC]

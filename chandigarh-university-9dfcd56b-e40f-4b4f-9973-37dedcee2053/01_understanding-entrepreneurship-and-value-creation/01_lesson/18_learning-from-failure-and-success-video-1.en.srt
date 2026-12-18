@@ -1,0 +1,655 @@
+1
+00:00:00,240 --> 00:00:02,573
+[MUSIC]
+
+2
+00:00:02,573 --> 00:00:06,605
+And in this session we're going
+to talk about failure and
+
+3
+00:00:06,605 --> 00:00:10,500
+success, learning from failures and
+successes.
+
+4
+00:00:10,500 --> 00:00:15,390
+Before we plunge into the material,
+Dadi, my friend
+
+5
+00:00:15,390 --> 00:00:20,669
+is quite modest, but I think I can mention
+this just to establish his credentials.
+
+6
+00:00:22,210 --> 00:00:27,338
+He became Executive Vice President I
+think in 2008, is that right?
+
+7
+00:00:27,338 --> 00:00:32,168
+In the five years that he was
+Executive Vice President of Intel,
+
+8
+00:00:32,168 --> 00:00:38,720
+a large corporation, Intel sales went
+from 35 billion to $50 billion annually.
+
+9
+00:00:38,720 --> 00:00:44,869
+Dadi himself managed 35,000 people
+worldwide, a third of Intel's work force.
+
+10
+00:00:44,869 --> 00:00:50,401
+And he also acquired some
+startups worth some $2.5 billion.
+
+11
+00:00:50,401 --> 00:00:54,061
+So he knows the startup
+scene from the other side,
+
+12
+00:00:54,061 --> 00:00:59,042
+from the side of an acquirer, and
+not just the side of an innovator.
+
+13
+00:00:59,042 --> 00:01:00,942
+So Dadi, welcome, welcome back.
+
+14
+00:01:00,942 --> 00:01:02,161
+>> Thank you.
+
+15
+00:01:02,161 --> 00:01:09,160
+>> Add let's begin with learning
+from success and failure.
+
+16
+00:01:09,160 --> 00:01:14,646
+Those of us who teach management, we can
+learn a great deal from the military.
+
+17
+00:01:14,646 --> 00:01:18,880
+Sometimes we think of the military
+as not very well run.
+
+18
+00:01:18,880 --> 00:01:20,890
+But actually most militaries,
+
+19
+00:01:20,890 --> 00:01:26,790
+in my experience,
+are actually very efficient and well run.
+
+20
+00:01:26,790 --> 00:01:30,420
+And one of the things that
+the military does in general
+
+21
+00:01:30,420 --> 00:01:32,670
+is the practice of debriefing.
+
+22
+00:01:32,670 --> 00:01:37,140
+When they have an exercise, a training
+episode, an operation, even a battle,
+
+23
+00:01:38,240 --> 00:01:44,230
+they always analyze it and draw important
+lessons for future improvement.
+
+24
+00:01:44,230 --> 00:01:46,900
+Now, we know that organizations and
+
+25
+00:01:46,900 --> 00:01:51,230
+startups, they sometimes
+debrief when there's a failure.
+
+26
+00:01:51,230 --> 00:01:52,620
+Why did this go wrong?
+
+27
+00:01:52,620 --> 00:01:54,390
+What did we mess up?
+
+28
+00:01:54,390 --> 00:01:56,030
+But in conversations with you,
+
+29
+00:01:56,030 --> 00:02:01,310
+you've made the point that you need to
+debrief also when you have a success.
+
+30
+00:02:01,310 --> 00:02:05,780
+You need to identify and
+pinpoint the reasons for success.
+
+31
+00:02:05,780 --> 00:02:06,842
+Why did we succeed?
+
+32
+00:02:06,842 --> 00:02:11,570
+So Dadi, can you tell us a bit
+about your own experiences and
+
+33
+00:02:11,570 --> 00:02:16,080
+your views on debriefing and
+learning from failures and successes?
+
+34
+00:02:16,080 --> 00:02:18,230
+What's the best way to debrief?
+
+35
+00:02:20,160 --> 00:02:24,660
+>> This is one of the most crucial
+things that applies to innovators,
+
+36
+00:02:24,660 --> 00:02:28,990
+to entrepreneurs, but
+also to normal people,
+
+37
+00:02:28,990 --> 00:02:32,020
+normal human beings in
+the course of their life.
+
+38
+00:02:33,160 --> 00:02:36,122
+In many cases, people like to
+call the brief a postmortem.
+
+39
+00:02:36,122 --> 00:02:40,550
+I hate the word postmortem because
+it means that something died.
+
+40
+00:02:40,550 --> 00:02:44,810
+But the postmortem is very much
+an exercise of learning that the medical
+
+41
+00:02:44,810 --> 00:02:48,430
+science applies to understand what
+happened, what went wrong, and
+
+42
+00:02:48,430 --> 00:02:52,600
+how to apply learning for
+saving lives in the future.
+
+43
+00:02:54,000 --> 00:02:57,968
+I like the debrief,
+this is the term that the military uses.
+
+44
+00:02:57,968 --> 00:03:03,600
+And a good debrief applies basically two
+parts, one what I call the practical part.
+
+45
+00:03:04,810 --> 00:03:07,085
+In order to do a good debrief,
+
+46
+00:03:07,085 --> 00:03:12,727
+you have to establish a way to collect
+data as you go, during the project or
+
+47
+00:03:12,727 --> 00:03:17,553
+the operation and also analyze and
+summarize things as you go.
+
+48
+00:03:17,553 --> 00:03:21,730
+Because by the time you do the debrief
+you have to have a lot of information and
+
+49
+00:03:21,730 --> 00:03:24,130
+not to reinvent information.
+
+50
+00:03:24,130 --> 00:03:25,979
+This is very critical, very important.
+
+51
+00:03:25,979 --> 00:03:31,411
+And in some militaries I know they
+put it into a science of collecting
+
+52
+00:03:31,411 --> 00:03:36,462
+computer data, video data,
+whatever is needed to analyze and
+
+53
+00:03:36,462 --> 00:03:40,780
+reconstruct the events in
+the most accurate manner.
+
+54
+00:03:42,110 --> 00:03:46,070
+The more important part is what
+are called the emotional part.
+
+55
+00:03:46,070 --> 00:03:54,010
+People tend to look at the debrief as a
+potential of finding the person to punish.
+
+56
+00:03:55,510 --> 00:03:57,610
+But this is not a judicial system.
+
+57
+00:03:57,610 --> 00:03:59,050
+This is a learning experience.
+
+58
+00:04:00,380 --> 00:04:03,210
+And in that the rules of
+this one are very basic.
+
+59
+00:04:03,210 --> 00:04:06,300
+First, no punishment going to apply.
+
+60
+00:04:07,530 --> 00:04:12,666
+Second one, everybody is equal,
+the big bosses,
+
+61
+00:04:12,666 --> 00:04:16,972
+the lieutenants, and their worker base.
+
+62
+00:04:16,972 --> 00:04:21,452
+Everyone has a way to put his
+criticism and to criticize anyone and
+
+63
+00:04:21,452 --> 00:04:23,770
+to be able to be open.
+
+64
+00:04:23,770 --> 00:04:28,410
+The big role of the generals or
+the bosses is
+
+65
+00:04:28,410 --> 00:04:34,140
+to make sure that they open themselves to
+criticism and not scare everybody else.
+
+66
+00:04:34,140 --> 00:04:38,670
+You'll be amazed how much more data in
+a much better way coming out that way
+
+67
+00:04:38,670 --> 00:04:41,386
+because people like to defend themselves.
+
+68
+00:04:41,386 --> 00:04:44,417
+And if they do,
+they will obscure the data.
+
+69
+00:04:44,417 --> 00:04:47,350
+They'll have obscured the events, and
+you learn nothing from the results.
+
+70
+00:04:48,380 --> 00:04:52,802
+The reason I mentioned earlier, Shlomo,
+that success is as important, and
+
+71
+00:04:52,802 --> 00:04:57,167
+sometimes more important than failure,
+people tend to analyze failures.
+
+72
+00:04:57,167 --> 00:05:01,200
+But they do not necessarily
+understand successes as well.
+
+73
+00:05:01,200 --> 00:05:05,900
+And you'll see how much in the world,
+how many people done it once versus
+
+74
+00:05:05,900 --> 00:05:09,690
+how many people have been able to
+do it again and again and again.
+
+75
+00:05:09,690 --> 00:05:13,615
+Those that knew how to do it again and
+again again are probably those who
+
+76
+00:05:13,615 --> 00:05:18,085
+understood why they have succeeded as
+well as they understood why they failed.
+
+77
+00:05:18,085 --> 00:05:22,020
+And they've been able to establish and
+to keep the things that work well.
+
+78
+00:05:22,020 --> 00:05:25,896
+>> I think this is a crucial point,
+innovation is a continuing,
+
+79
+00:05:25,896 --> 00:05:28,213
+sustainable, sustained process.
+
+80
+00:05:28,213 --> 00:05:32,415
+And unless you have a clear
+understanding of what works and
+
+81
+00:05:32,415 --> 00:05:36,270
+how to do it again and
+again, once is not enough.
+
+82
+00:05:36,270 --> 00:05:37,840
+Rarely is once is enough.
+
+83
+00:05:37,840 --> 00:05:43,000
+So, Dadi, you've experienced a lot
+of great successes in your career.
+
+84
+00:05:43,000 --> 00:05:45,100
+I mentioned some of the numbers.
+
+85
+00:05:45,100 --> 00:05:50,070
+But you've also known really
+major failures, painful failures.
+
+86
+00:05:50,070 --> 00:05:55,800
+And one of your successes actually
+came directly out of a huge failure.
+
+87
+00:05:55,800 --> 00:06:00,720
+Can you tell us the story of how
+the Timna project, a failure,
+
+88
+00:06:00,720 --> 00:06:04,190
+became a successful Centrino project?
+
+89
+00:06:05,540 --> 00:06:10,250
+>> Yes, I think this is a critical
+case where the project failed.
+
+90
+00:06:10,250 --> 00:06:11,132
+It was cancelled.
+
+91
+00:06:11,132 --> 00:06:15,790
+We spent tens and hundreds of
+millions of dollars of a product that
+
+92
+00:06:15,790 --> 00:06:20,090
+never got into the market
+which is a huge failure.
+
+93
+00:06:20,090 --> 00:06:25,260
+Nevertheless, we were able to
+pick also what have done well
+
+94
+00:06:25,260 --> 00:06:29,230
+on the failing project, which usually
+people tend to throw away everything else.
+
+95
+00:06:30,780 --> 00:06:36,325
+To make the long story short,
+Timna was a product
+
+96
+00:06:36,325 --> 00:06:41,900
+that we are trying to very much reduce
+the costs of a microprocessor to a PC.
+
+97
+00:06:42,980 --> 00:06:48,390
+That was, in my view, one of the first
+what is now known as a system on the chip.
+
+98
+00:06:48,390 --> 00:06:56,290
+That time it was not something that used
+to be done in the microprocessor business.
+
+99
+00:06:57,680 --> 00:07:01,963
+And we have decided to
+apply an economical,
+
+100
+00:07:01,963 --> 00:07:05,566
+the rule of the diminishing return.
+
+101
+00:07:05,566 --> 00:07:10,643
+And what we realized at Intel, by pushing
+performance more and more, as a matter of
+
+102
+00:07:10,643 --> 00:07:16,380
+fact, increased the area of the die of the
+microprocessor in a significant manner.
+
+103
+00:07:16,380 --> 00:07:22,950
+And we realized that if you kind
+of stop at the knee of the curve,
+
+104
+00:07:22,950 --> 00:07:27,600
+you gain huge amount of cost reduction.
+
+105
+00:07:29,470 --> 00:07:32,090
+And we applied this one into this product.
+
+106
+00:07:32,090 --> 00:07:35,078
+>> Dadi, can I just stop you for
+one second and
+
+107
+00:07:35,078 --> 00:07:39,741
+show this little graph to our viewers,
+if we could zero in on that?
+
+108
+00:07:39,741 --> 00:07:43,449
+So diminishing return simply
+means that as you invest more and
+
+109
+00:07:43,449 --> 00:07:47,012
+more effort in something,
+the return you get back from it,
+
+110
+00:07:47,012 --> 00:07:51,830
+we call it the marginal product,
+declines as you move along the curve.
+
+111
+00:07:51,830 --> 00:07:56,397
+And your point is okay, so
+what if you move backward on the curve?
+
+112
+00:07:56,397 --> 00:08:00,430
+By definition you get
+increasing marginal product.
+
+113
+00:08:00,430 --> 00:08:02,120
+And that's the essence of your story.
+
+114
+00:08:02,120 --> 00:08:07,330
+>> That's the essence of the story because
+what we realized that we save a lot
+
+115
+00:08:07,330 --> 00:08:08,940
+of real estate.
+
+116
+00:08:08,940 --> 00:08:11,490
+And the semiconductor's real
+estate costs a lot of money.
+
+117
+00:08:13,560 --> 00:08:18,210
+We failed because we picked
+the wrong memory technology
+
+118
+00:08:18,210 --> 00:08:22,060
+that failed to go through the cost
+reduction curve as we anticipated.
+
+119
+00:08:22,060 --> 00:08:26,020
+And as a result, we did not meet
+the overall system cost goals.
+
+120
+00:08:26,020 --> 00:08:30,350
+Nevertheless, we could have thrown
+the whole knowledge of what worked.
+
+121
+00:08:30,350 --> 00:08:33,920
+What we have realized as part
+of the debrief was first,
+
+122
+00:08:33,920 --> 00:08:35,980
+the product failed because
+of the memory technology,
+
+123
+00:08:35,980 --> 00:08:39,432
+not because of the execution
+of the basic system on a chip.
+
+124
+00:08:40,450 --> 00:08:44,580
+The second thing that we have realized,
+that we not only saved effort, and
+
+125
+00:08:44,580 --> 00:08:50,640
+not only we saved on die area,
+we saved about 50% of the power for
+
+126
+00:08:50,640 --> 00:08:56,160
+a negligible reduction in
+overall processor performance.
+
+127
+00:08:57,790 --> 00:09:02,455
+The outcome of this one say,
+aha, we could take this
+
+128
+00:09:02,455 --> 00:09:07,015
+idea into creating a high
+performing mobile part,
+
+129
+00:09:07,015 --> 00:09:12,864
+which would not be able to rely
+on this unique memory technology.
+
+130
+00:09:12,864 --> 00:09:16,280
+And we learned a lot of the lessons
+of what not to do as part of the team
+
+131
+00:09:16,280 --> 00:09:17,439
+relating to this one.
+
+132
+00:09:17,439 --> 00:09:20,430
+Eventually this became the Centrino.
+
+133
+00:09:20,430 --> 00:09:25,485
+And what we will talk about later in
+a future lesson is that what were
+
+134
+00:09:25,485 --> 00:09:31,263
+obvious to us, that you could apply to
+mobile, was not so obvious to the rest
+
+135
+00:09:31,263 --> 00:09:36,893
+of Intel that was still in the culture
+of pushing performance at any cost.
+
+136
+00:09:36,893 --> 00:09:39,051
+>> You still had to sell
+the idea even though-
+
+137
+00:09:39,051 --> 00:09:39,784
+>> Absolutely.
+
+138
+00:09:39,784 --> 00:09:40,920
+>> It seemed imminently logical.

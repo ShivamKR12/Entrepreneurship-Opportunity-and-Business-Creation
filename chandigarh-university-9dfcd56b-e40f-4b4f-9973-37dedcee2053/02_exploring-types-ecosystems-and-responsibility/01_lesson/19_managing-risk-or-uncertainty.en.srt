@@ -1,0 +1,414 @@
+1
+00:00:00,840 --> 00:00:02,924
+[MUSIC]
+
+2
+00:00:02,924 --> 00:00:05,910
+Hey there.
+
+3
+00:00:05,910 --> 00:00:09,733
+Welcome to our third lesson for
+the innovation management course.
+
+4
+00:00:09,733 --> 00:00:11,637
+So far we have seen the history and
+
+5
+00:00:11,637 --> 00:00:14,969
+structure of our India's
+a functioning organizations.
+
+6
+00:00:14,969 --> 00:00:18,940
+In this lesson, we will look at a key
+concept in innovation management.
+
+7
+00:00:18,940 --> 00:00:21,140
+They will guide
+the remainder of our course.
+
+8
+00:00:21,140 --> 00:00:23,840
+Risk and uncertainty management.
+
+9
+00:00:23,840 --> 00:00:27,450
+Let's get to it managing
+innovation projects a hard task.
+
+10
+00:00:27,450 --> 00:00:28,374
+As we have seen,
+
+11
+00:00:28,374 --> 00:00:32,748
+there are different types of innovation
+that require different approaches.
+
+12
+00:00:32,748 --> 00:00:35,847
+When we manage incremental
+innovations this model and
+
+13
+00:00:35,847 --> 00:00:38,290
+gradual changes to products or services.
+
+14
+00:00:38,290 --> 00:00:41,940
+We can base our decisions on
+data from previous projects.
+
+15
+00:00:41,940 --> 00:00:45,321
+A manager in charge of the new
+iPhone model, for example,
+
+16
+00:00:45,321 --> 00:00:47,115
+has all the past data on sales.
+
+17
+00:00:47,115 --> 00:00:51,411
+And previous knowledge about the
+technologies being used to help guide his
+
+18
+00:00:51,411 --> 00:00:52,180
+decisions.
+
+19
+00:00:52,180 --> 00:00:56,850
+However, this was not the case when
+the first iphone was launched.
+
+20
+00:00:56,850 --> 00:00:59,830
+For the new iPhone,
+which is the iPhone 13.
+
+21
+00:00:59,830 --> 00:01:03,422
+The managers have a lot of knowledge
+about the smartphone market.
+
+22
+00:01:03,422 --> 00:01:06,386
+The numbers of sales,
+how new pricing points affect,
+
+23
+00:01:06,386 --> 00:01:07,997
+the numbers of phones sold and
+
+24
+00:01:07,997 --> 00:01:13,040
+many other pieces of information that can
+help them understand what customers want.
+
+25
+00:01:13,040 --> 00:01:18,000
+A new and improved camera, a better chip
+set, more resistant screens and so on.
+
+26
+00:01:18,000 --> 00:01:20,356
+However, this was not always the case.
+
+27
+00:01:20,356 --> 00:01:23,357
+When Apple first launched
+the iPhone in 2007,
+
+28
+00:01:23,357 --> 00:01:28,035
+there was no data on sales of smartphones
+available simply because smartphones
+
+29
+00:01:28,035 --> 00:01:30,540
+like the iPhone didn't exist yet.
+
+30
+00:01:30,540 --> 00:01:34,260
+And innovation management to use
+their four different names to address
+
+31
+00:01:34,260 --> 00:01:35,071
+innovations.
+
+32
+00:01:35,071 --> 00:01:39,220
+Because some of them incremental and
+other innovations, radical innovations.
+
+33
+00:01:39,220 --> 00:01:41,742
+Incremental innovations,
+as the name implies,
+
+34
+00:01:41,742 --> 00:01:45,180
+are characterized by small
+improvements and changes to features.
+
+35
+00:01:45,180 --> 00:01:49,360
+Radical innovation, on the other hand,
+are those which are due to the world.
+
+36
+00:01:49,360 --> 00:01:53,140
+They have radically new technologies,
+features or business models.
+
+37
+00:01:53,140 --> 00:01:57,340
+But how do we know when we're dealing
+with a radical or incremental project?
+
+38
+00:01:57,340 --> 00:02:00,813
+The answer depends on the level
+of uncertainty associated with
+
+39
+00:02:00,813 --> 00:02:01,810
+the innovation.
+
+40
+00:02:01,810 --> 00:02:04,561
+Take a look at this picture,
+puzzle your video and
+
+41
+00:02:04,561 --> 00:02:07,459
+try to guess which one is
+the radical innovation.
+
+42
+00:02:07,459 --> 00:02:11,862
+Wait while the new generation of laptops
+has a lot more technological components
+
+43
+00:02:11,862 --> 00:02:13,270
+that are simple posted.
+
+44
+00:02:13,270 --> 00:02:17,440
+It is actually an incremental
+innovation and how can we tell?
+
+45
+00:02:17,440 --> 00:02:22,352
+We can look at the level of uncertainty
+associated with it when it was first
+
+46
+00:02:22,352 --> 00:02:23,154
+launched.
+
+47
+00:02:23,154 --> 00:02:28,127
+But what is uncertain uncertainty is
+formally defined as the absence of a non
+
+48
+00:02:28,127 --> 00:02:31,240
+probability distribution for an event.
+
+49
+00:02:31,240 --> 00:02:35,691
+This is an academic way of saying
+that a given event like the launch of
+
+50
+00:02:35,691 --> 00:02:39,845
+an innovative product has no past
+data to guide our decisions.
+
+51
+00:02:39,845 --> 00:02:44,421
+And they're doing a mathematical
+analysis of its likelihood to succeed is
+
+52
+00:02:44,421 --> 00:02:45,890
+actually impossible.
+
+53
+00:02:45,890 --> 00:02:50,340
+When we deal with incremental innovations
+were on the territory of risk.
+
+54
+00:02:50,340 --> 00:02:54,180
+We may not know the draw, but
+we know the probability distribution.
+
+55
+00:02:54,180 --> 00:02:59,780
+For example, when we toss a coin we do not
+know whether the result will be heads or
+
+56
+00:02:59,780 --> 00:03:05,010
+tails but we do know that we have
+a 50% chance of getting either result.
+
+57
+00:03:05,010 --> 00:03:07,450
+The same large compliance
+innovation projects.
+
+58
+00:03:07,450 --> 00:03:11,862
+When we deal with incremental innovations,
+we don't always know the result, but
+
+59
+00:03:11,862 --> 00:03:13,375
+we can calculate our risk and
+
+60
+00:03:13,375 --> 00:03:17,738
+use mathematical models to help us in our
+decisions to continue with the project.
+
+61
+00:03:17,738 --> 00:03:21,840
+And to understand how much you can invest
+and still expect to make a profit.
+
+62
+00:03:21,840 --> 00:03:25,540
+Radical innovations however,
+are by definition uncertain.
+
+63
+00:03:25,540 --> 00:03:29,688
+We do not know the likelihood of success
+in the market, the technical feasibility
+
+64
+00:03:29,688 --> 00:03:33,260
+nor how much we can expect your profit
+from investing in this project.
+
+65
+00:03:33,260 --> 00:03:37,840
+When three M, first launched
+the posted it was a radical innovation.
+
+66
+00:03:37,840 --> 00:03:42,234
+There was no market for small squares of
+paper that could be used to take notes and
+
+67
+00:03:42,234 --> 00:03:45,340
+could be easily glued and
+glued onto surfaces.
+
+68
+00:03:45,340 --> 00:03:49,570
+It was a completely new market and the
+project was characterized by uncertainty.
+
+69
+00:03:49,570 --> 00:03:51,050
+Managing risk however,
+
+70
+00:03:51,050 --> 00:03:56,050
+is based on using the right mathematical
+tools in the case of innovation projects.
+
+71
+00:03:56,050 --> 00:04:00,614
+Using the proper methods of future value
+estimation to assess the viability of
+
+72
+00:04:00,614 --> 00:04:01,840
+innovation.
+
+73
+00:04:01,840 --> 00:04:06,066
+Managing uncertainty is about
+learning experimentation, trial and
+
+74
+00:04:06,066 --> 00:04:08,830
+error, a completely different approach.
+
+75
+00:04:08,830 --> 00:04:12,336
+Innovative companies know that they
+must invest both in incremental and
+
+76
+00:04:12,336 --> 00:04:13,490
+radical innovations.
+
+77
+00:04:13,490 --> 00:04:16,599
+And they also know that they must
+use different approaches for
+
+78
+00:04:16,599 --> 00:04:19,839
+the projects based on
+the level of uncertainty.
+
+79
+00:04:19,839 --> 00:04:24,240
+During this course, we will learn the main
+tools to manage risk and uncertainty.
+
+80
+00:04:24,240 --> 00:04:28,154
+Both are using large organizations and
+R and D departments.
+
+81
+00:04:28,154 --> 00:04:33,670
+Both have their value to managers but the
+keys as a very to knowing when to use it.
+
+82
+00:04:33,670 --> 00:04:37,086
+During the next two weeks we'll
+take a deep dive on incremental and
+
+83
+00:04:37,086 --> 00:04:38,940
+radical innovation.
+
+84
+00:04:38,940 --> 00:04:42,210
+But before we do that,
+we have the final video of this module.
+
+85
+00:04:42,210 --> 00:04:45,430
+In that video,
+I will show why uncertainty matters and
+
+86
+00:04:45,430 --> 00:04:48,310
+how experimentation is
+key to help us manage it.
+
+87
+00:04:48,310 --> 00:04:51,804
+See you there.
+
+88
+00:04:51,804 --> 00:04:53,551
+[MUSIC]

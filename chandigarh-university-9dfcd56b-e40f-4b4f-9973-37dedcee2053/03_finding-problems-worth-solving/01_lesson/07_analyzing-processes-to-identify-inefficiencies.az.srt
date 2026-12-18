@@ -1,0 +1,695 @@
+1
+00:00:04,340 --> 00:00:07,215
+Proseslərin təhlilinə xoş gəlmisiniz
+
+2
+00:00:07,215 --> 00:00:09,610
+Səmərəsizlikləri müəyyən etmək.
+
+3
+00:00:09,610 --> 00:00:11,560
+Bu videonu izlədikdən sonra,
+
+4
+00:00:11,560 --> 00:00:14,680
+biznes proseslərindəki ümumi səmərəsizlikləri müəyyən edə biləcəksiniz
+
+5
+00:00:14,680 --> 00:00:17,080
+biznes proseslərini necə təhlil etmək olar və izah etmək
+
+6
+00:00:17,080 --> 00:00:19,240
+biznes proseslərini necə təhlil etmək,
+
+7
+00:00:19,240 --> 00:00:22,685
+səmərəsizlikləri müəyyən etmək və onları aradan qaldırmaq.
+
+8
+00:00:22,685 --> 00:00:25,830
+Təsəvvür edin ki, bir biznes yavaş irəliləyiş edir,
+
+9
+00:00:25,830 --> 00:00:28,690
+elə bil konveyer üzərində qaçırsınız, sürətlə heç yerə getmirsiniz.
+
+10
+00:00:28,690 --> 00:00:30,370
+İrəliləyiş ləng olduqda,
+
+11
+00:00:30,370 --> 00:00:32,850
+bəlkə də şirkətin araşdırmaq vaxtıdır
+
+12
+00:00:32,850 --> 00:00:34,630
+proseslərini araşdırıb aşkar etməyin vaxtı gəlib çata bilər.
+
+13
+00:00:34,630 --> 00:00:37,130
+onları geridə saxlaya biləcək səmərəsizlikləri.
+
+14
+00:00:37,130 --> 00:00:38,710
+Gəlin bəzilərinə nəzər salaq
+
+15
+00:00:38,710 --> 00:00:41,530
+biznes proseslərindəki ən çox rast gəlinən səmərəsizliklərə.
+
+16
+00:00:41,530 --> 00:00:43,790
+Ən çox rast gəlinən səmərəsizliklərdən biri
+
+17
+00:00:43,790 --> 00:00:45,250
+artıq proseslərdir,
+
+18
+00:00:45,250 --> 00:00:48,860
+gerekli olmayan, dəyər qatmayan addımlar və ya tapşırıqlar.
+
+19
+00:00:48,860 --> 00:00:51,770
+Məsələn, bir təsdiq kifayət edərkən bir neçə təsdiq tələb etmək
+
+20
+00:00:51,770 --> 00:00:53,755
+bir tapşırıq üçün bir təsdiq kifayət edərkən bir neçəsinin tələb olunması.
+
+21
+00:00:53,755 --> 00:00:55,750
+Sonra isə darboğazlar gəlir.
+
+22
+00:00:55,750 --> 00:00:57,990
+Bunlar prosesdə axının
+
+23
+00:00:57,990 --> 00:01:01,290
+məsələn, məhdud tutum və ya resurslar səbəbindən axın yavaşlayır.
+
+24
+00:01:01,290 --> 00:01:03,990
+Məsələn, yavaş təsdiq prosesi
+
+25
+00:01:03,990 --> 00:01:06,205
+layihənin zaman cədvəllərini gecikdirə bilər.
+
+26
+00:01:06,205 --> 00:01:09,790
+Tapşırıqlar bir çox şəxs arasında keçdikdə problemlər yaranır.
+
+27
+00:01:09,790 --> 00:01:12,510
+Tapşırıqları bir neçə şəxs arasında ötürmək və ya
+
+28
+00:01:12,510 --> 00:01:16,250
+şöbələr arasında tapşırıqların ötürülməsi anlaşılmazlığa və gecikmələrə səbəb ola bilər.
+
+29
+00:01:16,250 --> 00:01:19,630
+Məsələn, təsdiq tələb edən satış sifarişi
+
+30
+00:01:19,630 --> 00:01:21,650
+bir neçə şöbə arasında ötürülməzdən əvvəl icra edilməzdən əvvəl təsdiq tələb edən satış sifarişi gecikməyə məruz qalacaq.
+
+31
+00:01:21,650 --> 00:01:23,405
+yerinə yetirilməzdən əvvəl bir neçə şöbədən təsdiq tələb edən satış sifarişi gecikə bilər.
+
+32
+00:01:23,405 --> 00:01:26,460
+Prozedur və təcrübələrin ardıcıl olmaması
+
+33
+00:01:26,460 --> 00:01:30,140
+fərqli komandalar və ya şöbələr çaşqınlıq yarada bilər.
+
+34
+00:01:30,140 --> 00:01:32,540
+Məsələn, müxtəlif formatlar üçün
+
+35
+00:01:32,540 --> 00:01:35,840
+Komandalar arasında xərclərin hesabatı səhvlərə səbəb ola bilər.
+
+36
+00:01:35,840 --> 00:01:38,340
+Zəif ünsiyyət, tez-tez səbəb olur
+
+37
+00:01:38,340 --> 00:01:40,540
+səmərəsiz kommunikasiya kanallarına görə,
+
+38
+00:01:40,540 --> 00:01:42,360
+səhv başa düşmələrə və
+
+39
+00:01:42,360 --> 00:01:44,300
+məlumat axınında gecikmələr.
+
+40
+00:01:44,300 --> 00:01:46,580
+Məsələn, vacib yeniləmələr
+
+41
+00:01:46,580 --> 00:01:49,380
+komanda üzvləri arasında vaxtında paylaşılmır.
+
+42
+00:01:49,380 --> 00:01:51,960
+Əl əməliyyatlarına çox güvənmək bilər
+
+43
+00:01:51,960 --> 00:01:53,240
+artırır
+
+44
+00:01:53,240 --> 00:01:55,240
+səhvlərə səbəb olur və əməliyyatları ləngidir.
+
+45
+00:01:55,240 --> 00:01:57,900
+Məsələn, məlumatları əl ilə daxil etmək
+
+46
+00:01:57,900 --> 00:02:01,435
+avtomatlaşdırılmış sistemlərdən istifadə etmək əvəzinə elektron cədvəllərə əl ilə daxil etmək.
+
+47
+00:02:01,435 --> 00:02:04,130
+Bundan əlavə, kifayət qədər təlim keçməmiş işçilər proseslərlə çətinlik çəkə bilərlər.
+
+48
+00:02:04,130 --> 00:02:06,530
+düzgün təlim keçməmiş işçilər proseslərlə çətinlik çəkə bilərlər,
+
+49
+00:02:06,530 --> 00:02:09,095
+Bu isə səhvlərə və səmərəliliyin azalmasına səbəb olur.
+
+50
+00:02:09,095 --> 00:02:11,570
+Məsələn, yeni işçilərdə çatışmaya bilər
+
+51
+00:02:11,570 --> 00:02:13,210
+müəyyən proqram təminatı barədə bilik
+
+52
+00:02:13,210 --> 00:02:15,030
+onların rollarında istifadə olunan alətlər barədə biliklərdən məhrum ola bilərlər.
+
+53
+00:02:15,030 --> 00:02:18,510
+Nəhayət, uğuru ölçmək üçün aydın göstəricilər olmadıqda,
+
+54
+00:02:18,510 --> 00:02:21,610
+İnkişafların harada edilə biləcəyini müəyyən etmək çətindir.
+
+55
+00:02:21,610 --> 00:02:25,010
+Məsələn, layihə zaman çizelgələrini izləməmək və
+
+56
+00:02:25,010 --> 00:02:26,810
+büdcələrin əldən verilməsinə səbəb ola bilər
+
+57
+00:02:26,810 --> 00:02:30,230
+əsas səbəbi başa düşmədən son tarixlərin qaçırılmasına səbəb ola bilər.
+
+58
+00:02:30,230 --> 00:02:33,810
+Biznes proseslərinin təhlili təşkilatlara kömək edir
+
+59
+00:02:33,810 --> 00:02:35,490
+hansı sahələrdə bunu edə biləcəklərini müəyyən etməyə kömək edir.
+
+60
+00:02:35,490 --> 00:02:37,970
+səmərəliliyi və effektivliyi artırmaq.
+
+61
+00:02:37,970 --> 00:02:41,130
+Prosesləri optimallaşdırmaqla müəssisələr
+
+62
+00:02:41,130 --> 00:02:45,310
+prosesləri optimallaşdırmaqla xərcləri azaltmaq və lazımsız xərclərə görə pul qənaət etmək.
+
+63
+00:02:45,310 --> 00:02:48,545
+Səmərəli proseslər işçilərə fokuslanmaq imkanı verir
+
+64
+00:02:48,545 --> 00:02:52,310
+dəyər yaradan fəaliyyətlərə, təkrarlanan tapşırıqlar əvəzinə.
+
+65
+00:02:52,310 --> 00:02:55,290
+Bu, daha sürətli və daha dəqiq nəticələrə gətirib çıxarır
+
+66
+00:02:55,290 --> 00:02:57,995
+və nəticədə daha məmnun müştərilər.
+
+67
+00:02:57,995 --> 00:03:00,340
+Gəlin necə təhlil etməyi araşdıraq
+
+68
+00:03:00,340 --> 00:03:03,400
+Biznes proseslərini səmərəsizlikləri müəyyən etmək üçün təhlil edək.
+
+69
+00:03:03,400 --> 00:03:07,320
+Əvvəlcə təhlil etmək istədiyiniz prosesi müəyyən edin.
+
+70
+00:03:07,320 --> 00:03:10,500
+Müəyyən bir biznes prosesini seçməklə başlayın
+
+71
+00:03:10,500 --> 00:03:11,950
+təkmilləşdirmək istədiyiniz.
+
+72
+00:03:11,950 --> 00:03:13,480
+Bu, istənilən proses ola bilər
+
+73
+00:03:13,480 --> 00:03:16,865
+sifarişlərin emalından işçi qəbuluna qədər.
+
+74
+00:03:16,865 --> 00:03:19,340
+Sonra prosesi xəritələyin.
+
+75
+00:03:19,340 --> 00:03:21,760
+onun vizual təsvirini yaradın
+
+76
+00:03:21,760 --> 00:03:24,880
+prosesin axın diaqramları və ya sxemlərdən istifadə edərək vizual təsvirini yaradın.
+
+77
+00:03:24,880 --> 00:03:27,860
+Bu, hər bir addımı aydın şəkildə görməyə kömək edir.
+
+78
+00:03:27,860 --> 00:03:30,720
+Məsələn, müştəri sifariş prosesi üçün,
+
+79
+00:03:30,720 --> 00:03:32,900
+sifarişin bir addımdan digərinə necə keçdiyini göstərən axın diaqramı yarada bilərsiniz.
+
+80
+00:03:32,900 --> 00:03:35,880
+sifarişin bir addımdan digərinə necə keçdiyini.
+
+81
+00:03:35,880 --> 00:03:39,720
+Prosesin hazırda necə işlədiyinə dair məlumat toplayın.
+
+82
+00:03:39,720 --> 00:03:41,580
+Bu, metrikaları da əhatə edə bilər,
+
+83
+00:03:41,580 --> 00:03:43,800
+məsələn, hər bir addımın aparıldığı vaxt,
+
+84
+00:03:43,800 --> 00:03:45,820
+səhvlər və ya qüsurların sayı,
+
+85
+00:03:45,820 --> 00:03:49,045
+və hər bir fəaliyyətlə əlaqəli xərclər.
+
+86
+00:03:49,045 --> 00:03:52,190
+Sonra proses axınını təhlil edin.
+
+87
+00:03:52,190 --> 00:03:55,970
+Darboğazlar və ya gecikmələr kimi səmərəlilik itkisi hallarını axtarın.
+
+88
+00:03:55,970 --> 00:03:59,510
+Məsələn, ödənişin emalı çox uzun çəkirsə,
+
+89
+00:03:59,510 --> 00:04:01,530
+bu sifarişin yerinə yetirilməsini gecikdirə bilər,
+
+90
+00:04:01,530 --> 00:04:03,930
+bu da müştərilərin narazı qalmasına səbəb olur.
+
+91
+00:04:03,930 --> 00:04:07,370
+Aradan qaldırıla biləcək təkrarlanan addımları müəyyən edin.
+
+92
+00:04:07,370 --> 00:04:09,690
+Məsələn, vaxtın israfı kimi resursları axtarın,
+
+93
+00:04:09,690 --> 00:04:12,490
+pul və ya səmərəsiz istifadə olunan materiallar.
+
+94
+00:04:12,490 --> 00:04:15,170
+Məsələn, daha çox inventar almaq
+
+95
+00:04:15,170 --> 00:04:17,210
+Satılanlardan daha çox inventar almaq pul israfıdır.
+
+96
+00:04:17,210 --> 00:04:19,170
+Addımlar arasındakı gözləmə vaxtı
+
+97
+00:04:19,170 --> 00:04:21,510
+səmərəsizlik hesab edilə bilər.
+
+98
+00:04:21,510 --> 00:04:25,315
+Təsdiqlərin gözlənməsi bütün prosesi uzada bilər.
+
+99
+00:04:25,315 --> 00:04:28,020
+Prosesin maraqlı tərəflərini cəlb edin
+
+100
+00:04:28,020 --> 00:04:30,860
+proses daxilində işləyən işçiləri cəlb etməklə.
+
+101
+00:04:30,860 --> 00:04:32,800
+Onların dəyərli fikirləri ola bilər
+
+102
+00:04:32,800 --> 00:04:35,060
+nəyin yaxşı işlədiyini və nəyin işləmədiyini.
+
+103
+00:04:35,060 --> 00:04:38,660
+Onların rəylərini toplamaq üçün müsahibələr və ya sorğular keçirin.
+
+104
+00:04:38,660 --> 00:04:41,540
+Səmərəlilik çatışmazlıqlarını müəyyən etdikdən sonra,
+
+105
+00:04:41,540 --> 00:04:43,740
+Onları yaxşılaşdırmaq üçün ideyalar düşünün.
+
+106
+00:04:43,740 --> 00:04:46,680
+Bəzi ümumi strategiyalara avtomatlaşdırma daxildir,
+
+107
+00:04:46,680 --> 00:04:48,855
+təlim və addımların sadələşdirilməsi.
+
+108
+00:04:48,855 --> 00:04:52,020
+Avtomatlaşdırma proqram təminatı alətlərinin tətbiqini əhatə edir
+
+109
+00:04:52,020 --> 00:04:53,770
+müəyyən addımları sürətləndirmək üçün proqram təminatı vasitələrinin tətbiqini.
+
+110
+00:04:53,770 --> 00:04:56,640
+Məsələn, ödənişlərin emalını avtomatlaşdırmaq
+
+111
+00:04:56,640 --> 00:04:58,840
+səhvləri azalda və vaxt qazandıra bilər.
+
+112
+00:04:58,840 --> 00:05:01,260
+Təlim işçilərə təmin etməkdən ibarətdir
+
+113
+00:05:01,260 --> 00:05:02,540
+düzgün təlim ki, işçilərin səmərəliliyini və effektivliyini artırmağa imkan verir.
+
+114
+00:05:02,540 --> 00:05:05,100
+onların səmərəliliyini və effektivliyini artırmaq.
+
+115
+00:05:05,100 --> 00:05:07,800
+Addımları optimallaşdırmaq o deməkdir ki, aradan qaldırmaq
+
+116
+00:05:07,800 --> 00:05:10,140
+lazımsız addımları aradan qaldırmaq və ya birləşdirmək
+
+117
+00:05:10,140 --> 00:05:12,540
+tapşırıqları birləşdirərək prosesi sürətləndirmək.
+
+118
+00:05:12,540 --> 00:05:14,340
+Dəyişiklikləri tətbiq edin
+
+119
+00:05:14,340 --> 00:05:16,620
+İnkişaf strategiyalarınızı həyata keçirin.
+
+120
+00:05:16,620 --> 00:05:18,580
+Dəyişiklikləri bütün maraqlı tərəflərə bildirin
+
+121
+00:05:18,580 --> 00:05:21,080
+bütün əlaqədar tərəflərə aydın şəkildə çatdırın.
+
+122
+00:05:21,080 --> 00:05:25,240
+Dəyişiklikləri tətbiq etdikdən sonra nəticələri diqqətlə izləyin.
+
+123
+00:05:25,240 --> 00:05:27,560
+Yenidən məlumat toplayın ki, görəsiniz varmı
+
+124
+00:05:27,560 --> 00:05:30,120
+səmərəlilik və effektivlikdə yaxşılaşma olub-olmadığını görmək üçün yenidən məlumat toplayın.Lazımi hallarda əlavə düzəlişlər etməyə hazır olun.
+
+125
+00:05:30,120 --> 00:05:33,535
+Lazımi hallarda əlavə düzəlişlər etməyə hazır olun.
+
+126
+00:05:33,535 --> 00:05:37,205
+Gəlin biznes proseslərinin təhlilini işdə görək.
+
+127
+00:05:37,205 --> 00:05:40,230
+Kiçik bir onlayn pərakəndə satış şirkətini təsəvvür edin
+
+128
+00:05:40,230 --> 00:05:43,410
+qaytarmaların emalı sistemini təhlil etmək istəyir.
+
+129
+00:05:43,410 --> 00:05:45,730
+Buna necə yanaşa bilərlər.
+
+130
+00:05:45,730 --> 00:05:48,450
+Əvvəlcə prosesi müəyyən edirlər.
+
+131
+00:05:48,450 --> 00:05:52,150
+Qayıdışların emalı sistemi qaytarmaları qəbul etməyi,
+
+132
+00:05:52,150 --> 00:05:54,670
+mallarını yoxlamaq, inventarı yenidən stoklamaq,
+
+133
+00:05:54,670 --> 00:05:56,530
+və geri ödənişlərin həyata keçirilməsini.
+
+134
+00:05:56,530 --> 00:05:58,930
+Sonra prosesi xəritələndirirlər.
+
+135
+00:05:58,930 --> 00:06:01,390
+Onlar axın diaqramı yaradırlar
+
+136
+00:06:01,390 --> 00:06:04,070
+qaytarmaların emalı prosesində iştirak edən hər bir addımı.
+
+137
+00:06:04,070 --> 00:06:05,830
+Sonra məlumat toplayırlar,
+
+138
+00:06:05,830 --> 00:06:08,690
+hər bir addımın orta hesabla nə qədər vaxt apardığını izləyərək,
+
+139
+00:06:08,690 --> 00:06:11,905
+və həftəlik neçə qaytarmanın emal edildiyini.
+
+140
+00:06:11,905 --> 00:06:14,820
+Proses axınını təhlil etdikdə,
+
+141
+00:06:14,820 --> 00:06:17,500
+maddələrin yoxlanmasının daha çox vaxt apardığını görürlər
+
+142
+00:06:17,500 --> 00:06:20,300
+kifayət qədər işçi olmaması səbəbindən gözləniləndən daha çox vaxt apardığını.
+
+143
+00:06:20,300 --> 00:06:23,740
+Onlar səmərəlilik itkilerini müəyyən edirlər, məsələn, əşyaların
+
+144
+00:06:23,740 --> 00:06:25,760
+zəif təsvirlər səbəbindən qaytarılması
+
+145
+00:06:25,760 --> 00:06:28,340
+saytda zəif təsvirlər səbəbindən əşyaların geri qaytarılması, bu da narazılığa səbəb olur.
+
+146
+00:06:28,340 --> 00:06:31,320
+Onlar müştəri xidməti nümayəndələri ilə əlaqə qururlar
+
+147
+00:06:31,320 --> 00:06:34,345
+onlar vebsaytdakı zəif təsvirlər səbəbindən əşyalarıngeri qaytarılması kimi ümumi problemləri vurğulayırlar.
+
+148
+00:06:34,345 --> 00:06:37,320
+Aşkar edilmiş səmərəlilik itkilerini aradan qaldırmaq üçün,
+
+149
+00:06:37,320 --> 00:06:39,700
+Onlar təkmilləşdirmə strategiyaları hazırlayırlar.
+
+150
+00:06:39,700 --> 00:06:41,680
+Onlar mövsümi işçiləri ərzində işə götürürlər
+
+151
+00:06:41,680 --> 00:06:43,060
+qayıdışların pik dövrləri və
+
+152
+00:06:43,060 --> 00:06:46,300
+onların veb saytındakı məhsul təsvirlərini təkmilləşdirirlər.
+
+153
+00:06:46,510 --> 00:06:49,150
+Onlar dəyişiklikləri tənzimləməklə həyata keçirirlər
+
+154
+00:06:49,150 --> 00:06:52,150
+sayt məzmunu və əlavə işçi götürməklə.
+
+155
+00:06:52,150 --> 00:06:54,490
+Nəhayət, onlar izləyir və nəzərdən keçirirlər
+
+156
+00:06:54,490 --> 00:06:57,370
+Onlar növbəti bir neçə ay ərzində bu dəyişikliklərin nəticələrini izləyir və nəzərdən keçirirlər.
+
+157
+00:06:57,370 --> 00:07:00,050
+Onlar görürlər ki, geri qaytarma emalı müddətləri
+
+158
+00:07:00,050 --> 00:07:01,630
+xeyli yaxşılaşıb,
+
+159
+00:07:01,630 --> 00:07:04,110
+bu da müştərilərin daha məmnun olmasına gətirib çıxarır.
+
+160
+00:07:04,110 --> 00:07:07,190
+Bu videoda öyrəndiniz ki, bəziləri
+
+161
+00:07:07,190 --> 00:07:08,830
+biznes proseslərindəki ümumi səmərəsizliklər,
+
+162
+00:07:08,830 --> 00:07:12,280
+biznes proseslərində təkrarlanan addımlar, boğazlaşmalar,
+
+163
+00:07:12,280 --> 00:07:15,830
+tapşırıqların çoxsaylı şəxslər arasında ötürülməsi, uyğunluq pozuntuları,
+
+164
+00:07:15,830 --> 00:07:19,310
+zəif ünsiyyət, səhvə meylli əl işləri,
+
+165
+00:07:19,310 --> 00:07:22,370
+təlim çatışmazlığı və qeyri-müəyyən göstəricilər.
+
+166
+00:07:22,370 --> 00:07:25,690
+Biznes proseslərinin təhlili təşkilatlara kömək edir
+
+167
+00:07:25,690 --> 00:07:27,470
+hansı sahələrdə bunu edə biləcəklərini müəyyən etməyə kömək edir.
+
+168
+00:07:27,470 --> 00:07:30,280
+səmərəliliyi və effektivliyi artırmaq.
+
+169
+00:07:30,280 --> 00:07:33,090
+Biznes proseslərinin təhlili daxildir
+
+170
+00:07:33,090 --> 00:07:36,515
+aşağıdakı addımları əhatə edir: prosesi müəyyən etmək,
+
+171
+00:07:36,515 --> 00:07:40,960
+prosesin xəritələndirilməsi, cari əməliyyatlar barədə məlumatların toplanması,
+
+172
+00:07:40,960 --> 00:07:45,590
+proses axınını təhlil etmək, prosesin iştirakçılarını cəlb etmək,
+
+173
+00:07:45,590 --> 00:07:49,870
+təkmilləşdirmə strategiyalarını müəyyən etmək, dəyişiklikləri tətbiq etmək,
+
+174
+00:07:49,870 --> 00:07:53,570
+və nəticələri izləmək və nəzərdən keçirmək.

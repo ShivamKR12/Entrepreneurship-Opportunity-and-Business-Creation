@@ -1,0 +1,665 @@
+1
+00:00:09,040 --> 00:00:10,265
+Hi again.
+
+2
+00:00:10,265 --> 00:00:14,486
+One of the things that I've
+heard entrepreneurs say is
+
+3
+00:00:14,486 --> 00:00:18,340
+how entrepreneurship is
+a very lonely journey and
+
+4
+00:00:18,340 --> 00:00:23,661
+therefore finding the right co founder or
+the co founding team is very
+
+5
+00:00:23,661 --> 00:00:28,730
+important because you need to go
+through this journey together.
+
+6
+00:00:28,730 --> 00:00:33,957
+In this module I'm going to tell you about
+the elements of the entrepreneurship
+
+7
+00:00:33,957 --> 00:00:38,645
+ecosystem, especially as far as
+technology startups are concerned.
+
+8
+00:00:38,645 --> 00:00:41,534
+And believe me,
+it is not as lonely as it is.
+
+9
+00:00:41,534 --> 00:00:46,764
+There are various people who can support,
+but of course the entrepreneur and
+
+10
+00:00:46,764 --> 00:00:50,143
+his or her co founder is
+who takes the decisions and
+
+11
+00:00:50,143 --> 00:00:53,515
+who have to keep the startup motivated.
+
+12
+00:00:53,515 --> 00:00:59,148
+So to tell you, this is the startup
+journey that entrepreneurs go through or
+
+13
+00:00:59,148 --> 00:01:01,203
+the startups go through.
+
+14
+00:01:01,203 --> 00:01:04,831
+So on the Y axis is
+the stage of the startup.
+
+15
+00:01:04,831 --> 00:01:10,849
+Actually I have categorized the stages
+of the startup from left to right.
+
+16
+00:01:10,849 --> 00:01:14,451
+So the first part that happens is basic or
+applied research.
+
+17
+00:01:14,451 --> 00:01:17,948
+Many of you may not start from here
+because basic research could have been
+
+18
+00:01:17,948 --> 00:01:19,151
+done by somebody else and
+
+19
+00:01:19,151 --> 00:01:22,323
+perhaps you all are doing only
+the applied research part of it.
+
+20
+00:01:22,323 --> 00:01:26,330
+The next stage is actually the product
+development stage where there is,
+
+21
+00:01:26,330 --> 00:01:30,657
+like I said, a proof of concept that is
+created, a prototype that is created and
+
+22
+00:01:30,657 --> 00:01:31,709
+then it is tested.
+
+23
+00:01:31,709 --> 00:01:35,033
+So stage two is about product development.
+
+24
+00:01:35,033 --> 00:01:37,649
+The third stage is product market fit.
+
+25
+00:01:37,649 --> 00:01:42,629
+And we saw those iterative circles, so
+all of this keeps going to customers and
+
+26
+00:01:42,629 --> 00:01:45,735
+keeps going to market and
+keeps getting tested.
+
+27
+00:01:45,735 --> 00:01:50,765
+None of this is done purely in one's labs,
+other than the basic research perhaps.
+
+28
+00:01:50,765 --> 00:01:55,956
+So stage one, which is basic and applied
+research, stage two, which is the product
+
+29
+00:01:55,956 --> 00:02:00,856
+development where the prototype is created
+and tested for stage three is what is
+
+30
+00:02:00,856 --> 00:02:05,753
+called a product market fit, where you
+find your first customer or you find your
+
+31
+00:02:05,753 --> 00:02:10,957
+first set of customers who will buy the
+product or solution that you have created.
+
+32
+00:02:10,957 --> 00:02:15,813
+There is a product market fit only
+if there is a customer for it.
+
+33
+00:02:15,813 --> 00:02:18,085
+So that word is very clear.
+
+34
+00:02:18,085 --> 00:02:21,856
+The words used in the second stage,
+which is prototype and testing,
+
+35
+00:02:21,856 --> 00:02:24,208
+you come up with a minimum viable product.
+
+36
+00:02:24,208 --> 00:02:27,796
+And when this minimum viable
+product gets accepted and
+
+37
+00:02:27,796 --> 00:02:31,699
+paid for by a customer,
+it's called a product market fit.
+
+38
+00:02:31,699 --> 00:02:35,158
+In this stage you also start
+expanding the customer base and
+
+39
+00:02:35,158 --> 00:02:38,972
+you start commercial production or
+commercial manufacturing.
+
+40
+00:02:38,972 --> 00:02:41,796
+You are no longer producing
+in small batch sizes, but
+
+41
+00:02:41,796 --> 00:02:45,144
+you are making commercial production,
+that's stage three.
+
+42
+00:02:45,144 --> 00:02:48,661
+The fourth is simply
+the expansion of customer base.
+
+43
+00:02:48,661 --> 00:02:51,117
+And as the customer base expands,
+
+44
+00:02:51,117 --> 00:02:54,680
+manufacturing also needs
+to expand to keep pace.
+
+45
+00:02:54,680 --> 00:02:57,950
+In the final stage,
+as far as a startup is concerned,
+
+46
+00:02:57,950 --> 00:03:02,895
+we have called it the continued expansion
+of sales channels through marketing,
+
+47
+00:03:02,895 --> 00:03:05,822
+better product development and
+better R and D.
+
+48
+00:03:05,822 --> 00:03:09,654
+And after here it will have
+reached enough feet or
+
+49
+00:03:09,654 --> 00:03:13,955
+strong foundations for
+it to become an organization or
+
+50
+00:03:13,955 --> 00:03:18,549
+a large organization and
+no longer have the startup tag.
+
+51
+00:03:18,549 --> 00:03:23,840
+Okay, so this is the stages that you will
+go through as you develop an idea and
+
+52
+00:03:23,840 --> 00:03:25,613
+create a tech startup.
+
+53
+00:03:25,613 --> 00:03:27,493
+You may not start from stage one.
+
+54
+00:03:27,493 --> 00:03:32,057
+You could start directly from stage two,
+depending on, you know, patents or
+
+55
+00:03:32,057 --> 00:03:35,250
+IP or research that already
+exists in the first stage.
+
+56
+00:03:35,250 --> 00:03:41,827
+In this next slide, we have plotted
+a revenue graph along these stages.
+
+57
+00:03:41,827 --> 00:03:43,130
+The stages are the same.
+
+58
+00:03:43,130 --> 00:03:46,670
+There's no difference in the words that
+are used for the different stages.
+
+59
+00:03:46,670 --> 00:03:50,271
+The x-axis is time and
+the y-axis is revenue.
+
+60
+00:03:50,271 --> 00:03:54,664
+As you can see, revenue starts in
+the third stage, which is when you have
+
+61
+00:03:54,664 --> 00:03:59,132
+developed your minimum viable product
+MVP and you get your product market
+
+62
+00:03:59,132 --> 00:04:03,955
+fit because your first customer or
+your first set of customers paid for this.
+
+63
+00:04:03,955 --> 00:04:06,010
+That's when the revenue line starts.
+
+64
+00:04:06,010 --> 00:04:09,089
+And startups go through these escam,
+which is at this start.
+
+65
+00:04:09,089 --> 00:04:13,748
+And it's an exponential growth
+because you start From A or 0 base and
+
+66
+00:04:13,748 --> 00:04:17,787
+you have found an idea which
+has a good product market fit.
+
+67
+00:04:17,787 --> 00:04:19,147
+So more and more customers.
+
+68
+00:04:19,147 --> 00:04:21,627
+So it's a sharp rise of revenue.
+
+69
+00:04:21,627 --> 00:04:25,006
+As your customer base rises,
+you can see that it gets sharper.
+
+70
+00:04:25,006 --> 00:04:29,651
+The curve will flatten out and
+the curves flatten out to what is called
+
+71
+00:04:29,651 --> 00:04:34,311
+either the Hindu rate of growth or
+the macroeconomic rate of growth.
+
+72
+00:04:34,311 --> 00:04:38,272
+Which is large companies grow
+as much as the economy grows or
+
+73
+00:04:38,272 --> 00:04:40,500
+as much as the population grows.
+
+74
+00:04:40,500 --> 00:04:45,594
+But startups follow this sharp
+S curve of revenue growth.
+
+75
+00:04:45,594 --> 00:04:51,247
+So in this slide here, I have plotted for
+you against every stage of the startup,
+
+76
+00:04:51,247 --> 00:04:54,836
+what is the ecosystem
+support that you can expect.
+
+77
+00:04:54,836 --> 00:05:00,492
+So in basic and applied research,
+all entrepreneurs have access to academic
+
+78
+00:05:00,492 --> 00:05:06,075
+research or through research done at
+research labs and at corporate R and D.
+
+79
+00:05:06,075 --> 00:05:11,280
+And academic research, which is
+often available in publications or
+
+80
+00:05:11,280 --> 00:05:14,431
+in patrons or in intellectual property.
+
+81
+00:05:14,431 --> 00:05:19,393
+There are two ways that this research
+is made available to entrepreneurs.
+
+82
+00:05:19,393 --> 00:05:23,358
+It can be technology transferred
+to an entrepreneur, or
+
+83
+00:05:23,358 --> 00:05:28,315
+the entrepreneur can work with
+the faculty member or the researcher and
+
+84
+00:05:28,315 --> 00:05:31,050
+jointly commercialize the research.
+
+85
+00:05:31,050 --> 00:05:35,878
+So please don't believe that whatever is
+in a academic institute cannot be accessed
+
+86
+00:05:35,878 --> 00:05:40,373
+because you are not part of that academic
+institute, that's not true at all.
+
+87
+00:05:40,373 --> 00:05:44,745
+There are two ways of doing it,
+which is tech transfer and
+
+88
+00:05:44,745 --> 00:05:50,743
+commercializing jointly with
+the researcher or academic faculty member.
+
+89
+00:05:50,743 --> 00:05:54,955
+When you are developing your product and
+prototype, you need labs,
+
+90
+00:05:54,955 --> 00:05:58,512
+you need access to labs,
+you need access to some capital,
+
+91
+00:05:58,512 --> 00:06:03,031
+you need access to some space for
+working together and some mentoring.
+
+92
+00:06:03,031 --> 00:06:07,143
+All of this is provided to you
+through incubators, mentors, and
+
+93
+00:06:07,143 --> 00:06:08,654
+government programs.
+
+94
+00:06:08,654 --> 00:06:13,550
+Incubators are not, again,
+focused only on their own institutes.
+
+95
+00:06:13,550 --> 00:06:18,896
+Incubators welcome ideas from
+entrepreneurs outside of their institute.
+
+96
+00:06:18,896 --> 00:06:22,161
+What they need is a good idea,
+and more importantly,
+
+97
+00:06:22,161 --> 00:06:26,097
+a passionate, enthusiastic,
+problem solver entrepreneur.
+
+98
+00:06:26,097 --> 00:06:29,800
+They give you access to space,
+they might give you access to labs.
+
+99
+00:06:29,800 --> 00:06:35,410
+They definitely give you access to mentors
+as well as networks with customers and
+
+100
+00:06:35,410 --> 00:06:36,325
+investors.
+
+101
+00:06:36,325 --> 00:06:41,168
+And there are government programs here
+that provide grants to entrepreneurs like
+
+102
+00:06:41,168 --> 00:06:42,943
+you to do your own startup.
+
+103
+00:06:42,943 --> 00:06:45,366
+When you come to product market fit and
+
+104
+00:06:45,366 --> 00:06:48,319
+you are starting to build
+your customer base,
+
+105
+00:06:48,319 --> 00:06:53,411
+you have access to your customers who can
+give you networks to other customers.
+
+106
+00:06:53,411 --> 00:06:56,286
+You also have access to accelerators.
+
+107
+00:06:56,286 --> 00:07:01,615
+So this is the ecosystem that is available
+to you as you do your tech startup.
+
+108
+00:07:01,615 --> 00:07:06,678
+In this slide I have also shown you,
+in addition to the ecosystem support
+
+109
+00:07:06,678 --> 00:07:12,233
+that you get, what are the funding
+sources that are available at each stage.
+
+110
+00:07:12,233 --> 00:07:17,289
+Needless to say, in the first stage, all
+you have access to are family and friends.
+
+111
+00:07:17,289 --> 00:07:20,767
+There might be some government
+grants that are available, but
+
+112
+00:07:20,767 --> 00:07:23,137
+most often it comes at the second stage.
+
+113
+00:07:23,137 --> 00:07:27,880
+There might be customers who are
+interested in you building your idea so
+
+114
+00:07:27,880 --> 00:07:32,753
+you could be funded by family,
+friends or by customers or by mentors.
+
+115
+00:07:32,753 --> 00:07:36,478
+In the second stage, which is when
+you're doing product development,
+
+116
+00:07:36,478 --> 00:07:38,857
+there are development organizations here.
+
+117
+00:07:38,857 --> 00:07:44,095
+You also have early stage venture funds,
+you have angel funds,
+
+118
+00:07:44,095 --> 00:07:51,145
+you have seed funds who are available at
+this stage for you all to have access to.
+
+119
+00:07:51,145 --> 00:07:54,958
+Stage three, which is where
+the product market fit starts,
+
+120
+00:07:54,958 --> 00:07:58,361
+where you are starting to
+expand the customer base.
+
+121
+00:07:58,361 --> 00:08:02,500
+And here you need a lot of money for
+reaching out to customers,
+
+122
+00:08:02,500 --> 00:08:05,361
+either marketing money or sales money.
+
+123
+00:08:05,361 --> 00:08:08,027
+Here is where the venture
+capitalists come in and
+
+124
+00:08:08,027 --> 00:08:10,173
+they are growth venture capitalists or
+
+125
+00:08:10,173 --> 00:08:14,289
+they are early stage venture capitalists
+and they come in at this stage.
+
+126
+00:08:14,289 --> 00:08:20,193
+As you expand your base of customers,
+you will find growth venture capitalists.
+
+127
+00:08:20,193 --> 00:08:24,545
+So the stages three and
+four are funded typically by VCs.
+
+128
+00:08:24,545 --> 00:08:30,471
+Stage five, which is when you are starting
+to become a large organization,
+
+129
+00:08:30,471 --> 00:08:35,099
+you will find that you have
+access to bank funds, VC funds,
+
+130
+00:08:35,099 --> 00:08:39,191
+as well as open public equity
+funds by having an IPO.
+
+131
+00:08:39,191 --> 00:08:44,600
+So my advice to everybody who's listening
+to me right now is that as long as
+
+132
+00:08:44,600 --> 00:08:49,750
+you have the passion and as long as
+you have the idea to solve a problem,
+
+133
+00:08:49,750 --> 00:08:53,618
+there is enough and
+more support that is available.
+
+134
+00:08:53,618 --> 00:08:57,992
+You can reach out to the ecosystem
+elements, like incubators,
+
+135
+00:08:57,992 --> 00:09:02,535
+accelerators, mentors, academia,
+corporate R and D and so on.
+
+136
+00:09:02,535 --> 00:09:06,495
+And funding sources range from friends and
+family and
+
+137
+00:09:06,495 --> 00:09:10,457
+customers and vendors to banks and
+venture capital.
+
+138
+00:09:10,457 --> 00:09:13,969
+And in the final form,
+public equity through an IPO.
+
+139
+00:09:13,969 --> 00:09:14,469
+[MUSIC]

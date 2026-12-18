@@ -1,0 +1,547 @@
+1
+00:00:00,240 --> 00:00:02,573
+[MUSIC]
+
+2
+00:00:02,573 --> 00:00:06,605
+E nesta sessão vamos falar sobre fracasso e
+
+3
+00:00:06,605 --> 00:00:10,500
+sucesso, aprendendo com os fracassos e sucessos.
+
+4
+00:00:10,500 --> 00:00:15,390
+Antes de mergulharmos no material, Dadi, meu amigo
+
+5
+00:00:15,390 --> 00:00:20,669
+é bastante modesto, mas acho que posso mencionar isso apenas para estabelecer suas credenciais.
+
+6
+00:00:22,210 --> 00:00:27,338
+Ele se tornou vice-presidente executivo, acho que em 2008, não é mesmo?
+
+7
+00:00:27,338 --> 00:00:32,168
+Nos cinco anos em que foi vice-presidente executivo da Intel,
+
+8
+00:00:32,168 --> 00:00:38,720
+uma grande empresa, as vendas da Intel passaram de 35 bilhões para US$ 50 bilhões por ano.
+
+9
+00:00:38,720 --> 00:00:44,869
+O próprio Dadi gerenciou 35.000 pessoas em todo o mundo, um terço da força de trabalho da Intel.
+
+10
+00:00:44,869 --> 00:00:50,401
+E ele também adquiriu algumas startups no valor de cerca de US$ 2,5 bilhões.
+
+11
+00:00:50,401 --> 00:00:54,061
+Portanto, ele conhece o cenário das startups do outro lado,
+
+12
+00:00:54,061 --> 00:00:59,042
+do lado de um adquirente, e não apenas do lado de um inovador.
+
+13
+00:00:59,042 --> 00:01:00,942
+Então, Dadi, seja bem-vindo, bem-vindo de volta.
+
+14
+00:01:00,942 --> 00:01:02,161
+>> Obrigado.
+
+15
+00:01:02,161 --> 00:01:09,160
+>> Vamos começar aprendendo com o sucesso e o fracasso.
+
+16
+00:01:09,160 --> 00:01:14,646
+Aqueles de nós que ensinam administração podem aprender muito com os militares.
+
+17
+00:01:14,646 --> 00:01:18,880
+Às vezes, pensamos que os militares não são muito bem administrados.
+
+18
+00:01:18,880 --> 00:01:20,890
+Mas, na verdade, a maioria das forças armadas,
+
+19
+00:01:20,890 --> 00:01:26,790
+de acordo com minha experiência, é muito eficiente e bem administrada.
+
+20
+00:01:26,790 --> 00:01:30,420
+E uma das coisas que as forças armadas fazem em geral
+
+21
+00:01:30,420 --> 00:01:32,670
+é a prática do debriefing.
+
+22
+00:01:32,670 --> 00:01:37,140
+Quando realizam um exercício, um episódio de treinamento, uma operação, até mesmo uma batalha,
+
+23
+00:01:38,240 --> 00:01:44,230
+sempre o analisam e tiram lições importantes para melhorias futuras.
+
+24
+00:01:44,230 --> 00:01:46,900
+Sabemos que as organizações e
+
+25
+00:01:46,900 --> 00:01:51,230
+startups, às vezes, fazem debriefing quando há um fracasso.
+
+26
+00:01:51,230 --> 00:01:52,620
+Por que deu errado?
+
+27
+00:01:52,620 --> 00:01:54,390
+O que fizemos de errado?
+
+28
+00:01:54,390 --> 00:01:56,030
+Mas, em conversas com o senhor,
+
+29
+00:01:56,030 --> 00:02:01,310
+o senhor afirmou que é preciso fazer um debriefing também quando há sucesso.
+
+30
+00:02:01,310 --> 00:02:05,780
+É preciso identificar e apontar os motivos do sucesso.
+
+31
+00:02:05,780 --> 00:02:06,842
+Por que tivemos sucesso?
+
+32
+00:02:06,842 --> 00:02:11,570
+Então, Dadi, pode nos contar um pouco sobre suas próprias experiências e
+
+33
+00:02:11,570 --> 00:02:16,080
+suas opiniões sobre debriefing e aprendizado com fracassos e sucessos?
+
+34
+00:02:16,080 --> 00:02:18,230
+Qual é a melhor maneira de fazer um debriefing?
+
+35
+00:02:20,160 --> 00:02:24,660
+>> Essa é uma das coisas mais importantes que se aplica a inovadores,
+
+36
+00:02:24,660 --> 00:02:28,990
+a empreendedores, mas também a pessoas normais,
+
+37
+00:02:28,990 --> 00:02:32,020
+seres humanos normais no decorrer de suas vidas.
+
+38
+00:02:36,122 --> 00:02:40,550
+Em muitos casos, as pessoas gostam de chamar o briefing de postmortem.
+
+39
+00:02:40,550 --> 00:02:44,810
+Detesto a palavra postmortem porque significa que algo morreu.
+
+40
+00:02:44,810 --> 00:02:48,430
+Mas o postmortem é um exercício de aprendizado que a ciência médica aplica para entender o que aconteceu, o que deu errado e
+
+41
+00:02:48,430 --> 00:02:52,600
+como aplicar o aprendizado para salvar vidas no futuro.
+
+42
+00:02:54,000 --> 00:02:57,968
+Gosto de debriefing, esse é o termo que os militares usam.
+
+43
+00:02:57,968 --> 00:03:03,600
+E um bom debriefing aplica basicamente duas partes, uma que chamo de parte prática.
+
+44
+00:03:04,810 --> 00:03:07,085
+Para fazer um bom debriefing,
+
+45
+00:03:07,085 --> 00:03:12,727
+é preciso estabelecer uma maneira de coletar dados durante o projeto ou
+
+46
+00:03:12,727 --> 00:03:17,553
+a operação e também analisar e resumir as coisas durante o processo.
+
+47
+00:03:17,553 --> 00:03:21,730
+Porque, quando se faz o debriefing, é preciso ter muitas informações e
+
+48
+00:03:21,730 --> 00:03:24,130
+não reinventar informações.
+
+49
+00:03:24,130 --> 00:03:25,979
+Isso é muito crítico, muito importante.
+
+50
+00:03:25,979 --> 00:03:31,411
+E, em algumas forças armadas que conheço, eles transformam isso em uma ciência de coleta de
+
+51
+00:03:31,411 --> 00:03:36,462
+dados de computador, dados de vídeo, o que for necessário para analisar e
+
+52
+00:03:36,462 --> 00:03:40,780
+reconstruir os eventos da maneira mais precisa possível.
+
+53
+00:03:42,110 --> 00:03:46,070
+A parte mais importante é o que chamamos de parte emocional.
+
+54
+00:03:46,070 --> 00:03:54,010
+As pessoas tendem a ver o debriefing como um potencial para encontrar a pessoa a ser punida.
+
+55
+00:03:55,510 --> 00:03:57,610
+Mas esse não é um sistema judicial.
+
+56
+00:03:57,610 --> 00:03:59,050
+É uma experiência de aprendizado.
+
+57
+00:04:00,380 --> 00:04:03,210
+E, nesse caso, as regras são muito básicas.
+
+58
+00:04:03,210 --> 00:04:06,300
+Em primeiro lugar, nenhuma punição será aplicada.
+
+59
+00:04:07,530 --> 00:04:12,666
+Em segundo lugar, todos são iguais, os grandes chefes,
+
+60
+00:04:12,666 --> 00:04:16,972
+os tenentes e sua base de trabalhadores.
+
+61
+00:04:16,972 --> 00:04:21,452
+Todos têm uma maneira de fazer suas críticas e criticar qualquer pessoa e
+
+62
+00:04:21,452 --> 00:04:23,770
+poder ser aberto.
+
+63
+00:04:23,770 --> 00:04:28,410
+O grande papel dos generais ou dos chefes é
+
+64
+00:04:28,410 --> 00:04:34,140
+garantir que eles se abram para as críticas e não assustem todos os outros.
+
+65
+00:04:34,140 --> 00:04:38,670
+Os senhores ficarão surpresos com a quantidade de dados que saem dessa forma muito melhor
+
+66
+00:04:38,670 --> 00:04:41,386
+porque as pessoas gostam de se defender.
+
+67
+00:04:41,386 --> 00:04:44,417
+E, se o fizerem, elas obscurecerão os dados.
+
+68
+00:04:44,417 --> 00:04:47,350
+Elas terão obscurecido os eventos e o senhor não aprenderá nada com os resultados.
+
+69
+00:04:48,380 --> 00:04:52,802
+A razão pela qual mencionei anteriormente, Shlomo, que o sucesso é tão importante e
+
+70
+00:04:52,802 --> 00:04:57,167
+às vezes mais importante do que o fracasso, é que as pessoas tendem a analisar os fracassos.
+
+71
+00:04:57,167 --> 00:05:01,200
+Mas não necessariamente entendem os sucessos também.
+
+72
+00:05:01,200 --> 00:05:05,900
+E o senhor verá no mundo quantas pessoas fizeram isso uma vez versus
+
+73
+00:05:05,900 --> 00:05:09,690
+quantas pessoas conseguiram fazer isso de novo e de novo e de novo.
+
+74
+00:05:09,690 --> 00:05:13,615
+Aquelas que souberam fazer de novo e de novo são provavelmente aquelas que
+
+75
+00:05:13,615 --> 00:05:18,085
+entenderam por que tiveram sucesso, assim como entenderam por que falharam.
+
+76
+00:05:18,085 --> 00:05:22,020
+E conseguiram estabelecer e manter as coisas que funcionam bem.
+
+77
+00:05:22,020 --> 00:05:25,896
+>> Acho que esse é um ponto crucial, a inovação é um processo contínuo,
+
+78
+00:05:25,896 --> 00:05:28,213
+sustentável e sustentado.
+
+79
+00:05:28,213 --> 00:05:32,415
+E, a menos que se tenha uma compreensão clara do que funciona e
+
+80
+00:05:32,415 --> 00:05:36,270
+como fazer isso repetidamente, uma vez não é suficiente.
+
+81
+00:05:36,270 --> 00:05:37,840
+Raramente uma vez é suficiente.
+
+82
+00:05:37,840 --> 00:05:43,000
+Então, Dadi, a senhora teve muitos sucessos em sua carreira.
+
+83
+00:05:43,000 --> 00:05:45,100
+Mencionei alguns números.
+
+84
+00:05:45,100 --> 00:05:50,070
+Mas o senhor também conheceu grandes fracassos, fracassos dolorosos.
+
+85
+00:05:50,070 --> 00:05:55,800
+E um de seus sucessos, na verdade, veio diretamente de um grande fracasso.
+
+86
+00:05:55,800 --> 00:06:00,720
+O senhor pode nos contar a história de como o projeto Timna, um fracasso,
+
+87
+00:06:00,720 --> 00:06:04,190
+se tornou um projeto Centrino bem-sucedido?
+
+88
+00:06:05,540 --> 00:06:10,250
+>> Sim, acho que esse é um caso crítico em que o projeto fracassou.
+
+89
+00:06:10,250 --> 00:06:11,132
+Ele foi cancelado.
+
+90
+00:06:11,132 --> 00:06:15,790
+Gastamos dezenas e centenas de milhões de dólares em um produto que
+
+91
+00:06:15,790 --> 00:06:20,090
+nunca chegou ao mercado, o que é um grande fracasso.
+
+92
+00:06:20,090 --> 00:06:25,260
+No entanto, conseguimos pegar também o que deu certo
+
+93
+00:06:25,260 --> 00:06:29,230
+no projeto fracassado, o que normalmente as pessoas tendem a jogar fora todo o resto.
+
+94
+00:06:30,780 --> 00:06:36,325
+Para resumir a história, o Timna era um produto
+
+95
+00:06:36,325 --> 00:06:41,900
+que estávamos tentando reduzir bastante os custos de um microprocessador para um PC.
+
+96
+00:06:42,980 --> 00:06:48,390
+Esse foi, na minha opinião, um dos primeiros produtos do que hoje é conhecido como sistema no chip.
+
+97
+00:06:48,390 --> 00:06:56,290
+Naquela época, não era algo que costumava ser feito no setor de microprocessadores.
+
+98
+00:06:57,680 --> 00:07:01,963
+E decidimos aplicar uma regra econômica,
+
+99
+00:07:01,963 --> 00:07:05,566
+a regra do retorno decrescente.
+
+100
+00:07:05,566 --> 00:07:10,643
+E o que percebemos na Intel, ao aumentar o desempenho cada vez mais, na
+
+101
+00:07:10,643 --> 00:07:16,380
+verdade, aumentou a área da matriz do microprocessador de forma significativa.
+
+102
+00:07:16,380 --> 00:07:22,950
+E percebemos que, se o senhor parar no joelho da curva,
+
+103
+00:07:22,950 --> 00:07:27,600
+terá uma enorme redução de custos.
+
+104
+00:07:29,470 --> 00:07:32,090
+E aplicamos isso neste produto.
+
+105
+00:07:32,090 --> 00:07:35,078
+>> Dadi, posso parar o senhor por um segundo e
+
+106
+00:07:35,078 --> 00:07:39,741
+mostrar este pequeno gráfico aos nossos espectadores, se pudermos nos concentrar nele?
+
+107
+00:07:39,741 --> 00:07:43,449
+O retorno decrescente significa simplesmente que, à medida que se investe mais e
+
+108
+00:07:43,449 --> 00:07:47,012
+mais esforço em algo, o retorno que se obtém,
+
+109
+00:07:47,012 --> 00:07:51,830
+chamamos de produto marginal, diminui à medida que se avança ao longo da curva.
+
+110
+00:07:51,830 --> 00:07:56,397
+E o que se quer dizer é que, se você recuar na curva?
+
+111
+00:07:56,397 --> 00:08:00,430
+Por definição, o produto marginal aumenta.
+
+112
+00:08:00,430 --> 00:08:02,120
+E essa é a essência da história do senhor.
+
+113
+00:08:02,120 --> 00:08:07,330
+>> Essa é a essência da história, pois percebemos que economizamos muito
+
+114
+00:08:07,330 --> 00:08:08,940
+de espaço físico.
+
+115
+00:08:08,940 --> 00:08:11,490
+E o espaço físico do semicondutor custa muito dinheiro.
+
+116
+00:08:13,560 --> 00:08:18,210
+Fracassamos porque escolhemos a tecnologia de memória
+
+117
+00:08:18,210 --> 00:08:22,060
+errada, que não conseguiu percorrer a curva de redução de custos como prevíamos.
+
+118
+00:08:22,060 --> 00:08:26,020
+E, como resultado, não atingimos as metas gerais de custo do sistema.
+
+119
+00:08:26,020 --> 00:08:30,350
+No entanto, poderíamos ter jogado fora todo o conhecimento do que funcionou.
+
+120
+00:08:30,350 --> 00:08:33,920
+O que percebemos como parte do debriefing foi que, em primeiro lugar,
+
+121
+00:08:33,920 --> 00:08:35,980
+o produto falhou por causa da tecnologia de memória,
+
+122
+00:08:35,980 --> 00:08:39,432
+e não por causa da execução do sistema básico em um chip.
+
+123
+00:08:40,450 --> 00:08:44,580
+A segunda coisa que percebemos foi que não só economizamos esforço e
+
+124
+00:08:44,580 --> 00:08:50,640
+não só economizamos na área da matriz, como também economizamos cerca de 50% da energia para
+
+125
+00:08:50,640 --> 00:08:56,160
+uma redução insignificante no desempenho geral do processador.
+
+126
+00:08:57,790 --> 00:09:02,455
+O resultado disso foi dizer, aha, poderíamos levar essa
+
+127
+00:09:02,455 --> 00:09:07,015
+ideia para a criação de uma peça móvel de alto desempenho,
+
+128
+00:09:07,015 --> 00:09:12,864
+que não poderia depender dessa tecnologia de memória exclusiva.
+
+129
+00:09:12,864 --> 00:09:16,280
+E aprendemos muitas lições sobre o que não fazer como parte da equipe
+
+130
+00:09:16,280 --> 00:09:17,439
+em relação a isso.
+
+131
+00:09:17,439 --> 00:09:20,430
+Eventualmente, isso se tornou o Centrino.
+
+132
+00:09:20,430 --> 00:09:25,485
+E o que falaremos mais tarde, em uma lição futura, é que o que era
+
+133
+00:09:25,485 --> 00:09:31,263
+óbvio para nós, que poderia ser aplicado a dispositivos móveis, não era tão óbvio para o resto
+
+134
+00:09:31,263 --> 00:09:36,893
+da Intel, que ainda estava na cultura de promover o desempenho a qualquer custo.
+
+135
+00:09:36,893 --> 00:09:39,051
+>> O senhor ainda tinha que vender a ideia, embora
+
+136
+00:09:39,051 --> 00:09:39,784
+>> Absolutamente.
+
+137
+00:09:39,784 --> 00:09:40,920
+>> Parecia iminentemente lógico.

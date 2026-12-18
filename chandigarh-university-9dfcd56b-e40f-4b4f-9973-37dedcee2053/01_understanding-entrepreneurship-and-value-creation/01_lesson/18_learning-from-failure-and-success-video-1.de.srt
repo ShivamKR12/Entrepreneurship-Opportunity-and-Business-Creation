@@ -1,0 +1,551 @@
+1
+00:00:00,240 --> 00:00:02,573
+[
+
+2
+00:00:02,573 --> 00:00:06,605
+Und in dieser Sitzung werden wir über Scheitern und
+
+3
+00:00:06,605 --> 00:00:10,500
+Erfolg sprechen, über das Lernen aus Misserfolgen und Erfolgen.
+
+4
+00:00:10,500 --> 00:00:15,390
+Bevor wir uns in die Materie stürzen, Dadi, mein Freund
+
+5
+00:00:15,390 --> 00:00:20,669
+ist ziemlich bescheiden, aber ich denke, ich kann das erwähnen, nur um seine Referenzen zu belegen.
+
+6
+00:00:22,210 --> 00:00:27,338
+Er wurde Executive Vice President, ich glaube 2008, ist das richtig?
+
+7
+00:00:27,338 --> 00:00:32,168
+In den fünf Jahren, in denen er Executive Vice President von Intel war,
+
+8
+00:00:32,168 --> 00:00:38,720
+einem großen Unternehmen, stieg der Umsatz von Intel von 35 Milliarden auf 50 Milliarden Dollar jährlich.
+
+9
+00:00:38,720 --> 00:00:44,869
+Dadi selbst leitete 35.000 Mitarbeiter weltweit, ein Drittel der Belegschaft von Intel.
+
+10
+00:00:44,869 --> 00:00:50,401
+Und er erwarb auch einige Startups im Wert von etwa 2,5 Milliarden Dollar.
+
+11
+00:00:50,401 --> 00:00:54,061
+Er kennt also die Startup-Szene von der anderen Seite,
+
+12
+00:00:54,061 --> 00:00:59,042
+von der Seite eines Übernehmers und nicht nur von der Seite eines Innovators.
+
+13
+00:00:59,042 --> 00:01:00,942
+Also Dadi, willkommen zurück.
+
+14
+00:01:00,942 --> 00:01:02,161
+>> Danke.
+
+15
+00:01:02,161 --> 00:01:09,160
+>> Lassen Sie uns mit dem Lernen aus Erfolg und Misserfolg beginnen.
+
+16
+00:01:09,160 --> 00:01:14,646
+Diejenigen von uns, die Management unterrichten, können viel vom Militär lernen.
+
+17
+00:01:14,646 --> 00:01:18,880
+Manchmal denken wir, dass das Militär nicht sehr gut geführt wird.
+
+18
+00:01:18,880 --> 00:01:20,890
+Aber meiner Erfahrung nach
+
+19
+00:01:20,890 --> 00:01:26,790
+sind die meisten Militärs tatsächlich sehr effizient und gut geführt.
+
+20
+00:01:26,790 --> 00:01:30,420
+Und eines der Dinge, die das Militär im Allgemeinen
+
+21
+00:01:30,420 --> 00:01:32,670
+tut, ist die Praxis der Nachbesprechung.
+
+22
+00:01:32,670 --> 00:01:37,140
+Wenn sie eine Übung, eine Trainingsepisode, eine Operation, sogar eine Schlacht haben,
+
+23
+00:01:38,240 --> 00:01:44,230
+analysieren sie diese immer und ziehen wichtige Lehren für zukünftige Verbesserungen.
+
+24
+00:01:44,230 --> 00:01:46,900
+Wir wissen, dass Organisationen und
+
+25
+00:01:46,900 --> 00:01:51,230
+Startups manchmal eine Nachbesprechung durchführen, wenn es einen Misserfolg gibt.
+
+26
+00:01:51,230 --> 00:01:52,620
+Warum ist das schief gegangen?
+
+27
+00:01:52,620 --> 00:01:54,390
+Was haben wir falsch gemacht?
+
+28
+00:01:54,390 --> 00:01:56,030
+Aber in Gesprächen mit Ihnen
+
+29
+00:01:56,030 --> 00:02:01,310
+haben Sie darauf hingewiesen, dass Sie auch nach einem Erfolg eine Nachbesprechung durchführen müssen.
+
+30
+00:02:01,310 --> 00:02:05,780
+Sie müssen die Gründe für den Erfolg identifizieren und genau benennen.
+
+31
+00:02:05,780 --> 00:02:06,842
+Warum waren wir erfolgreich?
+
+32
+00:02:06,842 --> 00:02:11,570
+Dadi, können Sie uns etwas über Ihre eigenen Erfahrungen und
+
+33
+00:02:11,570 --> 00:02:16,080
+Ihre Ansichten über Nachbesprechungen und das Lernen aus Fehlern und Erfolgen erzählen?
+
+34
+00:02:16,080 --> 00:02:18,230
+Wie führt man am besten eine Nachbesprechung durch?
+
+35
+00:02:20,160 --> 00:02:24,660
+>> Das ist eines der wichtigsten Dinge, die für Innovatoren,
+
+36
+00:02:24,660 --> 00:02:28,990
+für Unternehmer, aber auch für normale Menschen,
+
+37
+00:02:28,990 --> 00:02:32,020
+normale Menschen im Laufe ihres Lebens gelten.
+
+38
+00:02:33,160 --> 00:02:36,122
+In vielen Fällen wird die Nachbesprechung gerne als Obduktion bezeichnet.
+
+39
+00:02:36,122 --> 00:02:40,550
+Ich hasse das Wort Obduktion, weil es bedeutet, dass etwas gestorben ist.
+
+40
+00:02:40,550 --> 00:02:44,810
+Aber die Obduktion ist ein Lernprozess, den die medizinische
+
+41
+00:02:44,810 --> 00:02:48,430
+Wissenschaft anwendet, um zu verstehen, was passiert ist, was schief gelaufen ist und
+
+42
+00:02:48,430 --> 00:02:52,600
+wie man das Gelernte anwenden kann, um in Zukunft Leben zu retten.
+
+43
+00:02:54,000 --> 00:02:57,968
+Ich mag die Nachbesprechung, das ist der Begriff, den das Militär verwendet.
+
+44
+00:02:57,968 --> 00:03:03,600
+Und eine gute Nachbesprechung besteht im Grunde aus zwei Teilen, einen, den ich den praktischen Teil nenne.
+
+45
+00:03:04,810 --> 00:03:07,085
+Um eine gute Nachbesprechung durchzuführen,
+
+46
+00:03:07,085 --> 00:03:12,727
+müssen Sie einen Weg finden, um während des Projekts oder
+
+47
+00:03:12,727 --> 00:03:17,553
+der Operation Daten zu sammeln und die Dinge zu analysieren und zusammenzufassen.
+
+48
+00:03:17,553 --> 00:03:21,730
+Denn wenn Sie die Nachbesprechung durchführen, müssen Sie über eine Menge Informationen verfügen und
+
+49
+00:03:21,730 --> 00:03:24,130
+die Informationen nicht neu erfinden.
+
+50
+00:03:24,130 --> 00:03:25,979
+Das ist sehr kritisch, sehr wichtig.
+
+51
+00:03:25,979 --> 00:03:31,411
+Und in einigen Streitkräften, die ich kenne, wird das Sammeln von
+
+52
+00:03:31,411 --> 00:03:36,462
+Computerdaten, Videodaten, was auch immer benötigt wird, um die Ereignisse zu analysieren und
+
+53
+00:03:36,462 --> 00:03:40,780
+so genau wie möglich zu rekonstruieren, zu einer Wissenschaft gemacht.
+
+54
+00:03:42,110 --> 00:03:46,070
+Der wichtigere Teil ist das, was man den emotionalen Teil nennt.
+
+55
+00:03:46,070 --> 00:03:54,010
+Die Leute neigen dazu, die Nachbesprechung als Möglichkeit zu betrachten, die Person zu finden, die bestraft werden soll.
+
+56
+00:03:55,510 --> 00:03:57,610
+Aber dies ist kein Justizsystem.
+
+57
+00:03:57,610 --> 00:03:59,050
+Dies ist eine Lernerfahrung.
+
+58
+00:04:00,380 --> 00:04:03,210
+Und die Regeln dafür sind sehr einfach.
+
+59
+00:04:03,210 --> 00:04:06,300
+Erstens: Es wird keine Strafe geben.
+
+60
+00:04:07,530 --> 00:04:12,666
+Zweitens: Alle sind gleich, die großen Bosse,
+
+61
+00:04:12,666 --> 00:04:16,972
+die Leutnants und ihre Mitarbeiter.
+
+62
+00:04:16,972 --> 00:04:21,452
+Jeder hat die Möglichkeit, seine Kritik zu äußern und jeden zu kritisieren und
+
+63
+00:04:21,452 --> 00:04:23,770
+offen sein zu können.
+
+64
+00:04:23,770 --> 00:04:28,410
+Die große Rolle der Generäle oder der Bosse besteht
+
+65
+00:04:28,410 --> 00:04:34,140
+darin, dafür zu sorgen, dass sie sich der Kritik öffnen und nicht alle anderen verängstigen.
+
+66
+00:04:34,140 --> 00:04:38,670
+Sie werden erstaunt sein, wie viel mehr Daten auf diese Weise herauskommen
+
+67
+00:04:38,670 --> 00:04:41,386
+denn die Menschen verteidigen sich gerne.
+
+68
+00:04:41,386 --> 00:04:44,417
+Und wenn sie das tun, verdunkeln sie die Daten.
+
+69
+00:04:44,417 --> 00:04:47,350
+Sie haben die Ereignisse verdunkelt und Sie lernen nichts aus den Ergebnissen.
+
+70
+00:04:48,380 --> 00:04:52,802
+Der Grund, warum ich vorhin erwähnt habe, Shlomo, dass Erfolg genauso wichtig und
+
+71
+00:04:52,802 --> 00:04:57,167
+manchmal wichtiger ist als Misserfolg, ist, dass die Menschen dazu neigen, Misserfolge zu analysieren.
+
+72
+00:04:57,167 --> 00:05:01,200
+Aber sie verstehen Erfolge nicht unbedingt genauso gut.
+
+73
+00:05:01,200 --> 00:05:05,900
+Und Sie werden sehen, wie viel in der Welt, wie viele Menschen es einmal getan haben im Vergleich zu
+
+74
+00:05:05,900 --> 00:05:09,690
+wie viele Menschen in der Lage waren, es wieder und wieder und wieder zu tun.
+
+75
+00:05:09,690 --> 00:05:13,615
+Diejenigen, die es immer wieder geschafft haben, sind wahrscheinlich diejenigen, die
+
+76
+00:05:13,615 --> 00:05:18,085
+verstanden haben, warum sie erfolgreich waren und warum sie gescheitert sind.
+
+77
+00:05:18,085 --> 00:05:22,020
+Und sie waren in der Lage, die Dinge, die gut funktionieren, zu etablieren und beizubehalten.
+
+78
+00:05:22,020 --> 00:05:25,896
+>> Ich denke, das ist ein entscheidender Punkt: Innovation ist ein fortlaufender,
+
+79
+00:05:25,896 --> 00:05:28,213
+nachhaltiger, anhaltender Prozess.
+
+80
+00:05:28,213 --> 00:05:32,415
+Und wenn Sie nicht genau wissen, was funktioniert und
+
+81
+00:05:32,415 --> 00:05:36,270
+wie Sie es immer wieder tun können, ist einmal nicht genug.
+
+82
+00:05:36,270 --> 00:05:37,840
+Selten ist einmal genug.
+
+83
+00:05:37,840 --> 00:05:43,000
+Also, Dadi, Sie haben in Ihrer Karriere viele große Erfolge erlebt.
+
+84
+00:05:43,000 --> 00:05:45,100
+Ich habe einige der Zahlen erwähnt.
+
+85
+00:05:45,100 --> 00:05:50,070
+Aber Sie haben auch wirklich große Misserfolge erlebt, schmerzhafte Misserfolge.
+
+86
+00:05:50,070 --> 00:05:55,800
+Und einer Ihrer Erfolge entstand sogar direkt aus einem großen Misserfolg.
+
+87
+00:05:55,800 --> 00:06:00,720
+Können Sie uns die Geschichte erzählen, wie das Timna-Projekt, ein Misserfolg,
+
+88
+00:06:00,720 --> 00:06:04,190
+zu einem erfolgreichen Centrino-Projekt wurde?
+
+89
+00:06:05,540 --> 00:06:10,250
+>> Ja, ich denke, das ist ein kritischer Fall, in dem das Projekt gescheitert ist.
+
+90
+00:06:10,250 --> 00:06:11,132
+Es wurde abgebrochen.
+
+91
+00:06:11,132 --> 00:06:15,790
+Wir haben zig und hunderte von Millionen Dollar für ein Produkt ausgegeben, das
+
+92
+00:06:15,790 --> 00:06:20,090
+nie auf den Markt gekommen ist, was ein riesiger Misserfolg ist.
+
+93
+00:06:20,090 --> 00:06:25,260
+Dennoch konnten wir aus dem gescheiterten Projekt auch das mitnehmen, was gut
+
+94
+00:06:25,260 --> 00:06:29,230
+war, wo man doch sonst dazu neigt, alles andere wegzuwerfen.
+
+95
+00:06:30,780 --> 00:06:36,325
+Um es kurz zu machen, Timna war ein Produkt
+
+96
+00:06:36,325 --> 00:06:41,900
+, mit dem wir versucht haben, die Kosten eines Mikroprozessors für einen PC stark zu senken.
+
+97
+00:06:42,980 --> 00:06:48,390
+Meiner Meinung nach war das eines der ersten so genannten "System on the Chip".
+
+98
+00:06:48,390 --> 00:06:56,290
+Damals war das im Mikroprozessor-Geschäft noch nicht üblich.
+
+99
+00:06:57,680 --> 00:07:01,963
+Und wir haben beschlossen, eine ökonomische,
+
+100
+00:07:01,963 --> 00:07:05,566
+die Regel des abnehmenden Ertrags anzuwenden.
+
+101
+00:07:05,566 --> 00:07:10,643
+Und was wir bei Intel erkannt haben, ist, dass wir durch die Steigerung der Leistung
+
+102
+00:07:10,643 --> 00:07:16,380
+die Fläche des Mikroprozessorchips erheblich vergrößert haben.
+
+103
+00:07:16,380 --> 00:07:22,950
+Und wir haben erkannt, dass, wenn man sozusagen am Ende der Kurve aufhört,
+
+104
+00:07:22,950 --> 00:07:27,600
+man enorme Kosteneinsparungen erzielt.
+
+105
+00:07:29,470 --> 00:07:32,090
+Und das haben wir bei diesem Produkt angewandt.
+
+106
+00:07:32,090 --> 00:07:35,078
+>> Dadi, kann ich Sie kurz unterbrechen und
+
+107
+00:07:35,078 --> 00:07:39,741
+unseren Zuschauern dieses kleine Diagramm zeigen, wenn wir uns das ansehen könnten?
+
+108
+00:07:39,741 --> 00:07:43,449
+Der abnehmende Ertrag bedeutet einfach, dass, wenn Sie mehr und
+
+109
+00:07:43,449 --> 00:07:47,012
+mehr Aufwand in etwas investieren, der Ertrag, den Sie dafür zurückbekommen,
+
+110
+00:07:47,012 --> 00:07:51,830
+wir nennen es das Grenzprodukt, abnimmt, je weiter Sie sich auf der Kurve bewegen.
+
+111
+00:07:51,830 --> 00:07:56,397
+Und Ihr Punkt ist, okay, was ist, wenn Sie sich auf der Kurve nach hinten bewegen?
+
+112
+00:07:56,397 --> 00:08:00,430
+Per Definition erhalten Sie ein steigendes Grenzprodukt.
+
+113
+00:08:00,430 --> 00:08:02,120
+Und das ist die Quintessenz Ihrer Geschichte.
+
+114
+00:08:02,120 --> 00:08:07,330
+>> Das ist die Quintessenz der Geschichte, denn wir haben erkannt, dass wir eine Menge
+
+115
+00:08:07,330 --> 00:08:08,940
+Immobilien einsparen.
+
+116
+00:08:08,940 --> 00:08:11,490
+Und die Immobilien der Halbleiter kosten eine Menge Geld.
+
+117
+00:08:13,560 --> 00:08:18,210
+Wir sind gescheitert, weil wir die falsche Speichertechnologie
+
+118
+00:08:18,210 --> 00:08:22,060
+gewählt haben, die die Kostensenkungskurve nicht so durchlaufen hat, wie wir es erwartet hatten.
+
+119
+00:08:22,060 --> 00:08:26,020
+Und infolgedessen haben wir die Gesamtsystemkostenziele nicht erreicht.
+
+120
+00:08:26,020 --> 00:08:30,350
+Trotzdem hätten wir das ganze Wissen darüber, was funktioniert hat, wegwerfen können.
+
+121
+00:08:30,350 --> 00:08:33,920
+Was wir im Rahmen der Nachbesprechung erkannt haben, war erstens,
+
+122
+00:08:33,920 --> 00:08:35,980
+dass das Produkt an der Speichertechnologie scheiterte,
+
+123
+00:08:35,980 --> 00:08:39,432
+nicht an der Ausführung des Basissystems auf einem Chip.
+
+124
+00:08:40,450 --> 00:08:44,580
+Zweitens haben wir festgestellt, dass wir nicht nur Aufwand und
+
+125
+00:08:44,580 --> 00:08:50,640
+nicht nur Fläche auf dem Chip eingespart haben, sondern auch etwa 50 % des Stroms bei
+
+126
+00:08:50,640 --> 00:08:56,160
+einer vernachlässigbaren Verringerung der Gesamtleistung des Prozessors.
+
+127
+00:08:57,790 --> 00:09:02,455
+Das Ergebnis war, dass wir diese
+
+128
+00:09:02,455 --> 00:09:07,015
+Idee in ein leistungsstarkes mobiles Bauteil umsetzen können,
+
+129
+00:09:07,015 --> 00:09:12,864
+das nicht auf diese einzigartige Speichertechnologie angewiesen ist.
+
+130
+00:09:12,864 --> 00:09:16,280
+Und wir lernten eine Menge darüber, was wir als Teil des Teams
+
+131
+00:09:16,280 --> 00:09:17,439
+in diesem Fall nicht tun sollten.
+
+132
+00:09:17,439 --> 00:09:20,430
+Letztendlich wurde daraus der Centrino.
+
+133
+00:09:20,430 --> 00:09:25,485
+Und worüber wir später in einer weiteren Lektion sprechen werden, ist, dass das, was
+
+134
+00:09:25,485 --> 00:09:31,263
+für uns offensichtlich war, dass man es auf mobile Geräte anwenden konnte, für den Rest
+
+135
+00:09:31,263 --> 00:09:36,893
+von Intel, der immer noch in der Kultur der Leistungssteigerung um jeden Preis verhaftet war, nicht so offensichtlich war.
+
+136
+00:09:36,893 --> 00:09:39,051
+>> Sie mussten die Idee immer noch verkaufen, obwohl-
+
+137
+00:09:39,051 --> 00:09:39,784
+>> Absolut.
+
+138
+00:09:39,784 --> 00:09:40,920
+>> Es schien unmittelbar logisch.

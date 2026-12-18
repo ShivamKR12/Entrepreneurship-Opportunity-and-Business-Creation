@@ -1,0 +1,823 @@
+1
+00:00:00,100 --> 00:00:04,010
+Bienvenue au MOOC sur l'entrepreneuriat social.
+
+2
+00:00:04,010 --> 00:00:08,070
+Je m'appelle Kai Hockerts et je suis très heureuse de voir que tu es de retour ici cette semaine.
+
+3
+00:00:08,070 --> 00:00:12,030
+Je craignais un peu que nous ne vous ayons fait peur avec le plan que nous
+
+4
+00:00:12,030 --> 00:00:17,070
+vous avons présenté la semaine dernière, dans lequel nous vous suggérons de
+
+5
+00:00:17,070 --> 00:00:22,470
+créer une entreprise sociale au cours des 15 prochaines semaines.
+
+6
+00:00:22,470 --> 00:00:26,020
+Au cours de la semaine d'introduction, nous vous avons présenté quelques
+
+7
+00:00:26,020 --> 00:00:28,670
+entrepreneurs sociaux.
+
+8
+00:00:28,750 --> 00:00:32,160
+Nous avons rencontré Andreas Møller, qui a créé une entreprise sociale appelée
+
+9
+00:00:32,160 --> 00:00:39,220
+Bangura Bags, qui collecte des fonds pour l'hôpital de Masanga en Sierra Leone.
+
+10
+00:00:39,320 --> 00:00:43,560
+Nous avons également entendu ma collègue Ester Barinaga, qui a participé à un
+
+11
+00:00:43,560 --> 00:00:47,470
+projet d'innovation sociale en Suède, qui permet de peindre des peintures murales et de
+
+12
+00:00:47,470 --> 00:00:50,200
+rassembler ainsi les communautés.
+
+13
+00:00:50,200 --> 00:00:52,850
+Et nous avons rencontré Johanna Mair,
+
+14
+00:00:52,850 --> 00:00:56,510
+rédactrice en chef de la Stanford Social Innovation Review.
+
+15
+00:00:56,580 --> 00:01:00,110
+Maintenant, ces différentes histoires vous ont montré
+
+16
+00:01:00,310 --> 00:01:04,210
+que l'entrepreneuriat social peut être utilisé de différentes manières.
+
+17
+00:01:04,970 --> 00:01:11,940
+C'est d'ailleurs là qu'est intervenu l'examen d'évaluation par les pairs de la semaine dernière.
+
+18
+00:01:11,940 --> 00:01:15,509
+Lorsque nous vous avons demandé de définir votre point de vue sur l'entrepreneuriat social.
+
+19
+00:01:15,509 --> 00:01:21,169
+J'espère vraiment que vous avez pris le temps de mettre en ligne quelques idées sur ce que vous
+
+20
+00:01:21,169 --> 00:01:23,210
+considérez comme de l'entrepreneuriat social.
+
+21
+00:01:23,210 --> 00:01:26,890
+J'espère que vous y êtes également retourné pour examiner et
+
+22
+00:01:26,890 --> 00:01:29,440
+évaluer certaines des soumissions de vos collègues.
+
+23
+00:01:29,440 --> 00:01:33,480
+Comme je l'ai dit la semaine dernière, ce n'est pas tant pour le certificat final que
+
+24
+00:01:33,480 --> 00:01:37,510
+pour vous aider dans votre propre processus d'apprentissage.
+
+25
+00:01:37,510 --> 00:01:39,310
+Pour vous aider à vous
+
+26
+00:01:39,310 --> 00:01:41,990
+préparer aux discussions que nous aurons chaque semaine.
+
+27
+00:01:41,990 --> 00:01:45,930
+Donc, si vous n'avez pas eu le temps de passer l'examen d'évaluation par les pairs la semaine dernière,
+
+28
+00:01:45,930 --> 00:01:50,109
+essayez de gagner du temps dans les semaines à venir.
+
+29
+00:01:51,220 --> 00:01:56,150
+Revenez, regardez ce que vos collègues ont écrit, évaluez leurs soumissions.
+
+30
+00:01:56,150 --> 00:02:00,250
+Cette semaine, nous allons commencer par une discussion avec
+
+31
+00:02:00,250 --> 00:02:06,050
+nos étudiants sur la question de savoir comment définir l'entrepreneuriat social.
+
+32
+00:02:06,050 --> 00:02:09,650
+Nous pouvons donc écouter un peu ce qu'ils considèrent comme de
+
+33
+00:02:09,650 --> 00:02:14,189
+l'entrepreneuriat social et comment ces points de vue contrastent les uns avec les autres.
+
+34
+00:02:14,750 --> 00:02:19,070
+Ensuite, je vous donnerai un certain nombre de définitions de l'entrepreneuriat social et
+
+35
+00:02:19,070 --> 00:02:22,530
+je vous montrerai en quoi elles diffèrent et pourquoi c'est important. À la
+
+36
+00:02:23,160 --> 00:02:27,050
+suite de cette partie, nous recevrons un certain nombre de conférenciers invités.
+
+37
+00:02:27,150 --> 00:02:31,510
+Ensuite, nous allons déjà commencer à travailler sur notre projet.
+
+38
+00:02:31,530 --> 00:02:36,220
+À cette fin, j'ai un projet particulièrement intéressant qui
+
+39
+00:02:36,220 --> 00:02:39,500
+me tient à cœur, qui s'appelle le Seven Day Challenge.
+
+40
+00:02:39,500 --> 00:02:42,344
+Maintenant, si vous n'avez pas beaucoup de temps cette semaine pour regarder les vidéos,
+
+41
+00:02:42,344 --> 00:02:46,802
+n'oubliez pas de regarder la vidéo du Seven Day Challenge.
+
+42
+00:02:46,802 --> 00:02:49,950
+Je pense que c'est le moment le plus important de cette semaine.
+
+43
+00:02:50,060 --> 00:02:53,170
+Dans le cadre du Seven Day Challenge, nous vous demandons de le faire.
+
+44
+00:02:53,170 --> 00:02:57,280
+Tout d'abord, rejoignez des groupes avec d'autres participants au MOOC.
+
+45
+00:02:57,280 --> 00:03:00,270
+Ensuite, commencez à rechercher une cause sociale et
+
+46
+00:03:00,270 --> 00:03:04,876
+lancez une campagne de sensibilisation en ligne sur cette question.
+
+47
+00:03:04,876 --> 00:03:09,370
+Quatrièmement, même si pour le moment vous n'avez pas l'intention de créer une entreprise sociale,
+
+48
+00:03:09,370 --> 00:03:13,200
+rejoignez l'un de ces groupes et impliquez-vous légèrement.
+
+49
+00:03:13,510 --> 00:03:17,710
+Nous allons terminer les vidéos cette semaine avec deux devoirs.
+
+50
+00:03:17,710 --> 00:03:20,920
+Tout d'abord, l'examen d'évaluation par les pairs.
+
+51
+00:03:21,310 --> 00:03:25,720
+Deuxièmement, nous allons commencer par les attributions de cas facultatives cette semaine.
+
+52
+00:03:25,720 --> 00:03:29,520
+N'oubliez pas qu'il n'y a aucune soumission pour les missions de cas.
+
+53
+00:03:29,520 --> 00:03:33,410
+Tout ce que nous vous demandons de faire, c'est de suivre l'organisation du dossier et de
+
+54
+00:03:33,410 --> 00:03:36,090
+réfléchir aux questions préparatoires.
+
+55
+00:03:36,540 --> 00:03:39,780
+Cela vous préparera aux discussions sur le cas de la semaine prochaine. La
+
+56
+00:03:40,120 --> 00:03:44,230
+mission de cette semaine porte sur deux organisations, Ashoka et
+
+57
+00:03:44,230 --> 00:03:49,120
+Unlimited, qui travaillent toutes deux avec des entrepreneurs sociaux.
+
+58
+00:03:49,120 --> 00:03:50,910
+Cependant, comme vous le verrez,
+
+59
+00:03:50,910 --> 00:03:54,950
+ils ont des visions différentes de ce qu'est un entrepreneur social.
+
+60
+00:03:54,950 --> 00:03:59,562
+Vous pourrez visionner de courts entretiens avec des membres d'Ashoka et d'Unlimited,
+
+61
+00:03:59,962 --> 00:04:01,660
+afin de vous donner un aperçu de première main de la
+
+62
+00:04:01,660 --> 00:04:05,190
+façon dont ils abordent la question de l'entreprise sociale.
+
+63
+00:04:05,560 --> 00:04:10,582
+Mais maintenant, parlons de l'examen d'évaluation par les pairs de la semaine dernière.
+
+64
+00:04:10,582 --> 00:04:14,532
+Nous allons commencer par écouter ce que nos étudiants de
+
+65
+00:04:14,532 --> 00:04:19,051
+la Copenhagen Business School ont à dire à propos de la question de l'examen, à savoir
+
+66
+00:04:19,051 --> 00:04:21,920
+comment définir l'entrepreneuriat social ?
+
+67
+00:04:21,920 --> 00:04:24,830
+>> Je pense que les individus peuvent être des entrepreneurs sociaux.
+
+68
+00:04:24,830 --> 00:04:30,400
+Et je pense également que les entreprises sociales sont des organisations
+
+69
+00:04:30,400 --> 00:04:35,170
+qui tentent de réaliser un changement social en appliquant des outils commerciaux.
+
+70
+00:04:35,170 --> 00:04:41,643
+C'est donc en utilisant le revenu gagné pour atteindre des objectifs sociaux
+
+71
+00:04:41,643 --> 00:04:44,701
+que je pense que c'est ce qui définit une entreprise sociale.
+
+72
+00:04:44,701 --> 00:04:45,340
+>> Mm-Hm.
+
+73
+00:04:45,340 --> 00:04:48,620
+>> Mais je suis également d'accord pour dire que les personnes sans grande organisation
+
+74
+00:04:48,620 --> 00:04:52,010
+peuvent être des entrepreneurs sociaux.
+
+75
+00:04:52,010 --> 00:04:56,550
+>> Vous devez établir une distinction entre les entrepreneurs sociaux et
+
+76
+00:04:56,550 --> 00:04:58,100
+les entreprises sociales.
+
+77
+00:04:58,100 --> 00:05:02,190
+Si nous n'avons pas les structures formelles, nous avons un entrepreneur social, si vous avez
+
+78
+00:05:02,190 --> 00:05:05,610
+des structures formelles, il pourrait s'agir d'une entreprise sociale.
+
+79
+00:05:05,610 --> 00:05:07,420
+Qu'est-ce que tu en penses ?
+
+80
+00:05:07,420 --> 00:05:11,260
+>> Je pense que même si la façon dont nous étiquetons est différente, comme vous l'avez mentionné,
+
+81
+00:05:11,260 --> 00:05:17,920
+il s'agit d'un grand groupe de personnes qui voient les problèmes et souhaitent apporter des changements.
+
+82
+00:05:17,920 --> 00:05:20,970
+Et nous ne faisons que définir le niveau auquel nous nous situons.
+
+83
+00:05:21,570 --> 00:05:25,770
+Et je ne suis pas certaine que je qualifierais l'individu d'entrepreneur social,
+
+84
+00:05:25,770 --> 00:05:27,280
+cela dépend de ce qu'il fait.
+
+85
+00:05:27,280 --> 00:05:31,500
+Mais pour moi, c'est aussi une définition du mot entrepreneur lui-même.
+
+86
+00:05:31,500 --> 00:05:33,277
+Alors, quand êtes-vous entrepreneur ?
+
+87
+00:05:33,277 --> 00:05:35,800
+Et je ne pense pas que vous soyez un entrepreneur simplement parce que vous
+
+88
+00:05:35,800 --> 00:05:42,010
+générez des revenus ou que vous faites quelque chose dans la société locale.
+
+89
+00:05:42,310 --> 00:05:45,740
+Je pense que pour être vraiment un entrepreneur,
+
+90
+00:05:45,740 --> 00:05:48,210
+il faut faire quelque chose d'innovant.
+
+91
+00:05:48,410 --> 00:05:53,130
+Et quelque chose de nouveau que nous n'avions jamais vraiment vu auparavant ou dans un nouveau contexte. Il s'
+
+92
+00:05:53,130 --> 00:05:55,419
+agit donc d'une nouvelle façon de créer du changement.
+
+93
+00:05:55,810 --> 00:06:00,350
+Et c'est à la fois pour un entrepreneur normal, mais aussi pour l'entrepreneur social.
+
+94
+00:06:00,350 --> 00:06:05,270
+Je pense que ce que vous avez mentionné, pour moi et pour ma façon de le définir,
+
+95
+00:06:05,270 --> 00:06:10,520
+serait probablement simplement une personne douée, comment l'
+
+96
+00:06:13,290 --> 00:06:14,750
+appelez-vous ?
+
+97
+00:06:15,250 --> 00:06:19,170
+C'est une belle reconnaissance de ce qui se passe autour d'eux, de ceux qui ont cette initiative, qui ont
+
+98
+00:06:19,170 --> 00:06:22,530
+le sentiment d'initiative et qui souhaitent apporter des changements dans la société locale, mais
+
+99
+00:06:22,530 --> 00:06:25,230
+ils n'atteindront probablement jamais ce niveau.
+
+100
+00:06:25,230 --> 00:06:28,823
+Ils ne deviendront donc jamais les entrepreneurs sociaux qui lancent une
+
+101
+00:06:29,023 --> 00:06:30,736
+entreprise sociale.
+
+102
+00:06:30,936 --> 00:06:34,896
+>> Ne pensez-vous pas que ce type de définition met en danger
+
+103
+00:06:34,896 --> 00:06:39,540
+les personnes qui ne veulent pas vraiment bien travailler, pour la société, au
+
+104
+00:06:39,540 --> 00:06:44,890
+lieu de les encourager à simplement continuer, en les reconnaissant ?
+
+105
+00:06:45,290 --> 00:06:47,940
+>> Reconnaissance sur toute la durée.
+
+106
+00:06:47,940 --> 00:06:50,230
+Je ne les définirais tout simplement pas comme des entrepreneurs sociaux.
+
+107
+00:06:50,230 --> 00:06:53,350
+Mais je pense que bon nombre des personnes qui réalisent réellement ces projets
+
+108
+00:06:53,350 --> 00:06:55,510
+ne se considèrent pas comme des entrepreneurs sociaux.
+
+109
+00:06:55,510 --> 00:06:58,860
+Beaucoup de gens ne pensent même pas aux termes que nous utilisons ou
+
+110
+00:06:58,860 --> 00:07:01,560
+aux étiquettes que nous apposons.
+
+111
+00:07:01,560 --> 00:07:04,220
+Ils savent simplement qu'ils font quelque chose parce qu'ils voient un problème et
+
+112
+00:07:04,220 --> 00:07:09,506
+qu'ils veulent y trouver une solution, surtout lorsqu'il s'agit d'une question individuelle.
+
+113
+00:07:09,506 --> 00:07:12,540
+Ensuite, vous vous dirigez vers les entreprises où vous avez la structure la plus organisée
+
+114
+00:07:12,540 --> 00:07:14,780
+, puis vous commencez à reconnaître que nous avons des rôles à jouer.
+
+115
+00:07:14,780 --> 00:07:17,600
+Nous nous réunissons pour créer l'équipe la plus forte,
+
+116
+00:07:17,600 --> 00:07:23,220
+pour toucher un plus grand nombre de personnes et, espérons-le, avoir un plus grand impact.
+
+117
+00:07:23,220 --> 00:07:26,120
+Ensuite, vous avez également la structure complète, la structure de soutien,
+
+118
+00:07:26,120 --> 00:07:29,904
+pour ces entreprises, où vous disposez de l'intégralité du financement, par exemple.
+
+119
+00:07:29,904 --> 00:07:33,900
+Comme Unlimited et Ashoka, qui participe et, dans le
+
+120
+00:07:33,900 --> 00:07:36,180
+cas d'Ashoka, choisit quelqu'un, un type, et dit :
+
+121
+00:07:36,180 --> 00:07:40,350
+Nous pouvons vraiment voir que ce que vous faites va créer un changement.
+
+122
+00:07:40,350 --> 00:07:44,188
+C'est pourquoi nous voulons vous aider afin que vous n'ayez pas à vous soucier de tout le reste du monde.
+
+123
+00:07:44,188 --> 00:07:47,100
+Maintenant, nous vous donnons le financement, allez répartir cela.
+
+124
+00:07:47,170 --> 00:07:49,860
+>> Lorsque nous examinons les définitions de
+
+125
+00:07:49,960 --> 00:07:54,870
+l'entrepreneuriat social, nous devons prendre en compte deux dimensions.
+
+126
+00:07:55,070 --> 00:08:00,470
+Le mode d'entrepreneuriat social et le niveau d'analyse.
+
+127
+00:08:01,180 --> 00:08:05,270
+Examinons d'abord les trois niveaux d'analyse.
+
+128
+00:08:06,240 --> 00:08:11,018
+Au niveau individuel, l'entrepreneuriat social fait référence
+
+129
+00:08:11,018 --> 00:08:17,991
+aux entrepreneurs sociaux, qui sont définis comme des personnes utilisant l'
+
+130
+00:08:17,991 --> 00:08:22,560
+esprit d'entreprise pour réaliser un changement social.
+
+131
+00:08:23,080 --> 00:08:27,973
+Au niveau organisationnel, les entreprises sociales désignent
+
+132
+00:08:27,973 --> 00:08:34,599
+les organisations qui utilisent des outils commerciaux pour atteindre des objectifs sociaux.
+
+133
+00:08:35,299 --> 00:08:38,697
+Enfin, au niveau interorganisationnel, les
+
+134
+00:08:38,697 --> 00:08:45,798
+investisseurs à impact social et les réseaux d'incubateurs sociaux fournissent des capitaux et des
+
+135
+00:08:45,798 --> 00:08:48,929
+conseils aux jeunes entreprises sociales en démarrage.
+
+136
+00:08:50,080 --> 00:08:54,910
+Ensuite, nous pouvons différencier deux modes d'entrepreneuriat social.
+
+137
+00:08:55,210 --> 00:09:01,540
+Le mode d'entreprise sociale fait référence à la fondation, à
+
+138
+00:09:01,540 --> 00:09:05,909
+la gestion et à la croissance des entreprises sociales.
+
+139
+00:09:06,180 --> 00:09:08,530
+Dans la pratique quotidienne, nous considérons qu'
+
+140
+00:09:08,530 --> 00:09:13,800
+un entrepreneur est une personne qui crée ou dirige une petite entreprise.
+
+141
+00:09:14,300 --> 00:09:19,080
+Ainsi, si vous ouvrez une boulangerie, vous serez considéré comme un entrepreneur.
+
+142
+00:09:19,880 --> 00:09:21,580
+Dans cette logique, les fondateurs et
+
+143
+00:09:21,580 --> 00:09:27,130
+les dirigeants de petites entreprises sociales peuvent être considérés comme des entrepreneurs sociaux.
+
+144
+00:09:28,570 --> 00:09:36,460
+Le deuxième mode d'entrepreneuriat social s'appelle le mode d'innovation sociale.
+
+145
+00:09:37,190 --> 00:09:40,330
+Il s'inspire de l'œuvre de Joseph Schumpeter.
+
+146
+00:09:41,030 --> 00:09:46,029
+Schumpeter dit qu'il ne suffit pas de créer sa propre entreprise.
+
+147
+00:09:47,229 --> 00:09:50,869
+En fait, pour être entrepreneur,
+
+148
+00:09:50,869 --> 00:09:56,000
+vous devez identifier une opportunité jusqu'alors inexploitée.
+
+149
+00:09:56,200 --> 00:10:01,695
+En conséquence, le mode d'innovation sociale est envisagé dans le
+
+150
+00:10:07,814 --> 00:10:15,146
+cadre de la découverte et de l'exploitation durable d'opportunités de création de biens publics en générant des déséquilibres dans des environnements de marché et non marchands.
+
+151
+00:10:17,043 --> 00:10:22,251
+Dans le mode d'innovation sociale, nous avons donc besoin de trois choses.
+
+152
+00:10:23,854 --> 00:10:29,518
+La découverte d'opportunités inédites de création de
+
+153
+00:10:29,518 --> 00:10:35,510
+biens publics oblige les entrepreneurs sociaux à faire preuve d'inventivité.
+
+154
+00:10:37,061 --> 00:10:41,981
+L'exploitation durable de cette opportunité nécessite
+
+155
+00:10:41,981 --> 00:10:45,815
+qu'ils trouvent un modèle économique financièrement viable
+
+156
+00:10:45,815 --> 00:10:49,584
+leur permettant de soutenir financièrement l'idée.
+
+157
+00:10:50,384 --> 00:10:55,224
+Enfin, la génération de déséquilibres implique
+
+158
+00:10:55,224 --> 00:10:58,379
+que les entrepreneurs sociaux, au sens de Schumpeter,
+
+159
+00:10:59,279 --> 00:11:03,412
+bouleversent leur environnement de marché et non marchand en
+
+160
+00:11:04,212 --> 00:11:08,850
+incitant leurs pairs à copier et à reproduire leurs idées.
+
+161
+00:11:08,850 --> 00:11:11,400
+Permettez-moi de vous donner un exemple ici.
+
+162
+00:11:11,400 --> 00:11:17,080
+Je suis sûr que vous avez entendu parler du professeur Muhammad Yunus, fondateur
+
+163
+00:11:17,080 --> 00:11:22,230
+de Grameen Bank, une entreprise sociale de microfinance au Bangladesh.
+
+164
+00:11:22,930 --> 00:11:26,440
+Le professeur Yunus a reçu le prix Nobel de la paix en
+
+165
+00:11:26,440 --> 00:11:32,390
+raison de sa contribution au domaine de la microfinance.
+
+166
+00:11:32,880 --> 00:11:37,590
+Examinons cet exemple à la fois du point de vue de l'entreprise sociale et du point
+
+167
+00:11:37,590 --> 00:11:39,900
+de vue de l'innovation sociale.
+
+168
+00:11:40,246 --> 00:11:44,742
+Muhammad Yunus a-t-il reçu le prix Nobel parce qu'il a lancé
+
+169
+00:11:44,742 --> 00:11:49,857
+, géré et développé une entreprise sociale appelée Grameen Bank ?
+
+170
+00:11:50,857 --> 00:11:53,500
+Je ne pense pas.
+
+171
+00:11:53,950 --> 00:11:57,230
+À mon avis, il a reçu ce prix parce
+
+172
+00:11:57,230 --> 00:12:02,250
+que de nombreuses personnes dans le monde ont été inspirées par son travail.
+
+173
+00:12:02,550 --> 00:12:09,030
+Le modèle de la Grameen Bank a été copié et reproduit dans de nombreux pays.
+
+174
+00:12:09,510 --> 00:12:13,099
+Aujourd'hui, des banques à but lucratif telles que la Deutsche Bank ou la
+
+175
+00:12:13,199 --> 00:12:17,850
+Société Générale ont investi dans la microfinance.
+
+176
+00:12:17,950 --> 00:12:22,740
+Dans le même temps, l'idée de la microfinance a révolutionné
+
+177
+00:12:22,740 --> 00:12:30,390
+les organisations de développement telles que la Banque mondiale ou DANIDA, l'organisation d'aide danoise.
+
+178
+00:12:31,180 --> 00:12:36,360
+Muhammad Yunus a à la fois créé une entreprise sociale et
+
+179
+00:12:36,360 --> 00:12:39,630
+lancé une innovation sociale mondiale.
+
+180
+00:12:40,030 --> 00:12:45,549
+Cependant, gardez à l'esprit que vous n'êtes pas obligé de faire les deux.
+
+181
+00:12:45,560 --> 00:12:48,320
+Les entreprises sociales ne sont pas toutes innovantes
+
+182
+00:12:48,320 --> 00:12:53,840
+et les innovateurs sociaux ne créent pas toutes des entreprises sociales.
+
+183
+00:12:54,620 --> 00:12:59,560
+Permettez-moi de vous donner un exemple de l'
+
+184
+00:12:59,560 --> 00:13:02,590
+importance de la différence entre le mode entreprise sociale et le mode innovation sociale.
+
+185
+00:13:02,990 --> 00:13:08,520
+Dans les années 90, l'organisation militante écologiste Greenpeace a développé
+
+186
+00:13:08,520 --> 00:13:15,110
+une technologie de réfrigération respectueuse de l'environnement appelée Greenfreeze.
+
+187
+00:13:15,970 --> 00:13:21,495
+Le fabricant est-allemand Foron a développé un prototype et,
+
+188
+00:13:21,495 --> 00:13:27,600
+en le faisant connaître, Greenpeace a aidé Foron à recevoir 70 000 précommandes.
+
+189
+00:13:27,600 --> 00:13:32,340
+Foron est rapidement devenu le porte-drapeau des entreprises sociales allemandes.
+
+190
+00:13:32,940 --> 00:13:36,870
+Il était doté d'une nouvelle technologie écologique révolutionnaire.
+
+191
+00:13:36,870 --> 00:13:42,340
+Elle a créé des emplois dans une région de l'est de l'Allemagne où le taux de chômage
+
+192
+00:13:42,340 --> 00:13:45,510
+était élevé et son produit était financièrement intéressant.
+
+193
+00:13:46,030 --> 00:13:50,620
+Cependant, lorsque Greenpeace a mis la technologie Greenfreeze dans le
+
+194
+00:13:50,620 --> 00:13:57,710
+domaine public, de nombreux concurrents lui ont emboîté le pas et Foron
+
+195
+00:13:57,710 --> 00:14:02,520
+a fini par faire faillite après avoir perdu son principal avantage de différenciation.
+
+196
+00:14:02,910 --> 00:14:08,515
+Aujourd'hui, plus de 300 millions de réfrigérateurs utilisent la technologie Greenfreeze.
+
+197
+00:14:08,515 --> 00:14:14,330
+Ils ont été vendus en Europe, en Asie et en Amérique du Sud par de grandes marques telles que
+
+198
+00:14:14,330 --> 00:14:20,320
+Whirlpool, Bosch, Haier, Panasonic, LG, Miele, Electrolux et Siemens.
+
+199
+00:14:20,610 --> 00:14:25,538
+Faut-il considérer l'histoire de Foron comme un succès ou un échec ?
+
+200
+00:14:25,690 --> 00:14:30,199
+Du point de vue du mode entreprise sociale, Foron a échoué.
+
+201
+00:14:30,860 --> 00:14:33,810
+Du point de vue du mode d'innovation sociale,
+
+202
+00:14:33,810 --> 00:14:37,840
+Greenfreeze a transformé tout un secteur.
+
+203
+00:14:38,770 --> 00:14:43,177
+Vous pouvez donc constater qu'il y a une grande différence entre le
+
+204
+00:14:43,177 --> 00:14:48,804
+point de vue de l'entreprise sociale, qui se concentre sur une organisation spécifique, et
+
+205
+00:14:48,804 --> 00:14:56,483
+le point de vue de l'innovation sociale, qui vise principalement à transformer les industries et à
+
+206
+00:14:56,483 --> 00:15:00,497
+inciter d'autres personnes à copier et à reproduire vos idées.

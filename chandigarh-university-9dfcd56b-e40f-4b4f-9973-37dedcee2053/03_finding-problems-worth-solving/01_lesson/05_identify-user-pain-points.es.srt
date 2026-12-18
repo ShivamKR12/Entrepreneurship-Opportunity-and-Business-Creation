@@ -1,0 +1,435 @@
+1
+00:00:00,470 --> 00:00:03,600
+Bienvenido de nuevo. Anteriormente,
+
+2
+00:00:03,600 --> 00:00:06,450
+aprendiste por qué es tan importante empatizar.
+
+3
+00:00:06,450 --> 00:00:08,085
+Como diseñador de UX, la
+
+4
+00:00:08,085 --> 00:00:10,890
+empatía es tu superpoder número uno
+
+5
+00:00:10,890 --> 00:00:13,365
+porque te ayuda a detectar los problemas de los usuarios.
+
+6
+00:00:13,365 --> 00:00:17,565
+Resolver los problemas de los usuarios es el objetivo final del diseño de UX.
+
+7
+00:00:17,565 --> 00:00:19,950
+Pero, ¿cómo sabes si un problema es
+
+8
+00:00:19,950 --> 00:00:22,560
+realmente un problema? Entremos ahora mismo.
+
+9
+00:00:22,560 --> 00:00:24,810
+Piensa en las resoluciones de Año Nuevo.
+
+10
+00:00:24,810 --> 00:00:27,615
+La mayoría de nosotros nos fijamos metas al principio del año,
+
+11
+00:00:27,615 --> 00:00:30,000
+pero ¿cuántos de nosotros las cumplimos?
+
+12
+00:00:30,000 --> 00:00:32,490
+Bueno, resulta que no son muchos.
+
+13
+00:00:32,490 --> 00:00:34,710
+El ochenta por ciento de las resoluciones de Año Nuevo
+
+14
+00:00:34,710 --> 00:00:35,750
+fracasan porque
+
+15
+00:00:35,750 --> 00:00:39,025
+no están claras o porque nos fijamos expectativas poco realistas.
+
+16
+00:00:40,025 --> 00:00:43,235
+Los diseñadores de UX se enfrentan a desafíos similares a la hora de establecer objetivos.
+
+17
+00:00:43,235 --> 00:00:46,160
+Para asegurarte de que estás abordando algo en lo que puedes influir,
+
+18
+00:00:46,160 --> 00:00:48,305
+establece objetivos claros y factibles
+
+19
+00:00:48,305 --> 00:00:50,765
+centrándote en los problemas de los usuarios.
+
+20
+00:00:50,765 --> 00:00:53,750
+Por lo tanto, identifiquemos esos problemas de usuario.
+
+21
+00:00:53,750 --> 00:00:57,030
+A estas alturas, una cosa debería estar bastante clara: el
+
+22
+00:00:57,030 --> 00:00:59,850
+diseño de UX gira en torno al usuario.
+
+23
+00:00:59,850 --> 00:01:03,410
+Siempre, siempre estás diseñando para el usuario.
+
+24
+00:01:03,410 --> 00:01:06,395
+Pero, ¿quién es el usuario y cuáles son sus problemas?
+
+25
+00:01:06,395 --> 00:01:10,225
+Para averiguarlo, debes ser un poco lector de mentes.
+
+26
+00:01:10,225 --> 00:01:13,025
+Vale, no tienes que leer la mente exactamente,
+
+27
+00:01:13,025 --> 00:01:15,245
+pero sí necesitas usar tu superpoder:
+
+28
+00:01:15,245 --> 00:01:17,269
+tu capacidad de empatizar.
+
+29
+00:01:17,269 --> 00:01:19,310
+Debes investigar para meterte en
+
+30
+00:01:19,310 --> 00:01:22,460
+la cabeza del usuario y entender de dónde viene.
+
+31
+00:01:22,460 --> 00:01:25,520
+También hay que anticipar tanto las necesidades que los usuarios
+
+32
+00:01:25,520 --> 00:01:28,850
+saben que tienen como las necesidades que no saben que tienen.
+
+33
+00:01:28,850 --> 00:01:32,645
+Eso es raro, ¿verdad? ¿Cómo es que los usuarios no saben lo que necesitan?
+
+34
+00:01:32,645 --> 00:01:34,760
+Bueno, he aquí un ejemplo.
+
+35
+00:01:34,760 --> 00:01:36,950
+En el apogeo de los teléfonos plegables,
+
+36
+00:01:36,950 --> 00:01:38,510
+los clientes podrían haber pensado que
+
+37
+00:01:38,510 --> 00:01:40,430
+necesitaban una mayor duración de la batería,
+
+38
+00:01:40,430 --> 00:01:43,580
+una interfaz más grande y una forma más fácil de enviar mensajes de texto.
+
+39
+00:01:43,580 --> 00:01:47,300
+Pero no tenían ni idea de que necesitaban teléfonos inteligentes.
+
+40
+00:01:47,300 --> 00:01:50,240
+La mayoría de nosotros ni siquiera sabíamos que los teléfonos inteligentes eran posibles.
+
+41
+00:01:50,240 --> 00:01:52,250
+Así que cuando Apple presentó
+
+42
+00:01:52,250 --> 00:01:55,490
+el primer smartphone modernizado en 2007,
+
+43
+00:01:55,490 --> 00:01:58,210
+quedamos deslumbrados por todo lo que podía hacer.
+
+44
+00:01:58,210 --> 00:02:00,200
+Tener un teléfono inteligente se
+
+45
+00:02:00,200 --> 00:02:02,115
+convirtió rápidamente en una necesidad para muchos de nosotros.
+
+46
+00:02:03,115 --> 00:02:05,000
+Por lo tanto, si reduce todo lo que
+
+47
+00:02:05,000 --> 00:02:07,790
+hace un diseñador de UX a un solo rol,
+
+48
+00:02:07,790 --> 00:02:10,130
+ese rol sería el de solucionador de problemas, y
+
+49
+00:02:10,130 --> 00:02:12,080
+resolver los problemas o
+
+50
+00:02:12,080 --> 00:02:15,200
+puntos débiles de los usuarios es el número uno de la lista.
+
+51
+00:02:15,200 --> 00:02:17,900
+Los puntos débiles son cualquier problema de UX que
+
+52
+00:02:17,900 --> 00:02:19,340
+frustra al usuario e
+
+53
+00:02:19,340 --> 00:02:21,440
+impide que obtenga lo que necesita.
+
+54
+00:02:21,440 --> 00:02:23,270
+¿Recuerdas la puerta normanda?
+
+55
+00:02:23,270 --> 00:02:25,310
+Si espera que se abra una puerta,
+
+56
+00:02:25,310 --> 00:02:27,540
+debería abrirse. Si no es así,
+
+57
+00:02:27,540 --> 00:02:29,160
+es un problema para el usuario.
+
+58
+00:02:29,160 --> 00:02:30,630
+¿O qué hay de este?
+
+59
+00:02:30,630 --> 00:02:32,510
+¿Alguna vez has visitado el sitio web de una empresa
+
+60
+00:02:32,510 --> 00:02:34,535
+para encontrar la información de su servicio al cliente?
+
+61
+00:02:34,535 --> 00:02:36,530
+¿Haces clic pestaña tras pestaña,
+
+62
+00:02:38,435 --> 00:02:40,400
+te desplazas página tras página y sigues sin encontrarla?
+
+63
+00:02:40,400 --> 00:02:41,960
+Ese es un punto débil para el usuario.
+
+64
+00:02:41,960 --> 00:02:45,905
+La mayoría de los puntos débiles se clasifican en una de las cuatro categorías.
+
+65
+00:02:45,905 --> 00:02:49,325
+Los puntos débiles financieros son problemas de los usuarios relacionados con,
+
+66
+00:02:49,325 --> 00:02:51,135
+lo has adivinado, el dinero.
+
+67
+00:02:51,135 --> 00:02:54,170
+Si alguna vez te has perdido en un artículo en línea,
+
+68
+00:02:54,170 --> 00:02:56,915
+solo para ser interrumpido groseramente por un muro de pago,
+
+69
+00:02:56,915 --> 00:02:58,705
+ya lo sabes todo.
+
+70
+00:02:58,705 --> 00:03:01,095
+También hay puntos problemáticos del producto.
+
+71
+00:03:01,095 --> 00:03:04,400
+Por lo general, se trata de problemas de calidad relacionados con el producto.
+
+72
+00:03:04,400 --> 00:03:06,555
+Norman Doors entra en esta categoría.
+
+73
+00:03:07,555 --> 00:03:09,675
+A continuación, están los puntos débiles del proceso.
+
+74
+00:03:09,675 --> 00:03:11,540
+Se trata de frustraciones que impiden que
+
+75
+00:03:11,540 --> 00:03:14,525
+el usuario vaya del punto A al punto B.
+
+76
+00:03:14,525 --> 00:03:17,600
+Por ejemplo, ¿alguna vez has comprado en Internet y te
+
+77
+00:03:17,600 --> 00:03:20,460
+ha costado conseguir el artículo que quieres comprar?
+
+78
+00:03:20,460 --> 00:03:22,095
+Ese es un punto débil del proceso
+
+79
+00:03:22,095 --> 00:03:25,070
+y eso podría significar que la empresa pierda un cliente.
+
+80
+00:03:25,070 --> 00:03:27,730
+Y, por último, hay puntos débiles de apoyo.
+
+81
+00:03:27,730 --> 00:03:29,915
+Cuando los usuarios interactúan con tu producto,
+
+82
+00:03:29,915 --> 00:03:31,295
+es posible que tengan preguntas.
+
+83
+00:03:31,295 --> 00:03:33,755
+Si no pueden encontrar respuestas a sus preguntas,
+
+84
+00:03:33,755 --> 00:03:35,315
+no se sentirán apoyados. La
+
+85
+00:03:35,315 --> 00:03:37,700
+información de Servicio al cliente que está oculta
+
+86
+00:03:37,700 --> 00:03:40,420
+en un sitio web entra en esta categoría.
+
+87
+00:03:40,420 --> 00:03:43,670
+¿Recuerdas cuando dije que los diseñadores necesitan leer la mente?
+
+88
+00:03:43,670 --> 00:03:45,580
+Bueno, también necesitamos leer corazones.
+
+89
+00:03:46,580 --> 00:03:48,140
+Creo que se puede decir con seguridad que todos hemos
+
+90
+00:03:48,140 --> 00:03:50,555
+experimentado este tipo de puntos débiles.
+
+91
+00:03:50,555 --> 00:03:52,255
+Sabemos cómo se siente.
+
+92
+00:03:52,255 --> 00:03:53,900
+Como diseñador, necesitas
+
+93
+00:03:53,900 --> 00:03:55,850
+saber cómo se siente tu usuario.
+
+94
+00:03:55,850 --> 00:03:59,255
+En otras palabras, debes sentir empatía por tu usuario.
+
+95
+00:03:59,255 --> 00:04:01,805
+Piensa en el experimento de la puerta.
+
+96
+00:04:01,805 --> 00:04:04,730
+Es posible que abrir la puerta no siempre sea fácil.
+
+97
+00:04:04,730 --> 00:04:06,830
+¿Qué pasa si nuestro usuario está en silla de ruedas?
+
+98
+00:04:06,830 --> 00:04:08,660
+¿Qué pasa si no pueden alcanzar la perilla?
+
+99
+00:04:08,660 --> 00:04:10,685
+¿Qué pasa si no tienen suficiente fuerza?
+
+100
+00:04:10,685 --> 00:04:13,625
+Quieres contabilizar a todos los usuarios.
+
+101
+00:04:13,625 --> 00:04:16,175
+Pensemos en un mapa de empatía.
+
+102
+00:04:16,175 --> 00:04:18,960
+Los mapas de Empatía nos muestran lo que el usuario piensa
+
+103
+00:04:18,960 --> 00:04:21,730
+, dice, hace y siente.
+
+104
+00:04:21,730 --> 00:04:24,770
+Los mapas de Empatía nos ayudan a entrar en la mentalidad del usuario,
+
+105
+00:04:24,770 --> 00:04:27,440
+lo que nos permite identificar sus puntos débiles.
+
+106
+00:04:27,440 --> 00:04:28,925
+Esto es solo el principio.
+
+107
+00:04:28,925 --> 00:04:31,595
+Tenemos muchas ganas de conocer a nuestros usuarios,
+
+108
+00:04:31,595 --> 00:04:34,810
+y es por eso que los diseñadores crean personajes de usuario.
+
+109
+00:04:34,810 --> 00:04:38,040
+Averigüemos de qué se tratan las personas.

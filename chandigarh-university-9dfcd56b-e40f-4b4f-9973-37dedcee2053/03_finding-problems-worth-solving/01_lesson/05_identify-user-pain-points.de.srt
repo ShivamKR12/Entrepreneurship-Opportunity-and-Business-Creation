@@ -1,0 +1,439 @@
+1
+00:00:00,470 --> 00:00:03,600
+Willkommen zurück. Vorhin hast du
+
+2
+00:00:03,600 --> 00:00:06,450
+gelernt, warum Empathie so wichtig ist.
+
+3
+00:00:06,450 --> 00:00:08,085
+Als UX-Designer
+
+4
+00:00:08,085 --> 00:00:10,890
+ist Einfühlungsvermögen Ihre größte Superkraft,
+
+5
+00:00:10,890 --> 00:00:13,365
+da es Ihnen hilft, Benutzerprobleme zu erkennen. Die
+
+6
+00:00:13,365 --> 00:00:17,565
+Lösung von Benutzerproblemen ist das ultimative Ziel des UX-Designs.
+
+7
+00:00:17,565 --> 00:00:19,950
+Aber woher weißt du überhaupt, ob ein Problem
+
+8
+00:00:19,950 --> 00:00:22,560
+wirklich ein Problem ist? Lass uns gleich reinspringen.
+
+9
+00:00:22,560 --> 00:00:24,810
+Denke über Neujahrsvorsätze nach.
+
+10
+00:00:24,810 --> 00:00:27,615
+Die meisten von uns setzen sich zu Beginn des Jahres Ziele,
+
+11
+00:00:27,615 --> 00:00:30,000
+aber wie viele von uns halten diese Ziele ein?
+
+12
+00:00:30,000 --> 00:00:32,490
+Nun, es stellt sich heraus, dass es nicht viele sind.
+
+13
+00:00:32,490 --> 00:00:34,710
+Achtzig Prozent der Neujahrsvorsätze
+
+14
+00:00:34,710 --> 00:00:35,750
+scheitern, weil sie
+
+15
+00:00:35,750 --> 00:00:39,025
+nicht klar sind oder wir unrealistische Erwartungen stellen.
+
+16
+00:00:40,025 --> 00:00:43,235
+UX-Designer stehen vor ähnlichen Herausforderungen, wenn sie sich Ziele setzen.
+
+17
+00:00:43,235 --> 00:00:46,160
+Um sicherzustellen, dass Sie etwas angehen, das Sie beeinflussen können,
+
+18
+00:00:46,160 --> 00:00:48,305
+setzen Sie sich klare und umsetzbare Ziele,
+
+19
+00:00:48,305 --> 00:00:50,765
+indem Sie sich auf Benutzerprobleme konzentrieren.
+
+20
+00:00:50,765 --> 00:00:53,750
+Lassen Sie uns also diese Benutzerprobleme identifizieren.
+
+21
+00:00:53,750 --> 00:00:57,030
+Eines sollte inzwischen ziemlich klar sein: Beim
+
+22
+00:00:57,030 --> 00:00:59,850
+UX-Design dreht sich alles um den Nutzer.
+
+23
+00:00:59,850 --> 00:01:03,410
+Du entwirfst immer, immer für den Nutzer.
+
+24
+00:01:03,410 --> 00:01:06,395
+Aber wer ist der Nutzer und was sind seine Probleme?
+
+25
+00:01:06,395 --> 00:01:10,225
+Um das herauszufinden, musst du ein Bit Gedankenleser sein.
+
+26
+00:01:10,225 --> 00:01:13,025
+Okay, du musst nicht gerade Gedanken lesen,
+
+27
+00:01:13,025 --> 00:01:15,245
+aber du musst deine Superkraft einsetzen:
+
+28
+00:01:15,245 --> 00:01:17,269
+deine Fähigkeit, dich einzufühlen.
+
+29
+00:01:17,269 --> 00:01:19,310
+Du musst recherchieren, um in
+
+30
+00:01:19,310 --> 00:01:22,460
+den Kopf der Nutzer zu kommen und zu verstehen, woher sie kommen.
+
+31
+00:01:22,460 --> 00:01:25,520
+Sie müssen auch die Bedürfnisse antizipieren, von denen die Benutzer
+
+32
+00:01:25,520 --> 00:01:28,850
+wissen, dass sie sie haben, und die Bedürfnisse, von denen sie nicht wissen, dass sie sie haben.
+
+33
+00:01:28,850 --> 00:01:32,645
+Das ist komisch, oder? Warum wissen Benutzer nicht, was sie brauchen?
+
+34
+00:01:32,645 --> 00:01:34,760
+Nun, hier ist ein Beispiel.
+
+35
+00:01:34,760 --> 00:01:36,950
+In der Blütezeit der Klapphandys
+
+36
+00:01:36,950 --> 00:01:38,510
+dachten die Kunden vielleicht, sie
+
+37
+00:01:38,510 --> 00:01:40,430
+bräuchten eine längere Akkulaufzeit,
+
+38
+00:01:40,430 --> 00:01:43,580
+eine größere Schnittstelle und eine einfachere Möglichkeit, Text zu schreiben.
+
+39
+00:01:43,580 --> 00:01:47,300
+Aber sie hatten keine Ahnung, dass sie Smartphones brauchten.
+
+40
+00:01:47,300 --> 00:01:50,240
+Die meisten von uns wussten nicht einmal, dass Smartphones möglich sind.
+
+41
+00:01:50,240 --> 00:01:52,250
+Als Apple
+
+42
+00:01:52,250 --> 00:01:55,490
+2007 das erste modernisierte Smartphone vorstellte,
+
+43
+00:01:55,490 --> 00:01:58,210
+waren wir von allem, was es konnte, geblendet.
+
+44
+00:01:58,210 --> 00:02:00,200
+Ein Smartphone
+
+45
+00:02:00,200 --> 00:02:02,115
+zu haben, wurde für so viele von uns schnell zu einem Bedürfnis.
+
+46
+00:02:03,115 --> 00:02:05,000
+Wenn Sie also alles, was
+
+47
+00:02:05,000 --> 00:02:07,790
+ein UX-Designer tut, auf eine einzige Rolle eingrenzen,
+
+48
+00:02:07,790 --> 00:02:10,130
+wäre diese Rolle der Problemlöser,
+
+49
+00:02:10,130 --> 00:02:12,080
+und die Lösung von Benutzerproblemen oder
+
+50
+00:02:12,080 --> 00:02:15,200
+Schmerzpunkten steht an erster Stelle auf der Liste.
+
+51
+00:02:15,200 --> 00:02:17,900
+Schmerzpunkte sind alle UX-Probleme, die
+
+52
+00:02:17,900 --> 00:02:19,340
+den Nutzer frustrieren und ihn daran
+
+53
+00:02:19,340 --> 00:02:21,440
+hindern, das zu bekommen, was er braucht.
+
+54
+00:02:21,440 --> 00:02:23,270
+Erinnerst du dich an die normannische Tür?
+
+55
+00:02:23,270 --> 00:02:25,310
+Wenn Sie erwarten, dass sich eine Tür öffnet,
+
+56
+00:02:25,310 --> 00:02:27,540
+sollte sie sich öffnen. Wenn dies nicht der Fall
+
+57
+00:02:27,540 --> 00:02:29,160
+ist, ist das ein Nutzer.
+
+58
+00:02:29,160 --> 00:02:30,630
+Oder wie wäre es mit diesem? Haben Sie
+
+59
+00:02:30,630 --> 00:02:32,510
+schon einmal die Website eines Unternehmens besucht
+
+60
+00:02:32,510 --> 00:02:34,535
+, um dessen Kundendienstinformationen zu finden?
+
+61
+00:02:34,535 --> 00:02:36,530
+Du klickst Tab für Tab,
+
+62
+00:02:36,530 --> 00:02:38,435
+scrollst Seite für Seite
+
+63
+00:02:38,435 --> 00:02:40,400
+und kannst ihn immer noch nicht finden?
+
+64
+00:02:40,400 --> 00:02:41,960
+Das ist ein Schmerzpunkt Nutzer.
+
+65
+00:02:41,960 --> 00:02:45,905
+Die meisten Schmerzpunkte fallen in eine von vier Kategorien.
+
+66
+00:02:45,905 --> 00:02:49,325
+Finanzielle Probleme sind Benutzerprobleme, die,
+
+67
+00:02:49,325 --> 00:02:51,135
+Sie haben es erraten, mit Geld zu tun haben.
+
+68
+00:02:51,135 --> 00:02:54,170
+Wenn Sie sich jemals in einem Online-Artikel verirrt haben,
+
+69
+00:02:54,170 --> 00:02:56,915
+nur um dann unhöflich von einer Paywall unterbrochen zu werden,
+
+70
+00:02:56,915 --> 00:02:58,705
+wissen Sie alles darüber.
+
+71
+00:02:58,705 --> 00:03:01,095
+Es gibt auch Produktprobleme.
+
+72
+00:03:01,095 --> 00:03:04,400
+Dies sind in der Regel Qualitätsprobleme im Zusammenhang mit dem Produkt.
+
+73
+00:03:04,400 --> 00:03:06,555
+Norman Doors fallen in diese Kategorie.
+
+74
+00:03:07,555 --> 00:03:09,675
+Als nächstes gibt es Prozessprobleme. Das
+
+75
+00:03:09,675 --> 00:03:11,540
+sind Frustrationen, die
+
+76
+00:03:11,540 --> 00:03:14,525
+den Nutzer davon abhalten, von Punkt A nach Punkt B zu gehen.
+
+77
+00:03:14,525 --> 00:03:17,600
+Haben Sie beispielsweise schon einmal online eingekauft und
+
+78
+00:03:17,600 --> 00:03:20,460
+Schwierigkeiten gehabt, den Artikel zu bekommen, den Sie auschecken möchten?
+
+79
+00:03:20,460 --> 00:03:22,095
+Das ist ein Prozessproblem,
+
+80
+00:03:22,095 --> 00:03:25,070
+und das könnte bedeuten, dass das Unternehmen einen Kunden verliert.
+
+81
+00:03:25,070 --> 00:03:27,730
+Und schließlich gibt es unterstützende Schmerzpunkte.
+
+82
+00:03:27,730 --> 00:03:29,915
+Wenn Benutzer mit Ihrem Produkt interagieren,
+
+83
+00:03:29,915 --> 00:03:31,295
+haben sie möglicherweise Fragen.
+
+84
+00:03:31,295 --> 00:03:33,755
+Wenn sie keine Antworten auf ihre Fragen finden,
+
+85
+00:03:33,755 --> 00:03:35,315
+fühlen sie sich nicht unterstützt.
+
+86
+00:03:35,315 --> 00:03:37,700
+Kundendienstinformationen, die
+
+87
+00:03:37,700 --> 00:03:40,420
+auf einer Website versteckt sind, fallen in diese Kategorie.
+
+88
+00:03:40,420 --> 00:03:43,670
+Erinnerst du dich, als ich sagte, Designer müssen Gedanken lesen?
+
+89
+00:03:43,670 --> 00:03:45,580
+Nun, wir müssen auch Herzen lesen.
+
+90
+00:03:46,580 --> 00:03:48,140
+Ich denke, man kann mit Sicherheit sagen, dass wir alle
+
+91
+00:03:48,140 --> 00:03:50,555
+diese Art von Schmerzpunkten erlebt haben.
+
+92
+00:03:50,555 --> 00:03:52,255
+Wir wissen, wie es sich anfühlt.
+
+93
+00:03:52,255 --> 00:03:53,900
+Als Designer müssen Sie
+
+94
+00:03:53,900 --> 00:03:55,850
+wissen, wie sich das für Ihren Nutzer anfühlt.
+
+95
+00:03:55,850 --> 00:03:59,255
+Mit anderen Worten, Sie müssen Empathie für Ihren Nutzer haben.
+
+96
+00:03:59,255 --> 00:04:01,805
+Denken Sie zurück an das Türexperiment.
+
+97
+00:04:01,805 --> 00:04:04,730
+Das Öffnen der Tür ist möglicherweise nicht immer einfach.
+
+98
+00:04:04,730 --> 00:04:06,830
+Was ist, wenn unser Nutzer im Rollstuhl sitzt?
+
+99
+00:04:06,830 --> 00:04:08,660
+Was ist, wenn sie den Knopf nicht erreichen können?
+
+100
+00:04:08,660 --> 00:04:10,685
+Was ist, wenn sie nicht genug Kraft haben?
+
+101
+00:04:10,685 --> 00:04:13,625
+Sie möchten für alle Benutzer ein Konto erstellen.
+
+102
+00:04:13,625 --> 00:04:16,175
+Lassen Sie uns an eine Empathy Map zurückdenken.
+
+103
+00:04:16,175 --> 00:04:18,960
+Empathiekarten zeigen uns, was der Nutzer denkt
+
+104
+00:04:18,960 --> 00:04:21,730
+, sagt, tut und fühlt.
+
+105
+00:04:21,730 --> 00:04:24,770
+Empathiekarten helfen uns, die Denkweise des Benutzers zu
+
+106
+00:04:24,770 --> 00:04:27,440
+verstehen und seine Schmerzpunkte zu identifizieren.
+
+107
+00:04:27,440 --> 00:04:28,925
+Das ist erst der Anfang.
+
+108
+00:04:28,925 --> 00:04:31,595
+Wir wollen unsere Nutzer wirklich kennenlernen,
+
+109
+00:04:31,595 --> 00:04:34,810
+und deshalb erstellen Designer Benutzerpersönlichkeiten.
+
+110
+00:04:34,810 --> 00:04:38,040
+Lass uns herausfinden, worum es bei Personas geht.

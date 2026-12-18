@@ -1,0 +1,695 @@
+1
+00:00:04,340 --> 00:00:07,215
+Bem-vindo à seção “Análise de Processos”
+
+2
+00:00:07,215 --> 00:00:09,610
+para identificar ineficiências.
+
+3
+00:00:09,610 --> 00:00:11,560
+Depois de assistir a este vídeo,
+
+4
+00:00:11,560 --> 00:00:14,680
+você será capaz de identificar as ineficiências comuns nos
+
+5
+00:00:14,680 --> 00:00:17,080
+processos de negócios e explicar
+
+6
+00:00:17,080 --> 00:00:19,240
+como analisar processos de negócios,
+
+7
+00:00:19,240 --> 00:00:22,685
+identificar ineficiências e resolvê-las.
+
+8
+00:00:22,685 --> 00:00:25,830
+Imagine uma empresa que avança lentamente,
+
+9
+00:00:25,830 --> 00:00:28,690
+como se estivesse correndo em uma esteira, sem chegar a lugar nenhum.
+
+10
+00:00:28,690 --> 00:00:30,370
+Quando o progresso é lento,
+
+11
+00:00:30,370 --> 00:00:32,850
+talvez seja hora de a empresa examinar
+
+12
+00:00:32,850 --> 00:00:34,630
+seus processos e descobrir
+
+13
+00:00:34,630 --> 00:00:37,130
+ineficiências que possam estar impedindo seu avanço.
+
+14
+00:00:37,130 --> 00:00:38,710
+Vamos nos aprofundar em algumas
+
+15
+00:00:38,710 --> 00:00:41,530
+ineficiências comuns nos processos de negócios.
+
+16
+00:00:41,530 --> 00:00:43,790
+Uma das ineficiências mais comuns
+
+17
+00:00:43,790 --> 00:00:45,250
+são os processos redundantes,
+
+18
+00:00:45,250 --> 00:00:48,860
+etapas ou tarefas desnecessárias que não agregam valor.
+
+19
+00:00:48,860 --> 00:00:51,770
+Por exemplo, exigir várias aprovações
+
+20
+00:00:51,770 --> 00:00:53,755
+para uma tarefa quando bastaria apenas uma.
+
+21
+00:00:53,755 --> 00:00:55,750
+Em seguida, vêm os gargalos.
+
+22
+00:00:55,750 --> 00:00:57,990
+São pontos no processo em que o fluxo fica
+
+23
+00:00:57,990 --> 00:01:01,290
+é retardado devido à capacidade ou aos recursos limitados.
+
+24
+00:01:01,290 --> 00:01:03,990
+Por exemplo, um processo de aprovação demorado
+
+25
+00:01:03,990 --> 00:01:06,205
+pode atrasar os prazos do projeto.
+
+26
+00:01:06,205 --> 00:01:09,790
+Os problemas surgem quando as tarefas passam por muitas mãos.
+
+27
+00:01:09,790 --> 00:01:12,510
+A transferência de tarefas entre várias pessoas ou
+
+28
+00:01:12,510 --> 00:01:16,250
+departamentos pode levar a falhas de comunicação e atrasos.
+
+29
+00:01:16,250 --> 00:01:19,630
+Por exemplo, um pedido de vendas que precise de aprovações de
+
+30
+00:01:19,630 --> 00:01:21,650
+vários departamentos antes de ser atendido
+
+31
+00:01:21,650 --> 00:01:23,405
+provavelmente sofrerá atrasos.
+
+32
+00:01:23,405 --> 00:01:26,460
+Procedimentos e práticas inconsistentes entre
+
+33
+00:01:26,460 --> 00:01:30,140
+diferentes equipes ou departamentos também podem gerar confusão.
+
+34
+00:01:30,140 --> 00:01:32,540
+Por exemplo, formatos diferentes para
+
+35
+00:01:32,540 --> 00:01:35,840
+declaração de despesas entre as equipes podem levar a erros.
+
+36
+00:01:35,840 --> 00:01:38,340
+A comunicação deficiente, muitas vezes devido
+
+37
+00:01:38,340 --> 00:01:40,540
+a canais de comunicação ineficazes,
+
+38
+00:01:40,540 --> 00:01:42,360
+pode causar mal-entendidos e
+
+39
+00:01:42,360 --> 00:01:44,300
+atrasos no fluxo de informações.
+
+40
+00:01:44,300 --> 00:01:46,580
+Por exemplo, atualizações importantes
+
+41
+00:01:46,580 --> 00:01:49,380
+não são compartilhadas prontamente entre os membros da equipe.
+
+42
+00:01:49,380 --> 00:01:51,960
+A dependência excessiva de tarefas manuais pode
+
+43
+00:01:51,960 --> 00:01:53,240
+aumentar a probabilidade de
+
+44
+00:01:53,240 --> 00:01:55,240
+erros e retardar as operações.
+
+45
+00:01:55,240 --> 00:01:57,900
+Por exemplo, inserir dados manualmente
+
+46
+00:01:57,900 --> 00:02:01,435
+em planilhas em vez de usar sistemas automatizados.
+
+47
+00:02:01,435 --> 00:02:04,130
+Além disso, funcionários que não estejam
+
+48
+00:02:04,130 --> 00:02:06,530
+devidamente treinados podem ter dificuldades com os processos,
+
+49
+00:02:06,530 --> 00:02:09,095
+o que leva a erros e ineficiências.
+
+50
+00:02:09,095 --> 00:02:11,570
+Por exemplo, os recém-contratados podem não ter
+
+51
+00:02:11,570 --> 00:02:13,210
+conhecimento sobre softwares específicos
+
+52
+00:02:13,210 --> 00:02:15,030
+utilizadas em suas funções.
+
+53
+00:02:15,030 --> 00:02:18,510
+Por fim, sem métricas claras para medir o sucesso,
+
+54
+00:02:18,510 --> 00:02:21,610
+é difícil identificar onde melhorias podem ser feitas.
+
+55
+00:02:21,610 --> 00:02:25,010
+Por exemplo, não acompanhar os cronogramas dos projetos e
+
+56
+00:02:25,010 --> 00:02:26,810
+orçamentos pode levar ao não cumprimento
+
+57
+00:02:26,810 --> 00:02:30,230
+prazos sem compreender o motivo subjacente.
+
+58
+00:02:30,230 --> 00:02:33,810
+A análise dos processos de negócios ajuda as organizações a
+
+59
+00:02:33,810 --> 00:02:35,490
+a identificar áreas nas quais podem
+
+60
+00:02:35,490 --> 00:02:37,970
+melhorar a eficiência e a eficácia.
+
+61
+00:02:37,970 --> 00:02:41,130
+Ao otimizar os processos, as empresas podem
+
+62
+00:02:41,130 --> 00:02:45,310
+reduzir custos e economizar dinheiro com despesas desnecessárias.
+
+63
+00:02:45,310 --> 00:02:48,545
+Processos eficientes permitem que os funcionários se concentrem em
+
+64
+00:02:48,545 --> 00:02:52,310
+atividades de valor agregado, em vez de tarefas repetitivas.
+
+65
+00:02:52,310 --> 00:02:55,290
+Isso leva a resultados mais rápidos e precisos
+
+66
+00:02:55,290 --> 00:02:57,995
+e, em última análise, clientes mais satisfeitos.
+
+67
+00:02:57,995 --> 00:03:00,340
+Vamos explorar como analisar
+
+68
+00:03:00,340 --> 00:03:03,400
+processos de negócios para identificar ineficiências.
+
+69
+00:03:03,400 --> 00:03:07,320
+Primeiro, identifique o processo que você pretende analisar.
+
+70
+00:03:07,320 --> 00:03:10,500
+Comece selecionando um processo de negócios específico
+
+71
+00:03:10,500 --> 00:03:11,950
+que você deseja melhorar.
+
+72
+00:03:11,950 --> 00:03:13,480
+Pode ser qualquer coisa, desde
+
+73
+00:03:13,480 --> 00:03:16,865
+o processamento de pedidos até a integração de novos funcionários.
+
+74
+00:03:16,865 --> 00:03:19,340
+Em seguida, mapeie o processo.
+
+75
+00:03:19,340 --> 00:03:21,760
+Crie uma representação visual do
+
+76
+00:03:21,760 --> 00:03:24,880
+processo usando fluxogramas ou diagramas.
+
+77
+00:03:24,880 --> 00:03:27,860
+Isso ajuda você a visualizar cada etapa com clareza.
+
+78
+00:03:27,860 --> 00:03:30,720
+Por exemplo, no processo de pedidos de clientes,
+
+79
+00:03:30,720 --> 00:03:32,900
+você poderia criar um fluxograma mostrando
+
+80
+00:03:32,900 --> 00:03:35,880
+como um pedido passa de uma etapa para outra.
+
+81
+00:03:35,880 --> 00:03:39,720
+Colete dados sobre como o processo funciona atualmente.
+
+82
+00:03:39,720 --> 00:03:41,580
+Isso pode incluir métricas,
+
+83
+00:03:41,580 --> 00:03:43,800
+como o tempo gasto em cada etapa,
+
+84
+00:03:43,800 --> 00:03:45,820
+número de erros ou defeitos,
+
+85
+00:03:45,820 --> 00:03:49,045
+e os custos associados a cada atividade.
+
+86
+00:03:49,045 --> 00:03:52,190
+Em seguida, analise o fluxo do processo.
+
+87
+00:03:52,190 --> 00:03:55,970
+Procure ineficiências, como gargalos ou atrasos.
+
+88
+00:03:55,970 --> 00:03:59,510
+Por exemplo, se o processamento do pagamento demorar demais,
+
+89
+00:03:59,510 --> 00:04:01,530
+isso pode atrasar o atendimento do pedido,
+
+90
+00:04:01,530 --> 00:04:03,930
+levando à insatisfação dos clientes.
+
+91
+00:04:03,930 --> 00:04:07,370
+Identifique etapas redundantes que possam ser eliminadas.
+
+92
+00:04:07,370 --> 00:04:09,690
+Procure por desperdício de recursos, como tempo,
+
+93
+00:04:09,690 --> 00:04:12,490
+dinheiro ou materiais que não são utilizados de forma eficaz.
+
+94
+00:04:12,490 --> 00:04:15,170
+Por exemplo, comprar mais estoque
+
+95
+00:04:15,170 --> 00:04:17,210
+do que o que é vendido é um desperdício de dinheiro.
+
+96
+00:04:17,210 --> 00:04:19,170
+O tempo de espera entre as etapas
+
+97
+00:04:19,170 --> 00:04:21,510
+pode ser considerado uma ineficiência.
+
+98
+00:04:21,510 --> 00:04:25,315
+A espera por aprovações pode prolongar todo o processo.
+
+99
+00:04:25,315 --> 00:04:28,020
+Envolva as partes interessadas no processo
+
+100
+00:04:28,020 --> 00:04:30,860
+envolver os funcionários que atuam no processo.
+
+101
+00:04:30,860 --> 00:04:32,800
+Eles podem ter insights valiosos
+
+102
+00:04:32,800 --> 00:04:35,060
+sobre o que funciona bem e o que não funciona.
+
+103
+00:04:35,060 --> 00:04:38,660
+Realize entrevistas ou pesquisas para coletar o feedback deles.
+
+104
+00:04:38,660 --> 00:04:41,540
+Depois de identificar as ineficiências,
+
+105
+00:04:41,540 --> 00:04:43,740
+faça um brainstorming de maneiras de melhorá-las.
+
+106
+00:04:43,740 --> 00:04:46,680
+Algumas estratégias comuns incluem automação,
+
+107
+00:04:46,680 --> 00:04:48,855
+treinamento e simplificação de etapas.
+
+108
+00:04:48,855 --> 00:04:52,020
+A automação envolve a implementação de ferramentas de software
+
+109
+00:04:52,020 --> 00:04:53,770
+para agilizar determinadas etapas.
+
+110
+00:04:53,770 --> 00:04:56,640
+Por exemplo, automatizar o processamento de pagamentos
+
+111
+00:04:56,640 --> 00:04:58,840
+pode reduzir erros e economizar tempo.
+
+112
+00:04:58,840 --> 00:05:01,260
+O treinamento consiste em oferecer aos funcionários
+
+113
+00:05:01,260 --> 00:05:02,540
+treinamento adequado, capaz de
+
+114
+00:05:02,540 --> 00:05:05,100
+melhorar sua eficiência e eficácia.
+
+115
+00:05:05,100 --> 00:05:07,800
+O simplificação das etapas significa eliminar
+
+116
+00:05:07,800 --> 00:05:10,140
+etapas desnecessárias ou combinar
+
+117
+00:05:10,140 --> 00:05:12,540
+tarefas para agilizar o processo.
+
+118
+00:05:12,540 --> 00:05:14,340
+Implemente as mudanças colocando
+
+119
+00:05:14,340 --> 00:05:16,620
+suas estratégias de melhoria em prática.
+
+120
+00:05:16,620 --> 00:05:18,580
+Certifique-se de comunicar as mudanças
+
+121
+00:05:18,580 --> 00:05:21,080
+de forma clara a todas as partes interessadas envolvidas.
+
+122
+00:05:21,080 --> 00:05:25,240
+Após implementar as mudanças, monitore os resultados de perto.
+
+123
+00:05:25,240 --> 00:05:27,560
+Colete dados novamente para verificar se há
+
+124
+00:05:27,560 --> 00:05:30,120
+melhorias na eficiência e na eficácia.
+
+125
+00:05:30,120 --> 00:05:33,535
+Esteja preparado para fazer novos ajustes, conforme necessário.
+
+126
+00:05:33,535 --> 00:05:37,205
+Vamos ver a análise de processos de negócios em ação.
+
+127
+00:05:37,205 --> 00:05:40,230
+Imagine uma pequena empresa de varejo online
+
+128
+00:05:40,230 --> 00:05:43,410
+que deseja analisar seu sistema de processamento de devoluções.
+
+129
+00:05:43,410 --> 00:05:45,730
+Veja como ela poderia abordar a questão.
+
+130
+00:05:45,730 --> 00:05:48,450
+Primeiro, ela identifica o processo.
+
+131
+00:05:48,450 --> 00:05:52,150
+O sistema de processamento de devoluções envolve receber as devoluções,
+
+132
+00:05:52,150 --> 00:05:54,670
+inspecionar os itens, reabastecer o estoque
+
+133
+00:05:54,670 --> 00:05:56,530
+e a emissão de reembolsos.
+
+134
+00:05:56,530 --> 00:05:58,930
+Em seguida, eles mapeiam o processo.
+
+135
+00:05:58,930 --> 00:06:01,390
+Eles criam um fluxograma mostrando
+
+136
+00:06:01,390 --> 00:06:04,070
+cada etapa envolvida no tratamento das devoluções.
+
+137
+00:06:04,070 --> 00:06:05,830
+Em seguida, coletam dados,
+
+138
+00:06:05,830 --> 00:06:08,690
+acompanhando quanto tempo cada etapa leva, em média,
+
+139
+00:06:08,690 --> 00:06:11,905
+e quantas devoluções são processadas semanalmente.
+
+140
+00:06:11,905 --> 00:06:14,820
+Ao analisar o fluxo do processo,
+
+141
+00:06:14,820 --> 00:06:17,500
+percebem que a inspeção dos itens leva mais tempo
+
+142
+00:06:17,500 --> 00:06:20,300
+do que o esperado devido à falta de pessoal.
+
+143
+00:06:20,300 --> 00:06:23,740
+Eles identificam ineficiências, como itens que são
+
+144
+00:06:23,740 --> 00:06:25,760
+devolvidos por causa de descrições inadequadas no
+
+145
+00:06:25,760 --> 00:06:28,340
+site, o que gera insatisfação.
+
+146
+00:06:28,340 --> 00:06:31,320
+Eles conversam com representantes do atendimento ao cliente
+
+147
+00:06:31,320 --> 00:06:34,345
+que destacam problemas comuns relacionados às devoluções.
+
+148
+00:06:34,345 --> 00:06:37,320
+Para resolver as ineficiências identificadas,
+
+149
+00:06:37,320 --> 00:06:39,700
+eles desenvolvem estratégias de melhoria.
+
+150
+00:06:39,700 --> 00:06:41,680
+Eles contratam pessoal sazonal durante
+
+151
+00:06:41,680 --> 00:06:43,060
+períodos de pico de devoluções e
+
+152
+00:06:43,060 --> 00:06:46,300
+aprimoram as descrições dos produtos em seu site.
+
+153
+00:06:46,510 --> 00:06:49,150
+Eles implementam as mudanças ajustando
+
+154
+00:06:49,150 --> 00:06:52,150
+o conteúdo do site e contratando pessoal adicional.
+
+155
+00:06:52,150 --> 00:06:54,490
+Por fim, eles monitoram e analisam
+
+156
+00:06:54,490 --> 00:06:57,370
+os resultados dessas mudanças ao longo dos próximos meses.
+
+157
+00:06:57,370 --> 00:07:00,050
+Eles constatam que os tempos de processamento de devoluções
+
+158
+00:07:00,050 --> 00:07:01,630
+melhoraram significativamente,
+
+159
+00:07:01,630 --> 00:07:04,110
+o que resultou em clientes mais satisfeitos.
+
+160
+00:07:04,110 --> 00:07:07,190
+Neste vídeo, você aprendeu que algumas das
+
+161
+00:07:07,190 --> 00:07:08,830
+ineficiências comuns nos
+
+162
+00:07:08,830 --> 00:07:12,280
+processos de negócios são etapas redundantes, gargalos,
+
+163
+00:07:12,280 --> 00:07:15,830
+tarefas que passam por muitas pessoas, inconsistências,
+
+164
+00:07:15,830 --> 00:07:19,310
+comunicação deficiente, tarefas manuais propensas a erros,
+
+165
+00:07:19,310 --> 00:07:22,370
+falta de treinamento e métricas pouco claras.
+
+166
+00:07:22,370 --> 00:07:25,690
+A análise dos processos de negócios ajuda as organizações a
+
+167
+00:07:25,690 --> 00:07:27,470
+a identificar áreas nas quais podem
+
+168
+00:07:27,470 --> 00:07:30,280
+melhorar a eficiência e a eficácia.
+
+169
+00:07:30,280 --> 00:07:33,090
+A análise de processos de negócios envolve
+
+170
+00:07:33,090 --> 00:07:36,515
+as seguintes etapas: identificar o processo,
+
+171
+00:07:36,515 --> 00:07:40,960
+mapear o processo, coletar dados sobre as operações atuais,
+
+172
+00:07:40,960 --> 00:07:45,590
+analisar o fluxo do processo, envolver as partes interessadas no processo,
+
+173
+00:07:45,590 --> 00:07:49,870
+identificar estratégias de melhoria, implementar mudanças,
+
+174
+00:07:49,870 --> 00:07:53,570
+e monitorar e revisar os resultados.
