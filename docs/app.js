@@ -1,15 +1,29 @@
-(() => {
-  const VIDEO_EXTENSIONS = /\.(mp4|m4v|webm|ogv|mov)$/i;
-  const CAPTION_EXTENSIONS = /\.(srt|vtt)$/i;
-  const TRANSCRIPT_EXTENSIONS = /\.txt$/i;
-  const COURSE_DESCRIPTION =
-    "Learn to recognize problems, evaluate opportunities, test ideas, and shape an early-stage venture concept.";
+// Course Player — auto-loads from GitHub Pages syllabus
+// No folder picker, no File System Access API — everything fetched from the repo
 
+(() => {
+  "use strict";
+
+  // ---------- Configuration ----------
+  const BASE_URL = "https://shivamkr12.github.io/Entrepreneurship-Opportunity-and-Business-Creation";
+  const COURSE_DIR = "chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053";
+  // Syllabus is 17MB - use raw.githubusercontent.com to avoid Pages CDN limits
+  const SYLLABUS_URL = "https://raw.githubusercontent.com/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053-syllabus-parsed.json";
+
+  // ---------- State ----------
+  const state = {
+    modules: [],
+    videos: [],
+    completed: new Set(),
+    selectedId: null,
+    navVideos: [],
+    navIndex: -1,
+    transcriptFiles: [],
+    selectionVersion: 0,
+  };
+
+  // ---------- DOM element references ----------
   const elements = {
-    folderInput: document.querySelector("#folderInput"),
-    openFolderButton: document.querySelector("#openFolderButton"),
-    emptyOpenFolderButton: document.querySelector("#emptyOpenFolderButton"),
-    playerOpenFolderButton: document.querySelector("#playerOpenFolderButton"),
     moduleList: document.querySelector("#moduleList"),
     outlineEmpty: document.querySelector("#outlineEmpty"),
     searchInput: document.querySelector("#searchInput"),
@@ -26,8 +40,8 @@
     playerPlaceholder: document.querySelector("#playerPlaceholder"),
     playerFileName: document.querySelector("#playerFileName"),
     selectedModuleMeta: document.querySelector("#selectedModuleMeta"),
-    transcriptText: document.querySelector("#transcriptText"),
     transcriptSelect: document.querySelector("#transcriptSelect"),
+    transcriptText: document.querySelector("#transcriptText"),
     resourceList: document.querySelector("#resourceList"),
     tabs: [...document.querySelectorAll("[data-tab]")],
     panels: {
@@ -37,173 +51,168 @@
     },
   };
 
-  const state = {
-    files: [],
-    modules: [],
-    videos: [],
-    selectedId: null,
-    completed: new Set(),
-    objectUrls: [],
-    selectionVersion: 0,
-    transcriptFiles: [],
-  };
-
-  function displayName(value) {
-    return value
-      .replace(/\.[^.]+$/, "")
-      .replace(/^\d+[_\s.-]*/, "")
-      .replace(/[_-]+/g, " ")
-      .replace(/\s+/g, " ")
-      .trim()
-      .replace(/\b[a-z]/g, (letter) => letter.toUpperCase());
-  }
-
-  function relativePath(file) {
-    return (file.webkitRelativePath || file.name).replace(/\\/g, "/");
-  }
-
-  function getModuleName(file) {
-    const parts = relativePath(file).split("/");
-    const modulePart = parts.length >= 3 ? parts[1] : "";
-    return modulePart || "Course content";
-  }
-
-  function getParentPath(file) {
-    return relativePath(file).split("/").slice(0, -1).join("/");
-  }
-
-  function getStem(file) {
-    return file.name.replace(/\.[^.]+$/, "");
+  // ---------- Helpers ----------
+  function getStem(fileName) {
+    return fileName.replace(/\.[^.]+$/, "");
   }
 
   function getLanguageLabel(code) {
-    const languageNames = {
-      ar: "Arabic",
-      bn: "Bengali",
-      cs: "Czech",
-      da: "Danish",
-      de: "German",
-      el: "Greek",
+    const map = {
       en: "English",
+      "en-US": "English (US)",
+      "en-GB": "English (UK)",
       es: "Spanish",
-      fa: "Persian",
-      "fa-AF": "Dari",
+      "es-ES": "Spanish (Spain)",
+      "es-419": "Spanish (LatAm)",
       fr: "French",
-      hi: "Hindi",
-      it: "Italian",
-      ja: "Japanese",
-      kk: "Kazakh",
-      ko: "Korean",
-      nl: "Dutch",
-      ps: "Pashto",
+      "fr-FR": "French (France)",
+      "fr-CA": "French (Canada)",
+      de: "German",
+      "de-DE": "German (Germany)",
       pt: "Portuguese",
+      "pt-BR": "Portuguese (Brazil)",
+      "pt-PT": "Portuguese (Portugal)",
+      it: "Italian",
+      "it-IT": "Italian (Italy)",
       ru: "Russian",
-      tr: "Turkish",
-      uk: "Ukrainian",
-      uz: "Uzbek",
+      "ru-RU": "Russian (Russia)",
+      ja: "Japanese",
+      "ja-JP": "Japanese (Japan)",
+      ko: "Korean",
+      "ko-KR": "Korean (Korea)",
       zh: "Chinese",
       "zh-CN": "Chinese (Simplified)",
       "zh-TW": "Chinese (Traditional)",
+      ar: "Arabic",
+      "ar-SA": "Arabic (Saudi Arabia)",
+      hi: "Hindi",
+      "hi-IN": "Hindi (India)",
+      fa: "Persian",
+      "fa-AF": "Persian (Afghanistan)",
+      kk: "Kazakh",
+      "kk-KZ": "Kazakh (Kazakhstan)",
+      ps: "Pashto",
+      "ps-AF": "Pashto (Afghanistan)",
+      uz: "Uzbek",
+      "uz-UZ": "Uzbek (Uzbekistan)",
     };
-    return languageNames[code] || code.toUpperCase();
+    return map[code] || code.toUpperCase();
   }
 
-  function makeObjectUrl(blob) {
-    const url = URL.createObjectURL(blob);
-    state.objectUrls.push(url);
-    return url;
+  function makeVtt(srtText) {
+    const cleaned = srtText
+      .replace(/^\uFEFF/, "")
+      .replace(/\r\n?/g, "\n")
+      .replace(/^\s*\d+\s*\n/gm, "")
+      .replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, "$1.$2")
+      .trim();
+    return `WEBVTT\n\n${cleaned}\n`;
   }
 
-  function clearObjectUrls() {
-    for (const url of state.objectUrls) URL.revokeObjectURL(url);
-    state.objectUrls = [];
+  // Build GitHub Pages URL for a file
+  function buildUrl(relativePath) {
+    return `${BASE_URL}/${COURSE_DIR}/${relativePath}`;
   }
 
-  function resetVideoSource() {
-    elements.videoPlayer.pause();
-    elements.videoPlayer.removeAttribute("src");
-    elements.videoPlayer.replaceChildren();
-    elements.videoPlayer.load();
-    clearObjectUrls();
-  }
-
-  function buildCourse(files) {
-    const mediaFiles = files.filter((file) => VIDEO_EXTENSIONS.test(file.name));
-    const sortedFiles = [...files].sort((a, b) =>
-      relativePath(a).localeCompare(relativePath(b), undefined, {
-        numeric: true,
-        sensitivity: "base",
-      }),
-    );
-    const modulesByName = new Map();
+  // Parse syllabus JSON into internal module/lesson structure
+  function parseSyllabus(syllabus) {
+    const modules = [];
     const videos = [];
 
-    for (const file of mediaFiles) {
-      const moduleName = getModuleName(file);
-      if (!modulesByName.has(moduleName)) {
-        modulesByName.set(moduleName, {
-          id: moduleName,
-          name: displayName(moduleName),
-          videos: [],
-        });
+    let moduleIndex = 0;
+    for (const [modSlug, arr] of syllabus) {
+      moduleIndex++;
+      const moduleId = `module-${moduleIndex}`;
+      const moduleName = modSlug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+
+      const lessons = arr[0]?.[1] || [];
+      const moduleVideos = [];
+
+      let lessonIndex = 0;
+      for (const [lessonSlug, assets] of lessons) {
+        lessonIndex++;
+        const lessonId = `${moduleId}-lesson-${lessonIndex}`;
+        const assetKeys = Object.keys(assets);
+        const isVideo = assetKeys.includes("mp4");
+        const isReading = assetKeys.includes("instructions.html") || assetKeys.some((k) => k.endsWith("_instructions.html"));
+
+        if (isVideo) {
+          // Build the lesson folder path
+          const paddedModule = String(moduleIndex).padStart(2, "0");
+          const paddedLesson = String(lessonIndex).padStart(2, "0");
+          const lessonDir = `${paddedModule}_${modSlug}/${paddedLesson}_${lessonSlug}`;
+
+          // Find the actual MP4 filename (there's exactly one per video lesson)
+          // We'll construct the URL directly - the file follows pattern: NN_lesson-name.mp4
+          const videoFile = `${paddedLesson}_${lessonSlug}.mp4`;
+          const videoUrl = buildUrl(`${lessonDir}/${videoFile}`);
+
+          // Sidecar files - we know the pattern: same stem + language codes
+          const captions = [];
+          const transcripts = [];
+          const resources = [];
+
+          // Language codes found in the repo
+          const langCodes = ["en", "fa-AF", "kk", "ps", "uz"];
+          for (const lang of langCodes) {
+            captions.push({ name: `${paddedLesson}_${lessonSlug}.${lang}.srt`, url: buildUrl(`${lessonDir}/${paddedLesson}_${lessonSlug}.${lang}.srt`) });
+            transcripts.push({ name: `${paddedLesson}_${lessonSlug}.${lang}.txt`, url: buildUrl(`${lessonDir}/${paddedLesson}_${lessonSlug}.${lang}.txt`) });
+          }
+
+          // Check for extra resources (PDFs)
+          // We'll try common patterns
+          const extraPdf = `${paddedLesson}_${lessonSlug}.pdf`;
+          resources.push({ name: extraPdf, url: buildUrl(`${lessonDir}/${extraPdf}`) });
+
+          const entry = {
+            id: lessonId,
+            moduleId,
+            title: lessonSlug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
+            type: "video",
+            videoUrl,
+            captions,
+            transcripts,
+            resources,
+            file: { name: videoFile }, // for display
+          };
+          moduleVideos.push(entry);
+          videos.push(entry);
+        } else if (isReading) {
+          const paddedModule = String(moduleIndex).padStart(2, "0");
+          const paddedLesson = String(lessonIndex).padStart(2, "0");
+          const lessonDir = `${paddedModule}_${modSlug}/${paddedLesson}_${lessonSlug}`;
+
+          const htmlFile = `${paddedLesson}_${lessonSlug}_instructions.html`;
+          const htmlUrl = buildUrl(`${lessonDir}/${htmlFile}`);
+
+          const pdfFile = `${paddedLesson}_${lessonSlug}.pdf`;
+          const pdfUrl = buildUrl(`${lessonDir}/${pdfFile}`);
+
+          const entry = {
+            id: lessonId,
+            moduleId,
+            title: lessonSlug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
+            type: "reading",
+            htmlUrl,
+            pdfUrl,
+            file: { name: htmlFile },
+          };
+          moduleVideos.push(entry);
+          videos.push(entry);
+        }
       }
 
-      const entry = {
-        id: relativePath(file),
-        file,
-        title: displayName(file.name),
-        moduleId: moduleName,
-        parentPath: getParentPath(file),
-      };
-      modulesByName.get(moduleName).videos.push(entry);
-      videos.push(entry);
-    }
-
-    const modules = [...modulesByName.values()].sort((a, b) =>
-      a.id.localeCompare(b.id, undefined, { numeric: true, sensitivity: "base" }),
-    );
-    videos.sort((a, b) =>
-      a.id.localeCompare(b.id, undefined, { numeric: true, sensitivity: "base" }),
-    );
-
-    for (const entry of videos) {
-      entry.captions = sortedFiles.filter((file) =>
-        isSidecarFor(file, entry, CAPTION_EXTENSIONS),
-      );
-      entry.transcripts = sortedFiles.filter((file) =>
-        isSidecarFor(file, entry, TRANSCRIPT_EXTENSIONS),
-      );
-      entry.resources = sortedFiles.filter(
-        (file) =>
-          getParentPath(file) === entry.parentPath &&
-          !VIDEO_EXTENSIONS.test(file.name) &&
-          !CAPTION_EXTENSIONS.test(file.name) &&
-          !TRANSCRIPT_EXTENSIONS.test(file.name),
-      );
+      modules.push({
+        id: moduleId,
+        name: moduleName,
+        lessons: moduleVideos,
+      });
     }
 
     return { modules, videos };
   }
 
-  function isSidecarFor(file, entry, extensionPattern) {
-    if (getParentPath(file) !== entry.parentPath || !extensionPattern.test(file.name)) {
-      return false;
-    }
-    return getStem(file).startsWith(`${getStem(entry.file)}.`);
-  }
-
-  function makeIcon(name) {
-    const ns = "http://www.w3.org/2000/svg";
-    const svg = document.createElementNS(ns, "svg");
-    svg.setAttribute("viewBox", "0 0 20 20");
-    svg.setAttribute("aria-hidden", "true");
-    svg.classList.add(name);
-    const path = document.createElementNS(ns, "path");
-    path.setAttribute("d", "m7.5 4.8 7 5.2-7 5.2V4.8Z");
-    svg.append(path);
-    return svg;
-  }
-
+  // ---------- Rendering ----------
   function renderOutline() {
     const search = elements.searchInput.value.trim().toLocaleLowerCase();
     elements.moduleList.replaceChildren();
@@ -215,29 +224,30 @@
     }
 
     elements.outlineEmpty.hidden = true;
-    if (search && !state.modules.some((module) => module.videos.some((entry) =>
+    if (search && !state.modules.some((module) => module.lessons.some((entry) =>
       entry.title.toLocaleLowerCase().includes(search),
     ))) {
       const empty = document.createElement("div");
       empty.className = "outline-empty";
-      empty.textContent = "No videos match your search.";
+      empty.textContent = "No lessons match your search.";
       elements.moduleList.append(empty);
       return;
     }
 
     for (const [moduleIndex, module] of state.modules.entries()) {
-      const matchingVideos = module.videos.filter((entry) =>
+      const matchingLessons = module.lessons.filter((entry) =>
         entry.title.toLocaleLowerCase().includes(search),
       );
-      if (matchingVideos.length === 0) continue;
+      if (matchingLessons.length === 0) continue;
 
       const details = document.createElement("details");
       details.className = "module-group";
       details.open =
-        matchingVideos.some((entry) => entry.id === state.selectedId) || moduleIndex === 0;
+        matchingLessons.some((entry) => entry.id === state.selectedId) || moduleIndex === 0;
 
       const summary = document.createElement("summary");
       summary.className = "module-summary";
+
       const chevron = document.createElementNS("http://www.w3.org/2000/svg", "svg");
       chevron.setAttribute("viewBox", "0 0 20 20");
       chevron.setAttribute("aria-hidden", "true");
@@ -249,28 +259,38 @@
       const title = document.createElement("span");
       title.className = "module-summary-title";
       title.textContent = module.name;
+
       const count = document.createElement("span");
       count.className = "module-count";
-      count.textContent = `${module.videos.length} ${module.videos.length === 1 ? "video" : "videos"}`;
+      count.textContent = `${module.lessons.length} ${module.lessons.length === 1 ? "lesson" : "lessons"}`;
       summary.append(chevron, title, count);
 
       const list = document.createElement("ul");
       list.className = "video-list";
-      for (const entry of matchingVideos) {
+      for (const entry of matchingLessons) {
         const row = document.createElement("li");
         row.className = "video-list-item";
         const button = document.createElement("button");
         button.className = "video-choice";
         button.type = "button";
-        button.dataset.videoId = entry.id;
+        button.dataset.lessonId = entry.id;
         button.setAttribute("aria-current", entry.id === state.selectedId ? "true" : "false");
         if (entry.id === state.selectedId) button.classList.add("is-current");
 
-        const icon = makeIcon("video-choice-icon");
+        const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+        icon.className = "video-choice-icon";
+        icon.setAttribute("viewBox", "0 0 20 20");
+        if (entry.type === "video") {
+          icon.innerHTML = '<circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></circle>';
+        } else {
+          icon.innerHTML = '<path d="M5 2.8h6l4 4v10.4H5V2.8Zm6 0v4h4m-7 4h4m-4 3h6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>';
+        }
+
         const videoTitle = document.createElement("span");
         videoTitle.className = "video-choice-title";
         videoTitle.textContent = entry.title;
         button.append(icon, videoTitle);
+
         if (state.completed.has(entry.id)) {
           const check = document.createElementNS("http://www.w3.org/2000/svg", "svg");
           check.setAttribute("viewBox", "0 0 20 20");
@@ -281,7 +301,8 @@
           check.append(checkPath);
           button.append(check);
         }
-        button.addEventListener("click", () => selectVideo(entry));
+
+        button.addEventListener("click", () => selectLesson(entry));
         row.append(button);
         list.append(row);
       }
@@ -292,7 +313,7 @@
   }
 
   function updateProgress() {
-    const total = state.videos.length;
+    const total = state.videos.filter((v) => v.type === "video").length;
     const completed = state.completed.size;
     const percent = total === 0 ? 0 : Math.round((completed / total) * 100);
     elements.progressText.textContent = `${completed} of ${total} ${total === 1 ? "video" : "videos"}`;
@@ -301,9 +322,12 @@
   }
 
   function updateNavigation() {
-    const index = state.videos.findIndex((entry) => entry.id === state.selectedId);
+    const videoOnly = state.videos.filter((v) => v.type === "video");
+    const index = videoOnly.findIndex((entry) => entry.id === state.selectedId);
     elements.previousButton.disabled = index <= 0;
-    elements.nextButton.disabled = index < 0 || index >= state.videos.length - 1;
+    elements.nextButton.disabled = index < 0 || index >= videoOnly.length - 1;
+    state.navVideos = videoOnly;
+    state.navIndex = index;
   }
 
   function setTab(name) {
@@ -318,55 +342,67 @@
     }
   }
 
-  function makeVtt(contents) {
-    const cleaned = contents
-      .replace(/^\uFEFF/, "")
-      .replace(/\r\n?/g, "\n")
-      .replace(/^\s*\d+\s*\n/gm, "")
-      .replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, "$1.$2")
-      .trim();
-    return `WEBVTT\n\n${cleaned}\n`;
-  }
-
   async function loadSidecars(entry, version) {
-    const captions = await Promise.all(
-      entry.captions.map(async (file) => {
-        const contents = file.name.toLowerCase().endsWith(".srt")
-          ? makeVtt(await file.text())
-          : await file.text();
-        return { file, contents };
-      }),
-    );
-    const transcripts = await Promise.all(
-      entry.transcripts.map(async (file) => ({
-        file,
-        contents: await file.text(),
-        language: languageCode(file, entry.file),
-      })),
-    );
+    // Load captions as VTT tracks
+    const captionTracks = [];
+    for (const caption of entry.captions) {
+      try {
+        const resp = await fetch(caption.url);
+        if (!resp.ok) continue;
+        const contents = caption.name.toLowerCase().endsWith(".srt")
+          ? makeVtt(await resp.text())
+          : await resp.text();
+        const blob = new Blob([contents], { type: "text/vtt" });
+        const url = URL.createObjectURL(blob);
+        captionTracks.push({ url, label: getLanguageLabel(caption.name.match(/\.([a-z]{2}(?:-[A-Za-z]{2})?)\.srt$/i)?.[1] || "en"), srclang: caption.name.match(/\.([a-z]{2}(?:-[A-Za-z]{2})?)\.srt$/i)?.[1] || "en" });
+      } catch {
+        // ignore failed captions
+      }
+    }
+
+    // Load transcripts
+    const transcripts = [];
+    for (const transcript of entry.transcripts) {
+      try {
+        const resp = await fetch(transcript.url);
+        if (!resp.ok) continue;
+        const contents = await resp.text();
+        const lang = transcript.name.match(/\.([a-z]{2}(?:-[A-Za-z]{2})?)\.txt$/i)?.[1] || "unknown";
+        transcripts.push({ name: transcript.name, contents, language: lang });
+      } catch {
+        // ignore failed transcripts
+      }
+    }
 
     if (version !== state.selectionVersion) return;
 
-    for (const [index, caption] of captions.entries()) {
-      const code = languageCode(caption.file, entry.file);
-      const track = document.createElement("track");
-      track.kind = "subtitles";
-      track.label = getLanguageLabel(code);
-      track.srclang = /^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/.test(code) ? code : "en";
-      track.default = index === 0;
-      track.src = makeObjectUrl(new Blob([caption.contents], { type: "text/vtt" }));
-      elements.videoPlayer.append(track);
+    // Add caption tracks to video player
+    for (const [index, track] of captionTracks.entries()) {
+      const trackEl = document.createElement("track");
+      trackEl.kind = "subtitles";
+      trackEl.label = track.label;
+      trackEl.srclang = track.srclang;
+      trackEl.default = index === 0;
+      trackEl.src = track.url;
+      elements.videoPlayer.append(trackEl);
     }
 
     state.transcriptFiles = transcripts;
     renderTranscriptOptions();
-    renderResources(entry.resources);
-  }
 
-  function languageCode(sidecar, videoFile) {
-    const videoStem = getStem(videoFile);
-    const sidecarStem = getStem(sidecar);
-    return sidecarStem.slice(videoStem.length + 1) || "unknown";
+    // Load resources (try to fetch to verify they exist)
+    const resources = [];
+    for (const res of entry.resources) {
+      try {
+        const resp = await fetch(res.url, { method: "HEAD" });
+        if (resp.ok) {
+          resources.push(res);
+        }
+      } catch {
+        // ignore
+      }
+    }
+    renderResources(resources);
   }
 
   function renderTranscriptOptions() {
@@ -377,13 +413,13 @@
       option.textContent = "No transcript available";
       select.append(option);
       select.disabled = true;
-      elements.transcriptText.textContent = "No transcript text file was found beside this video.";
+      elements.transcriptText.textContent = "No transcript text file was found for this video.";
       return;
     }
 
     for (const transcript of state.transcriptFiles) {
       const option = document.createElement("option");
-      option.value = transcript.file.name;
+      option.value = transcript.name;
       option.textContent = getLanguageLabel(transcript.language);
       select.append(option);
     }
@@ -392,10 +428,10 @@
   }
 
   function showTranscript(fileName) {
-    const transcript = state.transcriptFiles.find((item) => item.file.name === fileName);
+    const transcript = state.transcriptFiles.find((item) => item.name === fileName);
     elements.transcriptText.textContent = transcript
       ? transcript.contents.trim() || "This transcript file is empty."
-      : "No transcript text file was found beside this video.";
+      : "No transcript text file was found for this video.";
   }
 
   function renderResources(files) {
@@ -403,7 +439,7 @@
     if (files.length === 0) {
       const empty = document.createElement("li");
       empty.className = "resource-empty";
-      empty.textContent = "No additional lesson files were found beside this video.";
+      empty.textContent = "No additional lesson files were found for this lesson.";
       elements.resourceList.append(empty);
       return;
     }
@@ -411,14 +447,13 @@
     for (const file of files) {
       const item = document.createElement("li");
       const link = document.createElement("a");
-      link.href = makeObjectUrl(file);
-      link.download = file.name;
+      link.href = file.url;
+      link.target = "_blank";
+      link.rel = "noopener";
       const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
       icon.setAttribute("viewBox", "0 0 20 20");
       icon.setAttribute("aria-hidden", "true");
-      const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-      path.setAttribute("d", "M5 2.8h6l4 4v10.4H5V2.8Zm6 0v4h4m-7 4h4m-4 3h6");
-      icon.append(path);
+      icon.innerHTML = '<path d="M13.5 3.5H5v13h10V9.5L13.5 3.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path><path d="M7.5 10.5h6m0 0l-3-3m3 3l-3 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>';
       const label = document.createElement("span");
       label.textContent = file.name;
       link.append(icon, label);
@@ -427,90 +462,116 @@
     }
   }
 
-  async function selectVideo(entry) {
+  async function selectLesson(entry) {
     state.selectedId = entry.id;
     state.selectionVersion += 1;
     const version = state.selectionVersion;
-    resetVideoSource();
+
+    // Clear previous caption tracks
+    elements.videoPlayer.querySelectorAll("track").forEach((t) => {
+      URL.revokeObjectURL(t.src);
+      t.remove();
+    });
     state.transcriptFiles = [];
     renderTranscriptOptions();
     renderResources([]);
 
-    elements.videoPlayer.hidden = false;
-    elements.playerPlaceholder.hidden = true;
-    elements.lessonType.textContent = "COURSE VIDEO";
-    elements.lessonTitle.textContent = entry.title;
-    const module = state.modules.find((item) => item.id === entry.moduleId);
+    const module = state.modules.find((m) => m.id === entry.moduleId);
     const moduleTitle = module ? module.name : "Course content";
-    elements.breadcrumbModule.textContent = moduleTitle;
-    elements.lessonMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
-    elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
-    elements.playerFileName.textContent = entry.file.name;
-    elements.videoPlayer.src = makeObjectUrl(entry.file);
-    elements.transcriptText.textContent = "Loading transcript…";
-    renderOutline();
-    updateNavigation();
 
-    try {
-      await loadSidecars(entry, version);
-    } catch (error) {
-      if (version === state.selectionVersion) {
-        elements.transcriptText.textContent = `Could not read lesson files: ${error.message}`;
+    if (entry.type === "video") {
+      elements.videoPlayer.hidden = false;
+      elements.playerPlaceholder.hidden = true;
+      elements.lessonType.textContent = "COURSE VIDEO";
+      elements.lessonTitle.textContent = entry.title;
+      elements.breadcrumbModule.textContent = moduleTitle;
+      elements.lessonMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
+      elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
+      elements.playerFileName.textContent = entry.file.name;
+      elements.videoPlayer.src = entry.videoUrl;
+      elements.transcriptText.textContent = "Loading transcript…";
+      renderOutline();
+      updateNavigation();
+
+      try {
+        await loadSidecars(entry, version);
+      } catch (error) {
+        if (version === state.selectionVersion) {
+          elements.transcriptText.textContent = `Could not load lesson files: ${error.message}`;
+        }
       }
+    } else {
+      // Reading lesson
+      elements.videoPlayer.hidden = true;
+      elements.playerPlaceholder.hidden = false;
+      elements.lessonType.textContent = "READING";
+      elements.lessonTitle.textContent = entry.title;
+      elements.breadcrumbModule.textContent = moduleTitle;
+      elements.lessonMeta.textContent = `${moduleTitle} · Reading material`;
+      elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
+      elements.playerFileName.textContent = "Reading material";
+      elements.transcriptSelect.innerHTML = "<option>Not applicable</option>";
+      elements.transcriptSelect.disabled = true;
+      elements.transcriptText.textContent = "This lesson is a reading. Select a video lesson to view transcripts.";
+      renderResources(entry.pdfUrl ? [{ name: entry.pdfUrl.split("/").pop(), url: entry.pdfUrl }] : []);
+      renderOutline();
+      updateNavigation();
     }
   }
 
-  function handleFolderSelection(fileList) {
-    const files = [...fileList];
-    if (files.length === 0) return;
-
-    state.selectionVersion += 1;
-    resetVideoSource();
-    state.files = files;
-    state.completed.clear();
-    state.selectedId = null;
-    state.transcriptFiles = [];
-    const course = buildCourse(files);
-    state.modules = course.modules;
-    state.videos = course.videos;
-
-    elements.videoPlayer.hidden = true;
-    elements.playerPlaceholder.hidden = false;
-    elements.lessonType.textContent = "OFFLINE COURSE PLAYER";
-    elements.lessonTitle.textContent = "Choose a lesson to begin";
-    elements.lessonMeta.textContent =
-      state.videos.length > 0
-        ? `${state.videos.length} videos found across ${state.modules.length} ${
-            state.modules.length === 1 ? "module" : "modules"
-          }.`
-        : "No supported video files were found in that folder.";
-    elements.breadcrumbModule.textContent = "Course content";
-    elements.playerFileName.textContent = "No video selected";
-    elements.selectedModuleMeta.textContent = COURSE_DESCRIPTION;
-    renderTranscriptOptions();
-    renderResources([]);
-    updateProgress();
-    updateNavigation();
-    renderOutline();
-  }
-
   function moveSelection(offset) {
-    const index = state.videos.findIndex((entry) => entry.id === state.selectedId);
-    const next = state.videos[index + offset];
-    if (next) selectVideo(next);
+    const videoOnly = state.videos.filter((v) => v.type === "video");
+    const index = videoOnly.findIndex((entry) => entry.id === state.selectedId);
+    const next = videoOnly[index + offset];
+    if (next) selectLesson(next);
   }
 
-  function openFolderPicker() {
-    elements.folderInput.click();
+  // ---------- Initialization ----------
+  async function init() {
+    try {
+      const resp = await fetch(SYLLABUS_URL);
+      if (!resp.ok) throw new Error(`Failed to load syllabus: ${resp.status}`);
+      const syllabus = await resp.json();
+      const course = parseSyllabus(syllabus);
+      state.modules = course.modules;
+      state.videos = course.videos;
+
+      // Load completed from localStorage
+      const saved = localStorage.getItem("course-completed");
+      if (saved) {
+        try {
+          state.completed = new Set(JSON.parse(saved));
+        } catch { }
+      }
+
+      updateProgress();
+      updateNavigation();
+      renderOutline();
+
+      // Auto-select first video lesson
+      const firstVideo = state.videos.find((v) => v.type === "video");
+      if (firstVideo) {
+        await selectLesson(firstVideo);
+      }
+    } catch (error) {
+      console.error(error);
+      elements.outlineEmpty.hidden = false;
+      elements.outlineEmpty.innerHTML = `
+        <strong>Failed to load course</strong>
+        <span>${error.message}</span>
+        <button class="button button-primary" onclick="location.reload()">Retry</button>
+      `;
+    }
   }
 
-  elements.openFolderButton.addEventListener("click", openFolderPicker);
-  elements.emptyOpenFolderButton.addEventListener("click", openFolderPicker);
-  elements.playerOpenFolderButton.addEventListener("click", openFolderPicker);
-  elements.folderInput.addEventListener("change", (event) => {
-    handleFolderSelection(event.currentTarget.files);
-    event.currentTarget.value = "";
-  });
+  // Persist completed on change
+  const origUpdateProgress = updateProgress;
+  updateProgress = function () {
+    origUpdateProgress();
+    localStorage.setItem("course-completed", JSON.stringify([...state.completed]));
+  };
+
+  // Event listeners
   elements.searchInput.addEventListener("input", renderOutline);
   elements.previousButton.addEventListener("click", () => moveSelection(-1));
   elements.nextButton.addEventListener("click", () => moveSelection(1));
@@ -541,7 +602,6 @@
       renderOutline();
     }
   });
-
   document.addEventListener("keydown", (event) => {
     if (
       event.key === "/" &&
@@ -554,7 +614,5 @@
     }
   });
 
-  window.addEventListener("beforeunload", clearObjectUrls);
-  updateProgress();
-  updateNavigation();
+  init();
 })();
