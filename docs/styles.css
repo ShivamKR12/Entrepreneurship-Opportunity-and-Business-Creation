@@ -925,10 +925,6 @@ summary:focus-visible {
     padding-left: 18px;
   }
 
-  .local-badge {
-    display: none;
-  }
-
   .app-layout {
     grid-template-columns: 300px minmax(0, 1fr);
   }
@@ -961,23 +957,6 @@ summary:focus-visible {
 
   .topbar-course-subtitle {
     font-size: 11px;
-  }
-
-  .topbar-actions {
-    gap: 0;
-  }
-
-  .topbar-actions .button {
-    width: 40px;
-    min-height: 38px;
-    overflow: hidden;
-    justify-content: flex-start;
-    padding: 0 10px;
-    font-size: 0;
-  }
-
-  .topbar-actions .button svg {
-    flex: 0 0 auto;
   }
 
   .app-layout {
@@ -1017,10 +996,6 @@ summary:focus-visible {
     min-height: 60px;
     padding-right: 11px;
     padding-left: 11px;
-  }
-
-  .outline-footnote {
-    padding: 10px 16px;
   }
 
   .learning-area {
