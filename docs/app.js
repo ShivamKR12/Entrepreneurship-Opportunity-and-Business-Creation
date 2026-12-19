@@ -65,7 +65,7 @@
   function getModuleName(file) {
     const parts = relativePath(file).split("/");
     const modulePart = parts.length >= 3 ? parts[1] : "";
-    return modulePart || "Course videos";
+    return modulePart || "Course content";
   }
 
   function getParentPath(file) {
@@ -441,7 +441,7 @@
     elements.lessonType.textContent = "COURSE VIDEO";
     elements.lessonTitle.textContent = entry.title;
     const module = state.modules.find((item) => item.id === entry.moduleId);
-    const moduleTitle = module ? module.name : "Course videos";
+    const moduleTitle = module ? module.name : "Course content";
     elements.breadcrumbModule.textContent = moduleTitle;
     elements.lessonMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
     elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
@@ -484,7 +484,7 @@
             state.modules.length === 1 ? "module" : "modules"
           }.`
         : "No supported video files were found in that folder.";
-    elements.breadcrumbModule.textContent = "Course videos";
+    elements.breadcrumbModule.textContent = "Course content";
     elements.playerFileName.textContent = "No video selected";
     elements.selectedModuleMeta.textContent = COURSE_DESCRIPTION;
     renderTranscriptOptions();
