@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#ffffff">
     <meta
       name="description"
-      content="A private, browser-based player for locally downloaded course videos."
+      content="A private course player that auto-loads videos, captions, transcripts, and readings from the repo."
     >
     <title>Entrepreneurship, Opportunity &amp; Business Creation | Course Player</title>
     <link rel="stylesheet" href="./styles.css">
@@ -25,30 +25,12 @@
 
       <div class="topbar-course">
         <span class="topbar-course-title">Entrepreneurship, Opportunity &amp; Business Creation</span>
-        <span class="topbar-course-subtitle">Offline course player</span>
+        <span class="topbar-course-subtitle">Offline Course Player</span>
       </div>
 
       <div class="topbar-actions">
-        <span class="local-badge">
-          <span class="status-dot" aria-hidden="true"></span>
-          Files stay on this device
-        </span>
-        <button class="button button-primary" id="openFolderButton" type="button">
-          <svg viewBox="0 0 20 20" aria-hidden="true">
-            <path d="M2.5 5.5h5l1.6 1.7h8.4v7.3H2.5V5.5Z"></path>
-            <path d="M10 9.2v3.7m-1.6-1.6L10 13l1.6-1.7"></path>
-          </svg>
-          Open course folder
-        </button>
-        <input
-          id="folderInput"
-          class="visually-hidden"
-          type="file"
-          webkitdirectory
-          directory
-          multiple
-          aria-label="Choose the downloaded course folder"
-        >
+        <span class="status-dot" aria-hidden="true"></span>
+        Select a lesson to begin
       </div>
     </header>
 
@@ -95,20 +77,10 @@
                 <path d="M12 10v5m-2-2 2 2 2-2"></path>
               </svg>
             </span>
-            <strong>Load your course</strong>
-            <span>Choose the downloaded course folder to see its videos here.</span>
-            <button class="button button-secondary" id="emptyOpenFolderButton" type="button">
-              Choose folder
-            </button>
+            <strong>Auto-loading course</strong>
+            <span>Course structure loaded from GitHub Pages.</span>
           </div>
         </nav>
-        <div class="outline-footnote">
-          <svg viewBox="0 0 20 20" aria-hidden="true">
-            <rect x="4" y="8.5" width="12" height="9" rx="1.5"></rect>
-            <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5m-3.5 3v2"></path>
-          </svg>
-          Your selected files are read locally in your browser.
-        </div>
       </aside>
 
       <main class="learning-area">
@@ -123,7 +95,7 @@
             <div class="lesson-title-wrap">
               <div class="lesson-type" id="lessonType">OFFLINE COURSE PLAYER</div>
               <h2 id="lessonTitle">Choose a lesson to begin</h2>
-              <p id="lessonMeta">Open the folder containing your downloaded course modules.</p>
+              <p id="lessonMeta">Choose a lesson to start watching.</p>
             </div>
             <div class="lesson-navigation">
               <button class="button button-quiet" id="previousButton" type="button" disabled>
@@ -152,15 +124,12 @@
                 </svg>
               </div>
               <h3>Your next lesson is ready</h3>
-              <p>Open the downloaded course folder, then select a video from the course content.</p>
-              <button class="button button-primary" id="playerOpenFolderButton" type="button">
-                Open course folder
-              </button>
+              <p>Select a lesson from the course content to start watching.</p>
             </div>
             <div class="player-caption">
               <span class="player-caption-left">
                 <span class="status-dot" aria-hidden="true"></span>
-                LOCAL VIDEO
+                Course video
               </span>
               <span id="playerFileName">No video selected</span>
             </div>
@@ -201,7 +170,7 @@
               <h3>About this course</h3>
               <p>
                 Learn to recognize problems, evaluate opportunities, test ideas, and shape an
-                early-stage venture concept. This viewer plays videos from a folder you choose;
+                early-stage venture concept. This viewer auto-loads videos from the course repo;
                 it does not upload or host your course files.
               </p>
               <div class="overview-meta">
@@ -257,7 +226,7 @@
               <rect x="4" y="8.5" width="12" height="9" rx="1.5"></rect>
               <path d="M6.5 8.5V6a3.5 3.5 0 0 1 7 0v2.5m-3.5 3v2"></path>
             </svg>
-            This page runs as a static site. Selected videos and captions stay in your browser.
+            This page runs as a static site. Course progress is saved in your browser.
           </footer>
         </div>
       </main>

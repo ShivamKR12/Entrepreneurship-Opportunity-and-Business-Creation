@@ -136,22 +136,6 @@ summary:focus-visible {
   font-size: 12px;
 }
 
-.topbar-actions {
-  display: flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 16px;
-}
-
-.local-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  color: #4b5563;
-  font-size: 12px;
-  white-space: nowrap;
-}
-
 .status-dot {
   width: 7px;
   height: 7px;
@@ -562,29 +546,6 @@ summary:focus-visible {
 
 .outline-empty .button {
   margin-top: 6px;
-}
-
-.outline-footnote {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
-  padding: 14px 20px;
-  border-top: 1px solid var(--line);
-  color: #6b7280;
-  font-size: 11px;
-  line-height: 1.5;
-}
-
-.outline-footnote svg,
-.privacy-note svg {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 auto;
-  fill: none;
-  stroke: #6b7280;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.5;
 }
 
 /* ---------- Main area ---------- */
