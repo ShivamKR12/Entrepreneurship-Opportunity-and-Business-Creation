@@ -109,8 +109,11 @@
     return `WEBVTT\n\n${cleaned}\n`;
   }
 
-  // Build URL for a file - use raw.githubusercontent.com for everything (works for LFS too)
+  // Build URL for a file - LFS files (videos) from media.githubusercontent.com, others from raw
   function buildUrl(relativePath) {
+    if (relativePath.endsWith(".mp4")) {
+      return `https://media.githubusercontent.com/media/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master/${COURSE_DIR}/${relativePath}`;
+    }
     return `${RAW_BASE}/${COURSE_DIR}/${relativePath}`;
   }
 
