@@ -5,10 +5,10 @@
   "use strict";
 
   // ---------- Configuration ----------
-  const BASE_URL = "https://shivamkr12.github.io/Entrepreneurship-Opportunity-and-Business-Creation";
+  // Use raw.githubusercontent.com for LFS files (videos, captions) - Pages doesn't serve LFS
+  const RAW_BASE = "https://raw.githubusercontent.com/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master";
   const COURSE_DIR = "chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053";
-  // Syllabus is 17MB - use raw.githubusercontent.com to avoid Pages CDN limits
-  const SYLLABUS_URL = "https://raw.githubusercontent.com/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053-syllabus-parsed.json";
+  const SYLLABUS_URL = `${RAW_BASE}/${COURSE_DIR}-syllabus-parsed.json`;
 
   // ---------- State ----------
   const state = {
@@ -109,9 +109,9 @@
     return `WEBVTT\n\n${cleaned}\n`;
   }
 
-  // Build GitHub Pages URL for a file
+  // Build URL for a file - use raw.githubusercontent.com for everything (works for LFS too)
   function buildUrl(relativePath) {
-    return `${BASE_URL}/${COURSE_DIR}/${relativePath}`;
+    return `${RAW_BASE}/${COURSE_DIR}/${relativePath}`;
   }
 
   // Parse syllabus JSON into internal module/lesson structure
