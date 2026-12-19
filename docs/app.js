@@ -251,7 +251,7 @@
       const chevron = document.createElementNS("http://www.w3.org/2000/svg", "svg");
       chevron.setAttribute("viewBox", "0 0 20 20");
       chevron.setAttribute("aria-hidden", "true");
-      chevron.classList.add("module-chevron");
+      chevron.setAttribute("class", "module-chevron");
       const chevronPath = document.createElementNS("http://www.w3.org/2000/svg", "path");
       chevronPath.setAttribute("d", "m7.5 4.5 5 5.5-5 5.5");
       chevron.append(chevronPath);
@@ -278,7 +278,7 @@
         if (entry.id === state.selectedId) button.classList.add("is-current");
 
         const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-        icon.className = "video-choice-icon";
+        icon.setAttribute("class", "video-choice-icon");
         icon.setAttribute("viewBox", "0 0 20 20");
         if (entry.type === "video") {
           icon.innerHTML = '<circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></circle>';
@@ -295,7 +295,7 @@
           const check = document.createElementNS("http://www.w3.org/2000/svg", "svg");
           check.setAttribute("viewBox", "0 0 20 20");
           check.setAttribute("aria-label", "Completed");
-          check.classList.add("video-choice-check");
+          check.setAttribute("class", "video-choice-check");
           const checkPath = document.createElementNS("http://www.w3.org/2000/svg", "path");
           checkPath.setAttribute("d", "m4.5 10.2 3.5 3.5 7.5-7.5");
           check.append(checkPath);
