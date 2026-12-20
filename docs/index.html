@@ -10,6 +10,7 @@
     >
     <title>Entrepreneurship, Opportunity &amp; Business Creation | Course Player</title>
     <link rel="stylesheet" href="./styles.css">
+    <script src="./vendor/pdf.min.js" defer></script>
     <script src="./app.js" defer></script>
   </head>
   <body>
@@ -465,6 +466,192 @@
                   </div>
                 </div>
               </div>
+
+              <div class="document-viewer" id="documentViewer" data-doc-viewer hidden>
+                <div class="doc-toolbar" data-doc-toolbar>
+                  <div class="doc-toolbar-group doc-toolbar-left">
+                    <span class="doc-type-badge" data-doc-type-badge>HTML</span>
+                    <div
+                      class="doc-format-switch"
+                      data-doc-format-switch
+                      role="group"
+                      aria-label="Reading format"
+                      hidden
+                    >
+                      <button
+                        class="doc-format-button"
+                        type="button"
+                        data-doc-format="html"
+                        aria-pressed="false"
+                      >HTML</button>
+                      <button
+                        class="doc-format-button"
+                        type="button"
+                        data-doc-format="pdf"
+                        aria-pressed="false"
+                      >PDF</button>
+                    </div>
+                  </div>
+
+                  <div class="doc-toolbar-group doc-toolbar-pdf" data-pdf-toolbar hidden>
+                    <button
+                      class="doc-icon-button"
+                      type="button"
+                      data-pdf-prev
+                      aria-label="Previous PDF page"
+                      title="Previous page"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="m12.5 4.5-5 5.5 5 5.5"></path>
+                      </svg>
+                    </button>
+                    <label class="pdf-page-control">
+                      <span class="visually-hidden">PDF page number</span>
+                      <input
+                        class="pdf-page-input"
+                        data-pdf-page-input
+                        type="number"
+                        min="1"
+                        value="1"
+                        inputmode="numeric"
+                        aria-label="PDF page number"
+                      >
+                      <span class="pdf-page-count">of <span data-pdf-page-count>1</span></span>
+                    </label>
+                    <button
+                      class="doc-icon-button"
+                      type="button"
+                      data-pdf-next
+                      aria-label="Next PDF page"
+                      title="Next page"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="m7.5 4.5 5 5.5-5 5.5"></path>
+                      </svg>
+                    </button>
+
+                    <span class="doc-toolbar-divider" aria-hidden="true"></span>
+
+                    <button
+                      class="doc-icon-button"
+                      type="button"
+                      data-pdf-zoom-out
+                      aria-label="Zoom out"
+                      title="Zoom out"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M5 10h10"></path>
+                      </svg>
+                    </button>
+                    <span class="pdf-zoom-label" data-pdf-zoom-label>100%</span>
+                    <button
+                      class="doc-icon-button"
+                      type="button"
+                      data-pdf-zoom-in
+                      aria-label="Zoom in"
+                      title="Zoom in"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M10 5v10M5 10h10"></path>
+                      </svg>
+                    </button>
+                    <button
+                      class="doc-text-button"
+                      type="button"
+                      data-pdf-fit
+                      title="Fit page width"
+                    >Fit</button>
+                    <button
+                      class="doc-icon-button"
+                      type="button"
+                      data-pdf-rotate
+                      aria-label="Rotate PDF page"
+                      title="Rotate 90°"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M15.2 7.7A5.8 5.8 0 1 0 16 12"></path>
+                        <path d="M15.5 4v4h-4"></path>
+                      </svg>
+                    </button>
+                  </div>
+
+                  <div class="doc-toolbar-group doc-toolbar-right">
+                    <a
+                      class="doc-icon-button"
+                      data-doc-open
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Open document in new tab"
+                      title="Open in new tab"
+                      aria-disabled="true"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M11.5 4h4.5v4.5M16 4l-7 7"></path>
+                        <path d="M14.5 11.5V16h-11V5h4.5"></path>
+                      </svg>
+                    </a>
+                    <a
+                      class="doc-icon-button"
+                      data-doc-download
+                      download
+                      aria-label="Download document"
+                      title="Download"
+                      aria-disabled="true"
+                    >
+                      <svg viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M10 3.5v9m-3.5-3.5L10 12.5 13.5 9M4.5 16h11"></path>
+                      </svg>
+                    </a>
+                    <button
+                      class="doc-icon-button"
+                      type="button"
+                      data-doc-fullscreen
+                      aria-label="Fullscreen reading view"
+                      title="Fullscreen reading view (F)"
+                    >
+                      <svg class="doc-icon-enter" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M4 8V4h4m4 0h4v4m0 4v4h-4m-4 0H4v-4"></path>
+                      </svg>
+                      <svg class="doc-icon-exit" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M8 4v4H4m8 0V4h4m0 8h-4v4m-4 0v-4H4"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="doc-body" data-doc-body>
+                  <div class="doc-state" data-doc-loading hidden>
+                    <span class="doc-spinner" aria-hidden="true"></span>
+                    <p>Loading document…</p>
+                  </div>
+
+                  <div class="doc-state doc-error" data-doc-error role="alert" hidden>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 4 3.5 19h17L12 4Zm0 6v4m0 2.5v.5"></path>
+                    </svg>
+                    <strong>Could not load this document</strong>
+                    <p data-doc-error-text></p>
+                    <button class="doc-retry-button" type="button" data-doc-retry>Try again</button>
+                  </div>
+
+                  <iframe
+                    class="html-viewer-frame"
+                    data-html-frame
+                    title="Lesson reading"
+                    sandbox="allow-popups allow-popups-to-escape-sandbox"
+                    referrerpolicy="no-referrer"
+                    hidden
+                  ></iframe>
+
+                  <div class="pdf-viewer" data-pdf-viewer hidden>
+                    <div class="pdf-scroll" data-pdf-scroll tabindex="0" aria-label="PDF document">
+                      <div class="pdf-page-shell" data-pdf-page-shell>
+                        <canvas data-pdf-canvas aria-label="PDF page"></canvas>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
 
             <div class="player-caption">
@@ -571,6 +758,214 @@
           </footer>
         </div>
       </main>
+    </div>
+
+    <div class="resource-modal" id="resourceModal" hidden>
+      <div class="resource-modal-backdrop" id="resourceModalBackdrop"></div>
+      <div
+        class="resource-modal-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="resourceModalTitle"
+      >
+        <div class="document-viewer resource-document-viewer" id="resourceDocumentViewer" data-doc-viewer>
+          <div class="doc-toolbar" data-doc-toolbar>
+            <div class="doc-toolbar-group doc-toolbar-left">
+              <button
+                class="doc-icon-button resource-doc-close"
+                type="button"
+                data-doc-close
+                aria-label="Close file viewer"
+                title="Close (Esc)"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="m5 5 10 10M15 5 5 15"></path>
+                </svg>
+              </button>
+              <span class="doc-title" id="resourceModalTitle" data-doc-title></span>
+              <span class="doc-type-badge" data-doc-type-badge>PDF</span>
+              <div
+                class="doc-format-switch"
+                data-doc-format-switch
+                role="group"
+                aria-label="Document format"
+                hidden
+              >
+                <button
+                  class="doc-format-button"
+                  type="button"
+                  data-doc-format="html"
+                  aria-pressed="false"
+                >HTML</button>
+                <button
+                  class="doc-format-button"
+                  type="button"
+                  data-doc-format="pdf"
+                  aria-pressed="false"
+                >PDF</button>
+              </div>
+            </div>
+
+            <div class="doc-toolbar-group doc-toolbar-pdf" data-pdf-toolbar hidden>
+              <button
+                class="doc-icon-button"
+                type="button"
+                data-pdf-prev
+                aria-label="Previous PDF page"
+                title="Previous page"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="m12.5 4.5-5 5.5 5 5.5"></path>
+                </svg>
+              </button>
+              <label class="pdf-page-control">
+                <span class="visually-hidden">PDF page number</span>
+                <input
+                  class="pdf-page-input"
+                  data-pdf-page-input
+                  type="number"
+                  min="1"
+                  value="1"
+                  inputmode="numeric"
+                  aria-label="PDF page number"
+                >
+                <span class="pdf-page-count">of <span data-pdf-page-count>1</span></span>
+              </label>
+              <button
+                class="doc-icon-button"
+                type="button"
+                data-pdf-next
+                aria-label="Next PDF page"
+                title="Next page"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="m7.5 4.5 5 5.5-5 5.5"></path>
+                </svg>
+              </button>
+
+              <span class="doc-toolbar-divider" aria-hidden="true"></span>
+
+              <button
+                class="doc-icon-button"
+                type="button"
+                data-pdf-zoom-out
+                aria-label="Zoom out"
+                title="Zoom out"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M5 10h10"></path>
+                </svg>
+              </button>
+              <span class="pdf-zoom-label" data-pdf-zoom-label>100%</span>
+              <button
+                class="doc-icon-button"
+                type="button"
+                data-pdf-zoom-in
+                aria-label="Zoom in"
+                title="Zoom in"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M10 5v10M5 10h10"></path>
+                </svg>
+              </button>
+              <button
+                class="doc-text-button"
+                type="button"
+                data-pdf-fit
+                title="Fit page width"
+              >Fit</button>
+              <button
+                class="doc-icon-button"
+                type="button"
+                data-pdf-rotate
+                aria-label="Rotate PDF page"
+                title="Rotate 90°"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M15.2 7.7A5.8 5.8 0 1 0 16 12"></path>
+                  <path d="M15.5 4v4h-4"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div class="doc-toolbar-group doc-toolbar-right">
+              <a
+                class="doc-icon-button"
+                data-doc-open
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open document in new tab"
+                title="Open in new tab"
+                aria-disabled="true"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M11.5 4h4.5v4.5M16 4l-7 7"></path>
+                  <path d="M14.5 11.5V16h-11V5h4.5"></path>
+                </svg>
+              </a>
+              <a
+                class="doc-icon-button"
+                data-doc-download
+                download
+                aria-label="Download document"
+                title="Download"
+                aria-disabled="true"
+              >
+                <svg viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M10 3.5v9m-3.5-3.5L10 12.5 13.5 9M4.5 16h11"></path>
+                </svg>
+              </a>
+              <button
+                class="doc-icon-button"
+                type="button"
+                data-doc-fullscreen
+                aria-label="Fullscreen document view"
+                title="Fullscreen document view (F)"
+              >
+                <svg class="doc-icon-enter" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M4 8V4h4m4 0h4v4m0 4v4h-4m-4 0H4v-4"></path>
+                </svg>
+                <svg class="doc-icon-exit" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M8 4v4H4m8 0V4h4m0 8h-4v4m-4 0v-4H4"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="doc-body" data-doc-body>
+            <div class="doc-state" data-doc-loading hidden>
+              <span class="doc-spinner" aria-hidden="true"></span>
+              <p>Loading document…</p>
+            </div>
+
+            <div class="doc-state doc-error" data-doc-error role="alert" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 4 3.5 19h17L12 4Zm0 6v4m0 2.5v.5"></path>
+              </svg>
+              <strong>Could not load this document</strong>
+              <p data-doc-error-text></p>
+              <button class="doc-retry-button" type="button" data-doc-retry>Try again</button>
+            </div>
+
+            <iframe
+              class="html-viewer-frame"
+              data-html-frame
+              title="Lesson file"
+              sandbox="allow-popups allow-popups-to-escape-sandbox"
+              referrerpolicy="no-referrer"
+              hidden
+            ></iframe>
+
+            <div class="pdf-viewer" data-pdf-viewer hidden>
+              <div class="pdf-scroll" data-pdf-scroll tabindex="0" aria-label="PDF document">
+                <div class="pdf-page-shell" data-pdf-page-shell>
+                  <canvas data-pdf-canvas aria-label="PDF page"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </body>
 </html>

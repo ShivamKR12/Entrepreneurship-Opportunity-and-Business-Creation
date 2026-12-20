@@ -10,6 +10,13 @@
   const MANIFEST_URL = "./course-manifest.json";
   const SKIP_SECONDS = 10;
 
+  if (window.pdfjsLib) {
+    window.pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+      "./vendor/pdf.worker.min.js",
+      window.location.href,
+    ).href;
+  }
+
   // ---------- State ----------
   const state = {
     modules: [],
@@ -26,6 +33,8 @@
     playbackRate: 1,
     videoReady: false,
     hasVideoSelected: false,
+    selectedType: null,
+    readingFormat: "html",
   };
 
   // ---------- DOM element references ----------
@@ -81,6 +90,11 @@
       transcript: document.querySelector("#transcriptPanel"),
       resources: document.querySelector("#resourcesPanel"),
     },
+    documentViewer: document.querySelector("#documentViewer"),
+    resourceModal: document.querySelector("#resourceModal"),
+    resourceModalBackdrop: document.querySelector("#resourceModalBackdrop"),
+    resourceModalTitle: document.querySelector("#resourceModalTitle"),
+    resourceDocumentViewer: document.querySelector("#resourceDocumentViewer"),
   };
 
   // ---------- Helpers ----------
@@ -179,6 +193,35 @@
       return `https://media.githubusercontent.com/media/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master/${COURSE_DIR}/${relativePath}`;
     }
     return `${RAW_BASE}/${COURSE_DIR}/${relativePath}`;
+  }
+
+  function getFileExtension(name) {
+    const clean = String(name || "").split(/[?#]/)[0];
+    const match = clean.match(/\.([a-z0-9]+)$/i);
+    return match ? match[1].toLowerCase() : "";
+  }
+
+  function getPreviewFormat(name) {
+    const extension = getFileExtension(name);
+    if (extension === "pdf") return "pdf";
+    if (extension === "html" || extension === "htm") return "html";
+    return null;
+  }
+
+  function fileNameFromUrl(url) {
+    const last = String(url || "").split("/").pop() || "Document";
+    try {
+      return decodeURIComponent(last);
+    } catch {
+      return last;
+    }
+  }
+
+  function escapeHtml(value) {
+    return String(value || "").replace(/[&<>"']/g, (char) => {
+      const map = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
+      return map[char];
+    });
   }
 
   // Build course structure from the generated manifest of real files
@@ -355,7 +398,7 @@
   }
 
   function updateNavigation() {
-    const ordered = state.videos.filter((entry) => entry.type === "video");
+    const ordered = state.videos;
     const index = ordered.findIndex((entry) => entry.id === state.selectedId);
     const previous = index > 0 ? ordered[index - 1] : null;
     const next = index >= 0 && index < ordered.length - 1 ? ordered[index + 1] : null;
@@ -671,7 +714,7 @@
       : "No transcript text file was found for this video.";
   }
 
-  function renderResources(files) {
+  function renderResources(files, options = {}) {
     elements.resourceList.replaceChildren();
     if (files.length === 0) {
       const empty = document.createElement("li");
@@ -681,22 +724,1114 @@
       return;
     }
 
+    const mode = options.mode || "resource";
     for (const file of files) {
+      const format = file.format || getPreviewFormat(file.name || file.url);
       const item = document.createElement("li");
-      const link = document.createElement("a");
-      link.href = file.url;
-      link.target = "_blank";
-      link.rel = "noopener";
+      const control = document.createElement(format ? "button" : "a");
+      if (format) {
+        control.type = "button";
+        control.className = "resource-link";
+        if (mode === "reading") {
+          const active = format === options.activeFormat;
+          control.dataset.readingFormat = format;
+          control.classList.toggle("is-active", active);
+          if (active) control.setAttribute("aria-current", "true");
+          control.addEventListener("click", () => mainDocViewer.switchFormat(format));
+        } else {
+          control.addEventListener("click", () => openResourceModal(file));
+        }
+      } else {
+        control.className = "resource-link";
+        control.href = file.url;
+        control.target = "_blank";
+        control.rel = "noopener noreferrer";
+      }
+
       const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
       icon.setAttribute("viewBox", "0 0 20 20");
       icon.setAttribute("aria-hidden", "true");
       icon.innerHTML = '<path d="M13.5 3.5H5v13h10V9.5L13.5 3.5Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path><path d="M7.5 10.5h6m0 0l-3-3m3 3l-3 3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>';
       const label = document.createElement("span");
+      label.className = "resource-name";
       label.textContent = file.name;
-      link.append(icon, label);
-      item.append(link);
+      const action = document.createElement("span");
+      action.className = "resource-action";
+      if (mode === "reading") {
+        action.textContent = format === options.activeFormat ? "Viewing" : "Open";
+      } else {
+        action.textContent = format ? "Preview" : "Open";
+      }
+      control.append(icon, label, action);
+      item.append(control);
       elements.resourceList.append(item);
     }
+  }
+
+  function updateReadingResourceStates(format) {
+    for (const control of elements.resourceList.querySelectorAll("[data-reading-format]")) {
+      const active = control.dataset.readingFormat === format;
+      control.classList.toggle("is-active", active);
+      if (active) control.setAttribute("aria-current", "true");
+      else control.removeAttribute("aria-current");
+      const action = control.querySelector(".resource-action");
+      if (action) action.textContent = active ? "Viewing" : "Open";
+    }
+  }
+
+  // ---------- Embeddable document viewer (HTML & PDF) ----------
+  const DOC_ERROR_FALLBACK =
+    "The document could not be loaded. Check your connection and try again.";
+
+  const DOC_READER_CSS = `
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      padding: clamp(18px, 4vw, 40px) clamp(16px, 5vw, 56px) 48px;
+      background: #fff;
+      color: #202124;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      overflow-wrap: break-word;
+    }
+    co-content { display: block; max-width: 880px; margin: 0 auto; }
+    p { margin: 0 0 1em; }
+    h1, h2, h3, h4, h5, h6 {
+      margin: 1.4em 0 0.6em;
+      color: #1f1f1f;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    h1 { font-size: 1.8em; }
+    h2 { font-size: 1.45em; }
+    h3 { font-size: 1.2em; }
+    h4 { font-size: 1.05em; }
+    co-content > :first-child, .reading-root > :first-child { margin-top: 0; }
+    a { color: #0056d2; text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: #00419e; }
+    a:focus-visible { outline: 2px solid #0056d2; outline-offset: 2px; border-radius: 2px; }
+    ul, ol { margin: 0 0 1em; padding-left: 1.5em; }
+    li { margin: 0.35em 0; }
+    img, video, svg { max-width: 100%; height: auto; }
+    img { display: block; margin: 1em auto; border-radius: 4px; }
+    figure { margin: 1.2em 0; }
+    figcaption { margin-top: 0.4em; color: #5f6368; font-size: 0.85em; text-align: center; }
+    blockquote {
+      margin: 1em 0;
+      padding: 0.2em 0 0.2em 1em;
+      border-left: 3px solid #c8ced6;
+      color: #3c4043;
+    }
+    pre {
+      margin: 1em 0;
+      padding: 12px 14px;
+      overflow-x: auto;
+      border-radius: 6px;
+      background: #1f2328;
+      color: #f6f8fa;
+      font-size: 0.85em;
+      line-height: 1.5;
+      white-space: pre;
+    }
+    code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; font-size: 0.92em; }
+    :not(pre) > code { padding: 0.12em 0.35em; border-radius: 4px; background: #f1f3f4; }
+    .table-scroll {
+      max-width: 100%;
+      margin: 1em 0;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    table { width: auto; max-width: none; border-collapse: collapse; font-size: 0.92em; }
+    th, td { padding: 8px 12px; border: 1px solid #dfe3e8; text-align: left; vertical-align: top; }
+    th { background: #f4f7fb; font-weight: 700; }
+    hr { margin: 1.6em 0; border: 0; border-top: 1px solid #dfe3e8; }
+    .asset-chip {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin: 0.35em 0;
+      padding: 6px 10px;
+      border: 1px solid #c8d7f0;
+      border-radius: 6px;
+      background: #f5f9ff;
+      color: #174ea6;
+      font-size: 0.86em;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+    .asset-chip-label {
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #e0ecff;
+      color: #0056d2;
+      font-size: 0.72em;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .asset-chip-ext {
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #fff;
+      color: #5f6368;
+      font-size: 0.72em;
+      font-weight: 700;
+    }
+    @media (max-width: 640px) {
+      body { padding: 18px 16px 36px; font-size: 15.5px; line-height: 1.62; }
+      th, td { padding: 6px 9px; }
+      pre { padding: 10px 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { scroll-behavior: auto !important; }
+    }
+  `;
+
+  function buildHtmlDocument(source, title) {
+    const parsed = new DOMParser().parseFromString(source, "text/html");
+    const styles = [];
+    for (const style of [...parsed.querySelectorAll("style")]) {
+      const css = (style.textContent || "").replace(/@import[^;]+;?/gi, "");
+      if (css.trim()) styles.push(css);
+      style.remove();
+    }
+
+    parsed
+      .querySelectorAll(
+        "script, noscript, iframe, frame, frameset, object, embed, applet, base, link, form, meta[http-equiv]",
+      )
+      .forEach((node) => node.remove());
+
+    parsed.querySelectorAll("*").forEach((node) => {
+      for (const attr of [...node.attributes]) {
+        const name = attr.name.toLowerCase();
+        if (name.startsWith("on") || name === "srcdoc" || name === "formaction") {
+          node.removeAttribute(attr.name);
+          continue;
+        }
+        if (["href", "src", "xlink:href", "action"].includes(name)) {
+          const value = attr.value.trim().toLowerCase();
+          if (
+            value.startsWith("javascript:") ||
+            value.startsWith("vbscript:") ||
+            (name !== "href" && value.startsWith("data:text/html"))
+          ) {
+            node.removeAttribute(attr.name);
+          }
+        }
+      }
+    });
+
+    for (const link of parsed.querySelectorAll("a[href]")) {
+      const href = (link.getAttribute("href") || "").trim();
+      if (!href.startsWith("#")) {
+        link.setAttribute("target", "_blank");
+        link.setAttribute("rel", "noopener noreferrer");
+      }
+    }
+
+    for (const image of parsed.querySelectorAll("img")) {
+      if (!image.hasAttribute("loading")) image.setAttribute("loading", "lazy");
+      if (!image.hasAttribute("decoding")) image.setAttribute("decoding", "async");
+      if (!image.hasAttribute("alt")) image.setAttribute("alt", "");
+    }
+
+    for (const asset of [...parsed.querySelectorAll("asset")]) {
+      const name = asset.getAttribute("name") || "Attachment";
+      const extension = (asset.getAttribute("extension") || "").toUpperCase();
+      const chip = parsed.createElement("span");
+      chip.className = "asset-chip";
+      chip.title = "Referenced attachment (not included in the offline course files)";
+      const label = parsed.createElement("span");
+      label.className = "asset-chip-label";
+      label.textContent = "Attachment";
+      const nameSpan = parsed.createElement("span");
+      nameSpan.textContent = name;
+      chip.append(label, nameSpan);
+      if (extension) {
+        const ext = parsed.createElement("span");
+        ext.className = "asset-chip-ext";
+        ext.textContent = extension;
+        chip.append(ext);
+      }
+      asset.replaceWith(chip);
+    }
+
+    for (const table of [...parsed.querySelectorAll("table")]) {
+      if (table.parentElement && table.parentElement.classList.contains("table-scroll")) continue;
+      const wrapper = parsed.createElement("div");
+      wrapper.className = "table-scroll";
+      table.replaceWith(wrapper);
+      wrapper.append(table);
+    }
+
+    const bodyHtml = parsed.body ? parsed.body.innerHTML : "";
+    return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; font-src data:; media-src data: blob:">
+<title>${escapeHtml(title || "Lesson reading")}</title>
+<style>${styles.join("\n")}</style>
+<style>${DOC_READER_CSS}</style>
+</head>
+<body>
+<main class="reading-root">${bodyHtml}</main>
+</body>
+</html>`;
+  }
+
+  function createDocumentViewer(root, options = {}) {
+    if (!root) {
+      return {
+        open() {},
+        close() {},
+        clear() {},
+        switchFormat() {},
+        retry() {},
+        getFormat: () => null,
+        handlePdfKey: () => false,
+        toggleFullscreen() {},
+        isFauxFullscreen: () => false,
+        exitFauxFullscreen: () => false,
+        isFullscreen: () => false,
+      };
+    }
+
+    const query = (selector) => root.querySelector(selector);
+    const refs = {
+      badge: query("[data-doc-type-badge]"),
+      title: query("[data-doc-title]"),
+      formatSwitch: query("[data-doc-format-switch]"),
+      formatButtons: [...root.querySelectorAll("[data-doc-format]")],
+      pdfToolbar: query("[data-pdf-toolbar]"),
+      pdfPrev: query("[data-pdf-prev]"),
+      pdfNext: query("[data-pdf-next]"),
+      pdfPageInput: query("[data-pdf-page-input]"),
+      pdfPageCount: query("[data-pdf-page-count]"),
+      zoomOut: query("[data-pdf-zoom-out]"),
+      zoomIn: query("[data-pdf-zoom-in]"),
+      zoomLabel: query("[data-pdf-zoom-label]"),
+      fit: query("[data-pdf-fit]"),
+      rotate: query("[data-pdf-rotate]"),
+      open: query("[data-doc-open]"),
+      download: query("[data-doc-download]"),
+      fullscreen: query("[data-doc-fullscreen]"),
+      retry: query("[data-doc-retry]"),
+      loading: query("[data-doc-loading]"),
+      error: query("[data-doc-error]"),
+      errorText: query("[data-doc-error-text]"),
+      frame: query("[data-html-frame]"),
+      pdfViewer: query("[data-pdf-viewer]"),
+      pdfScroll: query("[data-pdf-scroll]"),
+      pdfPageShell: query("[data-pdf-page-shell]"),
+      canvas: query("[data-pdf-canvas]"),
+    };
+
+    let version = 0;
+    let current = null;
+    let status = "idle";
+    let activeAbort = null;
+    let fetchTimer = null;
+    let loadingTask = null;
+    let pdfDoc = null;
+    let pdfPage = 1;
+    let pdfPageCount = 0;
+    let pdfZoom = 1;
+    let pdfRotation = 0;
+    let renderTask = null;
+    let renderToken = 0;
+    let pendingFrameLoad = false;
+    let pendingFrameVersion = 0;
+    let fauxFullscreen = false;
+    let lastScrollWidth = 0;
+    let resizeRaf = 0;
+
+    if (refs.download) {
+      refs.download.target = "_blank";
+      refs.download.rel = "noopener noreferrer";
+    }
+
+    function getFullscreenElement() {
+      return document.fullscreenElement || document.webkitFullscreenElement || null;
+    }
+
+    function isFullscreenActive() {
+      return getFullscreenElement() === root || fauxFullscreen;
+    }
+
+    function syncFullscreenUI() {
+      const active = isFullscreenActive();
+      root.classList.toggle("is-fullscreen", active);
+      root.classList.toggle("is-faux-fullscreen", fauxFullscreen);
+      if (!refs.fullscreen) return;
+      refs.fullscreen.setAttribute(
+        "aria-label",
+        active ? "Exit fullscreen document view" : "Fullscreen document view",
+      );
+      refs.fullscreen.title = active ? "Exit fullscreen (Esc)" : "Fullscreen reading view (F)";
+    }
+
+    function setStatus(next) {
+      status = next;
+      if (refs.loading) refs.loading.hidden = next !== "loading";
+      if (refs.error) refs.error.hidden = next !== "error";
+      syncPdfToolbar();
+    }
+
+    function setLink(link, url, isDownload = false) {
+      if (!link) return;
+      if (url) {
+        link.href = url;
+        link.setAttribute("aria-disabled", "false");
+        if (isDownload) link.setAttribute("download", current?.downloadName || "");
+      } else {
+        link.removeAttribute("href");
+        link.setAttribute("aria-disabled", "true");
+        if (isDownload) link.removeAttribute("download");
+      }
+    }
+
+    function syncPdfToolbar() {
+      const isPdf = Boolean(current && current.format === "pdf");
+      const ready = isPdf && Boolean(pdfDoc);
+      if (refs.pdfToolbar) refs.pdfToolbar.hidden = !isPdf;
+      if (refs.pdfPrev) refs.pdfPrev.disabled = !ready || pdfPage <= 1;
+      if (refs.pdfNext) refs.pdfNext.disabled = !ready || pdfPage >= pdfPageCount;
+      if (refs.pdfPageInput) {
+        refs.pdfPageInput.disabled = !ready;
+        refs.pdfPageInput.max = String(pdfPageCount || 1);
+        if (document.activeElement !== refs.pdfPageInput) {
+          refs.pdfPageInput.value = String(ready ? pdfPage : 1);
+        }
+      }
+      if (refs.pdfPageCount) refs.pdfPageCount.textContent = String(ready ? pdfPageCount : 1);
+      if (refs.zoomIn) refs.zoomIn.disabled = !ready || pdfZoom >= 3;
+      if (refs.zoomOut) refs.zoomOut.disabled = !ready || pdfZoom <= 0.5;
+      if (refs.zoomLabel) refs.zoomLabel.textContent = `${Math.round(pdfZoom * 100)}%`;
+      if (refs.fit) refs.fit.disabled = !ready;
+      if (refs.rotate) refs.rotate.disabled = !ready;
+    }
+
+    function updateHeader() {
+      if (!current) return;
+      const format = current.format;
+      if (refs.badge) refs.badge.textContent = (format || "file").toUpperCase();
+      if (refs.title) refs.title.textContent = current.title;
+      const hasHtml = Boolean(current.htmlUrl);
+      const hasPdf = Boolean(current.pdfUrl);
+      if (refs.formatSwitch) refs.formatSwitch.hidden = !(hasHtml && hasPdf);
+      for (const button of refs.formatButtons) {
+        const buttonFormat = button.dataset.docFormat;
+        const available = buttonFormat === "pdf" ? hasPdf : hasHtml;
+        const active = buttonFormat === format;
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+        button.disabled = !available;
+      }
+      const url = format === "pdf" ? current.pdfUrl : format === "html" ? current.htmlUrl : null;
+      setLink(refs.open, url, false);
+      setLink(refs.download, url, true);
+      if (refs.frame) {
+        refs.frame.title = current.title ? `${current.title} reading` : "Lesson reading";
+      }
+    }
+
+    function teardownPdf() {
+      renderToken++;
+      if (renderTask) {
+        try {
+          renderTask.cancel();
+        } catch {
+          // ignore cancel failures
+        }
+        renderTask = null;
+      }
+      if (loadingTask) {
+        const task = loadingTask;
+        loadingTask = null;
+        try {
+          const promise = task.destroy();
+          if (promise && typeof promise.catch === "function") promise.catch(() => {});
+        } catch {
+          // ignore
+        }
+      }
+      if (pdfDoc) {
+        const doc = pdfDoc;
+        pdfDoc = null;
+        try {
+          const promise = doc.destroy();
+          if (promise && typeof promise.catch === "function") promise.catch(() => {});
+        } catch {
+          // ignore
+        }
+      }
+      pdfPage = 1;
+      pdfPageCount = 0;
+      pdfZoom = 1;
+      pdfRotation = 0;
+      lastScrollWidth = 0;
+      if (refs.pdfViewer) refs.pdfViewer.classList.remove("is-rendering");
+      if (refs.pdfScroll) refs.pdfScroll.setAttribute("aria-busy", "false");
+    }
+
+    function cancelAsync() {
+      if (activeAbort) {
+        activeAbort.abort();
+        activeAbort = null;
+      }
+      if (fetchTimer) {
+        clearTimeout(fetchTimer);
+        fetchTimer = null;
+      }
+      if (resizeRaf) {
+        cancelAnimationFrame(resizeRaf);
+        resizeRaf = 0;
+      }
+      teardownPdf();
+    }
+
+    function showError(message) {
+      setStatus("error");
+      if (refs.errorText) refs.errorText.textContent = message || DOC_ERROR_FALLBACK;
+      if (refs.retry) refs.retry.hidden = !current || !(current.htmlUrl || current.pdfUrl);
+      if (refs.frame) refs.frame.hidden = true;
+      if (refs.pdfViewer) refs.pdfViewer.classList.remove("is-rendering");
+      if (refs.pdfScroll) refs.pdfScroll.setAttribute("aria-busy", "false");
+    }
+
+    function schedulePdfRefit() {
+      if (!current || current.format !== "pdf" || !pdfDoc) return;
+      if (resizeRaf) return;
+      resizeRaf = requestAnimationFrame(() => {
+        resizeRaf = 0;
+        if (!current || current.format !== "pdf" || !pdfDoc || !refs.pdfScroll) return;
+        const style = window.getComputedStyle(refs.pdfScroll);
+        const availWidth = Math.max(
+          160,
+          refs.pdfScroll.clientWidth -
+            (parseFloat(style.paddingLeft) || 0) -
+            (parseFloat(style.paddingRight) || 0),
+        );
+        if (Math.abs(availWidth - lastScrollWidth) < 1) return;
+        renderPdfPage(version, true);
+      });
+    }
+
+    async function renderPdfPage(targetVersion, keepScroll = false) {
+      if (!pdfDoc || targetVersion !== version) return;
+      const token = ++renderToken;
+      if (renderTask) {
+        try {
+          renderTask.cancel();
+        } catch {
+          // ignore
+        }
+        renderTask = null;
+      }
+
+      const scroll = refs.pdfScroll;
+      const previousTop = scroll ? scroll.scrollTop : 0;
+      const previousLeft = scroll ? scroll.scrollLeft : 0;
+      const previousMaxTop = scroll ? Math.max(0, scroll.scrollHeight - scroll.clientHeight) : 0;
+      const previousMaxLeft = scroll ? Math.max(0, scroll.scrollWidth - scroll.clientWidth) : 0;
+      const topRatio = previousMaxTop > 0 ? previousTop / previousMaxTop : 0;
+      const leftRatio = previousMaxLeft > 0 ? previousLeft / previousMaxLeft : 0;
+
+      if (refs.pdfViewer) refs.pdfViewer.classList.add("is-rendering");
+      if (scroll) scroll.setAttribute("aria-busy", "true");
+
+      try {
+        const page = await pdfDoc.getPage(pdfPage);
+        if (token !== renderToken || targetVersion !== version) return;
+
+        const rotation = ((page.rotate || 0) + pdfRotation) % 360;
+        const baseViewport = page.getViewport({ scale: 1, rotation });
+        const scrollStyle = window.getComputedStyle(scroll);
+        const padLeft = parseFloat(scrollStyle.paddingLeft) || 0;
+        const padRight = parseFloat(scrollStyle.paddingRight) || 0;
+        const availWidth = Math.max(160, scroll.clientWidth - padLeft - padRight);
+        lastScrollWidth = availWidth;
+
+        const fitScale = availWidth / baseViewport.width;
+        const scale = Math.max(0.1, fitScale * pdfZoom);
+        const viewport = page.getViewport({ scale, rotation });
+        const cssWidth = Math.max(1, Math.floor(viewport.width));
+        const cssHeight = Math.max(1, Math.floor(viewport.height));
+        const pixelArea = Math.max(1, viewport.width * viewport.height);
+        const outputScale = Math.max(
+          0.5,
+          Math.min(
+            window.devicePixelRatio || 1,
+            2.5,
+            Math.sqrt(12_000_000 / pixelArea),
+            4096 / Math.max(1, viewport.width),
+            4096 / Math.max(1, viewport.height),
+          ),
+        );
+        const canvas = refs.canvas;
+        if (!canvas) throw new Error("PDF canvas is unavailable.");
+
+        canvas.width = Math.max(1, Math.floor(viewport.width * outputScale));
+        canvas.height = Math.max(1, Math.floor(viewport.height * outputScale));
+        canvas.style.width = `${cssWidth}px`;
+        canvas.style.height = `${cssHeight}px`;
+        if (refs.pdfPageShell) refs.pdfPageShell.style.width = `${cssWidth}px`;
+
+        const context = canvas.getContext("2d", { alpha: false });
+        if (!context) throw new Error("Canvas rendering is unavailable.");
+        context.save();
+        context.fillStyle = "#ffffff";
+        context.fillRect(0, 0, canvas.width, canvas.height);
+        context.restore();
+
+        const task = page.render({
+          canvasContext: context,
+          viewport,
+          transform: outputScale !== 1 ? [outputScale, 0, 0, outputScale, 0, 0] : null,
+        });
+        renderTask = task;
+        await task.promise;
+        if (renderTask === task) renderTask = null;
+        if (token !== renderToken || targetVersion !== version) return;
+
+        if (refs.pdfViewer) refs.pdfViewer.classList.remove("is-rendering");
+        scroll.setAttribute("aria-busy", "false");
+        scroll.dataset.page = String(pdfPage);
+        syncPdfToolbar();
+
+        if (keepScroll) {
+          requestAnimationFrame(() => {
+            if (targetVersion !== version || token !== renderToken) return;
+            const maxTop = Math.max(0, scroll.scrollHeight - scroll.clientHeight);
+            const maxLeft = Math.max(0, scroll.scrollWidth - scroll.clientWidth);
+            scroll.scrollTop = topRatio * maxTop;
+            scroll.scrollLeft = leftRatio * maxLeft;
+          });
+        } else {
+          scroll.scrollTop = 0;
+          scroll.scrollLeft = 0;
+        }
+        setStatus("ready");
+      } catch (error) {
+        if (error && error.name === "RenderingCancelledException") return;
+        if (token !== renderToken || targetVersion !== version) return;
+        renderTask = null;
+        showError("Could not display this PDF page. Try again or open the original file.");
+      }
+    }
+
+    function goToPage(target) {
+      if (!pdfDoc || !Number.isFinite(target)) return;
+      const next = Math.min(pdfPageCount, Math.max(1, Math.trunc(target)));
+      if (next === pdfPage) {
+        syncPdfToolbar();
+        return;
+      }
+      pdfPage = next;
+      syncPdfToolbar();
+      renderPdfPage(version, false);
+    }
+
+    function zoomBy(delta) {
+      if (!pdfDoc) return;
+      const next = Math.min(3, Math.max(0.5, Math.round((pdfZoom + delta) * 100) / 100));
+      if (next === pdfZoom) return;
+      pdfZoom = next;
+      syncPdfToolbar();
+      renderPdfPage(version, true);
+    }
+
+    function fitWidth() {
+      if (!pdfDoc) return;
+      pdfZoom = 1;
+      syncPdfToolbar();
+      renderPdfPage(version, true);
+    }
+
+    function rotatePage() {
+      if (!pdfDoc) return;
+      pdfRotation = (pdfRotation + 90) % 360;
+      syncPdfToolbar();
+      renderPdfPage(version, false);
+    }
+
+    function commitPageInput() {
+      if (!refs.pdfPageInput) return;
+      if (!pdfDoc) {
+        refs.pdfPageInput.value = "1";
+        return;
+      }
+      const parsed = Number.parseInt(refs.pdfPageInput.value, 10);
+      if (!Number.isFinite(parsed)) {
+        refs.pdfPageInput.value = String(pdfPage);
+        return;
+      }
+      const target = Math.min(pdfPageCount, Math.max(1, parsed));
+      refs.pdfPageInput.value = String(target);
+      if (target !== pdfPage) goToPage(target);
+    }
+
+    async function loadHtml(targetVersion) {
+      const controller = new AbortController();
+      activeAbort = controller;
+      const timer = setTimeout(() => controller.abort(), 30000);
+      fetchTimer = timer;
+      try {
+        const resp = await fetch(current.htmlUrl, { signal: controller.signal });
+        if (targetVersion !== version) return;
+        if (!resp.ok) throw new Error(`Server responded with ${resp.status}.`);
+        const source = await resp.text();
+        if (targetVersion !== version) return;
+        const html = buildHtmlDocument(source, current.title);
+        refs.frame.hidden = false;
+        if (refs.pdfViewer) refs.pdfViewer.hidden = true;
+        pendingFrameLoad = true;
+        pendingFrameVersion = targetVersion;
+        refs.frame.srcdoc = html;
+      } catch (error) {
+        if (targetVersion !== version) return;
+        if (error && error.name === "AbortError") {
+          showError("Loading the document timed out. Check your connection and try again.");
+        } else {
+          showError(
+            error && error.message
+              ? `Could not load this HTML document (${error.message})`
+              : "Could not load this HTML document.",
+          );
+        }
+      } finally {
+        clearTimeout(timer);
+        if (fetchTimer === timer) fetchTimer = null;
+        if (activeAbort === controller) activeAbort = null;
+      }
+    }
+
+    async function loadPdf(targetVersion) {
+      if (!window.pdfjsLib) {
+        showError("The PDF renderer could not be loaded. Open or download the PDF instead.");
+        return;
+      }
+      refs.frame.hidden = true;
+      refs.pdfViewer.hidden = false;
+      refs.pdfScroll.scrollTop = 0;
+      refs.pdfScroll.scrollLeft = 0;
+
+      const controller = new AbortController();
+      activeAbort = controller;
+      const timer = setTimeout(() => controller.abort(), 60000);
+      fetchTimer = timer;
+      try {
+        const resp = await fetch(current.pdfUrl, { signal: controller.signal });
+        if (targetVersion !== version) return;
+        if (!resp.ok) throw new Error(`Server responded with ${resp.status}.`);
+        const buffer = await resp.arrayBuffer();
+        if (targetVersion !== version) return;
+
+        const task = window.pdfjsLib.getDocument({
+          data: new Uint8Array(buffer),
+          isEvalSupported: false,
+        });
+        loadingTask = task;
+        let doc;
+        try {
+          doc = await task.promise;
+        } finally {
+          if (loadingTask === task) loadingTask = null;
+        }
+        if (targetVersion !== version) {
+          try {
+            const promise = doc.destroy();
+            if (promise && typeof promise.catch === "function") promise.catch(() => {});
+          } catch {
+            // ignore
+          }
+          return;
+        }
+        pdfDoc = doc;
+        pdfPageCount = doc.numPages || 1;
+        pdfPage = 1;
+        pdfZoom = 1;
+        pdfRotation = 0;
+        syncPdfToolbar();
+        await renderPdfPage(targetVersion, false);
+      } catch (error) {
+        if (targetVersion !== version) return;
+        if (error && error.name === "RenderingCancelledException") return;
+        if (error && error.name === "AbortError") {
+          showError("Loading the PDF timed out. Check your connection and try again.");
+        } else {
+          showError(
+            error && error.message
+              ? `Could not load this PDF (${error.message})`
+              : "Could not load this PDF.",
+          );
+        }
+      } finally {
+        clearTimeout(timer);
+        if (fetchTimer === timer) fetchTimer = null;
+        if (activeAbort === controller) activeAbort = null;
+      }
+    }
+
+    function displayFormat(format) {
+      if (!current) return;
+      const url = format === "pdf" ? current.pdfUrl : current.htmlUrl;
+      if (!url) return;
+      version++;
+      const targetVersion = version;
+      cancelAsync();
+      pendingFrameLoad = false;
+      pendingFrameVersion = 0;
+      current.format = format;
+      updateHeader();
+      if (refs.frame) {
+        refs.frame.hidden = true;
+        refs.frame.removeAttribute("srcdoc");
+      }
+      if (refs.pdfViewer) refs.pdfViewer.hidden = true;
+      setStatus("loading");
+      if (format === "html") loadHtml(targetVersion);
+      else loadPdf(targetVersion);
+    }
+
+    function open(spec) {
+      version++;
+      cancelAsync();
+      pendingFrameLoad = false;
+      pendingFrameVersion = 0;
+      if (refs.frame) {
+        refs.frame.hidden = true;
+        refs.frame.removeAttribute("srcdoc");
+      }
+      if (refs.pdfViewer) refs.pdfViewer.hidden = true;
+      if (refs.errorText) refs.errorText.textContent = "";
+      root.hidden = false;
+
+      const htmlUrl = spec.htmlUrl || null;
+      const pdfUrl = spec.pdfUrl || null;
+      let format = spec.format === "pdf" ? "pdf" : spec.format === "html" ? "html" : null;
+      if (format === "pdf" && !pdfUrl) format = htmlUrl ? "html" : null;
+      if (format === "html" && !htmlUrl) format = pdfUrl ? "pdf" : null;
+      if (!format) format = htmlUrl ? "html" : pdfUrl ? "pdf" : null;
+
+      current = {
+        title: spec.title || "Document",
+        htmlUrl,
+        pdfUrl,
+        downloadName: spec.downloadName || spec.title || "",
+        format,
+      };
+
+      if (!format) {
+        updateHeader();
+        showError("No document file is available for this item.");
+        return;
+      }
+      updateHeader();
+      displayFormat(format);
+    }
+
+    function close() {
+      version++;
+      cancelAsync();
+      pendingFrameLoad = false;
+      pendingFrameVersion = 0;
+      if (refs.frame) {
+        refs.frame.hidden = true;
+        refs.frame.removeAttribute("srcdoc");
+      }
+      if (refs.pdfViewer) refs.pdfViewer.hidden = true;
+      if (refs.loading) refs.loading.hidden = true;
+      if (refs.error) refs.error.hidden = true;
+      if (refs.errorText) refs.errorText.textContent = "";
+      current = null;
+      status = "idle";
+      fauxFullscreen = false;
+      root.classList.remove("is-fullscreen", "is-faux-fullscreen");
+      if (getFullscreenElement() === root) {
+        try {
+          const promise = document.exitFullscreen
+            ? document.exitFullscreen()
+            : document.webkitExitFullscreen
+              ? document.webkitExitFullscreen()
+              : null;
+          if (promise && typeof promise.catch === "function") promise.catch(() => {});
+        } catch {
+          // ignore
+        }
+      }
+      root.hidden = true;
+    }
+
+    function switchFormat(format) {
+      if (!current || (format !== "html" && format !== "pdf")) return;
+      const url = format === "pdf" ? current.pdfUrl : current.htmlUrl;
+      if (!url) return;
+      if (current.format === format && (status === "ready" || status === "loading")) return;
+      displayFormat(format);
+      if (typeof options.onFormatChange === "function") options.onFormatChange(format);
+    }
+
+    function retry() {
+      if (!current) return;
+      const format =
+        current.format || (current.htmlUrl ? "html" : current.pdfUrl ? "pdf" : null);
+      if (!format) return;
+      displayFormat(format);
+    }
+
+    function enterFauxFullscreen() {
+      fauxFullscreen = true;
+      syncFullscreenUI();
+      schedulePdfRefit();
+    }
+
+    function exitFauxFullscreen() {
+      if (!fauxFullscreen) return false;
+      fauxFullscreen = false;
+      syncFullscreenUI();
+      schedulePdfRefit();
+      return true;
+    }
+
+    async function toggleFullscreen() {
+      const nativeActive = getFullscreenElement() === root;
+      if (nativeActive) {
+        try {
+          if (document.exitFullscreen) await document.exitFullscreen();
+          else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+        } catch {
+          // ignore
+        }
+        return;
+      }
+      if (fauxFullscreen) {
+        exitFauxFullscreen();
+        return;
+      }
+      if (getFullscreenElement()) {
+        try {
+          if (document.exitFullscreen) await document.exitFullscreen();
+        } catch {
+          // ignore
+        }
+      }
+      const request = root.requestFullscreen || root.webkitRequestFullscreen;
+      if (!request) {
+        enterFauxFullscreen();
+        return;
+      }
+      try {
+        await request.call(root);
+        syncFullscreenUI();
+        schedulePdfRefit();
+      } catch {
+        if (getFullscreenElement() !== root) enterFauxFullscreen();
+      }
+    }
+
+    function handlePdfKey(event) {
+      if (!current || current.format !== "pdf" || !pdfDoc) return false;
+      const key = event.key;
+      if (key === "ArrowLeft") {
+        event.preventDefault();
+        goToPage(pdfPage - 1);
+        return true;
+      }
+      if (key === "ArrowRight") {
+        event.preventDefault();
+        goToPage(pdfPage + 1);
+        return true;
+      }
+      if (key === "+" || key === "=") {
+        event.preventDefault();
+        zoomBy(0.25);
+        return true;
+      }
+      if (key === "-" || key === "_") {
+        event.preventDefault();
+        zoomBy(-0.25);
+        return true;
+      }
+      if (key === "0") {
+        event.preventDefault();
+        fitWidth();
+        return true;
+      }
+      if (key === "r" || key === "R") {
+        event.preventDefault();
+        rotatePage();
+        return true;
+      }
+      return false;
+    }
+
+    if (refs.frame) {
+      refs.frame.addEventListener("load", () => {
+        if (!pendingFrameLoad || pendingFrameVersion !== version) return;
+        pendingFrameLoad = false;
+        if (current && current.format === "html") setStatus("ready");
+      });
+    }
+
+    if (refs.formatButtons.length > 0) {
+      for (const button of refs.formatButtons) {
+        button.addEventListener("click", () => switchFormat(button.dataset.docFormat));
+      }
+    }
+    if (refs.pdfPrev) refs.pdfPrev.addEventListener("click", () => goToPage(pdfPage - 1));
+    if (refs.pdfNext) refs.pdfNext.addEventListener("click", () => goToPage(pdfPage + 1));
+    if (refs.pdfPageInput) {
+      refs.pdfPageInput.addEventListener("change", commitPageInput);
+      refs.pdfPageInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+          event.preventDefault();
+          commitPageInput();
+          refs.pdfPageInput.blur();
+        }
+      });
+    }
+    if (refs.zoomOut) refs.zoomOut.addEventListener("click", () => zoomBy(-0.25));
+    if (refs.zoomIn) refs.zoomIn.addEventListener("click", () => zoomBy(0.25));
+    if (refs.fit) refs.fit.addEventListener("click", fitWidth);
+    if (refs.rotate) refs.rotate.addEventListener("click", rotatePage);
+    if (refs.fullscreen) refs.fullscreen.addEventListener("click", toggleFullscreen);
+    if (refs.retry) refs.retry.addEventListener("click", retry);
+    if (refs.download) {
+      refs.download.addEventListener("click", async (event) => {
+        if (!current) return;
+        const url = current.format === "pdf" ? current.pdfUrl : current.htmlUrl;
+        if (!url) {
+          event.preventDefault();
+          return;
+        }
+        event.preventDefault();
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 60000);
+        try {
+          const resp = await fetch(url, { signal: controller.signal });
+          if (!resp.ok) throw new Error(`Server responded with ${resp.status}.`);
+          const blob = await resp.blob();
+          const objectUrl = URL.createObjectURL(blob);
+          const temp = document.createElement("a");
+          temp.href = objectUrl;
+          temp.download = fileNameFromUrl(url) || "document";
+          document.body.append(temp);
+          temp.click();
+          temp.remove();
+          setTimeout(() => URL.revokeObjectURL(objectUrl), 10000);
+        } catch {
+          window.open(url, "_blank", "noopener,noreferrer");
+        } finally {
+          clearTimeout(timer);
+        }
+      });
+    }
+
+    document.addEventListener("fullscreenchange", syncFullscreenUI);
+    document.addEventListener("webkitfullscreenchange", syncFullscreenUI);
+    window.addEventListener("resize", schedulePdfRefit);
+    if (refs.pdfScroll && typeof ResizeObserver === "function") {
+      const observer = new ResizeObserver(schedulePdfRefit);
+      observer.observe(refs.pdfScroll);
+    }
+
+    return {
+      root,
+      open,
+      close,
+      clear: close,
+      switchFormat,
+      retry,
+      getFormat: () => (current ? current.format : null),
+      handlePdfKey,
+      toggleFullscreen,
+      isFauxFullscreen: () => fauxFullscreen,
+      exitFauxFullscreen,
+      isFullscreen: isFullscreenActive,
+    };
+  }
+
+  const mainDocViewer = createDocumentViewer(elements.documentViewer, {
+    onFormatChange(format) {
+      if (state.selectedType === "reading") {
+        state.readingFormat = format;
+        updateReadingResourceStates(format);
+        const entry = state.videos.find((item) => item.id === state.selectedId);
+        const url = entry ? (format === "pdf" ? entry.pdfUrl : entry.htmlUrl) : null;
+        if (url) elements.playerFileName.textContent = fileNameFromUrl(url);
+      }
+    },
+  });
+  const resourceDocViewer = createDocumentViewer(elements.resourceDocumentViewer);
+
+  let lastFocusedBeforeModal = null;
+
+  function setAppInert(inert) {
+    for (const selector of [".topbar", ".app-layout"]) {
+      const region = document.querySelector(selector);
+      if (!region) continue;
+      if (inert) {
+        region.setAttribute("inert", "");
+        region.setAttribute("aria-hidden", "true");
+      } else {
+        region.removeAttribute("inert");
+        region.removeAttribute("aria-hidden");
+      }
+    }
+  }
+
+  function getModalFocusables() {
+    if (!elements.resourceModal) return [];
+    return [
+      ...elements.resourceModal.querySelectorAll(
+        "button:not([disabled]), a[href], input:not([disabled]), iframe, [tabindex]:not([tabindex='-1'])",
+      ),
+    ].filter((node) => !node.hidden && node.offsetParent !== null);
+  }
+
+  function openResourceModal(file) {
+    if (!elements.resourceModal || elements.resourceModal.hidden === false) return;
+    const format = file.format || getPreviewFormat(file.name || file.url);
+    if (!format) return;
+    lastFocusedBeforeModal =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    if (state.hasVideoSelected && !elements.videoPlayer.paused) elements.videoPlayer.pause();
+    elements.resourceModal.hidden = false;
+    document.body.classList.add("modal-open");
+    if (elements.resourceModalTitle) elements.resourceModalTitle.textContent = file.name;
+    resourceDocViewer.open({
+      title: file.name,
+      htmlUrl: format === "html" ? file.url : null,
+      pdfUrl: format === "pdf" ? file.url : null,
+      format,
+      downloadName: file.name,
+    });
+    const closeButton = elements.resourceModal.querySelector("[data-doc-close]");
+    if (closeButton) closeButton.focus();
+    setAppInert(true);
+  }
+
+  function closeResourceModal() {
+    if (!elements.resourceModal || elements.resourceModal.hidden) return;
+    resourceDocViewer.close();
+    elements.resourceModal.hidden = true;
+    document.body.classList.remove("modal-open");
+    setAppInert(false);
+    if (
+      lastFocusedBeforeModal &&
+      lastFocusedBeforeModal.isConnected &&
+      typeof lastFocusedBeforeModal.focus === "function"
+    ) {
+      lastFocusedBeforeModal.focus();
+    }
+    lastFocusedBeforeModal = null;
   }
 
   // ---------- Selecting lessons ----------
@@ -715,6 +1850,8 @@
     elements.playerCaptions.hidden = true;
     elements.centerPlayButton.hidden = true;
     elements.playerLoading.hidden = true;
+    mainDocViewer.close();
+    elements.playerCard.classList.remove("is-reading");
 
     // Clear previous caption tracks
     elements.videoPlayer.querySelectorAll("track").forEach((track) => {
@@ -732,6 +1869,7 @@
 
     if (entry.type === "video") {
       state.hasVideoSelected = true;
+      state.selectedType = "video";
       elements.playerCard.classList.add("has-video");
       setPlayerInteractive(true);
       elements.seekBar.disabled = true;
@@ -775,15 +1913,24 @@
       }
     } else {
       state.hasVideoSelected = false;
+      state.selectedType = "reading";
       elements.videoPlayer.pause();
       elements.videoPlayer.removeAttribute("src");
       elements.videoPlayer.load();
-      elements.playerCard.classList.remove("has-video", "is-playing", "is-muted");
+      elements.playerCard.classList.remove(
+        "has-video",
+        "is-playing",
+        "is-muted",
+        "is-controls-hidden",
+      );
+      elements.playerCard.classList.add("is-reading");
       setPlayerInteractive(false);
       elements.videoPlayer.hidden = true;
-      elements.playerPlaceholder.hidden = false;
-      elements.placeholderTitle.textContent = "Reading lesson";
-      elements.placeholderText.textContent = "Open this lesson's reading file from the Lesson files tab below.";
+      elements.playerPlaceholder.hidden = true;
+
+      if (!entry.pdfUrl && entry.htmlUrl) state.readingFormat = "html";
+      else if (!entry.htmlUrl && entry.pdfUrl) state.readingFormat = "pdf";
+      else if (state.readingFormat !== "pdf") state.readingFormat = "html";
 
       elements.lessonType.textContent = "READING";
       elements.lessonTitle.textContent = entry.title;
@@ -794,13 +1941,40 @@
       elements.playerFileName.textContent = "Reading material";
       elements.transcriptSelect.innerHTML = "<option>Not applicable</option>";
       elements.transcriptSelect.disabled = true;
-      elements.transcriptText.textContent = "This lesson is a reading. Select a video lesson to view transcripts.";
+      elements.transcriptText.textContent =
+        "This lesson is a reading. Select a video lesson to view transcripts.";
+
       const readingFiles = [];
-      if (entry.htmlUrl) readingFiles.push({ name: entry.htmlUrl.split("/").pop(), url: entry.htmlUrl });
-      if (entry.pdfUrl) readingFiles.push({ name: entry.pdfUrl.split("/").pop(), url: entry.pdfUrl });
-      renderResources(readingFiles);
+      if (entry.htmlUrl) {
+        readingFiles.push({
+          name: fileNameFromUrl(entry.htmlUrl),
+          url: entry.htmlUrl,
+          format: "html",
+        });
+      }
+      if (entry.pdfUrl) {
+        readingFiles.push({
+          name: fileNameFromUrl(entry.pdfUrl),
+          url: entry.pdfUrl,
+          format: "pdf",
+        });
+      }
+      const activeReadingFile =
+        readingFiles.find((file) => file.format === state.readingFormat) || readingFiles[0];
+      if (activeReadingFile) elements.playerFileName.textContent = activeReadingFile.name;
+      renderResources(readingFiles, {
+        mode: "reading",
+        activeFormat: state.readingFormat,
+      });
       renderOutline();
       updateNavigation();
+      mainDocViewer.open({
+        title: entry.title,
+        htmlUrl: entry.htmlUrl,
+        pdfUrl: entry.pdfUrl,
+        format: state.readingFormat,
+        downloadName: entry.file.name,
+      });
     }
 
     if (mobileQuery.matches) closeOutline();
@@ -1150,6 +2324,15 @@
   elements.outlineToggle.addEventListener("click", toggleOutline);
   elements.outlineClose.addEventListener("click", closeOutline);
   elements.outlineBackdrop.addEventListener("click", closeOutline);
+  if (elements.resourceModalBackdrop) {
+    elements.resourceModalBackdrop.addEventListener("click", closeResourceModal);
+  }
+  if (elements.resourceModal) {
+    const resourceCloseButton = elements.resourceModal.querySelector("[data-doc-close]");
+    if (resourceCloseButton) {
+      resourceCloseButton.addEventListener("click", closeResourceModal);
+    }
+  }
   if (typeof mobileQuery.addEventListener === "function") {
     mobileQuery.addEventListener("change", (event) => {
       if (!event.matches) closeOutline();
@@ -1201,6 +2384,49 @@
       Boolean(target?.isContentEditable);
     const hasModifier = event.ctrlKey || event.metaKey || event.altKey;
     const key = event.key;
+    const modalOpen = Boolean(elements.resourceModal && !elements.resourceModal.hidden);
+
+    if (modalOpen) {
+      if (key === "Escape") {
+        event.preventDefault();
+        if (resourceDocViewer.exitFauxFullscreen()) return;
+        if (resourceDocViewer.isFullscreen()) {
+          resourceDocViewer.toggleFullscreen();
+          return;
+        }
+        closeResourceModal();
+        return;
+      }
+      if (key === "Tab") {
+        const focusables = getModalFocusables();
+        if (focusables.length === 0) {
+          event.preventDefault();
+          return;
+        }
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        const active = document.activeElement;
+        const inside = elements.resourceModal.contains(active);
+        if (event.shiftKey) {
+          if (!inside || active === first) {
+            event.preventDefault();
+            last.focus();
+          }
+        } else if (!inside || active === last) {
+          event.preventDefault();
+          first.focus();
+        }
+        return;
+      }
+      if (isTyping || hasModifier) return;
+      if (key === "f" || key === "F") {
+        event.preventDefault();
+        resourceDocViewer.toggleFullscreen();
+        return;
+      }
+      if (resourceDocViewer.handlePdfKey(event)) return;
+      return;
+    }
 
     if (key === "/" && !isTyping && !hasModifier) {
       event.preventDefault();
@@ -1210,6 +2436,10 @@
     }
 
     if (key === "Escape") {
+      if (mainDocViewer.exitFauxFullscreen()) {
+        event.preventDefault();
+        return;
+      }
       if (!elements.speedMenu.hidden) {
         event.preventDefault();
         closeSpeedMenu();
@@ -1238,6 +2468,16 @@
         event.preventDefault();
         moveSelection(-1);
       }
+      return;
+    }
+
+    if (state.selectedType === "reading") {
+      if (key === "f" || key === "F") {
+        event.preventDefault();
+        mainDocViewer.toggleFullscreen();
+        return;
+      }
+      if (mainDocViewer.handlePdfKey(event)) return;
       return;
     }
 
