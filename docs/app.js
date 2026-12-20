@@ -300,10 +300,12 @@
   }
 
   async function loadSidecars(entry, version) {
-    // Load captions as VTT tracks
+    // Load English captions only, auto-enabled as the default caption track
     const captionTracks = [];
     for (const caption of entry.captions) {
       try {
+        const lang = caption.name.match(/\.([a-z]{2}(?:-[A-Za-z]{2})?)\.srt$/i)?.[1]?.toLowerCase() || "";
+        if (lang !== "en") continue;
         const resp = await fetch(caption.url);
         if (!resp.ok) continue;
         const contents = caption.name.toLowerCase().endsWith(".srt")
@@ -311,7 +313,7 @@
           : await resp.text();
         const blob = new Blob([contents], { type: "text/vtt" });
         const url = URL.createObjectURL(blob);
-        captionTracks.push({ url, label: getLanguageLabel(caption.name.match(/\.([a-z]{2}(?:-[A-Za-z]{2})?)\.srt$/i)?.[1] || "en"), srclang: caption.name.match(/\.([a-z]{2}(?:-[A-Za-z]{2})?)\.srt$/i)?.[1] || "en" });
+        captionTracks.push({ url, label: getLanguageLabel(lang), srclang: lang });
       } catch {
         // ignore failed captions
       }
@@ -333,15 +335,16 @@
 
     if (version !== state.selectionVersion) return;
 
-    // Add caption tracks to video player
-    for (const [index, track] of captionTracks.entries()) {
+    // Add the English caption track to video player and make it the default
+    for (const track of captionTracks) {
       const trackEl = document.createElement("track");
       trackEl.kind = "subtitles";
       trackEl.label = track.label;
       trackEl.srclang = track.srclang;
-      trackEl.default = index === 0;
+      trackEl.default = true;
       trackEl.src = track.url;
       elements.videoPlayer.append(trackEl);
+      if (trackEl.track) trackEl.track.mode = "showing";
     }
 
     state.transcriptFiles = transcripts;
