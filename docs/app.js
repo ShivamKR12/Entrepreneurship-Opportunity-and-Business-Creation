@@ -1,14 +1,14 @@
-// Course Player — auto-loads from GitHub Pages syllabus
-// No folder picker, no File System Access API — everything fetched from the repo
+// Course Player — auto-loads course structure from GitHub Pages
+// Everything (videos, captions, transcripts, lesson files) is fetched from the repo
 
 (() => {
   "use strict";
 
   // ---------- Configuration ----------
-  // Use raw.githubusercontent.com for LFS files (videos, captions) - Pages doesn't serve LFS
   const RAW_BASE = "https://raw.githubusercontent.com/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master";
   const COURSE_DIR = "chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053";
   const MANIFEST_URL = "./course-manifest.json";
+  const SKIP_SECONDS = 10;
 
   // ---------- State ----------
   const state = {
@@ -16,16 +16,26 @@
     videos: [],
     completed: new Set(),
     selectedId: null,
-    navVideos: [],
+    navLessons: [],
     navIndex: -1,
     transcriptFiles: [],
     selectionVersion: 0,
+    captionCues: [],
+    captionsEnabled: true,
+    lastCaptionText: "",
+    playbackRate: 1,
+    videoReady: false,
+    hasVideoSelected: false,
   };
 
   // ---------- DOM element references ----------
   const elements = {
     moduleList: document.querySelector("#moduleList"),
     outlineEmpty: document.querySelector("#outlineEmpty"),
+    outlinePanel: document.querySelector("#outlinePanel"),
+    outlineToggle: document.querySelector("#outlineToggle"),
+    outlineClose: document.querySelector("#outlineClose"),
+    outlineBackdrop: document.querySelector("#outlineBackdrop"),
     searchInput: document.querySelector("#searchInput"),
     progressText: document.querySelector("#progressText"),
     progressTrack: document.querySelector("#progressTrack"),
@@ -36,9 +46,31 @@
     lessonMeta: document.querySelector("#lessonMeta"),
     previousButton: document.querySelector("#previousButton"),
     nextButton: document.querySelector("#nextButton"),
+    playerCard: document.querySelector("#playerCard"),
+    playerStage: document.querySelector("#playerStage"),
     videoPlayer: document.querySelector("#videoPlayer"),
     playerPlaceholder: document.querySelector("#playerPlaceholder"),
+    placeholderTitle: document.querySelector("#placeholderTitle"),
+    placeholderText: document.querySelector("#placeholderText"),
+    playerLoading: document.querySelector("#playerLoading"),
+    playerCaptions: document.querySelector("#playerCaptions"),
+    centerPlayButton: document.querySelector("#centerPlayButton"),
+    playerPrevButton: document.querySelector("#playerPrevButton"),
+    playerNextButton: document.querySelector("#playerNextButton"),
+    seekBar: document.querySelector("#seekBar"),
+    playPauseButton: document.querySelector("#playPauseButton"),
+    skipBackButton: document.querySelector("#skipBackButton"),
+    skipForwardButton: document.querySelector("#skipForwardButton"),
+    muteButton: document.querySelector("#muteButton"),
+    volumeSlider: document.querySelector("#volumeSlider"),
+    currentTime: document.querySelector("#currentTime"),
+    durationTime: document.querySelector("#durationTime"),
+    captionsButton: document.querySelector("#captionsButton"),
+    speedButton: document.querySelector("#speedButton"),
+    speedMenu: document.querySelector("#speedMenu"),
+    fullscreenButton: document.querySelector("#fullscreenButton"),
     playerFileName: document.querySelector("#playerFileName"),
+    playerCaptionLabel: document.querySelector("#playerCaptionLabel"),
     selectedModuleMeta: document.querySelector("#selectedModuleMeta"),
     transcriptSelect: document.querySelector("#transcriptSelect"),
     transcriptText: document.querySelector("#transcriptText"),
@@ -52,10 +84,6 @@
   };
 
   // ---------- Helpers ----------
-  function getStem(fileName) {
-    return fileName.replace(/\.[^.]+$/, "");
-  }
-
   function getLanguageLabel(code) {
     const map = {
       en: "English",
@@ -109,7 +137,43 @@
     return `WEBVTT\n\n${cleaned}\n`;
   }
 
-  // Build URL for a file - LFS files (videos) from media.githubusercontent.com, others from raw
+  function parseSrt(srtText) {
+    const cleaned = srtText.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n").trim();
+    const cues = [];
+    for (const block of cleaned.split(/\n{2,}/)) {
+      const lines = block.split("\n");
+      const timeIndex = lines.findIndex((line) => line.includes("-->"));
+      if (timeIndex === -1) continue;
+      const timeLine = lines[timeIndex].trim();
+      const match = timeLine.match(
+        /(?:(\d{1,2}):)?(\d{2}):(\d{2})[,.](\d{3})\s*-->\s*(?:(\d{1,2}):)?(\d{2}):(\d{2})[,.](\d{3})/,
+      );
+      if (!match) continue;
+      const start = (Number(match[1] || 0) * 3600) + (Number(match[2]) * 60) + Number(match[3]) + (Number(match[4]) / 1000);
+      const end = (Number(match[5] || 0) * 3600) + (Number(match[6]) * 60) + Number(match[7]) + (Number(match[8]) / 1000);
+      const text = lines
+        .slice(timeIndex + 1)
+        .join("\n")
+        .replace(/<[^>]+>/g, "")
+        .trim();
+      if (text) cues.push({ start, end, text });
+    }
+    cues.sort((a, b) => a.start - b.start);
+    return cues;
+  }
+
+  function formatTime(seconds) {
+    if (!Number.isFinite(seconds) || seconds <= 0) return "0:00";
+    const total = Math.floor(seconds);
+    const hours = Math.floor(total / 3600);
+    const minutes = Math.floor((total % 3600) / 60);
+    const secs = total % 60;
+    if (hours > 0) {
+      return `${hours}:${String(minutes).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+    return `${minutes}:${String(secs).padStart(2, "0")}`;
+  }
+
   function buildUrl(relativePath) {
     if (relativePath.endsWith(".mp4")) {
       return `https://media.githubusercontent.com/media/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master/${COURSE_DIR}/${relativePath}`;
@@ -170,6 +234,16 @@
   }
 
   // ---------- Rendering ----------
+  function scrollCurrentIntoView() {
+    const current = elements.moduleList.querySelector(".video-choice.is-current");
+    if (!current) return;
+    const listRect = elements.moduleList.getBoundingClientRect();
+    const itemRect = current.getBoundingClientRect();
+    if (itemRect.top < listRect.top || itemRect.bottom > listRect.bottom) {
+      elements.moduleList.scrollTop += itemRect.top - listRect.top - 16;
+    }
+  }
+
   function renderOutline() {
     const search = elements.searchInput.value.trim().toLocaleLowerCase();
     elements.moduleList.replaceChildren();
@@ -267,6 +341,8 @@
       details.append(summary, list);
       elements.moduleList.append(details);
     }
+
+    requestAnimationFrame(scrollCurrentIntoView);
   }
 
   function updateProgress() {
@@ -279,11 +355,26 @@
   }
 
   function updateNavigation() {
-    const videoOnly = state.videos.filter((v) => v.type === "video");
-    const index = videoOnly.findIndex((entry) => entry.id === state.selectedId);
-    elements.previousButton.disabled = index <= 0;
-    elements.nextButton.disabled = index < 0 || index >= videoOnly.length - 1;
-    state.navVideos = videoOnly;
+    const ordered = state.videos.filter((entry) => entry.type === "video");
+    const index = ordered.findIndex((entry) => entry.id === state.selectedId);
+    const previous = index > 0 ? ordered[index - 1] : null;
+    const next = index >= 0 && index < ordered.length - 1 ? ordered[index + 1] : null;
+
+    elements.previousButton.disabled = !previous;
+    elements.nextButton.disabled = !next;
+    elements.playerPrevButton.disabled = !previous;
+    elements.playerNextButton.disabled = !next;
+
+    const prevLabel = previous ? `Previous: ${previous.title}` : "Previous lesson";
+    const nextLabel = next ? `Next: ${next.title}` : "Next lesson";
+    elements.previousButton.title = previous ? `Previous: ${previous.title} (P)` : "Previous lesson (P)";
+    elements.nextButton.title = next ? `Next: ${next.title} (N)` : "Next lesson (N)";
+    elements.playerPrevButton.setAttribute("aria-label", prevLabel);
+    elements.playerPrevButton.title = previous ? `Previous: ${previous.title} (P)` : "Previous lesson (P)";
+    elements.playerNextButton.setAttribute("aria-label", nextLabel);
+    elements.playerNextButton.title = next ? `Next: ${next.title} (N)` : "Next lesson (N)";
+
+    state.navLessons = ordered;
     state.navIndex = index;
   }
 
@@ -299,8 +390,185 @@
     }
   }
 
+  // ---------- Captions (English-only default, custom overlay) ----------
+  function updateCaptions() {
+    const overlay = elements.playerCaptions;
+    const video = elements.videoPlayer;
+    let text = "";
+    if (state.hasVideoSelected && state.captionsEnabled && state.captionCues.length > 0) {
+      const now = video.currentTime || 0;
+      const active = [];
+      for (const cue of state.captionCues) {
+        if (now >= cue.start && now <= cue.end) active.push(cue.text);
+      }
+      text = active.join("\n");
+    }
+
+    const sameText = text === state.lastCaptionText;
+    const sameVisibility = overlay.hidden === (text.length === 0);
+    if (sameText && sameVisibility) return;
+
+    state.lastCaptionText = text;
+    overlay.replaceChildren();
+    if (text) {
+      const span = document.createElement("span");
+      span.textContent = text;
+      overlay.append(span);
+      overlay.hidden = false;
+    } else {
+      overlay.hidden = true;
+    }
+  }
+
+  function updateCaptionsButton() {
+    const button = elements.captionsButton;
+    button.classList.toggle("is-active", state.captionsEnabled);
+    button.setAttribute("aria-pressed", String(state.captionsEnabled));
+    button.setAttribute("aria-label", state.captionsEnabled ? "Turn captions off" : "Turn captions on");
+    button.title = state.captionsEnabled ? "Captions on (C)" : "Captions off (C)";
+  }
+
+  function applyCaptionMode() {
+    const tracks = elements.videoPlayer.textTracks;
+    for (let i = 0; i < tracks.length; i++) {
+      tracks[i].mode = state.captionsEnabled ? "hidden" : "disabled";
+    }
+    updateCaptionsButton();
+    updateCaptions();
+  }
+
+  function toggleCaptions() {
+    if (!state.hasVideoSelected || elements.captionsButton.disabled) return;
+    state.captionsEnabled = !state.captionsEnabled;
+    applyCaptionMode();
+  }
+
+  // ---------- Player UI ----------
+  function updateSpeedUI() {
+    elements.speedButton.textContent = state.playbackRate === 1 ? "1×" : `${state.playbackRate}×`;
+    for (const button of elements.speedMenu.querySelectorAll("[data-speed]")) {
+      const selected = Number(button.dataset.speed) === state.playbackRate;
+      button.classList.toggle("is-selected", selected);
+      button.setAttribute("aria-checked", String(selected));
+    }
+  }
+
+  function closeSpeedMenu() {
+    elements.speedMenu.hidden = true;
+    elements.speedButton.setAttribute("aria-expanded", "false");
+  }
+
+  function toggleSpeedMenu() {
+    if (elements.speedMenu.hidden) {
+      elements.speedMenu.hidden = false;
+      elements.speedButton.setAttribute("aria-expanded", "true");
+      showControls(false);
+    } else {
+      closeSpeedMenu();
+    }
+  }
+
+  function setPlaybackRate(rate) {
+    if (!Number.isFinite(rate) || rate <= 0) return;
+    state.playbackRate = rate;
+    const video = elements.videoPlayer;
+    video.defaultPlaybackRate = rate;
+    video.playbackRate = rate;
+    updateSpeedUI();
+    closeSpeedMenu();
+    showControls();
+  }
+
+  function updateTimeUI() {
+    const video = elements.videoPlayer;
+    const duration = video.duration;
+    const hasDuration = Number.isFinite(duration) && duration > 0;
+    const current = Number.isFinite(video.currentTime) ? video.currentTime : 0;
+    const percent = hasDuration ? Math.min(100, Math.max(0, (current / duration) * 100)) : 0;
+
+    elements.currentTime.textContent = formatTime(current);
+    elements.durationTime.textContent = formatTime(hasDuration ? duration : 0);
+    elements.seekBar.value = String(Math.round(percent * 10));
+    elements.seekBar.style.setProperty("--seek", `${percent}%`);
+    elements.seekBar.setAttribute(
+      "aria-valuetext",
+      `${formatTime(current)} of ${formatTime(hasDuration ? duration : 0)}`,
+    );
+
+    let bufferedPercent = percent;
+    const buffered = video.buffered;
+    if (hasDuration && buffered && buffered.length > 0) {
+      try {
+        const end = buffered.end(buffered.length - 1);
+        bufferedPercent = Math.min(100, Math.max(percent, (end / duration) * 100));
+      } catch {
+        // ignore invalid buffered ranges
+      }
+    }
+    elements.seekBar.style.setProperty("--buffered", `${bufferedPercent}%`);
+    updateCaptions();
+  }
+
+  function updateVolumeUI() {
+    const video = elements.videoPlayer;
+    const muted = video.muted || video.volume === 0;
+    const effective = muted ? 0 : video.volume;
+    elements.volumeSlider.value = String(effective);
+    elements.volumeSlider.style.setProperty("--volume", `${Math.round(effective * 100)}%`);
+    elements.playerCard.classList.toggle("is-muted", muted);
+    elements.muteButton.setAttribute("aria-label", muted ? "Unmute" : "Mute");
+    elements.muteButton.title = muted ? "Unmute (M)" : "Mute (M)";
+  }
+
+  function setPlayerInteractive(enabled) {
+    const controls = [
+      elements.playPauseButton,
+      elements.skipBackButton,
+      elements.skipForwardButton,
+      elements.muteButton,
+      elements.volumeSlider,
+      elements.speedButton,
+      elements.fullscreenButton,
+    ];
+    for (const control of controls) control.disabled = !enabled;
+    elements.captionsButton.disabled = !enabled;
+    if (!enabled) {
+      elements.seekBar.disabled = true;
+      closeSpeedMenu();
+    }
+  }
+
+  function syncPlayerUI() {
+    const video = elements.videoPlayer;
+    const hasVideo = state.hasVideoSelected;
+    const playing = hasVideo && !video.paused && !video.ended;
+    const muted = video.muted || video.volume === 0;
+
+    elements.playerCard.classList.toggle("is-playing", playing);
+    elements.playerCard.classList.toggle("is-muted", muted);
+    elements.playPauseButton.setAttribute("aria-label", playing ? "Pause" : "Play");
+    elements.playPauseButton.title = playing ? "Pause (Space)" : "Play (Space)";
+
+    const showCenter = hasVideo && state.videoReady && !playing;
+    elements.centerPlayButton.hidden = !showCenter;
+
+    if (!playing) {
+      clearControlsTimer();
+      elements.playerCard.classList.remove("is-controls-hidden");
+    }
+  }
+
+  function syncFullscreenUI() {
+    const active =
+      document.fullscreenElement === elements.playerStage ||
+      document.webkitFullscreenElement === elements.playerStage;
+    elements.playerCard.classList.toggle("is-fullscreen", active);
+    elements.fullscreenButton.setAttribute("aria-label", active ? "Exit fullscreen" : "Enter fullscreen");
+    elements.fullscreenButton.title = active ? "Exit fullscreen (F)" : "Fullscreen (F)";
+  }
+
+  // ---------- Sidecar files ----------
   async function loadSidecars(entry, version) {
-    // Load English captions only, auto-enabled as the default caption track
     const captionTracks = [];
     for (const caption of entry.captions) {
       try {
@@ -308,18 +576,22 @@
         if (lang !== "en") continue;
         const resp = await fetch(caption.url);
         if (!resp.ok) continue;
-        const contents = caption.name.toLowerCase().endsWith(".srt")
-          ? makeVtt(await resp.text())
-          : await resp.text();
+        const rawText = await resp.text();
+        const isSrt = caption.name.toLowerCase().endsWith(".srt");
+        const contents = isSrt ? makeVtt(rawText) : rawText;
         const blob = new Blob([contents], { type: "text/vtt" });
         const url = URL.createObjectURL(blob);
-        captionTracks.push({ url, label: getLanguageLabel(lang), srclang: lang });
+        captionTracks.push({
+          url,
+          label: getLanguageLabel(lang),
+          srclang: lang,
+          cues: isSrt ? parseSrt(rawText) : [],
+        });
       } catch {
         // ignore failed captions
       }
     }
 
-    // Load transcripts
     const transcripts = [];
     for (const transcript of entry.transcripts) {
       try {
@@ -333,9 +605,12 @@
       }
     }
 
-    if (version !== state.selectionVersion) return;
+    if (version !== state.selectionVersion) {
+      for (const track of captionTracks) URL.revokeObjectURL(track.url);
+      return;
+    }
 
-    // Add the English caption track to video player and make it the default
+    // Attach English track to the video element and drive custom overlay cues
     for (const track of captionTracks) {
       const trackEl = document.createElement("track");
       trackEl.kind = "subtitles";
@@ -344,25 +619,27 @@
       trackEl.default = true;
       trackEl.src = track.url;
       elements.videoPlayer.append(trackEl);
-      if (trackEl.track) trackEl.track.mode = "showing";
     }
+
+    state.captionCues = captionTracks[0] ? captionTracks[0].cues : [];
+    if (captionTracks.length === 0) state.captionsEnabled = false;
+    elements.captionsButton.disabled = captionTracks.length === 0;
+    state.lastCaptionText = "";
+    applyCaptionMode();
 
     state.transcriptFiles = transcripts;
     renderTranscriptOptions();
 
-    // Load resources (try to fetch to verify they exist)
     const resources = [];
     for (const res of entry.resources) {
       try {
         const resp = await fetch(res.url, { method: "HEAD" });
-        if (resp.ok) {
-          resources.push(res);
-        }
+        if (resp.ok) resources.push(res);
       } catch {
         // ignore
       }
     }
-    renderResources(resources);
+    if (version === state.selectionVersion) renderResources(resources);
   }
 
   function renderTranscriptOptions() {
@@ -422,24 +699,46 @@
     }
   }
 
+  // ---------- Selecting lessons ----------
   async function selectLesson(entry) {
     state.selectedId = entry.id;
     state.selectionVersion += 1;
     const version = state.selectionVersion;
 
+    state.captionCues = [];
+    state.lastCaptionText = "";
+    state.videoReady = false;
+    clearControlsTimer();
+    closeSpeedMenu();
+    elements.playerCard.classList.remove("is-controls-hidden", "is-playing");
+    elements.playerCaptions.replaceChildren();
+    elements.playerCaptions.hidden = true;
+    elements.centerPlayButton.hidden = true;
+    elements.playerLoading.hidden = true;
+
     // Clear previous caption tracks
-    elements.videoPlayer.querySelectorAll("track").forEach((t) => {
-      URL.revokeObjectURL(t.src);
-      t.remove();
+    elements.videoPlayer.querySelectorAll("track").forEach((track) => {
+      URL.revokeObjectURL(track.src);
+      track.remove();
     });
     state.transcriptFiles = [];
     renderTranscriptOptions();
     renderResources([]);
 
+    elements.videoPlayer.pause();
+
     const module = state.modules.find((m) => m.id === entry.moduleId);
     const moduleTitle = module ? module.name : "Course content";
 
     if (entry.type === "video") {
+      state.hasVideoSelected = true;
+      elements.playerCard.classList.add("has-video");
+      setPlayerInteractive(true);
+      elements.seekBar.disabled = true;
+      elements.captionsButton.disabled = true;
+      state.captionsEnabled = true;
+      updateCaptionsButton();
+
       elements.videoPlayer.hidden = false;
       elements.playerPlaceholder.hidden = true;
       elements.lessonType.textContent = "COURSE VIDEO";
@@ -447,8 +746,22 @@
       elements.breadcrumbModule.textContent = moduleTitle;
       elements.lessonMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
       elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
+      elements.playerCaptionLabel.textContent = "Course video";
       elements.playerFileName.textContent = entry.file.name;
+      elements.currentTime.textContent = "0:00";
+      elements.durationTime.textContent = "0:00";
+      elements.seekBar.value = "0";
+      elements.seekBar.style.setProperty("--seek", "0%");
+      elements.seekBar.style.setProperty("--buffered", "0%");
+
+      elements.videoPlayer.defaultPlaybackRate = state.playbackRate;
+      elements.videoPlayer.playbackRate = state.playbackRate;
       elements.videoPlayer.src = entry.videoUrl;
+      elements.videoPlayer.load();
+      updateSpeedUI();
+      updateVolumeUI();
+      syncPlayerUI();
+      elements.playerLoading.hidden = false;
       elements.transcriptText.textContent = "Loading transcript…";
       renderOutline();
       updateNavigation();
@@ -461,29 +774,162 @@
         }
       }
     } else {
-      // Reading lesson
+      state.hasVideoSelected = false;
+      elements.videoPlayer.pause();
+      elements.videoPlayer.removeAttribute("src");
+      elements.videoPlayer.load();
+      elements.playerCard.classList.remove("has-video", "is-playing", "is-muted");
+      setPlayerInteractive(false);
       elements.videoPlayer.hidden = true;
       elements.playerPlaceholder.hidden = false;
+      elements.placeholderTitle.textContent = "Reading lesson";
+      elements.placeholderText.textContent = "Open this lesson's reading file from the Lesson files tab below.";
+
       elements.lessonType.textContent = "READING";
       elements.lessonTitle.textContent = entry.title;
       elements.breadcrumbModule.textContent = moduleTitle;
       elements.lessonMeta.textContent = `${moduleTitle} · Reading material`;
       elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
+      elements.playerCaptionLabel.textContent = "Reading lesson";
       elements.playerFileName.textContent = "Reading material";
       elements.transcriptSelect.innerHTML = "<option>Not applicable</option>";
       elements.transcriptSelect.disabled = true;
       elements.transcriptText.textContent = "This lesson is a reading. Select a video lesson to view transcripts.";
-      renderResources(entry.pdfUrl ? [{ name: entry.pdfUrl.split("/").pop(), url: entry.pdfUrl }] : []);
+      const readingFiles = [];
+      if (entry.htmlUrl) readingFiles.push({ name: entry.htmlUrl.split("/").pop(), url: entry.htmlUrl });
+      if (entry.pdfUrl) readingFiles.push({ name: entry.pdfUrl.split("/").pop(), url: entry.pdfUrl });
+      renderResources(readingFiles);
       renderOutline();
       updateNavigation();
     }
+
+    if (mobileQuery.matches) closeOutline();
   }
 
   function moveSelection(offset) {
-    const videoOnly = state.videos.filter((v) => v.type === "video");
-    const index = videoOnly.findIndex((entry) => entry.id === state.selectedId);
-    const next = videoOnly[index + offset];
+    const ordered = state.navLessons.length > 0 ? state.navLessons : state.videos;
+    const index = ordered.findIndex((entry) => entry.id === state.selectedId);
+    const next = ordered[index + offset];
     if (next) selectLesson(next);
+  }
+
+  // ---------- Playback controls ----------
+  function togglePlay() {
+    if (!state.hasVideoSelected) return;
+    const video = elements.videoPlayer;
+    if (video.paused || video.ended) {
+      if (video.ended && Number.isFinite(video.duration)) video.currentTime = 0;
+      const promise = video.play();
+      if (promise && typeof promise.catch === "function") {
+        promise.catch(() => {});
+      }
+    } else {
+      video.pause();
+    }
+    showControls();
+  }
+
+  function seekBy(seconds) {
+    if (!state.hasVideoSelected) return;
+    const video = elements.videoPlayer;
+    const duration = video.duration;
+    if (!Number.isFinite(duration) || duration <= 0) return;
+    video.currentTime = Math.min(duration, Math.max(0, video.currentTime + seconds));
+    updateTimeUI();
+    showControls();
+  }
+
+  function adjustVolume(delta) {
+    if (!state.hasVideoSelected) return;
+    const video = elements.videoPlayer;
+    const current = video.muted ? 0 : video.volume;
+    const next = Math.min(1, Math.max(0, current + delta));
+    video.volume = next;
+    video.muted = next === 0;
+    updateVolumeUI();
+  }
+
+  function toggleMute() {
+    if (!state.hasVideoSelected) return;
+    const video = elements.videoPlayer;
+    if (video.muted || video.volume === 0) {
+      video.muted = false;
+      if (video.volume === 0) video.volume = 0.6;
+    } else {
+      video.muted = true;
+    }
+    updateVolumeUI();
+  }
+
+  async function toggleFullscreen() {
+    if (!state.hasVideoSelected) return;
+    const stage = elements.playerStage;
+    try {
+      if (document.fullscreenElement || document.webkitFullscreenElement) {
+        if (document.exitFullscreen) await document.exitFullscreen();
+        else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+        return;
+      }
+      if (stage.requestFullscreen) {
+        await stage.requestFullscreen();
+      } else if (elements.videoPlayer.webkitEnterFullscreen) {
+        elements.videoPlayer.webkitEnterFullscreen();
+      }
+    } catch {
+      // ignore fullscreen failures (browser policy / unsupported)
+    }
+  }
+
+  // ---------- Auto-hide controls (desktop only) ----------
+  const hoverQuery = window.matchMedia("(hover: hover) and (pointer: fine)");
+  let controlsTimer = null;
+
+  function clearControlsTimer() {
+    if (controlsTimer) {
+      clearTimeout(controlsTimer);
+      controlsTimer = null;
+    }
+  }
+
+  function showControls(scheduleHide = true) {
+    elements.playerCard.classList.remove("is-controls-hidden");
+    clearControlsTimer();
+    if (!scheduleHide || !hoverQuery.matches || !state.hasVideoSelected) return;
+    const video = elements.videoPlayer;
+    if (video.paused || video.ended || !elements.speedMenu.hidden) return;
+    controlsTimer = setTimeout(() => {
+      if (
+        hoverQuery.matches &&
+        !video.paused &&
+        !video.ended &&
+        elements.speedMenu.hidden &&
+        !elements.playerCard.matches(":focus-within")
+      ) {
+        elements.playerCard.classList.add("is-controls-hidden");
+      }
+    }, 2800);
+  }
+
+  // ---------- Mobile course outline drawer ----------
+  const mobileQuery = window.matchMedia("(max-width: 1024px)");
+
+  function openOutline() {
+    document.body.classList.add("outline-open");
+    elements.outlineToggle.setAttribute("aria-expanded", "true");
+    elements.outlineToggle.setAttribute("aria-label", "Close course content");
+    elements.outlineBackdrop.setAttribute("aria-hidden", "false");
+  }
+
+  function closeOutline() {
+    document.body.classList.remove("outline-open");
+    elements.outlineToggle.setAttribute("aria-expanded", "false");
+    elements.outlineToggle.setAttribute("aria-label", "Open course content");
+    elements.outlineBackdrop.setAttribute("aria-hidden", "true");
+  }
+
+  function toggleOutline() {
+    if (document.body.classList.contains("outline-open")) closeOutline();
+    else openOutline();
   }
 
   // ---------- Initialization ----------
@@ -496,23 +942,22 @@
       state.modules = course.modules;
       state.videos = course.videos;
 
-      // Load completed from localStorage
       const saved = localStorage.getItem("course-completed");
       if (saved) {
         try {
           state.completed = new Set(JSON.parse(saved));
-        } catch { }
+        } catch {
+          // ignore invalid stored progress
+        }
       }
 
       updateProgress();
       updateNavigation();
       renderOutline();
+      setTab("overview");
 
-      // Auto-select first video lesson
-      const firstVideo = state.videos.find((v) => v.type === "video");
-      if (firstVideo) {
-        await selectLesson(firstVideo);
-      }
+      const firstVideo = state.videos.find((entry) => entry.type === "video");
+      if (firstVideo) await selectLesson(firstVideo);
     } catch (error) {
       console.error(error);
       elements.outlineEmpty.hidden = false;
@@ -528,20 +973,34 @@
   const origUpdateProgress = updateProgress;
   updateProgress = function () {
     origUpdateProgress();
-    localStorage.setItem("course-completed", JSON.stringify([...state.completed]));
+    try {
+      localStorage.setItem("course-completed", JSON.stringify([...state.completed]));
+    } catch {
+      // ignore storage failures (private mode / quota)
+    }
   };
 
-  // Event listeners
-  elements.searchInput.addEventListener("input", renderOutline);
-  elements.previousButton.addEventListener("click", () => moveSelection(-1));
-  elements.nextButton.addEventListener("click", () => moveSelection(1));
-  elements.transcriptSelect.addEventListener("change", (event) => {
-    showTranscript(event.currentTarget.value);
+  // ---------- Video element events ----------
+  elements.videoPlayer.addEventListener("loadedmetadata", () => {
+    if (!state.hasVideoSelected) return;
+    state.videoReady = true;
+    elements.playerLoading.hidden = true;
+    const duration = elements.videoPlayer.duration;
+    elements.seekBar.disabled = !(Number.isFinite(duration) && duration > 0);
+    updateTimeUI();
+    syncPlayerUI();
   });
-  for (const tab of elements.tabs) {
-    tab.addEventListener("click", () => setTab(tab.dataset.tab));
-  }
+
+  elements.videoPlayer.addEventListener("durationchange", () => {
+    if (!state.hasVideoSelected) return;
+    const duration = elements.videoPlayer.duration;
+    elements.seekBar.disabled = !(Number.isFinite(duration) && duration > 0);
+    updateTimeUI();
+  });
+
   elements.videoPlayer.addEventListener("timeupdate", () => {
+    if (!state.hasVideoSelected) return;
+    updateTimeUI();
     const duration = elements.videoPlayer.duration;
     if (
       state.selectedId &&
@@ -555,24 +1014,291 @@
       renderOutline();
     }
   });
+
+  elements.videoPlayer.addEventListener("progress", () => {
+    if (state.hasVideoSelected) updateTimeUI();
+  });
+
+  elements.videoPlayer.addEventListener("seeked", () => {
+    if (state.hasVideoSelected) updateTimeUI();
+  });
+
+  elements.videoPlayer.addEventListener("play", () => {
+    if (!state.hasVideoSelected) return;
+    syncPlayerUI();
+    showControls();
+    updateCaptions();
+  });
+
+  elements.videoPlayer.addEventListener("playing", () => {
+    elements.playerLoading.hidden = true;
+    syncPlayerUI();
+  });
+
+  elements.videoPlayer.addEventListener("pause", () => {
+    elements.playerLoading.hidden = true;
+    syncPlayerUI();
+    showControls(false);
+  });
+
   elements.videoPlayer.addEventListener("ended", () => {
     if (state.selectedId && !state.completed.has(state.selectedId)) {
       state.completed.add(state.selectedId);
       updateProgress();
       renderOutline();
     }
+    syncPlayerUI();
+    showControls(false);
   });
-  document.addEventListener("keydown", (event) => {
-    if (
-      event.key === "/" &&
-      !event.ctrlKey &&
-      !event.metaKey &&
-      !["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement.tagName)
-    ) {
-      event.preventDefault();
-      elements.searchInput.focus();
+
+  elements.videoPlayer.addEventListener("waiting", () => {
+    if (state.hasVideoSelected && !elements.videoPlayer.paused) {
+      elements.playerLoading.hidden = false;
     }
   });
 
+  elements.videoPlayer.addEventListener("canplay", () => {
+    if (!state.hasVideoSelected) return;
+    state.videoReady = true;
+    elements.playerLoading.hidden = true;
+    syncPlayerUI();
+  });
+
+  elements.videoPlayer.addEventListener("volumechange", updateVolumeUI);
+
+  elements.videoPlayer.addEventListener("error", () => {
+    if (!state.hasVideoSelected) return;
+    elements.playerLoading.hidden = true;
+    state.videoReady = false;
+    syncPlayerUI();
+    elements.playerFileName.textContent = "Could not load this video";
+  });
+
+  // ---------- Custom player controls ----------
+  elements.videoPlayer.addEventListener("click", togglePlay);
+  elements.centerPlayButton.addEventListener("click", togglePlay);
+  elements.playPauseButton.addEventListener("click", () => {
+    togglePlay();
+    showControls();
+  });
+  elements.skipBackButton.addEventListener("click", () => seekBy(-SKIP_SECONDS));
+  elements.skipForwardButton.addEventListener("click", () => seekBy(SKIP_SECONDS));
+  elements.muteButton.addEventListener("click", () => {
+    toggleMute();
+    showControls();
+  });
+  elements.volumeSlider.addEventListener("input", () => {
+    const value = Number(elements.volumeSlider.value);
+    elements.videoPlayer.volume = value;
+    elements.videoPlayer.muted = value === 0;
+    updateVolumeUI();
+    showControls();
+  });
+  elements.seekBar.addEventListener("input", () => {
+    const duration = elements.videoPlayer.duration;
+    if (!Number.isFinite(duration) || duration <= 0) return;
+    const percent = Number(elements.seekBar.value) / 1000;
+    elements.videoPlayer.currentTime = percent * duration;
+    updateTimeUI();
+    showControls();
+  });
+  elements.captionsButton.addEventListener("click", () => {
+    toggleCaptions();
+    showControls();
+  });
+  elements.speedButton.addEventListener("click", (event) => {
+    event.stopPropagation();
+    toggleSpeedMenu();
+  });
+  for (const button of elements.speedMenu.querySelectorAll("[data-speed]")) {
+    button.addEventListener("click", () => setPlaybackRate(Number(button.dataset.speed)));
+  }
+  elements.fullscreenButton.addEventListener("click", toggleFullscreen);
+
+  document.addEventListener("click", (event) => {
+    if (
+      !elements.speedMenu.hidden &&
+      event.target instanceof Element &&
+      !event.target.closest(".speed-control")
+    ) {
+      closeSpeedMenu();
+    }
+  });
+  document.addEventListener("fullscreenchange", syncFullscreenUI);
+  document.addEventListener("webkitfullscreenchange", syncFullscreenUI);
+
+  elements.playerStage.addEventListener("pointermove", (event) => {
+    if (event.pointerType === "mouse") showControls();
+  });
+  elements.playerStage.addEventListener("pointerleave", (event) => {
+    if (
+      event.pointerType === "mouse" &&
+      hoverQuery.matches &&
+      !elements.videoPlayer.paused &&
+      elements.speedMenu.hidden
+    ) {
+      elements.playerCard.classList.add("is-controls-hidden");
+    }
+  });
+  elements.playerCard.addEventListener("mouseenter", () => showControls());
+  elements.playerCard.addEventListener("focusin", () => showControls(false));
+  elements.playerCard.addEventListener("focusout", (event) => {
+    if (!elements.playerCard.contains(event.relatedTarget)) showControls();
+  });
+
+  // ---------- Navigation, outline, tabs ----------
+  elements.outlineToggle.addEventListener("click", toggleOutline);
+  elements.outlineClose.addEventListener("click", closeOutline);
+  elements.outlineBackdrop.addEventListener("click", closeOutline);
+  if (typeof mobileQuery.addEventListener === "function") {
+    mobileQuery.addEventListener("change", (event) => {
+      if (!event.matches) closeOutline();
+    });
+  }
+
+  elements.searchInput.addEventListener("input", renderOutline);
+  elements.searchInput.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      event.stopPropagation();
+      elements.searchInput.value = "";
+      renderOutline();
+      elements.searchInput.blur();
+    }
+  });
+
+  elements.previousButton.addEventListener("click", () => moveSelection(-1));
+  elements.nextButton.addEventListener("click", () => moveSelection(1));
+  elements.playerPrevButton.addEventListener("click", () => moveSelection(-1));
+  elements.playerNextButton.addEventListener("click", () => moveSelection(1));
+
+  elements.transcriptSelect.addEventListener("change", (event) => {
+    showTranscript(event.currentTarget.value);
+  });
+
+  for (const [index, tab] of elements.tabs.entries()) {
+    tab.addEventListener("click", () => setTab(tab.dataset.tab));
+    tab.addEventListener("keydown", (event) => {
+      if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+      event.preventDefault();
+      let targetIndex = index;
+      if (event.key === "ArrowRight") targetIndex = (index + 1) % elements.tabs.length;
+      if (event.key === "ArrowLeft") targetIndex = (index - 1 + elements.tabs.length) % elements.tabs.length;
+      if (event.key === "Home") targetIndex = 0;
+      if (event.key === "End") targetIndex = elements.tabs.length - 1;
+      elements.tabs[targetIndex].focus();
+      setTab(elements.tabs[targetIndex].dataset.tab);
+    });
+  }
+
+  // ---------- Keyboard shortcuts ----------
+  document.addEventListener("keydown", (event) => {
+    const target = event.target instanceof Element ? event.target : document.activeElement;
+    const tag = target?.tagName || "";
+    const isTyping =
+      tag === "INPUT" ||
+      tag === "TEXTAREA" ||
+      tag === "SELECT" ||
+      Boolean(target?.isContentEditable);
+    const hasModifier = event.ctrlKey || event.metaKey || event.altKey;
+    const key = event.key;
+
+    if (key === "/" && !isTyping && !hasModifier) {
+      event.preventDefault();
+      if (mobileQuery.matches) openOutline();
+      requestAnimationFrame(() => elements.searchInput.focus());
+      return;
+    }
+
+    if (key === "Escape") {
+      if (!elements.speedMenu.hidden) {
+        event.preventDefault();
+        closeSpeedMenu();
+        elements.speedButton.focus();
+        return;
+      }
+      if (document.body.classList.contains("outline-open")) {
+        event.preventDefault();
+        closeOutline();
+        elements.outlineToggle.focus();
+        return;
+      }
+    }
+
+    if (isTyping || hasModifier) return;
+
+    if (key === "n" || key === "N") {
+      if (!elements.nextButton.disabled) {
+        event.preventDefault();
+        moveSelection(1);
+      }
+      return;
+    }
+    if (key === "p" || key === "P") {
+      if (!elements.previousButton.disabled) {
+        event.preventDefault();
+        moveSelection(-1);
+      }
+      return;
+    }
+
+    if (!state.hasVideoSelected) return;
+    const onInteractive =
+      target instanceof Element &&
+      Boolean(target.closest("button, a, input, select, textarea, summary, [role='button']"));
+
+    if ((key === " " || key === "k" || key === "K") && !(key === " " && onInteractive)) {
+      event.preventDefault();
+      togglePlay();
+      showControls();
+      return;
+    }
+    if (key === "ArrowLeft" || key === "j" || key === "J") {
+      event.preventDefault();
+      seekBy(key === "ArrowLeft" ? -5 : -SKIP_SECONDS);
+      showControls();
+      return;
+    }
+    if (key === "ArrowRight" || key === "l" || key === "L") {
+      event.preventDefault();
+      seekBy(key === "ArrowRight" ? 5 : SKIP_SECONDS);
+      showControls();
+      return;
+    }
+    if (key === "ArrowUp") {
+      event.preventDefault();
+      adjustVolume(0.05);
+      showControls();
+      return;
+    }
+    if (key === "ArrowDown") {
+      event.preventDefault();
+      adjustVolume(-0.05);
+      showControls();
+      return;
+    }
+    if (key === "m" || key === "M") {
+      event.preventDefault();
+      toggleMute();
+      showControls();
+      return;
+    }
+    if (key === "f" || key === "F") {
+      event.preventDefault();
+      toggleFullscreen();
+      return;
+    }
+    if (key === "c" || key === "C") {
+      event.preventDefault();
+      toggleCaptions();
+      showControls();
+    }
+  });
+
+  // ---------- Initial UI state & boot ----------
+  updateSpeedUI();
+  updateVolumeUI();
+  updateCaptionsButton();
+  setPlayerInteractive(false);
+  setTab("overview");
   init();
 })();
