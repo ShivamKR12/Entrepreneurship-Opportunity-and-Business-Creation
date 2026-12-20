@@ -8,7 +8,7 @@
   // Use raw.githubusercontent.com for LFS files (videos, captions) - Pages doesn't serve LFS
   const RAW_BASE = "https://raw.githubusercontent.com/ShivamKR12/Entrepreneurship-Opportunity-and-Business-Creation/master";
   const COURSE_DIR = "chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053";
-  const SYLLABUS_URL = `${RAW_BASE}/${COURSE_DIR}-syllabus-parsed.json`;
+  const MANIFEST_URL = "./course-manifest.json";
 
   // ---------- State ----------
   const state = {
@@ -117,99 +117,53 @@
     return `${RAW_BASE}/${COURSE_DIR}/${relativePath}`;
   }
 
-  // Parse syllabus JSON into internal module/lesson structure
-  function parseSyllabus(syllabus) {
+  // Build course structure from the generated manifest of real files
+  function parseManifest(manifest) {
     const modules = [];
     const videos = [];
 
     let moduleIndex = 0;
-    for (const [modSlug, arr] of syllabus) {
+    for (const mod of manifest.modules) {
       moduleIndex++;
       const moduleId = `module-${moduleIndex}`;
-      const moduleName = modSlug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
-
-      const lessons = arr[0]?.[1] || [];
-      const moduleVideos = [];
+      const lessons = [];
 
       let lessonIndex = 0;
-      for (const [lessonSlug, assets] of lessons) {
+      for (const item of mod.lessons) {
         lessonIndex++;
         const lessonId = `${moduleId}-lesson-${lessonIndex}`;
-        const assetKeys = Object.keys(assets);
-        const isVideo = assetKeys.includes("mp4");
-        const isReading = assetKeys.includes("instructions.html") || assetKeys.some((k) => k.endsWith("_instructions.html"));
+        const join = (fileName) => buildUrl(`${mod.dir}/${fileName}`);
 
-        if (isVideo) {
-          // Build the lesson folder path
-          const paddedModule = String(moduleIndex).padStart(2, "0");
-          const paddedLesson = String(lessonIndex).padStart(2, "0");
-          const lessonDir = `${paddedModule}_${modSlug}/${paddedLesson}_${lessonSlug}`;
-
-          // Find the actual MP4 filename (there's exactly one per video lesson)
-          // We'll construct the URL directly - the file follows pattern: NN_lesson-name.mp4
-          const videoFile = `${paddedLesson}_${lessonSlug}.mp4`;
-          const videoUrl = buildUrl(`${lessonDir}/${videoFile}`);
-
-          // Sidecar files - we know the pattern: same stem + language codes
-          const captions = [];
-          const transcripts = [];
-          const resources = [];
-
-          // Language codes found in the repo
-          const langCodes = ["en", "fa-AF", "kk", "ps", "uz"];
-          for (const lang of langCodes) {
-            captions.push({ name: `${paddedLesson}_${lessonSlug}.${lang}.srt`, url: buildUrl(`${lessonDir}/${paddedLesson}_${lessonSlug}.${lang}.srt`) });
-            transcripts.push({ name: `${paddedLesson}_${lessonSlug}.${lang}.txt`, url: buildUrl(`${lessonDir}/${paddedLesson}_${lessonSlug}.${lang}.txt`) });
-          }
-
-          // Check for extra resources (PDFs)
-          // We'll try common patterns
-          const extraPdf = `${paddedLesson}_${lessonSlug}.pdf`;
-          resources.push({ name: extraPdf, url: buildUrl(`${lessonDir}/${extraPdf}`) });
-
+        if (item.type === "video") {
           const entry = {
             id: lessonId,
             moduleId,
-            title: lessonSlug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
+            title: item.title,
             type: "video",
-            videoUrl,
-            captions,
-            transcripts,
-            resources,
-            file: { name: videoFile }, // for display
+            videoUrl: join(item.video),
+            captions: (item.captions || []).map((c) => ({ name: c.name, url: join(c.file) })),
+            transcripts: (item.transcripts || []).map((t) => ({ name: t.name, url: join(t.file) })),
+            resources: (item.resources || []).map((r) => ({ name: r.name, url: join(r.file) })),
+            file: { name: item.video },
           };
-          moduleVideos.push(entry);
+          lessons.push(entry);
           videos.push(entry);
-        } else if (isReading) {
-          const paddedModule = String(moduleIndex).padStart(2, "0");
-          const paddedLesson = String(lessonIndex).padStart(2, "0");
-          const lessonDir = `${paddedModule}_${modSlug}/${paddedLesson}_${lessonSlug}`;
-
-          const htmlFile = `${paddedLesson}_${lessonSlug}_instructions.html`;
-          const htmlUrl = buildUrl(`${lessonDir}/${htmlFile}`);
-
-          const pdfFile = `${paddedLesson}_${lessonSlug}.pdf`;
-          const pdfUrl = buildUrl(`${lessonDir}/${pdfFile}`);
-
+        } else {
           const entry = {
             id: lessonId,
             moduleId,
-            title: lessonSlug.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()),
+            title: item.title,
             type: "reading",
-            htmlUrl,
-            pdfUrl,
-            file: { name: htmlFile },
+            htmlUrl: item.html ? join(item.html) : null,
+            pdfUrl: item.pdf ? join(item.pdf) : null,
+            file: { name: item.html || item.pdf || "Reading material" },
           };
-          moduleVideos.push(entry);
+          lessons.push(entry);
           videos.push(entry);
         }
       }
 
-      modules.push({
-        id: moduleId,
-        name: moduleName,
-        lessons: moduleVideos,
-      });
+      modules.push({ id: moduleId, name: mod.name, lessons });
     }
 
     return { modules, videos };
@@ -532,10 +486,10 @@
   // ---------- Initialization ----------
   async function init() {
     try {
-      const resp = await fetch(SYLLABUS_URL);
-      if (!resp.ok) throw new Error(`Failed to load syllabus: ${resp.status}`);
-      const syllabus = await resp.json();
-      const course = parseSyllabus(syllabus);
+      const resp = await fetch(MANIFEST_URL);
+      if (!resp.ok) throw new Error(`Failed to load course manifest: ${resp.status}`);
+      const manifest = await resp.json();
+      const course = parseManifest(manifest);
       state.modules = course.modules;
       state.videos = course.videos;
 
