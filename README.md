@@ -23,9 +23,7 @@ A Coursera-style, static course player hosted on GitHub Pages. It auto-loads the
 │   ├── index.html                             # Page markup
 │   ├── styles.css                             # Responsive player and site styles
 │   ├── app.js                                 # Course loading, player controls, progress
-│   ├── course-manifest.json                   # Generated manifest of real course files
-│   ├── compare.html                           # Developer comparison page
-│   └── old/                                   # Previous player version
+│   └── course-manifest.json                   # Generated manifest of real course files
 ├── chandigarh-university-.../                 # Downloaded course content
 │   ├── 01_understanding-entrepreneurship-.../ # Modules → lessons
 │   └── ...                                    # MP4 videos, SRT captions, TXT transcripts, HTML/PDF readings
