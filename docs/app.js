@@ -1099,7 +1099,7 @@
     const fragment = document.createDocumentFragment();
     if (parsed.body) {
       while (parsed.body.firstChild) {
-        fragment.append(document.importNode(parsed.body.firstChild, true));
+        fragment.append(document.adoptNode(parsed.body.firstChild));
       }
     }
     return fragment;
