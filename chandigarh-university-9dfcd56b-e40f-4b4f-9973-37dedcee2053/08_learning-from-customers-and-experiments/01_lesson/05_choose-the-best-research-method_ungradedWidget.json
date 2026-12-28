@@ -1,0 +1,28 @@
+{
+  "module": "Learning from Customers and Experiments",
+  "lesson": "Lesson",
+  "index": 5,
+  "id": "oFIwT",
+  "slug": "choose-the-best-research-method",
+  "title": "Choose the best research method",
+  "typeName": "ungradedWidget",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/ungradedWidget/oFIwT/choose-the-best-research-method",
+  "apiSource": "https://www.coursera.org/api/onDemandWidgetSessions.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~oFIwT?fields=sessionId",
+  "hasExtractedContent": false,
+  "htmlFile": "08_learning-from-customers-and-experiments/01_lesson/05_choose-the-best-research-method_ungradedWidget.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "itemId": "oFIwT",
+        "sessionId": "ekIjwemCQk-CI8HpgpJPqQ",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~oFIwT",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {}
+  }
+}

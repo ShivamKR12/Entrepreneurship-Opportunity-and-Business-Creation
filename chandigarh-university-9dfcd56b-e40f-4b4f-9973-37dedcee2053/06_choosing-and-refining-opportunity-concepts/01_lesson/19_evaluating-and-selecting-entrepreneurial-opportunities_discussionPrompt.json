@@ -1,0 +1,61 @@
+{
+  "module": "Choosing and Refining Opportunity Concepts",
+  "lesson": "Lesson",
+  "index": 19,
+  "id": "hSzss",
+  "slug": "evaluating-and-selecting-entrepreneurial-opportunities",
+  "title": "Evaluating and Selecting Entrepreneurial Opportunities",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/hSzss/evaluating-and-selecting-entrepreneurial-opportunities",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~hSzss?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "06_choosing-and-refining-opportunity-concepts/01_lesson/19_evaluating-and-selecting-entrepreneurial-opportunities_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~hSzss~BIM5pv9jEfG5fhL_3ETEcw"
+          }
+        },
+        "itemId": "hSzss",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~hSzss",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~hSzss~BIM5pv9jEfG5fhL_3ETEcw",
+          "content": {
+            "question": "Evaluating and Selecting Entrepreneurial Opportunities - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "value": "<co-content><text variant=\"body1\">Entrepreneurs often generate several ideas, but selecting the right opportunity requires careful evaluation, comparison, and collaboration.</text><text variant=\"body1\"><strong>Discussion Questions:</strong></text><list bulletType=\"numbers\"><li><text variant=\"body1\">Think of two business ideas that could solve an existing customer problem. What are they?</text></li><li><text variant=\"body1\">How would you group similar ideas into themes?</text></li><li><text variant=\"body1\">What is the difference between an incremental and a disruptive business idea? Give an example.</text></li><li><text variant=\"body1\">How would you evaluate these ideas based on customer needs, personal interests, and feasibility?</text></li><li><text variant=\"body1\">How can feedback and collaboration help improve your selected business idea?</text></li></list><text variant=\"body1\"> Select one business idea that you believe deserves further development. Explain why you selected it and what evidence you would need to validate its potential as an entrepreneurial opportunity.</text><text>Discuss...</text></co-content>",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": false,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p data-text-variant=\"body1\">Entrepreneurs often generate several ideas, but selecting the right opportunity requires careful evaluation, comparison, and collaboration.</p><p data-text-variant=\"body1\"><strong>Discussion Questions:</strong></p><ol><li><p data-text-variant=\"body1\">Think of two business ideas that could solve an existing customer problem. What are they?</p></li><li><p data-text-variant=\"body1\">How would you group similar ideas into themes?</p></li><li><p data-text-variant=\"body1\">What is the difference between an incremental and a disruptive business idea? Give an example.</p></li><li><p data-text-variant=\"body1\">How would you evaluate these ideas based on customer needs, personal interests, and feasibility?</p></li><li><p data-text-variant=\"body1\">How can feedback and collaboration help improve your selected business idea?</p></li></ol><p data-text-variant=\"body1\"> Select one business idea that you believe deserves further development. Explain why you selected it and what evidence you would need to validate its potential as an entrepreneurial opportunity.</p><p>Discuss...</p></div>"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "module": "Generating Creative Solutions to Problems",
+  "lesson": "Lesson",
+  "index": 8,
+  "id": "oYoPs",
+  "slug": "brainstorm-possible-solutions-to-your-problem",
+  "title": "Brainstorm Possible Solutions to Your Problem",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/oYoPs/brainstorm-possible-solutions-to-your-problem",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~oYoPs?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "05_generating-creative-solutions-to-problems/01_lesson/08_brainstorm-possible-solutions-to-your-problem_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~oYoPs~aD0C-vfGEfGUVQ7_6MV5-Q"
+          }
+        },
+        "itemId": "oYoPs",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~oYoPs",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~oYoPs~aD0C-vfGEfGUVQ7_6MV5-Q",
+          "content": {
+            "question": "Discussion Prompt - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "value": "<co-content><text>Please provide your reframed goal-oriented question and following the brainstorming guidelines, please provide all the possible solutions you and possibly others came up with. Maybe others can help add to your ideas.</text></co-content>",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": true,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p>Please provide your reframed goal-oriented question and following the brainstorming guidelines, please provide all the possible solutions you and possibly others came up with. Maybe others can help add to your ideas.</p></div>"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

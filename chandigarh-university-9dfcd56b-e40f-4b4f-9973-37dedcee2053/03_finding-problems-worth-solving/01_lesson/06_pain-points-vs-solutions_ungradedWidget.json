@@ -1,0 +1,28 @@
+{
+  "module": "Finding Problems Worth Solving",
+  "lesson": "Lesson",
+  "index": 6,
+  "id": "dingp",
+  "slug": "pain-points-vs-solutions",
+  "title": "Pain points vs. solutions",
+  "typeName": "ungradedWidget",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/ungradedWidget/dingp/pain-points-vs-solutions",
+  "apiSource": "https://www.coursera.org/api/onDemandWidgetSessions.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~dingp?fields=sessionId",
+  "hasExtractedContent": false,
+  "htmlFile": "03_finding-problems-worth-solving/01_lesson/06_pain-points-vs-solutions_ungradedWidget.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "itemId": "dingp",
+        "sessionId": "rJDQxGKpTu6Q0MRiqQ7uGA",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~dingp",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {}
+  }
+}

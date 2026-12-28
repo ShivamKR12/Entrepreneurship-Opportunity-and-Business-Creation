@@ -1,0 +1,61 @@
+{
+  "module": "Screening Opportunities with Evidence",
+  "lesson": "Lesson",
+  "index": 16,
+  "id": "IZDJD",
+  "slug": "evaluating-entrepreneurial-opportunities",
+  "title": "Evaluating Entrepreneurial Opportunities",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/IZDJD/evaluating-entrepreneurial-opportunities",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~IZDJD?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "07_screening-opportunities-with-evidence/01_lesson/16_evaluating-entrepreneurial-opportunities_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~IZDJD~u1u7HfhMEfGUVQ7_6MV5-Q"
+          }
+        },
+        "itemId": "IZDJD",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~IZDJD",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~IZDJD~u1u7HfhMEfGUVQ7_6MV5-Q",
+          "content": {
+            "question": "Evaluating Entrepreneurial Opportunities - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": false,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p data-text-variant=\"body1\">Before investing time and money in a business idea, entrepreneurs must evaluate whether it is worth pursuing. They need to understand customer needs, assess practical feasibility, and determine whether the idea can generate sustainable value.</p><p data-text-variant=\"body1\"><strong>Discussion Questions:</strong></p><ol><li><p data-text-variant=\"body1\">Consider a business idea you would like to develop. Does it address a genuine customer need?</p></li><li><p data-text-variant=\"body1\">How would you determine whether customers actually want your proposed product or service (Desirability)?</p></li><li><p data-text-variant=\"body1\">Do you have the resources, skills, and technology required to implement it (Feasibility)?</p></li><li><p data-text-variant=\"body1\">Can the business generate sufficient revenue to sustain itself (Viability)?</p></li><li><p data-text-variant=\"body1\">Why is it important to validate the problem and its solution before developing a complete product?</p></li></ol><p data-text-variant=\"body1\">Select one entrepreneurial idea and evaluate it using the three criteria: desirability, feasibility, and viability. Explain whether you would pursue, modify, or reject the idea based on your assessment.</p><p>Discuss...</p></div>"
+                },
+                "value": "<co-content><text variant=\"body1\">Before investing time and money in a business idea, entrepreneurs must evaluate whether it is worth pursuing. They need to understand customer needs, assess practical feasibility, and determine whether the idea can generate sustainable value.</text><text variant=\"body1\"><strong>Discussion Questions:</strong></text><list bulletType=\"numbers\"><li><text variant=\"body1\">Consider a business idea you would like to develop. Does it address a genuine customer need?</text></li><li><text variant=\"body1\">How would you determine whether customers actually want your proposed product or service (Desirability)?</text></li><li><text variant=\"body1\">Do you have the resources, skills, and technology required to implement it (Feasibility)?</text></li><li><text variant=\"body1\">Can the business generate sufficient revenue to sustain itself (Viability)?</text></li><li><text variant=\"body1\">Why is it important to validate the problem and its solution before developing a complete product?</text></li></list><text variant=\"body1\">Select one entrepreneurial idea and evaluate it using the three criteria: desirability, feasibility, and viability. Explain whether you would pursue, modify, or reject the idea based on your assessment.</text><text>Discuss...</text></co-content>"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "module": "Finding Problems Worth Solving",
+  "lesson": "Lesson",
+  "index": 16,
+  "id": "Ol2t7",
+  "slug": "entrepreneurial-opportunities-through-problem-identification",
+  "title": "Entrepreneurial Opportunities Through Problem Identification",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/Ol2t7/entrepreneurial-opportunities-through-problem-identification",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~Ol2t7?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "03_finding-problems-worth-solving/01_lesson/16_entrepreneurial-opportunities-through-problem-identification_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~Ol2t7~EhvCAf9jEfGUVQ7_6MV5-Q"
+          }
+        },
+        "itemId": "Ol2t7",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~Ol2t7",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~Ol2t7~EhvCAf9jEfGUVQ7_6MV5-Q",
+          "content": {
+            "question": "Entrepreneurial Opportunities Through Problem Identification - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "value": "<co-content><text variant=\"body1\">Entrepreneurship begins with identifying problems that people face in their everyday lives. Successful entrepreneurs recognise unmet needs and convert them into business opportunities by creating products or services that deliver value.</text><text variant=\"body1\"><strong>Discussion Questions:</strong></text><list bulletType=\"numbers\"><li><text variant=\"body1\">Identify one problem in your daily life, college, workplace, or community that could be addressed through a business idea.</text></li><li><text variant=\"body1\">How frequently does this problem occur, and how many people are affected?</text></li><li><text variant=\"body1\">Why is this problem worth solving from an entrepreneurial perspective?</text></li><li><text variant=\"body1\">What product or service could you develop to solve this problem?</text></li><li><text variant=\"body1\">How could your solution create value for customers and generate business opportunities?</text></li></list><text variant=\"body1\">Share one real-life problem and explain how you would transform it into a potential entrepreneurial venture.</text><text>Discuss...</text></co-content>",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": false,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p data-text-variant=\"body1\">Entrepreneurship begins with identifying problems that people face in their everyday lives. Successful entrepreneurs recognise unmet needs and convert them into business opportunities by creating products or services that deliver value.</p><p data-text-variant=\"body1\"><strong>Discussion Questions:</strong></p><ol><li><p data-text-variant=\"body1\">Identify one problem in your daily life, college, workplace, or community that could be addressed through a business idea.</p></li><li><p data-text-variant=\"body1\">How frequently does this problem occur, and how many people are affected?</p></li><li><p data-text-variant=\"body1\">Why is this problem worth solving from an entrepreneurial perspective?</p></li><li><p data-text-variant=\"body1\">What product or service could you develop to solve this problem?</p></li><li><p data-text-variant=\"body1\">How could your solution create value for customers and generate business opportunities?</p></li></ol><p data-text-variant=\"body1\">Share one real-life problem and explain how you would transform it into a potential entrepreneurial venture.</p><p>Discuss...</p></div>"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

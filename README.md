@@ -7,7 +7,7 @@ A Coursera-style, static course player hosted on GitHub Pages. It auto-loads the
 ## Features
 
 - **Auto-loaded course content** — builds the sidebar outline, lesson details, transcripts, and file lists from `docs/course-manifest.json`.
-- **Custom video player** — dark 16:9 stage, centered play button, bottom control bar, seek bar with buffered indicator, current/duration time, ±10-second skip, volume/mute, playback speed (0.5×–2×), fullscreen, and loading state.
+- **Custom video player** — Coursera CDS-styled dark 16:9 stage (`Source Sans 3`), overlay lesson title bar, centered glass play button, animated feedback pill, bottom control bar, expandable seek bar with hover time tooltip and buffered indicator, current/duration time, ±10-second skip, volume/mute, playback speed (0.5×–2×), Picture-in-Picture, fullscreen, `720p HD` badge, and loading state.
 - **Captions** — English captions are enabled by default when available and rendered in a custom overlay synced from the SRT cues.
 - **Lesson navigation** — previous/next buttons in the header and over the player (plus `P`/`N` shortcuts) move through all lessons in course order, videos and readings alike, alongside a searchable module outline.
 - **In-page HTML reader** — reading HTML files are fetched and shown directly in the player stage inside a script-free, sandboxed iframe with responsive typography, scrollable tables, external links opened in a new tab, and a fullscreen reading view.
@@ -15,7 +15,7 @@ A Coursera-style, static course player hosted on GitHub Pages. It auto-loads the
 - **Mobile support** — slide-out course outline drawer, full-bleed player on narrow screens, touch-friendly controls (including the document toolbar), scrollable tabs, and safe-area padding.
 - **Tabs** — Overview, Transcript (with language selector when multiple `.txt` files exist), and Lesson files (HTML/PDF previews plus open/download actions).
 - **Progress tracking** — a video is marked complete at 90% watched or when it ends. Progress is stored locally under the `course-completed` key.
-- **Reading lessons** — 35 reading lessons render in-page; the 3 lessons that include a companion PDF can switch between HTML and PDF without leaving the player.
+- **All 217 course items** — 163 videos and 54 other learning materials (35 readings, 7 discussion prompts with full extracted prompt text, 5 coach/dialogue/role-play items, 5 ungraded plugins, 1 practice assignment, and 1 graded Final Exam) render in-page; readings with a companion PDF can switch between HTML and PDF without leaving the player.
 
 ## Supported file formats
 
@@ -23,13 +23,15 @@ The repository currently contains:
 
 | Format | Count | How it is used |
 | --- | --- | --- |
-| `.mp4` | 44 | Course videos streamed via `media.githubusercontent.com` (Git LFS) |
-| `.srt` | 815 | Captions (English track loaded by default) |
-| `.txt` | 794 | Transcripts shown in the Transcript tab |
-| `.html` | 35 | Reading lessons rendered in the in-page HTML reader |
-| `.pdf` | 7 | 3 reading PDFs (paired with 3 HTML readings) and 4 video lesson resource PDFs; all render in the in-page PDF viewer |
+| `.mp4` | 163 | Course videos streamed via `media.githubusercontent.com` (Git LFS) |
+| `.srt` | 3,419 | Captions (English track loaded by default) |
+| `.txt` | 3,419 | Transcripts shown in the Transcript tab |
+| `.html` | 55 | 35 course readings + 19 non-video learning item pages (7 discussion prompts with extracted prompt text, 5 coach/dialogue/role-play pages, 5 ungraded plugins, 1 practice assignment, 1 graded Final Exam) + 1 linked survey HTML file; 54 are indexed in the manifest |
+| `.pdf` | 22 | Companion reading PDFs and video lesson resource PDFs (21 indexed in the manifest; all render in the in-page PDF viewer) |
+| `.json` | 21 | Course materials index (`course-materials-v2.json`, `extra-materials-index.json`) plus 19 metadata records for non-`coursera-dl` items |
+| `.docx` / `.xlsx` / `.pptx` / `.mp3` | 4 / 3 / 1 / 1 | Supplemental templates and audio attachment present in course lesson folders |
 
-No standalone audio files (MP3/WAV/M4A/OGG), office documents, spreadsheets, slide decks, archives, or image files are included as course assets. Some reading HTML files contain Coursera `<asset>` attachment metadata (for example PDF/DOCX/XLSX/PPTX templates or external Google Docs links), but those attachment files are not present in this repository; the reader displays them as non-interactive “Attachment” chips and keeps external links clickable.
+Two external third-party PDFs referenced in Module 5's syllabus JSON (`HMW-Worksheet.pdf` on Squarespace and `SmartStorming_50_SCAMPER_Questions.pdf` on `smartstorming.com`) are no longer reachable upstream (HTTP 404 and DNS failure). Interactive Coursera items (coach dialogues/role plays, ungraded plugins, practice/graded assignments) cannot be exported as static offline apps via Coursera's API, so each saved `.html` page provides its metadata and a direct link to open it on Coursera.
 
 ## Repository structure
 
@@ -49,7 +51,7 @@ No standalone audio files (MP3/WAV/M4A/OGG), office documents, spreadsheets, sli
 └── LICENSE
 ```
 
-The current manifest contains 10 modules, 44 videos, and 35 reading lessons. Videos are stored with Git LFS and served to the player through `media.githubusercontent.com`; sidecar files are served through `raw.githubusercontent.com`. HTML readings are sanitized and placed in a sandboxed iframe, and PDFs are fetched with CORS and rendered locally by PDF.js, so the page does not rely on the browser's built-in PDF plugin.
+The current manifest contains **11 modules** and **217 lessons**: **163 videos** and **54 other learning materials** (35 readings, 7 discussion prompts, 5 coach/dialogue/role-play items, 5 ungraded plugins, 1 practice assignment, and 1 graded Final Exam). Videos are stored with Git LFS and served to the player through `media.githubusercontent.com`; sidecar files are served through `raw.githubusercontent.com`. HTML readings are sanitized and placed in a sandboxed iframe, and PDFs are fetched with CORS and rendered locally by PDF.js, so the page does not rely on the browser's built-in PDF plugin.
 
 ## Keyboard shortcuts
 
@@ -92,7 +94,7 @@ If you clone without Git LFS, the `.mp4` files will be small pointer files inste
 
 ### Downloading courses
 
-`download_coursera.py` is a small interactive wrapper around [`coursera-dl`](https://github.com/coursera-dl/coursera-dl). It prompts for a Coursera `CAUTH` cookie and course slug(s), then downloads videos and course materials into the current directory.
+`download_coursera.py` wraps [`coursera-dl`](https://github.com/coursera-dl/coursera-dl) and includes a companion fetcher for items that `coursera-dl` skips (discussion prompts, coach dialogues/role plays, ungraded plugins, and newer practice/graded assignments). It prompts for a Coursera `CAUTH` cookie and course slug(s), and offers mode `m` to fetch only missing/extra items and retry missing syllabus attachments without re-downloading existing videos.
 
 Requirements:
 

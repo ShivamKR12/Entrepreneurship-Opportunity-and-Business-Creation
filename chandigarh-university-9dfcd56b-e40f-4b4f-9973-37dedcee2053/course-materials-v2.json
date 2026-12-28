@@ -1,0 +1,4475 @@
+{
+  "elements": [
+    {
+      "moduleIds": [
+        "wlxiP",
+        "ZSLwc",
+        "ZESKs",
+        "8usoj",
+        "6Un9f",
+        "6H0ZQ",
+        "dfT4P",
+        "d5viq",
+        "17Dp8",
+        "zKGQI",
+        "9Y96y"
+      ],
+      "id": "ss2pFqa1EfGF_Q7DKi9yzw"
+    }
+  ],
+  "paging": {},
+  "linked": {
+    "onDemandCourseMaterialTracks.v1": [
+      {
+        "passablesCount": 1,
+        "id": "core"
+      }
+    ],
+    "onDemandCourseMaterialLessons.v1": [
+      {
+        "trackId": "core",
+        "itemIds": [
+          "tEyjc",
+          "MZ6lu",
+          "rbqdy",
+          "rQzdN",
+          "jUKHl",
+          "4mDl1",
+          "6H5zS",
+          "twEDk",
+          "rxVqb",
+          "SfNaM",
+          "REJSH",
+          "OAgTi",
+          "3YyBo",
+          "1Bz8j",
+          "AzKU0",
+          "brQ8J",
+          "uIZEr",
+          "yfOd4",
+          "ZdQk7",
+          "xasDq",
+          "lpVb6"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 11682585,
+        "id": "GNm57",
+        "moduleId": "wlxiP",
+        "slug": "lesson",
+        "elementIds": [
+          "item~tEyjc",
+          "item~MZ6lu",
+          "item~rbqdy",
+          "item~rQzdN",
+          "item~jUKHl",
+          "item~4mDl1",
+          "item~6H5zS",
+          "item~twEDk",
+          "item~rxVqb",
+          "item~SfNaM",
+          "item~REJSH",
+          "item~OAgTi",
+          "item~3YyBo",
+          "item~1Bz8j",
+          "item~AzKU0",
+          "item~brQ8J",
+          "item~uIZEr",
+          "item~yfOd4",
+          "item~ZdQk7",
+          "item~xasDq",
+          "item~lpVb6"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "nLNII",
+          "vmWJX",
+          "rLLbB",
+          "exPrv",
+          "ZgqGr",
+          "YFHsM",
+          "YkTem",
+          "0GSFP",
+          "i5f3N",
+          "ltc1z",
+          "hr1Iw",
+          "EyXVI",
+          "JIwvP",
+          "zFn43",
+          "1qdqj",
+          "ufECc",
+          "dUbGt",
+          "Gq6R4",
+          "IZz01",
+          "TdARW",
+          "PZ8PD",
+          "AK6xh",
+          "IW7fL"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 11029100,
+        "id": "aRVG9",
+        "moduleId": "ZSLwc",
+        "slug": "lesson",
+        "elementIds": [
+          "item~nLNII",
+          "item~vmWJX",
+          "item~rLLbB",
+          "item~exPrv",
+          "item~ZgqGr",
+          "item~YFHsM",
+          "item~YkTem",
+          "item~0GSFP",
+          "item~i5f3N",
+          "item~ltc1z",
+          "item~hr1Iw",
+          "item~EyXVI",
+          "item~JIwvP",
+          "item~zFn43",
+          "item~1qdqj",
+          "item~ufECc",
+          "item~dUbGt",
+          "item~Gq6R4",
+          "item~IZz01",
+          "item~TdARW",
+          "item~PZ8PD",
+          "item~AK6xh",
+          "item~IW7fL"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "Ua6Js",
+          "ZVJio",
+          "5vz1c",
+          "co1Uw",
+          "JlGkQ",
+          "dingp",
+          "AOuzH",
+          "31Hlt",
+          "qBmcL",
+          "jerq6",
+          "5DsFW",
+          "qWVfl",
+          "7ukAh",
+          "yXivJ",
+          "vvf2M",
+          "Ol2t7"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 8436000,
+        "id": "szCj6",
+        "moduleId": "ZESKs",
+        "slug": "lesson",
+        "elementIds": [
+          "item~Ua6Js",
+          "item~ZVJio",
+          "item~5vz1c",
+          "item~co1Uw",
+          "item~JlGkQ",
+          "item~dingp",
+          "item~AOuzH",
+          "item~31Hlt",
+          "item~qBmcL",
+          "item~jerq6",
+          "item~5DsFW",
+          "item~qWVfl",
+          "item~7ukAh",
+          "item~yXivJ",
+          "item~vvf2M",
+          "item~Ol2t7"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "tLr0d",
+          "qEyfO",
+          "enh8N",
+          "eoSGv",
+          "uY7OW",
+          "HkwKv",
+          "gL0AS",
+          "ueyLS",
+          "OkUBI",
+          "oa1cD",
+          "4UwsH",
+          "c08Hh",
+          "zybuX",
+          "LSDS9",
+          "27CUq",
+          "XPIlo",
+          "lPnNW",
+          "Md71V",
+          "Q92Ki",
+          "y2qOB",
+          "Y280X",
+          "zeXAY"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 10151640,
+        "id": "QhB7j",
+        "moduleId": "8usoj",
+        "slug": "lesson",
+        "elementIds": [
+          "item~tLr0d",
+          "item~qEyfO",
+          "item~enh8N",
+          "item~eoSGv",
+          "item~uY7OW",
+          "item~HkwKv",
+          "item~gL0AS",
+          "item~ueyLS",
+          "item~OkUBI",
+          "item~oa1cD",
+          "item~4UwsH",
+          "item~c08Hh",
+          "item~zybuX",
+          "item~LSDS9",
+          "item~27CUq",
+          "item~XPIlo",
+          "item~lPnNW",
+          "item~Md71V",
+          "item~Q92Ki",
+          "item~y2qOB",
+          "item~Y280X",
+          "item~zeXAY"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "V1nJV",
+          "dQVWZ",
+          "L4rFx",
+          "fVeog",
+          "Qt0yJ",
+          "4EHwt",
+          "VgHU6",
+          "oYoPs",
+          "6CpPT",
+          "GBFmW",
+          "yuDEj",
+          "RvLUf",
+          "BcTwT",
+          "DrgBa",
+          "xqVeh",
+          "QL9Hk",
+          "0sbqt",
+          "HdfRS",
+          "pKVDO",
+          "nmwzf",
+          "3XPsp"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 11719000,
+        "id": "q3xtt",
+        "moduleId": "6Un9f",
+        "slug": "lesson",
+        "elementIds": [
+          "item~V1nJV",
+          "item~dQVWZ",
+          "item~L4rFx",
+          "item~fVeog",
+          "item~Qt0yJ",
+          "item~4EHwt",
+          "item~VgHU6",
+          "item~oYoPs",
+          "item~6CpPT",
+          "item~GBFmW",
+          "item~yuDEj",
+          "item~RvLUf",
+          "item~BcTwT",
+          "item~DrgBa",
+          "item~xqVeh",
+          "item~QL9Hk",
+          "item~0sbqt",
+          "item~HdfRS",
+          "item~pKVDO",
+          "item~nmwzf",
+          "item~3XPsp"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "VOP24",
+          "NfXIZ",
+          "IhFNA",
+          "3KW10",
+          "We3q9",
+          "2dyfy",
+          "lNG68",
+          "amz8I",
+          "VrsA0",
+          "t6fdH",
+          "jyqSb",
+          "MZOHp",
+          "gDyRV",
+          "qDbbT",
+          "8OtgH",
+          "JcLph",
+          "9gJvk",
+          "qaJGN",
+          "hSzss"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 7567626,
+        "id": "OmOPM",
+        "moduleId": "6H0ZQ",
+        "slug": "lesson",
+        "elementIds": [
+          "item~VOP24",
+          "item~NfXIZ",
+          "item~IhFNA",
+          "item~3KW10",
+          "item~We3q9",
+          "item~2dyfy",
+          "item~lNG68",
+          "item~amz8I",
+          "item~VrsA0",
+          "item~t6fdH",
+          "item~jyqSb",
+          "item~MZOHp",
+          "item~gDyRV",
+          "item~qDbbT",
+          "item~8OtgH",
+          "item~JcLph",
+          "item~9gJvk",
+          "item~qaJGN",
+          "item~hSzss"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "FPUtv",
+          "ER3az",
+          "c62TU",
+          "PZwmv",
+          "kdu8D",
+          "JwmS8",
+          "OzRHT",
+          "l4kNk",
+          "Gegcx",
+          "JDkDw",
+          "QEJ4H",
+          "xdrwT",
+          "4jVSF",
+          "G1e7p",
+          "T9PP6",
+          "IZDJD"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 6889000,
+        "id": "6XWFA",
+        "moduleId": "dfT4P",
+        "slug": "lesson",
+        "elementIds": [
+          "item~FPUtv",
+          "item~ER3az",
+          "item~c62TU",
+          "item~PZwmv",
+          "item~kdu8D",
+          "item~JwmS8",
+          "item~OzRHT",
+          "item~l4kNk",
+          "item~Gegcx",
+          "item~JDkDw",
+          "item~QEJ4H",
+          "item~xdrwT",
+          "item~4jVSF",
+          "item~G1e7p",
+          "item~T9PP6",
+          "item~IZDJD"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "rjnaP",
+          "VYsaT",
+          "QNMxm",
+          "lLMpj",
+          "oFIwT",
+          "np8CJ",
+          "AHnpE",
+          "UzOIP",
+          "oovir",
+          "8CAbX",
+          "MIpAR",
+          "rpJdw",
+          "FvnbN",
+          "5dwHc",
+          "b647S",
+          "krLh1",
+          "mfYuL",
+          "dIXE6",
+          "o6NZn",
+          "IPXux",
+          "Ai677",
+          "3oFNC",
+          "ijOED",
+          "jlGih",
+          "woLqj",
+          "sodPD",
+          "hexLD"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 13552965,
+        "id": "Rv0ss",
+        "moduleId": "d5viq",
+        "slug": "lesson",
+        "elementIds": [
+          "item~rjnaP",
+          "item~VYsaT",
+          "item~QNMxm",
+          "item~lLMpj",
+          "item~oFIwT",
+          "item~np8CJ",
+          "item~AHnpE",
+          "item~UzOIP",
+          "item~oovir",
+          "item~8CAbX",
+          "item~MIpAR",
+          "item~rpJdw",
+          "item~FvnbN",
+          "item~5dwHc",
+          "item~b647S",
+          "item~krLh1",
+          "item~mfYuL",
+          "item~dIXE6",
+          "item~o6NZn",
+          "item~IPXux",
+          "item~Ai677",
+          "item~3oFNC",
+          "item~ijOED",
+          "item~jlGih",
+          "item~woLqj",
+          "item~sodPD",
+          "item~hexLD"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "ML49A",
+          "l9chL",
+          "RqDz6",
+          "9NBoe",
+          "fCSEb",
+          "slxuX",
+          "dTVMl",
+          "IafYz",
+          "2KgIS",
+          "LFzgG",
+          "dcj39",
+          "wIhfu",
+          "oLje3",
+          "mCJ2L",
+          "5Daqq",
+          "Zp98o",
+          "cNKPG",
+          "9hrf6",
+          "eogK0",
+          "FRs6G",
+          "NYYoT",
+          "bYFBV"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 10974000,
+        "id": "XsJ8O",
+        "moduleId": "17Dp8",
+        "slug": "lesson",
+        "elementIds": [
+          "item~ML49A",
+          "item~l9chL",
+          "item~RqDz6",
+          "item~9NBoe",
+          "item~fCSEb",
+          "item~slxuX",
+          "item~dTVMl",
+          "item~IafYz",
+          "item~2KgIS",
+          "item~LFzgG",
+          "item~dcj39",
+          "item~wIhfu",
+          "item~oLje3",
+          "item~mCJ2L",
+          "item~5Daqq",
+          "item~Zp98o",
+          "item~cNKPG",
+          "item~9hrf6",
+          "item~eogK0",
+          "item~FRs6G",
+          "item~NYYoT",
+          "item~bYFBV"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "sfoMc",
+          "bAWmL",
+          "r0GVV",
+          "qGaTU",
+          "e5lgi",
+          "pVguv",
+          "Mt6YQ",
+          "CcMJJ",
+          "1WO2Z",
+          "TPC6M",
+          "LxmAg",
+          "ijFHY",
+          "S5RBv",
+          "T7B3g",
+          "5mpwv",
+          "Pg0K4",
+          "aN8KD",
+          "MEBhp",
+          "t32ld",
+          "Ickb3",
+          "eHw3T",
+          "UA3lg",
+          "yyUKZ",
+          "YMsKH",
+          "UcjoY",
+          "Glhac",
+          "oShNz",
+          "WLvPd",
+          "pRDAb"
+        ],
+        "name": "Lesson",
+        "timeCommitment": 14177654,
+        "id": "p79cq",
+        "moduleId": "zKGQI",
+        "slug": "lesson",
+        "elementIds": [
+          "item~sfoMc",
+          "item~bAWmL",
+          "item~r0GVV",
+          "item~qGaTU",
+          "item~e5lgi",
+          "item~pVguv",
+          "item~Mt6YQ",
+          "item~CcMJJ",
+          "item~1WO2Z",
+          "item~TPC6M",
+          "item~LxmAg",
+          "item~ijFHY",
+          "item~S5RBv",
+          "item~T7B3g",
+          "item~5mpwv",
+          "item~Pg0K4",
+          "item~aN8KD",
+          "item~MEBhp",
+          "item~t32ld",
+          "item~Ickb3",
+          "item~eHw3T",
+          "item~UA3lg",
+          "item~yyUKZ",
+          "item~YMsKH",
+          "item~UcjoY",
+          "item~Glhac",
+          "item~oShNz",
+          "item~WLvPd",
+          "item~pRDAb"
+        ]
+      },
+      {
+        "trackId": "core",
+        "itemIds": [
+          "K7hfS"
+        ],
+        "name": "Final Exam",
+        "timeCommitment": 1800000,
+        "id": "Cwx2r",
+        "moduleId": "9Y96y",
+        "slug": "final-exam",
+        "elementIds": [
+          "item~K7hfS"
+        ]
+      }
+    ],
+    "onDemandCourseMaterialItems.v2": [
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Introduction",
+        "lessonId": "GNm57",
+        "timeCommitment": 430000,
+        "id": "tEyjc",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 430000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "introduction"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What we talk about when we talk about entrepreneurship",
+        "lessonId": "GNm57",
+        "timeCommitment": 626000,
+        "id": "MZ6lu",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 626000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-we-talk-about-when-we-talk-about-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "When to wear your entrepreneurial hat",
+        "lessonId": "GNm57",
+        "timeCommitment": 614000,
+        "id": "rbqdy",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 614000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "when-to-wear-your-entrepreneurial-hat"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "1.1 Process of Entrepreneurship",
+        "lessonId": "GNm57",
+        "timeCommitment": 721000,
+        "id": "rQzdN",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 721000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "1-1-process-of-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "1.2 Risk and Uncertainty",
+        "lessonId": "GNm57",
+        "timeCommitment": 589000,
+        "id": "jUKHl",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 589000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "1-2-risk-and-uncertainty"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What is entrepreneurship?",
+        "lessonId": "GNm57",
+        "timeCommitment": 287367,
+        "id": "4mDl1",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 287367,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-is-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Who is an entrepreneur?",
+        "lessonId": "GNm57",
+        "timeCommitment": 439577,
+        "id": "6H5zS",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 439577,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "who-is-an-entrepreneur"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What is a startup?",
+        "lessonId": "GNm57",
+        "timeCommitment": 197000,
+        "id": "twEDk",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 197000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-is-a-startup"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Entrepreneur vs. Small Business Owner, Defined",
+        "lessonId": "GNm57",
+        "timeCommitment": 600000,
+        "id": "rxVqb",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "entrepreneur-vs-small-business-owner-defined"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Value Creation",
+        "lessonId": "GNm57",
+        "timeCommitment": 277000,
+        "id": "SfNaM",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 277000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "value-creation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Introduction to Entrepreneurship",
+        "lessonId": "GNm57",
+        "timeCommitment": 407000,
+        "id": "REJSH",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 407000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "introduction-to-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Social entrepreneurship",
+        "lessonId": "GNm57",
+        "timeCommitment": 527000,
+        "id": "OAgTi",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 527000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "social-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The myths of entrepreneurship",
+        "lessonId": "GNm57",
+        "timeCommitment": 690000,
+        "id": "3YyBo",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 690000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-myths-of-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Top Ten Myths of Entrepreneurship",
+        "lessonId": "GNm57",
+        "timeCommitment": 600000,
+        "id": "1Bz8j",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "top-ten-myths-of-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Are Entrepreneurs Born or Made",
+        "lessonId": "GNm57",
+        "timeCommitment": 600000,
+        "id": "AzKU0",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "are-entrepreneurs-born-or-made"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Entrepreneurial mindset",
+        "lessonId": "GNm57",
+        "timeCommitment": 386000,
+        "id": "brQ8J",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 386000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "entrepreneurial-mindset"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Entrepreneurial motivations",
+        "lessonId": "GNm57",
+        "timeCommitment": 473641,
+        "id": "uIZEr",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 473641,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "entrepreneurial-motivations"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Learning from Failure and Success - video 1",
+        "lessonId": "GNm57",
+        "timeCommitment": 582000,
+        "id": "yfOd4",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 582000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "learning-from-failure-and-success-video-1"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Innovation sweet spot",
+        "lessonId": "GNm57",
+        "timeCommitment": 236000,
+        "id": "ZdQk7",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 236000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "innovation-sweet-spot"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Where would you find your own start-up?",
+        "lessonId": "GNm57",
+        "timeCommitment": 600000,
+        "id": "xasDq",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "where-would-you-find-your-own-start-up"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Practice: Evaluating Value Creation in a Business Idea",
+        "lessonId": "GNm57",
+        "timeCommitment": 1800000,
+        "id": "lpVb6",
+        "moduleId": "wlxiP",
+        "contentSummary": {
+          "typeName": "coach",
+          "definition": {}
+        },
+        "slug": "practice-evaluating-value-creation-in-a-business-idea"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Innovation to Startup",
+        "lessonId": "aRVG9",
+        "timeCommitment": 555000,
+        "id": "nLNII",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 555000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "innovation-to-startup"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Definition of Social Entrepreneurship",
+        "lessonId": "aRVG9",
+        "timeCommitment": 906000,
+        "id": "vmWJX",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 906000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "definition-of-social-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The evolving world of social innovation",
+        "lessonId": "aRVG9",
+        "timeCommitment": 178000,
+        "id": "rLLbB",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 178000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-evolving-world-of-social-innovation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Organizing social innovation",
+        "lessonId": "aRVG9",
+        "timeCommitment": 328000,
+        "id": "exPrv",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 328000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "organizing-social-innovation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to be creative In large organizations (Intrapreneurship)",
+        "lessonId": "aRVG9",
+        "timeCommitment": 522000,
+        "id": "ZgqGr",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 522000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "how-to-be-creative-in-large-organizations-intrapreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Entrepreneurial Ecosystem ",
+        "lessonId": "aRVG9",
+        "timeCommitment": 558000,
+        "id": "YFHsM",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 558000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "entrepreneurial-ecosystem"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Are incubators and accelerators a fit?",
+        "lessonId": "aRVG9",
+        "timeCommitment": 518207,
+        "id": "YkTem",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 518207,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "are-incubators-and-accelerators-a-fit"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The Role of Mentors and Advisors",
+        "lessonId": "aRVG9",
+        "timeCommitment": 480000,
+        "id": "0GSFP",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "the-role-of-mentors-and-advisors"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Angel Investments",
+        "lessonId": "aRVG9",
+        "timeCommitment": 454000,
+        "id": "i5f3N",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 454000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "angel-investments"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Role of Government",
+        "lessonId": "aRVG9",
+        "timeCommitment": 743000,
+        "id": "ltc1z",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 743000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "role-of-government"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Facilitators and constrains of Entrepreneurship",
+        "lessonId": "aRVG9",
+        "timeCommitment": 646000,
+        "id": "hr1Iw",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 646000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "facilitators-and-constrains-of-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The entrepreneurial context",
+        "lessonId": "aRVG9",
+        "timeCommitment": 377000,
+        "id": "EyXVI",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 377000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-entrepreneurial-context"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Macro changes that increase new venture opportunities",
+        "lessonId": "aRVG9",
+        "timeCommitment": 430893,
+        "id": "JIwvP",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 430893,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "macro-changes-that-increase-new-venture-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Transparency and Truthfulness",
+        "lessonId": "aRVG9",
+        "timeCommitment": 270000,
+        "id": "zFn43",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 270000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "transparency-and-truthfulness"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Employee Rights and Fair Treatment",
+        "lessonId": "aRVG9",
+        "timeCommitment": 257000,
+        "id": "1qdqj",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 257000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "employee-rights-and-fair-treatment"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Environmental Responsibilities",
+        "lessonId": "aRVG9",
+        "timeCommitment": 378000,
+        "id": "ufECc",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 378000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "environmental-responsibilities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Understand privacy issues ",
+        "lessonId": "aRVG9",
+        "timeCommitment": 250000,
+        "id": "dUbGt",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 250000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "understand-privacy-issues"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Tackling Ethical Dilemmas in Business",
+        "lessonId": "aRVG9",
+        "timeCommitment": 900000,
+        "id": "Gq6R4",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "coach",
+          "definition": {}
+        },
+        "slug": "tackling-ethical-dilemmas-in-business"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Calculated Risk Taking",
+        "lessonId": "aRVG9",
+        "timeCommitment": 547000,
+        "id": "IZz01",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 547000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "calculated-risk-taking"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Managing Risk or Uncertainty?",
+        "lessonId": "aRVG9",
+        "timeCommitment": 301000,
+        "id": "TdARW",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 301000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "managing-risk-or-uncertainty"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Why Uncertainty Matters",
+        "lessonId": "aRVG9",
+        "timeCommitment": 324000,
+        "id": "PZ8PD",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 324000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "why-uncertainty-matters"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What if I Fail? ",
+        "lessonId": "aRVG9",
+        "timeCommitment": 506000,
+        "id": "AK6xh",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 506000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "what-if-i-fail"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How did that feel?",
+        "lessonId": "aRVG9",
+        "timeCommitment": 600000,
+        "id": "IW7fL",
+        "moduleId": "ZSLwc",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "how-did-that-feel"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Opportunity Recognition - Startup Idea Sources",
+        "lessonId": "szCj6",
+        "timeCommitment": 837000,
+        "id": "Ua6Js",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 837000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "opportunity-recognition-startup-idea-sources"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What are Problems / Opportunities",
+        "lessonId": "szCj6",
+        "timeCommitment": 451000,
+        "id": "ZVJio",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 451000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-are-problems-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Identifying Problems & Opportunities ",
+        "lessonId": "szCj6",
+        "timeCommitment": 625000,
+        "id": "5vz1c",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 625000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "identifying-problems-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Uncovering unmet needs",
+        "lessonId": "szCj6",
+        "timeCommitment": 342000,
+        "id": "co1Uw",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 342000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "uncovering-unmet-needs"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Identify user pain points",
+        "lessonId": "szCj6",
+        "timeCommitment": 277000,
+        "id": "JlGkQ",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 277000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "identify-user-pain-points"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Pain points vs. solutions",
+        "lessonId": "szCj6",
+        "timeCommitment": 1800000,
+        "id": "dingp",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "ungradedWidget",
+          "definition": {
+            "minWidthPx": 0,
+            "supportsTouch": true,
+            "iframeTitle": "",
+            "minHeightPx": 0
+          }
+        },
+        "slug": "pain-points-vs-solutions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Mapping Out Business Processes",
+        "lessonId": "szCj6",
+        "timeCommitment": 424000,
+        "id": "AOuzH",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 424000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "mapping-out-business-processes"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Analyzing Processes to Identify Inefficiencies",
+        "lessonId": "szCj6",
+        "timeCommitment": 478000,
+        "id": "31Hlt",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 478000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "analyzing-processes-to-identify-inefficiencies"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Let’s begin with the first topic",
+        "lessonId": "szCj6",
+        "timeCommitment": 54000,
+        "id": "qBmcL",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 54000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "lets-begin-with-the-first-topic"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The problem-solving process-Identify",
+        "lessonId": "szCj6",
+        "timeCommitment": 30000,
+        "id": "jerq6",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 30000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-problem-solving-process-identify"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Write a problem statement",
+        "lessonId": "szCj6",
+        "timeCommitment": 33000,
+        "id": "5DsFW",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 33000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "write-a-problem-statement"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Let’s help Georgia!",
+        "lessonId": "szCj6",
+        "timeCommitment": 300000,
+        "id": "qWVfl",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "lets-help-georgia"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How do you find out if a problem is worth solving?",
+        "lessonId": "szCj6",
+        "timeCommitment": 52000,
+        "id": "7ukAh",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 52000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "how-do-you-find-out-if-a-problem-is-worth-solving"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Is Georgia’s problem worth solving?",
+        "lessonId": "szCj6",
+        "timeCommitment": 240000,
+        "id": "yXivJ",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "is-georgias-problem-worth-solving"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Problem & Opportunity Analysis ",
+        "lessonId": "szCj6",
+        "timeCommitment": 1293000,
+        "id": "vvf2M",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 1293000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "problem-opportunity-analysis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Entrepreneurial Opportunities Through Problem Identification",
+        "lessonId": "szCj6",
+        "timeCommitment": 1200000,
+        "id": "Ol2t7",
+        "moduleId": "ZESKs",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "entrepreneurial-opportunities-through-problem-identification"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Introduction to the define phase",
+        "lessonId": "QhB7j",
+        "timeCommitment": 600000,
+        "id": "tLr0d",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "introduction-to-the-define-phase"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Create problem statements",
+        "lessonId": "QhB7j",
+        "timeCommitment": 131000,
+        "id": "qEyfO",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 131000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "create-problem-statements"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Define problem statements ",
+        "lessonId": "QhB7j",
+        "timeCommitment": 900000,
+        "id": "enh8N",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "define-problem-statements"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Problem Statements in UX Discovery",
+        "lessonId": "QhB7j",
+        "timeCommitment": 600000,
+        "id": "eoSGv",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "problem-statements-in-ux-discovery"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "A guide to the Problem Statement",
+        "lessonId": "QhB7j",
+        "timeCommitment": 202000,
+        "id": "uY7OW",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 202000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "a-guide-to-the-problem-statement"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The Problem Statement",
+        "lessonId": "QhB7j",
+        "timeCommitment": 600000,
+        "id": "HkwKv",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "the-problem-statement"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The importance of problem identification",
+        "lessonId": "QhB7j",
+        "timeCommitment": 383000,
+        "id": "gL0AS",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 383000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "the-importance-of-problem-identification"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Root Cause Analysis",
+        "lessonId": "QhB7j",
+        "timeCommitment": 334000,
+        "id": "ueyLS",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 334000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "root-cause-analysis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Importance versus Satisfaction",
+        "lessonId": "QhB7j",
+        "timeCommitment": 325000,
+        "id": "OkUBI",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 325000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "importance-versus-satisfaction"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Gap Analysis",
+        "lessonId": "QhB7j",
+        "timeCommitment": 88000,
+        "id": "oa1cD",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 88000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "gap-analysis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Jobs to be Done",
+        "lessonId": "QhB7j",
+        "timeCommitment": 218000,
+        "id": "4UwsH",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 218000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "jobs-to-be-done"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Social and technological megatrends",
+        "lessonId": "QhB7j",
+        "timeCommitment": 287000,
+        "id": "c08Hh",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 287000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "social-and-technological-megatrends"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Strategist's Toolkit: Environmental Analysis",
+        "lessonId": "QhB7j",
+        "timeCommitment": 180000,
+        "id": "zybuX",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 180000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "strategists-toolkit-environmental-analysis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Introduction to Signals",
+        "lessonId": "QhB7j",
+        "timeCommitment": 393000,
+        "id": "LSDS9",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 393000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "introduction-to-signals"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Examples of Signals",
+        "lessonId": "QhB7j",
+        "timeCommitment": 620000,
+        "id": "27CUq",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 620000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "examples-of-signals"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to spot a signal",
+        "lessonId": "QhB7j",
+        "timeCommitment": 240000,
+        "id": "XPIlo",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "how-to-spot-a-signal"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What demographic changes are creating new market needs?",
+        "lessonId": "QhB7j",
+        "timeCommitment": 663000,
+        "id": "lPnNW",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 663000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-demographic-changes-are-creating-new-market-needs"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What technical advancements are emerging?",
+        "lessonId": "QhB7j",
+        "timeCommitment": 685000,
+        "id": "Md71V",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 685000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-technical-advancements-are-emerging"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What societal changes are presenting new opportunities?",
+        "lessonId": "QhB7j",
+        "timeCommitment": 376000,
+        "id": "Q92Ki",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 376000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-societal-changes-are-presenting-new-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What political and regulatory forces will influence the market?",
+        "lessonId": "QhB7j",
+        "timeCommitment": 528000,
+        "id": "y2qOB",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 528000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-political-and-regulatory-forces-will-influence-the-market"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Types of Innovation",
+        "lessonId": "QhB7j",
+        "timeCommitment": 298640,
+        "id": "Y280X",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 298640,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "types-of-innovation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Practice: Analyze Problems and Spot Opportunities",
+        "lessonId": "QhB7j",
+        "timeCommitment": 1500000,
+        "id": "zeXAY",
+        "moduleId": "8usoj",
+        "contentSummary": {
+          "typeName": "coach",
+          "definition": {}
+        },
+        "slug": "practice-analyze-problems-and-spot-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Creativity – Innovation – Entrepreneurship ",
+        "lessonId": "q3xtt",
+        "timeCommitment": 485000,
+        "id": "V1nJV",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 485000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "creativity-innovation-entrepreneurship"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How Problem-Solving Methods Work",
+        "lessonId": "q3xtt",
+        "timeCommitment": 201000,
+        "id": "dQVWZ",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 201000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "how-problem-solving-methods-work"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Creativity Venn Diagram & Why Constraints Are Good",
+        "lessonId": "q3xtt",
+        "timeCommitment": 324000,
+        "id": "L4rFx",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 324000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "creativity-venn-diagram-why-constraints-are-good"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Brainstorm to get plenty of ideas",
+        "lessonId": "q3xtt",
+        "timeCommitment": 300000,
+        "id": "fVeog",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "brainstorm-to-get-plenty-of-ideas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Brainstorming rules",
+        "lessonId": "q3xtt",
+        "timeCommitment": 104000,
+        "id": "Qt0yJ",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 104000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "brainstorming-rules"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Individual vs. Group Brainstorming",
+        "lessonId": "q3xtt",
+        "timeCommitment": 253000,
+        "id": "4EHwt",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 253000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "individual-vs-group-brainstorming"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Brainstorming Guidelines",
+        "lessonId": "q3xtt",
+        "timeCommitment": 260000,
+        "id": "VgHU6",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 260000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "brainstorming-guidelines"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Brainstorm Possible Solutions to Your Problem",
+        "lessonId": "q3xtt",
+        "timeCommitment": 900000,
+        "id": "oYoPs",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "brainstorm-possible-solutions-to-your-problem"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Use How Might We to ideate",
+        "lessonId": "q3xtt",
+        "timeCommitment": 228000,
+        "id": "6CpPT",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 228000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "use-how-might-we-to-ideate"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Best practices for How Might We",
+        "lessonId": "q3xtt",
+        "timeCommitment": 900000,
+        "id": "GBFmW",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "best-practices-for-how-might-we"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The SCAMPER technique",
+        "lessonId": "q3xtt",
+        "timeCommitment": 193000,
+        "id": "yuDEj",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 193000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "the-scamper-technique"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "50 SCAMPER Sample Questions",
+        "lessonId": "q3xtt",
+        "timeCommitment": 1800000,
+        "id": "RvLUf",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "50-scamper-sample-questions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Phase 3: Ideate solutions",
+        "lessonId": "q3xtt",
+        "timeCommitment": 240000,
+        "id": "BcTwT",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "phase-3-ideate-solutions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Overview of Brainstorming Techniques",
+        "lessonId": "q3xtt",
+        "timeCommitment": 355000,
+        "id": "DrgBa",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 355000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "overview-of-brainstorming-techniques"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Techniques and tools for brainstorming ",
+        "lessonId": "q3xtt",
+        "timeCommitment": 225000,
+        "id": "xqVeh",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 225000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "techniques-and-tools-for-brainstorming"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Unleash Creativity: Techniques and Tools for Effective Brainstorming",
+        "lessonId": "q3xtt",
+        "timeCommitment": 300000,
+        "id": "QL9Hk",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "unleash-creativity-techniques-and-tools-for-effective-brainstorming"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Identifying and Classifying Assumptions",
+        "lessonId": "q3xtt",
+        "timeCommitment": 516000,
+        "id": "0sbqt",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 516000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "identifying-and-classifying-assumptions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Generate Solutions",
+        "lessonId": "q3xtt",
+        "timeCommitment": 1800000,
+        "id": "HdfRS",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "generate-solutions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Generate Solutions: Hybrid Work Environment Example",
+        "lessonId": "q3xtt",
+        "timeCommitment": 600000,
+        "id": "pKVDO",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "generate-solutions-hybrid-work-environment-example"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Creating and Comparing Alternatives",
+        "lessonId": "q3xtt",
+        "timeCommitment": 535000,
+        "id": "nmwzf",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 535000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "creating-and-comparing-alternatives"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Test Your Knowledge",
+        "lessonId": "q3xtt",
+        "timeCommitment": 1200000,
+        "id": "3XPsp",
+        "moduleId": "6Un9f",
+        "contentSummary": {
+          "typeName": "ungradedAssignment",
+          "definition": {
+            "assignmentFeatures": [
+              "TAKE_HIGHEST_GRADE",
+              "SHOW_GRADE_ON_RELEASE",
+              "LIMITED_SUBMISSIONS"
+            ],
+            "standardProctorConfigurationId": "STANDARD~-8YFRfZJEfG5UxL_5KccWQ!~-8YFRvZJEfG5UxL_5KccWQ@1",
+            "isTeamSubmissionEnabled": false,
+            "requiredMobileFeatures": []
+          }
+        },
+        "slug": "test-your-knowledge"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Mind Mapping Tool",
+        "lessonId": "OmOPM",
+        "timeCommitment": 646980,
+        "id": "VOP24",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 646980,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "mind-mapping-tool"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Patterns and themes in research data",
+        "lessonId": "OmOPM",
+        "timeCommitment": 196000,
+        "id": "NfXIZ",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 196000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "patterns-and-themes-in-research-data"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Review: Identify patterns and themes for the Gmail labels feature project",
+        "lessonId": "OmOPM",
+        "timeCommitment": 240000,
+        "id": "IhFNA",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "review-identify-patterns-and-themes-for-the-gmail-labels-feature-project"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Combination",
+        "lessonId": "OmOPM",
+        "timeCommitment": 396000,
+        "id": "3KW10",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 396000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "combination"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Idea Selection",
+        "lessonId": "OmOPM",
+        "timeCommitment": 681000,
+        "id": "We3q9",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 681000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "idea-selection"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Share your idea",
+        "lessonId": "OmOPM",
+        "timeCommitment": 205000,
+        "id": "2dyfy",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 205000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "share-your-idea"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Assignment 1 Tips - Giving Constructive Feedback",
+        "lessonId": "OmOPM",
+        "timeCommitment": 123000,
+        "id": "lNG68",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 123000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "assignment-1-tips-giving-constructive-feedback"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Turn crit session feedback into actions",
+        "lessonId": "OmOPM",
+        "timeCommitment": 345000,
+        "id": "amz8I",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 345000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "turn-crit-session-feedback-into-actions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Iterate on mockups based on feedback from crit sessions",
+        "lessonId": "OmOPM",
+        "timeCommitment": 272000,
+        "id": "VrsA0",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 272000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "iterate-on-mockups-based-on-feedback-from-crit-sessions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Entrepreneurship, creativity, & innovation",
+        "lessonId": "OmOPM",
+        "timeCommitment": 385707,
+        "id": "t6fdH",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 385707,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "entrepreneurship-creativity-innovation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Types of Innovations",
+        "lessonId": "OmOPM",
+        "timeCommitment": 475000,
+        "id": "jyqSb",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 475000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "types-of-innovations"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Incremental Innovation: The Breand & Butter of Innovation Management",
+        "lessonId": "OmOPM",
+        "timeCommitment": 370000,
+        "id": "MZOHp",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 370000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "incremental-innovation-the-breand-butter-of-innovation-management"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to Use a Decision Matrix",
+        "lessonId": "OmOPM",
+        "timeCommitment": 271000,
+        "id": "gDyRV",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 271000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "how-to-use-a-decision-matrix"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Decision Matrix",
+        "lessonId": "OmOPM",
+        "timeCommitment": 600000,
+        "id": "qDbbT",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "decision-matrix"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The opportunity analysis canvas",
+        "lessonId": "OmOPM",
+        "timeCommitment": 219939,
+        "id": "8OtgH",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 219939,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-opportunity-analysis-canvas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to become DRIVEN!",
+        "lessonId": "OmOPM",
+        "timeCommitment": 453000,
+        "id": "JcLph",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 453000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "how-to-become-driven"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Power of Industry Knowledge.",
+        "lessonId": "OmOPM",
+        "timeCommitment": 461000,
+        "id": "9gJvk",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 461000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "power-of-industry-knowledge"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "5.2 The idea of values fit",
+        "lessonId": "OmOPM",
+        "timeCommitment": 507000,
+        "id": "qaJGN",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 507000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "5-2-the-idea-of-values-fit"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Evaluating and Selecting Entrepreneurial Opportunities",
+        "lessonId": "OmOPM",
+        "timeCommitment": 720000,
+        "id": "hSzss",
+        "moduleId": "6H0ZQ",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "evaluating-and-selecting-entrepreneurial-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Why Value Creation?",
+        "lessonId": "6XWFA",
+        "timeCommitment": 295000,
+        "id": "FPUtv",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 295000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "why-value-creation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to Use a Decision Matrix",
+        "lessonId": "6XWFA",
+        "timeCommitment": 271000,
+        "id": "ER3az",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 271000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "how-to-use-a-decision-matrix"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Decision Matrix",
+        "lessonId": "6XWFA",
+        "timeCommitment": 600000,
+        "id": "c62TU",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "decision-matrix"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Which opportunity has the greatest potential? (Exercise 4)",
+        "lessonId": "6XWFA",
+        "timeCommitment": 900000,
+        "id": "PZwmv",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "ungradedWidget",
+          "definition": {
+            "minWidthPx": 0,
+            "supportsTouch": true,
+            "iframeTitle": "Int 8 js",
+            "minHeightPx": 0
+          }
+        },
+        "slug": "which-opportunity-has-the-greatest-potential-exercise-4"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Feasibility Checklists",
+        "lessonId": "6XWFA",
+        "timeCommitment": 266000,
+        "id": "kdu8D",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 266000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "feasibility-checklists"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Assessing the feasibility of your opportunity (Exercise 5)",
+        "lessonId": "6XWFA",
+        "timeCommitment": 600000,
+        "id": "JwmS8",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "assessing-the-feasibility-of-your-opportunity-exercise-5"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Customer Discovery Process",
+        "lessonId": "6XWFA",
+        "timeCommitment": 542000,
+        "id": "OzRHT",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 542000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "customer-discovery-process"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Customer Discovery Process",
+        "lessonId": "6XWFA",
+        "timeCommitment": 600000,
+        "id": "l4kNk",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "customer-discovery-process"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Finding the Right Fit: Problem-Solution, Product-Market, and Commercial Fit",
+        "lessonId": "6XWFA",
+        "timeCommitment": 269000,
+        "id": "Gegcx",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 269000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "finding-the-right-fit-problem-solution-product-market-and-commercial-fit"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Problem-Solution Fit, Product-Market Fit, Business Model Fit",
+        "lessonId": "6XWFA",
+        "timeCommitment": 450000,
+        "id": "JDkDw",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 450000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "problem-solution-fit-product-market-fit-business-model-fit"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Step 11: Surface Key Assumptions",
+        "lessonId": "6XWFA",
+        "timeCommitment": 350000,
+        "id": "QEJ4H",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 350000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "step-11-surface-key-assumptions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Using Four Tests to Define Key Assumptions",
+        "lessonId": "6XWFA",
+        "timeCommitment": 320000,
+        "id": "xdrwT",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 320000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "using-four-tests-to-define-key-assumptions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Setting Appropriate Test Strategies",
+        "lessonId": "6XWFA",
+        "timeCommitment": 244000,
+        "id": "4jVSF",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 244000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "setting-appropriate-test-strategies"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": " Characteristics of a Good Hypothesis",
+        "lessonId": "6XWFA",
+        "timeCommitment": 195000,
+        "id": "G1e7p",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 195000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "characteristics-of-a-good-hypothesis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Using Existing Data to Test Assumptions",
+        "lessonId": "6XWFA",
+        "timeCommitment": 327000,
+        "id": "T9PP6",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 327000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "using-existing-data-to-test-assumptions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Evaluating Entrepreneurial Opportunities",
+        "lessonId": "6XWFA",
+        "timeCommitment": 660000,
+        "id": "IZDJD",
+        "moduleId": "dfT4P",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "evaluating-entrepreneurial-opportunities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Customer Discovery",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 1006000,
+        "id": "rjnaP",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 1006000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "customer-discovery"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Choose the right research method ",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 349000,
+        "id": "VYsaT",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 349000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "choose-the-right-research-method"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Understand benefits and drawbacks of research methods",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 222000,
+        "id": "QNMxm",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 222000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "understand-benefits-and-drawbacks-of-research-methods"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Learn more about research methods ",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 480000,
+        "id": "lLMpj",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "learn-more-about-research-methods"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Choose the best research method",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 1800000,
+        "id": "oFIwT",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "ungradedWidget",
+          "definition": {
+            "minWidthPx": 0,
+            "supportsTouch": true,
+            "iframeTitle": "",
+            "minHeightPx": 0
+          }
+        },
+        "slug": "choose-the-best-research-method"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "User Research for Busy People",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 422000,
+        "id": "np8CJ",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 422000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "user-research-for-busy-people"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Researching Personas",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 582000,
+        "id": "AHnpE",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 582000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "researching-personas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Demo: Creating an Interview Guide: Personas",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 429000,
+        "id": "UzOIP",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 429000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "demo-creating-an-interview-guide-personas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Demo: Creating an Interview Guide: JTBD",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 334000,
+        "id": "oovir",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 334000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "demo-creating-an-interview-guide-jtbd"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Reduce bias in interviews",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 287000,
+        "id": "8CAbX",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 287000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "reduce-bias-in-interviews"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Learn more about reducing bias in interviews",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 480000,
+        "id": "MIpAR",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "learn-more-about-reducing-bias-in-interviews"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "1.4 Probing Questions",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 216000,
+        "id": "rpJdw",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 216000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "1-4-probing-questions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "1.5 \"How to Ask the Right Questions: A Framework for Asking\"",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 600000,
+        "id": "FvnbN",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "1-5-how-to-ask-the-right-questions-a-framework-for-asking"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "1.7 Probing Question Stems",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 600000,
+        "id": "5dwHc",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "1-7-probing-question-stems"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Who, What, Where, When, and How People Work",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 1150000,
+        "id": "b647S",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 1150000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "who-what-where-when-and-how-people-work"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Who, What, Where, When, and How People Work Pt 2",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 718000,
+        "id": "krLh1",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 718000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "who-what-where-when-and-how-people-work-pt-2"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Design Research",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 393000,
+        "id": "mfYuL",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 393000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "design-research"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Observations to Insights",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 382000,
+        "id": "dIXE6",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 382000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "observations-to-insights"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Analyze and synthesize usability study results",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 119000,
+        "id": "o6NZn",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 119000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "analyze-and-synthesize-usability-study-results"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Learn more about analyzing and synthesizing usability study results",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 480000,
+        "id": "IPXux",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "learn-more-about-analyzing-and-synthesizing-usability-study-results"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Review: Analyze and synthesize the results of a usability study",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 240000,
+        "id": "Ai677",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "review-analyze-and-synthesize-the-results-of-a-usability-study"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Learning Launch Tool",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 965965,
+        "id": "3oFNC",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 965965,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "learning-launch-tool"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Lean Startup and the Demand Hypothesis",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 393000,
+        "id": "ijOED",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 393000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "lean-startup-and-the-demand-hypothesis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Designing Experiments",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 292000,
+        "id": "jlGih",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 292000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "designing-experiments"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Experiment Design with MVPs",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 272000,
+        "id": "woLqj",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 272000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "experiment-design-with-mvps"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Vanity metrics vs. Actionable metrics",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 281000,
+        "id": "sodPD",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 281000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "vanity-metrics-vs-actionable-metrics"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Activity: Defining Actionable Metrics",
+        "lessonId": "Rv0ss",
+        "timeCommitment": 60000,
+        "id": "hexLD",
+        "moduleId": "d5viq",
+        "contentSummary": {
+          "typeName": "ungradedWidget",
+          "definition": {
+            "minWidthPx": 0,
+            "supportsTouch": true,
+            "iframeTitle": "",
+            "minHeightPx": 0
+          }
+        },
+        "slug": "activity-defining-actionable-metrics"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Demo: Drafting Jobs-to-be-Done, Alternatives, and Value Propositions",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 236000,
+        "id": "ML49A",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 236000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "demo-drafting-jobs-to-be-done-alternatives-and-value-propositions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Understanding Customer Value",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 488000,
+        "id": "l9chL",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 488000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "understanding-customer-value"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Customer Segmentation & User Personas",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 476000,
+        "id": "RqDz6",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 476000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "customer-segmentation-user-personas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Crafting Customer Value Proposition ",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 631000,
+        "id": "9NBoe",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 631000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "crafting-customer-value-proposition"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Steps for Defining a Compelling Value Proposition",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 397000,
+        "id": "fCSEb",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 397000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "steps-for-defining-a-compelling-value-proposition"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Practice Project 1",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 115000,
+        "id": "slxuX",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 115000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "practice-project-1"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Case Studies on Successful Communication of Value Propositions",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 391000,
+        "id": "dTVMl",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 391000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "case-studies-on-successful-communication-of-value-propositions"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Value Proposition Canvas",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 900000,
+        "id": "IafYz",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "coach",
+          "definition": {}
+        },
+        "slug": "value-proposition-canvas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Animated Video, Business Idea to Business Model",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 124000,
+        "id": "2KgIS",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 124000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "animated-video-business-idea-to-business-model"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Business Idea to Business Model: What did you learn?",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 600000,
+        "id": "LFzgG",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "discussionPrompt",
+          "definition": {}
+        },
+        "slug": "business-idea-to-business-model-what-did-you-learn"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Business Model Canvas Overview Presentation",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 610000,
+        "id": "dcj39",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 610000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "business-model-canvas-overview-presentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "A Blank Business Model Canvas",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 600000,
+        "id": "wIhfu",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "a-blank-business-model-canvas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Animated Video, Visualizing the Model",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 214000,
+        "id": "oLje3",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 214000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "animated-video-visualizing-the-model"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Customer Segments Presentation",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 520000,
+        "id": "mCJ2L",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 520000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "customer-segments-presentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Channels and Customer Relationships Presentation",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 346000,
+        "id": "5Daqq",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 346000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "channels-and-customer-relationships-presentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Revenue Streams and Key Resources Presentation",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 334000,
+        "id": "Zp98o",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 334000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "revenue-streams-and-key-resources-presentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Key activities",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 583000,
+        "id": "cNKPG",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 583000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "key-activities"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The rest of the business model canvas",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 223000,
+        "id": "9hrf6",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 223000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-rest-of-the-business-model-canvas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Costs Now vs. Costs Later",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 365000,
+        "id": "eogK0",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 365000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "costs-now-vs-costs-later"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Pricing Approaches",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 485000,
+        "id": "FRs6G",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 485000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "pricing-approaches"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Demo: Business Model Canvas Template",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 536000,
+        "id": "NYYoT",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 536000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "demo-business-model-canvas-template"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Practice: Pitching a Business Concept to an Investor",
+        "lessonId": "XsJ8O",
+        "timeCommitment": 1800000,
+        "id": "bYFBV",
+        "moduleId": "17Dp8",
+        "contentSummary": {
+          "typeName": "coach",
+          "definition": {}
+        },
+        "slug": "practice-pitching-a-business-concept-to-an-investor"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "On business plans",
+        "lessonId": "p79cq",
+        "timeCommitment": 613000,
+        "id": "sfoMc",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 613000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "on-business-plans"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Risk taking in entrepreneurial decision-making",
+        "lessonId": "p79cq",
+        "timeCommitment": 404608,
+        "id": "bAWmL",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 404608,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "risk-taking-in-entrepreneurial-decision-making"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Risk, uncertainty, and stakeholder involvement",
+        "lessonId": "p79cq",
+        "timeCommitment": 482046,
+        "id": "r0GVV",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 482046,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "risk-uncertainty-and-stakeholder-involvement"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Video Lecture: Tool 8 - Risk Analysis",
+        "lessonId": "p79cq",
+        "timeCommitment": 1052000,
+        "id": "qGaTU",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 1052000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "video-lecture-tool-8-risk-analysis"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Risk mitigation strategies",
+        "lessonId": "p79cq",
+        "timeCommitment": 219000,
+        "id": "e5lgi",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 219000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "risk-mitigation-strategies"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to Identify Your Riskiest Business Model",
+        "lessonId": "p79cq",
+        "timeCommitment": 300000,
+        "id": "pVguv",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "how-to-identify-your-riskiest-business-model"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The Importance of Thought Experiments",
+        "lessonId": "p79cq",
+        "timeCommitment": 179000,
+        "id": "Mt6YQ",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 179000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-importance-of-thought-experiments"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": " Prioritizing Ideas",
+        "lessonId": "p79cq",
+        "timeCommitment": 121000,
+        "id": "CcMJJ",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 121000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "prioritizing-ideas"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The impact and effort matrix",
+        "lessonId": "p79cq",
+        "timeCommitment": 327000,
+        "id": "1WO2Z",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 327000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-impact-and-effort-matrix"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Checking your solution is a good one",
+        "lessonId": "p79cq",
+        "timeCommitment": 600000,
+        "id": "TPC6M",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "checking-your-solution-is-a-good-one"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Introduction: Building out a project plan",
+        "lessonId": "p79cq",
+        "timeCommitment": 133000,
+        "id": "LxmAg",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 133000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "introduction-building-out-a-project-plan"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Identifying project tasks: Analyzing documentation",
+        "lessonId": "p79cq",
+        "timeCommitment": 369000,
+        "id": "ijFHY",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 369000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "identifying-project-tasks-analyzing-documentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Tips for defining project tasks",
+        "lessonId": "p79cq",
+        "timeCommitment": 240000,
+        "id": "S5RBv",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "tips-for-defining-project-tasks"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Identifying project tasks: Analyzing key conversations",
+        "lessonId": "p79cq",
+        "timeCommitment": 353000,
+        "id": "T7B3g",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 353000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "identifying-project-tasks-analyzing-key-conversations"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Ordering tasks and identifying milestones",
+        "lessonId": "p79cq",
+        "timeCommitment": 292000,
+        "id": "5mpwv",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 292000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "ordering-tasks-and-identifying-milestones"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": " Defining clear team goals",
+        "lessonId": "p79cq",
+        "timeCommitment": 239000,
+        "id": "Pg0K4",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 239000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "defining-clear-team-goals"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Translating organizational objectives into team tasks",
+        "lessonId": "p79cq",
+        "timeCommitment": 232000,
+        "id": "aN8KD",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 232000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "translating-organizational-objectives-into-team-tasks"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "How to Turn an Idea into a Startup-Begin with a Business Concept Statement",
+        "lessonId": "p79cq",
+        "timeCommitment": 600000,
+        "id": "MEBhp",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "how-to-turn-an-idea-into-a-startup-begin-with-a-business-concept-statement"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Project Activity - Napkin Pitch",
+        "lessonId": "p79cq",
+        "timeCommitment": 3600000,
+        "id": "t32ld",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "supplement",
+          "definition": {
+            "assetTypeName": "cml",
+            "containsWidget": false
+          }
+        },
+        "slug": "project-activity-napkin-pitch"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Articulating your opportunity",
+        "lessonId": "p79cq",
+        "timeCommitment": 134000,
+        "id": "Ickb3",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 134000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "articulating-your-opportunity"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Writing your Opportunity Statement (Exercise 6)",
+        "lessonId": "p79cq",
+        "timeCommitment": 900000,
+        "id": "eHw3T",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "ungradedWidget",
+          "definition": {
+            "minWidthPx": 0,
+            "iframeTitle": "Int 9 js",
+            "supportsTouch": true,
+            "minHeightPx": 0
+          }
+        },
+        "slug": "writing-your-opportunity-statement-exercise-6"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "4.8 Business Communication/Concise Language",
+        "lessonId": "p79cq",
+        "timeCommitment": 526000,
+        "id": "UA3lg",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 526000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "4-8-business-communication-concise-language"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Video: Short Pitch and Rough Presentation",
+        "lessonId": "p79cq",
+        "timeCommitment": 433000,
+        "id": "yyUKZ",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 433000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "video-short-pitch-and-rough-presentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Video: Creating a Set of Presentation Slides for Capstone",
+        "lessonId": "p79cq",
+        "timeCommitment": 263000,
+        "id": "YMsKH",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 263000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "video-creating-a-set-of-presentation-slides-for-capstone"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Communicating in a Presentation",
+        "lessonId": "p79cq",
+        "timeCommitment": 515000,
+        "id": "UcjoY",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 515000,
+            "hasInVideoAssessment": true
+          }
+        },
+        "slug": "communicating-in-a-presentation"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Presenting Your Plan",
+        "lessonId": "p79cq",
+        "timeCommitment": 289000,
+        "id": "Glhac",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 289000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "presenting-your-plan"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "You and the entrepreneurial team",
+        "lessonId": "p79cq",
+        "timeCommitment": 332000,
+        "id": "oShNz",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 332000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "you-and-the-entrepreneurial-team"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "The one thing I have learned from great entrepreneurs",
+        "lessonId": "p79cq",
+        "timeCommitment": 172000,
+        "id": "WLvPd",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 172000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "the-one-thing-i-have-learned-from-great-entrepreneurs"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "What next?",
+        "lessonId": "p79cq",
+        "timeCommitment": 258000,
+        "id": "pRDAb",
+        "moduleId": "zKGQI",
+        "contentSummary": {
+          "typeName": "lecture",
+          "definition": {
+            "duration": 258000,
+            "hasInVideoAssessment": false
+          }
+        },
+        "slug": "what-next"
+      },
+      {
+        "trackId": "core",
+        "isLocked": false,
+        "name": "Final Exam",
+        "lessonId": "Cwx2r",
+        "timeCommitment": 1800000,
+        "id": "K7hfS",
+        "moduleId": "9Y96y",
+        "contentSummary": {
+          "typeName": "staffGraded",
+          "definition": {
+            "assignmentFeatures": [
+              "SHOW_GRADE_ON_RELEASE",
+              "ATTEMPT_TIME_LIMITS",
+              "MULTIPLE_SUBMISSIONS",
+              "TAKE_LATEST_GRADE"
+            ],
+            "standardProctorConfigurationId": "STANDARD~vbWaNsIwEfGYXhL_yp9hQQ!~vbWaN8IwEfGYXhL_yp9hQQ@4",
+            "isTeamSubmissionEnabled": false,
+            "requiredMobileFeatures": [
+              "MULTIPLE_SUBMISSIONS",
+              "ATTEMPT_TIME_LIMITS"
+            ]
+          }
+        },
+        "slug": "final-exam"
+      }
+    ],
+    "onDemandCourseMaterialModules.v1": [
+      {
+        "learningObjectives": [
+          "gPWwrKdgEfGbQhL_VcMXjQ",
+          "gPYlr6dgEfGaSQr_1Q0qNw",
+          "gPViXKdgEfGaSQr_1Q0qNw",
+          "gPWwLKdgEfGs6g5PR2oRaQ",
+          "gPViiqdgEfGbQhL_VcMXjQ"
+        ],
+        "name": "Understanding Entrepreneurship and Value Creation",
+        "description": "This opening module introduces entrepreneurship as a process of creating value under uncertainty, not just starting a tech company. Learners will unpack key terms, challenge common myths, and see why entrepreneurship matters for jobs, innovation, and social progress. Real-world examples such as small businesses, startups, and social ventures help make these ideas concrete from the start.",
+        "timeCommitment": 11682585,
+        "id": "wlxiP",
+        "lessonIds": [
+          "GNm57"
+        ],
+        "slug": "understanding-entrepreneurship-and-value-creation"
+      },
+      {
+        "learningObjectives": [
+          "gPWJm6dgEfGbQhL_VcMXjQ",
+          "gPX-nqdgEfGaSQr_1Q0qNw",
+          "gPWJbadgEfGaSQr_1Q0qNw",
+          "gPZz0KdgEfGaSQr_1Q0qNw",
+          "gPTs26dgEfGs6g5PR2oRaQ"
+        ],
+        "name": "Exploring Types, Ecosystems, and Responsibility",
+        "description": "Entrepreneurship takes different forms and develops inside larger ecosystems shaped by customers, institutions, finance, and policy. In this module, learners compare for-profit, social, and intrapreneurial pathways while examining how governments and support organizations influence venture creation. The module also introduces ethics and responsible behavior as essential parts of building value, not optional extras.",
+        "timeCommitment": 11029100,
+        "id": "ZSLwc",
+        "lessonIds": [
+          "aRVG9"
+        ],
+        "slug": "exploring-types-ecosystems-and-responsibility"
+      },
+      {
+        "learningObjectives": [
+          "gPmnzadgEfGs6g5PR2oRaQ",
+          "gPodfqdgEfGbQhL_VcMXjQ",
+          "gPn2badgEfGbQhL_VcMXjQ",
+          "gPpEj6dgEfGbQhL_VcMXjQ",
+          "gPt9EKdgEfGbQhL_VcMXjQ"
+        ],
+        "name": "Finding Problems Worth Solving",
+        "description": "Strong entrepreneurial ideas usually begin with a meaningful problem, not with a rushed solution. Learners will practice noticing unmet needs in everyday life and using simple criteria such as frequency, intensity, and number of people affected to judge whether a problem deserves attention. This module builds a practical foundation for opportunity recognition grounded in observation.",
+        "timeCommitment": 8436000,
+        "id": "ZESKs",
+        "lessonIds": [
+          "szCj6"
+        ],
+        "slug": "finding-problems-worth-solving"
+      },
+      {
+        "learningObjectives": [
+          "gPujnqdgEfGs6g5PR2oRaQ",
+          "gPuj8adgEfGaSQr_1Q0qNw",
+          "gPxnQqdgEfGaSQr_1Q0qNw",
+          "gP1RT6dgEfGs6g5PR2oRaQ",
+          "gP2fcKdgEfGs6g5PR2oRaQ"
+        ],
+        "name": "Defining Problems and Spotting Opportunities",
+        "description": "Once a problem is visible, entrepreneurs need to define it clearly and understand what is causing it. In this module, learners write sharper problem statements, distinguish surface symptoms from root causes, and scan changes in technology, regulation, demographics, and society for opportunity signals. This helps turn vague observations into more focused entrepreneurial possibilities.",
+        "timeCommitment": 10151640,
+        "id": "8usoj",
+        "lessonIds": [
+          "QhB7j"
+        ],
+        "slug": "defining-problems-and-spotting-opportunities"
+      },
+      {
+        "learningObjectives": [
+          "gP7YQ6dgEfGaSQr_1Q0qNw",
+          "gP_pYadgEfGs6g5PR2oRaQ",
+          "gQCGIadgEfGbQhL_VcMXjQ",
+          "gQCtBqdgEfGaSQr_1Q0qNw",
+          "gQBe5adgEfGaSQr_1Q0qNw"
+        ],
+        "name": "Generating Creative Solutions to Problems",
+        "description": "With a clear problem in hand, learners shift into structured idea generation. This module uses beginner-friendly tools such as brainstorming and SCAMPER to help learners produce many possible solutions, rethink assumptions, and explore both practical and more ambitious directions. The focus is on creativity as a skill that can be practiced, not a gift that only some people have.",
+        "timeCommitment": 11719000,
+        "id": "6Un9f",
+        "lessonIds": [
+          "q3xtt"
+        ],
+        "slug": "generating-creative-solutions-to-problems"
+      },
+      {
+        "learningObjectives": [
+          "gQCtMqdgEfGbQhL_VcMXjQ",
+          "gQGXk6dgEfGbQhL_VcMXjQ",
+          "gQDUF6dgEfGaSQr_1Q0qNw",
+          "gQMds6dgEfGs6g5PR2oRaQ",
+          "gQLQFKdgEfGbQhL_VcMXjQ"
+        ],
+        "name": "Choosing and Refining Opportunity Concepts",
+        "description": "Not every idea should move forward, and many become stronger when improved through comparison and collaboration. In this module, learners sort ideas into themes, compare incremental and disruptive options, and choose concepts that fit both the problem and their own interests. The result is a more focused opportunity concept ready for evidence-based screening.",
+        "timeCommitment": 7567626,
+        "id": "6H0ZQ",
+        "lessonIds": [
+          "OmOPM"
+        ],
+        "slug": "choosing-and-refining-opportunity-concepts"
+      },
+      {
+        "learningObjectives": [
+          "gQL2oqdgEfGs6g5PR2oRaQ",
+          "gQMdtKdgEfGs6g5PR2oRaQ",
+          "gQVAladgEfGs6g5PR2oRaQ",
+          "gQSk1adgEfGbQhL_VcMXjQ"
+        ],
+        "name": "Screening Opportunities with Evidence",
+        "description": "Before investing time or money, entrepreneurs need evidence that an opportunity is worth pursuing. Learners in this module use desirability, feasibility, and viability to compare ideas, make assumptions explicit, and understand why problem-solution fit should come before product-market fit. This creates a practical bridge from creative thinking to disciplined decision-making.",
+        "timeCommitment": 6889000,
+        "id": "dfT4P",
+        "lessonIds": [
+          "6XWFA"
+        ],
+        "slug": "screening-opportunities-with-evidence"
+      },
+      {
+        "learningObjectives": [
+          "gQTL5qdgEfGbQhL_VcMXjQ",
+          "gQTyyKdgEfGaSQr_1Q0qNw",
+          "gQTyyadgEfGaSQr_1Q0qNw",
+          "gQfYpqdgEfGs6g5PR2oRaQ",
+          "gQf_uKdgEfGs6g5PR2oRaQ"
+        ],
+        "name": "Learning from Customers and Experiments",
+        "description": "Entrepreneurs reduce uncertainty by learning directly from customers instead of relying on guesses. In this module, learners practice customer discovery, design simple interview or observation guides, and plan low-cost experiments or prototypes to test key assumptions. They also learn how to use basic metrics to judge whether early signals are encouraging.",
+        "timeCommitment": 13552965,
+        "id": "d5viq",
+        "lessonIds": [
+          "Rv0ss"
+        ],
+        "slug": "learning-from-customers-and-experiments"
+      },
+      {
+        "learningObjectives": [
+          "gQfYp6dgEfGs6g5PR2oRaQ",
+          "gQgmyadgEfGs6g5PR2oRaQ",
+          "gQgnGqdgEfGaSQr_1Q0qNw",
+          "gQkRe6dgEfGaSQr_1Q0qNw",
+          "gQmGradgEfGaSQr_1Q0qNw",
+          "gQnUeqdgEfGs6g5PR2oRaQ"
+        ],
+        "name": "Building Value Propositions and Business Models",
+        "description": "After testing assumptions, learners begin shaping a more realistic venture concept. This module connects customer insight to a clear value proposition and introduces business model thinking through costs, revenues, resources, and the Business Model Canvas. Learners see how a concept creates, delivers, and captures value in a way that can evolve with new evidence.",
+        "timeCommitment": 10974000,
+        "id": "17Dp8",
+        "lessonIds": [
+          "XsJ8O"
+        ],
+        "slug": "building-value-propositions-and-business-models"
+      },
+      {
+        "learningObjectives": [
+          "gQk4jKdgEfGaSQr_1Q0qNw",
+          "gQpJ_qdgEfGaSQr_1Q0qNw",
+          "gQyT76dgEfGaSQr_1Q0qNw",
+          "gQxsi6dgEfGs6g5PR2oRaQ",
+          "gQ0wV6dgEfGbQhL_VcMXjQ",
+          "gQ0wWKdgEfGbQhL_VcMXjQ"
+        ],
+        "name": "Planning Next Steps and Presenting Ideas",
+        "description": "The final module brings the course together by helping learners turn a refined concept into an action-focused plan. Learners assess risks, prioritize next steps, and prepare a concise venture summary and presentation suitable for peers, mentors, or early support programs. The module closes with reflection on how entrepreneurial thinking can support future study, work, and problem-solving.",
+        "timeCommitment": 14177654,
+        "id": "zKGQI",
+        "lessonIds": [
+          "p79cq"
+        ],
+        "slug": "planning-next-steps-and-presenting-ideas"
+      },
+      {
+        "learningObjectives": [],
+        "name": "Final Exam",
+        "description": "",
+        "timeCommitment": 1800000,
+        "id": "9Y96y",
+        "lessonIds": [
+          "Cwx2r"
+        ],
+        "slug": "final-exam"
+      }
+    ],
+    "onDemandCourseMaterialPassableLessonElements.v1": [
+      {
+        "gradingWeight": 10000,
+        "isRequiredForPassing": false,
+        "id": "item~K7hfS"
+      }
+    ],
+    "onDemandCourseMaterialGradePolicy.v1": [
+      {
+        "org.coursera.ondemand.coursematerial.MasteryGradePolicy": {},
+        "id": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ]
+  }
+}

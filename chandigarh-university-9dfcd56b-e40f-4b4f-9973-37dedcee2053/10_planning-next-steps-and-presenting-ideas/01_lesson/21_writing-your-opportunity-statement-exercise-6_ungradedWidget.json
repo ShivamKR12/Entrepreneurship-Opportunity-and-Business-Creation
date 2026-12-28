@@ -1,0 +1,28 @@
+{
+  "module": "Planning Next Steps and Presenting Ideas",
+  "lesson": "Lesson",
+  "index": 21,
+  "id": "eHw3T",
+  "slug": "writing-your-opportunity-statement-exercise-6",
+  "title": "Writing your Opportunity Statement (Exercise 6)",
+  "typeName": "ungradedWidget",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/ungradedWidget/eHw3T/writing-your-opportunity-statement-exercise-6",
+  "apiSource": "https://www.coursera.org/api/onDemandWidgetSessions.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~eHw3T?fields=sessionId",
+  "hasExtractedContent": false,
+  "htmlFile": "10_planning-next-steps-and-presenting-ideas/01_lesson/21_writing-your-opportunity-statement-exercise-6_ungradedWidget.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "itemId": "eHw3T",
+        "sessionId": "e_nurozzTwW57q6M8x8Fkw",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~eHw3T",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {}
+  }
+}

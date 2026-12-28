@@ -1,0 +1,28 @@
+{
+  "module": "Screening Opportunities with Evidence",
+  "lesson": "Lesson",
+  "index": 4,
+  "id": "PZwmv",
+  "slug": "which-opportunity-has-the-greatest-potential-exercise-4",
+  "title": "Which opportunity has the greatest potential? (Exercise 4)",
+  "typeName": "ungradedWidget",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/ungradedWidget/PZwmv/which-opportunity-has-the-greatest-potential-exercise-4",
+  "apiSource": "https://www.coursera.org/api/onDemandWidgetSessions.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~PZwmv?fields=sessionId",
+  "hasExtractedContent": false,
+  "htmlFile": "07_screening-opportunities-with-evidence/01_lesson/04_which-opportunity-has-the-greatest-potential-exercise-4_ungradedWidget.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "itemId": "PZwmv",
+        "sessionId": "YhfvnRwYRMWX750cGNTFjw",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~PZwmv",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {}
+  }
+}

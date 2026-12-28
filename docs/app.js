@@ -64,8 +64,14 @@
     playerLoading: document.querySelector("#playerLoading"),
     playerCaptions: document.querySelector("#playerCaptions"),
     centerPlayButton: document.querySelector("#centerPlayButton"),
+    playerFeedback: document.querySelector("#playerFeedback"),
+    playerFeedbackText: document.querySelector("#playerFeedbackText"),
+    playerOverlayKicker: document.querySelector("#playerOverlayKicker"),
+    playerOverlayTitle: document.querySelector("#playerOverlayTitle"),
     playerPrevButton: document.querySelector("#playerPrevButton"),
     playerNextButton: document.querySelector("#playerNextButton"),
+    playerProgress: document.querySelector("#playerProgress"),
+    seekTooltip: document.querySelector("#seekTooltip"),
     seekBar: document.querySelector("#seekBar"),
     playPauseButton: document.querySelector("#playPauseButton"),
     skipBackButton: document.querySelector("#skipBackButton"),
@@ -77,6 +83,7 @@
     captionsButton: document.querySelector("#captionsButton"),
     speedButton: document.querySelector("#speedButton"),
     speedMenu: document.querySelector("#speedMenu"),
+    pipButton: document.querySelector("#pipButton"),
     fullscreenButton: document.querySelector("#fullscreenButton"),
     playerFileName: document.querySelector("#playerFileName"),
     playerCaptionLabel: document.querySelector("#playerCaptionLabel"),
@@ -480,10 +487,27 @@
     updateCaptions();
   }
 
+  let feedbackTimer = null;
+  function showPlayerFeedback(label) {
+    const box = elements.playerFeedback;
+    const text = elements.playerFeedbackText;
+    if (!box || !text || !state.hasVideoSelected) return;
+    text.textContent = label;
+    box.hidden = true;
+    // Restart animation cleanly
+    void box.offsetWidth;
+    box.hidden = false;
+    if (feedbackTimer) clearTimeout(feedbackTimer);
+    feedbackTimer = setTimeout(() => {
+      box.hidden = true;
+    }, 660);
+  }
+
   function toggleCaptions() {
     if (!state.hasVideoSelected || elements.captionsButton.disabled) return;
     state.captionsEnabled = !state.captionsEnabled;
     applyCaptionMode();
+    showPlayerFeedback(state.captionsEnabled ? "Captions ON" : "Captions OFF");
   }
 
   // ---------- Player UI ----------
@@ -519,6 +543,7 @@
     video.playbackRate = rate;
     updateSpeedUI();
     closeSpeedMenu();
+    showPlayerFeedback(`${rate === 1 ? "Normal (1×)" : `${rate}×`}`);
     showControls();
   }
 
@@ -574,9 +599,18 @@
       elements.fullscreenButton,
     ];
     for (const control of controls) control.disabled = !enabled;
+    if (elements.pipButton) {
+      const pipSupported = Boolean(
+        document.pictureInPictureEnabled &&
+        typeof elements.videoPlayer.requestPictureInPicture === "function",
+      );
+      elements.pipButton.hidden = !pipSupported;
+      elements.pipButton.disabled = !enabled || !pipSupported;
+    }
     elements.captionsButton.disabled = !enabled;
     if (!enabled) {
       elements.seekBar.disabled = true;
+      if (elements.seekTooltip) elements.seekTooltip.hidden = true;
       closeSpeedMenu();
     }
   }
@@ -1881,6 +1915,8 @@
       elements.playerPlaceholder.hidden = true;
       elements.lessonType.textContent = "COURSE VIDEO";
       elements.lessonTitle.textContent = entry.title;
+      if (elements.playerOverlayKicker) elements.playerOverlayKicker.textContent = moduleTitle;
+      if (elements.playerOverlayTitle) elements.playerOverlayTitle.textContent = entry.title;
       elements.breadcrumbModule.textContent = moduleTitle;
       elements.lessonMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
       elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
@@ -1934,6 +1970,8 @@
 
       elements.lessonType.textContent = "READING";
       elements.lessonTitle.textContent = entry.title;
+      if (elements.playerOverlayKicker) elements.playerOverlayKicker.textContent = "";
+      if (elements.playerOverlayTitle) elements.playerOverlayTitle.textContent = "";
       elements.breadcrumbModule.textContent = moduleTitle;
       elements.lessonMeta.textContent = `${moduleTitle} · Reading material`;
       elements.selectedModuleMeta.textContent = `${moduleTitle} · ${entry.file.name}`;
@@ -2010,6 +2048,7 @@
     if (!Number.isFinite(duration) || duration <= 0) return;
     video.currentTime = Math.min(duration, Math.max(0, video.currentTime + seconds));
     updateTimeUI();
+    showPlayerFeedback(seconds > 0 ? `+${seconds}s` : `${seconds}s`);
     showControls();
   }
 
@@ -2021,6 +2060,7 @@
     video.volume = next;
     video.muted = next === 0;
     updateVolumeUI();
+    showPlayerFeedback(`Volume ${Math.round(next * 100)}%`);
   }
 
   function toggleMute() {
@@ -2029,10 +2069,25 @@
     if (video.muted || video.volume === 0) {
       video.muted = false;
       if (video.volume === 0) video.volume = 0.6;
+      showPlayerFeedback("Unmuted");
     } else {
       video.muted = true;
+      showPlayerFeedback("Muted");
     }
     updateVolumeUI();
+  }
+
+  async function togglePip() {
+    if (!state.hasVideoSelected || !document.pictureInPictureEnabled) return;
+    try {
+      if (document.pictureInPictureElement) {
+        await document.exitPictureInPicture();
+      } else {
+        await elements.videoPlayer.requestPictureInPicture();
+      }
+    } catch {
+      // ignore PiP failures
+    }
   }
 
   async function toggleFullscreen() {
@@ -2276,6 +2331,28 @@
     updateTimeUI();
     showControls();
   });
+  if (elements.playerProgress && elements.seekTooltip) {
+    const updateSeekTooltip = (clientX) => {
+      const duration = elements.videoPlayer.duration;
+      if (!state.hasVideoSelected || !Number.isFinite(duration) || duration <= 0) {
+        elements.seekTooltip.hidden = true;
+        return;
+      }
+      const rect = elements.seekBar.getBoundingClientRect();
+      if (rect.width <= 0) return;
+      const ratio = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
+      const clampedPx = Math.min(rect.width - 22, Math.max(22, ratio * rect.width));
+      elements.seekTooltip.textContent = formatTime(ratio * duration);
+      elements.seekTooltip.style.left = `${clampedPx}px`;
+      elements.seekTooltip.hidden = false;
+    };
+    elements.playerProgress.addEventListener("pointermove", (event) => {
+      updateSeekTooltip(event.clientX);
+    });
+    elements.playerProgress.addEventListener("pointerleave", () => {
+      elements.seekTooltip.hidden = true;
+    });
+  }
   elements.captionsButton.addEventListener("click", () => {
     toggleCaptions();
     showControls();
@@ -2286,6 +2363,9 @@
   });
   for (const button of elements.speedMenu.querySelectorAll("[data-speed]")) {
     button.addEventListener("click", () => setPlaybackRate(Number(button.dataset.speed)));
+  }
+  if (elements.pipButton) {
+    elements.pipButton.addEventListener("click", togglePip);
   }
   elements.fullscreenButton.addEventListener("click", toggleFullscreen);
 

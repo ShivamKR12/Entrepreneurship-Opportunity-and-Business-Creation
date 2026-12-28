@@ -1,0 +1,61 @@
+{
+  "module": "Exploring Types, Ecosystems, and Responsibility",
+  "lesson": "Lesson",
+  "index": 23,
+  "id": "IW7fL",
+  "slug": "how-did-that-feel",
+  "title": "How did that feel?",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/IW7fL/how-did-that-feel",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~IW7fL?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "02_exploring-types-ecosystems-and-responsibility/01_lesson/23_how-did-that-feel_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~IW7fL~Dcc79vfDEfGUVQ7_6MV5-Q"
+          }
+        },
+        "itemId": "IW7fL",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~IW7fL",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~IW7fL~Dcc79vfDEfGUVQ7_6MV5-Q",
+          "content": {
+            "question": "How did that feel? - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": false,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p>There, you did it. You thought of the worst thing that could happen and put it out into the world. </p><p>Now take a moment to reflect on your experience doing so. </p><ul><li><p>How did you feel about doing this before you posted?</p></li><li><p>What about afterwards? </p></li><li><p>Did your perception of your own failure change after reading your peers' responses? Why or why not? </p></li></ul><p>Another thing - unlike the previous activity, your response here won't be anonymous. Does that change the experience for you? Why do you think that is? </p></div>"
+                },
+                "value": "<co-content><text>There, you did it. You thought of the worst thing that could happen and put it out into the world. </text><text>Now take a moment to reflect on your experience doing so. </text><list bulletType=\"bullets\"><li><text>How did you feel about doing this before you posted?</text></li><li><text>What about afterwards? </text></li><li><text>Did your perception of your own failure change after reading your peers' responses? Why or why not? </text></li></list><text>Another thing - unlike the previous activity, your response here won't be anonymous. Does that change the experience for you? Why do you think that is? </text></co-content>"
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "module": "Understanding Entrepreneurship and Value Creation",
+  "lesson": "Lesson",
+  "index": 20,
+  "id": "xasDq",
+  "slug": "where-would-you-find-your-own-start-up",
+  "title": "Where would you find your own start-up?",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/xasDq/where-would-you-find-your-own-start-up",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~xasDq?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "01_understanding-entrepreneurship-and-value-creation/01_lesson/20_where-would-you-find-your-own-start-up_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~xasDq~BlCmq_9jEfG5fhL_3ETEcw"
+          }
+        },
+        "itemId": "xasDq",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~xasDq",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~xasDq~BlCmq_9jEfG5fhL_3ETEcw",
+          "content": {
+            "question": "Where would you found your own start-up? - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "value": "<co-content><text>Hopefully through this course you have assimilated some important notions in order to launch a profitable business. But a question still remains: <strong>where would you launch your own start-up?</strong></text><text>Of course, there are a large number of factors to consider, but <a href=\"https://www.weforum.org/agenda/2016/06/which-are-the-best-countries-for-entrepreneurs?utm_content=bufferb368c&amp;utm_medium=social&amp;utm_source=facebook.com&amp;utm_campaign=buffer\" title=\"\">this is an interesting article</a> which shows some surprising results. Please, disregard the sarcastic tones used in the article and consider it as a way to start a discussion. </text><text><strong>What do you think about it? </strong></text><text><strong>Since we have such an international audience, how is entrepreneurship seen in your country?</strong></text><text>In the next section you will also be given access to our SMARTstart simulation which covers this geographic topic too!</text><text> </text><text variant=\"body1\"><strong>Warning: Identity Theft Alert - Beware of Impersonators on Coursera Discussions and WhatsApp</strong>  </text><text variant=\"body1\">It has come to our attention that <strong>malicious individuals have stolen Prof. Caselli's identity </strong>(they use Name, Surname, Photo, and BIO stolen from the web) and use it to deceive and potentially harm others on WhatsApp. Please remember that all activities, messages, pieces&#xa0;of advice,&#xa0;and requests of payments made by them in the Coursera platform or Whatsapp groups<strong>&#xa0;are not connected to&#xa0;Prof. Caselli in every shape or form and he does not approve of any of them</strong>. </text><text variant=\"body1\">Please pay attention and <strong>report </strong>these individuals in Coursera and WhatsApp!</text></co-content>",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": false,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p>Hopefully through this course you have assimilated some important notions in order to launch a profitable business. But a question still remains: <strong>where would you launch your own start-up?</strong></p><p>Of course, there are a large number of factors to consider, but <a href=\"https://www.weforum.org/agenda/2016/06/which-are-the-best-countries-for-entrepreneurs?utm_content=bufferb368c&amp;utm_medium=social&amp;utm_source=facebook.com&amp;utm_campaign=buffer\" title=\"\" target=\"_blank\" rel=\"noopener nofollow\" aria-label=\"\">this is an interesting article</a> which shows some surprising results. Please, disregard the sarcastic tones used in the article and consider it as a way to start a discussion. </p><p><strong>What do you think about it? </strong></p><p><strong>Since we have such an international audience, how is entrepreneurship seen in your country?</strong></p><p>In the next section you will also be given access to our SMARTstart simulation which covers this geographic topic too!</p><p> </p><p data-text-variant=\"body1\"><strong>Warning: Identity Theft Alert - Beware of Impersonators on Coursera Discussions and WhatsApp</strong>  </p><p data-text-variant=\"body1\">It has come to our attention that <strong>malicious individuals have stolen Prof. Caselli's identity </strong>(they use Name, Surname, Photo, and BIO stolen from the web) and use it to deceive and potentially harm others on WhatsApp. Please remember that all activities, messages, pieces&nbsp;of advice,&nbsp;and requests of payments made by them in the Coursera platform or Whatsapp groups<strong>&nbsp;are not connected to&nbsp;Prof. Caselli in every shape or form and he does not approve of any of them</strong>. </p><p data-text-variant=\"body1\">Please pay attention and <strong>report </strong>these individuals in Coursera and WhatsApp!</p></div>"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

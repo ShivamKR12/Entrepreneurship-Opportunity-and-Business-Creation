@@ -1,0 +1,61 @@
+{
+  "module": "Building Value Propositions and Business Models",
+  "lesson": "Lesson",
+  "index": 10,
+  "id": "LFzgG",
+  "slug": "business-idea-to-business-model-what-did-you-learn",
+  "title": "Business Idea to Business Model: What did you learn?",
+  "typeName": "discussionPrompt",
+  "isLocked": false,
+  "lockedReason": "",
+  "url": "https://www.coursera.org/learn/chandigarh-university-9dfcd56b-e40f-4b4f-9973-37dedcee2053/discussionPrompt/LFzgG/business-idea-to-business-model-what-did-you-learn",
+  "apiSource": "https://www.coursera.org/api/onDemandDiscussionPrompts.v1/221928267~ss2pFqa1EfGF_Q7DKi9yzw~LFzgG?includes=question&fields=promptType,onDemandDiscussionPromptQuestions.v1(content,details,title,prompt,body)",
+  "hasExtractedContent": true,
+  "htmlFile": "09_building-value-propositions-and-business-models/01_lesson/10_business-idea-to-business-model-what-did-you-learn_discussionPrompt.html",
+  "rawApiPayload": {
+    "elements": [
+      {
+        "promptType": {
+          "typeName": "questionPerSession",
+          "definition": {
+            "promptPermissions": {
+              "viewAnswersBeforeReplying": false
+            },
+            "courseItemForumQuestionId": "ss2pFqa1EfGF_Q7DKi9yzw~LFzgG~aowksfhPEfGEBgr_8aAmTQ"
+          }
+        },
+        "itemId": "LFzgG",
+        "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~LFzgG",
+        "userId": 221928267,
+        "courseId": "ss2pFqa1EfGF_Q7DKi9yzw"
+      }
+    ],
+    "paging": {},
+    "linked": {
+      "onDemandDiscussionPromptQuestions.v1": [
+        {
+          "id": "221928267~ss2pFqa1EfGF_Q7DKi9yzw~LFzgG~aowksfhPEfGEBgr_8aAmTQ",
+          "content": {
+            "question": "Business Idea to Business Model: What did you learn? - January 04, 2027",
+            "details": {
+              "typeName": "cml",
+              "definition": {
+                "dtdId": "discussion/1",
+                "value": "<co-content><text>Describe the most important thing you learned while watching the animated video titled \"From Business Idea to Business Model.\" This video was produced by the Strategyzer Company and made available to us through the generosity of the Kauffman Foundation.</text></co-content>",
+                "renderableHtmlWithMetadata": {
+                  "metadata": {
+                    "hasMath": false,
+                    "isPlainText": true,
+                    "hasAssetBlock": false,
+                    "hasCodeBlock": false
+                  },
+                  "renderableHtml": "<div class=\"cmlToHtml-content-container\" style=\"white-space: pre-wrap\"><p>Describe the most important thing you learned while watching the animated video titled \"From Business Idea to Business Model.\" This video was produced by the Strategyzer Company and made available to us through the generosity of the Kauffman Foundation.</p></div>"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
