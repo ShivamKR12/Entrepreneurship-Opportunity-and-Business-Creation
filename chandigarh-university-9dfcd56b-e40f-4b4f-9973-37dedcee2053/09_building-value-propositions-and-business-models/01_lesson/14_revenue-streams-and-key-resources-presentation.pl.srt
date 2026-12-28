@@ -1,0 +1,259 @@
+1
+00:00:00,730 --> 00:00:02,940
+Witamy z powrotem, to jest moduł piąty.
+
+2
+00:00:04,700 --> 00:00:08,960
+Do tej pory podejmowaliśmy decyzje dotyczące segmentu klientów,
+
+3
+00:00:08,960 --> 00:00:13,490
+propozycji wartości, kanałów i relacji z klientami.
+
+4
+00:00:14,830 --> 00:00:19,116
+Teraz zwracamy się do bloków numer pięć i numer sześć.
+
+5
+00:00:19,116 --> 00:00:21,357
+Strumienie przychodów i kluczowe zasoby.
+
+6
+00:00:26,282 --> 00:00:31,836
+Na poziomie podstawowym blok składowy strumieni przychodów próbuje odpowiedzieć
+
+7
+00:00:31,836 --> 00:00:38,020
+na pytanie, za jaką wartość lub cenę segment klienta będzie skłonny zapłacić?
+
+8
+00:00:38,020 --> 00:00:43,468
+Te typowe techniki określania strategii cenowej to ustalanie cen na stałej liście
+
+9
+00:00:43,468 --> 00:00:47,468
+, ceny rabatowe, tam zazwyczaj zaczynasz wysoko.
+
+10
+00:00:47,468 --> 00:00:52,300
+Być może oferuj znaczne rabaty, aby przyciągnąć wczesnych klientów.
+
+11
+00:00:52,300 --> 00:00:56,030
+Ceny zależne od wielkości i ceny zależne od rynku.
+
+12
+00:00:57,230 --> 00:01:02,460
+Dwie główne kategorie strumieni przychodów obejmują przychody transakcyjne, na
+
+13
+00:01:02,460 --> 00:01:09,610
+przykład przy zakupie samochodu lub czegoś na amazon.com oraz przychody cykliczne.
+
+14
+00:01:09,610 --> 00:01:14,790
+Dobrymi przykładami są opłaty abonamentowe, opłaty za użytkowanie i opłaty licencyjne.
+
+15
+00:01:17,380 --> 00:01:21,740
+Następnie musimy określić kluczowe zasoby potrzebne do tworzenia i
+
+16
+00:01:21,740 --> 00:01:23,510
+dostarczania naszych propozycji wartości.
+
+17
+00:01:25,910 --> 00:01:30,250
+Główne rodzaje kluczowych zasobów obejmują zasoby fizyczne.
+
+18
+00:01:31,400 --> 00:01:35,930
+Ta kategoria obejmuje aktywa fizyczne, takie jak maszyny, zakłady
+
+19
+00:01:35,930 --> 00:01:41,270
+, magazyny, pojazdy lub systemy punktów sprzedaży, żeby wymienić tylko kilka.
+
+20
+00:01:43,720 --> 00:01:46,740
+Następna kategoria to ludzka i intelektualna.
+
+21
+00:01:48,380 --> 00:01:52,560
+Prawie każda firma wymaga zasobów ludzkich i
+
+22
+00:01:52,560 --> 00:01:56,510
+są one najbardziej krytyczne na naszym nowym rynku wymagającym dużej wiedzy.
+
+23
+00:01:58,320 --> 00:02:03,936
+Zasoby intelektualne często obejmują Twój branding, własnościową wiedzę,
+
+24
+00:02:03,936 --> 00:02:07,770
+która jest czasami nazywana kapitałem intelektualnym.
+
+25
+00:02:07,770 --> 00:02:11,116
+Innymi przykładami zasobów intelektualnych są patenty. No
+
+26
+00:02:11,116 --> 00:02:13,430
+i oczywiście baza danych klientów.
+
+27
+00:02:15,042 --> 00:02:19,358
+I wreszcie, ale na pewno nie mniej ważne, środki finansowe.
+
+28
+00:02:19,358 --> 00:02:24,958
+Większość modeli biznesowych wymaga znacznych środków finansowych, które
+
+29
+00:02:24,958 --> 00:02:30,158
+pochodzą z kombinacji źródeł, w tym gotówki, linii kredytowych z banku i
+
+30
+00:02:30,158 --> 00:02:34,399
+być może oferowania opcji na akcje w zamian za inwestycje.
+
+31
+00:02:34,399 --> 00:02:39,190
+I dla wielu nowych firm, środki finansowe zazwyczaj pochodzą z
+
+32
+00:02:39,190 --> 00:02:42,277
+własnych aktywów, a czasem z rodziną i przyjaciółmi.
+
+33
+00:02:47,318 --> 00:02:49,935
+W przypadku mojego projektu kampusu modelu biznesowego
+
+34
+00:02:49,935 --> 00:02:55,020
+myślę, że strumienie przychodów będą pochodzić z dwóch głównych źródeł.
+
+35
+00:02:56,120 --> 00:03:01,440
+Pierwszy, opłata za transakcje za osobę, w których rodzice
+
+36
+00:03:01,440 --> 00:03:05,340
+kupią mobilny program edukacyjny gotowości do kariery dla swojego syna lub córki.
+
+37
+00:03:06,890 --> 00:03:12,004
+Internetowy program grywalizowany będzie oferował około 15 godzin dogłębnego
+
+38
+00:03:12,004 --> 00:03:16,947
+szkolenia na temat opracowywania i wdrażania zwycięskiego planu kariery.
+
+39
+00:03:16,947 --> 00:03:22,095
+Myślimy, że stała cena katalogowa wahałaby się
+
+40
+00:03:22,095 --> 00:03:26,746
+od 195 do 395 USD za osobę.
+
+41
+00:03:26,746 --> 00:03:32,636
+Drugim źródłem przychodów może być sponsoring korporacyjny.
+
+42
+00:03:32,636 --> 00:03:38,334
+Jeśli jesteśmy w stanie przyciągnąć sponsorów korporacyjnych, którzy również głęboko wierzą w potrzebę
+
+43
+00:03:38,334 --> 00:03:42,441
+wysokiej jakości programów planowania kariery dla młodych ludzi
+
+44
+00:03:42,441 --> 00:03:46,906
+, opłata za osobę byłaby bliższa 195 USD za osobę.
+
+45
+00:03:46,906 --> 00:03:49,239
+Jeśli nie możemy przyciągnąć sponsorów korporacyjnych
+
+46
+00:03:49,239 --> 00:03:51,970
+, opłata za osobę może być bliższa 395.
+
+47
+00:03:51,970 --> 00:03:57,551
+Mając kluczowe zasoby, przewiduję, że będziemy
+
+48
+00:03:57,551 --> 00:04:03,915
+mieć przede wszystkim charakter ludzki i intelektualny.
+
+49
+00:04:03,915 --> 00:04:08,754
+Zasoby intelektualne obejmowałyby uzyskanie dostępu do wysokiej jakości mobilnych
+
+50
+00:04:08,754 --> 00:04:13,592
+platform edukacyjnych zaprojektowanych przy użyciu najlepszych praktyk w zakresie grywalizacji i uczenia się
+
+51
+00:04:13,592 --> 00:04:14,758
+online.
+
+52
+00:04:17,797 --> 00:04:22,510
+Zasobami ludzkimi będą zespoły profesjonalistów, które
+
+53
+00:04:22,510 --> 00:04:24,695
+uczelnia udostępnia na potrzeby projektu.
+
+54
+00:04:24,695 --> 00:04:30,010
+Dodatkowo, do rekrutacji certyfikowanych trenerów planowania kariery, aby dołączyć do sprawy.
+
+55
+00:04:34,238 --> 00:04:36,095
+Teraz twoja kolej.
+
+56
+00:04:36,095 --> 00:04:40,274
+Twój moduł pięć zadań to jak pamiętasz,
+
+57
+00:04:40,274 --> 00:04:45,424
+Twoim zadaniem jest udział w grupie dyskusyjnej odpowiadając na
+
+58
+00:04:45,424 --> 00:04:50,088
+pytanie, co jest najważniejszą rzeczą, której nauczyłem się
+
+59
+00:04:50,088 --> 00:04:54,579
+oglądając animowany film zatytułowany Proving It?
+
+60
+00:04:54,579 --> 00:04:57,060
+Następnie są dwa przypisania aplikacji. Mając
+
+61
+00:04:58,290 --> 00:05:01,000
+na uwadze swój pomysł, zidentyfikuj i
+
+62
+00:05:01,000 --> 00:05:05,430
+opisz swoje strumienie przychodów i kluczowe zasoby.
+
+63
+00:05:06,590 --> 00:05:12,010
+Następnie, tak jak ja, dodaj swoje decyzje do swojego modelu biznesowego.
+
+64
+00:05:12,010 --> 00:05:15,880
+A tak przy okazji, gratulacje, jesteś więcej niż w połowie programu.
+
+65
+00:05:17,040 --> 00:05:21,040
+Cóż, spotkamy się ponownie na początku modułu szóstego.

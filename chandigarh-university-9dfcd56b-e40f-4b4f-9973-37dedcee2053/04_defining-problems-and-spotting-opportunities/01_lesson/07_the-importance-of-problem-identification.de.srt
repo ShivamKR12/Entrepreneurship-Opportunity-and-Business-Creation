@@ -1,0 +1,587 @@
+1
+00:00:00,000 --> 00:00:02,220
+Der Erfolg eines Projekts
+
+2
+00:00:02,220 --> 00:00:05,860
+hängt oft von der Fähigkeit ab, das richtige Problem zu lokalisieren.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein bemerkte,
+
+4
+00:00:08,070 --> 00:00:10,160
+wenn ich eine Stunde Zeit habe, um die Welt zu retten,
+
+5
+00:00:10,160 --> 00:00:13,000
+würde ich 59 Minuten damit verbringen, das Problem zu definieren.
+
+6
+00:00:16,200 --> 00:00:18,040
+Wie würden Sie die Stunde nutzen, um ein Problem in einem schnelllebigen Geschäftsszenario zu lösen?
+
+7
+00:00:18,040 --> 00:00:19,460
+Eine häufige erste Reaktion auf
+
+8
+00:00:19,460 --> 00:00:21,620
+ein Problem besteht darin, voreilige Schlüsse zu ziehen und
+
+9
+00:00:21,620 --> 00:00:23,460
+zu versuchen, die Symptome zu beheben,
+
+10
+00:00:23,460 --> 00:00:26,135
+anstatt sich auf die eigentliche Ursache zu konzentrieren.
+
+11
+00:00:26,135 --> 00:00:28,430
+Wenn Sie eine Blase am Fuß haben,
+
+12
+00:00:28,430 --> 00:00:30,490
+kleben Sie ein Pflaster darauf oder
+
+13
+00:00:30,490 --> 00:00:32,750
+tauschen Sie Ihre Schuhe gegen bequemere aus?
+
+14
+00:00:32,750 --> 00:00:35,030
+Die Schuhe sind das Problem, das Sie angehen müssen.
+
+15
+00:00:35,030 --> 00:00:37,190
+Die Blase ist nur ein Symptom.
+
+16
+00:00:37,190 --> 00:00:40,925
+Durch den Wechsel zu anderen Schuhen entstehen keine Blasen mehr.
+
+17
+00:00:40,925 --> 00:00:43,000
+Schauen wir uns zwei Beispiele für die
+
+18
+00:00:43,000 --> 00:00:45,620
+falsche Identifizierung eines Geschäftsproblems an und
+
+19
+00:00:45,620 --> 00:00:48,020
+betrachten wir, wie eine Fehldiagnose
+
+20
+00:00:48,020 --> 00:00:50,240
+zu einer Kaskade von Problemen führen kann,
+
+21
+00:00:50,240 --> 00:00:53,660
+einschließlich verschwendeter Ressourcen, unangemessener Anstrengungen
+
+22
+00:00:53,660 --> 00:00:56,360
+und letztendlich zum Scheitern eines Projekts.
+
+23
+00:00:56,360 --> 00:00:58,820
+Stellen Sie sich zunächst ein Szenario vor, in dem
+
+24
+00:00:58,820 --> 00:01:00,560
+ein großes Pharmaunternehmen
+
+25
+00:01:00,560 --> 00:01:03,320
+mit einem Rückgang der Mitarbeiterproduktivität zu kämpfen hat,
+
+26
+00:01:03,320 --> 00:01:05,580
+was dazu führt,
+
+27
+00:01:05,580 --> 00:01:07,795
+dass ein Arzneimittelzulassungsverfahren immer länger dauert.
+
+28
+00:01:07,795 --> 00:01:10,000
+Eine erste Reaktion könnte
+
+29
+00:01:10,000 --> 00:01:12,100
+die Annahme sein, dass die Automatisierung des Prozesses durch die
+
+30
+00:01:12,100 --> 00:01:13,860
+Erstellung einer Online-Einreichung von
+
+31
+00:01:13,860 --> 00:01:17,035
+Arzneimitteldokumenten die Bearbeitungszeit beschleunigen wird.
+
+32
+00:01:17,035 --> 00:01:21,130
+Ein erfahrener Geschäftsanalyst könnte jedoch feststellen, dass
+
+33
+00:01:21,130 --> 00:01:23,290
+das Hauptproblem nicht in
+
+34
+00:01:23,290 --> 00:01:26,990
+der Produktivität einzelner Personen oder im Prozess selbst liegt,
+
+35
+00:01:26,990 --> 00:01:29,650
+sondern in der Qualität der Dokumentation und den
+
+36
+00:01:29,650 --> 00:01:31,550
+übermäßigen Kontrollen, die zur
+
+37
+00:01:31,550 --> 00:01:33,750
+Erfassung der erforderlichen Informationen erforderlich sind.
+
+38
+00:01:33,750 --> 00:01:35,830
+Die Lösung könnte darin bestehen,
+
+39
+00:01:35,830 --> 00:01:39,510
+eine standardisierte Vorlage für die Arzneimitteldokumentation zu erstellen, um
+
+40
+00:01:39,510 --> 00:01:43,030
+Konsistenz und Vollständigkeit sicherzustellen, und die Durchführung von Workshops
+
+41
+00:01:44,870 --> 00:01:46,950
+zur Schulung der Mitarbeiter im genauen Ausfüllen dieser Vorlagen.
+
+42
+00:01:46,950 --> 00:01:48,370
+Ohne das Eingreifen
+
+43
+00:01:48,370 --> 00:01:50,270
+des Geschäftsanalysten
+
+44
+00:01:50,270 --> 00:01:52,130
+könnte das Unternehmen in diesem Fall
+
+45
+00:01:52,130 --> 00:01:55,030
+Zeit und Geld in Automatisierungsupdates investieren.
+
+46
+00:01:55,030 --> 00:01:57,290
+Dieser falsche Fokus geht nicht auf
+
+47
+00:01:57,290 --> 00:01:59,750
+das eigentliche Problem ein und lenkt
+
+48
+00:01:59,750 --> 00:02:01,990
+Ressourcen ab, die zur Verbesserung der
+
+49
+00:02:01,990 --> 00:02:04,770
+Dokumentation und zur Reduzierung übermäßiger Kontrollen verwendet werden könnten.
+
+50
+00:02:06,250 --> 00:02:09,800
+Betrachten wir für das zweite Beispiel ein aktuelles Projekt aus dem Jahr 1971.
+
+51
+00:02:09,800 --> 00:02:12,730
+In Zusammenarbeit mit der norwegischen Regierung hat
+
+52
+00:02:12,730 --> 00:02:14,610
+die Weltbank
+
+53
+00:02:14,610 --> 00:02:17,750
+ein Projekt ins Leben gerufen, um das Leben der Turkana zu verbessern,
+
+54
+00:02:17,750 --> 00:02:22,050
+einem halbnomadischen Stamm, der am Turkana-See in Kenia lebt.
+
+55
+00:02:22,050 --> 00:02:25,690
+Die Idee des Projekts war, dass die Turkana-Fischer
+
+56
+00:02:25,690 --> 00:02:29,545
+Seefische fangen, die als Nilbarsch und Tilapia bezeichnet werden.
+
+57
+00:02:29,545 --> 00:02:32,490
+Sie würden den gefrorenen Fisch dann in kenianischen Städten verkaufen
+
+58
+00:02:32,490 --> 00:02:36,070
+und ihren Fang auch in andere afrikanische Länder exportieren.
+
+59
+00:02:36,070 --> 00:02:38,560
+Das Programm für gefrorenen Fisch wurde
+
+60
+00:02:38,560 --> 00:02:41,140
+von norwegischen Beratern entwickelt, die erfuhren
+
+61
+00:02:41,140 --> 00:02:43,780
+, dass lokale Fischer diese Fische im
+
+62
+00:02:43,780 --> 00:02:47,020
+Golf von Ferguson und in der nahe gelegenen Lake Turkana Cove gefangen haben.
+
+63
+00:02:47,020 --> 00:02:49,740
+Mit einer Investition von 22 Millionen US-Dollar
+
+64
+00:02:49,740 --> 00:02:53,040
+wurde eine große Fischverarbeitungsanlage errichtet.
+
+65
+00:02:53,040 --> 00:02:54,640
+Die erwarteten Ergebnisse
+
+66
+00:02:54,640 --> 00:02:57,320
+des Projekts waren, dass Arbeitsplätze, die durch
+
+67
+00:02:57,320 --> 00:02:59,380
+Fischerei und Fischverarbeitung geschaffen werden,
+
+68
+00:02:59,380 --> 00:03:02,660
+die Einkommen erhöhen und die lokale Armut verringern würden.
+
+69
+00:03:02,660 --> 00:03:04,795
+Scheint eine großartige Initiative zu sein?
+
+70
+00:03:04,795 --> 00:03:08,240
+Nein. Das Projekt war ein kolossaler Misserfolg.
+
+71
+00:03:08,240 --> 00:03:09,780
+Die Fischverarbeitungsanlage
+
+72
+00:03:09,780 --> 00:03:12,080
+wurde kurz nach der Fertigstellung geschlossen,
+
+73
+00:03:12,080 --> 00:03:15,080
+wodurch die erhebliche Investition wertlos wurde.
+
+74
+00:03:15,080 --> 00:03:18,200
+Das Projekt konzentrierte sich auf die Bekämpfung der lokalen Armut,
+
+75
+00:03:18,200 --> 00:03:20,815
+ein Symptom, nicht das Kernproblem.
+
+76
+00:03:20,815 --> 00:03:23,750
+Die Turkana waren ein halbnomadisches Volk.
+
+77
+00:03:23,750 --> 00:03:26,430
+Sie ernährten sich hauptsächlich
+
+78
+00:03:26,430 --> 00:03:29,055
+von Milch und Fleisch ihrer Rinder und selten von Fischen. Die
+
+79
+00:03:29,055 --> 00:03:31,970
+Fischerei wurde als abwertende Berufung angesehen.
+
+80
+00:03:31,970 --> 00:03:34,030
+Während einige lokale Fischer
+
+81
+00:03:34,030 --> 00:03:35,970
+im Golf von Ferguson Fische fingen,
+
+82
+00:03:35,970 --> 00:03:38,010
+waren dies nur die Einheimischen der Turkana, die
+
+83
+00:03:38,010 --> 00:03:39,790
+kein Vieh besaßen.
+
+84
+00:03:39,790 --> 00:03:41,730
+Ein weiteres unvorhergesehenes Problem
+
+85
+00:03:41,730 --> 00:03:43,750
+war, dass die Fischgefrieranlage
+
+86
+00:03:43,750 --> 00:03:46,010
+mehr Strom benötigte, als
+
+87
+00:03:46,010 --> 00:03:48,450
+im gesamten Bezirk Turkana verfügbar war,
+
+88
+00:03:48,450 --> 00:03:50,930
+und aufgrund der hohen Kühlkosten
+
+89
+00:03:50,930 --> 00:03:53,710
+konnte es sich niemand leisten, den gefrorenen Fisch zu kaufen.
+
+90
+00:03:53,710 --> 00:03:56,050
+Die Umsetzung des Projekts
+
+91
+00:03:56,050 --> 00:03:59,035
+hatte auch andere, noch schwerwiegendere Auswirkungen.
+
+92
+00:03:59,035 --> 00:04:01,460
+Die wohlmeinenden Berater brachten
+
+93
+00:04:01,460 --> 00:04:03,775
+viele der Turkana an das Seeufer,
+
+94
+00:04:03,775 --> 00:04:06,850
+gaben ihnen Boote und brachten ihnen das Fischen bei.
+
+95
+00:04:06,850 --> 00:04:08,880
+Nach dem Scheitern des Projekts
+
+96
+00:04:08,880 --> 00:04:11,620
+hatten diese Menschen keine Mittel mehr, um
+
+97
+00:04:11,620 --> 00:04:14,840
+sich selbst zu versorgen, und mussten sich der Nahrungsmittelhilfe zuwenden, um zu überleben.
+
+98
+00:04:14,840 --> 00:04:18,140
+Das Projekt verschwendete nicht nur eine beträchtliche Geldsumme,
+
+99
+00:04:18,140 --> 00:04:20,120
+sondern verschlimmerte auch die Situation.
+
+100
+00:04:20,120 --> 00:04:22,940
+Wäre eine gründliche Problemanalyse durchgeführt worden,
+
+101
+00:04:22,940 --> 00:04:25,040
+an der alle Beteiligten beteiligt waren,
+
+102
+00:04:25,040 --> 00:04:27,820
+wäre das Projekt niemals als realisierbar angesehen worden.
+
+103
+00:04:27,820 --> 00:04:30,240
+Eine genauere Untersuchung der Situation und die
+
+104
+00:04:30,240 --> 00:04:32,880
+Untersuchung der Machbarkeit der Lösung
+
+105
+00:04:32,880 --> 00:04:35,400
+hätten ergeben, dass die Fischerei
+
+106
+00:04:35,400 --> 00:04:38,380
+saisonal und langfristig nicht nachhaltig war, der
+
+107
+00:04:38,380 --> 00:04:41,680
+Betrieb der Kühlanlage unwirtschaftlich war
+
+108
+00:04:41,680 --> 00:04:44,720
+und die Idee, einen halbnomadischen Stamm
+
+109
+00:04:44,720 --> 00:04:48,095
+zum Fischen zu bewegen, keine praktikable Möglichkeit war.
+
+110
+00:04:48,095 --> 00:04:49,920
+Das Team hätte vermeiden können,
+
+111
+00:04:49,920 --> 00:04:51,740
+Millionen für eine Lösung zu verschwenden,
+
+112
+00:04:51,740 --> 00:04:53,520
+die der kulturellen und
+
+113
+00:04:53,520 --> 00:04:55,980
+wirtschaftlichen Dynamik der Turkana-Bevölkerung widerspricht.
+
+114
+00:04:55,980 --> 00:04:57,920
+Diese beiden Beispiele veranschaulichen
+
+115
+00:04:57,920 --> 00:05:01,420
+die möglichen Folgen einer falschen Identifizierung von Problemen.
+
+116
+00:05:01,420 --> 00:05:03,520
+Egal, ob Sie sich mit den Feinheiten
+
+117
+00:05:03,520 --> 00:05:05,380
+sinkender Produktivität auseinandersetzen oder
+
+118
+00:05:05,380 --> 00:05:07,280
+aus historischen Misserfolgen wie dem
+
+119
+00:05:07,280 --> 00:05:10,100
+Turkana-Projekt lernen, die Botschaft ist klar. Die
+
+120
+00:05:10,100 --> 00:05:13,540
+genaue Problemidentifikation und die Einbindung
+
+121
+00:05:13,540 --> 00:05:15,680
+aller Beteiligten zu Beginn
+
+122
+00:05:15,680 --> 00:05:17,660
+des Projekts sind die Hauptaufgaben
+
+123
+00:05:17,660 --> 00:05:19,040
+des Business Analysten.
+
+124
+00:05:19,040 --> 00:05:20,960
+Ein Projekt ohne
+
+125
+00:05:20,960 --> 00:05:22,620
+eine richtige Problemdefinition in Angriff zu nehmen,
+
+126
+00:05:22,620 --> 00:05:24,930
+ist wie eine Reise ohne Landkarte.
+
+127
+00:05:24,930 --> 00:05:26,760
+Möglicherweise erreichen Sie ein Ziel und stellen
+
+128
+00:05:26,760 --> 00:05:29,160
+fest, dass Sie am falschen Ort sind.
+
+129
+00:05:29,160 --> 00:05:30,580
+Die Fehler, die mit
+
+130
+00:05:30,580 --> 00:05:33,780
+dem Projekt Frozen Fish gemacht wurden, sind zu zahlreich, um sie alle aufzuzählen.
+
+131
+00:05:33,780 --> 00:05:35,520
+Wenn die Analysten
+
+132
+00:05:35,520 --> 00:05:38,660
+eingehender untersucht hätten, wie die Menschen in den Turkana lebten und wie sie die
+
+133
+00:05:38,660 --> 00:05:41,580
+Fischerei als ihre Lebensweise wahrnehmen, und
+
+134
+00:05:41,580 --> 00:05:43,575
+die Annahmen der Weltbank
+
+135
+00:05:43,575 --> 00:05:45,560
+, dass Armut das Kernproblem sei, in Frage gestellt
+
+136
+00:05:45,560 --> 00:05:48,525
+hätten, wäre das Projekt zu einem ganz anderen Ergebnis gekommen.
+
+137
+00:05:48,525 --> 00:05:50,570
+Zusammenfassend lässt sich sagen, dass die
+
+138
+00:05:55,540 --> 00:05:57,010
+Geschäftsanalysten durch die Zusammenarbeit mit allen relevanten Parteien, das Stellen von prüfenden Fragen und das Hinterfragen von Annahmen
+
+139
+00:05:57,010 --> 00:05:59,170
+Einblicke aus verschiedenen Perspektiven gewinnen,
+
+140
+00:05:59,170 --> 00:06:01,350
+versteckte Herausforderungen aufdecken und
+
+141
+00:06:01,350 --> 00:06:03,470
+die komplexe Dynamik
+
+142
+00:06:03,470 --> 00:06:04,910
+des Geschäftsumfelds verstehen können.
+
+143
+00:06:04,910 --> 00:06:08,710
+Diese gründliche Analyse stellt sicher, dass vorgefasste Meinungen
+
+144
+00:06:08,710 --> 00:06:12,850
+oder eingeschränkte Sichtweisen die erkannten Probleme nicht verzerren.
+
+145
+00:06:12,850 --> 00:06:15,710
+Es dient auch als Grundlage für
+
+146
+00:06:15,710 --> 00:06:18,690
+Lösungsvorschläge, bei denen es sich nicht nur um oberflächliche Lösungen handelt,
+
+147
+00:06:18,690 --> 00:06:22,710
+sondern um die richtigen Lösungen, die die richtigen Probleme lösen.

@@ -1,0 +1,415 @@
+1
+00:00:00,000 --> 00:00:08,599
+[MUSIK]
+
+2
+00:00:08,599 --> 00:00:12,027
+I den här videon kommer vi att fokusera på observationernas roll och
+
+3
+00:00:12,027 --> 00:00:14,340
+översättningen av dem till insikter.
+
+4
+00:00:14,340 --> 00:00:18,910
+Så låt oss först ta upp vad skillnaden är mellan en observation och en insikt.
+
+5
+00:00:18,910 --> 00:00:22,360
+När du har genomfört din fältforskning i sammanhanget måste du samla
+
+6
+00:00:22,360 --> 00:00:26,590
+de olika observationerna av vad du såg och hört och förstå allt.
+
+7
+00:00:26,590 --> 00:00:28,710
+En observation är helt enkelt det.
+
+8
+00:00:28,710 --> 00:00:30,530
+Vad du såg och hörde.
+
+9
+00:00:30,530 --> 00:00:33,940
+Med andra ord är observation ett faktum.
+
+10
+00:00:33,940 --> 00:00:38,590
+Så till exempel kastar snabbmatskunder allt skräp i samma
+
+11
+00:00:38,590 --> 00:00:42,330
+soptunna trots att det finns en papperskorg.
+
+12
+00:00:42,330 --> 00:00:43,940
+Detta är en observation.
+
+13
+00:00:43,940 --> 00:00:46,780
+Insikter är å andra sidan det känslomässiga varför.
+
+14
+00:00:46,780 --> 00:00:49,980
+De lagrar observationen med mening.
+
+15
+00:00:49,980 --> 00:00:54,070
+Ett exempel på insikt skulle vara att bristen på tydlighet kring vad man ska göra
+
+16
+00:00:54,070 --> 00:00:58,630
+med olika typer av skräp gör att snabbmatskunden känner sig hjälplös och
+
+17
+00:00:58,630 --> 00:01:00,920
+hur man deltar i återvinningsprogram.
+
+18
+00:01:01,980 --> 00:01:06,350
+Det är viktigt att vara medveten om att observationerna bara är lika värdefulla
+
+19
+00:01:06,350 --> 00:01:09,310
+som de insikter du kan få från dem.
+
+20
+00:01:09,310 --> 00:01:13,250
+Designinnovatören, måste ta dessa observationer och rama
+
+21
+00:01:13,250 --> 00:01:17,020
+in dem, till en berättelse som är både handlingsbar och inspirerande.
+
+22
+00:01:17,020 --> 00:01:19,390
+Så hur kan vi åstadkomma detta?
+
+23
+00:01:19,390 --> 00:01:23,500
+Vi rekommenderar att du organiserar dina observationer i temaskopor.
+
+24
+00:01:23,500 --> 00:01:25,057
+Vilka är de mönster du ser?
+
+25
+00:01:25,057 --> 00:01:28,020
+Finns det konsekventa teman som kommer från användare?
+
+26
+00:01:29,150 --> 00:01:32,910
+Här är sju av de vanligaste och mest användbara teman som du kan använda.
+
+27
+00:01:32,910 --> 00:01:35,490
+Det finns ingen särskild ordning eller preferens.
+
+28
+00:01:35,490 --> 00:01:37,170
+Sätt för beteende.
+
+29
+00:01:37,170 --> 00:01:40,540
+Det här är sätten att se eller göra inom en upplevelse.
+
+30
+00:01:40,540 --> 00:01:45,210
+När du till exempel kör bil kan du vara i ett rusat läge,
+
+31
+00:01:45,210 --> 00:01:47,557
+ett avslappnat läge eller ett multitasking-läge.
+
+32
+00:01:48,700 --> 00:01:51,950
+Strategier är sätt att lösa ett problem.
+
+33
+00:01:51,950 --> 00:01:55,660
+Till exempel plocka upp frukost för att äta i bilen för att spara tid.
+
+34
+00:01:56,790 --> 00:02:00,290
+Aktiviteter är vad människor gör för att nå ett önskat mål.
+
+35
+00:02:00,290 --> 00:02:02,870
+Till exempel, för att få middag på bordet,
+
+36
+00:02:02,870 --> 00:02:05,658
+aktiviteter kan inkludera att göra en inköpslista.
+
+37
+00:02:05,658 --> 00:02:09,130
+Handla, matförberedelse,
+
+38
+00:02:09,130 --> 00:02:13,970
+dukning, förhandla om familjescheman, och listan fortsätter.
+
+39
+00:02:15,040 --> 00:02:19,530
+Värden anger vad människor vill ha av en upplevelse.
+
+40
+00:02:19,530 --> 00:02:22,080
+Så till exempel, låt oss gå tillbaka till middag.
+
+41
+00:02:22,080 --> 00:02:26,020
+Dessa värden kan inkludera hälsa, samhörighet, glädje.
+
+42
+00:02:27,050 --> 00:02:31,296
+Livsstadier är viktiga vändpunkter i ens liv som äktenskap,
+
+43
+00:02:31,296 --> 00:02:34,660
+en bebis, en befordran.
+
+44
+00:02:34,660 --> 00:02:39,530
+Smärtpunkter är problem eller frustrationer som människor upplever.
+
+45
+00:02:39,530 --> 00:02:44,210
+Till exempel kan bristen på en personlig touch i en serviceupplevelse vara att
+
+46
+00:02:45,220 --> 00:02:50,400
+kontrollera bagage, vänta i en oändlig linje och oinformerade anställda.
+
+47
+00:02:51,880 --> 00:02:56,740
+Processsteg är de diskreta åtgärder som människor vidtar för att uppnå ett mål.
+
+48
+00:02:56,740 --> 00:03:01,790
+Till exempel bläddringsalternativ, lägga till saker i din online kundvagn,
+
+49
+00:03:01,790 --> 00:03:06,720
+checka ut, ange betalningsinformation och spåra paketet.
+
+50
+00:03:06,720 --> 00:03:08,590
+Låt oss nu ta en titt på ett par exempel
+
+51
+00:03:08,590 --> 00:03:12,980
+och dekonstruera hur vi övergår från observation till insikt
+
+52
+00:03:12,980 --> 00:03:16,660
+genom att använda ett visst tema för att rama in våra resultat.
+
+53
+00:03:16,660 --> 00:03:21,920
+Exempel ett, vi hade ett teamprojekt för att utveckla nya produkter
+
+54
+00:03:21,920 --> 00:03:24,740
+för att hjälpa människor som är sjuka med förkylning.
+
+55
+00:03:24,740 --> 00:03:27,090
+Temat vi använde var processsteg, eller
+
+56
+00:03:27,090 --> 00:03:29,790
+stegen människor går igenom för att uppnå ett mål.
+
+57
+00:03:30,970 --> 00:03:34,800
+Och vi tänkte på upplevelsen från början till slut av en vanlig förkylning.
+
+58
+00:03:34,800 --> 00:03:40,830
+Vad vi observerade, att ha förkylning har många stadier inklusive diagnos,
+
+59
+00:03:40,830 --> 00:03:43,410
+förnekelse, är du faktiskt sjuk och
+
+60
+00:03:43,410 --> 00:03:47,860
+vidta åtgärder för att lindra symtomen så att du kan ignorera din förkylning.
+
+61
+00:03:47,860 --> 00:03:52,670
+Att kombinera detta med andra observationer vi hade från individer vid olika punkter
+
+62
+00:03:52,670 --> 00:03:57,310
+under upplevelsen av en förkylning ledde till utvecklingen av följande insikt.
+
+63
+00:03:57,310 --> 00:04:01,670
+Människors upplevelse av förkylning består av fyra diskreta steg som
+
+64
+00:04:01,670 --> 00:04:04,840
+var och en har sina egna behov och beteenden.
+
+65
+00:04:04,840 --> 00:04:07,410
+Exempel två, utmaningen för
+
+66
+00:04:07,410 --> 00:04:11,630
+detta projekt var utvecklingen av nya rengöringsprodukter för hemstädning.
+
+67
+00:04:11,630 --> 00:04:14,840
+Temat vi använde var strategier, eller
+
+68
+00:04:14,840 --> 00:04:17,170
+de olika sätten människor använder för att lösa ett problem.
+
+69
+00:04:18,640 --> 00:04:22,400
+Och vi tänkte på upplevelsen och utmaningarna med hemstädning.
+
+70
+00:04:22,400 --> 00:04:24,320
+Vad vi observerade.
+
+71
+00:04:24,320 --> 00:04:28,130
+Under dagen använde människor saker som disktrasor och
+
+72
+00:04:28,130 --> 00:04:32,210
+pappershanddukar för att hantera små röror när de uppstår.
+
+73
+00:04:32,210 --> 00:04:38,150
+Rengöringsprodukter användes mer för planerade evenemang, vilket ledde till insikten.
+
+74
+00:04:38,150 --> 00:04:42,560
+Människor saknar produktverktyg för att stödja opportunistisk eller
+
+75
+00:04:42,560 --> 00:04:47,650
+oplanerad rengöring, vilket sker mycket oftare än planerad rengöring.
+
+76
+00:04:47,650 --> 00:04:52,050
+Genom att använda temastrukturen kan designinnovatörer konstruktivt utveckla
+
+77
+00:04:52,050 --> 00:04:56,190
+insikter på ett sätt som är förankrat i observationsanningar.
+
+78
+00:04:56,190 --> 00:04:59,190
+Som laget alltid kan gå tillbaka och hänvisa till vid behov.
+
+79
+00:05:00,590 --> 00:05:03,720
+Kom ihåg att vi fortfarande inte har kommit med lösningar.
+
+80
+00:05:03,720 --> 00:05:07,540
+Insikter eliminerar helt enkelt ett rikt område av möjligheter
+
+81
+00:05:07,540 --> 00:05:10,430
+som blir språngbrädan för idéer.
+
+82
+00:05:10,430 --> 00:05:12,910
+Att skriva betygsinsikter kan vara utmanande, och
+
+83
+00:05:12,910 --> 00:05:17,760
+Martha Cotton kommer att prata om egenskaperna hos en god insikt.
+
+84
+00:05:17,760 --> 00:05:21,360
+>> Så nu ska vi överväga vad som exakt ger en bra insikt. När du
+
+85
+00:05:21,360 --> 00:05:24,760
+vet att en del av ditt jobb är att sammanställa observationerna och
+
+86
+00:05:24,760 --> 00:05:26,980
+syntetisera fakta till övertygande och
+
+87
+00:05:26,980 --> 00:05:31,480
+intuitiva berättelser, måste du vara medveten om att dessa berättelser är din insikt.
+
+88
+00:05:31,480 --> 00:05:34,890
+Och de måste vara övertygande på flera olika nivåer.
+
+89
+00:05:34,890 --> 00:05:35,740
+En ram för
+
+90
+00:05:35,740 --> 00:05:40,170
+utvecklingen av din berättande insikt skulle vara den enkla akronymen IRA.
+
+91
+00:05:40,170 --> 00:05:41,740
+Det är verkligen ganska praktiskt.
+
+92
+00:05:41,740 --> 00:05:43,800
+Jag, står för intressant.
+
+93
+00:05:43,800 --> 00:05:45,790
+Kallar det uppmärksamhet och rallyar laget?
+
+94
+00:05:47,050 --> 00:05:48,590
+R står för relevant.
+
+95
+00:05:48,590 --> 00:05:50,680
+Ansluter den till användaren?
+
+96
+00:05:50,680 --> 00:05:52,660
+Och A, står för Actionable.
+
+97
+00:05:52,660 --> 00:05:56,310
+Är det generativt när det gäller att utveckla lösningar?
+
+98
+00:05:56,310 --> 00:05:59,650
+Kom ihåg att en robust insikt är ett verktyg.
+
+99
+00:05:59,650 --> 00:06:03,057
+Det belyser ett nytt grepp om ett tidigare oupptäckt eller
+
+100
+00:06:03,057 --> 00:06:07,617
+otillräckligt förstått fenomen och pekar på en tydlig möjlighet.
+
+101
+00:06:07,617 --> 00:06:11,020
+>> Nu när du vet hur du översätter dina observationer och insikter.
+
+102
+00:06:11,020 --> 00:06:12,108
+I nästa video
+
+103
+00:06:12,108 --> 00:06:15,919
+diskuterar vi hur man genererar övertygande idéer från dessa insikter.
+
+104
+00:06:15,919 --> 00:06:22,339
+[MUSIK]

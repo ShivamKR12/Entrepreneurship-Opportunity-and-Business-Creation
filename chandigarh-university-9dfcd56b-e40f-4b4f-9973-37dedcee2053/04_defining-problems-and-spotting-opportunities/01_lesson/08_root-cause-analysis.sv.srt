@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:01,920
+Föreställ dig ett scenario där du
+
+2
+00:00:01,920 --> 00:00:04,260
+löser problemet med ett läckande rör genom att
+
+3
+00:00:04,260 --> 00:00:06,720
+leverera en robotgolvmopp för att
+
+4
+00:00:06,720 --> 00:00:09,860
+bli av med det våta golvet snabbt, nästan omedelbart.
+
+5
+00:00:09,860 --> 00:00:13,220
+Golvet är torrt och du anser att problemet är löst.
+
+6
+00:00:13,220 --> 00:00:15,560
+Men kom du till roten till problemet?
+
+7
+00:00:15,560 --> 00:00:17,480
+Nej. Du har aldrig tagit itu med
+
+8
+00:00:17,480 --> 00:00:19,300
+det verkliga problemet med det läckande röret.
+
+9
+00:00:19,300 --> 00:00:20,940
+Det läcker fortfarande vatten.
+
+10
+00:00:20,940 --> 00:00:23,140
+Har du någonsin hamnat i en situation
+
+11
+00:00:23,140 --> 00:00:25,520
+där du har att göra med ett återkommande problem och
+
+12
+00:00:25,520 --> 00:00:27,340
+det känns som att du bara tar itu med
+
+13
+00:00:27,340 --> 00:00:30,195
+symtomen utan att verkligen komma till kärnfrågan?
+
+14
+00:00:30,195 --> 00:00:32,705
+I den stressiga världen av problemlösning
+
+15
+00:00:32,705 --> 00:00:34,960
+är det lätt att fastna i att behandla
+
+16
+00:00:34,960 --> 00:00:38,270
+symtom snarare än att ta itu med rotproblemen.
+
+17
+00:00:38,270 --> 00:00:41,370
+Men när du försöker lösa ett komplext problem,
+
+18
+00:00:41,370 --> 00:00:44,980
+förstå varför bakom det som är avgörande.
+
+19
+00:00:44,980 --> 00:00:46,560
+I den här videon
+
+20
+00:00:46,560 --> 00:00:49,420
+utforskar du grundorsaksanalysprocessen
+
+21
+00:00:49,420 --> 00:00:52,080
+och en av problemidentifieringsteknikerna,
+
+22
+00:00:52,080 --> 00:00:53,650
+de fem varför.
+
+23
+00:00:53,650 --> 00:00:55,760
+Du kommer att upptäcka hur de kan hjälpa dig att
+
+24
+00:00:55,760 --> 00:00:58,280
+avslöja de djupare lagren av ett problem och
+
+25
+00:00:58,280 --> 00:01:00,580
+gå utöver korrigeringar på ytnivå för att
+
+26
+00:01:00,580 --> 00:01:03,600
+leverera en mer effektiv och varaktig lösning.
+
+27
+00:01:03,600 --> 00:01:06,060
+Låt oss titta på ett verkligt exempel på
+
+28
+00:01:06,060 --> 00:01:07,880
+ett litet men blomstrande företag
+
+29
+00:01:07,880 --> 00:01:10,000
+som stod inför en svår utmaning.
+
+30
+00:01:10,000 --> 00:01:11,860
+Deras försäljning minskade.
+
+31
+00:01:11,860 --> 00:01:15,380
+Försäljningsteamet arbetade outtröttligt för att uppfylla målen.
+
+32
+00:01:15,380 --> 00:01:17,700
+De erbjöds extra bonusar,
+
+33
+00:01:17,700 --> 00:01:21,260
+ytterligare försäljningsträning, och dagliga motiverande samtal.
+
+34
+00:01:21,260 --> 00:01:24,735
+Ändå fortsatte försäljningssiffrorna att sjunka.
+
+35
+00:01:24,735 --> 00:01:28,730
+Ledningen var förvirrad och paniken började sätta in.
+
+36
+00:01:28,730 --> 00:01:32,250
+I ett nödmöte
+
+37
+00:01:32,250 --> 00:01:34,230
+beslutade Jane, VD, att snarare än
+
+38
+00:01:34,230 --> 00:01:36,430
+att försöka gissa vad problemet är,
+
+39
+00:01:36,430 --> 00:01:38,090
+skulle det vara bättre att använda
+
+40
+00:01:38,090 --> 00:01:41,130
+den beprövade och pålitliga grundorsaksanalystekniken
+
+41
+00:01:41,130 --> 00:01:43,970
+för att avslöja orsakerna bakom försäljningsnedgången.
+
+42
+00:01:43,970 --> 00:01:46,330
+Innan vi kontrollerar vad Jane gör nästa,
+
+43
+00:01:46,330 --> 00:01:48,090
+låt oss förstå kärnan i grund
+
+44
+00:01:48,090 --> 00:01:50,565
+orsaksanalys eller RCA.
+
+45
+00:01:50,565 --> 00:01:54,730
+I sin kärna är RCA en strukturerad metod som används för att hitta
+
+46
+00:01:54,730 --> 00:01:56,030
+de bakomliggande orsakerna till
+
+47
+00:01:56,030 --> 00:01:59,205
+ett problem snarare än att bara titta på symtomen.
+
+48
+00:01:59,205 --> 00:02:02,500
+Det handlar om att skala bort lagren av ett problem,
+
+49
+00:02:02,500 --> 00:02:04,640
+identifiera bidragande faktorer
+
+50
+00:02:04,640 --> 00:02:06,380
+och komma till grundorsaken,
+
+51
+00:02:06,380 --> 00:02:09,365
+det grundläggande skälet till att problemet existerar.
+
+52
+00:02:09,365 --> 00:02:11,360
+Låt oss återgå till Janes berättelse.
+
+53
+00:02:11,360 --> 00:02:14,300
+Jane samlade ett mångsidigt team av människor för att
+
+54
+00:02:14,300 --> 00:02:17,520
+ge insikter med hjälp av personal från försäljning,
+
+55
+00:02:17,520 --> 00:02:21,000
+marknadsföring, kundservice, och produktutveckling.
+
+56
+00:02:21,000 --> 00:02:24,405
+Varje medlem tog med sig ett unikt perspektiv.
+
+57
+00:02:24,405 --> 00:02:26,785
+Beväpnade med whiteboards, klister
+
+58
+00:02:26,785 --> 00:02:29,010
+lappar och en beslutsamhet att knäcka fallet,
+
+59
+00:02:29,010 --> 00:02:32,190
+började de på sin grundorsaksanalysresa.
+
+60
+00:02:32,190 --> 00:02:33,790
+Teamet började med att tydligt
+
+61
+00:02:33,790 --> 00:02:36,510
+definiera problemet; minskande försäljning.
+
+62
+00:02:36,510 --> 00:02:38,590
+Men de avstod från
+
+63
+00:02:38,590 --> 00:02:40,930
+att dra slutsatser om orsakerna.
+
+64
+00:02:40,930 --> 00:02:42,650
+Istället fokuserade de på
+
+65
+00:02:42,650 --> 00:02:44,730
+att samla fakta och insikter från
+
+66
+00:02:44,730 --> 00:02:46,950
+många olika källor och började
+
+67
+00:02:46,950 --> 00:02:50,160
+ställa de berömda fem varför frågorna.
+
+68
+00:02:50,160 --> 00:02:52,065
+Varför minskar försäljningen?
+
+69
+00:02:52,065 --> 00:02:54,950
+Eftersom kunderna köper mindre än tidigare.
+
+70
+00:02:54,950 --> 00:02:57,270
+Varför köper kunderna mindre?
+
+71
+00:02:57,270 --> 00:03:00,195
+Eftersom produktkvaliteten har minskat.
+
+72
+00:03:00,195 --> 00:03:02,020
+Varför har produktkvaliteten
+
+73
+00:03:02,020 --> 00:03:05,220
+minskat på grund av materialförändringar?
+
+74
+00:03:05,220 --> 00:03:07,440
+Varför har materialet förändrats?
+
+75
+00:03:07,440 --> 00:03:11,265
+Eftersom priserna ökade kraftigt under de senaste sex månaderna.
+
+76
+00:03:11,265 --> 00:03:14,070
+Varför ökade materialpriserna?
+
+77
+00:03:14,070 --> 00:03:17,740
+Eftersom vi förlängde våra betalningsvillkor till 90 dagar.
+
+78
+00:03:17,740 --> 00:03:19,920
+Genom att upprepade gånger fråga varför
+
+79
+00:03:19,920 --> 00:03:22,840
+teamet avslöjade en grundläggande fråga:
+
+80
+00:03:22,840 --> 00:03:25,420
+En ny förändring av tillverkningsmaterial
+
+81
+00:03:25,420 --> 00:03:28,200
+har påverkat produktkvaliteten negativt.
+
+82
+00:03:28,200 --> 00:03:30,340
+Teamet undersökte vidare effekterna
+
+83
+00:03:30,340 --> 00:03:32,490
+av förändringen i tillverkningsmaterial.
+
+84
+00:03:32,490 --> 00:03:34,880
+De upptäckte att de nya materialen, även om
+
+85
+00:03:34,880 --> 00:03:38,400
+de var kostnadseffektiva, inte uppfyllde de kvalitetsstandarder som
+
+86
+00:03:38,400 --> 00:03:40,480
+förväntades av deras lojala kunder.
+
+87
+00:03:40,480 --> 00:03:43,520
+Det var en bidragande faktor till minskningen av försäljningen.
+
+88
+00:03:43,520 --> 00:03:45,540
+Men genom att undersöka ytterligare upptäck
+
+89
+00:03:45,540 --> 00:03:47,380
+te de orsaken bakom
+
+90
+00:03:47,380 --> 00:03:49,610
+orsaken. En dominoeffekt.
+
+91
+00:03:49,610 --> 00:03:51,720
+Förhandlingar om längre betalningsvillkor
+
+92
+00:03:51,720 --> 00:03:54,280
+orsakade en kraftig ökning av materialpriserna,
+
+93
+00:03:54,280 --> 00:03:55,760
+vilket ledde till en förändring av
+
+94
+00:03:55,760 --> 00:03:58,520
+produktmaterial för att bibehålla vinstmarginalerna,
+
+95
+00:03:58,520 --> 00:04:01,040
+vilket ledde till en minskning av produktkvaliteten,
+
+96
+00:04:01,040 --> 00:04:03,100
+vilket ledde till en minskning av försäljningen.
+
+97
+00:04:03,100 --> 00:04:05,600
+Tillämpningen av rotkostnadsanalys genom
+
+98
+00:04:05,600 --> 00:04:07,220
+fem varför -tekniken
+
+99
+00:04:07,220 --> 00:04:10,620
+avslöjade den verkliga orsaken bakom deras minskande försäljning.
+
+100
+00:04:10,620 --> 00:04:12,800
+Det var inte brist på marknadsföringsinsatser
+
+101
+00:04:12,800 --> 00:04:15,085
+eller en plötslig förändring av konsumentpreferenser,
+
+102
+00:04:15,085 --> 00:04:16,620
+det var den påtagliga frågan i
+
+103
+00:04:16,620 --> 00:04:19,550
+tillverkningsprocessen som påverkade produktkvaliteten.
+
+104
+00:04:19,550 --> 00:04:21,820
+Efter att ha identifierat grund
+
+105
+00:04:21,820 --> 00:04:24,060
+orsaken till problemet och de bidragande faktor
+
+106
+00:04:24,060 --> 00:04:27,220
+erna kan teamet också rekommendera en praktisk lösning.
+
+107
+00:04:27,220 --> 00:04:30,560
+För att återgå till tidigare tillverkningsmaterial och få
+
+108
+00:04:30,560 --> 00:04:32,820
+rabatter för kortare betalningsvillkor
+
+109
+00:04:32,820 --> 00:04:35,100
+eller leta efter alternativa leverantörer.
+
+110
+00:04:35,100 --> 00:04:37,980
+Som ett resultat skulle produktkvaliteten förbättras,
+
+111
+00:04:37,980 --> 00:04:40,060
+kundnöjdheten skulle öka
+
+112
+00:04:40,060 --> 00:04:43,410
+och produktförsäljningen skulle börja klättra igen.
+
+113
+00:04:43,410 --> 00:04:46,500
+Vilka är de viktigaste utgångspunkterna från Janes berättelse?
+
+114
+00:04:46,500 --> 00:04:48,620
+Istället för att fokusera på symtomen gav
+
+115
+00:04:48,620 --> 00:04:51,160
+grundorsaksanalysen teamet
+
+116
+00:04:51,160 --> 00:04:54,570
+möjlighet att identifiera och ta itu med orsaken till problemet.
+
+117
+00:04:54,570 --> 00:04:57,400
+Det tvärfunktionella samarbetet gjorde
+
+118
+00:04:57,400 --> 00:04:58,800
+det möjligt för dem att undersöka frågan
+
+119
+00:04:58,800 --> 00:05:00,440
+ur många olika perspektiv
+
+120
+00:05:00,440 --> 00:05:03,140
+och se till att ingenting förbises.
+
+121
+00:05:03,140 --> 00:05:05,880
+Istället för att förlita sig på antaganden och gis
+
+122
+00:05:05,880 --> 00:05:07,960
+sningar samlade teamet viktiga data
+
+123
+00:05:07,960 --> 00:05:10,280
+om tillverkningsmaterialförändringen,
+
+124
+00:05:10,280 --> 00:05:11,760
+vilket var avgörande för
+
+125
+00:05:11,760 --> 00:05:14,370
+att fastställa grundorsaken till problemet.
+
+126
+00:05:14,370 --> 00:05:17,860
+Berättelsen om minskande försäljning visade oss
+
+127
+00:05:17,860 --> 00:05:21,520
+kraften i grundorsaksanalys och tekniken fem varför.
+
+128
+00:05:21,520 --> 00:05:24,640
+I våra egna liv, både personligen och professionellt, att
+
+129
+00:05:24,640 --> 00:05:26,460
+förstå varför bakom
+
+130
+00:05:26,460 --> 00:05:28,820
+våra utmaningar kan vara nyckeln till att komma
+
+131
+00:05:28,820 --> 00:05:30,480
+till botten av historien och
+
+132
+00:05:30,480 --> 00:05:33,900
+låsa upp effektiva och varaktiga lösningar.

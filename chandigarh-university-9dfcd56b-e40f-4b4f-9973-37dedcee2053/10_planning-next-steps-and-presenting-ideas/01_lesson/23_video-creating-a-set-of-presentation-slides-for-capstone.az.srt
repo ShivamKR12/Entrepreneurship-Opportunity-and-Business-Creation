@@ -1,0 +1,251 @@
+1
+00:00:00,000 --> 00:00:07,223
+[MUSIQI]
+
+2
+00:00:07,223 --> 00:00:11,220
+>> Layihəniz üçün bu mərhələnin ikinci hissəsi üzərində işə başlayaq.
+
+3
+00:00:12,260 --> 00:00:14,680
+Məqsədlərimiz slaydlar
+
+4
+00:00:14,680 --> 00:00:17,750
+yaratmaq və
+
+5
+00:00:17,750 --> 00:00:21,810
+təqdimatınız üçün slaydlar dəsti yaratmaq üçün mini-iş planınız üçün konturunuzdan istifadə etmək üçün əsas təlimatları nəzərdən keçirməkdir.
+
+6
+00:00:22,950 --> 00:00:26,380
+Başlamaq üçün planınızın kontur
+
+7
+00:00:26,380 --> 00:00:29,080
+una baxın və hər əsas başlıq üçün boş bir slayd yaradın.
+
+8
+00:00:30,200 --> 00:00:33,500
+Hələ marketinq və maliyyə bölmələrindən narahat olmayın.
+
+9
+00:00:33,500 --> 00:00:35,740
+Bu barədə daha sonra danışacağıq.
+
+10
+00:00:35,740 --> 00:00:37,150
+Hələlik onları boş qoya bilərsiniz.
+
+11
+00:00:38,770 --> 00:00:42,697
+Sonra hər bölmədə qeyd etmək istədiyiniz əsas məqamları düşünün.
+
+12
+00:00:42,697 --> 00:00:46,430
+Hər bölmə üçün əsas məqamları yazın.
+
+13
+00:00:46,430 --> 00:00:48,220
+İstəsəniz gülləli siyahıdan istifadə edə bilərsiniz, an
+
+14
+00:00:48,220 --> 00:00:52,670
+caq daha çox şəkil istifadə etməyi üstün tutursanız lazım deyil.
+
+15
+00:00:52,670 --> 00:00:57,710
+Bölmə başına üç nöqtədən çox varsa, başqa bir slayd yaradın.
+
+16
+00:00:57,710 --> 00:01:02,390
+Əslində, bir fikir təqdim edən təqdimat üçün buradakı
+
+17
+00:01:02,390 --> 00:01:07,020
+nümunə kimi bir neçə alt nöqtəsi olan slayd başına yalnız bir əsas nöqtəyə sahib olmaq istəyə bilərsiniz.
+
+18
+00:01:09,427 --> 00:01:12,477
+Təqdimatlar üzrə kursumuzda öyrəndiyiniz kimi,
+
+19
+00:01:12,477 --> 00:01:15,840
+slaydların məqsədi fikirlərinizi izah etməyə kömək etməkdir.
+
+20
+00:01:16,950 --> 00:01:21,075
+Slaydların dediklərinizin yerini tutması lazım deyil.
+
+21
+00:01:21,075 --> 00:01:24,326
+Dediklərinizi dəstəkləməlidirlər.
+
+22
+00:01:24,326 --> 00:01:26,087
+Planınızın konturuna baxın və
+
+23
+00:01:26,087 --> 00:01:30,910
+vizual bir kimsə dediklərinizi başa düşməyə necə kömək edə biləcəyini düşünün.
+
+24
+00:01:30,910 --> 00:01:34,138
+Məsələn, məhsulunuz və ya
+
+25
+00:01:34,138 --> 00:01:38,060
+xidmətinizi izah edərkən, yəqin ki, bir diaqram və ya şəkil olmaq yaxşı bir fikirdir.
+
+26
+00:01:39,090 --> 00:01:41,730
+GRAYL su filtrini xatırlayırsınız?
+
+27
+00:01:41,730 --> 00:01:44,460
+Bu kimi bir di
+
+28
+00:01:44,460 --> 00:01:46,340
+aqram göstərə bilsəniz, filtrin necə işlədiyini izah etmək daha asandır.
+
+29
+00:01:48,050 --> 00:01:52,890
+Unutmayın, sadəcə slaydu göstərməzsiniz və buna baxın.
+
+30
+00:01:52,890 --> 00:01:55,580
+Slaydu göstərərdiniz və eyni zamanda izah edərdiniz.
+
+31
+00:01:57,940 --> 00:02:02,460
+İndi hər slaydda etmək istədiyiniz nöqtələrə yenidən baxın.
+
+32
+00:02:02,460 --> 00:02:05,100
+Özünüzdən soruşun, həqiqətən bu mətnə ehtiyacım varmı?
+
+33
+00:02:06,250 --> 00:02:08,900
+Mətnin faydalı olacağına qərar verirsiniz
+
+34
+00:02:08,900 --> 00:02:13,100
+sə və onu saxlamaq istəyirsinizsə, özünüzdən soruşun ki, onu qısaldıra bilərəmmi?
+
+35
+00:02:14,630 --> 00:02:19,620
+Unutmayın ki, cümlələr əvəzinə sadə isim və ya fel ifad
+
+36
+00:02:19,620 --> 00:02:21,870
+ələrindən istifadə etmək ekrandakı mətn miqdarını azalda bilər.
+
+37
+00:02:24,150 --> 00:02:29,480
+Göstərici siyahınız varsa, strukturun ardıcıl olduğundan əmin olun.
+
+38
+00:02:29,480 --> 00:02:34,590
+Yəni ya bütün isim ifadələrini, ya da bütün fel ifadələrini və ya siyahınızd
+
+39
+00:02:34,590 --> 00:02:36,450
+akı bütün sualları istifadə edirsiniz.
+
+40
+00:02:38,720 --> 00:02:40,010
+Daha əvvəl öyrəndiyiniz kimi,
+
+41
+00:02:40,010 --> 00:02:43,920
+slaydlarınızda mətniniz olduqdan sonra oxunabilirlik haqqında düşünün.
+
+42
+00:02:45,170 --> 00:02:50,700
+Şriftin oxumaq üçün kifayət qədər böyük olduğundan əmin olun, şriftin ardıcıl olduğ
+
+43
+00:02:50,700 --> 00:02:53,600
+undan əmin olun, yəni eyni üslub, ölçü və rəng olduğu.
+
+44
+00:02:55,240 --> 00:03:00,830
+İndi təqdimatlar üçün slaydlar yaratanda həmişə vizual dizayna sonuncu gəlirəm.
+
+45
+00:03:00,830 --> 00:03:04,560
+İnsanların çox vaxt sərf edə biləcəyi bir şeydir.
+
+46
+00:03:04,560 --> 00:03:07,700
+Buna görə əvvəlcə məzmunumun hazır olduğumdan əmin olmaq istəyirəm.
+
+47
+00:03:09,010 --> 00:03:14,289
+Bu həftənin mərhələsi üçün son dizaynı hazırda tamamlamağa ehtiyac yoxdur, buna görə sadəcə sadələşdirə bilərsiniz. Bun@@
+
+48
+00:03:15,370 --> 00:03:20,240
+unla belə, bir dizayn yaratmaq istəyirsinizsə, mə
+
+49
+00:03:20,240 --> 00:03:26,080
+tnin arxa planla yaxşı ziddiyyət təşkil etdiyinə əmin olun və slaydların çox məşğul olmadığından əmin olmağı unutmay
+
+50
+00:03:26,080 --> 00:03:28,426
+ın ki, tamaşaçılarınızı yayındırsın.
+
+51
+00:03:30,120 --> 00:03:34,430
+Mətn arasında kifayət qədər ağ və ya boş yeriniz olduğunu yoxlayın
+
+52
+00:03:34,430 --> 00:03:35,880
+ki, daha çox fərqlənsin.
+
+53
+00:03:36,920 --> 00:03:41,250
+Və nəhayət, daxil etmək istə
+
+54
+00:03:41,250 --> 00:03:45,377
+diyiniz fon şəkilləri də daxil olmaqla hər hansı şəkillərin diqqəti söyləmək istədiyinizdən yayındırmadığından əmin olun.
+
+55
+00:03:47,120 --> 00:03:49,790
+Hazırda heç bir animasiya əlavə etməyinizə ehtiyac yoxdur, amma
+
+56
+00:03:49,790 --> 00:03:54,329
+yenə də bunu indi etmək istəyirsinizsə, sadə olduğundan və diqqəti yayındırmayan olduğundan əmin olun.
+
+57
+00:03:55,580 --> 00:03:58,400
+Çox vaxt sadə bir açıqlama animasiyası ən yaxşısıdır.
+
+58
+00:04:00,220 --> 00:04:04,520
+Slaydlarınızı təqdim etdiyiniz zaman kursdakı digər insanlar sizə rəy verəcəklər
+
+59
+00:04:04,520 --> 00:04:07,630
+ki, təqdimat slaydlarınızın təsirli olacağına əmin ola biləsiniz.
+
+60
+00:04:08,700 --> 00:04:11,129
+Slaydlarınıza təkmilləşdirmə üçün rəydən istifadə edin.
+
+61
+00:04:12,510 --> 00:04:14,650
+Uğurlar və slaydlarınızı yaratmaqda əylənin.
+
+62
+00:04:14,650 --> 00:04:18,299
+Və unutmayın, aydın və sadə saxlayın, eyni zamanda əylənin.
+
+63
+00:04:18,299 --> 00:04:23,379
+[MUSIQI]

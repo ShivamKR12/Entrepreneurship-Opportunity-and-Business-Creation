@@ -1,0 +1,931 @@
+1
+00:00:07,380 --> 00:00:09,960
+Hoş geldiniz bayanlar ve baylar, ben Ed Hesse.
+
+2
+00:00:09,960 --> 00:00:13,450
+Ben Jeanne Liedtka'nın meslektaşıyım, Profesör Liedtka ve onunla tasarım düşüncesinde
+
+3
+00:00:13,450 --> 00:00:17,340
+harika zaman geçirdiniz.
+
+4
+00:00:17,340 --> 00:00:20,150
+Tasarım düşüncesi kursunuzun bir sonucu olarak,
+
+5
+00:00:20,150 --> 00:00:24,600
+yeni iş fikirleri bulmanın birçok yolunu öğrendiniz.
+
+6
+00:00:24,600 --> 00:00:28,850
+ve size temel olarak
+
+7
+00:00:28,850 --> 00:00:32,530
+bu fikirlerle ne yapacağınız hakkında bir kavram açıklamak için 15 dakikamız var.
+
+8
+00:00:32,530 --> 00:00:34,260
+Ve ilk slaytımıza bakarsanız,
+
+9
+00:00:34,260 --> 00:00:38,300
+bunun adı Öğrenme Başlatmaları olduğunu göreceksiniz, sonra ne olacak?
+
+10
+00:00:38,300 --> 00:00:40,060
+Ve tüm o ampuller.
+
+11
+00:00:40,060 --> 00:00:43,790
+Bu ampuller, elektrik mühendisliği tartışması değil.
+
+12
+00:00:43,790 --> 00:00:47,710
+Bunların her biri, ampuller bir fikirdir.
+
+13
+00:00:47,710 --> 00:00:48,740
+Peki ne yapıyorsun?
+
+14
+00:00:48,740 --> 00:00:54,670
+İş dünyasındaysanız, hemen tepkiniz, bir fikrim var.
+
+15
+00:00:54,670 --> 00:00:56,830
+Bir fikrim var, bir iş planına ihtiyacım var.
+
+16
+00:00:58,080 --> 00:01:01,250
+Bu sizin geleneksel yaklaşımınız ve açıkçası Bir
+
+17
+00:01:01,250 --> 00:01:04,660
+iş planı yapılacak doğru şey değildir.
+
+18
+00:01:04,660 --> 00:01:05,610
+Neden?
+
+19
+00:01:05,610 --> 00:01:07,880
+Bir iş planı yaptığınızda,
+
+20
+00:01:07,880 --> 00:01:10,620
+finans oluşturmak, varsayımlar yapmak için çok fazla iş yaparsınız
+
+21
+00:01:10,620 --> 00:01:13,460
+ve birçok fikir sizin için yenidir.
+
+22
+00:01:13,460 --> 00:01:18,780
+Ve dışarıda ne olduğunu bilmiyorsun. Bilinmeyene gidiyorsun.
+
+23
+00:01:18,780 --> 00:01:23,890
+Hayır, bilinmeyen'e girdiğinizde, finansal projeksiyonları nasıl yaparsınız?
+
+24
+00:01:23,890 --> 00:01:25,820
+Oh, sen söyle.
+
+25
+00:01:25,820 --> 00:01:30,110
+Varsayımlar uyduruyorsunuz, peki varsayımlar neye dayanıyor?
+
+26
+00:01:30,110 --> 00:01:32,304
+En iyi kararımı diyorsun.
+
+27
+00:01:32,304 --> 00:01:36,970
+Poppycock, onlar tahmin, onlar tahmin.
+
+28
+00:01:36,970 --> 00:01:38,700
+Yani tahminler yaparsınız,
+
+29
+00:01:38,700 --> 00:01:42,470
+varsayımlar yaratırsınız, finansal projeksiyonlar yaratırsınız.
+
+30
+00:01:42,470 --> 00:01:44,350
+Ve finansal projeksiyonlar
+
+31
+00:01:44,350 --> 00:01:47,610
+işletmenizin getiri oranını karşılamadığında ne olur?
+
+32
+00:01:47,610 --> 00:01:49,170
+İster yatırım getirisi, ister
+
+33
+00:01:49,170 --> 00:01:53,130
+varlıkların getirisi, irr,
+
+34
+00:01:53,130 --> 00:01:57,010
+içinde r olan tüm formüller getiri olsun, ya bu getiri oranını yapmazsa?
+
+35
+00:01:57,010 --> 00:01:58,580
+Ne yapıyorsun?
+
+36
+00:01:58,580 --> 00:02:04,180
+İş dünyasındaki en sevdiğim ikinci kelime, sen onları değiştir.
+
+37
+00:02:04,180 --> 00:02:06,240
+Varsayımlarınızı değiştiyorsunuz.
+
+38
+00:02:06,240 --> 00:02:10,020
+Ve onları neye kadar ayarlamaya devam ediyorsun? Sen orana ulaşana kadar.
+
+39
+00:02:10,020 --> 00:02:14,360
+Bence bu süreç zaman kaybı, tam bir aptallık,
+
+40
+00:02:14,360 --> 00:02:15,960
+daha iyi bir yol var.
+
+41
+00:02:15,960 --> 00:02:17,230
+Şimdi iş
+
+42
+00:02:17,230 --> 00:02:20,360
+dünyasında olmayanların, sence bu daha iyi yol nedir?
+
+43
+00:02:20,360 --> 00:02:25,330
+Oh, bakalım, bozuk para çevir. Hayır, bu da iyi bir yol değil.
+
+44
+00:02:27,720 --> 00:02:29,980
+Gidip bir deney yapmalısın.
+
+45
+00:02:29,980 --> 00:02:34,330
+Kaçınız deneyler yaptığınız bir fen dersi aldınız?
+
+46
+00:02:34,330 --> 00:02:37,140
+Bir deneyin amacı nedir?
+
+47
+00:02:37,140 --> 00:02:41,160
+Bir hipotezi test etmek. Hipotez nedir?
+
+48
+00:02:41,160 --> 00:02:44,810
+Bu bir iddia. Belirli bir biçimde bir fikir.
+
+49
+00:02:46,260 --> 00:02:51,180
+Ve buradaki anahtar, hızlı ve ucuz deneyler yapmaktır.
+
+50
+00:02:51,180 --> 00:02:53,830
+Çünkü bir sürü deney yapmak istiyorsunuz.
+
+51
+00:02:53,830 --> 00:02:57,920
+Uzun zaman alırlarsa asla iyi bir fikre sahip olamazdın.
+
+52
+00:02:57,920 --> 00:03:00,770
+Pazara giden yeni bir ürüne asla ulaşamazsınız.
+
+53
+00:03:00,770 --> 00:03:04,710
+Çok uzun deneyler yaptığınız için gerçekten pahalı
+
+54
+00:03:04,710 --> 00:03:08,770
+olsaydı, yeni bir gelir kaynağı bulmadan önce paranız tükenirdi.
+
+55
+00:03:10,990 --> 00:03:14,090
+Yani bu öğrenme lansmanı, ve bu resmi beğendim,
+
+56
+00:03:14,090 --> 00:03:18,050
+öğrenme lansmanında orada bilinmeyene doğru fırlatıyorsun.
+
+57
+00:03:18,050 --> 00:03:21,790
+Ve bir süreç var, nasıl yapılacağıdır.
+
+58
+00:03:21,790 --> 00:03:25,880
+Ve bu süreç,
+
+59
+00:03:25,880 --> 00:03:31,660
+temel müşteri yürütme ve savunabilirlik varsayımlarım neler olduğunu ortaya çıkarmayı içerir.
+
+60
+00:03:31,660 --> 00:03:36,320
+Çünkü çoğu öğrenme lansmanı,
+
+61
+00:03:36,320 --> 00:03:44,530
+müşterinin neye ihtiyaç duyduğunu bulmayı içerdiğinden, o kadar yakıcı ki, birisi bu ihtiyaca cevabınızı satın alacak.
+
+62
+00:03:44,530 --> 00:03:47,020
+Ve çoğu öğrenme lansmanı
+
+63
+00:03:47,020 --> 00:03:50,770
+oraya çıkmayı ve müşterilerle konuşmayı içerir, çok, çok hızlı.
+
+64
+00:03:50,770 --> 00:03:54,530
+Ve sana gösterme sürecine gelene kadar biraz hızlı gideceğim.
+
+65
+00:03:55,560 --> 00:03:59,050
+Peki, öğrenme başlatma süreci nedir?
+
+66
+00:03:59,050 --> 00:04:01,250
+İhtiyacınız olan ilk şey bir hipotezdir.
+
+67
+00:04:02,310 --> 00:04:06,226
+Bilim adamı olmanıza gerek yok. Bir hipotez oluşturmak kolaydır.
+
+68
+00:04:06,226 --> 00:04:16,226
+Bir fikriniz var, bu yüzden fikrin belirli bir müşteri grubuyla ilgili olması gerekiyor.
+
+69
+00:04:18,060 --> 00:04:20,710
+İster bir kişi ister bir grup kişi olsun,
+
+70
+00:04:20,710 --> 00:04:26,020
+umarsınız bu özel sorunu yaşayan çok sayıda müşteri vardır.
+
+71
+00:04:26,020 --> 00:04:27,590
+Yani belirli bir
+
+72
+00:04:27,590 --> 00:04:31,110
+müşteri grubunuz var ve bunun kaşlarını çattığını görüyor musun?
+
+73
+00:04:31,110 --> 00:04:35,620
+Bir acıları var, deneyip çözeceğiniz bir müşteri acısı.
+
+74
+00:04:35,620 --> 00:04:41,860
+Acıya neden olan özel ihtiyaçları var, ve bu ihtiyacı
+
+75
+00:04:41,860 --> 00:04:47,200
+karşılayan veya ihtiyacı rekabetten daha iyi çözen bir fikriniz var.
+
+76
+00:04:47,200 --> 00:04:50,489
+Sen öyle düşünüyorsun. Yani hipotez,
+
+77
+00:04:52,540 --> 00:04:59,340
+Jims ve Janes'in özel bir ihtiyacı var, bunu yapabilmek istiyorlar.
+
+78
+00:04:59,340 --> 00:05:02,960
+Benim fikrim bu ihtiyacı
+
+79
+00:05:02,960 --> 00:05:06,810
+mevcut alternatiflerden daha iyi karşılıyor çünkü boşluğu doldurmak ne olursa olsun.
+
+80
+00:05:08,040 --> 00:05:13,670
+Bu, bir soğanı soyarak paketini açmaya başlamanızı sağlar.
+
+81
+00:05:13,670 --> 00:05:15,430
+Enginarı soymak ve
+
+82
+00:05:15,430 --> 00:05:18,000
+bu yanma ihtiyacının kalbine ulaşmak dediğim şey.
+
+83
+00:05:20,510 --> 00:05:26,170
+Fikrinizin iyi olması için doğru olan ne olmalı?
+
+84
+00:05:26,170 --> 00:05:30,730
+Çünkü bakın, deneysel bir öğrenme lansmanı gerçeği araştırmaktır.
+
+85
+00:05:31,750 --> 00:05:35,120
+Bir öğrenme lansmanının amacı akıllı olduğunuzu kanıtlamak değildir.
+
+86
+00:05:35,120 --> 00:05:39,030
+Bir öğrenme lansmanının amacı, iyi bir fikriniz olduğunu kanıtlamak değildir.
+
+87
+00:05:39,030 --> 00:05:42,000
+Bir öğrenme lansmanının amacı
+
+88
+00:05:42,000 --> 00:05:46,705
+gerçeği elde etmektir ve sonra gerçek varsayımlarınızı onaylar veya
+
+89
+00:05:46,705 --> 00:05:50,579
+onaylamaz.
+
+90
+00:05:51,960 --> 00:05:57,170
+Gerçeğin çok önemli olduğunu görün çünkü çoğu durumda gerçek size para kazandırır.
+
+91
+00:05:57,170 --> 00:06:03,940
+Size zaman kazandırır, çünkü çoğu durumda fikrinizi uyarlayabilir veya değiştirebilirsiniz.
+
+92
+00:06:03,940 --> 00:06:06,460
+Böylece gerçeği çözebilirsin,
+
+93
+00:06:08,630 --> 00:06:14,940
+öyleyse doğru olması gereken ve ben bunlara diyorum, doğrular olmalı, yoksa varsayımlar var. Bu
+
+94
+00:06:14,940 --> 00:06:20,800
+sorunu çözmek için bu acil ihtiyaca sahip olmam için doğru olan şey.
+
+95
+00:06:22,660 --> 00:06:28,110
+O zaman gidip veri almalıyım. Veri, veri arıyorum,
+
+96
+00:06:28,110 --> 00:06:34,530
+fikir aramıyorum, Birinin asılsız tahminini aramıyorum.
+
+97
+00:06:34,530 --> 00:06:36,900
+Ve sorun şu ki, bir fikrin var.
+
+98
+00:06:36,900 --> 00:06:39,350
+Ve bunun harika bir fikir olduğunu kimin düşündüğünü biliyorsun, sen.
+
+99
+00:06:41,280 --> 00:06:45,620
+Sen bir sorunsun, yönetilmek için bir risksin.
+
+100
+00:06:46,690 --> 00:06:50,506
+Çünkü, onay yanlılığı dediğimiz şeye sahipsiniz.
+
+101
+00:06:50,506 --> 00:06:58,540
+Bilinçaltında fikrinizi doğrulayan verileri arayacaksınız.
+
+102
+00:06:59,690 --> 00:07:02,350
+Ve bir dakika içinde bu sorunu nasıl çözdüğünüz hakkında konuşacağız.
+
+103
+00:07:05,620 --> 00:07:08,600
+Bir, hepsinde bir sebep var, çoğunuzda dışarıda.
+
+104
+00:07:08,600 --> 00:07:13,060
+Ben büyürken, bir televizyon programı vardı, Dragnet adında bir dedektif.
+
+105
+00:07:13,060 --> 00:07:16,260
+Sargent Friday baş dedektifti
+
+106
+00:07:16,260 --> 00:07:19,240
+ve dışarı çıkıp araştırıp gerçekleri araştırırdı.
+
+107
+00:07:19,240 --> 00:07:24,580
+Ve derdi ki, sadece gerçekler, efendim, sadece gerçekler, hanımefendi.
+
+108
+00:07:24,580 --> 00:07:27,490
+Bana gerçekleri söyle. Aradığın şey bu.
+
+109
+00:07:27,490 --> 00:07:31,050
+Corning Glass, çok, çok yenilikçi şirket,
+
+110
+00:07:31,050 --> 00:07:34,500
+bu arayışı büyük yalan arayışı olarak adlandırıyor.
+
+111
+00:07:34,500 --> 00:07:36,850
+Dışarıda bizi şaşırtabilecek ne var?
+
+112
+00:07:36,850 --> 00:07:39,890
+Bu onaylamayan gerçeği bulmak istiyoruz.
+
+113
+00:07:41,160 --> 00:07:47,330
+Gerçekleri doğrulamak, temelde size biraz güven veren gerçeklerdir.
+
+114
+00:07:47,330 --> 00:07:49,201
+Fikrin devam etmeye değer olduğunu.
+
+115
+00:07:49,201 --> 00:07:54,702
+Onaylanmayan gerçekler, fikrin o kadar iyi olmadığını söyleyen gerçeklerdir.
+
+116
+00:07:54,702 --> 00:07:56,177
+Şimdi
+
+117
+00:07:56,177 --> 00:07:59,470
+bu doğrulayıcı gerçekleri nasıl ararsınız? Nasıl düşünüyorsun?
+
+118
+00:07:59,470 --> 00:08:01,990
+Bir saniye al.
+
+119
+00:08:03,660 --> 00:08:07,990
+Evet, düşündüğünü duydum, beyninin çalıştığını duydum.
+
+120
+00:08:07,990 --> 00:08:12,780
+Düşünüyorsun, tamam, fikir neden,
+
+121
+00:08:12,780 --> 00:08:16,600
+hangi şartlar altında kötü bir fikir olacak?
+
+122
+00:08:16,600 --> 00:08:22,190
+Fikir, ürün, hizmet hangi koşullar altında satılmayacak?
+
+123
+00:08:22,190 --> 00:08:27,540
+Birisi neden satın almayacak? Ve bunun bir listesini yaparsın,
+
+124
+00:08:27,540 --> 00:08:33,849
+doğrulamayan gerçeklerin ve dışarı çıkarsın, evet yaparsın, ve yasadışı sorulara sorarsın.
+
+125
+00:08:34,910 --> 00:08:41,110
+Bu doğrulayıcı gerçeklerin orada olup olmadığı, tamam mı?
+
+126
+00:08:41,110 --> 00:08:44,830
+Onları ya konuşmada ya da gözlemleyerek ararsınız.
+
+127
+00:08:44,830 --> 00:08:47,050
+Ve sen ve sen Profesör Litka'dan öğreniyorsun.
+
+128
+00:08:47,050 --> 00:08:50,870
+Bu gözlem öğrenmenin önemli bir yoludur.
+
+129
+00:08:52,090 --> 00:08:55,700
+Potansiyel müşterinizin ayakkabılarında yürüyün, tamam mı?
+
+130
+00:08:57,050 --> 00:09:03,390
+Şimdi önemli olan başka bir şey de hepimizin çok önyargılı olması, tamam mı?
+
+131
+00:09:04,460 --> 00:09:10,340
+Farklı fonksiyonel uzmanlıklara sahip insanlar, pazarlama, satış, operasyon,
+
+132
+00:09:11,760 --> 00:09:16,719
+mühendislik, sürece farklı bilgiler getirir.
+
+133
+00:09:17,820 --> 00:09:22,450
+Eğer sen ve ben, herhangi biriniz, Bob, sen dışarıdasın, Jane, sen dışarıdasın.
+
+134
+00:09:22,450 --> 00:09:25,450
+Eğer üçümüz bir takımsak ve dışarı çıkarsak ve bir
+
+135
+00:09:25,450 --> 00:09:31,160
+şey görür ve gözlemlersek, benden farklı bir şey görürsünüz.
+
+136
+00:09:31,160 --> 00:09:36,840
+Çünkü bilişsel süreçlerim
+
+137
+00:09:36,840 --> 00:09:41,850
+inanmadığım veya bilmediğim şeyleri görmemi engelleyecek ve sizinki de aynısını size yapacak.
+
+138
+00:09:41,850 --> 00:09:44,050
+Ve küçük, çeşitli bir
+
+139
+00:09:44,050 --> 00:09:48,250
+ekip istememin nedeni bilişsel körlüğümün seninkinden farklı olması. Bu
+
+140
+00:09:48,250 --> 00:09:50,510
+yüzden hepimiz farklı şeyler göreceğiz ve
+
+141
+00:09:50,510 --> 00:09:52,680
+bu nedenle paylaşmalı ve işbirliği yapmalıyız.
+
+142
+00:09:53,920 --> 00:09:57,730
+Ve takımdaki en sevdiğim kişi şüpheci.
+
+143
+00:09:57,730 --> 00:09:59,910
+Bir şüpheci neden bu kadar önemli?
+
+144
+00:10:02,760 --> 00:10:07,370
+Şüpheci, kendimizi nasıl koruduğumuz, kendimizi
+
+145
+00:10:07,370 --> 00:10:13,540
+doğrulama yanlılığımızdan nasıl koruduğumuz ve doğrulama yanlılığının ne olduğunu söyledim?
+
+146
+00:10:13,540 --> 00:10:19,210
+Fikrimin iyi olduğuna dair kanıt bulmak için bilinçaltı bir ihtiyacım var çünkü bu benim fikrimdi.
+
+147
+00:10:19,210 --> 00:10:22,320
+Bu insan doğası, değiştiremezsiniz.
+
+148
+00:10:22,320 --> 00:10:25,270
+Bu yüzden onu nasıl hafifleteceğinizi de anlayabilirsiniz.
+
+149
+00:10:28,020 --> 00:10:30,090
+Onay yanlılığı hakkında konuştuk.
+
+150
+00:10:31,260 --> 00:10:35,140
+Ne kadar veriye ihtiyacım var ve verilerin kalitesi nedir?
+
+151
+00:10:35,140 --> 00:10:39,620
+Dışarı çıkmadan önce, ekibinizle sohbet etmek en iyisidir.
+
+152
+00:10:40,740 --> 00:10:45,260
+Kaç müşteriyle, potansiyel müşteriyle konuşmamız gerekiyor?
+
+153
+00:10:45,260 --> 00:10:47,840
+Büyük şirketlerle öğrenme lansmanları üzerinde çalıştım.
+
+154
+00:10:47,840 --> 00:10:50,390
+Temelde, onlar,
+
+155
+00:10:53,220 --> 00:10:56,150
+duymak istediklerini söyleyecek bir kişiye sahip olduklarında öğrenmenin başarılı olduğunu düşünüyorlar. Aklımı uçurdu.
+
+156
+00:10:56,150 --> 00:11:00,150
+Tahmin edebileceğiniz gibi, onları sahaya geri gönderdim.
+
+157
+00:11:00,150 --> 00:11:01,090
+Dersimi aldım.
+
+158
+00:11:01,090 --> 00:11:05,770
+Bu yıllar önceydi. Minimum bir sayı
+
+159
+00:11:05,770 --> 00:11:12,300
+belirlersiniz, konuştuğunuz kişilerin yüzdesi, çünkü yeterince büyük bir veri örneğine ihtiyacınız var
+
+160
+00:11:12,300 --> 00:11:18,360
+ve doğru veri kalitesine ihtiyacınız var. Birine sorarsan, Bob, sence
+
+161
+00:11:18,360 --> 00:11:22,280
+Jane'in bu sorunu var mı? Bu iyi bir veri değil.
+
+162
+00:11:22,280 --> 00:11:28,220
+Ne yapmalısın? Jane, asıl sorunun ne?
+
+163
+00:11:28,220 --> 00:11:30,190
+Jane'e bu sorunu olup olmadığını sormuyorsun.
+
+164
+00:11:30,190 --> 00:11:31,293
+Anahtar problemin nedir?
+
+165
+00:11:31,293 --> 00:11:33,600
+Bilgisayarınızla ilgili bir sorununuz mu var? Ekmek
+
+166
+00:11:35,620 --> 00:11:37,860
+kızartma makinenizle ilgili bir sorununuz mu var? Arabanızla ilgili bir sorununuz mu var?
+
+167
+00:11:38,950 --> 00:11:42,360
+Ve bir sohbete başlıyorsun Grup düşünür.
+
+168
+00:11:42,360 --> 00:11:45,770
+Bu yüzden farklı takımlara sahipsiniz. Yani, grup düşüncünüz yok.
+
+169
+00:11:48,910 --> 00:11:50,790
+Varsayımlar dışarı çıkarsa ve
+
+170
+00:11:50,790 --> 00:11:53,820
+öğrenmeye başlarsan, ve gerçekleri toplarsın.
+
+171
+00:11:53,820 --> 00:11:57,230
+Doğru olma olasılıkları daha yüksekse,
+
+172
+00:11:57,230 --> 00:12:00,020
+bunu söylediğime dikkat edin, daha büyük olasılıkla, çünkü doğru olup olmadığını bilmek için yeterli veriye sahip değilsiniz.
+
+173
+00:12:00,020 --> 00:12:02,830
+Aslında, bunun doğru olup olmadığını asla bilemeyeceksin.
+
+174
+00:12:02,830 --> 00:12:07,080
+Daha fazlaysa, çok fazla söylemediğime dikkat edin,
+
+175
+00:12:07,080 --> 00:12:10,840
+doğru olma olasılığı daha yüksek, bir öğrenme lansmanının ikinci aşamasına geçersiniz.
+
+176
+00:12:10,840 --> 00:12:15,540
+Doğru olmaları muhtemel değilse, iki seçeneğin var, tamam mı?
+
+177
+00:12:15,540 --> 00:12:18,270
+Yoldaki çatala gel ve onu al.
+
+178
+00:12:18,270 --> 00:12:20,240
+Çok ünlü akademisyen bunu söyledi, Yogi Berra.
+
+179
+00:12:20,240 --> 00:12:25,730
+Pekala, şaka yapıyorum, o bir, New York Yankees için bir yakalayıcıydı.
+
+180
+00:12:25,730 --> 00:12:31,260
+Pivot yapıyorsun, yani fikrini değiştiriyorsun, değiştiriyorsun ve devam ediyorsun.
+
+181
+00:12:31,260 --> 00:12:36,450
+Ya da fikri bir çöp kutusuna koyarsınız, gerçek bir çöp tenekesi olmasa da,
+
+182
+00:12:36,450 --> 00:12:42,260
+rafa koyduğunuz için inandırır, çünkü yıllar sonra değerli olabilir.
+
+183
+00:12:42,260 --> 00:12:47,830
+Corning, yaptıkları camla Gorilla camı dendiğini öğrendi..
+
+184
+00:12:47,830 --> 00:12:50,120
+Yıllar önce icat edildi.
+
+185
+00:12:50,120 --> 00:12:54,850
+Apple istediğinde büyük yaptı. Yıllarca rafta kaldı. Bu
+
+186
+00:12:57,245 --> 00:13:02,190
+güzel bir resim değil mi? Evet, Kameramanım Kyle şu anda kendini
+
+187
+00:13:02,190 --> 00:13:06,670
+o sahilde görüyor. Tüm fikirler iyi değil.
+
+188
+00:13:08,530 --> 00:13:13,180
+Bir şey öğrendiğiniz sürece bir öğrenme lansmanı başarısız değildir, tamam.
+
+189
+00:13:13,180 --> 00:13:16,740
+Fikirler sahildeki kum gibidir: bol.
+
+190
+00:13:16,740 --> 00:13:19,420
+Bir fikre evlenmeyin.
+
+191
+00:13:19,420 --> 00:13:22,270
+Fikir sen değilsin. Her zaman
+
+192
+00:13:22,270 --> 00:13:23,170
+daha fazla fikir olacak.
+
+193
+00:13:27,140 --> 00:13:30,670
+Büyük bir iğne taşıyıcıyla sonuçlanacak birkaç iyi büyüme girişimi üretmek için çok fazla fikir gerekir.
+
+194
+00:13:30,670 --> 00:13:34,020
+İğne taşıyıcı kelimesini birlikte çalıştığım bir CEO'dan öğrendim.
+
+195
+00:13:34,020 --> 00:13:35,780
+Bana söyleyip durdu; Ed, iğne
+
+196
+00:13:35,780 --> 00:13:38,810
+taşıyıcılara ihtiyacım var, ve kolunu böyle hareket ettirirdi.
+
+197
+00:13:38,810 --> 00:13:42,690
+İğne taşıyıcıları, bu bir iğne taşıyıcı, inovasyon
+
+198
+00:13:42,690 --> 00:13:47,900
+bir olasılık oyunudur, en iyi uygulamalar girişimci
+
+199
+00:13:47,900 --> 00:13:52,280
+öğrenme süreçlerini kullanırken kullanır. Başarısızlığı ucuz ve kişisel olarak ucuz yapın.
+
+200
+00:13:53,440 --> 00:13:55,460
+Bir öğrenme lansmanı işe yaramazsa
+
+201
+00:13:55,460 --> 00:13:58,500
+, öğrendiğiniz sürece, bu bir başarısızlık değildir, hata değildir.
+
+202
+00:13:58,500 --> 00:14:01,090
+Kariyerinize zarar vermemeli ve kendinizi kötü hissetmemelisiniz.
+
+203
+00:14:01,090 --> 00:14:03,480
+Bir şeyler öğrendin, devam et.
+
+204
+00:14:03,480 --> 00:14:06,100
+Deneyleri yapmak için küçük ve çeşitli ekipler oluşturun.
+
+205
+00:14:06,100 --> 00:14:07,980
+Onay yanlılığı azaltın.
+
+206
+00:14:07,980 --> 00:14:10,750
+Verilerin miktarı ve kalitesi konusunda endişelenin.
+
+207
+00:14:10,750 --> 00:14:14,220
+Bu kelimeye bayıldım, üzüldüm. Özgürce konuşma izni.
+
+208
+00:14:14,220 --> 00:14:20,210
+Takımın tüm üyeleri konuşabilir. En iyi inovasyon uygulamaları
+
+209
+00:14:20,210 --> 00:14:26,360
+, sürekli soruyorum, ne biliyorum, ne bilmiyorum?
+
+210
+00:14:27,930 --> 00:14:30,500
+Ne bilmemiz gerekiyor ve nasıl öğreniyoruz?
+
+211
+00:14:30,500 --> 00:14:34,920
+Ve herhangi bir organizasyonda iş hayatınızdan veya hayatınızdan geçerken.
+
+212
+00:14:34,920 --> 00:14:40,050
+Genel olarak hayattan geçerken,
+
+213
+00:14:40,050 --> 00:14:42,500
+kendinize sorabileceğiniz en önemli soru, ne bilmiyorum?
+
+214
+00:14:44,610 --> 00:14:46,200
+Çünkü o zaman
+
+215
+00:14:46,200 --> 00:14:48,140
+hedefinize ulaşmak için ne öğrenmeniz gerektiğini anlayabilirsiniz.
+
+216
+00:14:49,730 --> 00:14:52,520
+İşte süreç, fikrinizi
+
+217
+00:14:52,520 --> 00:14:56,170
+hipoteze koyun, temel varsayımlarınızı çözün.
+
+218
+00:14:56,170 --> 00:14:58,510
+Müşteri, infaz.
+
+219
+00:14:58,510 --> 00:15:05,800
+Bu müşteri. Yürütme, savunulabilirlik ve
+
+220
+00:15:05,800 --> 00:15:09,620
+ölçeklenebilirlik hakkında konuşmadım çünkü bunu her zaman testin sonunda yapıyorum.
+
+221
+00:15:09,620 --> 00:15:14,170
+Temel varsayımlarınıza öncelik verin. Testi tasarla, bahsettiğimiz gibi.
+
+222
+00:15:14,170 --> 00:15:18,120
+Geliştirmeye devam ettiğiniz verileri onaylayarak testi yapın.
+
+223
+00:15:18,120 --> 00:15:21,680
+Onaylamamak, dönersiniz veya rafa koyarsınız.
+
+224
+00:15:22,770 --> 00:15:27,850
+Anladığınız her önemli varsayım, sorumlu kişi kim, takımda kim var.
+
+225
+00:15:27,850 --> 00:15:31,370
+Var olup olmadığını bu gerçeği nasıl anlayacaksın?
+
+226
+00:15:31,370 --> 00:15:34,060
+Ne kadar sürecek ve ne kadara mal olacak?
+
+227
+00:15:34,060 --> 00:15:34,690
+Çoğu öğrenme
+
+228
+00:15:34,690 --> 00:15:37,340
+lansmanı hızlı ve ucuz olabilir.
+
+229
+00:15:38,390 --> 00:15:42,620
+Özetle, bayanlar ve baylar, bana
+
+230
+00:15:42,620 --> 00:15:46,910
+verilen 15 dakika içinde bu fikirle ne yapacağım hakkında bir giriş mi?
+
+231
+00:15:46,910 --> 00:15:52,640
+Test ediyorum, test ediyorum. Git bir sürü test yap, hayat bir testtir.
+
+232
+00:15:52,640 --> 00:15:57,230
+Ben, inovasyon testlerden gelir. Git test yap ve öğren.
+
+233
+00:15:57,230 --> 00:15:58,120
+Çok teşekkür ederim.

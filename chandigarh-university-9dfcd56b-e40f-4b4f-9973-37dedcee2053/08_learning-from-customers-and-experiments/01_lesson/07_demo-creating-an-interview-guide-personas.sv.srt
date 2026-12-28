@@ -1,0 +1,411 @@
+1
+00:00:01,440 --> 00:00:02,080
+I den här videon
+
+2
+00:00:02,080 --> 00:00:05,220
+kommer vi att lära oss hur vi startar vår intervjuguide och vi kommer att titta
+
+3
+00:00:05,220 --> 00:00:10,020
+specifikt på frågorna relaterade till den personliga hypotesen.
+
+4
+00:00:10,020 --> 00:00:13,040
+Som en påminnelse, detta är en guide inte ett frågeformulär.
+
+5
+00:00:13,040 --> 00:00:17,146
+Så det är för att hjälpa dig att ställa bättre frågor om ämnet, kom ihåg
+
+6
+00:00:17,146 --> 00:00:21,911
+hur du vill använda din tid, under den tid du har tillgängligt och
+
+7
+00:00:21,911 --> 00:00:25,526
+det är något du fritt bör iterera på och ändra.
+
+8
+00:00:25,526 --> 00:00:28,680
+Vi kommer att vilja börja med mycket allmänna frågor.
+
+9
+00:00:28,680 --> 00:00:32,870
+Och förresten, du borde ha börjat ämnesintervjun eller
+
+10
+00:00:32,870 --> 00:00:36,080
+inte som fallet kanske med din screeningfråga.
+
+11
+00:00:36,080 --> 00:00:40,670
+Så det här är en enkel, saklig fråga, du kommer att be ämnena att se till att
+
+12
+00:00:40,670 --> 00:00:44,140
+de verkligen hänför sig till din intresseperson.
+
+13
+00:00:44,140 --> 00:00:49,310
+I det här fallet var det, hur många VVS-jobb har du gjort under den senaste månaden.
+
+14
+00:00:51,470 --> 00:00:56,186
+Så den första frågan vi kan ställa här är ganska allmän,
+
+15
+00:00:56,186 --> 00:01:00,048
+som, berätta om att vara VVS-tekniker.
+
+16
+00:01:02,999 --> 00:01:06,050
+Och då kan vi fråga om jobbet.
+
+17
+00:01:06,050 --> 00:01:12,930
+Vad tycker du mest, minst om det?
+
+18
+00:01:12,930 --> 00:01:18,370
+Vad sägs om jobbet är svårt, lätt?
+
+19
+00:01:18,370 --> 00:01:20,030
+Det här är återigen bara anteckningar.
+
+20
+00:01:20,030 --> 00:01:23,510
+Du kommer förmodligen inte att läsa från den här intervjuguiden.
+
+21
+00:01:24,950 --> 00:01:29,060
+Och om vi känner att vi har problem med att få saker från ämnet,
+
+22
+00:01:29,060 --> 00:01:32,080
+kan vi leda dem lite med bara
+
+23
+00:01:32,080 --> 00:01:37,040
+vid denna punkt i sekvensen med något liknande, jag har hört sådant och sådant.
+
+24
+00:01:37,040 --> 00:01:38,443
+Gäller det dig?
+
+25
+00:01:40,945 --> 00:01:45,135
+Då kommer vi att fråga mer specifikt hur deras jobb är,
+
+26
+00:01:45,135 --> 00:01:50,050
+hur en dag i livet är för dem medan de gör dessa VVS-reparationer.
+
+27
+00:01:50,050 --> 00:01:55,158
+Så vi kan fråga något liknande, skulle du säga att
+
+28
+00:01:55,158 --> 00:02:01,486
+du har en specialitet, en viss typ av jobb du gör?
+
+29
+00:02:05,353 --> 00:02:11,195
+Inom VVS-sammanhanget eller så kan vi fråga något liknande,
+
+30
+00:02:11,195 --> 00:02:15,360
+berätta om det senaste jobbet du gjorde.
+
+31
+00:02:15,360 --> 00:02:18,848
+Och som vi diskuterade, det här är något där de förmodligen kommer att säga,
+
+32
+00:02:18,848 --> 00:02:22,290
+ja, jag kan tänka på det här jobbet förra tisdagen, men det var inte typiskt.
+
+33
+00:02:22,290 --> 00:02:23,050
+Det är okej.
+
+34
+00:02:23,050 --> 00:02:28,290
+Du vill bara få dem att börja köra till detaljer just nu, och
+
+35
+00:02:28,290 --> 00:02:31,330
+kompletterande frågor du kanske vill ställa för att få rätt
+
+36
+00:02:31,330 --> 00:02:32,700
+detaljnivå om det.
+
+37
+00:02:32,700 --> 00:02:38,690
+Är saker som, vem mer var inblandad?
+
+38
+00:02:38,690 --> 00:02:41,810
+Sändningen, kunden, det här är saker som kommer att bli ganska
+
+39
+00:02:41,810 --> 00:02:47,090
+viktiga för oss när vi räknar ut hur man utvecklar programvara som standardiserar
+
+40
+00:02:47,090 --> 00:02:49,720
+och automatiserar hur dessa människor arbetar tillsammans.
+
+41
+00:02:49,720 --> 00:02:52,893
+Och vi kan fråga här,
+
+42
+00:02:52,893 --> 00:02:58,260
+vad var svårt, lätt med det jobbet?
+
+43
+00:02:58,260 --> 00:03:01,810
+Eller så kan vi ställa dem normativa frågor som,
+
+44
+00:03:01,810 --> 00:03:05,440
+vilken del av det jobbet kan ha varit, du tror kunde ha gjorts bättre eller
+
+45
+00:03:05,440 --> 00:03:06,860
+vad skulle du ha velat ha haft?
+
+46
+00:03:07,970 --> 00:03:12,050
+Nu kommer vi in i området tänka, se, känna, göra.
+
+47
+00:03:12,050 --> 00:03:16,720
+Så med tankdelen, som du kommer ihåg, kommer vi på spänningen mellan
+
+48
+00:03:16,720 --> 00:03:19,870
+hur de ser saker nu och hur de vill att de ska vara.
+
+49
+00:03:19,870 --> 00:03:23,000
+När vi försöker komma åt spänningen mellan hur saker är och
+
+50
+00:03:23,000 --> 00:03:27,530
+hur de ska vara, något lättare att börja med hur de helst borde vara.
+
+51
+00:03:27,530 --> 00:03:32,308
+Hur ska saker helst göras?
+
+52
+00:03:32,308 --> 00:03:35,779
+Och återigen förhoppningsvis gör vi mot bakgrund av de specifika exemplen
+
+53
+00:03:35,779 --> 00:03:38,530
+som vi har gått igenom sekventiellt tillsammans.
+
+54
+00:03:38,530 --> 00:03:44,790
+Och då kan vi fråga, vi kan få den uppmärksamheten och fråga, hur görs saker nu?
+
+55
+00:03:44,790 --> 00:03:45,748
+Hur är det annorlunda?
+
+56
+00:03:48,272 --> 00:03:49,698
+Med se delen av att tänka
+
+57
+00:03:49,698 --> 00:03:53,870
+, se, känna, göra, försöker vi komma till vad som påverkar deras synvinkel.
+
+58
+00:03:53,870 --> 00:03:55,350
+Varför tänkte de vad de tyckte?
+
+59
+00:03:55,350 --> 00:03:56,553
+Är det diskussioner med kamrater?
+
+60
+00:03:56,553 --> 00:03:58,127
+Saker de läser.
+
+61
+00:03:58,127 --> 00:04:04,227
+Så vi kan fråga dem hur lär du dig om vad som är nytt, vad som händer?
+
+62
+00:04:07,594 --> 00:04:12,733
+Och sedan när vi typ vill komma till vilken av källorna som är mest inflytelserika
+
+63
+00:04:12,733 --> 00:04:17,296
+kan du fråga något liknande, vem tror du gör det bäst?
+
+64
+00:04:17,296 --> 00:04:22,880
+Vems karriär skulle du helst vilja efterlikna?
+
+65
+00:04:25,260 --> 00:04:27,380
+Sedan när vi kommer till fältdelen
+
+66
+00:04:27,380 --> 00:04:32,340
+har vi förhoppningsvis många specifika exempel att prata om till denna punkt så
+
+67
+00:04:32,340 --> 00:04:35,740
+att vi inte bara frågar dem, hur mår du när du gör dessa jobb?
+
+68
+00:04:35,740 --> 00:04:37,170
+Det kommer förmodligen inte att fungera.
+
+69
+00:04:37,170 --> 00:04:42,380
+Att göra detta mot specifika exempel är förmodligen det som är mest effektivt.
+
+70
+00:04:43,720 --> 00:04:47,370
+Så om vi inte redan har gjort det, vill vi ta ett specifikt exempel här.
+
+71
+00:04:47,370 --> 00:04:52,328
+Berätta om förra gången du gjorde en reparation,
+
+72
+00:04:52,328 --> 00:04:56,348
+eller kanske en viss sak hände.
+
+73
+00:04:58,929 --> 00:05:03,921
+Om vi tror att det finns vissa triggers som de relaterar till känslomässigt, och
+
+74
+00:05:03,921 --> 00:05:07,432
+då skulle vi fråga något liknande vad som motiverar dig?
+
+75
+00:05:10,187 --> 00:05:15,045
+Vilka delar av jobbet är mest givande?
+
+76
+00:05:16,518 --> 00:05:20,210
+Eftersom vi vill se till att vi får det som är spännande med jobbet, vad som
+
+77
+00:05:20,210 --> 00:05:23,720
+motiverar dem, vad som demotiverar dem om jobbet.
+
+78
+00:05:25,080 --> 00:05:26,550
+När vi kommer till do-delen,
+
+79
+00:05:26,550 --> 00:05:30,000
+vi vill komma till de faktiska detaljerna som vi bryr oss om.
+
+80
+00:05:30,000 --> 00:05:34,680
+Så vi kan fråga dem, hur många jobb gör du i veckan?
+
+81
+00:05:36,760 --> 00:05:38,310
+Hur många timmar är det?
+
+82
+00:05:40,401 --> 00:05:43,992
+Hur mycket tid att köra?
+
+83
+00:05:43,992 --> 00:05:45,177
+Hur mycket tid?
+
+84
+00:05:47,610 --> 00:05:53,730
+Nu är det bara att nämna här att dessa saker inte är individuella.
+
+85
+00:05:53,730 --> 00:05:58,730
+Du vill se till att du vet allt detta i samband med en holistisk persona.
+
+86
+00:05:58,730 --> 00:06:01,010
+Och när du faktiskt intervjuar ämnena
+
+87
+00:06:01,010 --> 00:06:05,570
+är det verkligen viktigt att ta mycket, mycket detaljerade anteckningar av ett par skäl.
+
+88
+00:06:05,570 --> 00:06:09,760
+Ett, om du känner att du har ett svar på frågan,
+
+89
+00:06:09,760 --> 00:06:12,258
+ja vi vet redan hur många jobb de gör och så vidare.
+
+90
+00:06:12,258 --> 00:06:16,900
+Väl, du kanske upptäcker att det finns betydande variation i personas och
+
+91
+00:06:16,900 --> 00:06:21,590
+du vill titta på förhållandet mellan människor som gör många jobb eller
+
+92
+00:06:21,590 --> 00:06:22,810
+relativt få jobb, och
+
+93
+00:06:22,810 --> 00:06:25,220
+de andra saker som du hörde från dem, det är den första anledningen.
+
+94
+00:06:26,380 --> 00:06:29,804
+Och förmodligen den viktigaste anledningen, varför du vill se till att du
+
+95
+00:06:29,804 --> 00:06:32,312
+åtminstone berör alla dessa saker i varje intervju.
+
+96
+00:06:32,312 --> 00:06:37,195
+Och ta riktigt detaljerade anteckningar är att saker som verkade inte viktiga för
+
+97
+00:06:37,195 --> 00:06:41,840
+dig vid ett tillfälle kan visa sig vara riktigt viktiga när ditt perspektiv
+
+98
+00:06:41,840 --> 00:06:43,520
+på projektet utvecklas.
+
+99
+00:06:43,520 --> 00:06:46,436
+Så det är så vi skulle grova ut dessa intervjuguider och
+
+100
+00:06:46,436 --> 00:06:49,008
+igen precis som många andra saker som vi gör.
+
+101
+00:06:49,008 --> 00:06:52,540
+Vi kommer att upprepa dessa när vi ser vad som fungerar för oss.
+
+102
+00:06:52,540 --> 00:06:56,872
+I nästa video ska vi titta på hur du avslutar intervjuguiden med
+
+103
+00:06:56,872 --> 00:07:01,157
+några frågor som är mer fokuserade specifikt på problemscenarierna.

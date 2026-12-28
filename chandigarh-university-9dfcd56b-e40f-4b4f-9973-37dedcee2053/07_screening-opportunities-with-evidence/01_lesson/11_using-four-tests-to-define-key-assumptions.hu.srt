@@ -1,0 +1,447 @@
+1
+00:00:00,000 --> 00:00:03,900
+Az első lépés ezen az úton a koncepció
+
+2
+00:00:05,640 --> 00:00:08,355
+mögött álló feltételezések azonosítása és megfogalmazása.
+
+3
+00:00:08,355 --> 00:00:10,860
+Ennek során a feltételezések tesztelése arra
+
+4
+00:00:10,860 --> 00:00:12,585
+összpontosít, hogy azonosítsuk, amit
+
+5
+00:00:12,585 --> 00:00:16,770
+fogalmaidnak vagy törő elemeknek nevezünk.
+
+6
+00:00:16,770 --> 00:00:18,110
+Ez nem könnyű.
+
+7
+00:00:18,110 --> 00:00:21,435
+Ez magában foglalja a legfontosabb sebez
+
+8
+00:00:21,435 --> 00:00:23,700
+hetőségek hideg szemléletét.
+
+9
+00:00:23,700 --> 00:00:25,740
+Természetesen, mint újítók,
+
+10
+00:00:25,740 --> 00:00:28,590
+nem akarunk a rossz hírekre összpontosítani, de minél
+
+11
+00:00:28,590 --> 00:00:32,235
+hamarabb talál
+
+12
+00:00:32,235 --> 00:00:34,530
+ja meg a végzetes hibát egy új koncepcióban, annál hamarabb javíthatja a találékonyságával,
+
+13
+00:00:34,530 --> 00:00:36,920
+vagy áttérhet
+
+14
+00:00:36,920 --> 00:00:39,335
+egy ígéretesebb koncepcióhoz.
+
+15
+00:00:39,335 --> 00:00:41,810
+Kezdjük azzal, hogy átvizsgáljuk azokat
+
+16
+00:00:41,810 --> 00:00:43,700
+az alapvető feltételezéseket, amelyektől
+
+17
+00:00:43,700 --> 00:00:46,985
+a javasolt koncepció sikere függ.
+
+18
+00:00:46,985 --> 00:00:50,510
+Ehhez egy sablont adtunk a terepkönyvben.
+
+19
+00:00:50,510 --> 00:00:52,405
+Vessünk egy pillantást erre most.
+
+20
+00:00:52,405 --> 00:00:53,990
+A bal oldali oszlopban
+
+21
+00:00:53,990 --> 00:00:57,770
+látni fogja, hogy négy kulcsfontosságú tesztet azonosítottunk, amelyeket
+
+22
+00:00:57,770 --> 00:00:59,390
+minden életképes új koncepciónak át
+
+23
+00:00:59,390 --> 00:01:02,425
+kell tennie ahhoz, hogy sikeres legyen.
+
+24
+00:01:02,425 --> 00:01:06,860
+Az első és legfontosabb természetesen a felhasználói teszt.
+
+25
+00:01:06,860 --> 00:01:09,880
+Értéktesztnek nevezzük.
+
+26
+00:01:09,880 --> 00:01:12,500
+Ezeket a feltételezéseket tettél arról, hogy a
+
+27
+00:01:12,500 --> 00:01:15,275
+felhasználók miért akarják ezt az új ötletet.
+
+28
+00:01:15,275 --> 00:01:18,785
+Van egy sor feltételezés arról is, hogy azok a partnerek,
+
+29
+00:01:18,785 --> 00:01:20,405
+akiknek segítségére van szükségünk, miért
+
+30
+00:01:20,405 --> 00:01:22,990
+találnak értéket az új koncepciójában. Megállap@@
+
+31
+00:01:22,990 --> 00:01:25,010
+ítottuk, hogy a legtöbb ötlet,
+
+32
+00:01:25,010 --> 00:01:26,610
+amikor új, nem sikerül
+
+33
+00:01:26,610 --> 00:01:30,170
+az értékteszten, és ezért olyan fontos, hogy
+
+34
+00:01:30,170 --> 00:01:32,270
+nagyon alaposan átgondoljuk azokat a
+
+35
+00:01:32,270 --> 00:01:34,310
+feltételezéseket, amelyeket arról teszel, hogy a
+
+36
+00:01:34,310 --> 00:01:36,035
+felhasználók miért akarják azt a
+
+37
+00:01:36,035 --> 00:01:39,325
+csodálatos dolgot, amit létrehoztál.
+
+38
+00:01:39,325 --> 00:01:43,950
+Nyilvánvaló, hogy a kivégzésen is gondolnunk kell.
+
+39
+00:01:44,180 --> 00:01:46,730
+Ahhoz, hogy a
+
+40
+00:01:46,730 --> 00:01:49,430
+terméket valóban eljut
+
+41
+00:01:49,430 --> 00:01:51,350
+tassa ezeknek a remélhetőleg érdeklődő felhasználóknak, a szervezetnek
+
+42
+00:01:51,350 --> 00:01:53,230
+képesnek kell lennie arra, hogy előállítsa azt,
+
+43
+00:01:53,230 --> 00:01:55,280
+ami azt jelenti, hogy vagy a
+
+44
+00:01:57,380 --> 00:02:01,640
+szervezetként már
+
+45
+00:02:01,640 --> 00:02:04,340
+kiépített képességkészlet
+
+46
+00:02:06,290 --> 00:02:08,990
+en belül kell előállíthatónak lennie, vagy keményen el kell gondolnia, hogy kik azok a partnerek, akik segítenek kitölteni a hiányzó képességkészletet.
+
+47
+00:02:08,990 --> 00:02:11,875
+Ezután következik a skálateszt.
+
+48
+00:02:11,875 --> 00:02:14,690
+Az egyik nagy üzenetünk az
+
+49
+00:02:14,690 --> 00:02:16,810
+volt, hogy a nagy nem szép, és
+
+50
+00:02:16,810 --> 00:02:18,800
+hogy sok értel
+
+51
+00:02:18,800 --> 00:02:22,115
+me van kicsiben kezdeni, amikor új üzleti ötleteket keresünk.
+
+52
+00:02:22,115 --> 00:02:24,259
+De csak azért, mert kicsiben kezdünk,
+
+53
+00:02:24,259 --> 00:02:27,160
+még nem jelenti azt, hogy ilyenek akarunk maradni.
+
+54
+00:02:27,160 --> 00:02:30,215
+Legtöbben nagy szervezetekben dolgoznak, és
+
+55
+00:02:30,215 --> 00:02:33,620
+ahhoz, hogy egy ötlet valóban érdekes legyen,
+
+56
+00:02:33,620 --> 00:02:35,720
+képesnek kell lennie arra, hogy
+
+57
+00:02:35,720 --> 00:02:38,675
+elég nagyra nőjön ahhoz, hogy érdekelje a szervezetet.
+
+58
+00:02:38,675 --> 00:02:41,240
+Most ezen a
+
+59
+00:02:41,240 --> 00:02:44,060
+ponton nem fogunk sokat aggódni a léptékvizsgálatok elvégzése miatt.
+
+60
+00:02:44,060 --> 00:02:46,425
+De már
+
+61
+00:02:46,425 --> 00:02:49,235
+el akarjuk kezdeni a gondol
+
+62
+00:02:49,235 --> 00:02:54,220
+kodási folyamatot, hogy ez az ötlet skálázható-e, és ha nem, akkor mi áll az útban.
+
+63
+00:02:54,220 --> 00:02:56,600
+Végül az utolsó tesztet
+
+64
+00:02:56,600 --> 00:02:59,690
+fenntarthatósági tesztnek nevezik.
+
+65
+00:02:59,690 --> 00:03:02,420
+Ez a teszt akkor a legnyilvánvalóbb, ha
+
+66
+00:03:02,420 --> 00:03:04,490
+egy üzleti növekedési projektet vége
+
+67
+00:03:04,490 --> 00:03:06,860
+z, ahol elég egyértelmű, hogy van egy sor versenytárs odakint,
+
+68
+00:03:06,860 --> 00:03:10,240
+és meg kell védenünk előnyünket velük szemben.
+
+69
+00:03:10,240 --> 00:03:12,740
+Azok az ötletek, amelyeket a versenytársak
+
+70
+00:03:12,740 --> 00:03:14,870
+könnyen másolhatnak, vagy amelyeket a versenytársak könnyen akadályozhatnak,
+
+71
+00:03:14,870 --> 00:03:17,570
+csak
+
+72
+00:03:17,570 --> 00:03:21,605
+közel sem olyan vonzóak, mint a védhetőbb ötletek.
+
+73
+00:03:21,605 --> 00:03:23,600
+De még akkor is, ha
+
+74
+00:03:23,600 --> 00:03:26,255
+szociális szektorban dolgozik, vagy belső projektet végez,
+
+75
+00:03:26,255 --> 00:03:28,520
+azt tanácsolom, hogy töltsön egy kis időt a
+
+76
+00:03:28,520 --> 00:03:30,920
+fenntarthatósági teszt elgondolására.
+
+77
+00:03:30,920 --> 00:03:33,500
+Mert amivel versenyez, az
+
+78
+00:03:33,500 --> 00:03:37,280
+az az emberek idejéhez kapcsolódó egyéb lehetőségköltség.
+
+79
+00:03:37,280 --> 00:03:39,365
+Ha új folyamatot vezetsz be, arra kéri az
+
+80
+00:03:39,365 --> 00:03:42,170
+embereket, hogy hagyják abba a tevékenységüket, hagyják
+
+81
+00:03:42,170 --> 00:03:44,450
+abba más alternatívák keresését,
+
+82
+00:03:44,450 --> 00:03:46,400
+és vállaljanak kötelezettséget arra, hogy megváltoztassák
+
+83
+00:03:46,400 --> 00:03:49,660
+viselkedésüket az új folyamat folytatása érdekében.
+
+84
+00:03:49,660 --> 00:03:53,950
+A fenntarthatósági teszt segít átgondolni ezt.
+
+85
+00:03:53,950 --> 00:03:56,840
+Azt is ragaszkodik ahhoz, hogy gondolja át a
+
+86
+00:03:56,840 --> 00:03:59,000
+finanszírozás fenntarthatóságát, függet
+
+87
+00:03:59,000 --> 00:04:01,655
+lenül attól, hogy honnan származik a finanszírozás.
+
+88
+00:04:01,655 --> 00:04:04,850
+Miután azonosította az
+
+89
+00:04:04,850 --> 00:04:06,995
+egyes kategóriákban levont kulcsfontosságú feltételezéseket,
+
+90
+00:04:06,995 --> 00:04:08,180
+akkor elgondolkodhat azon, hogy
+
+91
+00:04:08,180 --> 00:04:12,100
+a tesztelés milyen megközelítése a leginkább értelmes.
+
+92
+00:04:12,100 --> 00:04:14,420
+Valószínű, hogy az értékteszt
+
+93
+00:04:14,420 --> 00:04:16,160
+néhány beszélgetést igényel a
+
+94
+00:04:16,160 --> 00:04:18,170
+felhasználókkal, és végül
+
+95
+00:04:18,170 --> 00:04:21,340
+néhány tényleges valós kísérletet is.
+
+96
+00:04:21,340 --> 00:04:23,810
+Másrészt előfordulhat, hogy
+
+97
+00:04:23,810 --> 00:04:25,850
+már rengeteg jó adat van házon belül, amelyek
+
+98
+00:04:28,010 --> 00:04:30,910
+megmondják, hogy biztos abban, hogy a végrehajtási teszt mögött álló feltételezések igazak.
+
+99
+00:04:30,910 --> 00:04:33,515
+Talán, ha azonban partnerekre támaszkodunk, a
+
+100
+00:04:33,515 --> 00:04:35,300
+végrehajtási tesztek részeként
+
+101
+00:04:35,300 --> 00:04:37,280
+egy kis időt kell fordítanunk velük
+
+102
+00:04:37,280 --> 00:04:39,770
+arról, hogy
+
+103
+00:04:39,770 --> 00:04:43,485
+ez az új ötlet valóban értéket teremt-e számukra.
+
+104
+00:04:43,485 --> 00:04:46,670
+Ennyi, figyelmet fogunk fordítani a
+
+105
+00:04:46,670 --> 00:04:50,630
+négy kulcsfontosságú tesztre, amelyeket minden új koncepciónak át kell tennie. A le@@
+
+106
+00:04:50,630 --> 00:04:54,305
+hető legpontosabban fogjuk kifejteni felté
+
+107
+00:04:54,305 --> 00:04:58,915
+telezéseinket arról, hogy a koncepciónk miért teljesíti ezeket a teszteket.
+
+108
+00:04:58,915 --> 00:05:02,089
+Akkor elgondolkodunk a legjobb kísérlet
+
+109
+00:05:02,089 --> 00:05:03,965
+en, amelyet ehhez elvégezni kell.
+
+110
+00:05:03,965 --> 00:05:08,435
+Gondolkodj, értékes, megvalósítható, skálázható és fenntartható.
+
+111
+00:05:08,435 --> 00:05:11,630
+Ezek az alapvető kérdések, amelyek
+
+112
+00:05:11,630 --> 00:05:15,690
+minden új koncepció vonzerejének azonosításában és tesztelésében járnak.

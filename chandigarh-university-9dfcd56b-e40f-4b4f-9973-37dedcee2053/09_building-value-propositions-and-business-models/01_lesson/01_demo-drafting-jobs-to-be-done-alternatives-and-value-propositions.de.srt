@@ -1,0 +1,307 @@
+1
+00:00:00,000 --> 00:00:02,520
+Schauen wir uns an, wie wir
+
+2
+00:00:02,520 --> 00:00:04,920
+diese Trios von zu erledigenden Aufgaben,
+
+3
+00:00:04,920 --> 00:00:07,259
+Alternativen und Wertvorschlägen
+
+4
+00:00:07,259 --> 00:00:08,430
+skizzieren, so dass wir eine schöne,
+
+5
+00:00:08,430 --> 00:00:10,470
+straffe, fokussierte, für den Kunden irrelevante,
+
+6
+00:00:10,470 --> 00:00:14,025
+und testbare Sichtweise auf das haben, was für
+
+7
+00:00:14,025 --> 00:00:15,720
+unseren Benutzer wirklich wichtig ist, so dass wir sicherstellen, dass wir
+
+8
+00:00:15,720 --> 00:00:17,730
+zu relevanten,
+
+9
+00:00:17,730 --> 00:00:19,710
+fokussierten Benutzergeschichten und von dort aus zu
+
+10
+00:00:19,710 --> 00:00:23,115
+guten, soliden Softwareimplementierungen gelangen, die den Abfall minimieren.
+
+11
+00:00:23,115 --> 00:00:24,900
+Ich bin hier wieder bei
+
+12
+00:00:24,900 --> 00:00:29,580
+der HDD-Vorlage und werde in Kürze für HVAC weitermachen.
+
+13
+00:00:29,580 --> 00:00:33,735
+Eine Aufgabe, die sie in Erwägung gezogen haben, ist die Suche nach
+
+14
+00:00:33,735 --> 00:00:42,130
+HLK-Dokumentation für den Abschluss von Reparaturen und Servicearbeiten.
+
+15
+00:00:42,130 --> 00:00:49,160
+Derzeitige Alternativen sind die Suche nach diesen Dokumenten auf
+
+16
+00:00:49,160 --> 00:00:52,895
+den Websites der Anbieter oder
+
+17
+00:00:52,895 --> 00:00:59,085
+die Nutzung des begrenzten Dokumentensystems, das wir jetzt haben.
+
+18
+00:00:59,085 --> 00:01:02,200
+Unser Nutzenversprechen, auch hier
+
+19
+00:01:02,200 --> 00:01:04,970
+würde ich immer in Form eines überprüfbaren Syllogismus
+
+20
+00:01:04,970 --> 00:01:06,785
+formulieren, so dass es falsifizierbar ist
+
+21
+00:01:06,785 --> 00:01:08,030
+und Sie wissen, wonach Sie suchen.
+
+22
+00:01:08,030 --> 00:01:15,995
+Wenn wir eine Dokumentensammlung erstellen, die
+
+23
+00:01:15,995 --> 00:01:25,765
+diese Handbücher
+
+24
+00:01:25,765 --> 00:01:28,745
+standardisiert und konsolidiert, dann werden die Texte, in denen wir sie verwenden,
+
+25
+00:01:28,745 --> 00:01:34,660
+ihre Zeit vor Ort verkürzen.
+
+26
+00:01:34,660 --> 00:01:38,040
+Da haben wir es. Richtig oder falsch. Es ist spezifisch.
+
+27
+00:01:38,040 --> 00:01:40,500
+Wir wissen, für wen es hypothetisch relevant ist,
+
+28
+00:01:40,500 --> 00:01:42,905
+und wir können Befragungen durchführen, wenn wir
+
+29
+00:01:42,905 --> 00:01:46,130
+vielversprechende, interessante Ergebnisse erhalten,
+
+30
+00:01:46,130 --> 00:01:49,700
+können wir vielleicht zu MVP-Tests übergehen.
+
+31
+00:01:49,700 --> 00:01:52,445
+Nehmen wir noch einen, nur um sicherzugehen.
+
+32
+00:01:52,445 --> 00:01:59,040
+Ich besorge Ersatzteile für einen,
+
+33
+00:02:00,220 --> 00:02:02,630
+das ist ein anderer, den sie erforscht haben.
+
+34
+00:02:02,630 --> 00:02:05,795
+Sie können den Versand anrufen oder eine SMS schicken
+
+35
+00:02:05,795 --> 00:02:12,135
+und als Vermittler mit dem Kunden agieren.
+
+36
+00:02:12,135 --> 00:02:14,800
+Das ist nicht so toll.
+
+37
+00:02:15,140 --> 00:02:24,635
+Wenn wir eine App für die Selbstbedienung bei der Ersatzteilbestellung entwickeln, dann
+
+38
+00:02:24,635 --> 00:02:29,630
+werden die Texte diese App nutzen und
+
+39
+00:02:29,630 --> 00:02:35,575
+die nicht fakturierbare Zeit verringern.
+
+40
+00:02:35,575 --> 00:02:38,730
+Auch hier gilt: Ist das richtig oder falsch?
+
+41
+00:02:38,730 --> 00:02:40,100
+Ich weiß es nicht sofort,
+
+42
+00:02:40,100 --> 00:02:43,205
+aber ich weiß, dass diese Hypothesen spezifisch genug sind, um
+
+43
+00:02:43,205 --> 00:02:45,410
+sie mit Hilfe von Interviews zu validieren oder zu falsifizieren
+
+44
+00:02:45,410 --> 00:02:47,865
+.
+
+45
+00:02:47,865 --> 00:02:51,185
+Wenn wir denken, dass die Vorschläge vielversprechend sind, MVPs.
+
+46
+00:02:51,185 --> 00:02:54,020
+Eine andere kleine taktische Sache, die Sie vielleicht tun möchten,
+
+47
+00:02:54,020 --> 00:02:56,810
+Ich finde es manchmal praktisch, wenn Sie hier
+
+48
+00:02:56,810 --> 00:02:59,870
+auf Lesezeichen einfügen gehen,
+
+49
+00:02:59,870 --> 00:03:01,040
+dann haben Sie
+
+50
+00:03:01,040 --> 00:03:01,910
+einen kleinen Link, den Sie
+
+51
+00:03:01,910 --> 00:03:03,995
+kopieren und in
+
+52
+00:03:03,995 --> 00:03:05,510
+entweder in diesem Dokument oder
+
+53
+00:03:05,510 --> 00:03:08,090
+an einer anderen Stelle einfügen können, wo auch immer Sie arbeiten, z.B.
+
+54
+00:03:08,090 --> 00:03:09,530
+mit Ihren User Stories oder
+
+55
+00:03:09,530 --> 00:03:10,670
+einfach eine Notiz, in der Sie
+
+56
+00:03:10,670 --> 00:03:12,035
+darauf verweisen wollen, z.B.
+
+57
+00:03:12,035 --> 00:03:15,290
+Oftmals geht es bei der Verwendung von
+
+58
+00:03:15,290 --> 00:03:17,390
+diesem Material einfach nur darum,
+
+59
+00:03:17,390 --> 00:03:18,620
+für eine gewisse Ordnung zu sorgen
+
+60
+00:03:18,620 --> 00:03:19,880
+und zwar auf eine Weise, die für alle funktioniert.
+
+61
+00:03:19,880 --> 00:03:21,140
+Das kann in Ihrem speziellen Kontext unterschiedliche Dinge
+
+62
+00:03:21,140 --> 00:03:22,370
+bedeuten,
+
+63
+00:03:22,370 --> 00:03:24,400
+aber es ist ein kurzer Hinweis.
+
+64
+00:03:24,400 --> 00:03:26,180
+Im Allgemeinen denke ich, dass es wichtig ist,
+
+65
+00:03:26,180 --> 00:03:27,970
+dass diese Informationen kundenrelevant sind.
+
+66
+00:03:27,970 --> 00:03:29,390
+Sie sind spezifisch genug, um
+
+67
+00:03:29,390 --> 00:03:31,380
+mit
+
+68
+00:03:31,380 --> 00:03:33,080
+den Tests, über die Sie
+
+69
+00:03:33,080 --> 00:03:35,630
+gelernt haben und die sie verkaufen, validiert oder falsifiziert zu werden.
+
+70
+00:03:35,630 --> 00:03:37,370
+Das ist einfach zu machen. Sie können es am Whiteboard machen.
+
+71
+00:03:37,370 --> 00:03:39,410
+Sie können es sogar in einem lockeren Gespräch
+
+72
+00:03:39,410 --> 00:03:41,630
+machen und müssen es nicht unbedingt gleich abtippen.
+
+73
+00:03:41,630 --> 00:03:43,580
+Ein Tool, das Sie einfach
+
+74
+00:03:43,580 --> 00:03:46,010
+regelmäßig verwenden können, ohne eine große Sache daraus zu machen.
+
+75
+00:03:46,010 --> 00:03:47,540
+Das ist das Wichtige daran,
+
+76
+00:03:47,540 --> 00:03:49,250
+sicherzustellen, dass wir auf einer schönen,
+
+77
+00:03:49,250 --> 00:03:52,860
+soliden Grundlage des Verständnisses für den Kunden aufbauen.

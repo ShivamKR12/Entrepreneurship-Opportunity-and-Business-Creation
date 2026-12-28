@@ -1,0 +1,327 @@
+1
+00:00:01,680 --> 00:00:05,370
+Przyjrzeliśmy się, jak różne pojazdy MVP radzą sobie pod względem głębokości
+
+2
+00:00:05,370 --> 00:00:07,150
+obserwacji i
+
+3
+00:00:07,150 --> 00:00:10,960
+ilości wniosków, jakie są w stanie podać na temat Twojej hipotezy popytu.
+
+4
+00:00:10,960 --> 00:00:16,180
+Innym dobrym sposobem patrzenia na to jest to, że rozumiemy, dlaczego
+
+5
+00:00:16,180 --> 00:00:18,560
+w takim przypadku potrzebujemy dowodów jakościowych, a potem na
+
+6
+00:00:18,560 --> 00:00:21,290
+przykład, Concierge MVP jest dobrym rozwiązaniem. A
+
+7
+00:00:21,290 --> 00:00:25,720
+może naprawdę chcemy po prostu zobaczyć, jakie zachowania
+
+8
+00:00:25,720 --> 00:00:30,660
+demonstruje użytkownik, w którym to przypadku bardziej zależy nam na czym,
+
+9
+00:00:30,660 --> 00:00:33,020
+zwłaszcza jeśli konkretnie wiemy, czego chcemy szukać.
+
+10
+00:00:34,770 --> 00:00:39,592
+Gdy studenci wychodzą, doradcy wychodzą, a ja i oni stworzyliśmy faceta do rozmowy kwalifikacyjnej.
+
+11
+00:00:39,592 --> 00:00:43,970
+Miejmy nadzieję, że najpierw będą pracować nad swoją osobowością, ich problemem lub hipotezą
+
+12
+00:00:43,970 --> 00:00:45,150
+pracy do wykonania.
+
+13
+00:00:45,150 --> 00:00:46,790
+Przeprowadzają wywiady z tematami i
+
+14
+00:00:46,790 --> 00:00:50,160
+większość ludzi nie może oprzeć się pokusie po prostu zadawania tematu.
+
+15
+00:00:50,160 --> 00:00:51,667
+Hej, chcesz kupić to, co próbuję zrobić?
+
+16
+00:00:51,667 --> 00:00:53,774
+I że nie ma w tym nic złego, ale
+
+17
+00:00:53,774 --> 00:00:57,267
+rzeczywistość jest taka, że użytkownicy nie są dobrzy w przewidywaniu swoich przyszłych zachowań, a
+
+18
+00:00:57,267 --> 00:00:59,660
+także powiedzą ci, co chcesz usłyszeć.
+
+19
+00:00:59,660 --> 00:01:03,790
+Jest taka wspaniała historia o Yellow Walkman, w którym
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony zorganizowało grupę fokusową, w której były żółte i czarne walkmany.
+
+21
+00:01:07,060 --> 00:01:09,150
+Myśleli o zrobieniu tego nowego Yellow Walkman lub
+
+22
+00:01:09,150 --> 00:01:11,040
+zastanawiali się, jak
+
+23
+00:01:11,040 --> 00:01:13,660
+zamierzają go sprzedawać i pytali badanych, który wolisz żółty czy czarny?
+
+24
+00:01:13,660 --> 00:01:16,510
+Wszyscy mówili, żółty wygląda świetnie.
+
+25
+00:01:16,510 --> 00:01:18,150
+A potem w drodze dodatkowo,
+
+26
+00:01:18,150 --> 00:01:20,180
+Miałem im zapłacić, aby byli w tej grupie fokusowej.
+
+27
+00:01:20,180 --> 00:01:21,030
+Powiedzieli hej, wiesz co?
+
+28
+00:01:21,030 --> 00:01:23,260
+Możesz mieć odtwarzacza Walkman, możesz mieć żółty lub czarny.
+
+29
+00:01:23,260 --> 00:01:28,560
+Wszyscy wzięli czarną i wynika z tego, że użytkownicy powiedzą
+
+30
+00:01:28,560 --> 00:01:32,520
+Ci, co chcesz usłyszeć, szczególnie jeśli ich sytuacja dochodowa jest niezręczna,
+
+31
+00:01:32,520 --> 00:01:35,060
+którą prawie zawsze są, gdy prowadzisz tego typu badania i
+
+32
+00:01:35,060 --> 00:01:37,400
+że naprawdę potrzebujemy narzędzi Lean Startup.
+
+33
+00:01:37,400 --> 00:01:42,400
+Potrzebujemy jakiegoś rodzaju dowodów, które są wymianą wartości, aby naprawdę wyciągnąć
+
+34
+00:01:42,400 --> 00:01:47,290
+jakiekolwiek użyteczne wnioski na temat naszego popytu lub hipotezy wartości.
+
+35
+00:01:47,290 --> 00:01:48,670
+Jak właściwie to robimy?
+
+36
+00:01:48,670 --> 00:01:51,570
+Zamierzamy przejść przez szablon eksperymentu tutaj.
+
+37
+00:01:51,570 --> 00:01:54,890
+A to jest po prostu ogólny rodzaj listy kontrolnej do
+
+38
+00:01:54,890 --> 00:01:58,230
+przemyślenia, w jaki sposób zamierzasz przeprowadzić jeden z tych eksperymentów.
+
+39
+00:01:59,730 --> 00:02:01,842
+Przede wszystkim chcesz określić, jaką hipotezę ten test.
+
+40
+00:02:01,842 --> 00:02:06,917
+I przyjrzeliśmy się, co to może być z
+
+41
+00:02:06,917 --> 00:02:11,854
+HVAC w pośpiechu przykładach włączonych
+
+42
+00:02:11,854 --> 00:02:17,340
+quizów, ale te rzeczy mają formę,
+
+43
+00:02:17,340 --> 00:02:22,294
+jeśli zrobimy X, to klient zrobi Z.
+
+44
+00:02:22,294 --> 00:02:25,340
+Więc chcemy, aby to nie zawsze musi być format.
+
+45
+00:02:25,340 --> 00:02:29,330
+Ale chcesz się upewnić, że cokolwiek jest twoim wyobrażeniem o przyczynie i skutku i
+
+46
+00:02:29,330 --> 00:02:32,880
+kogo zamierzasz to zrobić, są jasne i
+
+47
+00:02:32,880 --> 00:02:34,360
+nakreślają to tutaj w hipotezie.
+
+48
+00:02:34,360 --> 00:02:37,950
+W przeciwnym razie łatwo jest stracić las przez drzewa, gdy
+
+49
+00:02:37,950 --> 00:02:40,850
+przeglądasz szczegóły tutaj w innym trybie awarii.
+
+50
+00:02:40,850 --> 00:02:45,990
+Widzę, że wiele jest, jeśli wyraźnie sprawdzasz temat, który chcesz w tych testach?
+
+51
+00:02:45,990 --> 00:02:51,236
+Twoje wyniki mogą być bardzo niespójne, ponieważ ma to duże znaczenie,
+
+52
+00:02:51,236 --> 00:02:56,762
+jeśli przeprowadzasz test dla dziadka w porównaniu z gimnazjalistą lub
+
+53
+00:02:56,762 --> 00:03:02,780
+osobą, która siedzi w domu każdej nocy, a nie wychodzi na kolację każdego wieczoru.
+
+54
+00:03:02,780 --> 00:03:07,365
+Jest tu miejsce na zrobienie ogólnych notatek o tym, jak test będzie
+
+55
+00:03:07,365 --> 00:03:12,033
+działał, a następnie chcesz się upewnić, że masz zidentyfikowane kluczowe wskaźniki.
+
+56
+00:03:12,033 --> 00:03:16,196
+I to jest jakakolwiek obserwacja, którą zamierzasz wykorzystać w tej rzeczy,
+
+57
+00:03:16,196 --> 00:03:19,655
+aby podjąć decyzję, czy jest to pozytywna czy
+
+58
+00:03:19,655 --> 00:03:21,910
+negatywna, i to jest następna rzecz tutaj.
+
+59
+00:03:23,410 --> 00:03:26,130
+Jaki jest próg prawdziwego kontra upadku?
+
+60
+00:03:26,130 --> 00:03:31,000
+Załóżmy na przykład, że właśnie przeprowadzasz prosty test AdWords i
+
+61
+00:03:31,000 --> 00:03:34,410
+dobrze jest umieścić linię na piasku i ich porównywalne informacje, które
+
+62
+00:03:34,410 --> 00:03:39,070
+można znaleźć na temat tego, co stanowi porażkę w porównaniu z sukcesem z góry.
+
+63
+00:03:39,070 --> 00:03:41,830
+Nawet jeśli nie jesteś przekonany, praktyczne odkrycie,
+
+64
+00:03:41,830 --> 00:03:45,410
+jest takie, że jeśli nie masz linii w metryce typu piaskowego.
+
+65
+00:03:45,410 --> 00:03:48,380
+Będziesz, bardzo trudno jest nabrać nawyku podejmowania decyzji w ten sposób.
+
+66
+00:03:48,380 --> 00:03:51,130
+Zawsze możesz je ponownie ocenić, ale dobrze jest mieć próg roboczy.
+
+67
+00:03:51,130 --> 00:03:55,450
+Na przykład, możemy powiedzieć dobrze, w przypadku tej kampanii
+
+68
+00:03:55,450 --> 00:03:58,425
+chcemy zobaczyć co najmniej pięcioprocentowy współczynnik klikalności naszej witryny.
+
+69
+00:03:58,425 --> 00:04:03,096
+W przeciwnym razie jest to porażka, będziemy iterować i robić coś innego.
+
+70
+00:04:03,096 --> 00:04:05,460
+Co zrobisz, jeśli wyniki są prawdziwe kontra fałszywe?
+
+71
+00:04:05,460 --> 00:04:07,486
+Bardzo ważne jest, aby to wiedzieć,
+
+72
+00:04:07,486 --> 00:04:11,920
+abyśmy mogli przejść dalej w naszym Pipeline produktu i zastanowić się, co dalej, a
+
+73
+00:04:11,920 --> 00:04:16,477
+jeśli nie znamy możliwości działania tego wyniku, to będzie naprawdę trudno
+
+74
+00:04:16,477 --> 00:04:20,278
+umożliwić celową iterację Agile Analytics w naszej zdolności do
+
+75
+00:04:20,278 --> 00:04:23,929
+podejmowania dobrych decyzji i myślenia o miejscu, do którego chcemy się dostać.
+
+76
+00:04:25,529 --> 00:04:27,930
+I wreszcie jest kilka uwag o tym, ile czasu zajmie to pieniądze?
+
+77
+00:04:27,930 --> 00:04:29,705
+Jak długo potrwa bieg?
+
+78
+00:04:29,705 --> 00:04:34,500
+I to są dobre rzeczy, które należy mieć zarówno do planowania, jak i być może do naszkicowania
+
+79
+00:04:34,500 --> 00:04:37,970
+kilku z nich i zastanowienia się, który z nich chcesz faktycznie uruchomić.
+
+80
+00:04:37,970 --> 00:04:41,270
+Okej, w następnym filmie, przejdziemy przez konkretny przykład tego,
+
+81
+00:04:41,270 --> 00:04:45,190
+abyś mógł zacząć myśleć o tym, jak możesz zastosować to podejście do
+
+82
+00:04:45,190 --> 00:04:47,040
+testowania swojej hipotezy popytu.

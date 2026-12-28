@@ -1,0 +1,555 @@
+1
+00:00:00,500 --> 00:00:05,000
+Xoş gəlmisiniz və sahibkarlar və yenilikçilər üçün bir vasitə olan The Business Model Canvas-a qeydiyyat
+
+2
+00:00:05,000 --> 00:00:07,490
+dan keçdiyiniz üçün təşəkkür edirik.
+
+3
+00:00:07,490 --> 00:00:09,300
+Yenə də bu Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Giriş videosunda görüşdük.
+
+5
+00:00:11,870 --> 00:00:15,120
+Aparıcı təlimatçı olmaqdan zövq və imtiyazım var idi.
+
+6
+00:00:16,280 --> 00:00:19,670
+Müzakirə etdiyimiz kimi, bu proqram korseradır.
+
+7
+00:00:19,670 --> 00:00:21,900
+Layihə əsaslı öyrənmə kursu.
+
+8
+00:00:21,900 --> 00:00:26,850
+Beləliklə, bunun nə deməkdir ki, biz həm öyrənəcəyik, həm də edəcəyik.
+
+9
+00:00:26,850 --> 00:00:27,580
+Beləliklə, işə başlayaq.
+
+10
+00:00:30,700 --> 00:00:34,320
+Biznes modelinin inkişafı ilə bağlı hər hansı yaxşı müzakirənin başlanğıc nöqtəsi biznes modelinin nə olduğu barədə ortaq
+
+11
+00:00:34,320 --> 00:00:37,389
+bir anlayışa sahib olmaqdır. Ən çox satılan
+
+12
+00:00:38,610 --> 00:00:47,800
+Business Model Generation kitabının müəllifləri Alex Osterwalder və Yves Pigneur biznes modelini bir
+
+13
+00:00:47,800 --> 00:00:52,450
+təşkilatın necə yaratdığı, çatdırdığı və dəyəri ələ keçirməsinin əsaslandırması kimi təyin edirlər.
+
+14
+00:00:52,450 --> 00:00:54,920
+Bunu təkrarlayıram.
+
+15
+00:00:54,920 --> 00:00:59,810
+Biznes modeli bir təşkilatın dəyəri necə yaratdığını, çatdırdığını və tut
+
+16
+00:00:59,810 --> 00:01:01,550
+masının əsaslandırmasıdır.
+
+17
+00:01:04,730 --> 00:01:08,750
+Alex və e, bir iş modelinin ən yaxşı şəkildə bir
+
+18
+00:01:08,750 --> 00:01:15,940
+şirkətin müştəriləri qazanmaq və pul qazanmaq niyyətində olduğunun məntiqini göstərən doqquz əsas tikinti bloku vasitəsilə təsvir edilə biləcəyinə inanırlar.
+
+19
+00:01:15,940 --> 00:01:19,520
+Beləliklə, bu səbəbdən iş modeli kətanını icad etdilər.
+
+20
+00:01:20,550 --> 00:01:26,230
+Bu modulda proqrama ümumi baxış və layihənin nəticələri ilə başlayacağıq.
+
+21
+00:01:26,230 --> 00:01:29,810
+Sonra doqqu
+
+22
+00:01:29,810 --> 00:01:32,870
+z tikinti bloku haqqında qısaca danışacağıq və tətbiq tapşırıqlarınızın izahı ilə bitirəcəyik.
+
+23
+00:01:35,170 --> 00:01:37,760
+Beləliklə, sonu nəzərə almaqla başlayaq.
+
+24
+00:01:37,760 --> 00:01:40,510
+Layihənin nəticələri haqqında danışaq. Bu
+
+25
+00:01:40,510 --> 00:01:45,230
+proqramın sonuna qədər
+
+26
+00:01:45,230 --> 00:01:50,260
+bu Coursera proqramının tələbi olan bir səhifəlik iş modeli kətanını tamamlamaq üçün bilik və bacarıqlara sahib olacaqsınız.
+
+27
+00:01:51,280 --> 00:01:57,660
+Həm də yeni iş modelinizi izah edən on dəqiqəlik video təqdimat.
+
+28
+00:01:57,660 --> 00:02:01,680
+Bu ikinci layihənin çatdırılması isteğe bağlıdır, lakin çox tövsiyə olunur.
+
+29
+00:02:01,680 --> 00:02:04,940
+Və proqram boyunca bu nəticələr haqqında daha çox danışacağıq.
+
+30
+00:02:08,720 --> 00:02:13,700
+Sonra, layihənin nəticələrini yerinə yetirmək üçün istifadə edəcəyimiz prosesə nəzər salaq.
+
+31
+00:02:15,170 --> 00:02:18,110
+Hətta 1-ci addımı başlam
+
+32
+00:02:18,110 --> 00:02:21,750
+azdan əvvəl həll etmək və ya həll etmək istədiyimiz problemi müəyyənləşdirməliyik.
+
+33
+00:02:23,070 --> 00:02:27,880
+Bu problemi nəzərə alaraq, 1-ci addım problemi həll etmək və
+
+34
+00:02:27,880 --> 00:02:31,460
+ya problemi həll etmək üçün ən yaxşı şansı olan fikri seçmək olacaq.
+
+35
+00:02:31,460 --> 00:02:35,550
+Ancaq bu proqramın məqsədi
+
+36
+00:02:35,550 --> 00:02:37,110
+ideyanı seçmək üçün təcrübəmizdən və intuisiyamızdan istifadə edəcəkdir.
+
+37
+00:02:38,250 --> 00:02:41,340
+Xahiş edirəm unutmayın ki,
+
+38
+00:02:41,340 --> 00:02:44,510
+bu proqrama yüzlərlə və ya minlərlə insan da gedəcək.
+
+39
+00:02:44,510 --> 00:02:46,990
+Fikrinizi gizli saxlamaq istəyirsin
+
+40
+00:02:46,990 --> 00:02:51,970
+izsə, kurs zamanı istifadə etmək üçün bir təcrübə ideyası seçmək istəyə bilərsiniz.
+
+41
+00:02:51,970 --> 00:02:52,870
+Bu qərarı sizə buraxacağıq.
+
+42
+00:02:54,608 --> 00:02:57,746
+2-ci addımda biz birlikdə
+
+43
+00:02:57,746 --> 00:03:03,630
+biznes modeli kətanından və onun doqquz tikinti blokunundan bələdçimiz kimi istifadə edərək modeli quracağıq. D@@
+
+44
+00:03:03,630 --> 00:03:09,100
+aha əvvəl qeyd edildiyi kimi, bu sizin əsas layihənizdir.
+
+45
+00:03:09,100 --> 00:03:13,590
+Nəhayət, 3-cü addımda
+
+46
+00:03:13,590 --> 00:03:18,180
+ideyamızın niyə vacib olduğunu izah etmək üçün iş modeli kətanından istifadə edəcəyik.
+
+47
+00:03:18,180 --> 00:03:20,790
+Fikir necə həyata keçiriləcək.
+
+48
+00:03:20,790 --> 00:03:26,750
+Və yeni ideyamızı gəlirli bir işə çevirmək üçün hansı mənbələrə ehtiyacımız olacaq.
+
+49
+00:03:29,350 --> 00:03:31,930
+Tamam, doqquz tikinti blokunu qısaca vurğulayaq.
+
+50
+00:03:36,050 --> 00:03:41,200
+Biznes modeli mütəxəssisləri müştəri seqmentlərindən başlamağı tövsiyə edir.
+
+51
+00:03:41,200 --> 00:03:45,220
+Beləliklə, birlikdə müştəri seqmentlərini müəyyən edəcəyik və qaldıracağıq.
+
+52
+00:03:45,220 --> 00:03:48,710
+Tipik olaraq, onlar beş ilə yeddi seqment arasındadır.
+
+53
+00:03:48,710 --> 00:03:50,750
+Bununla birlikdə, bu proqramın məqsədi üçün yalnız bir müş
+
+54
+00:03:50,750 --> 00:03:53,930
+təri seqmenti seçməyinizi məsləhət görürəm.
+
+55
+00:03:53,930 --> 00:03:56,450
+Biznes modeli kətan layihəsi üçün istifadə edəcəyimiz.
+
+56
+00:03:58,160 --> 00:04:01,720
+2 nömrəli tikinti bloku, dəyər təklifləri.
+
+57
+00:04:01,720 --> 00:04:05,220
+Bu tikinti blokunu sonrakı tamamlamaq yaxşıdır.
+
+58
+00:04:05,220 --> 00:04:09,180
+Seçdiyimiz müştəri seqmenti üçün
+
+59
+00:04:09,180 --> 00:04:12,590
+ən vacib olacaq çatdırmaq üçün hansı dəyəri yarada biləcəyimizi müəyyən etməliyik.
+
+60
+00:04:14,360 --> 00:04:15,670
+Kanallar.
+
+61
+00:04:15,670 --> 00:04:18,560
+Necə ünsiyyət quracağımızı müəyyənləşdirməliyik və dəyər təkli
+
+62
+00:04:18,560 --> 00:04:21,469
+flərini müştəri seqmentinə çatdırmalıyıq.
+
+63
+00:04:24,050 --> 00:04:27,980
+4 nömrəli tikinti bloku, müştəri münasibətləri.
+
+64
+00:04:27,980 --> 00:04:29,750
+Bunlar kritikdir.
+
+65
+00:04:29,750 --> 00:04:33,480
+Müştərilər və
+
+66
+00:04:33,480 --> 00:04:37,020
+strateji tərəfdaşlarla dərin etibar və dərin sadiqliyə səbəb olan orijinal münasibətləri necə ən yaxşı şəkildə qura bilərik.
+
+67
+00:04:39,200 --> 00:04:41,270
+Gəlir axınları.
+
+68
+00:04:41,270 --> 00:04:45,560
+Bu, yaratdığımız və çatdırdığımız dəyəri tutmaqla nəzərdə tutulur.
+
+69
+00:04:45,560 --> 00:04:48,460
+Səylərimiz üçün necə ağlabatan pul qazanırıq?
+
+70
+00:04:50,040 --> 00:04:52,830
+6 nömrəli tikinti bloku, Əsas Resurslar.
+
+71
+00:04:53,830 --> 00:04:57,010
+Bu tikinti bloku dəyər təkliflərini çatdırmaq üçün lazım olan aktiv
+
+72
+00:04:57,010 --> 00:04:59,880
+lərə diqqət yetirir.
+
+73
+00:04:59,880 --> 00:05:03,300
+Əsas mənbələr adətən
+
+74
+00:05:03,300 --> 00:05:07,099
+fiziki, insan, intellektual və maliyyə resursları kimi dörd kateqoriyaya bölünür.
+
+75
+00:05:09,810 --> 00:05:12,200
+Sonrakı əsas fəaliyyətlərdir.
+
+76
+00:05:12,200 --> 00:05:17,680
+Bunlar şirkətin uğurla fəaliyyət göstərməsi üçün gördüyü ən vacib tədbirlərdir.
+
+77
+00:05:17,680 --> 00:05:21,900
+Fəaliyyətlərə adətən əməliyyatlar, istehsal, satış və
+
+78
+00:05:21,900 --> 00:05:24,340
+marketinq və maliyyə idarəçiliyi daxildir.
+
+79
+00:05:28,480 --> 00:05:30,240
+Əsas tərəfdaşlıqlar.
+
+80
+00:05:30,240 --> 00:05:33,030
+Bu tikinti bloku çox vacibdir.
+
+81
+00:05:33,030 --> 00:05:38,270
+Bir çox cəhətdən tərəfdaşlıq əksər biznes modellərinin təməl daşına çevrilmişdir.
+
+82
+00:05:38,270 --> 00:05:42,059
+Tərəfdaşlıqlara ümumiyyətlə qeyri-rəqabətli, birgə müəssi
+
+83
+00:05:43,090 --> 00:05:48,420
+sələr arasındakı strateji ittifaqlar və ya ən son zamanlarda müştərilərinizlə birgə dəyər yaratmaq
+
+84
+00:05:51,010 --> 00:05:54,900
+Və son, lakin əlbəttə ki, ən azı xərc quruluşu.
+
+85
+00:05:54,900 --> 00:06:03,880
+Biznes modelimizdə vəd etdiyimiz müştəri dəyəri təklifinin yaradılması və çatdırılması ilə əlaqəli olan bütün xərcləri müəyyən etməliyik.
+
+86
+00:06:06,793 --> 00:06:11,641
+Tamam, indi
+
+87
+00:06:11,641 --> 00:06:12,921
+modul 1-in bir hissəsi olaraq yerinə yetirməli olduğunuz tapşırıqlar haqqında danışaq.
+
+88
+00:06:12,921 --> 00:06:17,710
+Birincisi, müzakirə sahəsində sizd
+
+89
+00:06:17,710 --> 00:06:22,575
+ən suala cavab verməyiniz xahiş ediləcək ki, Biz
+
+90
+00:06:22,575 --> 00:06:25,100
+nes Ideyadan Biznes Modelinə qədər cizgi videoya baxarkən öyrəndiyim ən vacib şey nədir?
+
+91
+00:06:26,140 --> 00:06:30,410
+Yenə də bu video biznes ideyasından biznes modelinə adlanır.
+
+92
+00:06:30,410 --> 00:06:36,850
+Bu videoda, altı seriyadakı digərləri kimi şirkət tərəfindən istehsal
+
+93
+00:06:36,850 --> 00:06:41,800
+edilmiş və Copemen fondu vasitəsilə bizə təqdim edilmişdir.
+
+94
+00:06:41,800 --> 00:06:44,650
+Bu tapşırığı artıq yerinə yetirmiş ola bilərsiniz.
+
+95
+00:06:44,650 --> 00:06:48,120
+Əgər yoxsa bir addım geri qayıdın və o videoya baxın
+
+96
+00:06:48,120 --> 00:06:49,500
+və nə öyrəndiyim suala cavab verin.
+
+97
+00:06:50,870 --> 00:06:57,110
+Sonrakı işiniz müraciət tapşırıqları adlandırdığım şeyi həll etməkdir.
+
+98
+00:06:57,110 --> 00:07:00,810
+1 nömrəli tapşırıq probleminizi müəyyənləşdirməkdir.
+
+99
+00:07:00,810 --> 00:07:03,260
+Hansı problem və ya problemi həll etmək istəyirsiniz?
+
+100
+00:07:04,390 --> 00:07:08,840
+Və xatırlamaq vacibdir ki
+
+101
+00:07:08,840 --> 00:07:16,870
+, araşdırmalar bizə dünyanın ən uğurlu sahibkarları və yenilikçiləri adətən dərin ehtirası olduqları bir problem seçdiklərini söyləyir.
+
+102
+00:07:16,870 --> 00:07:19,710
+Beləliklə, bu mərhələdə bu barədə düşünmək istəyə bilərsiniz, bəlkə də
+
+103
+00:07:19,710 --> 00:07:24,180
+fasilə düyməsini basıb bir neçə dəqiqə düşünə bilərsiniz həqiqətən nəyə inanırsınız?
+
+104
+00:07:24,180 --> 00:07:26,280
+Həqiqətən hansı problemə həvəsliyirsiniz?
+
+105
+00:07:29,010 --> 00:07:31,310
+Bu tapşırığı başa vurduqdan sonra.
+
+106
+00:07:31,310 --> 00:07:35,260
+2 nömrəli tapşırıq çağırış bəyanatını yazmaqdır.
+
+107
+00:07:36,710 --> 00:07:42,130
+Sizin məsuliyyətinizin
+
+108
+00:07:42,130 --> 00:07:45,210
+biznes modeli kətanını qurarkən sizə rəhbərlik edəcək qısa bir cümlə çağırış bəyanatı yazmaqdır.
+
+109
+00:07:46,540 --> 00:07:49,269
+Bu kursun məqsədi ilə əvvəllər tövsiyə etdiyim kimi.
+
+110
+00:07:50,410 --> 00:07:53,930
+Çağırış bəyanatını bir sual olaraq ifadə etməyinizi tövsiyə edərdim,
+
+111
+00:07:53,930 --> 00:07:54,950
+məsələn, necə edə bilərik?
+
+112
+00:07:54,950 --> 00:07:58,420
+Və növbəti slaydda sizə bir nümunə verəcəyəm.
+
+113
+00:08:00,490 --> 00:08:04,420
+Və sonra 3 nömrəli tapşırıq ideyanızı və ya
+
+114
+00:08:04,420 --> 00:08:05,500
+prototip həllinizi müəyyənləşdirməkdir.
+
+115
+00:08:05,500 --> 00:08:09,900
+Bu kursun məqsədi ilə indi ilkin bir fikir və ya bir həll seçmək üçün təcrübəni
+
+116
+00:08:09,900 --> 00:08:12,619
+zdən və intuisiyanızdan istifadə edin.
+
+117
+00:08:13,830 --> 00:08:17,970
+Bununla birlikdə, əksər sahibkarların bildiyi kimi, real dünyada
+
+118
+00:08:17,970 --> 00:08:22,750
+ideyanızı seçməzdən əvvəl adətən dərin kəşf işləri görməyə çox vaxt sərf edirsiniz.
+
+119
+00:08:22,750 --> 00:08:24,220
+Ancaq bu kursun məqsədi üçün ən yaxşı
+
+120
+00:08:24,220 --> 00:08:26,630
+işləyəcəyini düşündüyünüz bir fikir seçəcəksiniz.
+
+121
+00:08:33,360 --> 00:08:37,855
+Bu coursera kursunun bir hissəsi olaraq bir layihəni tamamlamağınız tələb olunduğundan, bir
+
+122
+00:08:37,855 --> 00:08:41,340
+layihəni də tamamlamağımın ədalətli olacağını düşündüm.
+
+123
+00:08:42,980 --> 00:08:51,210
+Giriş videosunda qeyd etdiyim kimi, işlədiyim Kennesaw Dövlət Universitetində 34.000 tələbə var və
+
+124
+00:08:51,210 --> 00:08:54,470
+biz ABŞ-da ən sürətlə inkişaf edən universitetlərdən biriyik.
+
+125
+00:08:56,350 --> 00:08:58,520
+Nəyə həvəsliyik?
+
+126
+00:08:58,520 --> 00:09:04,930
+Biz tələbələrə praktik işə hazır bilik və bacarıqlar təqdim etməyə həvəsliyik.
+
+127
+00:09:06,790 --> 00:09:07,720
+Bizim problemimiz nədir?
+
+128
+00:09:08,980 --> 00:09:13,729
+Kampusda bu qədər tələbə və məhdud sayda karyera planlaşdırma məsləhətçisi ilə
+
+129
+00:09:15,020 --> 00:09:20,190
+hər
+
+130
+00:09:20,190 --> 00:09:23,220
+il 34.000 tələbəyə xəyallarının iş və karyera tapmasına necə effektiv kömək edə bilərik?
+
+131
+00:09:26,420 --> 00:09:28,410
+İlkin fikrimiz nədir?
+
+132
+00:09:29,800 --> 00:09:34,990
+Karyera məşqçilərinə
+
+133
+00:09:34,990 --> 00:09:46,070
+girişi də özündə cəmləşdirən innovativ gamifikasiya platformasından istifadə edərək araşdırma təsdiqlənmiş karyera planlaşdırma bilik və bacarıqları təqdim edən Karyera Hazırlığı proqramı hazırlamaq istəyən bir komandamız var.
+
+134
+00:09:46,070 --> 00:09:47,400
+Bu bizim ilkin fikrimizdir.
+
+135
+00:09:49,960 --> 00:09:52,560
+Tamam, indi sənin növbədir. Həmyaşıdların
+
+136
+00:09:52,560 --> 00:09:56,550
+nəzərdən keçirilməsi adlanan növbəti hissədə tapşırığınız çağırış bəyanat
+
+137
+00:09:56,550 --> 00:10:00,850
+ınızı yazmaqdır və unutmayın ki, bu proqramın bir hissəsi olaraq çağırış bəyanat
+
+138
+00:10:00,850 --> 00:10:03,440
+ınız həmyaşıdların nəzərdən keçirilməsi üçün əlçatan olacaq.
+
+139
+00:10:04,570 --> 00:10:09,235
+Beləliklə, uğurlar və 2-ci modulun əvvəlində yenidən bir araya gələcəyik.

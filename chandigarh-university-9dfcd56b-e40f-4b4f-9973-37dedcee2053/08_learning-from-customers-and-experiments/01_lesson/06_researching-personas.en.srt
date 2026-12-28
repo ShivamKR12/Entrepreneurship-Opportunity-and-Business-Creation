@@ -1,0 +1,804 @@
+1
+00:00:00,337 --> 00:00:04,644
+In the last video, we talked about
+thinking of your personas and
+
+2
+00:00:04,644 --> 00:00:07,775
+your problem scenarios
+as hypothesis areas.
+
+3
+00:00:07,775 --> 00:00:11,803
+So these are never things were
+going to be 100% right about but
+
+4
+00:00:11,803 --> 00:00:16,591
+if we continue to try and improve them,
+we're going to be doing vastly better
+
+5
+00:00:16,591 --> 00:00:20,400
+than the alternative or
+probably most of our competitors.
+
+6
+00:00:20,400 --> 00:00:24,470
+So here we're going to look at
+specifically the persona and
+
+7
+00:00:24,470 --> 00:00:28,452
+how to go out and talk to real users and
+real customers and
+
+8
+00:00:28,452 --> 00:00:33,710
+ask them questions that quickly and
+effectively get you answers where you
+
+9
+00:00:33,710 --> 00:00:38,836
+can do a better job of understanding
+what's going to be valuable to them.
+
+10
+00:00:38,836 --> 00:00:43,507
+If you remember, we have this think see if
+you'll do that we use to detail out and
+
+11
+00:00:43,507 --> 00:00:46,667
+operationalize our persona
+in our area of interest.
+
+12
+00:00:46,667 --> 00:00:53,845
+And what we're focused on is this idea
+that we're thinking of a specific persona.
+
+13
+00:00:53,845 --> 00:00:56,177
+We want to be able to answer
+these questions for example,
+
+14
+00:00:56,177 --> 00:00:57,176
+do we know who they are?
+
+15
+00:00:57,176 --> 00:00:58,579
+Can we identify them?
+
+16
+00:00:58,579 --> 00:01:03,437
+And we're going to thread this through
+the rest of our hypothesis that we're
+
+17
+00:01:03,437 --> 00:01:08,155
+going to anchor ourselves to make sure
+that what we're doing is valuable.
+
+18
+00:01:08,155 --> 00:01:12,397
+These questions that you're seeing
+here correspond to the template
+
+19
+00:01:12,397 --> 00:01:17,236
+interview guide that's on the google
+doc template that will look at shortly.
+
+20
+00:01:17,236 --> 00:01:21,457
+And the key thing about doing
+these interviews is to start with
+
+21
+00:01:21,457 --> 00:01:26,263
+very general questions and
+narrow towards more specific questions.
+
+22
+00:01:26,263 --> 00:01:30,055
+And the reason why that's important is,
+
+23
+00:01:30,055 --> 00:01:35,051
+let's use our other example for
+a second enable quiz.
+
+24
+00:01:35,051 --> 00:01:40,068
+Our problem hypothesis there,
+our principal one is that interviewing
+
+25
+00:01:40,068 --> 00:01:45,586
+technical talent is important to Helen but
+getting screening done, does this
+
+26
+00:01:45,586 --> 00:01:51,622
+candidate have the technical skills that
+this position requires of them initially?
+
+27
+00:01:51,622 --> 00:01:54,518
+That's hard for her and
+that's important for her.
+
+28
+00:01:54,518 --> 00:01:58,956
+So if we ask her, hey Helen, is it hard to
+screen engineering candidates to make sure
+
+29
+00:01:58,956 --> 00:02:00,466
+they have the right skills?
+
+30
+00:02:00,466 --> 00:02:04,445
+What do you think she'll usually
+probably say a subject in that area?
+
+31
+00:02:04,445 --> 00:02:08,919
+She almost certainly say yes, because
+that's just what subjects will always do
+
+32
+00:02:08,919 --> 00:02:11,043
+when you ask them a leading question.
+
+33
+00:02:11,043 --> 00:02:15,131
+But if we ask her, hey Helen,
+what's hard about interviewing and
+
+34
+00:02:15,131 --> 00:02:17,471
+screening engineering candidates.
+
+35
+00:02:17,471 --> 00:02:21,464
+And then she tells us, well, one of
+the things that I think of first of all to
+
+36
+00:02:21,464 --> 00:02:25,335
+tell you here is it's really hard to
+figure out if I have the right skill sets
+
+37
+00:02:25,335 --> 00:02:29,341
+and whether I should move them downstream
+to talk to the functional manager.
+
+38
+00:02:29,341 --> 00:02:34,021
+Well, those two examples, factually
+they sort of have the same answer but
+
+39
+00:02:34,021 --> 00:02:37,515
+one has massive evidentiary value and
+is really good for
+
+40
+00:02:37,515 --> 00:02:41,103
+us in terms of knowing what's
+valuable to this subject.
+
+41
+00:02:41,103 --> 00:02:44,761
+And the other one is probably
+just us asking them something,
+
+42
+00:02:44,761 --> 00:02:47,929
+them saying yes out of politeness and
+convenience.
+
+43
+00:02:47,929 --> 00:02:49,703
+So, as we move through these,
+
+44
+00:02:49,703 --> 00:02:53,406
+you'll see that we generally we
+move from general to specific.
+
+45
+00:02:53,406 --> 00:02:58,468
+So, now let's switch over to our
+enterprise example HVAC in a hurry.
+
+46
+00:02:58,468 --> 00:03:01,865
+This interview guide is created for
+Trenton technician.
+
+47
+00:03:01,865 --> 00:03:05,679
+So, hey we're just going to ask him
+this ultra general question first of,
+
+48
+00:03:05,679 --> 00:03:07,880
+what's it like to be an HVAC technician?
+
+49
+00:03:07,880 --> 00:03:09,469
+And how did you decide to do that?
+
+50
+00:03:09,469 --> 00:03:12,001
+What do you most and
+least like about the job?
+
+51
+00:03:12,001 --> 00:03:15,220
+And we want to hear what
+is top of mind for them.
+
+52
+00:03:15,220 --> 00:03:18,759
+And we also want to just get
+them talking at this point.
+
+53
+00:03:18,759 --> 00:03:21,680
+Now, here as we move into
+the blocks right, now you've
+
+54
+00:03:21,680 --> 00:03:25,739
+got a little bit more leading question
+that you can use if you feel you need it.
+
+55
+00:03:25,739 --> 00:03:28,516
+So, some subjects,
+it's just hard to get them talking.
+
+56
+00:03:28,516 --> 00:03:32,149
+So maybe you put something out there like,
+hey,
+
+57
+00:03:32,149 --> 00:03:37,030
+I've heard dispatches a real big
+issue with your day to day work.
+
+58
+00:03:37,030 --> 00:03:37,986
+Does that apply to you?
+
+59
+00:03:37,986 --> 00:03:39,347
+Do you think that?
+
+60
+00:03:39,347 --> 00:03:41,446
+And by volunteering a little,
+
+61
+00:03:41,446 --> 00:03:46,386
+bit sometimes that'll get your less
+talkative subjects talking more.
+
+62
+00:03:46,386 --> 00:03:50,141
+Then, okay, we we kind of move on
+to the related thing here of, well,
+
+63
+00:03:50,141 --> 00:03:53,080
+tell me about your your work
+being an HVAC technician.
+
+64
+00:03:53,080 --> 00:03:57,184
+Now, you may think well logically a lot
+of these questions kind of they overlap.
+
+65
+00:03:57,184 --> 00:04:00,216
+They mean the same thing and
+that is absolutely true.
+
+66
+00:04:00,216 --> 00:04:04,806
+But often a questions asked in
+different ways will elicit different
+
+67
+00:04:04,806 --> 00:04:06,746
+answers from the subjects.
+
+68
+00:04:06,746 --> 00:04:09,959
+And oftentimes it's a good idea
+to come back to something you
+
+69
+00:04:09,959 --> 00:04:14,308
+ask them before because people are not
+computers, they're not a search engine.
+
+70
+00:04:14,308 --> 00:04:18,087
+They're not going to automatically
+remember right away everything
+
+71
+00:04:18,087 --> 00:04:20,652
+that they might conceivably
+tell you that's
+
+72
+00:04:20,652 --> 00:04:24,310
+relevant because that's just not
+the way real people operate.
+
+73
+00:04:24,310 --> 00:04:26,733
+They'll very frequently want to
+come back to something.
+
+74
+00:04:26,733 --> 00:04:29,945
+They'll remember something
+relevant to something
+
+75
+00:04:29,945 --> 00:04:34,252
+you asked them before because either
+it just recalled later for them or
+
+76
+00:04:34,252 --> 00:04:39,217
+maybe they had not quite understood the
+question the way you thought they would.
+
+77
+00:04:39,217 --> 00:04:41,875
+So a little bit of repetition is okay.
+
+78
+00:04:41,875 --> 00:04:44,041
+But here we're moving a little
+bit more towards like,
+
+79
+00:04:44,041 --> 00:04:45,370
+hey what do you specifically do?
+
+80
+00:04:45,370 --> 00:04:49,755
+What would you say is your specific area
+that you're really good at as an HVAC
+
+81
+00:04:49,755 --> 00:04:52,577
+technician, tell me about
+the last job you did.
+
+82
+00:04:52,577 --> 00:04:56,945
+And getting into these specific
+examples is really, really important.
+
+83
+00:04:56,945 --> 00:04:58,191
+And it can be tricky.
+
+84
+00:04:58,191 --> 00:05:01,259
+On the one hand,
+subjects will often tell you, well,
+
+85
+00:05:01,259 --> 00:05:04,195
+that last one last Tuesday
+wasn't really typical,
+
+86
+00:05:04,195 --> 00:05:08,350
+I think everything is not typical,
+you should just tell them to go ahead.
+
+87
+00:05:08,350 --> 00:05:12,237
+And at the same time they think you want
+some kind of averaged out generalized
+
+88
+00:05:12,237 --> 00:05:14,740
+answer, which is absolutely
+not what you want.
+
+89
+00:05:14,740 --> 00:05:16,550
+We want to get specifics and
+
+90
+00:05:16,550 --> 00:05:21,906
+then see how we can sort of generalize
+those into generally valuable things.
+
+91
+00:05:21,906 --> 00:05:24,166
+So encourage them to think of an example,
+
+92
+00:05:24,166 --> 00:05:27,332
+even if they think it's not
+perfectly representative and
+
+93
+00:05:27,332 --> 00:05:31,219
+show them that you want to hear about
+the details, which is not normal.
+
+94
+00:05:31,219 --> 00:05:33,217
+But once they see that you like that,
+
+95
+00:05:33,217 --> 00:05:36,704
+they'll be happy to tell you most
+subjects anyway all about it.
+
+96
+00:05:36,704 --> 00:05:39,296
+Tell me about the last job you did?
+
+97
+00:05:39,296 --> 00:05:42,928
+And if they're like gee I don't know,
+they all kind of like the same,
+
+98
+00:05:42,928 --> 00:05:45,899
+go to something like,
+tell me what you did last Tuesday.
+
+99
+00:05:45,899 --> 00:05:49,590
+Now, as we move forward here now we get
+into the thinks the field do stuff.
+
+100
+00:05:49,590 --> 00:05:54,356
+So as we discussed earlier, the think part
+is really about the tension between how
+
+101
+00:05:54,356 --> 00:05:57,130
+things are and
+how they should ideally be done.
+
+102
+00:05:57,130 --> 00:06:02,505
+So here you see a question kind of
+along those lines and some follow ups.
+
+103
+00:06:02,505 --> 00:06:07,520
+Now, this, remember this is an interview
+guide, it helps you remember stuff,
+
+104
+00:06:07,520 --> 00:06:11,521
+it helps you think about question
+formulations that work well.
+
+105
+00:06:11,521 --> 00:06:15,756
+You should absolutely be
+editing it as you go along and
+
+106
+00:06:15,756 --> 00:06:21,510
+you learn what works and that's
+the hallmark of a good user researcher.
+
+107
+00:06:21,510 --> 00:06:24,567
+And it's okay if you don't stick to it
+exactly because you feel like you've
+
+108
+00:06:24,567 --> 00:06:25,296
+covered things.
+
+109
+00:06:25,296 --> 00:06:30,067
+You're not trying to get statistically
+comparable data or get everybody to answer
+
+110
+00:06:30,067 --> 00:06:34,838
+a question in the exactly same way, you're
+trying to have as normal a conversation
+
+111
+00:06:34,838 --> 00:06:39,359
+as you can with these people while still
+getting at these areas of importance.
+
+112
+00:06:39,359 --> 00:06:40,651
+What do you see in this area?
+
+113
+00:06:40,651 --> 00:06:45,407
+So here we're wondering about what
+influences their specific point of view on
+
+114
+00:06:45,407 --> 00:06:45,993
+things.
+
+115
+00:06:45,993 --> 00:06:47,695
+Where do they hear about things?
+
+116
+00:06:47,695 --> 00:06:49,085
+So that's what this question is.
+
+117
+00:06:49,085 --> 00:06:51,884
+And then this is a really good one, hey,
+who do you think is doing it right?
+
+118
+00:06:51,884 --> 00:06:53,495
+In your particular area,
+
+119
+00:06:53,495 --> 00:06:57,531
+who do you think is the most
+effective HVAC technician out there?
+
+120
+00:06:57,531 --> 00:07:01,801
+Or who do you think has really been smart
+about how they've managed their career and
+
+121
+00:07:01,801 --> 00:07:03,151
+how do you relate to that?
+
+122
+00:07:03,151 --> 00:07:08,003
+That's a great way to get at
+those sort of see aspects.
+
+123
+00:07:08,003 --> 00:07:09,166
+How do you feel now?
+
+124
+00:07:09,166 --> 00:07:12,182
+This one is probably one of
+the harder ones and weirder ones.
+
+125
+00:07:12,182 --> 00:07:16,593
+You definitely want to do this against
+the backdrop of a specific example.
+
+126
+00:07:16,593 --> 00:07:20,802
+So it's perfectly okay to start inter
+leaving this in with this period up here
+
+127
+00:07:20,802 --> 00:07:24,363
+where maybe you started to talk
+to them about a specific example,
+
+128
+00:07:24,363 --> 00:07:27,232
+you get more comfortable
+with that as you practice.
+
+129
+00:07:27,232 --> 00:07:31,543
+So a very typical way to get good
+information here is to ask them about,
+
+130
+00:07:31,543 --> 00:07:36,388
+tell me about the last time and then ask
+them, and then like what was that like?
+
+131
+00:07:36,388 --> 00:07:37,912
+How did you feel?
+
+132
+00:07:37,912 --> 00:07:42,011
+And that they will probably tell you,
+especially if you've been talking for
+
+133
+00:07:42,011 --> 00:07:43,343
+say ten to 20 minutes.
+
+134
+00:07:43,343 --> 00:07:47,584
+And then, this is another good one,
+a little more leading but
+
+135
+00:07:47,584 --> 00:07:49,715
+also find what motivates you?
+
+136
+00:07:49,715 --> 00:07:51,894
+What parts of the job are most rewarding?
+
+137
+00:07:51,894 --> 00:07:54,896
+So here they'll talk about
+their motivations which
+
+138
+00:07:54,896 --> 00:07:59,337
+is one of the most important things for
+us to line up what's valuable to them.
+
+139
+00:07:59,337 --> 00:08:01,595
+And then finally,
+we get at the factual stuff.
+
+140
+00:08:01,595 --> 00:08:04,869
+So in our case we want to know
+how many jobs do they do a week,
+
+141
+00:08:04,869 --> 00:08:08,572
+how much travel time do you have,
+how much do you end up driving?
+
+142
+00:08:08,572 --> 00:08:10,091
+And then what equipment do you use?
+
+143
+00:08:10,091 --> 00:08:13,984
+Since we're interested in giving them
+software that they're going to use,
+
+144
+00:08:13,984 --> 00:08:15,227
+we want to find out here.
+
+145
+00:08:15,227 --> 00:08:18,141
+We know that the company
+gives them certain stuff,
+
+146
+00:08:18,141 --> 00:08:22,771
+hands them a manual when they walk out the
+door or has this company issued tablet.
+
+147
+00:08:22,771 --> 00:08:24,102
+But what do they really do?
+
+148
+00:08:24,102 --> 00:08:28,914
+And this is a thing where getting at those
+details, they may think the fact that they
+
+149
+00:08:28,914 --> 00:08:33,316
+tend to look up vendor manuals for
+HVAC equipment on their personal iPhone is
+
+150
+00:08:33,316 --> 00:08:37,759
+nothing you would care about or maybe
+even they're not supposed to do that.
+
+151
+00:08:37,759 --> 00:08:39,549
+So they wouldn't immediately tell you.
+
+152
+00:08:39,549 --> 00:08:43,235
+But it's those little details
+that are really going to help you
+
+153
+00:08:43,235 --> 00:08:45,844
+drive to thoughtful valuable solutions.
+
+154
+00:08:45,844 --> 00:08:49,268
+And you'll learn to get out those
+with a little bit of practice and
+
+155
+00:08:49,268 --> 00:08:53,325
+showing the subject that you're
+interested in these funny little details.
+
+156
+00:08:53,325 --> 00:08:55,783
+Once they get the sense
+that you want that,
+
+157
+00:08:55,783 --> 00:08:58,801
+they'll generally volunteer
+them pretty freely.
+
+158
+00:08:58,801 --> 00:09:03,679
+As you see here, this first column has the
+sort of generic form of the question and
+
+159
+00:09:03,679 --> 00:09:06,408
+the second column has
+some specific examples
+
+160
+00:09:06,408 --> 00:09:09,441
+that you can use to formulate
+your own questions.
+
+161
+00:09:09,441 --> 00:09:14,127
+When you get into the google doc, you may
+find that you want to take all of this and
+
+162
+00:09:14,127 --> 00:09:16,044
+merge it into a single column and
+
+163
+00:09:16,044 --> 00:09:19,184
+then use this space to fill
+in your interview guide.
+
+164
+00:09:19,184 --> 00:09:21,926
+Do whatever you think makes sense,
+It's not,
+
+165
+00:09:21,926 --> 00:09:26,391
+this stuff is only here to help you think
+about what you want to ask the subject.
+
+166
+00:09:26,391 --> 00:09:30,769
+And in the next video we're going to look
+at how to supplement the interview guide
+
+167
+00:09:30,769 --> 00:09:32,637
+to get at the problem scenarios.
+
+168
+00:09:32,637 --> 00:09:36,955
+And together those things will form your
+interview guide that you want to take out
+
+169
+00:09:36,955 --> 00:09:38,576
+to your subject interviews.

@@ -1,0 +1,239 @@
+1
+00:00:01,445 --> 00:00:02,652
+Hallo nochmal.
+
+2
+00:00:02,652 --> 00:00:05,533
+Jetzt wurden Sie mit Forschungsmethoden vertraut gemacht
+
+3
+00:00:05,533 --> 00:00:08,470
+, die im Bereich UX häufig verwendet werden.
+
+4
+00:00:08,470 --> 00:00:11,017
+Da viele verschiedene Methoden zur Auswahl stehen,
+
+5
+00:00:11,017 --> 00:00:13,800
+kann es schwierig sein, zu wissen, welche Methode verwendet werden soll.
+
+6
+00:00:13,800 --> 00:00:15,450
+Wir haben das Richtige für Sie.
+
+7
+00:00:15,450 --> 00:00:19,745
+In Kürze werden wir die Vor- und Nachteile von Forschungsmethoden
+
+8
+00:00:19,745 --> 00:00:24,590
+wie sekundäre Recherche, Interviews, Umfragen und Usability-Studien erörtern.
+
+9
+00:00:24,590 --> 00:00:28,050
+Wir werden auch besprechen, warum Sie eine Methode einer anderen vorziehen sollten.
+
+10
+00:00:29,190 --> 00:00:31,170
+Erinnerst du dich, was wir zuvor erwähnt haben?
+
+11
+00:00:31,170 --> 00:00:35,720
+Die Forschungsmethode, die wir wählen, hängt von der Frage ab, die wir zu beantworten versuchen.
+
+12
+00:00:35,720 --> 00:00:40,366
+Wenn wir gerade erst mit einem Projekt beginnen, verwenden wir möglicherweise sekundäre Recherche,
+
+13
+00:00:40,366 --> 00:00:45,370
+um die Statistiken, Fakten und Zahlen zu erfahren, die bereits über unsere Nutzer existieren.
+
+14
+00:00:45,370 --> 00:00:49,100
+Stellen Sie sich zum Beispiel vor, Sie entwerfen eine Budgetierungs-App.
+
+15
+00:00:49,100 --> 00:00:53,590
+Vielleicht möchten Sie die historischen Ausgabentrends von Menschen in den Zwanzigern überprüfen.
+
+16
+00:00:53,590 --> 00:00:58,440
+Oder vielleicht möchten Sie erfahren, wofür diese jungen Erwachsenen ihr Geld tatsächlich ausgeben.
+
+17
+00:00:58,440 --> 00:01:02,470
+Wahrscheinlich gibt es bereits eine glaubwürdige Studie dazu. Wenn
+
+18
+00:01:02,470 --> 00:01:06,120
+Sie einen finden, kann Ihr Team Zeit und Geld sparen.
+
+19
+00:01:06,120 --> 00:01:09,960
+Und warum sollten Sie bereits geleistete Arbeiten wiederholen?
+
+20
+00:01:10,080 --> 00:01:13,601
+Eine weitere coole Sache an der sekundäre Recherche ist, dass sie sofort
+
+21
+00:01:13,601 --> 00:01:15,030
+zugänglich ist.
+
+22
+00:01:15,030 --> 00:01:18,400
+Normalerweise benötigen Sie nur eine gute Internet.
+
+23
+00:01:18,400 --> 00:01:24,280
+Schließlich kann sekundäre Recherche verwendet werden, um Ihre eigene primäre Forschung zu untermauern.
+
+24
+00:01:24,280 --> 00:01:26,825
+Wenn Benutzer in Interviews etwas erwähnt
+
+25
+00:01:26,825 --> 00:01:30,490
+haben, sollten Sie möglicherweise sekundäre Recherche einholen, um dies zu untermauern.
+
+26
+00:01:30,490 --> 00:01:34,190
+Die sekundäre Recherche hat aber auch Nachteile. Durch
+
+27
+00:01:34,190 --> 00:01:38,368
+Sekundärforschung können Sie nicht beobachten, wie Benutzer mit Ihrer
+
+28
+00:01:38,368 --> 00:01:40,020
+Budgetierungs-App interagieren.
+
+29
+00:01:40,020 --> 00:01:44,950
+Sie werden also kein Feedback dazu erhalten, wie die Nutzer zu Ihrem Produkt stehen.
+
+30
+00:01:44,950 --> 00:01:47,730
+Lassen Sie uns als Nächstes über Interviews sprechen.
+
+31
+00:01:47,730 --> 00:01:51,200
+Interviews ermöglichen es Ihnen zu verstehen, was Benutzer denken und warum.
+
+32
+00:01:52,210 --> 00:01:56,640
+Während der Interviews besteht auch die Möglichkeit, Folgefragen zu stellen und
+
+33
+00:01:56,640 --> 00:01:59,790
+die Benutzererfahrung wirklich zu verstehen.
+
+34
+00:01:59,790 --> 00:02:03,890
+Der Hauptnachteil ist, dass Interviews viel Zeit und Geld kosten.
+
+35
+00:02:03,890 --> 00:02:06,541
+Das bedeutet, dass Sie am Ende eine kleine Stichprobengröße haben werden,
+
+36
+00:02:06,541 --> 00:02:09,390
+was riskant sein kann, wenn Sie ein brandneues Produkt auf den Markt bringen.
+
+37
+00:02:10,620 --> 00:02:12,960
+Ein Kompromiss sind Umfragen.
+
+38
+00:02:12,960 --> 00:02:14,415
+Wie wir bereits erfahren haben,
+
+39
+00:02:14,415 --> 00:02:19,320
+ermöglichen uns Umfragen, Feedback von einer größeren Stichprobe von Benutzern zu erhalten.
+
+40
+00:02:19,320 --> 00:02:23,860
+Weitere Vorteile von Umfragen sind, dass sie schnell und kostengünstig sind.
+
+41
+00:02:23,860 --> 00:02:26,780
+Sie können sehr schnell die Perspektiven vieler Benutzer hören.
+
+42
+00:02:27,860 --> 00:02:32,890
+Ein großer Nachteil bei der Verwendung von Umfragen besteht darin, dass das Feedback der Benutzer begrenzt ist.
+
+43
+00:02:32,890 --> 00:02:35,630
+Bei Fragen zu Umfrage ist kein ausführliches Feedback möglich.
+
+44
+00:02:36,820 --> 00:02:40,720
+Lassen Sie uns zu guter Letzt über Usability-Studien nachdenken.
+
+45
+00:02:40,720 --> 00:02:45,370
+Usability-Studien ermöglichen es uns, die Benutzerinteraktion
+
+46
+00:02:45,370 --> 00:02:46,750
+mit unserem Produkt aus erster Hand zu beobachten.
+
+47
+00:02:46,750 --> 00:02:50,860
+Unsere Designs sind für uns sinnvoll, weil wir diejenigen sind, die sie entworfen haben. Das
+
+48
+00:02:50,860 --> 00:02:54,640
+garantiert jedoch nicht, dass sie für jeden Nutzer Sinn machen.
+
+49
+00:02:54,640 --> 00:02:58,741
+Studien zur Benutzerfreundlichkeit verhindern, dass unsere Annahmen der Anerkennung der
+
+50
+00:02:58,741 --> 00:03:01,190
+tatsächlichen Benutzererfahrung im Wege stehen.
+
+51
+00:03:01,190 --> 00:03:05,270
+Darüber hinaus ermöglichen Usability-Studien dem Nutzer, eingehendes Feedback zu geben.
+
+52
+00:03:06,280 --> 00:03:10,781
+Der Nachteil von Usability-Studien ist, dass sie nur eines messen:
+
+53
+00:03:10,781 --> 00:03:13,580
+wie einfach das Produkt zu verwenden ist.
+
+54
+00:03:13,580 --> 00:03:17,183
+Ein weiterer Nachteil von Usability-Studien ist, dass sie teuer sind,
+
+55
+00:03:17,183 --> 00:03:22,230
+da Sie Benutzer in ein Labor bringen und ihnen ihre Zeit erstatten müssen.
+
+56
+00:03:22,230 --> 00:03:26,550
+Schließlich
+
+57
+00:03:26,550 --> 00:03:30,260
+unterscheidet sich die Art und Weise, wie ein Nutzer in einer Laborumgebung mit Ihrem Produkt interagiert, von der Art und Weise, wie er es tatsächlich im wirklichen Leben verwendet. In
+
+58
+00:03:30,260 --> 00:03:34,066
+Ordnung, jetzt haben Sie ein grundlegendes Verständnis der Vor- und
+
+59
+00:03:34,066 --> 00:03:37,630
+Nachteile von vier gängigen Methoden der Nutzerforschung.
+
+60
+00:03:37,630 --> 00:03:41,690
+Als Nächstes werden wir den Gang wechseln und Vorurteile in der UX-Recherche identifizieren.

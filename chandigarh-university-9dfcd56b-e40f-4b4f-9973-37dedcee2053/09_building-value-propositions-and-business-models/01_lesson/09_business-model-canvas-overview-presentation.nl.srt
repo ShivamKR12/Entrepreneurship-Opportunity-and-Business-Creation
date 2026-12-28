@@ -1,0 +1,579 @@
+1
+00:00:00,500 --> 00:00:05,000
+Welkom, en bedankt voor je registratie voor The Business Model Canvas, een tool voor
+
+2
+00:00:05,000 --> 00:00:07,490
+ondernemers en innovators.
+
+3
+00:00:07,490 --> 00:00:09,300
+Nogmaals, dit is Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+We hebben elkaar ontmoet in de introductievideo.
+
+5
+00:00:11,870 --> 00:00:15,120
+Ik had het genoegen en het voorrecht om hoofdinstructeur te zijn.
+
+6
+00:00:16,280 --> 00:00:19,670
+Zoals we al zeiden, is dit programma een corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Projectmatige leercursus.
+
+8
+00:00:21,900 --> 00:00:26,850
+Dus wat dat betekent is dat we samen zullen leren en doen.
+
+9
+00:00:26,850 --> 00:00:27,580
+Dus laten we aan de slag gaan.
+
+10
+00:00:30,700 --> 00:00:34,320
+Het uitgangspunt van elke goede discussie over de ontwikkeling van bedrijfsmodellen is om
+
+11
+00:00:34,320 --> 00:00:37,389
+een gedeeld begrip te hebben van wat een bedrijfsmodel is.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder en Yves Pigneur, auteurs van het bestverkochte boek
+
+13
+00:00:42,880 --> 00:00:47,800
+The Business Model Generation, definiëren een bedrijfsmodel als de grondgedachte
+
+14
+00:00:47,800 --> 00:00:52,450
+van hoe een organisatie waarde creëert, levert en vastlegt.
+
+15
+00:00:52,450 --> 00:00:54,920
+Laat me dat nog eens herhalen.
+
+16
+00:00:54,920 --> 00:00:59,810
+Een bedrijfsmodel is de grondgedachte van hoe een organisatie
+
+17
+00:00:59,810 --> 00:01:01,550
+waarde creëert, levert en vastlegt.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex en e zijn van mening dat een bedrijfsmodel het best kan worden beschreven aan de hand van negen
+
+19
+00:01:08,750 --> 00:01:11,660
+basisbouwstenen die
+
+20
+00:01:11,660 --> 00:01:15,940
+de logica weergeven van hoe een bedrijf klanten wil winnen en geld wil verdienen.
+
+21
+00:01:15,940 --> 00:01:19,520
+Daarom hebben ze het business model canvas uitgevonden.
+
+22
+00:01:20,550 --> 00:01:26,230
+In deze module beginnen we met een programmaoverzicht en de resultaten van het project.
+
+23
+00:01:26,230 --> 00:01:29,810
+Daarna bespreken we kort de negen bouwstenen en
+
+24
+00:01:29,810 --> 00:01:32,870
+sluiten we af met een uitleg van je toepassingsopdrachten.
+
+25
+00:01:35,170 --> 00:01:37,760
+Laten we dus beginnen met het einde voor ogen.
+
+26
+00:01:37,760 --> 00:01:40,510
+Laten we het hebben over de resultaten van het project.
+
+27
+00:01:40,510 --> 00:01:45,230
+Aan het einde van dit programma beschikt u over de kennis en vaardigheden om een
+
+28
+00:01:45,230 --> 00:01:50,260
+bedrijfsmodelcanvas van één pagina in te vullen, wat een vereiste is voor dit Coursera-programma.
+
+29
+00:01:51,280 --> 00:01:57,660
+En ook een videopresentatie van tien minuten waarin uw nieuwe bedrijfsmodel wordt uitgelegd.
+
+30
+00:01:57,660 --> 00:02:01,680
+Dit tweede project is optioneel, maar wordt sterk aanbevolen.
+
+31
+00:02:01,680 --> 00:02:04,940
+En we zullen tijdens het programma meer over deze resultaten praten.
+
+32
+00:02:08,720 --> 00:02:13,700
+Laten we vervolgens eens kijken naar het proces dat we zullen gebruiken om de projectresultaten af te krijgen.
+
+33
+00:02:15,170 --> 00:02:18,110
+Voordat we zelfs maar aan stap 1 beginnen,
+
+34
+00:02:18,110 --> 00:02:21,750
+moeten we de uitdaging identificeren die we willen oplossen of aanpakken.
+
+35
+00:02:23,070 --> 00:02:27,880
+Met die uitdaging in het achterhoofd zal stap 1 erin bestaan het idee te selecteren
+
+36
+00:02:27,880 --> 00:02:31,460
+dat de beste kans heeft om de uitdaging aan te pakken of het probleem op te lossen.
+
+37
+00:02:31,460 --> 00:02:35,550
+Maar het doel van dit programma zal onze ervaring en
+
+38
+00:02:35,550 --> 00:02:37,110
+intuïtie gebruiken om het idee te selecteren.
+
+39
+00:02:38,250 --> 00:02:41,340
+En vergeet niet dat er ook honderden of
+
+40
+00:02:41,340 --> 00:02:44,510
+duizenden mensen naar dit programma zullen gaan.
+
+41
+00:02:44,510 --> 00:02:46,990
+Als je je idee vertrouwelijk wilt houden,
+
+42
+00:02:46,990 --> 00:02:51,970
+kun je misschien een oefenidee kiezen om tijdens de cursus te gebruiken.
+
+43
+00:02:51,970 --> 00:02:52,870
+Die beslissing laten we aan jou over.
+
+44
+00:02:54,608 --> 00:02:57,746
+In stap 2 bouwen we samen het model,
+
+45
+00:02:57,746 --> 00:03:03,630
+waarbij we het business model canvas en de negen bouwstenen als leidraad gebruiken.
+
+46
+00:03:03,630 --> 00:03:09,100
+Zoals eerder vermeld, is dit uw primaire projectresultaat.
+
+47
+00:03:09,100 --> 00:03:13,590
+Tot slot gebruiken we in stap 3 het canvas
+
+48
+00:03:13,590 --> 00:03:18,180
+van het bedrijfsmodel om te vertellen waarom ons idee belangrijk is.
+
+49
+00:03:18,180 --> 00:03:20,790
+Hoe het idee zal worden geïmplementeerd.
+
+50
+00:03:20,790 --> 00:03:26,750
+En welke middelen we nodig hebben om ons nieuwe idee om te zetten in een winstgevende onderneming.
+
+51
+00:03:29,350 --> 00:03:31,930
+Oké, laten we kort de negen bouwstenen belichten.
+
+52
+00:03:36,050 --> 00:03:41,200
+Experts op het gebied van bedrijfsmodellen raden aan om te beginnen met klantsegmenten.
+
+53
+00:03:41,200 --> 00:03:45,220
+Dus samen zullen we de klantsegmenten identificeren en verbeteren.
+
+54
+00:03:45,220 --> 00:03:48,710
+Meestal variëren ze tussen vijf en zeven segmenten.
+
+55
+00:03:48,710 --> 00:03:50,750
+Voor dit programma
+
+56
+00:03:50,750 --> 00:03:53,930
+raad ik u echter aan om slechts één klantsegment te kiezen.
+
+57
+00:03:53,930 --> 00:03:56,450
+Dat gaan we gebruiken voor het business model canvas project.
+
+58
+00:03:58,160 --> 00:04:01,720
+Bouwsteen nummer 2, waardeproposities.
+
+59
+00:04:01,720 --> 00:04:05,220
+Deze bouwsteen kun je het beste als volgende voltooien.
+
+60
+00:04:05,220 --> 00:04:09,180
+We moeten bepalen welke waarde we kunnen creëren om die waarde te leveren
+
+61
+00:04:09,180 --> 00:04:12,590
+die het belangrijkst is voor het klantsegment dat we hebben gekozen.
+
+62
+00:04:14,360 --> 00:04:15,670
+Kanalen.
+
+63
+00:04:15,670 --> 00:04:18,560
+We zullen moeten bepalen hoe we zullen communiceren en
+
+64
+00:04:18,560 --> 00:04:21,469
+de waardeproposities aan het klantensegment zullen leveren.
+
+65
+00:04:24,050 --> 00:04:27,980
+Bouwsteen nummer 4, klantrelaties.
+
+66
+00:04:27,980 --> 00:04:29,750
+Deze zijn van cruciaal belang.
+
+67
+00:04:29,750 --> 00:04:33,480
+Hoe kunnen we het beste authentieke relaties opbouwen met klanten en
+
+68
+00:04:33,480 --> 00:04:37,020
+strategische partners die leiden tot diep vertrouwen en diepe loyaliteit?
+
+69
+00:04:39,200 --> 00:04:41,270
+Inkomstenstromen.
+
+70
+00:04:41,270 --> 00:04:45,560
+Dit is wat we bedoelen met het vastleggen van de waarde die we creëren en leveren.
+
+71
+00:04:45,560 --> 00:04:48,460
+Hoe verdienen we een redelijk bedrag voor onze inspanningen?
+
+72
+00:04:50,040 --> 00:04:52,830
+Bouwsteen nummer 6, Key Resources.
+
+73
+00:04:53,830 --> 00:04:57,010
+Deze bouwsteen richt zich op de activa die we nodig hebben
+
+74
+00:04:57,010 --> 00:04:59,880
+om de waardeproposities te leveren.
+
+75
+00:04:59,880 --> 00:05:03,300
+Belangrijke middelen vallen doorgaans in vier categorieën:
+
+76
+00:05:03,300 --> 00:05:07,099
+fysieke, menselijke, intellectuele en financiële middelen.
+
+77
+00:05:09,810 --> 00:05:12,200
+Het volgende zijn de belangrijkste activiteiten.
+
+78
+00:05:12,200 --> 00:05:17,680
+Dit zijn de belangrijkste acties die het bedrijf onderneemt om succesvol te kunnen opereren. De
+
+79
+00:05:17,680 --> 00:05:21,900
+activiteiten omvatten doorgaans activiteiten, productie, verkoop en
+
+80
+00:05:21,900 --> 00:05:24,340
+marketing en financiële administratie.
+
+81
+00:05:28,480 --> 00:05:30,240
+Belangrijke partnerschappen.
+
+82
+00:05:30,240 --> 00:05:33,030
+Deze bouwsteen is erg belangrijk.
+
+83
+00:05:33,030 --> 00:05:38,270
+Partnerschappen zijn in veel opzichten de hoeksteen van de meeste bedrijfsmodellen geworden.
+
+84
+00:05:38,270 --> 00:05:42,059
+Partnerschappen omvatten doorgaans strategische allianties tussen niet-concurrerende
+
+85
+00:05:43,090 --> 00:05:48,420
+joint ventures, of recentelijk de co-creatie van waarde met uw klanten.
+
+86
+00:05:51,010 --> 00:05:54,900
+En niet in de laatste plaats de kostenstructuur.
+
+87
+00:05:54,900 --> 00:05:59,190
+We moeten alle kosten identificeren die gepaard gaan met het creëren en
+
+88
+00:05:59,190 --> 00:06:03,880
+leveren van de waardepropositie voor de klant, die we beloven in ons bedrijfsmodel.
+
+89
+00:06:06,793 --> 00:06:11,641
+Oké, laten we het nu hebben over de opdrachten die je moet voltooien als
+
+90
+00:06:11,641 --> 00:06:12,921
+onderdeel van module 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Eerst wordt u in de discussieruimte gevraagd de vraag te beantwoorden:
+
+92
+00:06:17,710 --> 00:06:22,575
+wat is het belangrijkste dat ik heb geleerd tijdens het bekijken van de animatievideo
+
+93
+00:06:22,575 --> 00:06:25,100
+van bedrijfsidee tot bedrijfsmodel?
+
+94
+00:06:26,140 --> 00:06:30,410
+Nogmaals, die video heet From Business Idea to Business Model.
+
+95
+00:06:30,410 --> 00:06:36,850
+In deze video werd, net als de andere in de serie van zes, door het bedrijf geproduceerd
+
+96
+00:06:36,850 --> 00:06:41,800
+en via de stichting Copemen aan ons beschikbaar gesteld.
+
+97
+00:06:41,800 --> 00:06:44,650
+Misschien heb je deze opdracht al voltooid.
+
+98
+00:06:44,650 --> 00:06:48,120
+Zo niet, ga dan een stap terug en bekijk die video en
+
+99
+00:06:48,120 --> 00:06:49,500
+beantwoord de vraag wat ik heb geleerd.
+
+100
+00:06:50,870 --> 00:06:57,110
+Vervolgens is het jouw taak om wat ik sollicitatieopdrachten noem, aan te pakken.
+
+101
+00:06:57,110 --> 00:07:00,810
+Opdracht nummer 1 is om je uitdaging te identificeren.
+
+102
+00:07:00,810 --> 00:07:03,260
+Welke uitdaging of welk probleem wil je aanpakken?
+
+103
+00:07:04,390 --> 00:07:08,840
+En het is belangrijk om te onthouden dat uit onderzoek blijkt
+
+104
+00:07:08,840 --> 00:07:11,460
+dat's werelds meest succesvolle ondernemers en
+
+105
+00:07:11,460 --> 00:07:16,870
+innovators doorgaans kiezen voor een uitdaging waar ze een diepe passie voor hebben.
+
+106
+00:07:16,870 --> 00:07:19,710
+Dus misschien wil je hier in dit stadium over nadenken, misschien zelfs op
+
+107
+00:07:19,710 --> 00:07:24,180
+de pauzeknop drukken en een paar minuten nadenken waar je echt in gelooft? Over
+
+108
+00:07:24,180 --> 00:07:26,280
+welke uitdaging ben je echt gepassioneerd?
+
+109
+00:07:29,010 --> 00:07:31,310
+Als je klaar bent met die opdracht.
+
+110
+00:07:31,310 --> 00:07:35,260
+Opdracht nummer 2 is het schrijven van de uitdagingsverklaring.
+
+111
+00:07:36,710 --> 00:07:42,130
+Het is uw verantwoordelijkheid om een beknopte uitdagingsverklaring van één zin te schrijven
+
+112
+00:07:42,130 --> 00:07:45,210
+die u zal begeleiden bij het samenstellen van het canvas van het bedrijfsmodel.
+
+113
+00:07:46,540 --> 00:07:49,269
+Zoals ik al eerder heb aanbevolen voor het doel van deze cursus.
+
+114
+00:07:50,410 --> 00:07:53,930
+Ik zou je aanraden om de uitdagingsverklaring als een vraag te formuleren,
+
+115
+00:07:53,930 --> 00:07:54,950
+zoals hoe kunnen we dat?
+
+116
+00:07:54,950 --> 00:07:58,420
+En ik zal je een voorbeeld geven in de volgende slide.
+
+117
+00:08:00,490 --> 00:08:04,420
+En dan is opdracht nummer 3 het identificeren van je idee of
+
+118
+00:08:04,420 --> 00:08:05,500
+je prototype-oplossing.
+
+119
+00:08:05,500 --> 00:08:09,900
+Gebruik voor deze cursus nu uw ervaring en
+
+120
+00:08:09,900 --> 00:08:12,619
+intuïtie om een voorlopig idee of een oplossing te kiezen.
+
+121
+00:08:13,830 --> 00:08:17,970
+Maar zoals de meeste ondernemers weten, besteed je in de echte wereld meestal
+
+122
+00:08:17,970 --> 00:08:22,750
+veel tijd aan diepgaand onderzoek voordat je een idee kiest.
+
+123
+00:08:22,750 --> 00:08:24,220
+Maar voor het doel van deze cursus
+
+124
+00:08:24,220 --> 00:08:26,630
+kies je gewoon een idee waarvan je denkt dat het het beste werkt.
+
+125
+00:08:33,360 --> 00:08:37,855
+Aangezien je in het kader van deze coursera-cursus een project
+
+126
+00:08:37,855 --> 00:08:41,340
+moet voltooien, leek het me niet meer dan eerlijk dat ik ook een project zou voltooien.
+
+127
+00:08:42,980 --> 00:08:46,190
+Zoals ik al zei in de introductievideo,
+
+128
+00:08:46,190 --> 00:08:51,210
+telt de Kennesaw State University, waar ik werk, 34.000 studenten en
+
+129
+00:08:51,210 --> 00:08:54,470
+we zijn een van de snelst groeiende universiteiten in de Verenigde Staten.
+
+130
+00:08:56,350 --> 00:08:58,520
+Waar zijn we gepassioneerd over?
+
+131
+00:09:04,120 --> 00:09:04,930
+We doen er alles aan om studenten praktische kennis en vaardigheden te bieden die klaar zijn voor hun werk.
+
+132
+00:09:06,790 --> 00:09:07,720
+Wat is onze uitdaging?
+
+133
+00:09:08,980 --> 00:09:13,729
+Met zoveel studenten en een beperkt aantal loopbaanplanningsadviseurs op de campus,
+
+134
+00:09:15,020 --> 00:09:20,190
+hoe kunnen we
+
+135
+00:09:20,190 --> 00:09:23,220
+elk jaar 34.000 studenten effectief helpen bij het vinden van een baan en carrière van hun dromen?
+
+136
+00:09:26,420 --> 00:09:28,410
+Wat is ons voorlopige idee?
+
+137
+00:09:29,800 --> 00:09:34,990
+Een team van ons wil een Career Readiness-programma ontwikkelen dat door
+
+138
+00:09:34,990 --> 00:09:40,190
+onderzoek gevalideerde kennis en vaardigheden op het gebied van loopbaanplanning levert met behulp van een innovatief
+
+139
+00:09:40,190 --> 00:09:46,070
+gamification-platform dat ook toegang biedt tot loopbaancoaches.
+
+140
+00:09:46,070 --> 00:09:47,400
+Dat is ons eerste idee.
+
+141
+00:09:49,960 --> 00:09:52,560
+Oké, nu is het jouw beurt.
+
+142
+00:09:52,560 --> 00:09:56,550
+In het volgende deel, genaamd de peer review, is het jouw opdracht om
+
+143
+00:09:56,550 --> 00:10:00,850
+je uitdagingsverklaring te schrijven, en vergeet niet dat als onderdeel van dit programma
+
+144
+00:10:00,850 --> 00:10:03,440
+je uitdagingsverklaring beschikbaar zal zijn voor collegiale toetsing.
+
+145
+00:10:04,570 --> 00:10:09,235
+Veel succes dus, en we komen weer bij elkaar aan het begin van module 2.

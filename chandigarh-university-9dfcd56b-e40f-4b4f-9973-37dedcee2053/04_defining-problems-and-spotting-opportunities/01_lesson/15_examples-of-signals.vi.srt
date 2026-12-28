@@ -1,0 +1,959 @@
+1
+00:00:07,130 --> 00:00:09,615
+Hãy nói về tín hiệu.
+
+2
+00:00:09,615 --> 00:00:11,280
+Ở đây, tại Viện Tương lai,
+
+3
+00:00:11,280 --> 00:00:14,235
+chúng tôi có một cơ sở dữ liệu để thu thập tín hiệu,
+
+4
+00:00:14,235 --> 00:00:16,500
+và chúng tôi cũng liên tục gửi email cho nhau
+
+5
+00:00:16,500 --> 00:00:19,190
+với các liên kết đến tín hiệu và hỏi nhau,
+
+6
+00:00:19,190 --> 00:00:20,995
+“Này, bạn nghĩ gì về điều này?
+
+7
+00:00:20,995 --> 00:00:22,805
+Bạn nghĩ nó có nghĩa là gì?” Chúng
+
+8
+00:00:22,805 --> 00:00:24,780
+ta hãy xem xét một số tín hiệu mà
+
+9
+00:00:24,780 --> 00:00:26,955
+tất cả chúng ta đã nói đến gần đây.
+
+10
+00:00:26,955 --> 00:00:30,590
+Tín hiệu số một, Trung Quốc đang gửi
+
+11
+00:00:30,590 --> 00:00:34,280
+thanh thiếu niên đến một thuộc địa mô phỏng trên sao Hỏa.
+
+12
+00:00:34,280 --> 00:00:36,920
+Tại thành phố Mangshi của Trung Quốc,
+
+13
+00:00:36,920 --> 00:00:38,690
+khí hậu và cảnh quan là một trong những
+
+14
+00:00:38,690 --> 00:00:41,750
+nơi giống sao Hỏa nhất trên Trái đất.
+
+15
+00:00:41,750 --> 00:00:43,865
+Điều đó làm cho nó trở thành bối cảnh hoàn hảo cho
+
+16
+00:00:43,865 --> 00:00:47,570
+một căn cứ mô phỏng sao Hỏa mới mở mà Trung Quốc
+
+17
+00:00:47,570 --> 00:00:50,660
+hy vọng sẽ thu hút khách du lịch và thậm chí có thể
+
+18
+00:00:50,660 --> 00:00:54,320
+giúp nhân loại tiếp cận hành tinh sao Hỏa thực sự.
+
+19
+00:00:54,320 --> 00:00:56,060
+Du khách đến căn cứ sẽ có
+
+20
+00:00:56,060 --> 00:00:58,220
+cơ hội đắm mình trong
+
+21
+00:00:58,220 --> 00:00:59,900
+môi trường và cố gắng giải quyết các
+
+22
+00:00:59,900 --> 00:01:02,795
+vấn đề mà họ có thể gặp phải trên sao Hỏa thực sự,
+
+23
+00:01:02,795 --> 00:01:05,150
+chẳng hạn như trồng khoai tây trên sao Hỏa để
+
+24
+00:01:05,150 --> 00:01:08,500
+cung cấp lương thực và sản xuất năng lượng mặt trời.
+
+25
+00:01:08,500 --> 00:01:10,820
+Nếu căn cứ này có thể cung cấp cho các nhà nghiên cứu
+
+26
+00:01:10,820 --> 00:01:13,695
+thông tin gần đúng
+
+27
+00:01:16,490 --> 00:01:19,535
+về Sao Hỏa cho các thí nghiệm của họ, đồng thời khiến công chúng và giới trẻ đặc biệt hào hứng với việc khám phá không gian,
+
+28
+00:01:19,535 --> 00:01:21,620
+nó có thể đóng một vai trò tích cực trong việc định hình tương
+
+29
+00:01:21,620 --> 00:01:24,515
+lai không gian của nhân văn.
+
+30
+00:01:24,515 --> 00:01:27,115
+Là một nhà tương lai học, tín hiệu này khiến tôi nghĩ, liệu
+
+31
+00:01:27,115 --> 00:01:29,000
+chúng ta có đang chuyển từ một thế giới mà
+
+32
+00:01:29,000 --> 00:01:31,040
+trẻ em lớn lên mong đợi được sống trên trái đất
+
+33
+00:01:31,040 --> 00:01:34,490
+cả cuộc đời của chúng sang bây giờ có thế hệ
+
+34
+00:01:34,490 --> 00:01:37,070
+trẻ đầu tiên có thể mong đợi
+
+35
+00:01:37,070 --> 00:01:40,100
+cơ hội sống trên một hành tinh khác một cách thực tế?
+
+36
+00:01:40,100 --> 00:01:41,540
+Nó khiến tôi tự hỏi,
+
+37
+00:01:41,540 --> 00:01:43,195
+những tác động tâm lý sẽ như thế
+
+38
+00:01:43,195 --> 00:01:44,805
+nào đối với thế hệ đó?
+
+39
+00:01:44,805 --> 00:01:49,305
+Tín hiệu số hai, vòng cổ thông minh được kết nối 5G
+
+40
+00:01:49,305 --> 00:01:53,900
+cho phép bò chọn khi nào chúng muốn được robot vắt sữa.
+
+41
+00:01:53,900 --> 00:01:56,325
+Trong các trang trại truyền thống, bò được vắt sữa
+
+42
+00:01:56,325 --> 00:01:58,625
+bất cứ khi nào người nông dân quyết định vắt sữa chúng.
+
+43
+00:01:58,625 --> 00:01:59,720
+Nhưng trong trang trại mới này,
+
+44
+00:01:59,720 --> 00:02:00,980
+ở Vương quốc Anh, những
+
+45
+00:02:00,980 --> 00:02:02,780
+con bò phải chịu trách nhiệm.
+
+46
+00:02:02,780 --> 00:02:05,930
+Ở đây chúng tôi có 50 con bò đeo vòng cổ
+
+47
+00:02:05,930 --> 00:02:09,980
+thông minh kết nối WiFi liên kết với hệ thống vắt sữa robot.
+
+48
+00:02:09,980 --> 00:02:11,765
+Khi một con bò muốn được vắt sữa,
+
+49
+00:02:11,765 --> 00:02:13,430
+nó sẽ hướng đến robot.
+
+50
+00:02:13,430 --> 00:02:15,170
+Robot biết con bò nào là con bò
+
+51
+00:02:15,170 --> 00:02:17,090
+nào và nó có thể tự điều chỉnh để bám
+
+52
+00:02:17,090 --> 00:02:18,455
+hoàn hảo vào núm vú
+
+53
+00:02:18,455 --> 00:02:21,245
+của từng con bò để vắt sữa.
+
+54
+00:02:21,245 --> 00:02:23,510
+Hệ thống cung cấp cho bò một món ăn để gặm nhấm
+
+55
+00:02:23,510 --> 00:02:26,045
+và vắt sữa kịp thời,
+
+56
+00:02:26,045 --> 00:02:29,360
+giúp những con bò trong trang trại này không bị đau
+
+57
+00:02:29,360 --> 00:02:31,340
+và nhiễm trùng có thể xảy ra sau sự chậm tr
+
+58
+00:02:31,340 --> 00:02:33,335
+ễ trong việc vắt sữa.
+
+59
+00:02:33,335 --> 00:02:35,150
+Công ty công nghệ Cisco
+
+60
+00:02:35,150 --> 00:02:38,060
+đang dẫn đầu chương trình thí điểm này để khám phá cách
+
+61
+00:02:38,060 --> 00:02:40,130
+Internet 5G có thể biến đổi
+
+62
+00:02:40,130 --> 00:02:42,715
+tương lai của nông nghiệp và nông nghiệp.
+
+63
+00:02:42,715 --> 00:02:45,345
+Là một nhà tương lai học, tín hiệu này khiến tôi nghĩ, có phải
+
+64
+00:02:45,345 --> 00:02:47,330
+chúng ta đang chuyển từ một thế giới trong đó
+
+65
+00:02:47,330 --> 00:02:49,940
+con người đưa ra quyết định cho tất cả các loài chúng ta
+
+66
+00:02:49,940 --> 00:02:52,115
+nuôi trong trang trại và nuôi làm thú cưng
+
+67
+00:02:52,115 --> 00:02:54,440
+sang một thế giới trong đó động vật được trao quyền
+
+68
+00:02:54,440 --> 00:02:56,330
+bởi robot và Internet để thể
+
+69
+00:02:56,330 --> 00:02:59,180
+hiện mong muốn của riêng họ và đáp ứng nhu cầu của chính họ?
+
+70
+00:02:59,180 --> 00:03:00,350
+Điều đó khiến tôi tự hỏi, liệu
+
+71
+00:03:00,350 --> 00:03:03,155
+đây có phải là một tương lai nhân đạo hơn cho động vật không?
+
+72
+00:03:04,729 --> 00:03:06,955
+Hay có nhược điểm, vì vậy việc kết nối động vật lên Internet?
+
+73
+00:03:06,955 --> 00:03:09,450
+Điều gì sẽ làm chúng ta ngạc nhiên về tính năng này?
+
+74
+00:03:09,450 --> 00:03:12,205
+Tín hiệu số ba,
+
+75
+00:03:12,205 --> 00:03:13,775
+bộ não của người cao tuổi tăng cường trí
+
+76
+00:03:13,775 --> 00:03:16,640
+nhớ làm việc của họ.
+
+77
+00:03:16,640 --> 00:03:18,575
+Đây là một số khoa học đột phá.
+
+78
+00:03:18,575 --> 00:03:20,750
+Nghiên cứu mới cho thấy việc kích thích
+
+79
+00:03:20,750 --> 00:03:23,675
+não của người cao tuổi bằng dòng điện
+
+80
+00:03:23,675 --> 00:03:26,240
+cho phép họ thực hiện bài
+
+81
+00:03:26,240 --> 00:03:29,530
+kiểm tra trí nhớ tốt như những người ở độ tuổi 20.
+
+82
+00:03:29,530 --> 00:03:31,310
+Nó được ca ngợi như một dấu hiệu cho
+
+83
+00:03:31,310 --> 00:03:33,230
+thấy các nhà nghiên cứu có thể đã tìm
+
+84
+00:03:33,230 --> 00:03:36,200
+ra một cách không xâm lấn để quay ngược thời
+
+85
+00:03:36,200 --> 00:03:39,290
+gian khi nói đến trí nhớ của con người.
+
+86
+00:03:39,290 --> 00:03:41,120
+Nghiên cứu đã so sánh các đối tượng ở
+
+87
+00:03:41,120 --> 00:03:43,610
+độ
+
+88
+00:03:46,580 --> 00:03:48,700
+tuổi 70 đã trải qua sự suy giảm đáng kể về khả năng nhận thức của họ với các đối tượng ở độ tuổi 20.
+
+89
+00:03:48,700 --> 00:03:50,585
+Khi những người lớn tuổi nhận được
+
+90
+00:03:50,585 --> 00:03:53,240
+25 phút kích thích nhẹ
+
+91
+00:03:53,240 --> 00:03:55,460
+thông qua các điện cực da đầu và được
+
+92
+00:03:55,460 --> 00:03:58,220
+cá nhân hóa cho các mạch não riêng lẻ của họ,
+
+93
+00:03:58,220 --> 00:04:00,020
+sự khác biệt về trí nhớ làm việc
+
+94
+00:04:00,020 --> 00:04:02,285
+giữa hai nhóm biến mất.
+
+95
+00:04:02,285 --> 00:04:05,075
+Sự tăng cường trí nhớ kéo dài trong một giờ.
+
+96
+00:04:05,075 --> 00:04:07,260
+Thời điểm mà thử nghiệm kết thúc,
+
+97
+00:04:07,260 --> 00:04:10,070
+có thể sự tăng cường kéo dài hơn nữa.
+
+98
+00:04:10,070 --> 00:04:11,870
+Nhóm nghiên cứu đằng sau nghiên cứu
+
+99
+00:04:11,870 --> 00:04:13,880
+hy vọng khám phá đó một ngày nào đó sẽ dẫn đến
+
+100
+00:04:13,880 --> 00:04:15,920
+một phương pháp điều trị cho hàng triệu người trên khắp
+
+101
+00:04:15,920 --> 00:04:18,450
+thế giới sống với suy giảm nhận thức,
+
+102
+00:04:18,450 --> 00:04:21,345
+đặc biệt là những người mắc bệnh Alzheimer.
+
+103
+00:04:21,345 --> 00:04:23,625
+Là một nhà tương lai học, điều này khiến tôi nghĩ, có phải
+
+104
+00:04:23,625 --> 00:04:25,835
+chúng ta đang chuyển từ một thế giới mà chúng ta
+
+105
+00:04:25,835 --> 00:04:29,390
+chắc chắn mất khả năng nhận thức khi chúng ta già đi sang
+
+106
+00:04:29,390 --> 00:04:30,440
+một thế giới mà chúng ta có thể
+
+107
+00:04:30,440 --> 00:04:32,900
+trải nghiệm ít nhất trong vài giờ mỗi
+
+108
+00:04:32,900 --> 00:04:35,000
+ngày sự rõ ràng
+
+109
+00:04:35,000 --> 00:04:37,220
+và khả năng tinh thần mà chúng ta có khi còn trẻ?
+
+110
+00:04:37,220 --> 00:04:40,460
+Nó khiến tôi tự hỏi, làm thế nào chúng ta sẽ sử dụng công nghệ này,
+
+111
+00:04:40,460 --> 00:04:42,755
+không chỉ cho những người bị suy giảm trí nhớ,
+
+112
+00:04:42,755 --> 00:04:46,220
+mà còn có thể để cải thiện thành tích của học sinh ở
+
+113
+00:04:46,220 --> 00:04:49,775
+trường hoặc kỳ thi hoặc tại nơi làm việc?
+
+114
+00:04:49,775 --> 00:04:51,590
+Đây có phải là tương lai mà chúng ta muốn?
+
+115
+00:04:51,590 --> 00:04:55,190
+Tín hiệu số bốn, một
+
+116
+00:04:55,190 --> 00:04:59,480
+luật mới của tiểu bang California ngăn các bot giả vờ là con người.
+
+117
+00:04:59,480 --> 00:05:03,575
+Bạn đang nói chuyện với một người thực sự trực tuyến hay một bot?
+
+118
+00:05:03,575 --> 00:05:06,560
+Ở California, bạn có cơ hội tốt hơn để biết
+
+119
+00:05:06,560 --> 00:05:10,190
+sự thật vì các bot sẽ cần phải xác định chính mình.
+
+120
+00:05:10,190 --> 00:05:12,710
+Nhờ một dự luật mới vừa được ký thành luật.
+
+121
+00:05:12,710 --> 00:05:14,990
+Luật cấm các tài khoản tự động
+
+122
+00:05:14,990 --> 00:05:17,450
+giả vờ là người thật để
+
+123
+00:05:17,450 --> 00:05:20,000
+khuyến khích mua hoặc
+
+124
+00:05:20,000 --> 00:05:23,330
+bán hàng hóa hoặc dịch vụ trong một giao dịch thương mại
+
+125
+00:05:23,330 --> 00:05:26,560
+hoặc để ảnh hưởng đến một cuộc bỏ phiếu trong một cuộc bầu cử.
+
+126
+00:05:26,560 --> 00:05:27,950
+Các tài khoản tự động vẫn
+
+127
+00:05:27,950 --> 00:05:29,380
+có thể tương tác với người dùng,
+
+128
+00:05:29,380 --> 00:05:31,520
+nhưng họ sẽ phải tiết lộ rằng
+
+129
+00:05:31,520 --> 00:05:33,890
+thực tế họ không phải là con người.
+
+130
+00:05:33,890 --> 00:05:36,595
+Là một nhà tương lai học, điều này khiến tôi nghĩ,
+
+131
+00:05:36,595 --> 00:05:40,070
+chúng ta đang chuyển từ một thế giới mà vì lý do rất chính đáng,
+
+132
+00:05:40,070 --> 00:05:42,365
+chúng ta ngày càng lo lắng về việc liệu
+
+133
+00:05:42,365 --> 00:05:45,725
+bất cứ điều gì chúng ta gặp phải trực tuyến là đúng hay giả mạo,
+
+134
+00:05:45,725 --> 00:05:48,380
+sang một thế giới mà chúng ta sẽ bắt đầu thấy
+
+135
+00:05:48,380 --> 00:05:52,315
+luật thông minh cấm và ngăn chặn công nghệ lừa đảo, vì
+
+136
+00:05:52,315 --> 00:05:54,200
+vậy chúng ta có thể tự tin hơn rằng các
+
+137
+00:05:54,200 --> 00:05:57,350
+tương tác trực tuyến của chúng ta là có thật và xác thực?
+
+138
+00:05:57,350 --> 00:05:58,820
+Nó khiến tôi tự hỏi,
+
+139
+00:05:58,820 --> 00:06:01,220
+chúng ta sẽ cần những luật nào khác trong tương lai để
+
+140
+00:06:01,220 --> 00:06:04,805
+đối phó với rủi ro đạo đức của bot và AI?
+
+141
+00:06:04,805 --> 00:06:06,790
+Tín hiệu số năm,
+
+142
+00:06:06,790 --> 00:06:08,780
+tiêu thụ nhạc trực tuyến
+
+143
+00:06:08,780 --> 00:06:11,370
+có chi phí môi trường khổng lồ,
+
+144
+00:06:11,370 --> 00:06:14,375
+nhiều hơn bất kỳ thời điểm nào khác trong lịch sử âm nhạc.
+
+145
+00:06:14,375 --> 00:06:17,690
+Nghiên cứu mới cho thấy trong khi chi phí nghe
+
+146
+00:06:17,690 --> 00:06:18,980
+nhạc đã giảm đối với
+
+147
+00:06:18,980 --> 00:06:21,350
+người tiêu dùng trong vài thập kỷ qua,
+
+148
+00:06:21,350 --> 00:06:24,035
+tác động môi trường đã tăng lên.
+
+149
+00:06:24,035 --> 00:06:25,355
+Theo nghiên cứu, sự
+
+150
+00:06:25,355 --> 00:06:27,560
+chuyển đổi toàn cầu sang phát trực tuyến
+
+151
+00:06:27,560 --> 00:06:30,680
+nhạc được ghi âm từ các thiết bị kết nối Internet đã
+
+152
+00:06:30,680 --> 00:06:33,919
+dẫn đến lượng khí thải carbon cao hơn đáng kể
+
+153
+00:06:33,919 --> 00:06:37,055
+so với bất kỳ thời điểm nào trước đây trong lịch sử âm nhạc.
+
+154
+00:06:37,055 --> 00:06:39,830
+Đó là bởi vì việc lưu trữ và xử lý nhạc trực tuyến
+
+155
+00:06:39,830 --> 00:06:42,860
+sử dụng một lượng tài nguyên và năng lượng khổng lồ,
+
+156
+00:06:42,860 --> 00:06:44,420
+thậm chí nhiều hơn sản xuất
+
+157
+00:06:44,420 --> 00:06:46,370
+nhựa trước đây được sử dụng để tạo đĩa
+
+158
+00:06:46,370 --> 00:06:48,800
+vinyl hoặc sản xuất
+
+159
+00:06:48,800 --> 00:06:50,480
+và phân phối đĩa CD.
+
+160
+00:06:50,480 --> 00:06:52,460
+Ngày nay, phát nhạc trực tuyến tạo ra
+
+161
+00:06:52,460 --> 00:06:54,755
+gấp đôi lượng khí nhà kính tương
+
+162
+00:06:54,755 --> 00:06:56,725
+đương so với đĩa CD 20 năm trước.
+
+163
+00:06:56,725 --> 00:06:58,460
+Các nhà nghiên cứu đã chỉ ra rằng ngay cả khi có
+
+164
+00:06:58,460 --> 00:07:00,110
+vẻ như chúng ta đang tạo ra ít
+
+165
+00:07:00,110 --> 00:07:02,105
+tác động môi trường hơn bằng cách chuyển từ các
+
+166
+00:07:02,105 --> 00:07:04,160
+sản phẩm vật lý thực sang sản phẩm kỹ thuật số, thì
+
+167
+00:07:04,160 --> 00:07:05,960
+các tác động khó nhìn thấy hơn là điều
+
+168
+00:07:05,960 --> 00:07:08,165
+quan trọng để đo lường và giảm thiểu.
+
+169
+00:07:08,165 --> 00:07:10,540
+Là một nhà tương lai học, tín hiệu này khiến tôi nghĩ,
+
+170
+00:07:10,540 --> 00:07:13,685
+chúng ta đang đánh giá thấp những tác động môi trường nào khác?
+
+171
+00:07:13,685 --> 00:07:15,710
+Có phải chúng ta đang chuyển từ một thế giới mà chúng ta
+
+172
+00:07:15,710 --> 00:07:17,705
+không biết đến một thế giới mà có
+
+173
+00:07:17,705 --> 00:07:19,820
+lẽ chúng ta có thể có dữ liệu tốt hơn về các
+
+174
+00:07:19,820 --> 00:07:22,190
+tác động môi trường khó nhìn thấy để chúng ta
+
+175
+00:07:22,190 --> 00:07:24,440
+có thể chuyển đổi tất cả các ngành công nghiệp của mình trong
+
+176
+00:07:24,440 --> 00:07:26,825
+sản xuất hiệu quả hơn? T@@
+
+177
+00:07:26,825 --> 00:07:28,820
+ín hiệu số sáu,
+
+178
+00:07:28,820 --> 00:07:31,955
+Liên Hợp Quốc vừa công bố thiết kế
+
+179
+00:07:31,955 --> 00:07:34,280
+cho một thành phố nổi mới có thể
+
+180
+00:07:34,280 --> 00:07:37,725
+chịu được các cơn bão cấp năm.
+
+181
+00:07:37,725 --> 00:07:40,520
+Làm thế nào con người có thể tồn tại bất kỳ thời tiết khắc nghiệt và
+
+182
+00:07:40,520 --> 00:07:43,460
+biến đổi khí hậu mà chúng ta phải đối mặt trong thế kỷ tới?
+
+183
+00:07:43,460 --> 00:07:46,340
+Liên Hợp Quốc muốn thử nghiệm thiết kế của họ cho
+
+184
+00:07:46,340 --> 00:07:48,200
+các thành phố nổi mà họ hy vọng sẽ
+
+185
+00:07:48,200 --> 00:07:50,525
+làm cho nhân loại kiên cường hơn.
+
+186
+00:07:50,525 --> 00:07:52,220
+Thành phố mà họ đã thiết kế sẽ được
+
+187
+00:07:52,220 --> 00:07:53,600
+tạo thành từ một bộ sưu tập các
+
+188
+00:07:53,600 --> 00:07:57,125
+nền tảng hình lục giác neo vào đáy đại dương.
+
+189
+00:07:57,125 --> 00:08:00,785
+Mỗi nền tảng có thể chứa khoảng 300 người.
+
+190
+00:08:00,785 --> 00:08:04,055
+Một nhóm gồm sáu nền tảng được kết nối tạo thành một ngôi làng.
+
+191
+00:08:04,055 --> 00:08:06,770
+Sáu ngôi làng được kết nối tạo thành một thành phố,
+
+192
+00:08:06,770 --> 00:08:10,940
+sẽ hỗ trợ tổng cộng khoảng 10.000 cư dân.
+
+193
+00:08:10,940 --> 00:08:13,010
+Các ngôi làng sẽ được neo đậu trong vòng
+
+194
+00:08:13,010 --> 00:08:15,385
+một dặm từ các thành phố ven biển lớn.
+
+195
+00:08:15,385 --> 00:08:17,660
+Các sân ga cũng có thể được kéo đến các
+
+196
+00:08:17,660 --> 00:08:20,825
+địa điểm an toàn hơn trong trường hợp xảy ra thảm họa.
+
+197
+00:08:20,825 --> 00:08:23,090
+Tất cả các tòa nhà sẽ được xây dựng
+
+198
+00:08:23,090 --> 00:08:26,735
+bằng vật liệu bền vững như gỗ và tre.
+
+199
+00:08:26,735 --> 00:08:29,540
+Giám đốc điều hành môi trường sống
+
+200
+00:08:32,345 --> 00:08:34,505
+của Liên Hợp Quốc cho biết cơ quan này có kế hoạch làm việc theo cách Oceanics, Viện Công nghệ Massachusetts
+
+201
+00:08:34,505 --> 00:08:36,680
+và Câu lạc bộ Explorers để xây dựng
+
+202
+00:08:36,680 --> 00:08:39,380
+một nguyên mẫu thành phố neo đậu trên sông Đông gần
+
+203
+00:08:39,380 --> 00:08:42,320
+trụ sở Liên Hợp Quốc ở New York trong năm nay.
+
+204
+00:08:42,320 --> 00:08:45,075
+Là một nhà tương lai học, tín hiệu này khiến tôi nghĩ, có phải
+
+205
+00:08:45,075 --> 00:08:48,770
+chúng ta đang chuyển từ một thế giới mà con người thích nghi với
+
+206
+00:08:48,770 --> 00:08:50,360
+bề mặt trái đất và
+
+207
+00:08:50,360 --> 00:08:52,879
+sống bất cứ nơi nào đất đai xảy ra,
+
+208
+00:08:52,879 --> 00:08:56,435
+đến một thế giới mà chúng ta liên tục thiết kế lại
+
+209
+00:08:56,435 --> 00:08:58,040
+bề mặt Trái đất và
+
+210
+00:08:58,040 --> 00:09:00,965
+tạo ra những vùng đất mới bất cứ nơi nào chúng ta muốn?
+
+211
+00:09:00,965 --> 00:09:02,990
+Điều đó khiến tôi tự hỏi, ai sẽ
+
+212
+00:09:02,990 --> 00:09:05,525
+che chở trong những thành phố nổi mới này?
+
+213
+00:09:05,525 --> 00:09:09,335
+Có cơ hội thử nghiệm với các chính phủ mới không?
+
+214
+00:09:09,335 --> 00:09:13,040
+Thậm chí có thể mở biên giới và mở quyền công dân.
+
+215
+00:09:13,040 --> 00:09:14,990
+Bây giờ bạn đã hiểu điều này.
+
+216
+00:09:14,990 --> 00:09:17,610
+Bạn đang tìm ra, điều gì tạo ra một tín hiệu tốt?
+
+217
+00:09:17,610 --> 00:09:21,755
+Vậy bạn sẽ làm gì với một tín hiệu khi bạn bắt được một tín hiệu?
+
+218
+00:09:21,755 --> 00:09:25,220
+Chà, hãy nhìn xem, điều quan trọng nhất về tín hiệu là
+
+219
+00:09:25,220 --> 00:09:27,200
+chúng giúp đảm bảo rằng
+
+220
+00:09:27,200 --> 00:09:29,720
+tương lai không lén lút đến bạn,
+
+221
+00:09:29,720 --> 00:09:31,310
+rằng bạn không rơi vào cú
+
+222
+00:09:31,310 --> 00:09:33,980
+sốc trong tương lai mà bạn không thấy nó
+
+223
+00:09:33,980 --> 00:09:38,500
+đến và bạn không thể thích ứng với sự thay đổi đủ nhanh.
+
+224
+00:09:38,500 --> 00:09:40,970
+Với tín hiệu, bạn thấy nó đang đến.
+
+225
+00:09:40,970 --> 00:09:42,860
+Bạn có thời gian để chuẩn bị,
+
+226
+00:09:42,860 --> 00:09:44,749
+thích nghi, thay đổi chiến lược
+
+227
+00:09:44,749 --> 00:09:46,550
+hoặc thúc đẩy tương lai theo
+
+228
+00:09:46,550 --> 00:09:49,685
+một hướng khác nếu bạn không thích nó sẽ đi đến đâu.
+
+229
+00:09:49,685 --> 00:09:53,390
+Vì vậy, nếu bạn không làm gì khác ngoài việc theo dõi các tín hiệu và
+
+230
+00:09:53,390 --> 00:09:55,655
+tiếp tục
+
+231
+00:09:55,655 --> 00:09:57,335
+tiếp xúc với các tín hiệu thay đổi mới,
+
+232
+00:09:57,335 --> 00:10:01,070
+bạn sẽ tạo ra một lợi thế thực sự đáng kinh ngạc
+
+233
+00:10:01,070 --> 00:10:04,310
+cho bản thân, chuyên nghiệp và cá nhân.
+
+234
+00:10:04,310 --> 00:10:07,865
+Bước tiếp theo với các tín hiệu là phân tích chúng, xử lý
+
+235
+00:10:07,865 --> 00:10:09,290
+manh mối,
+
+236
+00:10:09,290 --> 00:10:10,730
+để có được một bức tranh rõ ràng về các
+
+237
+00:10:10,730 --> 00:10:13,475
+khả năng hấp dẫn trong tương lai.
+
+238
+00:10:13,475 --> 00:10:14,960
+Trong video tiếp theo,
+
+239
+00:10:14,960 --> 00:10:17,510
+tôi sẽ dạy cho bạn bốn câu hỏi chính mà chúng tôi đã
+
+240
+00:10:17,510 --> 00:10:21,030
+hỏi về mọi tín hiệu chúng tôi gặp phải.

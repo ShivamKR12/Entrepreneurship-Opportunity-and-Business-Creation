@@ -1,0 +1,607 @@
+1
+00:00:07,070 --> 00:00:09,855
+Witaj z powrotem. W tym tygodniu
+
+2
+00:00:09,855 --> 00:00:11,475
+nauczysz się, jak pracować z
+
+3
+00:00:11,475 --> 00:00:13,035
+podstawowym budulcem
+
+4
+00:00:13,035 --> 00:00:16,035
+całej przyszłości myślenia, sygnałem.
+
+5
+00:00:16,035 --> 00:00:19,950
+Sygnały to futuryści, czym słowa są dla pisarzy,
+
+6
+00:00:19,950 --> 00:00:21,720
+lub farba jest dla malarzy,
+
+7
+00:00:21,720 --> 00:00:23,385
+lub jedzenie jest dla szefów kuchni, lub kod
+
+8
+00:00:23,385 --> 00:00:26,130
+komputerowy jest dla programistów.
+
+9
+00:00:26,130 --> 00:00:30,280
+Sygnały są podstawowym medium, w którym działają funkcje.
+
+10
+00:00:30,280 --> 00:00:32,040
+Sygnały są tym
+
+11
+00:00:32,040 --> 00:00:34,699
+, z czego budujemy nowe rzeczy, i osobiście
+
+12
+00:00:34,699 --> 00:00:36,575
+lubię myśleć o sygnałach
+
+13
+00:00:36,575 --> 00:00:40,240
+jako narzędziu pomagającym nam widzieć w ciemności.
+
+14
+00:00:40,240 --> 00:00:41,825
+Pokażę ci, co mam na myśli.
+
+15
+00:00:43,790 --> 00:00:45,440
+Nieżyjąca już wielka brytyjska pisarka
+
+16
+00:00:45,440 --> 00:00:47,030
+Virginia Woolf napisała kiedyś
+
+17
+00:00:47,030 --> 00:00:49,220
+: „Przyszłość jest ciemna,
+
+18
+00:00:49,220 --> 00:00:51,140
+co jest najlepszą rzeczą, jaką może być przyszłość,
+
+19
+00:00:51,140 --> 00:00:53,500
+myślę,” Nie miała na myśli, że ciemność nie jest
+
+20
+00:00:53,500 --> 00:00:56,175
+przygnębiająca ani pełna strasznych rzeczy,
+
+21
+00:00:56,175 --> 00:00:59,340
+miała na myśli ciemność jak w niewidocznych, niepoznawalnych, i zgadzam się.
+
+22
+00:00:59,340 --> 00:01:01,925
+Ciemna, niewidoczna przyszłość jest
+
+23
+00:01:01,925 --> 00:01:03,680
+wspaniałym darem, ponieważ jeśli
+
+24
+00:01:03,680 --> 00:01:06,230
+nie widzimy dokładnie, jaka będzie przyszłość,
+
+25
+00:01:06,230 --> 00:01:08,165
+to nadal możemy ją zmienić,
+
+26
+00:01:08,165 --> 00:01:11,135
+ukształtować, uczynić to, czym możemy sobie wyobrazić.
+
+27
+00:01:11,135 --> 00:01:14,014
+Ale jeśli chcemy kształtować przyszłość,
+
+28
+00:01:14,014 --> 00:01:17,165
+musimy być zdolni do czegoś,
+
+29
+00:01:17,165 --> 00:01:20,905
+nie możemy po prostu ślepo machać rękami w ciemności.
+
+30
+00:01:20,905 --> 00:01:24,550
+Dla futurystów rzecz, której się chwycimy, ta
+
+31
+00:01:24,550 --> 00:01:26,900
+rzecz, którą próbowaliśmy ukształtować i
+
+32
+00:01:26,900 --> 00:01:29,480
+uformować prawie jak modelarska glina,
+
+33
+00:01:29,480 --> 00:01:31,430
+to sygnał.
+
+34
+00:01:31,430 --> 00:01:33,725
+Pozwólcie, że podam wam przykład sygnału,
+
+35
+00:01:33,725 --> 00:01:35,975
+a następnie przyjrzymy się niektórym definicjom.
+
+36
+00:01:35,975 --> 00:01:38,870
+Pewnego dnia byłem w lokalnym parku i zobaczyłem
+
+37
+00:01:38,870 --> 00:01:41,705
+ten znak, BRAK STREFY DRONA.
+
+38
+00:01:41,705 --> 00:01:43,880
+To był pierwszy raz, kiedy zobaczyłem taki znak.
+
+39
+00:01:43,880 --> 00:01:45,290
+Przykuło moją uwagę,
+
+40
+00:01:45,290 --> 00:01:48,015
+sprawiło, że powiedziałem, to jest nowe,
+
+41
+00:01:48,015 --> 00:01:49,760
+to dziwne, i
+
+42
+00:01:49,760 --> 00:01:51,620
+sprawiło, że zacząłem się zastanawiać, co kryje się za znakiem,
+
+43
+00:01:51,620 --> 00:01:53,315
+co kryje się za tą zasadą.
+
+44
+00:01:53,315 --> 00:01:55,105
+Więc zacząłem o tym myśleć.
+
+45
+00:01:55,105 --> 00:01:57,480
+Czy to jest problem z hałasem?
+
+46
+00:01:57,480 --> 00:01:59,150
+A może coś o
+
+47
+00:01:59,150 --> 00:02:01,250
+chęci pójścia do parku, spojrzenia w górę i zobaczenia
+
+48
+00:02:01,250 --> 00:02:03,980
+błękitnego nieba i zacząłem sobie wyobrażać, jaka
+
+49
+00:02:03,980 --> 00:02:05,240
+może być przyszłość,
+
+50
+00:02:05,240 --> 00:02:06,980
+gdyby ten facet był pełen dronów,
+
+51
+00:02:06,980 --> 00:02:09,350
+nieustannie brzęczących w tle
+
+52
+00:02:09,350 --> 00:02:11,750
+i zasłaniających nasz widok na chmury.
+
+53
+00:02:11,750 --> 00:02:14,810
+Wtedy, Zastanawiałem się dobrze, może to kwestia bezpieczeństwa.
+
+54
+00:02:14,810 --> 00:02:19,250
+Ostatnio zdarzały się ataki z użyciem dronów.
+
+55
+00:02:19,250 --> 00:02:21,980
+Na przykład prezydent Wenezueli został zaatakowany podczas
+
+56
+00:02:21,980 --> 00:02:25,550
+publicznego przemówienia podczas parady wojskowej przez drona.
+
+57
+00:02:25,550 --> 00:02:27,910
+Potem zacząłem się dobrze zastanawiać,
+
+58
+00:02:27,910 --> 00:02:29,240
+jak zamierzają egzekwować
+
+59
+00:02:29,240 --> 00:02:30,935
+tę zasadę, ponieważ drony są
+
+60
+00:02:30,935 --> 00:02:34,845
+obiektami dalekobieżnymi, a ostatnio,
+
+61
+00:02:34,845 --> 00:02:36,350
+gdy w
+
+62
+00:02:36,350 --> 00:02:38,375
+Londynie było lotnisko, które było zamknięte, ponieważ pojawiły się
+
+63
+00:02:38,375 --> 00:02:40,160
+doniesienia o
+
+64
+00:02:40,160 --> 00:02:42,425
+cytowanych dronach, które mogą kolidować z samolotem,
+
+65
+00:02:42,425 --> 00:02:44,210
+nikt nie mógł dowiedzieć się, kto
+
+66
+00:02:44,210 --> 00:02:46,160
+latał drony, skąd pochodzą.
+
+67
+00:02:46,160 --> 00:02:49,070
+Więc jak dokładnie zamierzamy egzekwować taką regułę,
+
+68
+00:02:49,070 --> 00:02:51,740
+i zgłosić je, lub ukarać.
+
+69
+00:02:51,740 --> 00:02:55,760
+Zacząłem się też zastanawiać, co z policyjnym wykorzystaniem dronów,
+
+70
+00:02:55,760 --> 00:02:57,980
+ponieważ jest to coraz bardziej popularne.
+
+71
+00:02:57,980 --> 00:02:59,900
+Zaczynam widzieć wiele wiadomości
+
+72
+00:02:59,900 --> 00:03:01,670
+o tym, jak policja umieszcza kamery na
+
+73
+00:03:01,670 --> 00:03:05,510
+dronach i lata nimi na zgłoszone miejsca zbrodni,
+
+74
+00:03:05,510 --> 00:03:09,060
+aby robić zdjęcia, zanim policja faktycznie się tam dostanie,
+
+75
+00:03:09,060 --> 00:03:12,870
+i czy ŻADNA STREFA DRONA nie będzie otwarta dla policyjnych dronów,
+
+76
+00:03:12,870 --> 00:03:14,715
+ale nie dla wszystkich innych. To,
+
+77
+00:03:14,715 --> 00:03:16,940
+w co
+
+78
+00:03:16,940 --> 00:03:19,820
+zaczęły się formować wszystkie te pomysły i pytania,
+
+79
+00:03:19,820 --> 00:03:22,205
+to uświadomienie sobie, że wkraczamy w
+
+80
+00:03:22,205 --> 00:03:25,010
+naprawdę niechlujny i nieznany okres.
+
+81
+00:03:25,010 --> 00:03:27,860
+Świat, w którym jest mnóstwo dronów i
+
+82
+00:03:27,860 --> 00:03:31,145
+wciąż zastanawiamy się, jak chcemy, aby ten świat wyglądał.
+
+83
+00:03:31,145 --> 00:03:33,860
+Wciąż zastanawiamy się nad kwestiami prywatności,
+
+84
+00:03:33,860 --> 00:03:35,915
+zastanawiamy się nad bezpieczeństwem,
+
+85
+00:03:35,915 --> 00:03:38,630
+jakością życia i zdrowiem psychicznym,
+
+86
+00:03:38,630 --> 00:03:40,160
+i to właśnie sprawiło, że
+
+87
+00:03:40,160 --> 00:03:43,760
+ten znak był dla mnie sygnałem o przyszłości.
+
+88
+00:03:43,760 --> 00:03:46,010
+Może zostać zatrzymany i uświadomić sobie
+
+89
+00:03:46,010 --> 00:03:48,230
+zachodzącą zmianę, co
+
+90
+00:03:48,230 --> 00:03:49,610
+pomogło mi przemyśleć,
+
+91
+00:03:49,610 --> 00:03:53,075
+jakie mogą być realia tej zmiany.
+
+92
+00:03:53,075 --> 00:03:55,010
+Teraz, gdy masz przykład
+
+93
+00:03:55,010 --> 00:03:57,760
+sygnału, porozmawiajmy o definicjach.
+
+94
+00:03:57,760 --> 00:04:00,665
+Pierwsza definicja sygnału pochodzi od
+
+95
+00:04:00,665 --> 00:04:02,030
+naszego dyrektora wykonawczego w
+
+96
+00:04:02,030 --> 00:04:03,740
+instytucie Marina Gorbis.
+
+97
+00:04:03,740 --> 00:04:05,810
+Mówi: „Sygnał jest
+
+98
+00:04:05,810 --> 00:04:09,340
+konkretnym przykładem przyszłości w teraźniejszości”.
+
+99
+00:04:09,340 --> 00:04:13,325
+Wskazuje to na naprawdę ważny aspekt sygnałów.
+
+100
+00:04:13,325 --> 00:04:15,875
+Są prawdziwe i konkretne.
+
+101
+00:04:15,875 --> 00:04:18,650
+Już istnieją, możesz na nie spojrzeć,
+
+102
+00:04:18,650 --> 00:04:19,910
+możesz ich doświadczyć,
+
+103
+00:04:19,910 --> 00:04:21,245
+możesz z nimi porozmawiać.
+
+104
+00:04:21,245 --> 00:04:23,754
+To są rzeczy, które już się
+
+105
+00:04:23,754 --> 00:04:27,145
+dzieją, istnieją teraz, są prawdziwe.
+
+106
+00:04:27,145 --> 00:04:30,590
+Druga definicja, której często używamy do mówienia o
+
+107
+00:04:30,590 --> 00:04:31,970
+sygnałach, pochodzi od
+
+108
+00:04:31,970 --> 00:04:34,429
+pisarza science fiction Williama Gibsona,
+
+109
+00:04:34,429 --> 00:04:38,555
+powiedział słynnie, „Przyszłość już tu jest.
+
+110
+00:04:38,555 --> 00:04:41,205
+Po prostu nie jest równomiernie rozłożony”.
+
+111
+00:04:41,205 --> 00:04:44,570
+Wskazuje to również na inny ważny aspekt sygnałów.
+
+112
+00:04:44,570 --> 00:04:48,410
+Są interesujące, ponieważ wskazują na
+
+113
+00:04:48,410 --> 00:04:52,340
+przyszłość, w której mogą stać się bardziej rozpowszechnione,
+
+114
+00:04:52,340 --> 00:04:55,420
+mogą być bardziej powszechne i rozpowszechnione. To,
+
+115
+00:04:55,420 --> 00:04:58,010
+co sprawia, że sygnały
+
+116
+00:04:58,010 --> 00:05:00,245
+są interesujące, to to, że są jak wierzchołek góry lodowej.
+
+117
+00:05:00,245 --> 00:05:02,330
+Kiedy zaczynamy wyobrażać sobie, jak
+
+118
+00:05:02,330 --> 00:05:04,880
+może wyglądać przyszłość i jaki może wyglądać świat,
+
+119
+00:05:04,880 --> 00:05:07,340
+sygnały są jak mała wskazówka
+
+120
+00:05:07,340 --> 00:05:10,430
+ludzi eksperymentujących z nowymi rzeczami i mogą
+
+121
+00:05:10,430 --> 00:05:12,680
+pomóc nam wyobrazić sobie, jaki byłby świat,
+
+122
+00:05:12,680 --> 00:05:16,390
+gdyby były równomiernie rozmieszczone.
+
+123
+00:05:16,390 --> 00:05:19,010
+Ostatnia definicja przychodzi do mnie.
+
+124
+00:05:19,010 --> 00:05:22,280
+Lubię mówić, że sygnał jest wskazówką, że
+
+125
+00:05:22,280 --> 00:05:26,250
+wkrótce sytuacja może się stać inna, i inaczej, w jaki sposób?
+
+126
+00:05:26,250 --> 00:05:29,900
+To naprawdę zabawna i fascynująca część sygnałów.
+
+127
+00:05:29,900 --> 00:05:34,085
+Zatrzymują się i mówią ha lub aha,
+
+128
+00:05:34,085 --> 00:05:37,710
+ponieważ pokazują nam jakąś zmianę,
+
+129
+00:05:37,710 --> 00:05:40,515
+jakąś zmianę, jakieś zakłócenia.
+
+130
+00:05:40,515 --> 00:05:43,640
+To mój ulubiony aspekt sygnałów do zabawy,
+
+131
+00:05:43,640 --> 00:05:46,250
+aby spróbować dowiedzieć się, jaka jest natura zmiany,
+
+132
+00:05:46,250 --> 00:05:47,510
+jaka jest taka zmiana kierunku,
+
+133
+00:05:47,510 --> 00:05:49,110
+jaka jest przyczyna zmiany,
+
+134
+00:05:49,110 --> 00:05:51,680
+a patrząc na ten kierunek zmian,
+
+135
+00:05:51,680 --> 00:05:55,220
+otrzymujemy znacznie jaśniejszy obraz tego, dokąd wszyscy zmierzamy.
+
+136
+00:05:55,220 --> 00:05:57,590
+Teraz sygnały są często
+
+137
+00:05:57,590 --> 00:06:01,250
+nową technologią lub nowym przełomem naukowym,
+
+138
+00:06:01,250 --> 00:06:02,675
+ale nie muszą tak być.
+
+139
+00:06:02,675 --> 00:06:06,735
+Sygnały mogą być również nowym modelem biznesowym
+
+140
+00:06:06,735 --> 00:06:08,804
+, może
+
+141
+00:06:08,804 --> 00:06:11,565
+to być projekt rządowy, może to być zmiana demografii,
+
+142
+00:06:11,565 --> 00:06:14,330
+może to być nawet dziwne zachowanie
+
+143
+00:06:14,330 --> 00:06:15,680
+, które ludzie robią,
+
+144
+00:06:15,680 --> 00:06:17,740
+czego nigdy wcześniej nie widzieliśmy.
+
+145
+00:06:17,740 --> 00:06:20,700
+Często sygnały są nowymi przepisami,
+
+146
+00:06:20,700 --> 00:06:22,640
+zasadami lub regulacjami,
+
+147
+00:06:22,640 --> 00:06:24,200
+a w
+
+148
+00:06:24,200 --> 00:06:25,865
+następnym filmie przyjrzymy się
+
+149
+00:06:25,865 --> 00:06:27,740
+wszystkim tym różnym typom sygnałów.
+
+150
+00:06:27,740 --> 00:06:30,590
+Następnie, porozmawiamy o naprawdę zabawnej części,
+
+151
+00:06:30,590 --> 00:06:32,000
+czyli co robisz z
+
+152
+00:06:32,000 --> 00:06:34,840
+tym sygnałem, gdy go złapiesz.

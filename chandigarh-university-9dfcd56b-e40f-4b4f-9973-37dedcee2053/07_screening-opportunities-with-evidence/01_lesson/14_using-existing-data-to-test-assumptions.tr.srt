@@ -1,0 +1,251 @@
+1
+00:00:00,000 --> 00:00:04,472
+eğlencenin başladığı yer burası, muhtemelen
+
+2
+00:00:04,472 --> 00:00:07,660
+farklı kaynaklardan bazı veriler oluşturmak zorunda kalacaksınız.
+
+3
+00:00:07,660 --> 00:00:08,963
+Tecrübelerimize göre.
+
+4
+00:00:08,963 --> 00:00:12,691
+Dahili muhasebe sistemleri nadiren verileri içerir.
+
+5
+00:00:12,691 --> 00:00:15,576
+Bir hipotez testi yapmanız gerekir.
+
+6
+00:00:15,576 --> 00:00:20,000
+Şimdi sayıları oluşturan verileri oluşturma fikri
+
+7
+00:00:20,000 --> 00:00:24,716
+size şok edici gelebilir, ama inan bana, bu yeni bir şey değil.
+
+8
+00:00:24,716 --> 00:00:29,485
+Genellikle sadece farklı verilerin bitlerini ve parçalarını almakla ilgilidir.
+
+9
+00:00:33,049 --> 00:00:38,557
+Tecrübelerime göre birkaç önemli eksik parça alıyorsunuz ve bunların hepsini güçlü bir stratejik mantıkla bir araya getiriyorsunuz,
+
+10
+00:00:38,557 --> 00:00:42,931
+bu yüzden strateji danışmanları işe alındı kuruluşlar
+
+11
+00:00:42,931 --> 00:00:47,640
+maalesef kendi çalışanlarının veri oluşturmasına izin vermiyor.
+
+12
+00:00:47,640 --> 00:00:50,985
+Sadece yüksek fiyatlı yabancılara bu özgürlük verilir.
+
+13
+00:00:50,985 --> 00:00:57,179
+Düşünce deneylerinizi tasarladığınızda bunu değiştireceğiz,
+
+14
+00:00:57,179 --> 00:01:02,230
+yanıldığınızı kanıtlayabilecek verilere özellikle dikkat edin.
+
+15
+00:01:10,879 --> 00:01:15,450
+Varsayımlarınızın yanlış olabileceğine dair sinyallere yakından dikkat etmekten daha güçlü olan inovasyonla ilgili riski azaltmak için yapabileceğiniz hiçbir şey yoktur.
+
+16
+00:01:15,450 --> 00:01:20,754
+Bu sinyallerin neye benzeyeceği konusunda ne kadar açık
+
+17
+00:01:20,754 --> 00:01:26,708
+olursanız, inkar mekanizmanız aracılığıyla bunu başarma şansları o kadar yüksek olur.
+
+18
+00:01:26,708 --> 00:01:30,798
+Gelecekle ilgili fikirleri test etmek için,
+
+19
+00:01:36,168 --> 00:01:41,472
+Belirli bir soruna en uygun çözümün gelecekle ilgili bu tür reçeteler olabileceğine inandığımız şey hakkında eğitimli tahminlerde bulunmamız gerektiğini unutmayın.
+
+20
+00:01:41,472 --> 00:01:46,004
+Ancak, günümüzde doğru olduğu asla kanıtlanamaz.
+
+21
+00:01:46,004 --> 00:01:51,131
+Yerçekimi gibi gerçek bilimsel ilkelerin yapabileceği,
+
+22
+00:01:51,131 --> 00:01:56,256
+yapabileceğimiz en iyi şey, argümanımızı
+
+23
+00:01:56,256 --> 00:02:01,286
+yeterince ikna edici bir şekilde test eden kanıtları bir araya
+
+24
+00:02:01,286 --> 00:02:05,735
+getirmektir, önemli paydaşlar geleceğe
+
+25
+00:02:05,735 --> 00:02:10,763
+odaklanmamıza rağmen, gelecekle ilgili hikayemizin henüz takip etmeye değer olduğuna inanırlar. Gelecekle ilgili
+
+26
+00:02:10,763 --> 00:02:16,595
+varsayımlarımızı desteklemek için kanıt arayabileceğimiz tek yer geçmişten.
+
+27
+00:02:16,595 --> 00:02:19,963
+Dolayısıyla, bir saha deneyi yapana kadar,
+
+28
+00:02:19,963 --> 00:02:24,730
+geçmişten gelen verileri yalnızca geleceği düşünmek için kullanabiliriz ve bir
+
+29
+00:02:24,730 --> 00:02:29,685
+noktada geçmiş veriler yeterince iyi olmayacak ve
+
+30
+00:02:29,685 --> 00:02:33,258
+saha deneylerine geçmemiz gerekecek.
+
+31
+00:02:33,258 --> 00:02:36,213
+Tıbbi uygulamalarla paralellikleri düşünün.
+
+32
+00:02:36,213 --> 00:02:42,881
+Bir doktor, semptomlara göre çeşitli semptomlar sergileyen bir hasta görür.
+
+33
+00:02:42,881 --> 00:02:48,774
+Doktor,
+
+34
+00:02:53,752 --> 00:02:59,847
+mevcut verilerin teşhisini doğruladığı veya
+
+35
+00:02:59,847 --> 00:03:02,507
+reddettiği konusunda bazı araştırmalara dayanarak, bu semptomlara neden olan altta yatan hastalıkların ne olduğuna dair bir teşhis veya gerçekten bir tanım geliştirir.
+
+36
+00:03:02,507 --> 00:03:06,109
+Doktor bir öneri geliştirir.
+
+37
+00:03:06,109 --> 00:03:11,127
+Bu öneri,
+
+38
+00:03:11,127 --> 00:03:16,504
+hastalığı tedavi etmenin en iyi yolu hakkında varsayımsal bir çözümdür, ancak gerçekten doktor harekete geçene ve
+
+39
+00:03:16,504 --> 00:03:21,970
+hastalığı gerçekten tedavi edene kadar,
+
+40
+00:03:21,970 --> 00:03:26,643
+sorunun tanımının ve onunla birlikte gelen çözümün doğru olup olmadığını gerçekten bilemeyeceğiz.
+
+41
+00:03:26,643 --> 00:03:31,047
+Bu yaklaşım,
+
+42
+00:03:31,047 --> 00:03:34,459
+psikanalistler, mimarlar ve dedektifler gibi diğer profesyonellerin çalışmalarında da buluyoruz.
+
+43
+00:03:44,679 --> 00:03:49,647
+Bu mesleklerin en ünlü iki yaratıcısı olan Sir Arthur, Conan Doyle ve
+
+44
+00:03:49,647 --> 00:03:54,327
+Sigmund Freud'un her ikisinin de
+
+45
+00:03:54,327 --> 00:03:59,389
+Sherlock Holmes ve
+
+46
+00:03:59,389 --> 00:04:04,483
+semptomlar durumunda görünüşte önemsiz ipuçlarının olduğuna inanan eğitimli doktorlar olduğu ilginç noktaya dikkat çekiyor. sadece dikkatli dolaylı gözlem yoluyla erişilebilen gizli gerçekleri ortaya çıkarabilir.
+
+47
+00:04:04,483 --> 00:04:11,571
+Şimdi geri adım atalım ve bir düşünce deneyi yürütme adımlarını gözden geçirelim.
+
+48
+00:04:11,571 --> 00:04:15,667
+Öncelikle test etmek istediğiniz hipotezle başlayın, test
+
+49
+00:04:15,667 --> 00:04:21,715
+edilmeye değer olması için yeterince spesifik ve değerli olduğundan ve veriler
+
+50
+00:04:21,715 --> 00:04:26,118
+tarafından desteklenebileceğinden veya reddedilebileceğinden emin olun.
+
+51
+00:04:26,118 --> 00:04:28,402
+İkincisi, verileri tanımlayın.
+
+52
+00:04:28,402 --> 00:04:33,257
+Test etmen gerekiyor, özellikle diske dikkat etmek,
+
+53
+00:04:33,257 --> 00:04:38,640
+verileri açmak ve bu verileri bugün nerede bulacağınızı bulmak.
+
+54
+00:04:38,640 --> 00:04:42,671
+3., git al, verilerinizi toplayın.
+
+55
+00:04:42,671 --> 00:04:46,489
+Dördüncüsü, topladığınız verilerin ne ölçüde olduğunu görün.
+
+56
+00:04:46,489 --> 00:04:50,521
+Hipotezinizi destekleyin ya da çürütün ve
+
+57
+00:04:50,521 --> 00:04:57,743
+sonra öğrendiklerinize dayanarak hipotezinizi iyileştirmeye devam edersiniz.
+
+58
+00:04:57,743 --> 00:05:01,871
+Şimdi geri çekilip kendimize soruyoruz, memnun
+
+59
+00:05:01,871 --> 00:05:06,195
+muyuz yoksa mevcut ek veriler bulmaya çalışmamız mı gerekiyor?
+
+60
+00:05:06,195 --> 00:05:10,386
+Yoksa gerçekten dışarı çıkıp
+
+61
+00:05:10,386 --> 00:05:13,313
+gerçek bir saha deneyi yapmamız gereken aşamada mıyız?
+
+62
+00:05:13,313 --> 00:05:15,109
+Orada olan tek şey buydu.
+
+63
+00:05:15,109 --> 00:05:20,860
+Yani, işe başlama ve kendi içinizdeki Sherlock Holmes"u kanalize etmeye başlama zamanı

@@ -1,0 +1,369 @@
+1
+00:00:06,500 --> 00:00:10,380
+In this video, you'll
+learn how to use
+
+2
+00:00:10,380 --> 00:00:12,840
+a decision matrix to choose
+
+3
+00:00:12,840 --> 00:00:16,740
+the most promising idea
+for your course project.
+
+4
+00:00:16,740 --> 00:00:19,560
+For this session,
+you'll need a copy of
+
+5
+00:00:19,560 --> 00:00:23,340
+a decision matrix you can
+work with in real time.
+
+6
+00:00:23,340 --> 00:00:24,840
+So here's step one.
+
+7
+00:00:24,840 --> 00:00:28,350
+List all of the options
+you brainstorm,
+
+8
+00:00:28,350 --> 00:00:32,130
+as the road labels in
+the first column of the table.
+
+9
+00:00:32,130 --> 00:00:35,520
+Next, list the
+factors you need to
+
+10
+00:00:35,520 --> 00:00:38,385
+consider as the column headings
+
+11
+00:00:38,385 --> 00:00:41,640
+across the top of your table.
+
+12
+00:00:41,640 --> 00:00:45,709
+These factors could be
+blockchain design principles,
+
+13
+00:00:45,709 --> 00:00:49,115
+like integrity or trustlessness.
+
+14
+00:00:49,115 --> 00:00:51,620
+Other factors could
+be distributed
+
+15
+00:00:51,620 --> 00:00:54,990
+power, aligned
+incentives, security,
+
+16
+00:00:54,990 --> 00:00:57,860
+privacy of individuals,
+preservation
+
+17
+00:00:57,860 --> 00:01:01,220
+of property rights
+or inclusiveness.
+
+18
+00:01:01,220 --> 00:01:04,220
+Or they could be
+more typical technical factors,
+
+19
+00:01:04,220 --> 00:01:09,810
+like scalability, latency,
+energy consumed, size,
+
+20
+00:01:09,810 --> 00:01:12,105
+size of installed base,
+
+21
+00:01:12,105 --> 00:01:16,889
+transaction fees, interoperability,
+open-source protocols,
+
+22
+00:01:16,889 --> 00:01:22,590
+private versus permissioned
+networks and so forth.
+
+23
+00:01:22,590 --> 00:01:26,535
+Okay, good. Now here's step two.
+
+24
+00:01:26,535 --> 00:01:30,545
+Work your way down
+each column of your table.
+
+25
+00:01:30,545 --> 00:01:33,710
+Give each option
+a score from zero to
+
+26
+00:01:33,710 --> 00:01:37,085
+five for each factor
+in your decision.
+
+27
+00:01:37,085 --> 00:01:41,150
+Let's say zero is poor
+and five is excellent.
+
+28
+00:01:41,150 --> 00:01:45,035
+You don't need to give a
+different score to each option.
+
+29
+00:01:45,035 --> 00:01:47,605
+We're not ranking
+the options here,
+
+30
+00:01:47,605 --> 00:01:50,285
+we're merely scoring them.
+
+31
+00:01:50,285 --> 00:01:52,790
+So if all of your options are,
+
+32
+00:01:52,790 --> 00:01:55,580
+say good on a particular factor,
+
+33
+00:01:55,580 --> 00:02:00,125
+then it's okay to give them
+a score of, say three.
+
+34
+00:02:00,125 --> 00:02:02,170
+Now let's move to step three.
+
+35
+00:02:02,170 --> 00:02:03,770
+Here, you're going to work out
+
+36
+00:02:03,770 --> 00:02:05,990
+the relative importance of
+
+37
+00:02:05,990 --> 00:02:08,855
+all the factors in your decision.
+
+38
+00:02:08,855 --> 00:02:11,330
+Like some factors
+matter more than
+
+39
+00:02:11,330 --> 00:02:14,285
+others to your target audience.
+
+40
+00:02:14,285 --> 00:02:16,410
+Mark these as numbers,
+
+41
+00:02:16,410 --> 00:02:18,415
+from zero to five,
+
+42
+00:02:18,415 --> 00:02:21,050
+where zero means
+the factor is not
+
+43
+00:02:21,050 --> 00:02:23,810
+important in your final decision,
+
+44
+00:02:23,810 --> 00:02:28,340
+and five means it's of
+crucial importance, a must-have.
+
+45
+00:02:28,340 --> 00:02:31,895
+You can get factors
+the same weight.
+
+46
+00:02:31,895 --> 00:02:34,610
+Again, this is not
+a ranking exercise.
+
+47
+00:02:34,610 --> 00:02:37,880
+For instance, the
+factors of security and
+
+48
+00:02:37,880 --> 00:02:40,130
+privacy of personal data may
+
+49
+00:02:40,130 --> 00:02:42,745
+both be essential to
+your target market,
+
+50
+00:02:42,745 --> 00:02:44,840
+but the transparency of activity
+
+51
+00:02:44,840 --> 00:02:48,515
+across the network may not be.
+
+52
+00:02:48,515 --> 00:02:52,610
+Okay, now for step four, here,
+
+53
+00:02:52,610 --> 00:02:56,720
+multiply each of
+your scores from step
+
+54
+00:02:56,720 --> 00:03:01,340
+two by the values
+calculated in step three,
+
+55
+00:03:01,340 --> 00:03:06,160
+for the product, the relative
+importance of the factors.
+
+56
+00:03:06,160 --> 00:03:08,995
+This gives you weighted scores
+
+57
+00:03:08,995 --> 00:03:12,400
+for each opinion by each factor.
+
+58
+00:03:12,400 --> 00:03:14,185
+I'll say that again,
+
+59
+00:03:14,185 --> 00:03:18,010
+multiply the score
+for each option by
+
+60
+00:03:18,010 --> 00:03:23,000
+the score for each decision
+factor within each box.
+
+61
+00:03:23,000 --> 00:03:26,040
+We finish up with step five.
+
+62
+00:03:26,040 --> 00:03:28,660
+Add the weighted scores
+
+63
+00:03:28,660 --> 00:03:32,350
+across the rows for
+each of your options.
+
+64
+00:03:32,350 --> 00:03:36,070
+The option with
+the highest score may well
+
+65
+00:03:36,070 --> 00:03:40,210
+likely be your best option.
+
+66
+00:03:40,210 --> 00:03:42,040
+But here's a pro tip,
+
+67
+00:03:42,040 --> 00:03:43,720
+maybe your gut's telling you
+
+68
+00:03:43,720 --> 00:03:47,075
+the top score option isn't
+really the best score,
+
+69
+00:03:47,075 --> 00:03:51,080
+and that's okay, because
+this was a process to
+
+70
+00:03:51,080 --> 00:03:55,580
+help you define what's
+important and what's not.
+
+71
+00:03:55,580 --> 00:03:59,840
+Think about the scores you've
+given across each row,
+
+72
+00:03:59,840 --> 00:04:02,810
+think about the weightings
+you've given each column.
+
+73
+00:04:02,810 --> 00:04:05,750
+Your gut may be telling you
+some factors are really more
+
+74
+00:04:05,750 --> 00:04:08,920
+important to you than
+you thought at first.
+
+75
+00:04:08,920 --> 00:04:11,510
+Also, ask yourself
+whether an option with
+
+76
+00:04:11,510 --> 00:04:16,025
+a low score on a factor
+really belongs on your list.
+
+77
+00:04:16,025 --> 00:04:18,590
+So to sum up,
+the decision matrix,
+
+78
+00:04:18,590 --> 00:04:21,860
+helps you decide amongst
+several options where
+
+79
+00:04:21,860 --> 00:04:25,880
+you need to weigh
+several different factors.
+
+80
+00:04:25,880 --> 00:04:31,050
+Any questions? Go to
+the discussion forum, can talk.

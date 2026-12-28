@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done es un enfoque diferente que puede
+
+2
+00:00:05,070 --> 00:00:09,315
+utilizar en contraste o como complemento del análisis de carencias.
+
+3
+00:00:09,315 --> 00:00:13,080
+Se trata de un enfoque de innovación orientado a los resultados
+
+4
+00:00:13,080 --> 00:00:14,880
+que utiliza la importancia y la
+
+5
+00:00:14,880 --> 00:00:17,430
+satisfacción para cuantificar las oportunidades de forma similar al
+
+6
+00:00:17,430 --> 00:00:18,900
+análisis de carencias pero a través de
+
+7
+00:00:18,900 --> 00:00:20,485
+una lente un poco diferente.
+
+8
+00:00:20,485 --> 00:00:22,560
+Aquí, la matemática es que usted tomaría
+
+9
+00:00:22,560 --> 00:00:24,690
+esa puntuación de importancia y luego le sumaría
+
+10
+00:00:24,690 --> 00:00:26,250
+el máximo de
+
+11
+00:00:26,250 --> 00:00:29,655
+la importancia menos la satisfacción o 0,
+
+12
+00:00:29,655 --> 00:00:31,930
+cualquiera de esos factores sea más alto,
+
+13
+00:00:31,930 --> 00:00:34,725
+y eso le dará una puntuación de oportunidad.
+
+14
+00:00:34,725 --> 00:00:39,290
+Lo que hace esto es darle una idea de una puntuación.
+
+15
+00:00:39,290 --> 00:00:40,970
+Puede utilizar de 0 a 10,
+
+16
+00:00:40,970 --> 00:00:43,130
+por ejemplo, para cada puntuación.
+
+17
+00:00:43,130 --> 00:00:47,105
+Lo que puede hacer a partir de ahí es asignar una puntuación
+
+18
+00:00:47,105 --> 00:00:50,240
+utilizando esta fórmula a
+
+19
+00:00:50,240 --> 00:00:51,320
+las distintas características o
+
+20
+00:00:51,320 --> 00:00:52,835
+funciones que esté considerando.
+
+21
+00:00:52,835 --> 00:00:54,805
+Las puntuaciones más altas son mejores.
+
+22
+00:00:54,805 --> 00:00:56,570
+Podrá diferenciar aún más
+
+23
+00:00:56,570 --> 00:00:58,730
+qué características podría querer
+
+24
+00:00:58,730 --> 00:01:00,830
+priorizar o qué beneficios podría querer
+
+25
+00:01:00,830 --> 00:01:03,860
+enfatizar frente a otros.
+
+26
+00:01:03,860 --> 00:01:07,145
+En esta definición de Jobs to be Done,
+
+27
+00:01:07,145 --> 00:01:10,275
+lo que vemos aquí es su metodología,
+
+28
+00:01:10,275 --> 00:01:11,970
+la forma en que puede mirar a los clientes,
+
+29
+00:01:11,970 --> 00:01:13,695
+y por qué compran productos.
+
+30
+00:01:13,695 --> 00:01:15,120
+¿Cuál es el propósito?
+
+31
+00:01:15,120 --> 00:01:16,940
+¿Cuál es la tarea o el trabajo
+
+32
+00:01:16,940 --> 00:01:19,195
+que quiere que ese producto haga por usted?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen también ha
+
+34
+00:01:21,140 --> 00:01:22,520
+trabajado en esta área y ha
+
+35
+00:01:22,520 --> 00:01:25,700
+promovido este enfoque de Trabajos por hacer.
+
+36
+00:01:25,700 --> 00:01:28,445
+No se trata sólo de, ¿necesita un avanzador de diapositivas,
+
+37
+00:01:28,445 --> 00:01:31,625
+o un clicker, se trata bien de, ¿por qué lo necesita,
+
+38
+00:01:31,625 --> 00:01:33,125
+y para qué lo va a utilizar,
+
+39
+00:01:33,125 --> 00:01:35,330
+y cuál es el beneficio y el propósito,
+
+40
+00:01:35,330 --> 00:01:36,470
+y qué características y
+
+41
+00:01:36,470 --> 00:01:38,510
+funciones son importantes para usted con eso?
+
+42
+00:01:38,510 --> 00:01:41,850
+De nuevo, es otra forma de pensar en el porqué.
+
+43
+00:01:42,620 --> 00:01:47,435
+¿Son los resultados superiores a las necesidades o beneficios de los clientes?
+
+44
+00:01:47,435 --> 00:01:51,320
+Probablemente. Cuando se piensa en los clientes,
+
+45
+00:01:51,320 --> 00:01:53,060
+a menudo son un poco quizás
+
+46
+00:01:53,060 --> 00:01:56,710
+ambiguos o imprecisos en el lenguaje que seleccionan,
+
+47
+00:01:56,710 --> 00:01:58,505
+y lo que queremos reconocer
+
+48
+00:01:58,505 --> 00:02:00,710
+con nuestro trabajo en la gestión de productos,
+
+49
+00:02:00,710 --> 00:02:02,750
+es que necesitamos entender cómo
+
+50
+00:02:02,750 --> 00:02:05,465
+diferenciarlos y profundizar un poco en ellos.
+
+51
+00:02:05,465 --> 00:02:08,090
+De ese modo, podemos ayudar a definir estas necesidades
+
+52
+00:02:08,090 --> 00:02:10,405
+entendiendo mejor el trabajo en sí,
+
+53
+00:02:10,405 --> 00:02:13,430
+y ¿por qué se quiere hacer esa cosa?
+
+54
+00:02:13,660 --> 00:02:18,245
+Una breve cita, que voy a leer con usted aquí,
+
+55
+00:02:18,245 --> 00:02:21,860
+"Cuando empiezas intentando resolver un problema,
+
+56
+00:02:21,860 --> 00:02:25,220
+las primeras soluciones que se te ocurren son muy complejas,
+
+57
+00:02:25,220 --> 00:02:26,990
+y la mayoría de la gente se detiene ahí.
+
+58
+00:02:26,990 --> 00:02:28,580
+Pero si sigues adelante,
+
+59
+00:02:28,580 --> 00:02:30,095
+y vives con el problema
+
+60
+00:02:30,095 --> 00:02:32,480
+y le quitas más capas a la cebolla,
+
+61
+00:02:32,480 --> 00:02:35,060
+a menudo puedes llegar
+
+62
+00:02:35,060 --> 00:02:37,625
+a algunas soluciones muy elegantes y sencillas.
+
+63
+00:02:37,625 --> 00:02:39,800
+Simplemente, la mayoría de la gente no dedica el
+
+64
+00:02:39,800 --> 00:02:42,715
+tiempo o la energía necesarios para llegar a ellas."
+
+65
+00:02:42,715 --> 00:02:45,410
+Le daré un momento para que reflexione sobre
+
+66
+00:02:45,410 --> 00:02:48,650
+la persona que podría pensar que es,
+
+67
+00:02:48,650 --> 00:02:52,630
+o quizás la empresa en la que podría pensar,
+
+68
+00:02:52,630 --> 00:02:58,910
+que ofrece productos elegantes y sencillos.
+
+69
+00:02:58,910 --> 00:03:04,470
+Se trata de resolver problemas convincentes y de hacerlo bien.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, el fundador de Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+es a quien se atribuye esta cita.
+
+72
+00:03:12,680 --> 00:03:14,630
+De nuevo, piense un poco en ello en
+
+73
+00:03:14,630 --> 00:03:16,745
+el contexto de ¿qué va a costar?
+
+74
+00:03:16,745 --> 00:03:18,320
+¿Cuánto esfuerzo está dispuesto a
+
+75
+00:03:18,320 --> 00:03:20,530
+gastar para entender por qué,
+
+76
+00:03:20,530 --> 00:03:23,090
+y cómo conseguir el número mínimo
+
+77
+00:03:23,090 --> 00:03:25,975
+de características que podría necesitar para resolver ese problema.
+
+78
+00:03:25,975 --> 00:03:29,460
+Haga que sea fácil de diseñar,
+
+79
+00:03:29,460 --> 00:03:32,280
+haga que sea más fácil de usar,
+
+80
+00:03:32,280 --> 00:03:34,195
+entonces la gente podría anticiparse,
+
+81
+00:03:34,195 --> 00:03:38,010
+mientras hace un gran trabajo resolviendo ese problema.

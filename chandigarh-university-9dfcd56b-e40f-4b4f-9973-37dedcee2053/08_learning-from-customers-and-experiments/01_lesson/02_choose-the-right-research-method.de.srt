@@ -1,0 +1,535 @@
+1
+00:00:00,470 --> 00:00:03,390
+Hallo, nochmal. Nachdem Sie nun wissen,
+
+2
+00:00:03,390 --> 00:00:05,445
+worum es bei der Nutzerforschung geht,
+
+3
+00:00:05,445 --> 00:00:08,055
+lassen Sie uns über Methoden der Nutzerforschung sprechen.
+
+4
+00:00:08,055 --> 00:00:12,145
+Der Begriff Methoden bezieht sich darauf, wie Sie die Recherche durchführen.
+
+5
+00:00:12,145 --> 00:00:14,580
+Es gibt viele verschiedene Möglichkeiten
+
+6
+00:00:14,580 --> 00:00:16,680
+, die Antworten zu erhalten, die wir von Benutzern benötigen,
+
+7
+00:00:16,680 --> 00:00:18,840
+und Sie entscheiden
+
+8
+00:00:18,840 --> 00:00:21,855
+anhand der Fragen, die Sie beantworten müssen, welche Recherchemethode Sie verwenden möchten.
+
+9
+00:00:21,855 --> 00:00:24,600
+Jede Methode hat positive und negative Aspekte,
+
+10
+00:00:24,600 --> 00:00:26,000
+die wir in einem anderen Video behandeln werden.
+
+11
+00:00:27,000 --> 00:00:29,190
+Bevor wir uns mit den einzelnen Forschungsmethoden befassen,
+
+12
+00:00:29,190 --> 00:00:30,825
+wollen wir uns mit den Grundlagen befassen.
+
+13
+00:00:30,825 --> 00:00:34,385
+Es gibt zwei Möglichkeiten, Forschungsmethoden zu kategorisieren.
+
+14
+00:00:34,385 --> 00:00:38,255
+Der erste Weg hängt davon ab, wer die Forschung durchführt.
+
+15
+00:00:38,255 --> 00:00:42,065
+Der zweite Weg basiert auf der Art der gesammelten Daten.
+
+16
+00:00:42,065 --> 00:00:45,890
+Lassen Sie uns zunächst darüber nachdenken, wer die Forschung durchführt.
+
+17
+00:00:45,890 --> 00:00:49,810
+Primärforschung ist Forschung, die Sie selbst durchführen.
+
+18
+00:00:49,810 --> 00:00:52,715
+Sie könnten beispielsweise Benutzer interviewen
+
+19
+00:00:52,715 --> 00:00:54,650
+, Benutzer befragen oder
+
+20
+00:00:54,650 --> 00:00:57,740
+eine Usability-Test durchführen, um direkt von Benutzern zu hören.
+
+21
+00:00:57,740 --> 00:01:00,590
+Sekundärforschung ist Forschung, die
+
+22
+00:01:00,590 --> 00:01:03,745
+Informationen verwendet, die jemand anderes zusammengestellt hat.
+
+23
+00:01:03,745 --> 00:01:06,290
+Sekundärforschung kann
+
+24
+00:01:06,290 --> 00:01:08,885
+aus Informationen aus Büchern, Artikeln oder Zeitschriften bestehen.
+
+25
+00:01:08,885 --> 00:01:11,210
+Sie haben wahrscheinlich schon einmal sekundäre Recherche
+
+26
+00:01:11,210 --> 00:01:13,205
+betrieben und es nicht einmal bemerkt.
+
+27
+00:01:13,205 --> 00:01:15,500
+Wussten Sie, dass das Nachschlagen der Statistiken
+
+28
+00:01:15,500 --> 00:01:18,320
+einer Sportmannschaft als sekundäre Recherche gilt?
+
+29
+00:01:18,320 --> 00:01:20,825
+In den meisten Fällen
+
+30
+00:01:20,825 --> 00:01:22,535
+wird sekundäre Recherche zu Beginn
+
+31
+00:01:22,535 --> 00:01:24,545
+des Produktentwicklungszyklus durchgeführt,
+
+32
+00:01:24,545 --> 00:01:26,960
+bevor eine Ideenfindung entsteht.
+
+33
+00:01:26,960 --> 00:01:29,420
+Sekundärforschung wird oft von
+
+34
+00:01:29,420 --> 00:01:31,895
+Produktleitern durchgeführt, nicht von UX-Designern.
+
+35
+00:01:31,895 --> 00:01:33,800
+Aber die Erkenntnisse, die sie teilen, können
+
+36
+00:01:33,800 --> 00:01:35,510
+Ihnen helfen,
+
+37
+00:01:35,510 --> 00:01:39,725
+Ihre Designentscheidungen überzeugender zu vertreten und mehr Empathie für Ihre Nutzer zu gewinnen.
+
+38
+00:01:39,725 --> 00:01:42,545
+Eine andere Möglichkeit, Forschungsmethoden zu kategorisieren
+
+39
+00:01:42,545 --> 00:01:45,455
+, besteht darin, über die Art der gesammelten Daten nachzudenken.
+
+40
+00:01:45,455 --> 00:01:47,210
+Daten können durch
+
+41
+00:01:47,210 --> 00:01:50,065
+qualitative oder quantitative Forschung gesammelt werden.
+
+42
+00:01:50,065 --> 00:01:52,340
+Quantitative Forschung konzentriert sich auf
+
+43
+00:01:52,340 --> 00:01:55,445
+Daten, die durch Zählen oder Messen gesammelt werden können.
+
+44
+00:01:55,445 --> 00:01:58,700
+Quantitative Forschung basiert häufig auf Umfragen unter
+
+45
+00:01:58,700 --> 00:02:01,990
+großen Personengruppen mit numerischen Antworten.
+
+46
+00:02:01,990 --> 00:02:05,195
+Diese Art der Recherche beantwortet oft Fragen wie:
+
+47
+00:02:05,195 --> 00:02:07,685
+Wie viele? Wie viel?
+
+48
+00:02:07,685 --> 00:02:09,770
+Wenn Sie wissen möchten, wie die Mehrheit der
+
+49
+00:02:09,770 --> 00:02:11,915
+Benutzer ein Produkt erlebt,
+
+50
+00:02:11,915 --> 00:02:13,760
+sollten Sie quantitative Forschung.
+
+51
+00:02:14,760 --> 00:02:17,090
+Andererseits
+
+52
+00:02:17,090 --> 00:02:19,360
+konzentriert sich die qualitative Forschung auf Beobachtungen.
+
+53
+00:02:19,360 --> 00:02:22,880
+Qualitative Forschung basiert oft auf Interviews,
+
+54
+00:02:22,880 --> 00:02:24,770
+bei denen wir uns auf eine kleinere Anzahl von
+
+55
+00:02:24,770 --> 00:02:28,430
+Nutzern konzentrieren und deren Bedürfnisse genauer verstehen.
+
+56
+00:02:28,430 --> 00:02:32,140
+Diese Art der Recherche beantwortet Fragen wie: Warum?
+
+57
+00:02:32,140 --> 00:02:34,095
+Oder wie ist das passiert?
+
+58
+00:02:34,095 --> 00:02:36,590
+Wenn Sie wissen möchten, warum Nutzer
+
+59
+00:02:36,590 --> 00:02:40,130
+schlechte Erfahrungen mit Ihrem Produkt machen und wie Sie es verbessern
+
+60
+00:02:40,130 --> 00:02:42,340
+können, sollten Sie qualitative Forschung.
+
+61
+00:02:42,340 --> 00:02:44,944
+Hier ist eine schnelle Möglichkeit, sich an den Unterschied zu erinnern.
+
+62
+00:02:44,944 --> 00:02:47,350
+Quantitative Forschung gibt Ihnen das „Was“
+
+63
+00:02:47,350 --> 00:02:50,545
+und qualitative Forschung gibt Ihnen das „Warum“. Nachdem
+
+64
+00:02:50,545 --> 00:02:52,490
+Sie nun die Grundlagen
+
+65
+00:02:52,490 --> 00:02:54,335
+unserer Forschungskategorisierung kennen,
+
+66
+00:02:54,335 --> 00:02:57,350
+ist es an der Zeit, sich mit einigen gängigen Forschungsmethoden zu befassen.
+
+67
+00:02:57,350 --> 00:02:59,260
+Fangen wir mit Interviews an.
+
+68
+00:02:59,260 --> 00:03:02,030
+Interviews sind eine Forschungsmethode, mit der
+
+69
+00:03:02,030 --> 00:03:05,494
+eingehende Informationen über die Meinungen,
+
+70
+00:03:05,494 --> 00:03:08,610
+Gedanken, Erfahrungen und Gefühle von Menschen gesammelt werden.
+
+71
+00:03:08,610 --> 00:03:10,850
+Interviews werden in der Regel
+
+72
+00:03:10,850 --> 00:03:13,055
+persönlich geführt und beinhalten eine Reihe von
+
+73
+00:03:13,055 --> 00:03:15,440
+offenen Fragen, bei denen der Forscher
+
+74
+00:03:15,440 --> 00:03:18,040
+den Nutzer nach seinen Erfahrungen fragt.
+
+75
+00:03:18,040 --> 00:03:20,150
+Verwenden Sie Interviews, wenn Ihre Fragen
+
+76
+00:03:20,150 --> 00:03:22,420
+eine ausführliche Antwort erfordern.
+
+77
+00:03:22,420 --> 00:03:24,470
+Können Sie zum Beispiel
+
+78
+00:03:24,470 --> 00:03:26,825
+den Unterschied zwischen diesen beiden Fragen erkennen?
+
+79
+00:03:26,825 --> 00:03:28,894
+Wie würden Sie Ihre Erfahrung
+
+80
+00:03:28,894 --> 00:03:31,310
+mit der App auf einer Skala von 1 bis 10 bewerten?
+
+81
+00:03:31,310 --> 00:03:35,140
+Versus, wie war deine Erfahrung mit der App?
+
+82
+00:03:35,140 --> 00:03:37,730
+Die zweite Frage ist offen und
+
+83
+00:03:37,730 --> 00:03:40,520
+ermöglicht es dem Nutzer, mehr über seine Erfahrungen zu erzählen.
+
+84
+00:03:41,520 --> 00:03:43,185
+Als nächstes Umfragen.
+
+85
+00:03:43,185 --> 00:03:46,490
+Umfragen sind eine Aktivität, bei der vielen Menschen
+
+86
+00:03:46,490 --> 00:03:48,440
+dieselben Fragen gestellt werden, um zu
+
+87
+00:03:48,440 --> 00:03:51,685
+verstehen, was die meisten Menschen über ein Produkt denken.
+
+88
+00:03:51,685 --> 00:03:53,690
+Umfragen ermöglichen es uns, von
+
+89
+00:03:53,690 --> 00:03:57,125
+einer größeren Anzahl von Nutzern zu hören, als wir es bei Interviews können.
+
+90
+00:03:57,125 --> 00:03:59,020
+Umfragen beinhalten eine Mischung aus
+
+91
+00:03:59,020 --> 00:04:01,900
+quantitativen und qualitativen Fragen.
+
+92
+00:04:01,900 --> 00:04:04,570
+Umfragen sind am nützlichsten, wenn Sie
+
+93
+00:04:04,570 --> 00:04:07,030
+ein erstes Verständnis der
+
+94
+00:04:07,030 --> 00:04:09,070
+Problempunkte der Benutzer haben und
+
+95
+00:04:09,070 --> 00:04:12,305
+dieses durch die Befragung einer größeren Anzahl von Personen festigen möchten.
+
+96
+00:04:12,305 --> 00:04:15,880
+Lassen Sie uns abschließend über Usability-Studien sprechen.
+
+97
+00:04:15,880 --> 00:04:18,850
+Usability-Studien sind eine Technik, die uns hilft,
+
+98
+00:04:18,850 --> 00:04:22,015
+ein Produkt zu bewerten, indem wir es an Benutzern testen.
+
+99
+00:04:22,015 --> 00:04:25,210
+Das Ziel einer Usability-Test besteht darin
+
+100
+00:04:25,210 --> 00:04:26,350
+, Schwachstellen zu identifizieren,
+
+101
+00:04:26,350 --> 00:04:29,320
+die der Nutzer mit verschiedenen Prototypen hat,
+
+102
+00:04:29,320 --> 00:04:30,865
+damit die Probleme
+
+103
+00:04:30,865 --> 00:04:33,115
+vor der endgültigen Produkteinführung behoben werden können.
+
+104
+00:04:33,115 --> 00:04:35,140
+Während einer Usability-Test
+
+105
+00:04:35,140 --> 00:04:37,600
+haben Sie die Möglichkeit zu sehen, wie Ihre Endbenutzer
+
+106
+00:04:37,600 --> 00:04:40,090
+mit Ihrem neuen Produkt oder Ihrer neuen Funktion interagieren.
+
+107
+00:04:40,090 --> 00:04:41,660
+Anschließend können Sie
+
+108
+00:04:41,660 --> 00:04:44,630
+die Benutzer interviewen, um mehr über ihre Erfahrungen zu erfahren.
+
+109
+00:04:44,630 --> 00:04:46,940
+Die Daten der Usability-Test
+
+110
+00:04:46,940 --> 00:04:49,760
+werden dann verwendet, um die UX des Designs zu verbessern.
+
+111
+00:04:49,760 --> 00:04:52,490
+Wenn das Produkt bereits auf den Markt gebracht wurde,
+
+112
+00:04:52,490 --> 00:04:55,580
+kann eine Usability-Test nach der Markteinführung Daten
+
+113
+00:04:55,580 --> 00:04:59,000
+wie Erfolgsmetriken und Schlüssel Leistungsindikatoren enthalten,
+
+114
+00:04:59,000 --> 00:05:01,640
+die allgemein als KPIs bezeichnet werden.
+
+115
+00:05:01,640 --> 00:05:03,590
+Wichtige Leistungsindikatoren sind
+
+116
+00:05:03,590 --> 00:05:06,595
+wichtige Indikatoren für den Fortschritt auf dem Weg zu einem Endziel.
+
+117
+00:05:06,595 --> 00:05:08,600
+Die KPIs für eine App oder die
+
+118
+00:05:08,600 --> 00:05:11,210
+Einführung eines neuen Produkt können beispielsweise beinhalten,
+
+119
+00:05:11,210 --> 00:05:12,890
+wie viel Zeit der Nutzer für
+
+120
+00:05:12,890 --> 00:05:14,540
+eine Aufgabe aufgewendet hat oder wie viele
+
+121
+00:05:14,540 --> 00:05:16,610
+Klicks er für einen Kauf verwendet hat.
+
+122
+00:05:16,610 --> 00:05:18,110
+Sie werden
+
+123
+00:05:18,110 --> 00:05:19,620
+bald lernen, wie Sie Ihre eigene Usability-Test durchführen können.
+
+124
+00:05:20,620 --> 00:05:22,820
+Jetzt, da Sie alle Forschungsmethoden kennen,
+
+125
+00:05:22,820 --> 00:05:25,750
+fragen Sie sich vielleicht, wie Sie möglicherweise eine auswählen können.
+
+126
+00:05:25,750 --> 00:05:29,030
+Das Schlüssel, an das Sie sich erinnern sollten, ist, dass die von uns
+
+127
+00:05:29,030 --> 00:05:30,800
+gewählte Forschungsmethode von
+
+128
+00:05:30,800 --> 00:05:33,065
+der Frage abhängt, die wir zu beantworten versuchen.
+
+129
+00:05:33,065 --> 00:05:36,110
+Wenn Sie mit der Arbeit an einem bestimmten Projekt beginnen,
+
+130
+00:05:36,110 --> 00:05:37,460
+können Sie
+
+131
+00:05:37,460 --> 00:05:40,285
+die Fragen definieren, die Sie zur besten Methode führen.
+
+132
+00:05:40,285 --> 00:05:43,220
+Als Nächstes schauen wir uns die
+
+133
+00:05:43,220 --> 00:05:46,070
+Vor- und Nachteile der gerade eingeführten Methoden an:
+
+134
+00:05:46,070 --> 00:05:49,950
+Interviews, Umfragen und Usability-Studien.

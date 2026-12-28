@@ -1,0 +1,823 @@
+1
+00:00:00,210 --> 00:00:01,420
+Hej och välkommen tillbaka.
+
+2
+00:00:01,420 --> 00:00:04,240
+Idag ska vi prata om idéval.
+
+3
+00:00:04,240 --> 00:00:09,140
+Så om du följde idévideon kan du vid denna tidpunkt ha hundratals idéer
+
+4
+00:00:09,140 --> 00:00:14,660
+spridda på post-it-anteckningar eller vita tavlor eller i skisser eller i dokument någonstans.
+
+5
+00:00:14,660 --> 00:00:20,360
+Så hur går du igenom alla dessa idéer och bestämmer faktiskt vilka idéer du ska följa?
+
+6
+00:00:20,360 --> 00:00:24,240
+Så jag kommer att dela en möjlig process och
+
+7
+00:00:24,240 --> 00:00:27,970
+den här processen har verkligen nytta av att gå igenom detta med ett team av människor
+
+8
+00:00:27,970 --> 00:00:31,140
+men det kan vara potentiellt av någon på egen hand också.
+
+9
+00:00:31,140 --> 00:00:32,670
+Så här är den allmänna översikten.
+
+10
+00:00:32,670 --> 00:00:35,200
+Så först ska du ringa och kombinera idéer.
+
+11
+00:00:35,200 --> 00:00:37,100
+Du kommer att klustera några av dem.
+
+12
+00:00:37,100 --> 00:00:38,280
+Du kommer att namnge och
+
+13
+00:00:38,280 --> 00:00:42,580
+beskriva varje idé och kanske till och med skissa om du har möjlighet.
+
+14
+00:00:42,580 --> 00:00:47,550
+Du kommer att betygsätta idéerna baserat på antingen dina konsekvenser för design, eller
+
+15
+00:00:47,550 --> 00:00:49,040
+dina designkrav, eller
+
+16
+00:00:49,040 --> 00:00:52,680
+dina personas eller hur du har formulerat dina formativa data.
+
+17
+00:00:52,680 --> 00:00:57,000
+Och sedan kommer du att kombinera dessa betyg, diskutera, och välj.
+
+18
+00:00:58,070 --> 00:01:01,890
+Exemplet som jag kommer att använda i detta är ett exempel som jag ofta använder med min
+
+19
+00:01:01,890 --> 00:01:07,500
+klass där vi hade brainstormat typ av sociala skor.
+
+20
+00:01:07,500 --> 00:01:10,900
+Idén att sätta teknik i skor eller på skor och
+
+21
+00:01:10,900 --> 00:01:13,400
+se hur det kan förbättra människors liv.
+
+22
+00:01:13,400 --> 00:01:16,940
+Så det är typ av en dum idé, men det leder vanligtvis till en
+
+23
+00:01:16,940 --> 00:01:21,230
+mängd olika intressanta idéer och det är därför jag använder den.
+
+24
+00:01:21,230 --> 00:01:25,180
+Och när jag typ går igenom den här processen och kombinerar kluster
+
+25
+00:01:25,180 --> 00:01:29,770
+siktar jag verkligen på något som sju kluster kanske.
+
+26
+00:01:29,770 --> 00:01:33,170
+Definitivt inte mer än tio Jag tycker att det är svårt att verkligen formulera fler
+
+27
+00:01:33,170 --> 00:01:34,700
+idéer än så.
+
+28
+00:01:34,700 --> 00:01:38,130
+Och förmodligen inte mindre än tre eftersom det inte räcker med idéer för
+
+29
+00:01:38,130 --> 00:01:39,050
+en rik diskussion.
+
+30
+00:01:39,050 --> 00:01:40,530
+Så någonstans mellan tre och
+
+31
+00:01:40,530 --> 00:01:44,830
+tio kanske och sju är ofta det nummer vi hamnar med.
+
+32
+00:01:44,830 --> 00:01:48,530
+Så när vi går igenom ditt idéval, hur slaktar du och kombinerar.
+
+33
+00:01:48,530 --> 00:01:52,610
+Det första är att eftersom du inte alls bedömde under din
+
+34
+00:01:52,610 --> 00:01:55,930
+brainstormingsprocess, eller åtminstone du inte skulle döma under idéprocessen,
+
+35
+00:01:55,930 --> 00:01:58,895
+kan du faktiskt ha två idéer som är väsentligen identiska.
+
+36
+00:01:58,895 --> 00:02:03,310
+Så till exempel, i klassen när vi brainstormade
+
+37
+00:02:03,310 --> 00:02:07,030
+idén om att en skärm skulle vara på en sko,
+
+38
+00:02:07,030 --> 00:02:09,700
+är tanken på att kunna projicera information om skon verkligen identisk.
+
+39
+00:02:09,700 --> 00:02:12,340
+Jag menar, det kan finnas olika antaganden om teknik, men
+
+40
+00:02:12,340 --> 00:02:13,680
+vad den gör är detsamma.
+
+41
+00:02:13,680 --> 00:02:16,780
+På något sätt visas information på din sko.
+
+42
+00:02:16,780 --> 00:02:21,330
+Så faktiskt, de två idéerna, du kan bara välja en av dem och behålla den ena och
+
+43
+00:02:21,330 --> 00:02:23,120
+kasta den andra.
+
+44
+00:02:23,120 --> 00:02:26,610
+Du kan ta bort alla idéer som inte är relaterade till projektämnet.
+
+45
+00:02:26,610 --> 00:02:30,660
+Så till exempel igen, eftersom vi inte var i färd med att brainstorma
+
+46
+00:02:30,660 --> 00:02:32,210
+kan människor ha kommit med några kreativa idéer för
+
+47
+00:02:32,210 --> 00:02:37,070
+skor som inte hade något att göra med denna idé om social eller teknik kan
+
+48
+00:02:37,070 --> 00:02:41,390
+bara ha varit som coola skor med klackar som ser ut som rymdskeppsföretaget.
+
+49
+00:02:41,390 --> 00:02:43,590
+Jo det är coolt men det har inget att göra med teknik och
+
+50
+00:02:43,590 --> 00:02:45,280
+det har inget att göra med socialt.
+
+51
+00:02:45,280 --> 00:02:49,480
+Och så kan alla dessa idéer tas bort från listan och
+
+52
+00:02:49,480 --> 00:02:52,370
+behöver inte inkluderas i övervägandet.
+
+53
+00:02:52,370 --> 00:02:54,530
+Så bara genom att gå igenom dessa två steg,
+
+54
+00:02:54,530 --> 00:02:57,540
+ofta kan din lista halveras.
+
+55
+00:02:57,540 --> 00:03:00,080
+Så när du började med dina 500 idéer eller
+
+56
+00:03:00,080 --> 00:03:04,130
+dina 100 idéer, kanske du bara har 50 kvar eller 250 kvar.
+
+57
+00:03:05,470 --> 00:03:09,120
+Du kan också abstrakta idéer som är mycket lika i funktion.
+
+58
+00:03:09,120 --> 00:03:13,090
+Så till exempel tre idéer som vi kom upp i en brainstorming, där skor som
+
+59
+00:03:13,090 --> 00:03:16,330
+vibrerar när du är vän är nära, skor som tänds när din vän är nära
+
+60
+00:03:16,330 --> 00:03:18,029
+och skor som blir varmare när du är nära en vän.
+
+61
+00:03:19,220 --> 00:03:21,680
+Så alla dessa får verkligen samma koncept.
+
+62
+00:03:21,680 --> 00:03:24,940
+Så skor indikerar närhet till vänner genom sensorisk feedback.
+
+63
+00:03:26,110 --> 00:03:28,310
+Och så kan alla vara obstruktiva och
+
+64
+00:03:28,310 --> 00:03:30,380
+kombineras till en enda idé.
+
+65
+00:03:32,360 --> 00:03:34,490
+Nu är nästa steg kluster.
+
+66
+00:03:34,490 --> 00:03:38,260
+Så du kan använda något som affinitetsdiagram, en affinitetskartläggning,
+
+67
+00:03:38,260 --> 00:03:41,060
+mind mapping för att klustera de återstående idéerna.
+
+68
+00:03:41,060 --> 00:03:43,030
+Och jag föredrar verkligen att klustera baserat på vad idén gör.
+
+69
+00:03:44,030 --> 00:03:47,010
+Om du nu behöver en påminnelse om hur man klusterar är detta faktiskt mycket lik
+
+70
+00:03:47,010 --> 00:03:50,980
+den process som tas i kvalitativ analys så ta en titt på den kvalitativa
+
+71
+00:03:50,980 --> 00:03:54,100
+analysvideon för typ av exakta steg för att göra detta.
+
+72
+00:03:54,100 --> 00:03:57,920
+Men från skoexemplet kan du sluta med typ av fyra kategorier så
+
+73
+00:03:57,920 --> 00:04:01,560
+låt oss säga en sko som levererar navigationsinformation på något sätt.
+
+74
+00:04:01,560 --> 00:04:05,920
+En sko som levererar, som skickar sensoriska upplevelser till en vän.
+
+75
+00:04:05,920 --> 00:04:08,270
+Skor som svarar på närheten av en vän.
+
+76
+00:04:08,270 --> 00:04:10,790
+Så det kan inkludera denna idé om
+
+77
+00:04:10,790 --> 00:04:13,580
+skor som indikerar närhet till vänner genom sensorisk feedback men
+
+78
+00:04:13,580 --> 00:04:17,250
+kan också ha andra sätt som dessa skor indikerar närhet till en vän.
+
+79
+00:04:19,200 --> 00:04:22,400
+Skor som hjälper till att lära ut specifika färdigheter, oavsett om det är körning, dans
+
+80
+00:04:22,400 --> 00:04:24,280
+eller löpning, eller vad det än är.
+
+81
+00:04:24,280 --> 00:04:27,830
+Och förutom typ av stora kluster av idéer,
+
+82
+00:04:27,830 --> 00:04:31,750
+gillar jag också att behålla något unikt eller lovande, vad jag kallar, föräldralösa barn.
+
+83
+00:04:31,750 --> 00:04:35,510
+Så idéer som kanske inte ingår i ett kluster, men som är ganska intressanta
+
+84
+00:04:35,510 --> 00:04:37,420
+och annorlunda och är relevanta.
+
+85
+00:04:37,420 --> 00:04:41,350
+Så kanske skor som ger feedback i ett socialt spel.
+
+86
+00:04:41,350 --> 00:04:44,550
+Vi kanske bara har haft en idé som kom på det konceptet.
+
+87
+00:04:44,550 --> 00:04:48,280
+Men om det var tillräckligt intressant behöver vi fortfarande en för att behålla den.
+
+88
+00:04:48,280 --> 00:04:50,340
+Så nästa sak du gör när du anländer till dina kluster.
+
+89
+00:04:50,340 --> 00:04:54,190
+Och som sagt, någonstans mellan tre och tio är förmodligen rätt nummer.
+
+90
+00:04:54,190 --> 00:04:56,840
+Du vill namnge och beskriva exempel.
+
+91
+00:04:56,840 --> 00:05:01,680
+Så till exempel kanske namnet på denna idé är visuell vännärhet.
+
+92
+00:05:01,680 --> 00:05:05,700
+Du kan till och med skissa ut det, så den här typen av liknande, så
+
+93
+00:05:05,700 --> 00:05:08,950
+den här amerikanska skon som heter Croc, den typen tog landet med storm ett tag, och barn skulle
+
+94
+00:05:08,950 --> 00:05:14,120
+ofta dekorera dem med den här lilla typen av tillägg på föremål, ungefär som stift.
+
+95
+00:05:14,120 --> 00:05:17,677
+Och så kanske tanken är att varje leksak på denna Croc representerar en handel med
+
+96
+00:05:17,677 --> 00:05:21,690
+en vän, och sedan lyser det när just den vänen är i närheten.
+
+97
+00:05:21,690 --> 00:05:24,680
+Så vi har nämnt det här exemplet som är visuell vännärhet,
+
+98
+00:05:24,680 --> 00:05:28,100
+du har tillhandahållit en bild, det är valfritt men det är väldigt trevligt om du gör det.
+
+99
+00:05:28,100 --> 00:05:30,630
+Och vi har typ beskrivit det i en enda mening så att
+
+100
+00:05:30,630 --> 00:05:32,440
+någon kan förstå vad den tanken är.
+
+101
+00:05:33,700 --> 00:05:38,155
+Och sedan, nästa steg är verkligen att betygsätta denna idé och andra idéer som du kan
+
+102
+00:05:38,155 --> 00:05:43,315
+ha baserat på dina antingen dina konsekvenser för design eller
+
+103
+00:05:43,315 --> 00:05:47,305
+dina designkrav eller dina personas eller hur du faktiskt formulerar och
+
+104
+00:05:47,305 --> 00:05:50,265
+sedan formaliserar resultaten av din formativa studie.
+
+105
+00:05:50,265 --> 00:05:52,915
+Så till exempel kanske i din formativa studie från att
+
+106
+00:05:52,915 --> 00:05:57,290
+intervjua människor om möjligheter till socialt foto eller observera människor.
+
+107
+00:05:57,290 --> 00:05:59,670
+Du kanske har hittat fyra konsekvenser för design,
+
+108
+00:05:59,670 --> 00:06:04,630
+till exempel uppmuntra fysisk aktivitet, så du kan behöva vara fysiskt aktiv.
+
+109
+00:06:05,650 --> 00:06:07,250
+De skyddar användarens integritet.
+
+110
+00:06:07,250 --> 00:06:11,390
+De stöder personalisering, och de utnyttjar detta som lust att samla in.
+
+111
+00:06:11,390 --> 00:06:14,580
+Så, människor vill ofta fånga dem alla, oavsett om det är Pokémon eller stift eller
+
+112
+00:06:14,580 --> 00:06:16,600
+märken eller vad det än är.
+
+113
+00:06:16,600 --> 00:06:18,830
+Så om det är dina fyra applikationer för
+
+114
+00:06:18,830 --> 00:06:23,430
+design kan du be varje medlem i ditt team att läsa varje idéskala
+
+115
+00:06:23,430 --> 00:06:28,080
+från en till fem baserat på hur mycket det faktiskt tjänar bygger på den idén eller
+
+116
+00:06:28,080 --> 00:06:31,790
+bidrar med den idén eller svaret på den specifika implikationen.
+
+117
+00:06:31,790 --> 00:06:35,540
+Så till exempel kan många människor här ha trott att detta
+
+118
+00:06:37,600 --> 00:06:42,140
+inte är så bra för aktiv användning eftersom dessa handlade stift kommer att lysa oavsett vad.
+
+119
+00:06:42,140 --> 00:06:45,210
+Men det är väldigt bra på att utnyttja denna idé om samlarföremål.
+
+120
+00:06:45,210 --> 00:06:48,130
+Och det är ganska bra på att utnyttja denna idé om personalisering.
+
+121
+00:06:48,130 --> 00:06:51,550
+Som att du verkligen kan välja stiften och bestämma vilka pennor du ska handla.
+
+122
+00:06:51,550 --> 00:06:55,160
+Och när det gäller integritet är det ungefär i mitten, kanske du inte vill att din
+
+123
+00:06:55,160 --> 00:06:58,330
+plats ska delas med din vän bara för att du har bytt ut en pin.
+
+124
+00:06:58,330 --> 00:07:00,240
+Så det kan kränka privatlivet för vissa, men
+
+125
+00:07:00,240 --> 00:07:01,540
+kanske andra människor skulle vara okej med det.
+
+126
+00:07:01,540 --> 00:07:03,080
+Så i huvudsak,
+
+127
+00:07:03,080 --> 00:07:07,970
+var och en av dessa idéer övervägs nu på alla dessa dimensioner.
+
+128
+00:07:09,060 --> 00:07:11,310
+Och du kanske vill omformulera eller
+
+129
+00:07:11,310 --> 00:07:16,740
+förfina om det är dina konsekvenser eller dina personligheter eller potentiellt till och med rangordna
+
+130
+00:07:16,740 --> 00:07:20,625
+dem baserat på deras relativa betydelse innan du går igenom denna process,
+
+131
+00:07:20,625 --> 00:07:24,170
+eftersom det faktiskt verkligen kan hjälpa dig att kvantifiera vilka saker som är viktiga och
+
+132
+00:07:24,170 --> 00:07:28,080
+hur just denna idé fungerar på alla dessa krav.
+
+133
+00:07:30,090 --> 00:07:31,810
+Nu är nästa del typ av subjektiv.
+
+134
+00:07:31,810 --> 00:07:34,140
+Processen att kombinera betyg eller diskutera eller
+
+135
+00:07:34,140 --> 00:07:37,460
+välja mest lovande idéer är verkligen upp till dig.
+
+136
+00:07:37,460 --> 00:07:41,350
+Du kan bara genomsnittliga dessa betygspoäng på de olika kriterierna,
+
+137
+00:07:41,350 --> 00:07:43,180
+kanske det leder dig till ett bra svar.
+
+138
+00:07:44,330 --> 00:07:48,160
+Eller kanske inkluderar du ytterligare en omröstningsrunda av teammedlemmar
+
+139
+00:07:48,160 --> 00:07:51,380
+efter att ha genomfört denna diskussion där alla dessa designkrav eller
+
+140
+00:07:51,380 --> 00:07:53,280
+personligheter verkligen beaktas.
+
+141
+00:07:53,280 --> 00:07:59,280
+Så den röstningsprocessen behöver inte vara en idé per person,
+
+142
+00:07:59,280 --> 00:08:03,710
+faktiskt vad jag tycker är ett av de mest användbara sätten att göra detta är genom att ge
+
+143
+00:08:03,710 --> 00:08:07,000
+varje person flera poäng att fördela bland idéer.
+
+144
+00:08:07,000 --> 00:08:10,590
+Så låt oss säga att du berättar för varje medlem i ditt team att de har tio röster och att
+
+145
+00:08:10,590 --> 00:08:14,430
+de kan placera dem hur de vill Bland deras idéer finns tillgängliga.
+
+146
+00:08:14,430 --> 00:08:19,020
+Så till exempel om just den medlemmen i ditt team känner sig riktigt starkt men
+
+147
+00:08:19,020 --> 00:08:21,320
+en viss idé, det är det bästa sättet att gå.
+
+148
+00:08:21,320 --> 00:08:24,620
+De kan faktiskt lägga alla tio av sina röster på just den idén.
+
+149
+00:08:24,620 --> 00:08:27,340
+Nu kan det också vara så att
+
+150
+00:08:27,340 --> 00:08:29,890
+det finns tre idéer i ditt slag om du kunde viska mellan dem.
+
+151
+00:08:29,890 --> 00:08:32,390
+Så ge inte var och en av dessa tre röster till exempel.
+
+152
+00:08:34,030 --> 00:08:37,500
+Och ett av sätten som jag operationaliserar detta ofta är med post-it-anteckningar, så
+
+153
+00:08:37,500 --> 00:08:42,320
+här är ett exempel på var jag hade studenter, idéerna fästes upp
+
+154
+00:08:42,320 --> 00:08:46,280
+och eleverna röstade genom att bara placera sina post-it-anteckningar på vissa idéer.
+
+155
+00:08:46,280 --> 00:08:47,090
+Det är väldigt visuellt,
+
+156
+00:08:47,090 --> 00:08:50,080
+det är väldigt lätt att se hur många röster en viss idé får, och
+
+157
+00:08:50,080 --> 00:08:53,030
+det hjälper också människor att fatta sina beslut om hur de ska placera sina röster.
+
+158
+00:08:54,880 --> 00:08:59,100
+Så förhoppningsvis genom den processen kommer du faktiskt fram till de idéer som verkar
+
+159
+00:08:59,100 --> 00:09:03,600
+mest lovande, eller åtminstone de som du nu vill kommunicera till intressenter,
+
+160
+00:09:03,600 --> 00:09:05,990
+till användare, eller kanske till din chef.
+
+161
+00:09:05,990 --> 00:09:09,670
+Eller vem som faktiskt får ta reda på vad som är nästa steg,
+
+162
+00:09:09,670 --> 00:09:12,870
+eller fortsätt att ge dig feedback om vad nästa steg kan vara.
+
+163
+00:09:13,950 --> 00:09:17,520
+Så vanligtvis vad designers gör bredvid dessa steg
+
+164
+00:09:17,520 --> 00:09:20,300
+är att räkna ut specifika alternativ.
+
+165
+00:09:20,300 --> 00:09:22,160
+Kanske har du bestämt dig för att ja,
+
+166
+00:09:22,160 --> 00:09:25,180
+visuell närhet till vänner är det sätt du vill gå med skor.
+
+167
+00:09:25,180 --> 00:09:28,540
+Men nu måste du faktiskt ta reda på hur den visuella närheten kommer att
+
+168
+00:09:28,540 --> 00:09:29,110
+bestämmas.
+
+169
+00:09:29,110 --> 00:09:32,878
+Så du kan faktiskt gå igenom en annan process med brainstorming och förfining.
+
+170
+00:09:32,878 --> 00:09:37,060
+Så till exempel är den studie jag ofta använder idén om
+
+171
+00:09:37,060 --> 00:09:38,710
+delningstabellsystemet som förbinder föräldrar och barn.
+
+172
+00:09:38,710 --> 00:09:41,780
+Så när vi bestämde oss ville vi använda ett kameraprojektorsystem
+
+173
+00:09:41,780 --> 00:09:43,880
+från den första uppsättningen brainstormade idéer.
+
+174
+00:09:43,880 --> 00:09:46,850
+Nu gick vi igenom en hel process för att försöka ta reda på hur det
+
+175
+00:09:46,850 --> 00:09:48,620
+kameraprojektorsystemet kommer att se ut.
+
+176
+00:09:48,620 --> 00:09:50,090
+Kommer det att bli en bordslampa?
+
+177
+00:09:50,090 --> 00:09:51,020
+Kommer det att bli en låda?
+
+178
+00:09:51,020 --> 00:09:51,990
+Kommer det att bli ett tält?
+
+179
+00:09:51,990 --> 00:09:53,150
+Kommer det att bli ett skåp?
+
+180
+00:09:53,150 --> 00:09:53,860
+Vad kommer det att bli?
+
+181
+00:09:55,600 --> 00:09:58,760
+Skissning och storyboarding är verkligen värdefullt här.
+
+182
+00:09:58,760 --> 00:10:01,880
+Det finns en video som du kan titta på om att kommunicera olika idéer för att stanna
+
+183
+00:10:01,880 --> 00:10:07,315
+var verkligen en förespråkare för att skissa som ett bra sätt att uttrycka idéer.
+
+184
+00:10:07,315 --> 00:10:08,115
+Kritisera och
+
+185
+00:10:08,115 --> 00:10:12,145
+förfina idéer, oavsett om du gör detta med intressenter, deltagare, eller
+
+186
+00:10:12,145 --> 00:10:15,055
+om du gör detta inom ditt team, eller kanske med chefen.
+
+187
+00:10:15,055 --> 00:10:18,735
+Det kan vara en riktigt värdefull process att faktiskt komma till kärnan i det som gör
+
+188
+00:10:18,735 --> 00:10:22,045
+en idé bra eller kanske ta bort några av negativen av en idé.
+
+189
+00:10:23,155 --> 00:10:25,985
+Och slutligen hoppas jag att alla helst gör detta
+
+190
+00:10:25,985 --> 00:10:29,130
+i detta skede innan de bestämmer sig för den slutliga idén att fortsätta.
+
+191
+00:10:29,130 --> 00:10:30,780
+Faktiskt få feedback från användare.
+
+192
+00:10:30,780 --> 00:10:34,290
+Så vid denna tidpunkt uttrycks dina idéer förmodligen som ett enda stycke eller
+
+193
+00:10:34,290 --> 00:10:37,720
+som en enda skiss eller ritning och så är det verkligen lätt att faktiskt ta det till
+
+194
+00:10:37,720 --> 00:10:39,850
+vissa användare och säga här är vad vi tänkte.
+
+195
+00:10:39,850 --> 00:10:41,650
+Tror du att detta skulle fungera för dig?
+
+196
+00:10:41,650 --> 00:10:42,930
+För om något inte fungerar för
+
+197
+00:10:42,930 --> 00:10:45,740
+dem kommer något verkligen att strida mot hur de lever sina liv.
+
+198
+00:10:45,740 --> 00:10:48,540
+Du vill ta reda på detta när du har åtagit dig 15 minuter att
+
+199
+00:10:48,540 --> 00:10:52,010
+skissa något inte när du har åtagit dig fem år att bygga
+
+200
+00:10:52,010 --> 00:10:54,090
+lite ny teknik.
+
+201
+00:10:54,090 --> 00:10:57,700
+Och så ja ju mer du får feedback från användare desto mer hanterar du din risk.
+
+202
+00:10:57,700 --> 00:11:00,070
+Och så det är något jag definitivt rekommenderar att du gör.
+
+203
+00:11:00,070 --> 00:11:03,830
+Så förhoppningsvis gav den här videon dig lite inblick i hur du faktiskt går från
+
+204
+00:11:03,830 --> 00:11:08,690
+en uppsättning av 500 eller 5 000 eller 100 idéer eller vad det än är ner
+
+205
+00:11:08,690 --> 00:11:13,700
+till en mer hanterbar och konkret uppsättning idéer som du kan sträva efter i dina mönster.
+
+206
+00:11:13,700 --> 00:11:15,889
+Och jag kommer att se dig i nästa video.

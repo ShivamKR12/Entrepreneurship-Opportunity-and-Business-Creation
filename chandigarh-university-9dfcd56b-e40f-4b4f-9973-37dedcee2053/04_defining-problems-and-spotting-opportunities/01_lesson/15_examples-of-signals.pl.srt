@@ -1,0 +1,967 @@
+1
+00:00:07,130 --> 00:00:09,615
+Porozmawiajmy o sygnałach.
+
+2
+00:00:09,615 --> 00:00:11,280
+Tutaj, w Institute For The Future,
+
+3
+00:00:11,280 --> 00:00:14,235
+mamy bazę danych do zbierania sygnałów,
+
+4
+00:00:14,235 --> 00:00:16,500
+a także stale wysyłamy sobie e-maile
+
+5
+00:00:16,500 --> 00:00:19,190
+z linkami do sygnałów i pytamy się nawzajem,
+
+6
+00:00:19,190 --> 00:00:20,995
+„Hej, co o tym myślisz?
+
+7
+00:00:20,995 --> 00:00:22,805
+Jak myślisz, co to znaczy?”
+
+8
+00:00:22,805 --> 00:00:24,780
+Przyjrzyjmy się niektórym sygnałom, o
+
+9
+00:00:24,780 --> 00:00:26,955
+których wszyscy ostatnio rozmawialiśmy.
+
+10
+00:00:26,955 --> 00:00:30,590
+Sygnał numer jeden, Chiny
+
+11
+00:00:30,590 --> 00:00:34,280
+wysyłają nastolatki do symulowanej kolonii na Marsie.
+
+12
+00:00:34,280 --> 00:00:36,920
+W chińskim mieście Mangshi
+
+13
+00:00:36,920 --> 00:00:38,690
+klimat i krajobraz są jednym z
+
+14
+00:00:38,690 --> 00:00:41,750
+najbardziej podobnych do Marsa miejsc na Ziemi.
+
+15
+00:00:41,750 --> 00:00:43,865
+To sprawia, że jest to idealne
+
+16
+00:00:43,865 --> 00:00:47,570
+miejsce dla nowo otwartej bazy symulacyjnej Marsa, która według
+
+17
+00:00:47,570 --> 00:00:50,660
+Chin przyciągnie turystów, a może nawet
+
+18
+00:00:50,660 --> 00:00:54,320
+pomoże ludzkości dotrzeć do prawdziwej planety Mars.
+
+19
+00:00:54,320 --> 00:00:56,060
+Odwiedzający bazę będą mieli
+
+20
+00:00:56,060 --> 00:00:58,220
+okazję zanurzyć się w
+
+21
+00:00:58,220 --> 00:00:59,900
+środowisku i spróbować rozwiązać
+
+22
+00:00:59,900 --> 00:01:02,795
+problemy, które mogą napotkać na prawdziwym Marsie,
+
+23
+00:01:02,795 --> 00:01:05,150
+takie jak sadzenie ziemniaków na Marsie w celu
+
+24
+00:01:05,150 --> 00:01:08,500
+zaopatrzenia w żywność i wytwarzania energii słonecznej.
+
+25
+00:01:08,500 --> 00:01:10,820
+Jeśli baza może zapewnić naukowcom
+
+26
+00:01:10,820 --> 00:01:13,695
+przybliżenie Marsa do ich eksperymentów, a
+
+27
+00:01:13,695 --> 00:01:16,490
+jednocześnie
+
+28
+00:01:16,490 --> 00:01:19,535
+wzbudzić zainteresowanie opinii publicznej i młodych ludzi eksploracją kosmosu,
+
+29
+00:01:19,535 --> 00:01:21,620
+może mieć pozytywną rolę do odegrania w
+
+30
+00:01:21,620 --> 00:01:24,515
+kształtowaniu przyszłości lotów humanistycznych.
+
+31
+00:01:24,515 --> 00:01:27,115
+Jako futurysta, ten sygnał każe mi myśleć, czy
+
+32
+00:01:27,115 --> 00:01:29,000
+przechodzimy ze świata, w którym
+
+33
+00:01:29,000 --> 00:01:31,040
+dzieci dorastają, spodziewając się żyć na ziemi
+
+34
+00:01:31,040 --> 00:01:34,490
+przez całe życie, do posiadania pierwszego pokolenia
+
+35
+00:01:34,490 --> 00:01:37,070
+młodych ludzi, którzy mogą realistycznie
+
+36
+00:01:37,070 --> 00:01:40,100
+oczekiwać możliwości życia na innej planecie?
+
+37
+00:01:40,100 --> 00:01:41,540
+Zastanawiam się,
+
+38
+00:01:41,540 --> 00:01:43,195
+jaki będzie psychologiczny wpływ
+
+39
+00:01:43,195 --> 00:01:44,805
+na to pokolenie?
+
+40
+00:01:44,805 --> 00:01:49,305
+Sygnał numer dwa, inteligentne obroże połączone z 5G
+
+41
+00:01:49,305 --> 00:01:53,900
+pozwalają krowom wybrać, kiedy chcą być dojone przez roboty.
+
+42
+00:01:53,900 --> 00:01:56,325
+W tradycyjnych gospodarstwach krowy są dojone
+
+43
+00:01:56,325 --> 00:01:58,625
+za każdym razem, gdy rolnik zdecyduje się je doić.
+
+44
+00:01:58,625 --> 00:01:59,720
+Ale na tej nowej farmie,
+
+45
+00:01:59,720 --> 00:02:00,980
+w Wielkiej Brytanii,
+
+46
+00:02:00,980 --> 00:02:02,780
+krowy są odpowiedzialne.
+
+47
+00:02:02,780 --> 00:02:05,930
+Tutaj mamy 50 krów noszących
+
+48
+00:02:05,930 --> 00:02:09,980
+inteligentne obroże połączone z WiFi, które łączą się z zautomatyzowanym systemem dojenia.
+
+49
+00:02:09,980 --> 00:02:11,765
+Kiedy krowa chce być dojona,
+
+50
+00:02:11,765 --> 00:02:13,430
+kieruje się do robota.
+
+51
+00:02:13,430 --> 00:02:15,170
+Robot wie, która krowa jest
+
+52
+00:02:15,170 --> 00:02:17,090
+która i może dostosować się, aby
+
+53
+00:02:17,090 --> 00:02:18,455
+idealnie zatrzasnąć się do strzyków
+
+54
+00:02:18,455 --> 00:02:21,245
+każdej krowy w celu doju.
+
+55
+00:02:21,245 --> 00:02:23,510
+System daje krowie smakołyk do chrupania
+
+56
+00:02:23,510 --> 00:02:26,045
+i doju na czas,
+
+57
+00:02:26,045 --> 00:02:29,360
+ratuje krowy na tej farmie przed odczuciem bólu
+
+58
+00:02:29,360 --> 00:02:31,340
+i możliwej infekcji, która może
+
+59
+00:02:31,340 --> 00:02:33,335
+nastąpić po opóźnieniu dojenia.
+
+60
+00:02:33,335 --> 00:02:35,150
+Firma technologiczna, Cisco,
+
+61
+00:02:35,150 --> 00:02:38,060
+prowadzi ten program pilotażowy, aby zbadać, w jaki sposób
+
+62
+00:02:38,060 --> 00:02:40,130
+Internet 5G może zmienić
+
+63
+00:02:40,130 --> 00:02:42,715
+przyszłość rolnictwa i rolnictwa.
+
+64
+00:02:42,715 --> 00:02:45,345
+Jako futurysta ten sygnał każe mi myśleć, czy
+
+65
+00:02:45,345 --> 00:02:47,330
+przenosimy się ze świata, w którym
+
+66
+00:02:47,330 --> 00:02:49,940
+ludzie podejmują decyzje za wszystkie gatunki, które
+
+67
+00:02:49,940 --> 00:02:52,115
+hodujemy w gospodarstwie i trzymamy jako zwierzęta domowe,
+
+68
+00:02:52,115 --> 00:02:54,440
+do świata, w którym zwierzęta są upoważnione
+
+69
+00:02:54,440 --> 00:02:56,330
+przez roboty i Internet do
+
+70
+00:02:56,330 --> 00:02:59,180
+wyrażania własnych pragnień i zaspokajania własnych potrzeb?
+
+71
+00:02:59,180 --> 00:03:00,350
+Zastanawiam się, czy
+
+72
+00:03:00,350 --> 00:03:03,155
+będzie to bardziej humanitarna przyszłość dla zwierząt?
+
+73
+00:03:03,155 --> 00:03:04,729
+A może są wady,
+
+74
+00:03:04,729 --> 00:03:06,955
+więc podłączanie zwierząt do Internetu?
+
+75
+00:03:06,955 --> 00:03:09,450
+Co nas zaskoczy w tej funkcji?
+
+76
+00:03:09,450 --> 00:03:12,205
+Sygnał numer trzy, przebijający
+
+77
+00:03:12,205 --> 00:03:13,775
+mózgi starszych ludzi,
+
+78
+00:03:13,775 --> 00:03:16,640
+doładowuje ich pamięć roboczą.
+
+79
+00:03:16,640 --> 00:03:18,575
+Oto przełomowa nauka.
+
+80
+00:03:18,575 --> 00:03:20,750
+Nowe badania pokazują, że
+
+81
+00:03:20,750 --> 00:03:23,675
+stymulowanie mózgów osób starszych prądami elektrycznymi
+
+82
+00:03:23,675 --> 00:03:26,240
+pozwala im równie dobrze wykonać
+
+83
+00:03:26,240 --> 00:03:29,530
+test pamięci, jak osoby w wieku 20 lat.
+
+84
+00:03:29,530 --> 00:03:31,310
+Jest to okrzyknięte znakiem
+
+85
+00:03:31,310 --> 00:03:33,230
+, że naukowcy mogli znaleźć
+
+86
+00:03:33,230 --> 00:03:36,200
+nieinwazyjny sposób na cofnięcie rąk
+
+87
+00:03:36,200 --> 00:03:39,290
+czasu, jeśli chodzi o ludzką pamięć.
+
+88
+00:03:39,290 --> 00:03:41,120
+W badaniu porównano osoby w
+
+89
+00:03:41,120 --> 00:03:43,610
+wieku 70 lat, które już doświadczyły
+
+90
+00:03:43,610 --> 00:03:46,580
+znacznego spadku zdolności poznawczych,
+
+91
+00:03:46,580 --> 00:03:48,700
+z osobami w wieku 20 lat.
+
+92
+00:03:48,700 --> 00:03:50,585
+Kiedy starsi dorośli otrzymali
+
+93
+00:03:50,585 --> 00:03:53,240
+25 minut łagodnej stymulacji
+
+94
+00:03:53,240 --> 00:03:55,460
+dostarczanej przez elektrody skóry głowy i
+
+95
+00:03:55,460 --> 00:03:58,220
+spersonalizowanej do ich indywidualnych obwodów mózgowych,
+
+96
+00:03:58,220 --> 00:04:00,020
+różnica w pamięci roboczej
+
+97
+00:04:00,020 --> 00:04:02,285
+między dwiema grupami zniknęła.
+
+98
+00:04:02,285 --> 00:04:05,075
+Zwiększenie pamięci trwało całą godzinę.
+
+99
+00:04:05,075 --> 00:04:07,260
+W momencie, w którym eksperyment się zakończył,
+
+100
+00:04:07,260 --> 00:04:10,070
+możliwe, że wzmocnienie trwa jeszcze dłużej.
+
+101
+00:04:10,070 --> 00:04:11,870
+Zespół badawczy odpowiedzialny za badanie
+
+102
+00:04:11,870 --> 00:04:13,880
+ma nadzieję, że odkrycie doprowadzi pewnego dnia do
+
+103
+00:04:13,880 --> 00:04:15,920
+leczenia milionów ludzi na całym
+
+104
+00:04:15,920 --> 00:04:18,450
+świecie żyjących z zaburzeniami poznawczymi,
+
+105
+00:04:18,450 --> 00:04:21,345
+szczególnie tych z chorobą Alzheimera.
+
+106
+00:04:21,345 --> 00:04:23,625
+Jako futurysta, to sprawia, że myślę, czy
+
+107
+00:04:23,625 --> 00:04:25,835
+przenosimy się ze świata, w którym
+
+108
+00:04:25,835 --> 00:04:29,390
+nieuchronnie tracimy zdolności poznawcze wraz z wiekiem, do
+
+109
+00:04:29,390 --> 00:04:30,440
+świata, w którym możemy
+
+110
+00:04:30,440 --> 00:04:32,900
+doświadczać przynajmniej przez kilka godzin
+
+111
+00:04:32,900 --> 00:04:35,000
+dziennie tej samej jasności umysłu
+
+112
+00:04:35,000 --> 00:04:37,220
+i zdolności, które mieliśmy w naszej młodości?
+
+113
+00:04:37,220 --> 00:04:40,460
+Zastanawiam się, jak wykorzystamy tę technologię,
+
+114
+00:04:40,460 --> 00:04:42,755
+nie tylko dla osób z zaburzeniami pamięci,
+
+115
+00:04:42,755 --> 00:04:46,220
+ale może także do poprawy wyników uczniów w
+
+116
+00:04:46,220 --> 00:04:49,775
+szkole, na egzaminach czy w miejscu pracy?
+
+117
+00:04:49,775 --> 00:04:51,590
+Czy to jest przyszłość, której pragniemy?
+
+118
+00:04:51,590 --> 00:04:55,190
+Sygnał numer cztery, nowe
+
+119
+00:04:55,190 --> 00:04:59,480
+prawo stanu Kalifornia zablokowuje boty przed udawaniem ludzi.
+
+120
+00:04:59,480 --> 00:05:03,575
+Czy rozmawiasz z prawdziwą osobą online lub botem?
+
+121
+00:05:03,575 --> 00:05:06,560
+W Kalifornii masz większą szansę na poznanie
+
+122
+00:05:06,560 --> 00:05:10,190
+prawdy, ponieważ boty będą musiały się zidentyfikować.
+
+123
+00:05:10,190 --> 00:05:12,710
+Dzięki nowej ustawie właśnie podpisano ustawę.
+
+124
+00:05:12,710 --> 00:05:14,990
+Prawo zakazuje automatycznym kontom
+
+125
+00:05:14,990 --> 00:05:17,450
+udawania prawdziwych ludzi, aby
+
+126
+00:05:17,450 --> 00:05:20,000
+zachęcić do zakupu lub
+
+127
+00:05:20,000 --> 00:05:23,330
+sprzedaży towarów lub usług w transakcji handlowej,
+
+128
+00:05:23,330 --> 00:05:26,560
+lub wpłynąć na głosowanie w wyborach.
+
+129
+00:05:26,560 --> 00:05:27,950
+Zautomatyzowane konta nadal
+
+130
+00:05:27,950 --> 00:05:29,380
+będą mogły wchodzić w interakcje z użytkownikami,
+
+131
+00:05:29,380 --> 00:05:31,520
+ale będą musieli ujawnić, że
+
+132
+00:05:31,520 --> 00:05:33,890
+w rzeczywistości nie są ludźmi.
+
+133
+00:05:33,890 --> 00:05:36,595
+Jako futurysta, to sprawia, że myślę, czy
+
+134
+00:05:36,595 --> 00:05:40,070
+przechodzimy ze świata, w którym z bardzo dobrego powodu,
+
+135
+00:05:40,070 --> 00:05:42,365
+coraz bardziej obawiamy się, czy
+
+136
+00:05:42,365 --> 00:05:45,725
+cokolwiek, co napotykamy w Internecie, jest prawdą, czy fałszywe,
+
+137
+00:05:45,725 --> 00:05:48,380
+do świata, w którym zaczniemy widzieć
+
+138
+00:05:48,380 --> 00:05:52,315
+inteligentne przepisy zabraniają i zapobiegają oszukańczej technologii,
+
+139
+00:05:52,315 --> 00:05:54,200
+abyśmy mogli mieć większą pewność, że
+
+140
+00:05:54,200 --> 00:05:57,350
+nasze interakcje online są prawdziwe i autentyczne?
+
+141
+00:05:57,350 --> 00:05:58,820
+Zastanawiam się,
+
+142
+00:05:58,820 --> 00:06:01,220
+jakich innych przepisów będziemy potrzebować w przyszłości, aby
+
+143
+00:06:01,220 --> 00:06:04,805
+poradzić sobie z etycznym ryzykiem związanym z botami i sztuczną inteligencją?
+
+144
+00:06:04,805 --> 00:06:06,790
+Sygnał numer pięć,
+
+145
+00:06:06,790 --> 00:06:08,780
+strumieniowe zużycie muzyki wiąże
+
+146
+00:06:08,780 --> 00:06:11,370
+się z ogromnymi kosztami środowiskowymi,
+
+147
+00:06:11,370 --> 00:06:14,375
+bardziej niż jakikolwiek inny punkt w historii muzyki.
+
+148
+00:06:14,375 --> 00:06:17,690
+Nowe badania pokazują, że chociaż koszty słuchania
+
+149
+00:06:17,690 --> 00:06:18,980
+muzyki spadły dla
+
+150
+00:06:18,980 --> 00:06:21,350
+konsumentów w ciągu ostatnich kilku dekad, wpływ
+
+151
+00:06:21,350 --> 00:06:24,035
+na środowisko wzrósł.
+
+152
+00:06:24,035 --> 00:06:25,355
+Według badania
+
+153
+00:06:25,355 --> 00:06:27,560
+globalne przejście w kierunku strumieniowego przesyłania
+
+154
+00:06:27,560 --> 00:06:30,680
+nagranej muzyki z urządzeń podłączonych do Internetu
+
+155
+00:06:30,680 --> 00:06:33,919
+spowodowało znacznie wyższą emisję dwutlenku węgla
+
+156
+00:06:33,919 --> 00:06:37,055
+niż w jakimkolwiek poprzednim momencie historii muzyki.
+
+157
+00:06:39,830 --> 00:06:42,860
+Dzieje się tak, ponieważ przechowywanie i przetwarzanie muzyki online
+
+158
+00:06:42,860 --> 00:06:44,420
+zużywa ogromną ilość zasobów i energii,
+
+159
+00:06:44,420 --> 00:06:46,370
+nawet więcej niż produkcja
+
+160
+00:06:46,370 --> 00:06:48,800
+tworzyw sztucznych używanych wcześniej do produkcji płyt
+
+161
+00:06:48,800 --> 00:06:50,480
+winylowych lub produkcja i dystrybucja płyt CD.
+
+162
+00:06:50,480 --> 00:06:52,460
+Obecnie strumieniowe przesyłanie muzyki generuje ponad
+
+163
+00:06:52,460 --> 00:06:54,755
+dwa razy więcej ekwiwalentów gazów cieplarnianych
+
+164
+00:06:54,755 --> 00:06:56,725
+niż płyty CD 20 lat temu.
+
+165
+00:06:56,725 --> 00:06:58,460
+Naukowcy podkreślają, że nawet jeśli
+
+166
+00:06:58,460 --> 00:07:00,110
+wydaje się, że wywieramy mniejszy
+
+167
+00:07:00,110 --> 00:07:02,105
+wpływ na środowisko, przechodząc z
+
+168
+00:07:02,105 --> 00:07:04,160
+rzeczywistych produktów fizycznych na cyfrowe,
+
+169
+00:07:04,160 --> 00:07:05,960
+tym trudniejsze do zauważenia skutki są
+
+170
+00:07:05,960 --> 00:07:08,165
+ważne do zmierzenia i zmniejszenia.
+
+171
+00:07:08,165 --> 00:07:10,540
+Jako futurysta ten sygnał skłania mnie do zastanowienia się,
+
+172
+00:07:10,540 --> 00:07:13,685
+jakich innych skutków środowiskowych nie doceniamy?
+
+173
+00:07:13,685 --> 00:07:15,710
+Czy przenosimy się ze świata, w którym po prostu
+
+174
+00:07:15,710 --> 00:07:17,705
+nie znamy, do świata, w którym
+
+175
+00:07:17,705 --> 00:07:19,820
+być może będziemy mogli mieć lepsze dane o
+
+176
+00:07:19,820 --> 00:07:22,190
+trudnym do zauważenia wpływie na środowisko, abyśmy
+
+177
+00:07:22,190 --> 00:07:24,440
+mogli w
+
+178
+00:07:24,440 --> 00:07:26,825
+rezultacie skuteczniej przekształcić wszystkie nasze branże w produkcję?
+
+179
+00:07:26,825 --> 00:07:28,820
+Sygnał numer sześć,
+
+180
+00:07:28,820 --> 00:07:31,955
+Organizacja Narodów Zjednoczonych właśnie zaprezentowała projekt
+
+181
+00:07:31,955 --> 00:07:34,280
+nowego pływającego miasta, które może
+
+182
+00:07:34,280 --> 00:07:37,725
+wytrzymać huragany piątej kategorii.
+
+183
+00:07:37,725 --> 00:07:40,520
+Jak ludzie mogą przetrwać ekstremalne warunki pogodowe i
+
+184
+00:07:40,520 --> 00:07:43,460
+zmiany klimatyczne, z którymi będziemy się mierzyć w następnym stuleciu?
+
+185
+00:07:43,460 --> 00:07:46,340
+Organizacja Narodów Zjednoczonych chce przetestować swój projekt
+
+186
+00:07:46,340 --> 00:07:48,200
+pływających miast, które, jak mają nadzieję,
+
+187
+00:07:48,200 --> 00:07:50,525
+uczynią ludzkość bardziej odporną.
+
+188
+00:07:50,525 --> 00:07:52,220
+Miasto, które zaprojektowali,
+
+189
+00:07:52,220 --> 00:07:53,600
+składałoby się z kolekcji
+
+190
+00:07:53,600 --> 00:07:57,125
+sześciokątnych platform zakotwiczonych w dnie oceanu.
+
+191
+00:07:57,125 --> 00:08:00,785
+Każda platforma może pomieścić około 300 osób.
+
+192
+00:08:00,785 --> 00:08:04,055
+Grupa sześciu połączonych platform tworzy wioskę.
+
+193
+00:08:04,055 --> 00:08:06,770
+Sześć połączonych wiosek składa się na miasto,
+
+194
+00:08:06,770 --> 00:08:10,940
+które pomogłoby w sumie około 10 000 mieszkańców.
+
+195
+00:08:10,940 --> 00:08:13,010
+Wioski byłyby zakotwiczone w promieniu
+
+196
+00:08:13,010 --> 00:08:15,385
+mili od głównych nadmorskich miast.
+
+197
+00:08:15,385 --> 00:08:17,660
+Platformy mogą być również holowane w
+
+198
+00:08:17,660 --> 00:08:20,825
+bezpieczniejsze miejsca w przypadku katastrofy.
+
+199
+00:08:20,825 --> 00:08:23,090
+Wszystkie budynki byłyby zbudowane z
+
+200
+00:08:23,090 --> 00:08:26,735
+trwałych materiałów, takich jak drewno i bambus.
+
+201
+00:08:29,540 --> 00:08:32,345
+Dyrektor wykonawczy ONZ ds. Siedlisk powiedział, że
+
+202
+00:08:32,345 --> 00:08:34,505
+agencja planuje pracować nad Oceanics,
+
+203
+00:08:34,505 --> 00:08:36,680
+Massachusetts Institute of Technology
+
+204
+00:08:36,680 --> 00:08:39,380
+i Explorers Club, aby w tym roku zbudować
+
+205
+00:08:39,380 --> 00:08:42,320
+prototyp miasta zadokowany na East River w pobliżu siedziby ONZ w Nowym Jorku.
+
+206
+00:08:42,320 --> 00:08:45,075
+Jako futurysta ten sygnał każe mi myśleć, czy
+
+207
+00:08:45,075 --> 00:08:48,770
+przenosimy się ze świata, w którym ludzie dostosowują się do
+
+208
+00:08:48,770 --> 00:08:50,360
+powierzchni ziemi i
+
+209
+00:08:50,360 --> 00:08:52,879
+żyją gdziekolwiek jest ląd, do
+
+210
+00:08:52,879 --> 00:08:56,435
+świata, w którym nieustannie przeprojektowujemy
+
+211
+00:08:56,435 --> 00:08:58,040
+powierzchnię Ziemi i
+
+212
+00:08:58,040 --> 00:09:00,965
+tworzymy nowe ziemie, gdziekolwiek chcemy?
+
+213
+00:09:00,965 --> 00:09:02,990
+Zastanawiam się, kto
+
+214
+00:09:02,990 --> 00:09:05,525
+obejmie te nowe pływające miasta?
+
+215
+00:09:05,525 --> 00:09:09,335
+Czy jest szansa na eksperymentowanie z nowymi rządami?
+
+216
+00:09:09,335 --> 00:09:13,040
+Może nawet otworzyć granice i otworzyć obywatelstwo.
+
+217
+00:09:13,040 --> 00:09:14,990
+Teraz już to rozumiesz.
+
+218
+00:09:14,990 --> 00:09:17,610
+Zastanawiasz się, co jest dobrym sygnałem?
+
+219
+00:09:17,610 --> 00:09:21,755
+Więc co zrobić z sygnałem, gdy go złapiesz?
+
+220
+00:09:21,755 --> 00:09:25,220
+Cóż, słuchaj, najważniejszą rzeczą w sygnałach jest to
+
+221
+00:09:25,220 --> 00:09:27,200
+, że pomagają upewnić się, że
+
+222
+00:09:27,200 --> 00:09:29,720
+przyszłość się do ciebie nie podkradnie,
+
+223
+00:09:29,720 --> 00:09:31,310
+że nie wpadniesz w
+
+224
+00:09:31,310 --> 00:09:33,980
+przyszły szok, w którym nie widzisz, że
+
+225
+00:09:33,980 --> 00:09:38,500
+nadchodzi i nie możesz wystarczająco szybko dostosować zmiany.
+
+226
+00:09:38,500 --> 00:09:40,970
+Z sygnałami, widzisz, że nadchodzi.
+
+227
+00:09:40,970 --> 00:09:42,860
+Masz czas, aby się przygotować,
+
+228
+00:09:42,860 --> 00:09:44,749
+dostosować, zmienić strategię
+
+229
+00:09:44,749 --> 00:09:46,550
+lub popchnąć przyszłość w
+
+230
+00:09:46,550 --> 00:09:49,685
+innym kierunku, jeśli nie podoba ci się, dokąd zmierza.
+
+231
+00:09:49,685 --> 00:09:53,390
+Jeśli więc nie zrobisz nic poza śledzeniem sygnałów i
+
+232
+00:09:53,390 --> 00:09:55,655
+ciągle narażasz się
+
+233
+00:09:55,655 --> 00:09:57,335
+na nowe sygnały zmian,
+
+234
+00:09:57,335 --> 00:10:01,070
+stworzysz naprawdę niesamowitą przewagę
+
+235
+00:10:01,070 --> 00:10:04,310
+dla siebie, profesjonalnie i osobiście.
+
+236
+00:10:04,310 --> 00:10:07,865
+Następnym krokiem z sygnałami jest ich analiza,
+
+237
+00:10:07,865 --> 00:10:09,290
+przetworzenie wskazówek,
+
+238
+00:10:09,290 --> 00:10:10,730
+uzyskanie jasnego obrazu
+
+239
+00:10:10,730 --> 00:10:13,475
+intrygujących przyszłych możliwości.
+
+240
+00:10:13,475 --> 00:10:14,960
+W następnym filmie
+
+241
+00:10:14,960 --> 00:10:17,510
+nauczę Cię czterech kluczowych pytań, które
+
+242
+00:10:17,510 --> 00:10:21,030
+zadaliśmy na temat każdego napotykanego sygnału.

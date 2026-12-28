@@ -1,0 +1,203 @@
+1
+00:00:01,240 --> 00:00:02,320
+Bem vindo de volta.
+
+2
+00:00:02,320 --> 00:00:06,440
+Eu sou Michael e você deve se lembrar de mim do primeiro curso do programa.
+
+3
+00:00:06,440 --> 00:00:09,510
+Neste vídeo, ajudarei seu instrutor,
+
+4
+00:00:09,510 --> 00:00:14,140
+Jason, apresentando as próximas etapas para o processamento de dados do estudo de usabilidade.
+
+5
+00:00:14,140 --> 00:00:18,667
+Agora você aprendeu como reunir todos os dados da sua pesquisa em um só lugar
+
+6
+00:00:18,667 --> 00:00:22,340
+e organizá-los de forma que sejam fáceis de entender.
+
+7
+00:00:22,340 --> 00:00:24,934
+Agora é hora de encontrar temas nesses dados.
+
+8
+00:00:24,934 --> 00:00:28,840
+Para fazer isso, faremos a nós mesmos duas perguntas-chave.
+
+9
+00:00:28,840 --> 00:00:32,997
+Quais padrões comuns você identificou nos dados que coletou e
+
+10
+00:00:32,997 --> 00:00:35,551
+o que eles disseram sobre o design do produto?
+
+11
+00:00:36,740 --> 00:00:38,340
+Para identificar temas?
+
+12
+00:00:38,340 --> 00:00:41,840
+O melhor lugar para começar é com seu diagrama de afinidades.
+
+13
+00:00:41,840 --> 00:00:46,398
+Conforme discutimos em um vídeo anterior, os diagramas de afinidade ajudam você a
+
+14
+00:00:46,398 --> 00:00:51,740
+organizar os dados das planilhas de anotações em grupos ou padrões amplos.
+
+15
+00:00:51,740 --> 00:00:56,840
+Usamos notas adesivas coloridas para criar representações visuais desses padrões.
+
+16
+00:00:56,840 --> 00:01:01,495
+Depois de criar seu diagrama de afinidades, reserve um tempo para observar quais
+
+17
+00:01:01,495 --> 00:01:04,769
+notas adesivas foram agrupadas em categorias.
+
+18
+00:01:04,769 --> 00:01:09,588
+As áreas do diagrama de afinidades com várias notas adesivas geralmente
+
+19
+00:01:09,588 --> 00:01:12,761
+representam um padrão e, posteriormente, cada padrão se torna um tema.
+
+20
+00:01:14,140 --> 00:01:19,068
+Vamos examinar o diagrama de afinidades do aplicativo dog walker criado a partir de nosso estudo de usabilidade. Cinco participantes
+
+21
+00:01:19,068 --> 00:01:22,060
+participaram do estudo.
+
+22
+00:01:22,060 --> 00:01:27,440
+Portanto, procurar agrupamentos de três a cinco notas adesivas é um bom ponto de partida.
+
+23
+00:01:27,440 --> 00:01:30,231
+Há três notas adesivas na seção de agendamento
+
+24
+00:01:30,231 --> 00:01:32,240
+no lado esquerdo do mapa.
+
+25
+00:01:32,240 --> 00:01:37,535
+Eles estão relacionados a reservas, passeios recorrentes de cães ou várias sessões.
+
+26
+00:01:37,535 --> 00:01:41,140
+Com base nisso, identificamos nosso primeiro padrão.
+
+27
+00:01:41,140 --> 00:01:42,215
+Vamos continuar.
+
+28
+00:01:42,215 --> 00:01:45,819
+Agora, verificaremos o diagrama de afinidades da reserva
+
+29
+00:01:45,819 --> 00:01:51,040
+e verificaremos as tarefas relacionadas no canto superior direito do mapa de afinidades.
+
+30
+00:01:51,040 --> 00:01:55,162
+Essas tarefas estavam no final do fluxo do usuário e aí temos outro grupo de
+
+31
+00:01:55,162 --> 00:02:00,540
+quatro notas adesivas relacionadas às frustrações por não haver uma página de confirmação.
+
+32
+00:02:00,540 --> 00:02:03,237
+Agora que temos dois padrões claros,
+
+33
+00:02:03,237 --> 00:02:06,370
+como transformamos essas informações em temas?
+
+34
+00:02:06,370 --> 00:02:11,124
+Precisamos pensar no que esses padrões nos dizem sobre o design dos produtos.
+
+35
+00:02:11,124 --> 00:02:16,030
+Comece pegando os dados do padrão e depois expandindo-os.
+
+36
+00:02:16,030 --> 00:02:20,730
+Conectar o padrão à experiência do usuário é a melhor maneira de fazer isso.
+
+37
+00:02:20,730 --> 00:02:26,540
+Por exemplo, o primeiro padrão é poder reservar um passeador de cães repetidamente.
+
+38
+00:02:26,540 --> 00:02:28,340
+Então, nosso tema pode ser.
+
+39
+00:02:28,340 --> 00:02:32,875
+A maioria dos participantes acha que poder fazer uma reserva recorrente
+
+40
+00:02:32,875 --> 00:02:34,551
+lhes ofereceria mais opções no aplicativo.
+
+41
+00:02:35,810 --> 00:02:37,340
+Vamos tentar outro.
+
+42
+00:02:37,340 --> 00:02:41,618
+O segundo padrão observado em quatro em cada cinco participantes foi se
+
+43
+00:02:41,618 --> 00:02:45,761
+surpreender por não haver uma página de confirmação antes de concluir a compra.
+
+44
+00:02:46,840 --> 00:02:48,840
+Então, nosso tema principal pode ser.
+
+45
+00:02:48,840 --> 00:02:51,574
+A maioria dos participantes deseja confirmar os detalhes da
+
+46
+00:02:51,574 --> 00:02:54,740
+sessão de passear com o cachorro antes de reservar.
+
+47
+00:02:54,740 --> 00:02:58,361
+Graças à organização de nossos dados no diagrama de afinidades
+
+48
+00:02:58,361 --> 00:03:00,840
+, podemos identificar temas rapidamente.
+
+49
+00:03:00,840 --> 00:03:05,040
+Esse é um dos grandes benefícios de criar diagramas de afinidade.
+
+50
+00:03:05,040 --> 00:03:08,540
+Agora, você sabe como encontrar temas nos dados. A
+
+51
+00:03:08,540 --> 00:03:13,360
+seguir, aprenderemos como criar insights com base nos temas que você identifica

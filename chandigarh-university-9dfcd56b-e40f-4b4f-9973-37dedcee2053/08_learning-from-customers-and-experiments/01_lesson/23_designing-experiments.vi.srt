@@ -1,0 +1,323 @@
+1
+00:00:01,680 --> 00:00:05,370
+Chúng tôi đã xem xét các phương tiện MVP khác nhau hoạt động như thế nào về độ sâu
+
+2
+00:00:05,370 --> 00:00:07,150
+quan sát và
+
+3
+00:00:07,150 --> 00:00:10,960
+lượng suy luận mà chúng có thể đưa ra cho bạn về giả thuyết nhu cầu của bạn.
+
+4
+00:00:10,960 --> 00:00:16,180
+Một cách hay khác để xem xét điều đó là chúng ta có đang tìm kiếm lý do tại sao
+
+5
+00:00:16,180 --> 00:00:18,560
+trong trường hợp đó chúng ta cần bằng chứng định tính và sau đó
+
+6
+00:00:18,560 --> 00:00:21,290
+, ví dụ, MVP hướng dẫn viên là phù hợp.
+
+7
+00:00:21,290 --> 00:00:25,720
+Hay chúng ta thực sự chỉ muốn xem những hành vi mà người dùng
+
+8
+00:00:25,720 --> 00:00:30,660
+thể hiện trong trường hợp đó chúng ta đang theo đuổi cái gì hơn,
+
+9
+00:00:30,660 --> 00:00:33,020
+đặc biệt nếu chúng ta biết cụ thể những gì chúng ta muốn tìm kiếm.
+
+10
+00:00:34,770 --> 00:00:39,592
+Khi sinh viên đi ra ngoài, các cố vấn đi ra ngoài và tôi và họ đã tạo ra một anh chàng phỏng vấn.
+
+11
+00:00:39,592 --> 00:00:43,970
+Họ sẽ làm việc với hy vọng trước tiên về tính cách của họ - vấn đề của họ hoặc
+
+12
+00:00:43,970 --> 00:00:45,150
+giả thuyết công việc phải hoàn thành.
+
+13
+00:00:45,150 --> 00:00:46,790
+Họ phỏng vấn các đối tượng và
+
+14
+00:00:46,790 --> 00:00:50,160
+hầu hết mọi người không thể cưỡng lại sự cám dỗ của việc chỉ hỏi chủ đề.
+
+15
+00:00:50,160 --> 00:00:51,667
+Này, bạn có muốn mua thứ tôi đang cố làm không?
+
+16
+00:00:51,667 --> 00:00:53,774
+Và không có gì sai với điều đó nhưng
+
+17
+00:00:53,774 --> 00:00:57,267
+thực tế là người dùng không giỏi trong việc dự đoán hành vi tương lai của
+
+18
+00:00:57,267 --> 00:00:59,660
+họ và họ cũng sẽ cho bạn biết những gì bạn muốn nghe.
+
+19
+00:00:59,660 --> 00:01:03,790
+Có một câu chuyện tuyệt vời này về Walkman màu vàng, nơi
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony tổ chức một nhóm tập trung là Walkman màu vàng và đen.
+
+21
+00:01:07,060 --> 00:01:09,150
+Họ
+
+22
+00:01:09,150 --> 00:01:11,040
+đang nghĩ về việc làm chiếc Walkman màu vàng mới này hoặc nghĩ về cách họ sẽ tiếp thị nó và
+
+23
+00:01:11,040 --> 00:01:13,660
+họ hỏi đối tượng bạn thích cái nào là màu vàng hay màu đen?
+
+24
+00:01:13,660 --> 00:01:16,510
+Mọi người đều nói, màu vàng trông rất tuyệt.
+
+25
+00:01:16,510 --> 00:01:18,150
+Và sau đó trên đường ra ngoài,
+
+26
+00:01:18,150 --> 00:01:20,180
+tôi phải trả tiền cho họ để ở trong nhóm tập trung này.
+
+27
+00:01:20,180 --> 00:01:21,030
+Họ nói này, bạn biết gì không?
+
+28
+00:01:21,030 --> 00:01:23,260
+Bạn có thể có một Walkman, bạn có thể có một cái màu vàng hoặc màu đen.
+
+29
+00:01:23,260 --> 00:01:28,560
+Mọi người đều lấy cái màu đen và phát hiện từ đó là người dùng sẽ cho
+
+30
+00:01:28,560 --> 00:01:32,520
+bạn biết những gì bạn muốn nghe, đặc biệt là trong tình huống khó xử về thu nhập của họ, điều
+
+31
+00:01:32,520 --> 00:01:35,060
+mà họ hầu như luôn luôn gặp phải khi bạn thực hiện loại nghiên cứu này và
+
+32
+00:01:35,060 --> 00:01:37,400
+rằng chúng tôi thực sự cần các công cụ của Lean Startup.
+
+33
+00:01:37,400 --> 00:01:42,400
+Chúng ta cần một số loại bằng chứng là sự trao đổi giá trị để thực sự đưa ra
+
+34
+00:01:42,400 --> 00:01:47,290
+bất kỳ loại kết luận hữu ích nào có thể thực hiện được về nhu cầu hoặc giả thuyết giá trị của chúng ta.
+
+35
+00:01:47,290 --> 00:01:48,670
+Làm thế nào để chúng ta thực sự làm điều đó?
+
+36
+00:01:48,670 --> 00:01:51,570
+Chúng ta sẽ bước qua một mẫu thử nghiệm ở đây.
+
+37
+00:01:51,570 --> 00:01:54,890
+Và đây thực sự chỉ là một loại danh sách kiểm tra chung
+
+38
+00:01:54,890 --> 00:01:58,230
+để suy nghĩ về cách bạn sẽ thực hiện một trong những thí nghiệm này.
+
+39
+00:01:59,730 --> 00:02:01,842
+Đầu tiên và quan trọng nhất bạn muốn xác định giả thuyết bài kiểm tra này.
+
+40
+00:02:01,842 --> 00:02:06,917
+Và chúng tôi đã xem xét những điều này có thể
+
+41
+00:02:11,854 --> 00:02:17,340
+là gì từ HVAC một cách vội vàng, ví dụ như các ví dụ bài kiểm tra được kích hoạt, nhưng những điều này ở dạng
+
+42
+00:02:17,340 --> 00:02:22,294
+nếu chúng ta làm X thì khách hàng y sẽ làm việc Z.
+
+43
+00:02:22,294 --> 00:02:25,340
+Vì vậy, chúng tôi muốn điều này không phải lúc nào cũng phải là định dạng.
+
+44
+00:02:25,340 --> 00:02:29,330
+Nhưng bạn muốn đảm bảo rằng bất cứ ý tưởng nào của bạn về nguyên nhân và kết quả và
+
+45
+00:02:29,330 --> 00:02:32,880
+bạn sẽ làm điều này cho ai thì những điều đó đều rõ ràng và
+
+46
+00:02:32,880 --> 00:02:34,360
+phân định nó ở đây trong giả thuyết.
+
+47
+00:02:34,360 --> 00:02:37,950
+Nếu không, rất dễ bị mất rừng qua những tán cây khi bạn
+
+48
+00:02:37,950 --> 00:02:40,850
+đang xem qua các chi tiết ở đây một chế độ thất bại khác.
+
+49
+00:02:40,850 --> 00:02:45,990
+Tôi thấy rất nhiều là liệu bạn có sàng lọc rõ ràng đối tượng bạn muốn trong các bài kiểm tra này không?
+
+50
+00:02:45,990 --> 00:02:51,236
+Kết quả của bạn có thể rất không nhất quán vì nó rất quan trọng
+
+51
+00:02:51,236 --> 00:02:56,762
+nếu bạn đang làm bài kiểm tra cho ông bà so với học sinh trung học cơ sở hoặc
+
+52
+00:02:56,762 --> 00:03:02,780
+một người ngồi ở nhà mỗi tối so với đi ăn tối mỗi tối.
+
+53
+00:03:02,780 --> 00:03:07,365
+Và có một khoảng trống ở đây để ghi chú chung về cách thức hoạt động của bài kiểm tra
+
+54
+00:03:07,365 --> 00:03:12,033
+và sau đó bạn muốn đảm bảo rằng bạn đã xác định được một số chỉ số quan trọng.
+
+55
+00:03:12,033 --> 00:03:16,196
+Và đây là bất kỳ quan sát nào bạn sẽ đưa vào điều này
+
+56
+00:03:16,196 --> 00:03:19,655
+để đưa ra quyết định về việc nó là tích cực hay tiêu cực và
+
+57
+00:03:19,655 --> 00:03:21,910
+đó là điều tiếp theo ở đây.
+
+58
+00:03:23,410 --> 00:03:26,130
+Ngưỡng cho sự thật so với một sự sụp đổ là bao nhiêu?
+
+59
+00:03:26,130 --> 00:03:31,000
+Vì vậy, ví dụ, giả sử bạn chỉ đang chạy một bài kiểm tra AdWords đơn giản và
+
+60
+00:03:31,000 --> 00:03:34,410
+bạn nên đặt một dòng vào cát và các đối tượng so sánh của chúng ở đó để bạn
+
+61
+00:03:34,410 --> 00:03:39,070
+có thể tìm hiểu về những gì cấu thành thất bại so với thành công trước.
+
+62
+00:03:39,070 --> 00:03:41,830
+Ngay cả khi bạn không chắc chắn rằng phát hiện thực tế,
+
+63
+00:03:41,830 --> 00:03:45,410
+đó là nếu bạn không có một đường thẳng trong cát thì loại số liệu.
+
+64
+00:03:45,410 --> 00:03:48,380
+Bạn sẽ rất khó để có được thói quen đưa ra quyết định theo cách này.
+
+65
+00:03:48,380 --> 00:03:51,130
+Bạn luôn có thể đánh giá lại chúng, nhưng thật tốt khi có ngưỡng làm việc.
+
+66
+00:03:51,130 --> 00:03:55,450
+Vì vậy, ví dụ, chúng tôi có thể nói tốt, đối với chiến dịch này,
+
+67
+00:03:55,450 --> 00:03:58,425
+chúng tôi muốn thấy ít nhất 5% tỷ lệ nhấp vào trang web của chúng tôi.
+
+68
+00:03:58,425 --> 00:04:03,096
+Nếu không, đó là một thất bại mà chúng tôi sẽ lặp lại và làm điều gì đó khác.
+
+69
+00:04:03,096 --> 00:04:05,460
+Bạn sẽ làm gì nếu kết quả là đúng so với sai?
+
+70
+00:04:05,460 --> 00:04:07,486
+Điều thực sự quan trọng là phải biết
+
+71
+00:04:07,486 --> 00:04:11,920
+điều này để chúng ta có thể đi xuống dòng sản phẩm của mình và suy nghĩ về những gì tiếp theo và
+
+72
+00:04:11,920 --> 00:04:16,477
+nếu chúng ta không biết khả năng hoạt động của kết quả này, thì sẽ rất khó
+
+73
+00:04:16,477 --> 00:04:20,278
+để nó kích hoạt tính lặp lại có mục đích của Agile Analytics trong khả năng
+
+74
+00:04:20,278 --> 00:04:23,929
+đưa ra quyết định tốt và suy nghĩ về nơi chúng ta muốn đến.
+
+75
+00:04:25,529 --> 00:04:27,930
+Và cuối cùng, có một số lưu ý về việc này sẽ mất bao nhiêu thời gian?
+
+76
+00:04:27,930 --> 00:04:29,705
+Sẽ mất bao lâu để chạy?
+
+77
+00:04:29,705 --> 00:04:34,500
+Và đây là những điều tốt để có cả để lập kế hoạch và cũng có thể phác thảo
+
+78
+00:04:34,500 --> 00:04:37,970
+một vài trong số này và suy nghĩ về việc bạn muốn thực sự chạy cái nào.
+
+79
+00:04:37,970 --> 00:04:41,270
+Được rồi trong video tiếp theo, chúng ta sẽ xem xét một ví dụ cụ thể về điều này để
+
+80
+00:04:41,270 --> 00:04:45,190
+bạn có thể bắt đầu suy nghĩ về cách bạn có thể áp dụng phương pháp này để
+
+81
+00:04:45,190 --> 00:04:47,040
+kiểm tra giả thuyết nhu cầu của mình.

@@ -1,0 +1,467 @@
+1
+00:00:04,040 --> 00:00:07,560
+Então, agora você está pronto para passar da
+
+2
+00:00:07,560 --> 00:00:09,690
+geração de ideias para o teste com
+
+3
+00:00:09,690 --> 00:00:12,345
+seu projeto. Trabalho empolgante.
+
+4
+00:00:12,345 --> 00:00:14,430
+Exploramos as duas últimas questões
+
+5
+00:00:14,430 --> 00:00:16,275
+que analisaremos neste curso,
+
+6
+00:00:16,275 --> 00:00:19,830
+o que impressiona e o que funciona na história do
+
+7
+00:00:19,830 --> 00:00:24,060
+trabalho da IBM para redesenhar sua experiência em feiras comerciais.
+
+8
+00:00:24,060 --> 00:00:26,585
+Analisamos como sua pesquisa de ponta sobre
+
+9
+00:00:26,585 --> 00:00:28,760
+interação e aprendizado humanos se
+
+10
+00:00:28,760 --> 00:00:30,950
+traduziu em uma série de
+
+11
+00:00:30,950 --> 00:00:35,200
+protótipos que foram reunidos em um lançamento de aprendizado.
+
+12
+00:00:35,200 --> 00:00:38,690
+Agora, na etapa 11, vamos pegar seus frascos de guardanapos
+
+13
+00:00:38,690 --> 00:00:42,625
+, um de cada vez, e fazer o mesmo processo.
+
+14
+00:00:42,625 --> 00:00:44,540
+Começaremos examinando
+
+15
+00:00:44,540 --> 00:00:47,360
+por que você acha que seu novo conceito é bom.
+
+16
+00:00:47,360 --> 00:00:49,370
+Em outras palavras, você revelará
+
+17
+00:00:49,370 --> 00:00:51,860
+as principais suposições
+
+18
+00:00:51,860 --> 00:00:54,410
+subjacentes à atratividade de
+
+19
+00:00:54,410 --> 00:00:56,935
+cada um dos seus novos conceitos de negócios.
+
+20
+00:00:56,935 --> 00:01:00,800
+Em seguida, pense em como reunir dados para testar
+
+21
+00:01:00,800 --> 00:01:02,600
+essas suposições e avaliar
+
+22
+00:01:02,600 --> 00:01:05,600
+a probabilidade de que elas sejam realmente verdadeiras.
+
+23
+00:01:05,600 --> 00:01:08,990
+Outra forma de pensar sobre o que vamos fazer
+
+24
+00:01:08,990 --> 00:01:11,735
+é pensar no que os cientistas fazem.
+
+25
+00:01:11,735 --> 00:01:16,840
+Quando queremos tentar anular ativamente nossa hipótese.
+
+26
+00:01:16,840 --> 00:01:19,820
+Ou seja, prestamos atenção especial
+
+27
+00:01:19,820 --> 00:01:23,530
+ao motivo pelo qual nossas suposições podem não ser verdadeiras.
+
+28
+00:01:23,530 --> 00:01:25,985
+Agora, como gerentes, é claro,
+
+29
+00:01:25,985 --> 00:01:28,870
+sempre esperamos que nossas ideias sejam boas.
+
+30
+00:01:28,870 --> 00:01:31,910
+Mas se, de fato, a chave para o sucesso é
+
+31
+00:01:31,910 --> 00:01:35,750
+eliminar de forma rápida e eficiente as ideias ruins,
+
+32
+00:01:35,750 --> 00:01:38,875
+então temos que pensar em uma hipótese nula.
+
+33
+00:01:38,875 --> 00:01:40,760
+Pense em nossas discussões sobre
+
+34
+00:01:40,760 --> 00:01:43,280
+capitalistas de risco e eles
+
+35
+00:01:44,390 --> 00:01:47,675
+são 10 projetos dos quais eles sabem que menos de dois se tornarão bons.
+
+36
+00:01:47,675 --> 00:01:50,945
+O problema é que eles não conseguem saber quais são os dois com antecedência.
+
+37
+00:01:50,945 --> 00:01:55,040
+Portanto, voltar a atenção deles para descobrir quais oito
+
+38
+00:01:55,040 --> 00:01:59,320
+parar de investigar é igualmente importante.
+
+39
+00:01:59,320 --> 00:02:01,280
+Talvez ainda mais,
+
+40
+00:02:01,280 --> 00:02:04,220
+para mitigar riscos e maximizar o
+
+41
+00:02:04,220 --> 00:02:08,305
+investimento do que descobrir quais são os dois vencedores.
+
+42
+00:02:08,305 --> 00:02:11,205
+Se você quiser falhar de forma rápida e barata,
+
+43
+00:02:11,205 --> 00:02:13,560
+esse velho lema do Vale do Silício,
+
+44
+00:02:13,560 --> 00:02:16,010
+então refutar dados
+
+45
+00:02:16,010 --> 00:02:19,085
+que dizem que suas suposições são falsas,
+
+46
+00:02:19,085 --> 00:02:23,990
+pode se tornar o dado mais valioso de todos.
+
+47
+00:02:23,990 --> 00:02:27,200
+Agora, suposições diferentes precisam
+
+48
+00:02:27,200 --> 00:02:29,570
+ser testadas usando abordagens diferentes.
+
+49
+00:02:29,570 --> 00:02:32,090
+Em outras palavras, existem diferentes tipos
+
+50
+00:02:32,090 --> 00:02:34,735
+de experimentos que podemos imaginar.
+
+51
+00:02:34,735 --> 00:02:37,565
+Para algumas suposições, por exemplo,
+
+52
+00:02:37,565 --> 00:02:39,895
+talvez você já tenha dados úteis.
+
+53
+00:02:39,895 --> 00:02:42,235
+Tudo bem, então queremos usá-lo.
+
+54
+00:02:42,235 --> 00:02:44,330
+Se isso permitir que você conduza
+
+55
+00:02:44,330 --> 00:02:47,155
+experimentos mentais, use-o.
+
+56
+00:02:47,155 --> 00:02:49,340
+Esses são os tipos de experimentos que os
+
+57
+00:02:49,340 --> 00:02:51,965
+consultores de estratégia fazem tradicionalmente.
+
+58
+00:02:51,965 --> 00:02:55,295
+O tipo com o qual a análise tradicional nos ajuda.
+
+59
+00:02:55,295 --> 00:02:57,440
+Isso faz uso dos dados existentes
+
+60
+00:02:57,440 --> 00:02:59,905
+para fazer julgamentos sobre o futuro.
+
+61
+00:02:59,905 --> 00:03:02,960
+Sempre começamos com esses tipos de
+
+62
+00:03:02,960 --> 00:03:06,140
+experimentos porque são os menos caros
+
+63
+00:03:06,140 --> 00:03:10,315
+e menos intrusivos de se fazer.
+
+64
+00:03:10,315 --> 00:03:13,535
+Mas se não tivermos esses dados relativos
+
+65
+00:03:13,535 --> 00:03:16,445
+, precisamos passar para experimentos de campo.
+
+66
+00:03:16,445 --> 00:03:18,170
+Ou seja, experimentos que
+
+67
+00:03:18,170 --> 00:03:20,300
+envolvem entrar em campo,
+
+68
+00:03:20,300 --> 00:03:21,830
+sair da segurança do
+
+69
+00:03:21,830 --> 00:03:23,915
+seu escritório e das planilhas do Excel
+
+70
+00:03:23,915 --> 00:03:26,375
+para interagir com clientes reais
+
+71
+00:03:26,375 --> 00:03:28,565
+ou outras partes interessadas importantes.
+
+72
+00:03:28,565 --> 00:03:32,450
+A forma mais simples desses outros experimentos é
+
+73
+00:03:32,450 --> 00:03:34,550
+simular o mercado
+
+74
+00:03:34,550 --> 00:03:37,025
+conversando com clientes,
+
+75
+00:03:37,025 --> 00:03:39,920
+usando protótipos de baixa fidelidade
+
+76
+00:03:39,920 --> 00:03:42,070
+para ajudá-los a fornecer feedback preciso,
+
+77
+00:03:42,070 --> 00:03:43,790
+e falaremos mais
+
+78
+00:03:43,790 --> 00:03:46,370
+sobre esses protótipos na etapa 12.
+
+79
+00:03:46,370 --> 00:03:50,780
+Os tipos de experimentos mais precisos de todos, porém,
+
+80
+00:03:50,780 --> 00:03:52,710
+estão na terceira categoria.
+
+81
+00:03:52,710 --> 00:03:54,895
+Esses são experimentos conduzidos
+
+82
+00:03:54,895 --> 00:03:57,040
+no mercado atual,
+
+83
+00:03:57,040 --> 00:04:02,000
+oferecendo protótipos de maior fidelidade para venda, se possível.
+
+84
+00:04:02,000 --> 00:04:04,990
+Para algumas suposições, especialmente aquelas
+
+85
+00:04:04,990 --> 00:04:08,035
+baseadas no comportamento do consumidor das partes interessadas,
+
+86
+00:04:08,035 --> 00:04:12,365
+elas são essenciais para obter um teste preciso.
+
+87
+00:04:12,365 --> 00:04:14,890
+No entanto, eles também são o
+
+88
+00:04:17,290 --> 00:04:18,835
+tipo de experimento mais caro e demorado de se fazer.
+
+89
+00:04:18,835 --> 00:04:20,845
+Então, queremos guardá-los para
+
+90
+00:04:20,845 --> 00:04:25,015
+nossos novos conceitos mais fortes e usar os dois primeiros tipos,
+
+91
+00:04:25,015 --> 00:04:28,715
+primeiro os experimentos de Pensamento e Simulação,
+
+92
+00:04:28,715 --> 00:04:31,880
+para tentar eliminar as ideias menos bem-sucedidas.
+
+93
+00:04:31,880 --> 00:04:35,265
+Sempre queremos escolher a
+
+94
+00:04:35,265 --> 00:04:38,275
+abordagem de menor custo e menor risco para realizar o trabalho
+
+95
+00:04:38,275 --> 00:04:40,955
+e também sempre queremos começar
+
+96
+00:04:40,955 --> 00:04:44,790
+com suas suposições mais críticas.
+
+97
+00:04:45,430 --> 00:04:48,965
+Todos esses experimentos começam com a premissa de que
+
+98
+00:04:48,965 --> 00:04:51,140
+qualquer novo conceito que você desenvolveu
+
+99
+00:04:51,140 --> 00:04:53,750
+é, na verdade, uma hipótese,
+
+100
+00:04:53,750 --> 00:04:56,750
+uma suposição bem fundamentada sobre
+
+101
+00:04:56,750 --> 00:05:00,215
+o que suas partes interessadas desejam e o que elas valorizarão.
+
+102
+00:05:00,215 --> 00:05:04,010
+Como qualquer hipótese, um novo conceito se baseia em
+
+103
+00:05:04,010 --> 00:05:09,020
+algumas suposições sobre o que torna uma ideia atraente.
+
+104
+00:05:09,020 --> 00:05:11,735
+Quando projetos de inovação falham,
+
+105
+00:05:11,735 --> 00:05:14,180
+é sempre porque
+
+106
+00:05:14,180 --> 00:05:15,770
+a realidade acaba sendo
+
+107
+00:05:15,770 --> 00:05:18,160
+diferente do que você pensava que seria.
+
+108
+00:05:18,160 --> 00:05:21,890
+Talvez os clientes não queiram uma nova oferta ou
+
+109
+00:05:21,890 --> 00:05:23,870
+as partes interessadas ignorem
+
+110
+00:05:23,870 --> 00:05:25,790
+completamente o novo processo ou o subvertam.
+
+111
+00:05:25,790 --> 00:05:28,580
+Talvez sua organização possa executá-lo,
+
+112
+00:05:28,580 --> 00:05:30,530
+ou parceiros importantes não gostem
+
+113
+00:05:30,530 --> 00:05:33,115
+ou os concorrentes o copiem rapidamente.
+
+114
+00:05:33,115 --> 00:05:36,685
+Lançar novos conceitos para ver se eles vendem
+
+115
+00:05:36,685 --> 00:05:37,970
+é uma
+
+116
+00:05:37,970 --> 00:05:40,580
+abordagem arriscada e potencialmente muito cara que
+
+117
+00:05:40,580 --> 00:05:45,610
+você deve evitar para todos, exceto para os mais atraentes.

@@ -1,0 +1,411 @@
+1
+00:00:01,170 --> 00:00:05,330
+A Canvas költségszerkezetének ezen utolsó elemét fogjuk lefedni.
+
+2
+00:00:05,330 --> 00:00:08,810
+És így nézhet ki a kvíz engedélyezése.
+
+3
+00:00:08,810 --> 00:00:13,471
+Ezzel a vetélkedők létrehozásával kapcsolatos értékelési fejlesztésük van.
+
+4
+00:00:13,471 --> 00:00:16,969
+És ez a termékfejlesztés annak a platformnak a létrehozására, amelyet a felhasználók használnak a futtat
+
+5
+00:00:16,969 --> 00:00:19,090
+áshoz, és azok kezelésére használják őket.
+
+6
+00:00:19,090 --> 00:00:22,810
+Mindkettőt az úgynevezett fix költségeknek nevezzük.
+
+7
+00:00:22,810 --> 00:00:27,650
+Tehát viszonylag rögzítve vannak, ami azt jelenti, hogy ha hozzáadnak egy másik ügyfelet, akkor
+
+8
+00:00:27,650 --> 00:00:29,890
+itt nem merülnek fel sok többletköltség.
+
+9
+00:00:31,310 --> 00:00:35,010
+Míg a változó költség olyan, mint például a promóció,
+
+10
+00:00:35,010 --> 00:00:37,280
+ahol különösen, ha fizetős médiát használnak,
+
+11
+00:00:37,280 --> 00:00:40,840
+különösen, ha fizetett kattintásonkénti médiát használnak, ez nagyon változó.
+
+12
+00:00:40,840 --> 00:00:44,270
+Tehát még két dollárt költünk, és kapunk még egy ügyfelet.
+
+13
+00:00:44,270 --> 00:00:46,370
+Újabb 2 dollárt költünk, kapunk még egy ügyfelet.
+
+14
+00:00:46,370 --> 00:00:46,950
+Ez változó.
+
+15
+00:00:46,950 --> 00:00:49,170
+Míg a termékfejlesztés az, mi építettük,
+
+16
+00:00:49,170 --> 00:00:52,200
+most próbáljuk meg minél több embert értékesíteni rajta.
+
+17
+00:00:52,200 --> 00:00:55,940
+Ez egy nyilvánvaló alapvető dolog, amire gondolni kell a költségeivel kapcsolatban.
+
+18
+00:00:57,420 --> 00:01:00,890
+Ezek az általános és adminisztratív költségek általában fix költségek.
+
+19
+00:01:00,890 --> 00:01:03,348
+Ez olyan, mint a számvitel és a HR,
+
+20
+00:01:03,348 --> 00:01:07,359
+hasonló dolgok, amelyek a vállalat vezetésének részét képezik.
+
+21
+00:01:07,359 --> 00:01:09,718
+Úgy értem, kicsit változhatnak attól, hogy mekkora a céged, de
+
+22
+00:01:09,718 --> 00:01:10,870
+viszonylag rögzítve vannak. A
+
+23
+00:01:12,020 --> 00:01:16,059
+támogatás egy másik dolog, amit nem tettem ide.
+
+24
+00:01:16,059 --> 00:01:20,996
+És talán tanácsadás vagy bármilyen bevezetés, amit kézzel csinálnak.
+
+25
+00:01:20,996 --> 00:01:21,700
+Mit gondolsz, mik ezek?
+
+26
+00:01:23,090 --> 00:01:26,990
+Változónak mondanám, mert elég közvetlenül korrelálnak azzal, hogy hány
+
+27
+00:01:26,990 --> 00:01:27,900
+ügyfelük van.
+
+28
+00:01:27,900 --> 00:01:29,290
+Több ügyfél, több támogatás,
+
+29
+00:01:29,290 --> 00:01:32,010
+több beépítési segítség, kevesebb ügyfél és kevesebb.
+
+30
+00:01:32,010 --> 00:01:36,200
+Tehát gondolni akarsz ezen, és hogyan kapcsolódnak ezek a dolgok a bevételhez.
+
+31
+00:01:36,200 --> 00:01:38,500
+Ez az, ami igazán döntő fontosságú.
+
+32
+00:01:38,500 --> 00:01:40,383
+Egy jó objektív, amelyhez eh
+
+33
+00:01:40,383 --> 00:01:44,713
+hez visszatérhetünk, lehet a növekedés e háromféle alapvető motorja.
+
+34
+00:01:44,713 --> 00:01:47,774
+Ebben jó módja annak, hogy elgondolkodjunk azon, hogyan
+
+35
+00:01:47,774 --> 00:01:50,910
+kell bevételeinket párosítani a költségeinkkel.
+
+36
+00:01:50,910 --> 00:01:57,430
+Ha fizetett, akkor valóban megvizsgáljuk a promóció és az
+
+37
+00:01:57,430 --> 00:02:02,470
+előfizetési bevételek növelése közötti kapcsolatot, ami valójában a fő bevételi forrásuk.
+
+38
+00:02:02,470 --> 00:02:05,380
+Feltételezték, hogy esetleg ajánlá
+
+39
+00:02:05,380 --> 00:02:08,040
+si díjat kaphatnak, ha más dolgokat vagy hirdetéseket adnak el a platformjukon.
+
+40
+00:02:08,040 --> 00:02:10,600
+De most nem erre összpontosí
+
+41
+00:02:10,600 --> 00:02:13,380
+tanak, mert ennek semmi köze az alapvető termékpiaci illeszkedéshez.
+
+42
+00:02:13,380 --> 00:02:17,040
+És még nem is világos, hogy köze van az üzleti modelljükhöz.
+
+43
+00:02:17,040 --> 00:02:18,750
+A fizetett motor valójában
+
+44
+00:02:18,750 --> 00:02:21,640
+a két dolog közötti kapcsolatot vizsgáljuk.
+
+45
+00:02:21,640 --> 00:02:25,370
+Az új ügyfél megszerzésének költsége alacsonyabb, mint annak
+
+46
+00:02:25,370 --> 00:02:28,570
+az élettartama értéke, amelyet az ügyféltől keresünk?
+
+47
+00:02:30,130 --> 00:02:35,384
+Ha a motor ragadós, akkor valójában ezt az élettartam értékét vizsgáljuk, és azt,
+
+48
+00:02:35,384 --> 00:02:38,875
+hogy ez hogyan korrelál a dolgok kezelésének módjával.
+
+49
+00:02:38,875 --> 00:02:42,593
+Mint olyan dolgok, amelyek az ügyfél útján történnek, és
+
+50
+00:02:42,593 --> 00:02:46,144
+amelyekre esetleg extra pénzt kell költenünk támogatásra,
+
+51
+00:02:46,144 --> 00:02:51,560
+vagy akár proaktív tanácsadásra és hasonló dolgokra, amelyek változóak.
+
+52
+00:02:51,560 --> 00:02:54,294
+És ez tényleg működik?
+
+53
+00:02:54,294 --> 00:02:57,893
+Ha felhívunk egy olyan ügyfelet, akinek látjuk, hogy inaktív, és megmutatjuk nekik a szeretetet, és meg
+
+54
+00:02:57,893 --> 00:03:01,553
+kérdezzük tőlük, hé, segíthetünk-e a platform használatában, hogy mi történik, a
+
+55
+00:03:01,553 --> 00:03:04,440
+helyett, hogy csak egy e-mailt küldünk nekik, ami megzavarja őket.
+
+56
+00:03:04,440 --> 00:03:08,540
+Ez nagyobb aktivitáshoz és nagyobb élettartamhoz vezet, vagy sem?
+
+57
+00:03:08,540 --> 00:03:13,198
+Ezeket a fajta dolgokat szeretnénk tesztelni, és arra összpontosítani a tesztelésünket.
+
+58
+00:03:13,198 --> 00:03:17,640
+És vírusos, tényleg megnézzük ezt az ügyfelek útját, és a promócióval
+
+59
+00:03:17,640 --> 00:03:20,740
+kapcsolatos munkánk egy kicsit rögzítettebb lesz. M@@
+
+60
+00:03:20,740 --> 00:03:24,300
+ert azt próbáljuk megszervezni az ügyfelek utazását valószínűleg
+
+61
+00:03:24,300 --> 00:03:29,810
+online módon, hogy az ügyfelek olyan kísérleteket végezzünk, amelyek növelik hajlamukat arra, hogy
+
+62
+00:03:29,810 --> 00:03:34,450
+szervesen osztassák meg és beszéljenek róla, és bevételt növeljünk.
+
+63
+00:03:34,450 --> 00:03:38,810
+Tehát talán inkább egyfajta fix költségekkel járunk, mivel
+
+64
+00:03:38,810 --> 00:03:42,490
+alapvetően infrastrukturális vállalat vagyunk, és viszonylag fix ügyfélúton próbáljuk
+
+65
+00:03:42,490 --> 00:03:46,030
+ezt felerősíteni, legalábbis az Enable Quizzes esetében. A@@
+
+66
+00:03:46,030 --> 00:03:50,356
+hogy a költségekről gondolsz, egy másik dolog, amit figyelembe vennék, és
+
+67
+00:03:50,356 --> 00:03:55,196
+egy olyan hely, ahol a költségek kimerülnek az irányítás alól, különösen az érett vállalatok esetében,
+
+68
+00:03:55,196 --> 00:03:59,621
+ha valami újat építünk, és nem tudjuk, hogy innovatív.
+
+69
+00:03:59,621 --> 00:04:02,070
+Tehát definíció szerint nem tudjuk, hogy működni fog-e.
+
+70
+00:04:02,070 --> 00:04:07,230
+Olyan módon gondolkodunk a költségeken, amely minimalizálja a körülöttük lévő bizonytalanságot?
+
+71
+00:04:07,230 --> 00:04:12,290
+Például, ha egy beszélő kerékpáros iránytűt fogunk építeni, ezt
+
+72
+00:04:12,290 --> 00:04:16,940
+úgy nevezem, méretarányos örökségi nézetet, hogy hogyan csinálnánk ezt, hosszú tervet írunk,
+
+73
+00:04:16,940 --> 00:04:21,880
+költségvetést osztunk rá, és a költségeket a lehető legalacsonyabbra csökkentjük. Csomag@@
+
+74
+00:04:21,880 --> 00:04:26,890
+oljuk, és aggódunk a tömegesen skálázható elosztás miatt.
+
+75
+00:04:26,890 --> 00:04:28,810
+Talán fókuszcsoportokat tartunk.
+
+76
+00:04:28,810 --> 00:04:32,190
+És akkor reméljük, hogy sikeres lesz.
+
+77
+00:04:32,190 --> 00:04:36,740
+De minden új terméknek, különösen a mai hiperverseny
+
+78
+00:04:36,740 --> 00:04:40,360
+képes, gyorsan mozgó környezetben, csak mérsékelt esélye van a sikerre, egyénileg.
+
+79
+00:04:40,360 --> 00:04:44,400
+Míg az innovációbarát megközelítés az, hogy kimegyünk és meg
+
+80
+00:04:44,400 --> 00:04:47,970
+figyeljük a személyiséget és a problémás forgatókönyveket, és csak ebből indulunk.
+
+81
+00:04:47,970 --> 00:04:49,396
+Tanulunk ezekről a dolgokról.
+
+82
+00:04:49,396 --> 00:04:51,738
+Megtudjuk, mi van valójában az A-listájukon, és
+
+83
+00:04:51,738 --> 00:04:55,050
+látunk-e olyan fontos problémát, amelynek gyenge alternatívája van.
+
+84
+00:04:55,050 --> 00:04:56,093
+Ebben az esetben termékprox
+
+85
+00:04:56,093 --> 00:05:00,930
+yt használunk annak tesztelésére, hogy az ügyfél valóban elkötelezett-e.
+
+86
+00:05:00,930 --> 00:05:06,080
+Például a beszélő kerékpár iránytűvel talán átadunk egy telefont, amelyre
+
+87
+00:05:06,080 --> 00:05:10,065
+telefonáltunk, és bekapcsoljuk a helykövetést egy kerékpárosnak.
+
+88
+00:05:10,065 --> 00:05:14,190
+És nyomon követhetjük őket, és szóbeli útmutatást adunk nekik, amikor
+
+89
+00:05:14,190 --> 00:05:15,130
+szükségük van rá, amikor utaznak.
+
+90
+00:05:15,130 --> 00:05:17,940
+És látjuk, tetszik-e nekik vagy sem, érdekli őket.
+
+91
+00:05:17,940 --> 00:05:21,761
+Vadul nem praktikus, egyáltalán nem skálázható, semmilyen módon, de
+
+92
+00:05:21,761 --> 00:05:23,472
+nagyon innovációbarát.
+
+93
+00:05:23,472 --> 00:05:27,017
+mert segít nekünk, hogy ne pazaroljunk sok pénzt arra, hogy potenciálisan elvégezzük ezeket
+
+94
+00:05:27,017 --> 00:05:29,690
+a dolgokat, és olyasmit szerezzünk, ami nem ad el.
+
+95
+00:05:30,940 --> 00:05:35,730
+És akkor az innovációbarát környezetben, iteratív módon növeljük ennek a dolgun
+
+96
+00:05:35,730 --> 00:05:39,850
+knak a fejlesztését az ügyféltől származó bizonyítékok alapján.
+
+97
+00:05:39,850 --> 00:05:43,740
+Tehát ez egy kicsit egyfajta makroszkopikus megközelítési kérdés, amely szintén
+
+98
+00:05:43,740 --> 00:05:45,350
+segít minimalizálni a költségeket.
+
+99
+00:05:45,350 --> 00:05:48,180
+És biztosan erre gondolnék,
+
+100
+00:05:48,180 --> 00:05:52,950
+ha üzleti modell-innovációs projektjének köze van ahhoz, hogy kimenjen és
+
+101
+00:05:52,950 --> 00:05:56,850
+valami újat csináljon, és az üzletet ilyen módon újragondolja.
+
+102
+00:05:56,850 --> 00:06:00,177
+Tehát ez néhány ötlet a költségekről, hová kell összpontosítani, mit kell figyelembe venni,
+
+103
+00:06:00,177 --> 00:06:01,493
+kérdéseket kell feltenni magadnak.

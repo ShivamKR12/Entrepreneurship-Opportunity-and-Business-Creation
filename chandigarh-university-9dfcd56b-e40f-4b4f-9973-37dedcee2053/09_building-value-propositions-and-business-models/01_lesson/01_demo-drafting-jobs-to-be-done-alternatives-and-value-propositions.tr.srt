@@ -1,0 +1,259 @@
+1
+00:00:02,520 --> 00:00:04,920
+Yapılacak bu iş üçlüsünü,
+
+2
+00:00:04,920 --> 00:00:07,259
+alternatifleri ve değer önerilerini nasıl çizdiğimize bir göz atalım,
+
+3
+00:00:07,259 --> 00:00:08,430
+böylece kullanıcımız için
+
+4
+00:00:10,470 --> 00:00:14,025
+gerçekten önemli olan şeylere dair güzel, sıkı, odaklanmış bir müşteriye alakasız ve test edilebilir bir bakış açısına sahip oluruz,
+
+5
+00:00:14,025 --> 00:00:15,720
+böylece alakalı,
+
+6
+00:00:17,730 --> 00:00:19,710
+odaklanmış kullanıcı hikayelerine ve oradan israfı en aza indiren
+
+7
+00:00:19,710 --> 00:00:23,115
+iyi, sağlam yazılım uygulamalarına doğru ilerlediğimizden emin oluruz.
+
+8
+00:00:24,900 --> 00:00:29,580
+HDD şablonuna geri döndüm ve aceleyle HVAC için devam edeceğim.
+
+9
+00:00:29,580 --> 00:00:33,735
+Yapılması gereken bir iş,
+
+10
+00:00:33,735 --> 00:00:42,130
+onarım ve servisi bitirmek için HVAC belgelerini bulmaktır.
+
+11
+00:00:42,130 --> 00:00:49,160
+Mevcut alternatifler,
+
+12
+00:00:49,160 --> 00:00:52,895
+satıcının sitelerindeki bu dokümanlar için Google'a veya şu anda sahip
+
+13
+00:00:52,895 --> 00:00:59,085
+olduğumuz sınırlı doküman sistemini kullanmaktır.
+
+14
+00:00:59,085 --> 00:01:02,200
+Değer önerimiz, burada yine,
+
+15
+00:01:02,200 --> 00:01:04,970
+Bunları her zaman test edilebilir bir kıyas olarak yazardım,
+
+16
+00:01:04,970 --> 00:01:06,785
+böylece yanlışlanabilir
+
+17
+00:01:06,785 --> 00:01:08,030
+ve ne aradığınızı bilirsiniz.
+
+18
+00:01:15,995 --> 00:01:25,765
+Bu kılavuzları standartlaştıran ve birleştiren bir belge repo oluşturursak,
+
+19
+00:01:25,765 --> 00:01:28,745
+onu kullanacağımız metinler, sitede geçirdikleri süreyi
+
+20
+00:01:28,745 --> 00:01:34,660
+azaltacaktır.
+
+21
+00:01:34,660 --> 00:01:38,040
+İşte oradayız. Doğru ya da yanlış. Spesifik bir şey.
+
+22
+00:01:38,040 --> 00:01:40,500
+Varsayımsal olarak kiminle alakalı olduğunu
+
+23
+00:01:40,500 --> 00:01:42,905
+biliyoruz ve
+
+24
+00:01:42,905 --> 00:01:46,130
+bu konuda umut verici ilginç sonuçlar alırsak konu görüşmeleri yapabiliriz,
+
+25
+00:01:46,130 --> 00:01:49,700
+belki MVP testine geçebiliriz.
+
+26
+00:01:49,700 --> 00:01:52,445
+Sadece iyi bir önlem için bir tane daha alalım.
+
+27
+00:01:52,445 --> 00:01:59,040
+Yedek parçaları alıyorum,
+
+28
+00:02:00,220 --> 00:02:02,630
+bu araştırdıkları başka bir parça.
+
+29
+00:02:02,630 --> 00:02:05,795
+Arayabilir veya kısa mesaj gönderebilir
+
+30
+00:02:05,795 --> 00:02:12,135
+ve müşteriyle birlikte hareket edebilirler.
+
+31
+00:02:12,135 --> 00:02:14,800
+Bu o kadar da iyi değil.
+
+32
+00:02:15,140 --> 00:02:24,635
+Self servis parça sipariş uygulaması oluşturursak,
+
+33
+00:02:24,635 --> 00:02:29,630
+metinler onu kullanacak ve
+
+34
+00:02:29,630 --> 00:02:35,575
+faturalandırılamayan süreyi azaltacaktır.
+
+35
+00:02:35,575 --> 00:02:38,730
+Yine orada, bu doğru mu, yoksa bu yanlış mı?
+
+36
+00:02:38,730 --> 00:02:40,100
+Hemen bilmiyorum,
+
+37
+00:02:40,100 --> 00:02:43,205
+ancak bunların gidebileceğimiz
+
+38
+00:02:43,205 --> 00:02:45,410
+ve
+
+39
+00:02:45,410 --> 00:02:47,865
+bu hipotezleri konu görüşmeleriyle doğrulayabileceğimiz veya tahrif edebileceğimiz yeterince spesifik olduğunu biliyorum.
+
+40
+00:02:47,865 --> 00:02:51,185
+Önermelerin umut verici göründüğünü düşünürsek, MVP"ler.
+
+41
+00:02:51,185 --> 00:02:54,020
+Yapmak isteyebileceğiniz başka bir küçük taktik şey,
+
+42
+00:02:54,020 --> 00:02:56,810
+bazen buraya
+
+43
+00:03:01,910 --> 00:03:03,995
+girip Yer İşareti Ekle'ye giderseniz biraz kullanışlı buluyorum, o zaman yapabileceğiniz şey, kopyalayıp yapıştırabileceğiniz küçük bir bağlantınız olması.
+
+44
+00:03:03,995 --> 00:03:05,510
+Bu belge veya
+
+45
+00:03:05,510 --> 00:03:08,090
+çizim yaptığınız her yerde, örneğin
+
+46
+00:03:08,090 --> 00:03:09,530
+kullanıcı hikayelerinizle veya
+
+47
+00:03:09,530 --> 00:03:10,670
+yalnızca buna
+
+48
+00:03:10,670 --> 00:03:12,035
+atıfta bulunmak istediğiniz bir notla, örneğin,
+
+49
+00:03:12,035 --> 00:03:15,290
+çoğu zaman
+
+50
+00:03:15,290 --> 00:03:17,390
+bunu kullanabilmek için şeyler,
+
+51
+00:03:17,390 --> 00:03:18,620
+onu herkes için işe
+
+52
+00:03:18,620 --> 00:03:19,880
+yarayabilecek şekilde bir şekilde organize tutma unsuruna sahiptir.
+
+53
+00:03:19,880 --> 00:03:21,140
+Bu,
+
+54
+00:03:21,140 --> 00:03:22,370
+özel bağlamınızda farklı şeyler anlamına gelebilir,
+
+55
+00:03:22,370 --> 00:03:24,400
+ancak bu hızlı bir temizlik notudur.
+
+56
+00:03:24,400 --> 00:03:26,180
+Genel olarak, bence önemli
+
+57
+00:03:26,180 --> 00:03:27,970
+olan bunların müşteriyle ilgili olması.
+
+58
+00:03:31,380 --> 00:03:33,080
+Öğrendiğiniz
+
+59
+00:03:33,080 --> 00:03:35,630
+ve sattıkları testlerle doğrulanacak veya tahrif edilecek kadar spesifik var.
+
+60
+00:03:35,630 --> 00:03:37,370
+Yapması kolay. Beyaz tahtada yapabilirsiniz.
+
+61
+00:03:37,370 --> 00:03:39,410
+Bunu gündelik konuşmalarda bile yapabilir
+
+62
+00:03:39,410 --> 00:03:41,630
+ve o sırada doğrudan yazmanız gerekmez..
+
+63
+00:03:41,630 --> 00:03:43,580
+Bu
+
+64
+00:03:43,580 --> 00:03:46,010
+konuda büyük bir anlaşma yapmak yerine düzenli olarak kullanabileceğiniz bir araç.
+
+65
+00:03:49,250 --> 00:03:52,860
+Müşteri hakkında güzel ve sağlam bir anlayış temeli üzerine inşa ettiğimizden emin olmanın önemli yanı budur.

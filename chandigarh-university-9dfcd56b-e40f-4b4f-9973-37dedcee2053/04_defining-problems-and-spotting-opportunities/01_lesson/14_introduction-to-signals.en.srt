@@ -1,0 +1,698 @@
+1
+00:00:07,070 --> 00:00:09,855
+Welcome back. This week
+
+2
+00:00:09,855 --> 00:00:11,475
+you're going to learn
+how to work with
+
+3
+00:00:11,475 --> 00:00:13,035
+the basic building block of
+
+4
+00:00:13,035 --> 00:00:16,035
+all future of
+thinking, the signal.
+
+5
+00:00:16,035 --> 00:00:19,950
+Signals are futurists what
+words are to writers,
+
+6
+00:00:19,950 --> 00:00:21,720
+or paint is to painters,
+
+7
+00:00:21,720 --> 00:00:23,385
+or food is to chefs,
+
+8
+00:00:23,385 --> 00:00:26,130
+or computer code
+is to programmers.
+
+9
+00:00:26,130 --> 00:00:30,280
+Signals are the basic medium
+that features work in.
+
+10
+00:00:30,280 --> 00:00:32,040
+Signals are what we build
+
+11
+00:00:32,040 --> 00:00:34,699
+new things out of,
+and personally,
+
+12
+00:00:34,699 --> 00:00:36,575
+I like to think of signals as
+
+13
+00:00:36,575 --> 00:00:40,240
+a tool for helping
+us see in the dark.
+
+14
+00:00:40,240 --> 00:00:41,825
+Let me show you what I mean.
+
+15
+00:00:41,825 --> 00:00:43,790
+The late great British author
+
+16
+00:00:43,790 --> 00:00:45,440
+Virginia Woolf once wrote,
+
+17
+00:00:45,440 --> 00:00:47,030
+''The future is dark,
+
+18
+00:00:47,030 --> 00:00:49,220
+which is the best thing
+the future can be,
+
+19
+00:00:49,220 --> 00:00:51,140
+I think,'' She didn't
+mean dark isn't
+
+20
+00:00:51,140 --> 00:00:53,500
+depressing or full
+of terrible things,
+
+21
+00:00:53,500 --> 00:00:56,175
+she meant dark as in unseeable,
+
+22
+00:00:56,175 --> 00:00:59,340
+unknowable, and I agree.
+
+23
+00:00:59,340 --> 00:01:01,925
+A dark unseeable future is
+
+24
+00:01:01,925 --> 00:01:03,680
+a wonderful gift because if we
+
+25
+00:01:03,680 --> 00:01:06,230
+can't see exactly what
+the future will be,
+
+26
+00:01:06,230 --> 00:01:08,165
+then we can still change it,
+
+27
+00:01:08,165 --> 00:01:11,135
+shape it, make it
+whatever we can imagine.
+
+28
+00:01:11,135 --> 00:01:14,014
+But if we wanted to
+shape the future,
+
+29
+00:01:14,014 --> 00:01:17,165
+we have to be able
+onto something,
+
+30
+00:01:17,165 --> 00:01:20,905
+we can't just be blindly
+waving our hands in the dark.
+
+31
+00:01:20,905 --> 00:01:24,550
+For futurists, the thing
+that we grab onto,
+
+32
+00:01:24,550 --> 00:01:26,900
+that thing that we
+tried to shape and
+
+33
+00:01:26,900 --> 00:01:29,480
+mold almost like a modeling clay,
+
+34
+00:01:29,480 --> 00:01:31,430
+that is a signal.
+
+35
+00:01:31,430 --> 00:01:33,725
+So let me give you an
+example of a signal,
+
+36
+00:01:33,725 --> 00:01:35,975
+and then we'll look
+at some definitions.
+
+37
+00:01:35,975 --> 00:01:38,870
+I was at a local park
+the other day and I saw
+
+38
+00:01:38,870 --> 00:01:41,705
+this sign, NO DRONE ZONE.
+
+39
+00:01:41,705 --> 00:01:43,880
+It was the first time I'd
+ever seen a sign like this.
+
+40
+00:01:43,880 --> 00:01:45,290
+It caught my attention,
+
+41
+00:01:45,290 --> 00:01:48,015
+It made me say, that's new,
+
+42
+00:01:48,015 --> 00:01:49,760
+that's weird, and it made
+
+43
+00:01:49,760 --> 00:01:51,620
+me wonder what's behind the sign,
+
+44
+00:01:51,620 --> 00:01:53,315
+what's behind this rule.
+
+45
+00:01:53,315 --> 00:01:55,105
+So I started to think about it.
+
+46
+00:01:55,105 --> 00:01:57,480
+Is this a noise issue?
+
+47
+00:01:57,480 --> 00:01:59,150
+Or maybe something about
+
+48
+00:01:59,150 --> 00:02:01,250
+wanting to go to a park
+and look up and see
+
+49
+00:02:01,250 --> 00:02:03,980
+blue skies and I
+started to imagine what
+
+50
+00:02:03,980 --> 00:02:05,240
+the future might be like
+
+51
+00:02:05,240 --> 00:02:06,980
+if this guy's were
+full of drones,
+
+52
+00:02:06,980 --> 00:02:09,350
+constantly buzzing
+in the background
+
+53
+00:02:09,350 --> 00:02:11,750
+and obscuring our
+view of the clouds.
+
+54
+00:02:11,750 --> 00:02:14,810
+Then, I wondered well
+maybe it's a safety issue.
+
+55
+00:02:14,810 --> 00:02:19,250
+There have been recent instances
+of attacks using drones.
+
+56
+00:02:19,250 --> 00:02:21,980
+For example, the Venezuelan
+President was attacked
+
+57
+00:02:21,980 --> 00:02:25,550
+during a public speech at a
+military parade by a drone.
+
+58
+00:02:25,550 --> 00:02:27,910
+Then I started to wonder well,
+
+59
+00:02:27,910 --> 00:02:29,240
+how are they going to enforce
+
+60
+00:02:29,240 --> 00:02:30,935
+this rule because drones are
+
+61
+00:02:30,935 --> 00:02:34,845
+long distance
+objects and recently
+
+62
+00:02:34,845 --> 00:02:36,350
+when there was an airport in
+
+63
+00:02:36,350 --> 00:02:38,375
+London that was closed
+because there was
+
+64
+00:02:38,375 --> 00:02:40,160
+reporting of drones being
+
+65
+00:02:40,160 --> 00:02:42,425
+cited that might interfere
+with the aircraft,
+
+66
+00:02:42,425 --> 00:02:44,210
+nobody could figure out who was
+
+67
+00:02:44,210 --> 00:02:46,160
+flying the drones are
+where do they come from.
+
+68
+00:02:46,160 --> 00:02:49,070
+So how exactly are we going
+to enforce a rule like this,
+
+69
+00:02:49,070 --> 00:02:51,740
+and ticket them,
+or penalize them.
+
+70
+00:02:51,740 --> 00:02:55,760
+I also started to wonder what
+about police use of drones,
+
+71
+00:02:55,760 --> 00:02:57,980
+because that's
+increasingly popular.
+
+72
+00:02:57,980 --> 00:02:59,900
+Starting to see a
+lot of news stories
+
+73
+00:02:59,900 --> 00:03:01,670
+about police putting cameras on
+
+74
+00:03:01,670 --> 00:03:05,510
+drones and flying them to
+reported crime scenes,
+
+75
+00:03:05,510 --> 00:03:09,060
+to take pictures before police
+can actually get there,
+
+76
+00:03:09,060 --> 00:03:12,870
+and will NO DRONE ZONE be
+open to police drones,
+
+77
+00:03:12,870 --> 00:03:14,715
+but not everybody else.
+
+78
+00:03:14,715 --> 00:03:16,940
+What all of these Ideas and
+
+79
+00:03:16,940 --> 00:03:19,820
+questions started to form into
+
+80
+00:03:19,820 --> 00:03:22,205
+is the realization that
+we are entering into
+
+81
+00:03:22,205 --> 00:03:25,010
+a really messy and
+unknown period.
+
+82
+00:03:25,010 --> 00:03:27,860
+A world, where there are
+lots of drones and we're
+
+83
+00:03:27,860 --> 00:03:31,145
+still figuring out what we
+want that world to look like.
+
+84
+00:03:31,145 --> 00:03:33,860
+We're still figuring
+out privacy concerns,
+
+85
+00:03:33,860 --> 00:03:35,915
+we're figuring out
+safety concerns,
+
+86
+00:03:35,915 --> 00:03:38,630
+quality of life and
+mental health concerns,
+
+87
+00:03:38,630 --> 00:03:40,160
+and that's what made
+
+88
+00:03:40,160 --> 00:03:43,760
+this sign a signal to
+me about the future.
+
+89
+00:03:43,760 --> 00:03:46,010
+It may be stopped
+and become aware
+
+90
+00:03:46,010 --> 00:03:48,230
+of a change that's
+underway and it
+
+91
+00:03:48,230 --> 00:03:49,610
+helped me think through
+
+92
+00:03:49,610 --> 00:03:53,075
+what the realities of
+that change might be.
+
+93
+00:03:53,075 --> 00:03:55,010
+Now that you have an example of
+
+94
+00:03:55,010 --> 00:03:57,760
+a signal, let's talk definitions.
+
+95
+00:03:57,760 --> 00:04:00,665
+The first definition
+of a signal comes from
+
+96
+00:04:00,665 --> 00:04:02,030
+our Executive Director here at
+
+97
+00:04:02,030 --> 00:04:03,740
+the institute Marina Gorbis.
+
+98
+00:04:03,740 --> 00:04:05,810
+She says,'' A signal is
+
+99
+00:04:05,810 --> 00:04:09,340
+a specific example of the
+future in the present.''
+
+100
+00:04:09,340 --> 00:04:13,325
+This points to a really
+important aspect of signals.
+
+101
+00:04:13,325 --> 00:04:15,875
+They are real and concrete.
+
+102
+00:04:15,875 --> 00:04:18,650
+They already exist, you
+can go look at them,
+
+103
+00:04:18,650 --> 00:04:19,910
+you can experience them,
+
+104
+00:04:19,910 --> 00:04:21,245
+you can talk to them.
+
+105
+00:04:21,245 --> 00:04:23,754
+These are things that
+are already happening,
+
+106
+00:04:23,754 --> 00:04:27,145
+they exist now, they are real.
+
+107
+00:04:27,145 --> 00:04:30,590
+The second definition that
+we use a lot to talk about
+
+108
+00:04:30,590 --> 00:04:31,970
+signals comes from
+
+109
+00:04:31,970 --> 00:04:34,429
+the science fiction
+writer William Gibson,
+
+110
+00:04:34,429 --> 00:04:38,555
+he famously said,'' The
+future is already here.
+
+111
+00:04:38,555 --> 00:04:41,205
+It's just not evenly
+distributed.''
+
+112
+00:04:41,205 --> 00:04:44,570
+This points too another
+important aspect of signals.
+
+113
+00:04:44,570 --> 00:04:48,410
+They're interesting
+because they point to
+
+114
+00:04:48,410 --> 00:04:52,340
+a future where they might
+become more distributed,
+
+115
+00:04:52,340 --> 00:04:55,420
+they might be more
+commonplace and widespread.
+
+116
+00:04:55,420 --> 00:04:58,010
+What makes signals
+interesting is,
+
+117
+00:04:58,010 --> 00:05:00,245
+they're just like the
+tip of the iceberg.
+
+118
+00:05:00,245 --> 00:05:02,330
+As we start to imagine how
+
+119
+00:05:02,330 --> 00:05:04,880
+the future might unfold and
+what the world might be like,
+
+120
+00:05:04,880 --> 00:05:07,340
+signals are like a little tip of
+
+121
+00:05:07,340 --> 00:05:10,430
+people experimenting with
+new things and they can
+
+122
+00:05:10,430 --> 00:05:12,680
+help us imagine what
+would the world be
+
+123
+00:05:12,680 --> 00:05:16,390
+like if they were
+evenly distributed.
+
+124
+00:05:16,390 --> 00:05:19,010
+The last definition comes for me.
+
+125
+00:05:19,010 --> 00:05:22,280
+I like to say that a
+signal is a clue that
+
+126
+00:05:22,280 --> 00:05:26,250
+things might soon become
+different, and different, how?
+
+127
+00:05:26,250 --> 00:05:29,900
+That's the really fun and
+fascinating part of signals.
+
+128
+00:05:29,900 --> 00:05:34,085
+They make a stop
+and say ha or aha,
+
+129
+00:05:34,085 --> 00:05:37,710
+because they're showing
+us some change,
+
+130
+00:05:37,710 --> 00:05:40,515
+some shift, some disruption.
+
+131
+00:05:40,515 --> 00:05:43,640
+That's my favorite aspect
+of signals to play with,
+
+132
+00:05:43,640 --> 00:05:46,250
+to try to figure out what
+is the nature of change,
+
+133
+00:05:46,250 --> 00:05:47,510
+what's such direction change,
+
+134
+00:05:47,510 --> 00:05:49,110
+what's the cause for change,
+
+135
+00:05:49,110 --> 00:05:51,680
+and by looking at that
+direction of change,
+
+136
+00:05:51,680 --> 00:05:55,220
+we get a much clearer picture
+of where we're all going.
+
+137
+00:05:55,220 --> 00:05:57,590
+Now, signals are often
+
+138
+00:05:57,590 --> 00:06:01,250
+a new technology or a new
+scientific breakthrough,
+
+139
+00:06:01,250 --> 00:06:02,675
+but they don't have to be.
+
+140
+00:06:02,675 --> 00:06:06,735
+Signals can also be
+new business model,
+
+141
+00:06:06,735 --> 00:06:08,804
+it could be a government project,
+
+142
+00:06:08,804 --> 00:06:11,565
+it could be a change
+in demographics,
+
+143
+00:06:11,565 --> 00:06:14,330
+it could even just be
+some weird behavior
+
+144
+00:06:14,330 --> 00:06:15,680
+that people are doing that
+
+145
+00:06:15,680 --> 00:06:17,740
+we've never seen them do before.
+
+146
+00:06:17,740 --> 00:06:20,700
+Oftentimes, signals are new laws,
+
+147
+00:06:20,700 --> 00:06:22,640
+or policies, or regulations,
+
+148
+00:06:22,640 --> 00:06:24,200
+and we're going to in
+
+149
+00:06:24,200 --> 00:06:25,865
+the next video look at
+
+150
+00:06:25,865 --> 00:06:27,740
+all of these different
+types of signals.
+
+151
+00:06:27,740 --> 00:06:30,590
+Then, we're going to talk
+about the really fun part,
+
+152
+00:06:30,590 --> 00:06:32,000
+which is what do you do with
+
+153
+00:06:32,000 --> 00:06:34,840
+this signal, once you catch one.

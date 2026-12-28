@@ -1,0 +1,1707 @@
+1
+00:00:10,040 --> 00:00:12,450
+Üdvözöljük a vállalkoz
+
+2
+00:00:12,450 --> 00:00:14,805
+ói szellem 4. moduljában, amely megalapozza. Az
+
+3
+00:00:14,805 --> 00:00:16,620
+1. leckében az
+
+4
+00:00:16,620 --> 00:00:19,035
+ügyfélfelfedezési folyamatról fogok beszélni.
+
+5
+00:00:19,035 --> 00:00:20,820
+Néhány korábbi leckén
+
+6
+00:00:20,820 --> 00:00:22,500
+kben említettem az ügyfelek felfedezését, de
+
+7
+00:00:22,500 --> 00:00:24,660
+most belemerülök a témába. Az
+
+8
+00:00:24,660 --> 00:00:27,210
+ügyfelek felfedezése kritikus fontosságú,
+
+9
+00:00:27,210 --> 00:00:29,789
+mert a vállalkozók számára ez a legjobb mód
+
+10
+00:00:31,800 --> 00:00:34,820
+ja annak meghatározására, hogy képesek lesznek-e elérni a termékpiacra való illeszkedést, és hogy üzleti modellük potenciálisan
+
+11
+00:00:34,820 --> 00:00:37,190
+életképes -e, mielőtt
+
+12
+00:00:37,190 --> 00:00:38,765
+sok pénzt kellene költeniük a termék felépítésére
+
+13
+00:00:38,765 --> 00:00:40,505
+és a vállalat bevezetésére.
+
+14
+00:00:40,505 --> 00:00:44,000
+Itt van a szófelhőnk ehhez az ügyfélfelfedezési leckéhez.
+
+15
+00:00:44,000 --> 00:00:46,130
+Mint látható, a folyamat arról szól,
+
+16
+00:00:46,130 --> 00:00:48,350
+hogy feltételezéseket tegyünk az ügyfeleknek a megoldásról, amelyre az
+
+17
+00:00:48,350 --> 00:00:50,855
+ügyfeleknek szükségük van, majd meg
+
+18
+00:00:50,855 --> 00:00:53,725
+kérdezve megpróbáljuk megerősíteni, hogy ezek a feltételezések helyesek.
+
+19
+00:00:53,725 --> 00:00:55,260
+Nem is olyan régen úgy
+
+20
+00:00:55,260 --> 00:00:57,230
+tűnt, hogy a hagyományos bölcsesség az
+
+21
+00:00:59,150 --> 00:01:00,785
+volt, hogy egy startup cég elindításának legjobb módja az, ha a garázsban állítunk fel,
+
+22
+00:01:00,785 --> 00:01:03,155
+készítsünk egy prototípust lopakodó módban,
+
+23
+00:01:03,155 --> 00:01:06,170
+majd bevezetjük a kész megoldást a piacra.
+
+24
+00:01:06,170 --> 00:01:07,910
+Az ügyfelek felfedezése valójában ennek
+
+25
+00:01:07,910 --> 00:01:09,425
+a megközelítésnek az ellentéte.
+
+26
+00:01:09,425 --> 00:01:11,510
+Arról szól,
+
+27
+00:01:11,510 --> 00:01:13,865
+hogy minél többet beszéljen az ügyfelekkel, hogy megbizonyosodjon arról, hogy
+
+28
+00:01:13,865 --> 00:01:16,370
+megérti igényeiket és azokat a megoldásokat, amelyeket
+
+29
+00:01:16,370 --> 00:01:19,775
+hajlandóak volna megvásárolni, mielőtt bármit is építene.
+
+30
+00:01:19,775 --> 00:01:21,620
+Ha rájön, hogy
+
+31
+00:01:21,620 --> 00:01:22,970
+az üzleti modell legtöbb feltételez
+
+32
+00:01:22,970 --> 00:01:24,620
+ése helyes, az nagyszerű.
+
+33
+00:01:26,090 --> 00:01:29,125
+A sikeres vállalkozás indításának esélye sokkal magasabb, mint amilyen volt.
+
+34
+00:01:29,125 --> 00:01:30,860
+Ha rájössz, hogy a legtöbb
+
+35
+00:01:30,860 --> 00:01:32,270
+feltételezésed helytelen,
+
+36
+00:01:32,270 --> 00:01:33,500
+akkor még jobban jársz.
+
+37
+00:01:33,500 --> 00:01:36,080
+Még nem késő megváltoztatni termékét,
+
+38
+00:01:36,080 --> 00:01:38,150
+bevételi modelljét vagy az
+
+39
+00:01:38,150 --> 00:01:41,060
+üzleti modell más részét, és újrakezdeni a folyamatot.
+
+40
+00:01:41,060 --> 00:01:43,130
+Mostanra mindannyiunknak meg kell
+
+41
+00:01:43,130 --> 00:01:45,470
+értenie, hogy az induló vállalkozás nem üzlet.
+
+42
+00:01:45,470 --> 00:01:47,720
+Olyan emberek csoportja, akik
+
+43
+00:01:47,720 --> 00:01:50,120
+életképes és skálázható üzleti modellt keresnek.
+
+44
+00:01:50,120 --> 00:01:52,145
+Ez az alapvető koncepció a vállalkoz
+
+45
+00:01:52,145 --> 00:01:54,815
+ói szellem lean startup megközelítésének mögött.
+
+46
+00:01:54,815 --> 00:01:58,085
+Kezdetben nagyon kevés tény van.
+
+47
+00:01:58,085 --> 00:02:00,320
+Csak az ötleteid és a
+
+48
+00:02:00,320 --> 00:02:01,970
+feltételezései vannak arról, hogyan lehet
+
+49
+00:02:01,970 --> 00:02:04,295
+életképes vállalkozássá alakítani őket.
+
+50
+00:02:04,295 --> 00:02:07,100
+Az ügyfelek felfedezése azon a feltételezésen alapul, hogy a
+
+51
+00:02:07,100 --> 00:02:09,785
+helyett, hogy csak feltételezéseket tenne és velük együtt járna, kihívást
+
+52
+00:02:09,785 --> 00:02:11,780
+kell tennie őket, mielőtt
+
+53
+00:02:11,780 --> 00:02:14,225
+valóban készen állna arra, hogy elkötelezze magát egy üzleti modell mellett.
+
+54
+00:02:14,225 --> 00:02:17,195
+Ha a feltételezései érvényesek, az nagyszerű,
+
+55
+00:02:17,195 --> 00:02:19,010
+ha tévesnek bizonyulnak,
+
+56
+00:02:19,010 --> 00:02:21,380
+módosítania kell az üzleti modellt, és próbálkozzon újra.
+
+57
+00:02:21,380 --> 00:02:23,600
+Felté
+
+58
+00:02:23,600 --> 00:02:26,464
+telezéseit validálja vagy cáfolja, ha valódi ügyfelekkel beszélget,
+
+59
+00:02:26,464 --> 00:02:28,400
+meghallgatja a válaszaikat,
+
+60
+00:02:28,400 --> 00:02:30,345
+és megfigyeli viselkedésüket. Kísérlet@@
+
+61
+00:02:30,345 --> 00:02:33,080
+eket végezhet úgy, hogy mérje, hogyan
+
+62
+00:02:33,080 --> 00:02:34,100
+reagálnak a különböző
+
+63
+00:02:34,100 --> 00:02:36,545
+stratégiákra, amelyeket figyelembe vesz.
+
+64
+00:02:36,545 --> 00:02:39,925
+A tesztelt feltételezések nagyon fontosak.
+
+65
+00:02:39,925 --> 00:02:41,420
+Ezek magukban foglalják
+
+66
+00:02:41,420 --> 00:02:44,810
+az ügyfelek által keresett valós értékjavaslatról,
+
+67
+00:02:44,810 --> 00:02:47,915
+a megoldásra szoruló ügyfélszegmensről,
+
+68
+00:02:47,915 --> 00:02:50,090
+az Ön rendelkezésére álló csatornákról,
+
+69
+00:02:50,090 --> 00:02:51,740
+az
+
+70
+00:02:51,740 --> 00:02:53,255
+ügyfelekkel fennálló kapcsolat természetéről, valamint arról a bevé
+
+71
+00:02:53,255 --> 00:02:54,860
+teli modellről, amely a
+
+72
+00:02:54,860 --> 00:02:57,275
+legnagyobb értéket képviseli vállalkozása számára.
+
+73
+00:02:57,275 --> 00:02:59,090
+Azok közület
+
+74
+00:03:03,260 --> 00:03:05,435
+ek, akik ismerik Alex Osterwalder Canvas üzleti modelljét, felismerni fogják, hogy ezek az elemek a vászon jobb oldalán vannak, az
+
+75
+00:03:05,435 --> 00:03:07,475
+ügyfél felé nézve.
+
+76
+00:03:07,475 --> 00:03:09,410
+Most már
+
+77
+00:03:09,410 --> 00:03:11,720
+feltételezéseket teszel a vászon bal oldaláról is.
+
+78
+00:03:11,720 --> 00:03:12,830
+De ezeket a felté
+
+79
+00:03:12,830 --> 00:03:15,065
+telezéseket tesztelheti, ha
+
+80
+00:03:15,065 --> 00:03:18,245
+ügyfelek helyett partnerekkel, beszállítókkal és másokkal beszélget.
+
+81
+00:03:18,245 --> 00:03:21,680
+Sokat használom a feltételezések szót ebben a leckében,
+
+82
+00:03:21,680 --> 00:03:24,440
+ha úgy tetszik, hipotéziseknek nevezheted őket.
+
+83
+00:03:24,440 --> 00:03:26,780
+A tudományos módszer
+
+84
+00:03:26,780 --> 00:03:28,490
+egy hipotézis létrehozásáról, majd
+
+85
+00:03:28,490 --> 00:03:31,405
+kísérlet elvégzéséről szól, hogy megnézzük, megerősíthető-e.
+
+86
+00:03:31,405 --> 00:03:34,210
+Lényegében ez az, amit mi itt is csinálunk.
+
+87
+00:03:34,210 --> 00:03:37,220
+Mint egy hipotézis, a
+
+88
+00:03:37,220 --> 00:03:38,450
+feltételezés legmegfelelőbb módja
+
+89
+00:03:38,450 --> 00:03:40,610
+egy állítás formájában, nem pedig kérdés.
+
+90
+00:03:40,610 --> 00:03:43,115
+Egy kérdés nem bizonyítható vagy cáfolható, de
+
+91
+00:03:43,115 --> 00:03:44,480
+egy állítás igaznak
+
+92
+00:03:44,480 --> 00:03:46,855
+vagy hamisnak ítélhető meg.
+
+93
+00:03:46,855 --> 00:03:49,265
+Milyen feltételezésekről beszélek?
+
+94
+00:03:49,265 --> 00:03:50,930
+Kezdetnek adok egy listát.
+
+95
+00:03:50,930 --> 00:03:52,700
+Azt hiszem, egyetértenek azzal, hogy ezek
+
+96
+00:03:52,700 --> 00:03:54,620
+elég fontos feltételezések, ha
+
+97
+00:03:54,620 --> 00:03:56,405
+bármelyikük valótlannak bizonyul,
+
+98
+00:03:56,405 --> 00:03:58,655
+az egész üzleti modellje veszélyben van.
+
+99
+00:03:58,655 --> 00:04:01,155
+Az üres helyeket kitöltheti magának.
+
+100
+00:04:01,155 --> 00:04:02,980
+Az egyik első feltételezés a
+
+101
+00:04:02,980 --> 00:04:04,779
+célügyfelekről szól.
+
+102
+00:04:04,779 --> 00:04:09,130
+A megoldásom legjobb célügyfelei üresek.
+
+103
+00:04:09,130 --> 00:04:11,830
+Töltse
+
+104
+00:04:11,830 --> 00:04:14,080
+ki az üres helyet a lehető legtöbb részlettel arról, hogy kik gondolják őket,
+
+105
+00:04:14,080 --> 00:04:16,975
+mi a közös bennük stb. A
+
+106
+00:04:16,975 --> 00:04:20,395
+célügyfeleimnek megoldásra van szükségük a kiürítéshez.
+
+107
+00:04:20,395 --> 00:04:22,960
+Ez a szükséglet vagy probléma leírása lenne,
+
+108
+00:04:22,960 --> 00:04:24,490
+mennyire fontos, és
+
+109
+00:04:24,490 --> 00:04:27,145
+miért fizetnének a megoldásért.
+
+110
+00:04:27,145 --> 00:04:32,160
+Más megoldások nem voltak kielégítőek, mert üres.
+
+111
+00:04:32,160 --> 00:04:33,820
+Itt megfogalmazhatja, miért gondolja, hogy
+
+112
+00:04:33,820 --> 00:04:35,290
+megoldá
+
+113
+00:04:35,290 --> 00:04:36,910
+sát ügyfelei fogadják el, és miért
+
+114
+00:04:36,910 --> 00:04:39,325
+gondolja, hogy versenyelőnye van.
+
+115
+00:04:39,325 --> 00:04:43,815
+Az ügyfelek megvásárolják a megoldásomat, ha üres anyagot tartalmaz.
+
+116
+00:04:43,815 --> 00:04:46,430
+Ez magában foglalná azokat a legfontosabb előnyöket, amelyeket biztosítania kell,
+
+117
+00:04:46,430 --> 00:04:47,690
+és azokat a kulcsfontos
+
+118
+00:04:47,690 --> 00:04:50,465
+ságú funkciókat, amelyeket a megoldásnak tartalmaznia kell.
+
+119
+00:04:50,465 --> 00:04:52,970
+Íme még néhány. Ezek magukban foglalják azokat
+
+120
+00:04:52,970 --> 00:04:54,140
+a feltételezéseket, amelyeket
+
+121
+00:04:54,140 --> 00:04:56,050
+a marketing- és terjesztési csatornákkal kapcsolatban
+
+122
+00:04:56,050 --> 00:04:58,290
+tesz
+
+123
+00:04:58,290 --> 00:05:00,770
+el, amelyek hatékonyan elérhetik ügyfeleit, az Ön számára megfelelő árképzési stratégiát, a bevezetendő bevé
+
+124
+00:05:00,770 --> 00:05:03,800
+teli modell jellegét,
+
+125
+00:05:03,800 --> 00:05:04,940
+valamint azokat a kockázatokat, amelyekkel kezelnie kell a
+
+126
+00:05:04,940 --> 00:05:07,415
+vállalkozás sikeréhez.
+
+127
+00:05:07,415 --> 00:05:11,210
+Itt van Steve Blank ügyfélfelfedezési kiáltványja.
+
+128
+00:05:11,210 --> 00:05:14,900
+Nincsenek tények az épületben, úgyhogy menjen ki.
+
+129
+00:05:14,900 --> 00:05:18,200
+Tényekre van szüksége a feltételezés bizonyításához vagy cáfolásához.
+
+130
+00:05:18,200 --> 00:05:21,425
+Sok ilyen tény az ügyfeleivel kapcsolatos.
+
+131
+00:05:21,425 --> 00:05:23,690
+Ki kell jutnia az épületből, és beszélnie kell azokkal az
+
+132
+00:05:23,690 --> 00:05:26,775
+ügyfelekkel, hogy megszerezze ezeket a tényeket.
+
+133
+00:05:26,775 --> 00:05:30,295
+Az ügyfélfelfedezés olyan folyamat, amelyet kezelni kell.
+
+134
+00:05:30,295 --> 00:05:31,570
+Nem csak a fene miatt interjú
+
+135
+00:05:31,570 --> 00:05:32,965
+t készít az ügyfelekkel.
+
+136
+00:05:32,965 --> 00:05:34,600
+Célokat kell kitűznie
+
+137
+00:05:34,600 --> 00:05:37,615
+a folyamathoz, és összpontosítania kell azok elérésére.
+
+138
+00:05:37,615 --> 00:05:39,625
+Az egyik legfontosabb cél az,
+
+139
+00:05:39,625 --> 00:05:41,230
+hogy megerősítse vagy cáfolja
+
+140
+00:05:41,230 --> 00:05:42,550
+feltételezéseit arról, hogy mire lesz szükség
+
+141
+00:05:42,550 --> 00:05:44,725
+a termékpiaci illeszkedés eléréséhez. A
+
+142
+00:05:44,725 --> 00:05:47,020
+cél eléréséhez megfelelő kérdéseket kell
+
+143
+00:05:47,020 --> 00:05:49,690
+feltennie a megfelelő ügyfelektől.
+
+144
+00:05:49,690 --> 00:05:52,480
+Egy másik cél az,
+
+145
+00:05:52,480 --> 00:05:53,800
+hogy megértsük azokat a kulcsfontosságú jellemzőket, amelyekkel a
+
+146
+00:05:53,800 --> 00:05:55,585
+termékben rendelkeznie kell ahhoz, hogy elfogadható legyen.
+
+147
+00:05:55,585 --> 00:05:58,045
+Különböző kérdéseket fogsz feltenni ehhez.
+
+148
+00:05:58,045 --> 00:05:59,920
+Rengeteg más cél is kapcsol
+
+149
+00:05:59,920 --> 00:06:01,870
+ódik a piacra lépési stratégiához.
+
+150
+00:06:01,870 --> 00:06:03,400
+Ezek magukban foglalják a
+
+151
+00:06:06,445 --> 00:06:08,935
+termékek és szolgáltatások forgalomba hozatalának és értékesítésének legjobb módjaival kapcsolatos feltételezéseinek megerősítését vagy cáfolását.
+
+152
+00:06:08,935 --> 00:06:12,145
+Az ügyfelek felfedezése nem értékesítés. A
+
+153
+00:06:12,145 --> 00:06:14,395
+cél az, hogy megszerezze a szükséges tényeket,
+
+154
+00:06:14,395 --> 00:06:16,510
+nem pedig ezen a ponton értékesítsen.
+
+155
+00:06:16,510 --> 00:06:18,130
+Fon
+
+156
+00:06:20,185 --> 00:06:21,640
+tos, hogy teljes mértékben megértse ügyfeleinek igényeit, mielőtt megkérné től
+
+157
+00:06:21,640 --> 00:06:24,415
+ük a termékeire vagy szolgáltatásaira adott reakcióikat.
+
+158
+00:06:24,415 --> 00:06:26,620
+A folyamat a
+
+159
+00:06:26,620 --> 00:06:29,200
+legfontosabb feltételezések azonosításával kezdődik, amelyeket érvényesíteni kell.
+
+160
+00:06:29,200 --> 00:06:31,720
+Először az ügyfélszegmensre összpontosítsunk.
+
+161
+00:06:31,720 --> 00:06:33,340
+Írja le azokat a feltételezéseket,
+
+162
+00:06:33,340 --> 00:06:35,125
+amelyeket a célügyfelekkel kapcsolatban tesz.
+
+163
+00:06:35,125 --> 00:06:38,305
+Ez magában foglalná a következ
+
+164
+00:06:38,305 --> 00:06:40,150
+őket: kik a célvásárlók, hányan vannak közülük,
+
+165
+00:06:40,150 --> 00:06:42,040
+melyikük
+
+166
+00:06:42,040 --> 00:06:44,590
+lenne a legvalószínűbb, hogy korai befogadók stb.
+
+167
+00:06:44,590 --> 00:06:46,450
+Milyen feltételezéseket teszel a
+
+168
+00:06:46,450 --> 00:06:48,775
+probléma fontosságával vagy nagyságával kapcsolatban?
+
+169
+00:06:48,775 --> 00:06:50,560
+Valóban fontos számukra?
+
+170
+00:06:50,560 --> 00:06:52,420
+Gondolod, hogy
+
+171
+00:06:52,420 --> 00:06:54,850
+cápacsípésnek vagy szúnyogcsípésnek tartják?
+
+172
+00:06:54,850 --> 00:06:57,790
+Gondolod, hogy a terméket
+
+173
+00:06:57,790 --> 00:07:01,075
+szükségesnek vagy kellemes megoldásnak tartják?
+
+174
+00:07:01,075 --> 00:07:02,830
+Ön szerint mennyi értéket tulajdoní
+
+175
+00:07:02,830 --> 00:07:05,125
+tanának a megoldására?
+
+176
+00:07:05,125 --> 00:07:07,660
+Ismét dokumentálja feltételez
+
+177
+00:07:07,660 --> 00:07:08,935
+éseit, hogy tesztelhesse őket. Való@@
+
+178
+00:07:08,935 --> 00:07:10,990
+színűleg feltételezéseket tartalmaznak arról,
+
+179
+00:07:14,770 --> 00:07:17,095
+hogy az ügyfelek mennyire készek vagy lelkesen vásárolnak egy új megoldást, milyen funkciókat kellett be
+
+180
+00:07:19,060 --> 00:07:20,935
+építeniük, milyen csatornák lesznek a legmegfelelőbbek a kereslet növeléséhez, az értékesítés lezár
+
+181
+00:07:20,935 --> 00:07:23,079
+ásához, valamint a termékek és szolgáltatások szállításához, valamint
+
+182
+00:07:23,079 --> 00:07:24,910
+a vásárlási döntések
+
+183
+00:07:24,910 --> 00:07:27,145
+meghozatalához, és hogy ki befolyásolja őket.
+
+184
+00:07:27,145 --> 00:07:29,335
+Ezen kulcsfontosságú feltételezések alapján el
+
+185
+00:07:29,335 --> 00:07:31,390
+kezdheti az
+
+186
+00:07:31,390 --> 00:07:34,195
+ügyfélinterjúk során feltenni kívánt kérdések listájának összeállítását.
+
+187
+00:07:34,195 --> 00:07:37,360
+Most meg kell hívnia az ügyfeleket, hogy beszéljenek veled.
+
+188
+00:07:37,360 --> 00:07:39,565
+Amint azt egy korábbi leckében tárgyaltuk,
+
+189
+00:07:39,565 --> 00:07:41,320
+valószínű, hogy már ismer
+
+190
+00:07:41,320 --> 00:07:43,995
+embereket, akiket érdekelne a megoldás.
+
+191
+00:07:43,995 --> 00:07:45,540
+Ennek oka az, hogy az ipar
+
+192
+00:07:45,540 --> 00:07:47,310
+ágában szerzett tapasztalata és
+
+193
+00:07:47,310 --> 00:07:49,020
+a probléma megérté
+
+194
+00:07:49,020 --> 00:07:51,350
+se elsősorban segíthetett az induló ötlet kitalálásában.
+
+195
+00:07:51,350 --> 00:07:53,410
+Azonban nem jó ötlet
+
+196
+00:07:53,410 --> 00:07:54,910
+túl sok olyan emberrel beszélni,
+
+197
+00:07:54,910 --> 00:07:56,410
+akit már ismer, amikor
+
+198
+00:07:56,410 --> 00:07:58,330
+ügyfélfelfedező interjúkat készít.
+
+199
+00:07:58,330 --> 00:08:00,610
+Minden bizonnyal nem tehet sok készletet az olyan
+
+200
+00:08:00,610 --> 00:08:01,930
+emberekkel folytatott interjúkba,
+
+201
+00:08:01,930 --> 00:08:03,550
+akiket közeli barátoknak tart.
+
+202
+00:08:03,550 --> 00:08:05,440
+Túl valószínű, hogy a kapott
+
+203
+00:08:05,440 --> 00:08:08,095
+válasz az lesz, amit szerintük hallani szeretne.
+
+204
+00:08:08,095 --> 00:08:10,120
+Ahhoz, hogy valóban objektív válasz
+
+205
+00:08:10,120 --> 00:08:12,700
+okat kapjon, olyan emberekkel kell beszélnie, akik nem ismernek téged.
+
+206
+00:08:12,700 --> 00:08:16,600
+Kérdezze meg barátait és közeli kapcsolattartóit ajánlásokért.
+
+207
+00:08:16,600 --> 00:08:18,640
+Valószínűleg összekapcsolhatják Önt az ipar
+
+208
+00:08:18,640 --> 00:08:21,010
+ág olyan embereivel, akiket még nem ismer.
+
+209
+00:08:21,010 --> 00:08:23,410
+Oda kell menned oda, ahol az ügyfeleid vannak.
+
+210
+00:08:23,410 --> 00:08:25,600
+Lehetnek konferenciák, szakkiállítások,
+
+211
+00:08:25,600 --> 00:08:28,210
+sőt ipari találkozók is, amelyek
+
+212
+00:08:28,210 --> 00:08:31,285
+en részt vehet, ahol sok embert találhat interjút egyszerre.
+
+213
+00:08:31,285 --> 00:08:33,220
+Maga a szakkiállítás emelete
+
+214
+00:08:33,220 --> 00:08:35,245
+nem biztos, hogy a legjobb hely interjú lebonyolítá
+
+215
+00:08:35,245 --> 00:08:36,730
+sára, de
+
+216
+00:08:36,730 --> 00:08:39,115
+később időpontot is egyeztethet egyéni interjúra.
+
+217
+00:08:39,115 --> 00:08:43,314
+Ha fogyasztói vagy B2C vállalkozást indít,
+
+218
+00:08:43,314 --> 00:08:45,280
+valószínűleg sok hely található a közelben,
+
+219
+00:08:45,280 --> 00:08:47,770
+ahol potenciális ügyfeleket találhat.
+
+220
+00:08:47,770 --> 00:08:50,755
+Lehet, hogy meg akarja tenni az úgynevezett idegenek csapdázását.
+
+221
+00:08:50,755 --> 00:08:52,720
+Ez magában foglalja az embereket, amikor olyan
+
+222
+00:08:52,720 --> 00:08:56,065
+helyzetekben vannak, amelyek arra utalnak, hogy ügyfelek lehetnek.
+
+223
+00:08:56,065 --> 00:08:57,670
+Ez magában foglalhatja
+
+224
+00:08:58,990 --> 00:09:00,370
+a bemutatkozást, miközben a kávézóban vársz sorba, és
+
+225
+00:09:00,370 --> 00:09:02,020
+néhány percet kérsz az idejéből.
+
+226
+00:09:02,020 --> 00:09:04,300
+Jobb lehet, ha bemutatkozik az embereknek,
+
+227
+00:09:04,300 --> 00:09:06,580
+amikor egy vasárbolt parkolójában vannak,
+
+228
+00:09:06,580 --> 00:09:08,830
+vagy még akkor is, ha a bol
+
+229
+00:09:08,830 --> 00:09:11,665
+tban vannak, és a versenytársak termékeit a polcokon nézik.
+
+230
+00:09:11,665 --> 00:09:13,780
+Meglepődne, hogy
+
+231
+00:09:13,780 --> 00:09:16,345
+néhány ember mennyire hasznos lesz, ha tanácsot kér tőlük.
+
+232
+00:09:16,345 --> 00:09:19,375
+Ami az embereknek nem tetszik, az a kéretlen értékesítési ajánlat,
+
+233
+00:09:19,375 --> 00:09:21,835
+ezért ne feledje, hogy még nem próbál eladni semmit.
+
+234
+00:09:21,835 --> 00:09:23,890
+Csak kérje a tanácso
+
+235
+00:09:23,890 --> 00:09:25,360
+t, és nagyobb valószínűséggel arra készteti
+
+236
+00:09:25,360 --> 00:09:27,160
+őket, hogy beleegyezzenek veled beszélgetni.
+
+237
+00:09:27,160 --> 00:09:28,765
+Ha diák vagy,
+
+238
+00:09:28,765 --> 00:09:31,180
+ahogy mindenki, aki részt vesz ezen az órán,
+
+239
+00:09:31,180 --> 00:09:33,085
+akkor van egy további kártyád, amellyel játszhatsz.
+
+240
+00:09:33,085 --> 00:09:34,420
+Mondja meg nekik, hogy diák vagy,
+
+241
+00:09:34,420 --> 00:09:35,830
+aki egy osztályprojekten dolgozik.
+
+242
+00:09:35,830 --> 00:09:38,380
+Az emberek szeretnek tanácsot adni a diákoknak.
+
+243
+00:09:38,380 --> 00:09:40,810
+Használja az Ön rendelkezésére álló hálózatokat a
+
+244
+00:09:40,810 --> 00:09:42,805
+potenciális interjútantárgyak megtalál
+
+245
+00:09:42,805 --> 00:09:44,815
+ásához, beleértve az iskola öregdiák-hálózatát
+
+246
+00:09:44,815 --> 00:09:47,005
+is, ha hallgató vagy alum vagy. A
+
+247
+00:09:47,005 --> 00:09:49,510
+LinkedIn, a Facebook és más közösségi média csopor
+
+248
+00:09:49,510 --> 00:09:51,010
+tok is működhetnek az Ön számára.
+
+249
+00:09:51,010 --> 00:09:53,200
+Ha B2B céget indít,
+
+250
+00:09:53,200 --> 00:09:54,925
+és vezetőkkel kell beszélnie,
+
+251
+00:09:54,925 --> 00:09:56,410
+valószínűleg sok vállalkozáson belüli kapuőrökkel
+
+252
+00:09:56,410 --> 00:09:58,630
+kell foglalkoznia.
+
+253
+00:09:58,630 --> 00:10:01,150
+A kapuőr lehet ügyvezető asszisztens
+
+254
+00:10:01,150 --> 00:10:03,970
+vagy ütemező a vezérigazgató vagy osztályvezető számára.
+
+255
+00:10:03,970 --> 00:10:06,700
+Kérje meg azt a személyt, hogy kapcsol
+
+256
+00:10:09,625 --> 00:10:11,575
+ja össze Önt azokkal az emberekkel, akik felelősek a vállalat különböző funkcionális területeiért, ha még nem tudja, kik ők.
+
+257
+00:10:11,575 --> 00:10:14,110
+Nagyobb valószínűséggel kapja vissza a hívásait, ha azt
+
+258
+00:10:14,110 --> 00:10:16,960
+mondhatja, hogy az ügyvezető asszisztens ajánlotta Önt.
+
+259
+00:10:16,960 --> 00:10:19,255
+Nos, itt van egy másik javaslat az Ön számára.
+
+260
+00:10:19,255 --> 00:10:21,550
+Nagyon valószínű, hogy néhány ember, akivel
+
+261
+00:10:21,550 --> 00:10:23,020
+interjút szeretne készíteni, meg akarja nézni
+
+262
+00:10:23,020 --> 00:10:25,000
+Önt, mielőtt beleegyeznek egy találkozóra.
+
+263
+00:10:25,000 --> 00:10:26,784
+Megkeresnek engem a LinkedIn-en,
+
+264
+00:10:26,784 --> 00:10:28,630
+ezért győződjön meg róla, hogy a profilod aktuális-e,
+
+265
+00:10:28,630 --> 00:10:30,895
+és megmondja, mit szeretne az indulásról.
+
+266
+00:10:30,895 --> 00:10:32,425
+De itt nem fognak megállni.
+
+267
+00:10:32,425 --> 00:10:34,810
+Meg akarják nézni az üzleti webhelyét.
+
+268
+00:10:34,810 --> 00:10:36,220
+Ez jó ok arra, hogy
+
+269
+00:10:38,020 --> 00:10:40,090
+legalább professzionális megjelenésű weboldalt vagy céloldalt állítson be.
+
+270
+00:10:40,090 --> 00:10:42,835
+Adja meg nekik az URL-t, hogy megtalálják.
+
+271
+00:10:42,835 --> 00:10:44,560
+Nem kell túl sokat mondani, de
+
+272
+00:10:44,560 --> 00:10:47,365
+elegendőnek kell lennie ahhoz, hogy megmutassa nekik, hogy legális vagy.
+
+273
+00:10:47,365 --> 00:10:49,240
+Miután interjúban vagy,
+
+274
+00:10:49,240 --> 00:10:50,845
+milyen kérdéseket kell feltennie?
+
+275
+00:10:50,845 --> 00:10:51,820
+Győződjön meg arról, hogy
+
+276
+00:10:51,820 --> 00:10:53,340
+a kapott visszajelzés értékes,
+
+277
+00:10:53,340 --> 00:10:54,890
+valami, amivel cselekedhet.
+
+278
+00:10:54,890 --> 00:10:56,780
+Mit gondol a termékemről, az
+
+279
+00:10:56,780 --> 00:10:58,595
+nem olyan kérdés, amellyel vezetnie kellene.
+
+280
+00:10:58,595 --> 00:11:00,175
+Az egyetlen, ami rosszabb, hogy
+
+281
+00:11:00,175 --> 00:11:03,325
+mit gondolsz a termékemről, anya?
+
+282
+00:11:03,325 --> 00:11:05,350
+Kezdje azzal,
+
+283
+00:11:08,680 --> 00:11:10,990
+hogy ismertesse a találkozó vagy az interjú célját, és kérje meg őket, hogy saját szavaikkal írják le az Önt érdeklő probléma leírására.
+
+284
+00:11:10,990 --> 00:11:12,310
+Lehet, hogy rájöhet, hogy
+
+285
+00:11:12,310 --> 00:11:14,740
+van egy kapcsolódó probléma, amelyre nem gondoltál.
+
+286
+00:11:14,740 --> 00:11:18,205
+Íme néhány példa néhány nyitott kérdésről.
+
+287
+00:11:18,205 --> 00:11:21,295
+Hogyan érinti a probléma Önt vagy vállalkozását?
+
+288
+00:11:21,295 --> 00:11:23,560
+A kérdésre adott válasz sokat elárulhat arról,
+
+289
+00:11:25,945 --> 00:11:28,585
+hogy mennyire törődnek a megoldás megtalálásával, és mennyit hajlandóak fizetni annak megoldásáért.
+
+290
+00:11:28,585 --> 00:11:31,825
+Milyen gyakran vagy mikor merül fel a probléma?
+
+291
+00:11:31,825 --> 00:11:33,415
+Ez némi betekintést nyújt abba, hogy
+
+292
+00:11:33,415 --> 00:11:34,990
+mikor és hol kell elérnie őket
+
+293
+00:11:34,990 --> 00:11:36,940
+marketingcsatornáin keresztül,
+
+294
+00:11:36,940 --> 00:11:39,790
+hogy megkapja őket, amikor készen állnak a vásárlásra.
+
+295
+00:11:39,790 --> 00:11:41,980
+Hogyan hasonlítaná össze ezt
+
+296
+00:11:41,980 --> 00:11:43,570
+a megoldást más lehetséges megoldásokkal?
+
+297
+00:11:43,570 --> 00:11:45,610
+Ez jó ötletet ad arról, hogyan
+
+298
+00:11:45,610 --> 00:11:46,870
+különböztetheti meg termékét a versenyt
+
+299
+00:11:46,870 --> 00:11:49,105
+ársai termékeitől.
+
+300
+00:11:49,105 --> 00:11:51,685
+Mennyire fontos a probléma?
+
+301
+00:11:51,685 --> 00:11:54,145
+Mennyibe kerül a probléma a vállalat
+
+302
+00:11:54,145 --> 00:11:57,160
+ának, és mennyit tervezett a megoldás megtalálására?
+
+303
+00:11:57,160 --> 00:11:58,510
+Ezek a kérdések segítenek elkez
+
+304
+00:11:58,510 --> 00:12:00,655
+deni az árképzési döntések meghozatalát.
+
+305
+00:12:00,655 --> 00:12:02,650
+Milyen funkciók szükségesek
+
+306
+00:12:02,650 --> 00:12:04,345
+ahhoz, hogy a megoldás működjön az Ön számára?
+
+307
+00:12:04,345 --> 00:12:06,550
+Erre adott válasz segít meghatározni
+
+308
+00:12:06,550 --> 00:12:08,905
+, hogy mit csinál és mit nem kell rendelkeznie az MVP-j
+
+309
+00:12:08,905 --> 00:12:12,005
+ében és a termék 1.0 verziójában.
+
+310
+00:12:12,005 --> 00:12:14,490
+Hol és hogyan várna
+
+311
+00:12:14,490 --> 00:12:16,470
+megoldást erre a problémára?
+
+312
+00:12:16,470 --> 00:12:17,670
+Ez segít kitalálni
+
+313
+00:12:17,670 --> 00:12:18,870
+a
+
+314
+00:12:18,870 --> 00:12:20,565
+használandó értékesítési csatornákat és a bevételi modellt
+
+315
+00:12:20,565 --> 00:12:22,595
+, amely a legelfogadhatóbb lenne.
+
+316
+00:12:22,595 --> 00:12:25,645
+Kinek kellene részt vennie a vásárlási döntésben?
+
+317
+00:12:25,645 --> 00:12:27,340
+Ez megmutatja, mennyire bon
+
+318
+00:12:27,340 --> 00:12:29,200
+yolult lesz az értékesítési folyamat,
+
+319
+00:12:29,200 --> 00:12:32,650
+és hogy a végfelhasználó valóban az Ön ügyfele vagy sem.
+
+320
+00:12:32,650 --> 00:12:34,810
+Mit kellett volna még kérdeznem?
+
+321
+00:12:34,810 --> 00:12:36,250
+Ez a kérdés feltárhat
+
+322
+00:12:36,250 --> 00:12:37,840
+néhány fontos kérdést, amelyeket nem vettél figyelembe,
+
+323
+00:12:37,840 --> 00:12:39,340
+amelyek
+
+324
+00:12:39,340 --> 00:12:41,140
+problémákhoz és lehetőségekhez is vezethetnek.
+
+325
+00:12:41,140 --> 00:12:44,320
+Segít a következő interjú megtervezésében is.
+
+326
+00:12:44,320 --> 00:12:46,480
+Íme néhány tanács, hogyan hozhatja ki
+
+327
+00:12:46,480 --> 00:12:47,950
+a legtöbbet az interjúkból.
+
+328
+00:12:47,950 --> 00:12:50,965
+Először is, a személyes, egyéni találkozók a legjobbak. A
+
+329
+00:12:50,965 --> 00:12:52,360
+virtuális találkozók jobbak, mint
+
+330
+00:12:52,360 --> 00:12:54,370
+a semmi, és mindannyian tudjuk, hogyan kell őket megtartani most.
+
+331
+00:12:54,370 --> 00:12:56,170
+Ennek ellenére nehéz elolvasni az
+
+332
+00:12:56,170 --> 00:12:58,945
+ügyfelek testbeszédét a webkamerájukon keresztül. A
+
+333
+00:12:58,945 --> 00:13:01,390
+csoportos találkozók problémát jelenthetnek.
+
+334
+00:13:01,390 --> 00:13:04,120
+Túl megkönnyítik az egyik ember számára, hogy uralja a
+
+335
+00:13:04,120 --> 00:13:05,830
+beszélgetést, míg mindenki más bó
+
+336
+00:13:05,830 --> 00:13:08,065
+lint és egyetért azzal, amit a vezető mondott.
+
+337
+00:13:08,065 --> 00:13:10,630
+Ez különösen igaz, ha a csoportba olyan emberek tartoznak, akik
+
+338
+00:13:10,630 --> 00:13:13,585
+ugyanabban a vállalatnál dolgoznak, és egyikük a főnök.
+
+339
+00:13:13,585 --> 00:13:16,150
+Tegyen fel nyitott kérdéseket, és kérje meg őket, hogy os
+
+340
+00:13:16,150 --> 00:13:18,445
+szák meg történeteket tapasztalataikról.
+
+341
+00:13:18,445 --> 00:13:20,200
+Válaszaik
+
+342
+00:13:20,200 --> 00:13:21,760
+több információt nyújtanak Önnek, mint amit
+
+343
+00:13:21,760 --> 00:13:24,205
+gyors igennel vagy nemmel szerezhetett volna.
+
+344
+00:13:24,205 --> 00:13:27,265
+Figyeljen figyelmesen és figyelje meg testbeszédét.
+
+345
+00:13:27,265 --> 00:13:29,020
+Ha lehetséges,
+
+346
+00:13:29,020 --> 00:13:30,640
+hasznos lehet, ha veled van valaki, aki
+
+347
+00:13:30,640 --> 00:13:31,990
+jegyzeteket készít, hogy továbbra is összpon
+
+348
+00:13:31,990 --> 00:13:34,765
+tosíthasson az ügyféllel való interakciójára.
+
+349
+00:13:34,765 --> 00:13:38,170
+Ne feledje, hogy az ügyfelek felfedezése nem értékesítés.
+
+350
+00:13:38,170 --> 00:13:40,000
+Ne írja le túl korán a megoldá
+
+351
+00:13:40,000 --> 00:13:43,445
+sát, és ne alakítsa az értekezletet értékesítési pályává.
+
+352
+00:13:43,445 --> 00:13:45,675
+A találkozó végén ne
+
+353
+00:13:45,675 --> 00:13:47,760
+felejtse el megkérdezni, van-e még valami, amit meg
+
+354
+00:13:47,760 --> 00:13:50,550
+szeretnének osztani, amiről még nem kérdeztél,
+
+355
+00:13:50,550 --> 00:13:53,390
+és nézze meg, hogy rávezeti-e őket, hogy máshoz utaljanak.
+
+356
+00:13:53,390 --> 00:13:55,420
+Szeretnék néhány szót mondani a
+
+357
+00:13:55,420 --> 00:13:57,835
+minimálisan életképes termékről vagy az MVP-ről.
+
+358
+00:13:57,835 --> 00:13:59,110
+Mint már említettem,
+
+359
+00:13:59,110 --> 00:14:01,240
+ez a
+
+360
+00:14:01,240 --> 00:14:03,445
+termék vagy szolgáltatás legegyszerűbb és legalapvetőbb változata, amelyet szállíthat.
+
+361
+00:14:03,445 --> 00:14:07,090
+Célja, hogy elegendő értéket mutassa be az ügyfelek számára,
+
+362
+00:14:07,090 --> 00:14:08,680
+hogy eldönthessék,
+
+363
+00:14:08,680 --> 00:14:10,975
+használnák-e vagy sem, és remélhetőleg fizetnek érte.
+
+364
+00:14:10,975 --> 00:14:13,330
+Ez egy módja annak, hogy korai visszajelzést kapjon
+
+365
+00:14:13,330 --> 00:14:14,950
+az ügyfelektől, amelyek segítenek
+
+366
+00:14:14,950 --> 00:14:17,185
+Önnek jövőbeli termékeinek fejlesztésében.
+
+367
+00:14:17,185 --> 00:14:19,270
+Lehet, hogy egyáltalán nem termék.
+
+368
+00:14:19,270 --> 00:14:20,530
+A
+
+369
+00:14:20,530 --> 00:14:22,120
+Dropbox minimálisan életképes terméke egy videó volt, amelyet az emberek
+
+370
+00:14:22,120 --> 00:14:23,500
+megnézhettek, és egy gomb, amelyre
+
+371
+00:14:23,500 --> 00:14:25,795
+kattintva kijelentették, hogy érdekli őket.
+
+372
+00:14:25,795 --> 00:14:29,050
+Ismét ne mutassa be a megoldást, amíg meg nem
+
+373
+00:14:29,050 --> 00:14:31,870
+érti a megoldást, amelyre valóban szükségük van.
+
+374
+00:14:31,870 --> 00:14:33,820
+Ha azonban
+
+375
+00:14:41,260 --> 00:14:44,695
+eljutottunk erre a pontra, értékes lehet az MVP-jét felhasználni az ügyfélfelfedezés során, hogy bemutassa az Ön által kifejlesztett megoldást, és arra készítse az ügyfeleket, hogy visszajelzést adjanak arról, hogy mi működik és mi nem számukra.
+
+376
+00:14:44,695 --> 00:14:47,679
+Amint egy ügyfél elkezd kommunikálni az MVP-jével,
+
+377
+00:14:47,679 --> 00:14:49,390
+nehéz lehet rávenni őket arra, hogy magára a
+
+378
+00:14:49,390 --> 00:14:51,760
+problémára összpontosítsanak.
+
+379
+00:14:51,760 --> 00:14:53,830
+Mondja el az ügyfélnek, hogy
+
+380
+00:14:53,830 --> 00:14:55,495
+őszinte visszajelzést szeretne adni.
+
+381
+00:14:55,495 --> 00:14:57,475
+Nem kell, hogy udvariasak legyenek.
+
+382
+00:14:57,475 --> 00:15:00,145
+Ha mégis azt mondják neked, hogy tetszik a terméked,
+
+383
+00:15:00,145 --> 00:15:02,335
+ne csak feltételezd, hogy hajlandóak vásárolni.
+
+384
+00:15:02,335 --> 00:15:04,150
+Nagy különbség van
+
+385
+00:15:04,150 --> 00:15:06,310
+a termék kedvelése és a fizetési hajlandóság között.
+
+386
+00:15:06,310 --> 00:15:08,200
+Csak miután biz
+
+387
+00:15:10,030 --> 00:15:11,380
+tos vagy benne, hogy a megoldás megfelel az igényeiknek, kérdezd meg től
+
+388
+00:15:11,380 --> 00:15:12,940
+ük, vajon hajlandóak lennek-e fizetni.
+
+389
+00:15:12,940 --> 00:15:16,480
+Ha nemet mondanak, győződjön meg róla, hogy megértette, miért ne.
+
+390
+00:15:16,480 --> 00:15:19,150
+Ha igent mondanak, akkor még nem végeztél,
+
+391
+00:15:20,950 --> 00:15:23,110
+meg kell kérdezned, hogy milyen folyamaton kell keresztülmenniük a vásárlás jóváhagyásához,
+
+392
+00:15:23,110 --> 00:15:25,914
+milyen árképzési és bevételi modell lenne elfogadható,
+
+393
+00:15:25,914 --> 00:15:29,120
+és milyen csatornák lennének értelme számukra.
+
+394
+00:15:29,120 --> 00:15:31,515
+Miután több ügyféllel beszélt,
+
+395
+00:15:31,515 --> 00:15:32,820
+észreveszi néhány min
+
+396
+00:15:32,820 --> 00:15:34,065
+tát a kapott válaszokban.
+
+397
+00:15:34,065 --> 00:15:36,570
+Ez jó. Ez az, amit remélsz.
+
+398
+00:15:36,570 --> 00:15:37,980
+Csak győződjön meg róla, hogy elegendő ügyféllel
+
+399
+00:15:37,980 --> 00:15:41,195
+beszélt ahhoz, hogy szilárd következtetést levonjon. P@@
+
+400
+00:15:41,195 --> 00:15:44,395
+róbáljon interjút készíteni legalább 5-10 ügyféllel,
+
+401
+00:15:44,395 --> 00:15:45,955
+majd értékelje meg, mit tanultál.
+
+402
+00:15:45,955 --> 00:15:47,770
+Használjon számszerűsíthető mutatókat annak
+
+403
+00:15:47,770 --> 00:15:49,570
+megállapításához, hogy elér-e konszenzust.
+
+404
+00:15:49,570 --> 00:15:51,940
+Ha az emberek egyértelmű többsége, akikkel beszélsz,
+
+405
+00:15:51,940 --> 00:15:54,294
+megerősíti az egyik fő feltételezésedet,
+
+406
+00:15:54,294 --> 00:15:57,280
+jelölje meg igaznak, és kezdje el tesztelni másokat.
+
+407
+00:15:57,280 --> 00:15:58,870
+Ha egyértelmű többség cáfolja az
+
+408
+00:15:58,870 --> 00:16:00,669
+egyik feltételezésedet,
+
+409
+00:16:00,669 --> 00:16:02,530
+kérdezd meg magadtól, milyen változtatásokat
+
+410
+00:16:02,530 --> 00:16:04,765
+kell végrehajtania a modelljében, mielőtt folytatná.
+
+411
+00:16:04,765 --> 00:16:06,535
+Ha valahol középen vagy,
+
+412
+00:16:06,535 --> 00:16:08,170
+finomítsa kérdéseit
+
+413
+00:16:08,170 --> 00:16:11,275
+a tanultakkal, és beszéljen még 5-10 ügyféllel.
+
+414
+00:16:11,275 --> 00:16:14,110
+Miután egy ideig interjút készített az ügyfelekkel, el
+
+415
+00:16:14,110 --> 00:16:15,895
+kell kezdenie nullázni, hogy
+
+416
+00:16:15,895 --> 00:16:18,070
+kik lesznek a korai örökbefogadók.
+
+417
+00:16:18,070 --> 00:16:20,290
+Ha rájön, hogy azoknak az embereknek, akikkel
+
+418
+00:16:20,290 --> 00:16:22,480
+beszélgetsz, több mint fele potenciális korai örökbefogadó, tudni
+
+419
+00:16:22,480 --> 00:16:24,460
+fogja, hogy jó úton jársz.
+
+420
+00:16:24,460 --> 00:16:26,080
+Valószínűleg
+
+421
+00:16:26,080 --> 00:16:29,365
+legalább 20 vagy 30 ügyféllel interjút készít, mielőtt erre a pontra jutna.
+
+422
+00:16:29,365 --> 00:16:32,230
+Íme egy könyv, amelyet azért ajánlok, hogy jobban
+
+423
+00:16:32,230 --> 00:16:33,790
+megértse, hogyan érhet el jó eredményeket
+
+424
+00:16:33,790 --> 00:16:35,440
+az ügyfélfelfedező interjúiból.
+
+425
+00:16:35,440 --> 00:16:38,620
+Gift Constable: Talking to Human. A
+
+426
+00:16:38,620 --> 00:16:40,720
+korai befogadó ügyfelek lesznek
+
+427
+00:16:40,720 --> 00:16:43,760
+a középpontban a következő leckében.

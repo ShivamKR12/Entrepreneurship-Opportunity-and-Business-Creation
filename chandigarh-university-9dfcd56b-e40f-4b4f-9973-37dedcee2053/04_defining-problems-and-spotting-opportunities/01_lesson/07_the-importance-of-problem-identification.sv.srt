@@ -1,0 +1,607 @@
+1
+00:00:00,000 --> 00:00:02,220
+Framgången för ett projekt
+
+2
+00:00:02,220 --> 00:00:05,860
+beror ofta på förmågan att hitta rätt problem.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein påpekade att om jag
+
+4
+00:00:08,070 --> 00:00:10,160
+fick en timme att rädda världen
+
+5
+00:00:10,160 --> 00:00:13,000
+skulle jag spendera 59 minuter på att definiera problemet.
+
+6
+00:00:13,000 --> 00:00:16,200
+För att lösa ett problem i ett snabbt affärsscenario,
+
+7
+00:00:16,200 --> 00:00:18,040
+hur skulle du använda timmen?
+
+8
+00:00:18,040 --> 00:00:19,460
+En vanlig första reaktion på
+
+9
+00:00:19,460 --> 00:00:21,620
+ett problem är att dra slutsatser och
+
+10
+00:00:21,620 --> 00:00:23,460
+försöka fixa symtomen
+
+11
+00:00:23,460 --> 00:00:26,135
+snarare än att fokusera på grundorsaken.
+
+12
+00:00:26,135 --> 00:00:28,430
+När du har en blåsa på foten, kli
+
+13
+00:00:28,430 --> 00:00:30,490
+strar du ett plåster på den eller
+
+14
+00:00:30,490 --> 00:00:32,750
+byter du dina skor för mer bekväma?
+
+15
+00:00:32,750 --> 00:00:35,030
+Skorna är det problem du behöver ta itu med.
+
+16
+00:00:35,030 --> 00:00:37,190
+Blåsan är bara ett symptom.
+
+17
+00:00:37,190 --> 00:00:40,925
+Att byta till olika skor resulterar i inga fler blåsor.
+
+18
+00:00:40,925 --> 00:00:43,000
+Låt oss titta på två exempel på
+
+19
+00:00:43,000 --> 00:00:45,620
+felidentifiering av ett affärsproblem och
+
+20
+00:00:45,620 --> 00:00:48,020
+överväga hur en feldiagnos
+
+21
+00:00:48,020 --> 00:00:50,240
+kan leda till en kaskad av problem,
+
+22
+00:00:50,240 --> 00:00:53,660
+inklusive bortkastade resurser, felplacerade ansträngningar
+
+23
+00:00:53,660 --> 00:00:56,360
+och i slutändan misslyckande i ett projekt.
+
+24
+00:00:56,360 --> 00:00:58,820
+Tänk först på ett scenario där
+
+25
+00:00:58,820 --> 00:01:00,560
+ett stort läkemedelsföretag
+
+26
+00:01:00,560 --> 00:01:03,320
+kämpar med en minskning av anställdas produktivitet,
+
+27
+00:01:03,320 --> 00:01:05,580
+vilket resulterar i att en läkemedelsgodkännandeprocess
+
+28
+00:01:05,580 --> 00:01:07,795
+tar längre och längre tid att slutföra.
+
+29
+00:01:07,795 --> 00:01:10,000
+En första reaktion kan vara att anta
+
+30
+00:01:10,000 --> 00:01:12,100
+att automatisering av processen genom att
+
+31
+00:01:12,100 --> 00:01:13,860
+skapa en online-inlämning av
+
+32
+00:01:13,860 --> 00:01:17,035
+läkemedelsdokumentation kommer att påskynda behandlingstiden.
+
+33
+00:01:17,035 --> 00:01:21,130
+En skicklig affärsanalytiker kan dock avslöja att
+
+34
+00:01:21,130 --> 00:01:23,290
+grundproblemet inte ligger i
+
+35
+00:01:23,290 --> 00:01:26,990
+individernas produktivitet eller själva processen,
+
+36
+00:01:26,990 --> 00:01:29,650
+utan i kvaliteten på dokumentationen och de
+
+37
+00:01:29,650 --> 00:01:31,550
+överdrivna kontroller som krävs för att
+
+38
+00:01:31,550 --> 00:01:33,750
+samla in nödvändig information.
+
+39
+00:01:33,750 --> 00:01:35,830
+Lösningen kan innebära att skapa
+
+40
+00:01:35,830 --> 00:01:39,510
+en standardiserad mall för läkemedelsdokumentation för att säkerställa
+
+41
+00:01:39,510 --> 00:01:43,030
+konsistens och fullständighet och genomföra workshops
+
+42
+00:01:43,030 --> 00:01:44,870
+för att utbilda anställda om hur
+
+43
+00:01:44,870 --> 00:01:46,950
+man korrekt fyller i dessa mallar.
+
+44
+00:01:46,950 --> 00:01:48,370
+Utan
+
+45
+00:01:48,370 --> 00:01:50,270
+affärsanalytikerns ingripande
+
+46
+00:01:50,270 --> 00:01:52,130
+kan organisationen i detta fall investera
+
+47
+00:01:52,130 --> 00:01:55,030
+tid och pengar på automatiseringsuppdateringar.
+
+48
+00:01:55,030 --> 00:01:57,290
+Detta felaktiga fokus tar inte
+
+49
+00:01:57,290 --> 00:01:59,750
+upp det verkliga problemet och leder
+
+50
+00:01:59,750 --> 00:02:01,990
+resurser som kan användas för att förbättra
+
+51
+00:02:01,990 --> 00:02:04,770
+dokumentationen och minska överdrivna kontroller.
+
+52
+00:02:04,770 --> 00:02:06,250
+För det andra exemplet,
+
+53
+00:02:06,250 --> 00:02:09,800
+låt oss överväga ett faktiskt projekt från 1971.
+
+54
+00:02:09,800 --> 00:02:12,730
+I samarbete med den norska regeringen inledde
+
+55
+00:02:12,730 --> 00:02:14,610
+Världsbanken
+
+56
+00:02:14,610 --> 00:02:17,750
+ett projekt för att förbättra livet för Turkana-folket,
+
+57
+00:02:17,750 --> 00:02:22,050
+en semi-nomadisk stam som bor runt Turkana-sjön i Kenya.
+
+58
+00:02:22,050 --> 00:02:25,690
+Tanken med projektet var att Turkana-fiskarna skulle
+
+59
+00:02:25,690 --> 00:02:29,545
+fånga sjöfisk som kallas nilabborre och tilapia.
+
+60
+00:02:29,545 --> 00:02:32,490
+De skulle sedan sälja den frysta fisken i Kenyas städer
+
+61
+00:02:32,490 --> 00:02:36,070
+och exportera också sin fångst till andra afrikanska länder.
+
+62
+00:02:36,070 --> 00:02:38,560
+Systemet för fryst fisk utvecklades
+
+63
+00:02:38,560 --> 00:02:41,140
+av norska konsulter som fick veta
+
+64
+00:02:41,140 --> 00:02:43,780
+att lokala fiskare fångade dessa fiskar i
+
+65
+00:02:43,780 --> 00:02:47,020
+Fergusons Gulf och närliggande Lake Turkana Cove.
+
+66
+00:02:47,020 --> 00:02:49,740
+En investering på 22 miljoner dollar
+
+67
+00:02:49,740 --> 00:02:53,040
+byggde en stor fiskbearbetningsanläggning.
+
+68
+00:02:53,040 --> 00:02:54,640
+De förväntade resultaten av
+
+69
+00:02:54,640 --> 00:02:57,320
+projektet var att arbetstillfällen som skapats genom
+
+70
+00:02:57,320 --> 00:02:59,380
+fiske och fiskbearbetning skulle
+
+71
+00:02:59,380 --> 00:03:02,660
+öka inkomsterna och minska lokal fattigdom.
+
+72
+00:03:02,660 --> 00:03:04,795
+Verkar vara ett bra initiativ?
+
+73
+00:03:04,795 --> 00:03:08,240
+Nej. Projektet var ett kolossalt misslyckande.
+
+74
+00:03:08,240 --> 00:03:09,780
+Fiskbearbetningsanläggningen
+
+75
+00:03:09,780 --> 00:03:12,080
+stängdes strax efter färdigställandet, vilket
+
+76
+00:03:12,080 --> 00:03:15,080
+gjorde den betydande investeringen värdelös.
+
+77
+00:03:15,080 --> 00:03:18,200
+Projektet fokuserade på att åtgärda lokal fattigdom,
+
+78
+00:03:18,200 --> 00:03:20,815
+ett symptom, inte kärnproblemet.
+
+79
+00:03:20,815 --> 00:03:23,750
+Turkana var ett semi-nomadiskt folk.
+
+80
+00:03:23,750 --> 00:03:26,430
+De matade främst på mjölk och kött från
+
+81
+00:03:26,430 --> 00:03:29,055
+sina nötkreatur och sällan på fisk.
+
+82
+00:03:29,055 --> 00:03:31,970
+Fiske ansågs vara ett nedsättande yrke.
+
+83
+00:03:31,970 --> 00:03:34,030
+Medan vissa lokala fiskare fångade
+
+84
+00:03:34,030 --> 00:03:35,970
+fisk i Fergusons bukten,
+
+85
+00:03:35,970 --> 00:03:38,010
+var det bara Turkana-lokalbefolkningen
+
+86
+00:03:38,010 --> 00:03:39,790
+som inte ägde någon boskap.
+
+87
+00:03:39,790 --> 00:03:41,730
+En ytterligare oförutsed
+
+88
+00:03:41,730 --> 00:03:43,750
+d fråga var att fiskfrysningsanläggningen
+
+89
+00:03:43,750 --> 00:03:46,010
+krävde mer el än vad som
+
+90
+00:03:46,010 --> 00:03:48,450
+fanns i hela Turkana-distriktet,
+
+91
+00:03:48,450 --> 00:03:50,930
+och på grund av de höga kylkostnaderna hade
+
+92
+00:03:50,930 --> 00:03:53,710
+ingen råd att köpa den frysta fisken.
+
+93
+00:03:53,710 --> 00:03:56,050
+Genomförandet av projektet
+
+94
+00:03:56,050 --> 00:03:59,035
+fick också andra ännu allvarligare återverkningar.
+
+95
+00:03:59,035 --> 00:04:01,460
+De välmenande konsulterna för
+
+96
+00:04:01,460 --> 00:04:03,775
+de många av Turkana-folket till sjöstranden,
+
+97
+00:04:03,775 --> 00:04:06,850
+gav dem båtar, och lärde dem att fiska.
+
+98
+00:04:06,850 --> 00:04:08,880
+När projektet misslyck
+
+99
+00:04:08,880 --> 00:04:11,620
+ades lämnades dessa människor utan medel för att försör
+
+100
+00:04:11,620 --> 00:04:14,840
+ja sig själva och var tvungna att vända sig till livsmedelsbistånd för att överleva.
+
+101
+00:04:14,840 --> 00:04:18,140
+Projektet slösade inte bara bort en betydande summa pengar,
+
+102
+00:04:18,140 --> 00:04:20,120
+men det förvärrade situationen.
+
+103
+00:04:20,120 --> 00:04:22,940
+Om en grundlig problemanalys hade genomför
+
+104
+00:04:22,940 --> 00:04:25,040
+ts med deltagande av alla berörda parter
+
+105
+00:04:25,040 --> 00:04:27,820
+skulle projektet aldrig ha ansetts genomförbart. Att
+
+106
+00:04:27,820 --> 00:04:30,240
+gräva djupare i situationen och
+
+107
+00:04:30,240 --> 00:04:32,880
+undersöka genomförbarheten av lösningen
+
+108
+00:04:32,880 --> 00:04:35,400
+skulle ha visat att fisket var
+
+109
+00:04:35,400 --> 00:04:38,380
+säsongsbetonat och ohållbart på lång sikt,
+
+110
+00:04:38,380 --> 00:04:41,680
+kylanläggningen var oekonomisk att driva
+
+111
+00:04:41,680 --> 00:04:44,720
+och tanken på att få en semi-nomadisk stam
+
+112
+00:04:44,720 --> 00:04:48,095
+att börja fiska var inte en praktisk möjlighet.
+
+113
+00:04:48,095 --> 00:04:49,920
+Teamet kunde ha undvikit
+
+114
+00:04:49,920 --> 00:04:51,740
+att slösa bort miljoner på en lösning som
+
+115
+00:04:51,740 --> 00:04:53,520
+strider mot
+
+116
+00:04:53,520 --> 00:04:55,980
+Turkana-folkets kulturella och ekonomiska dynamik.
+
+117
+00:04:55,980 --> 00:04:57,920
+Dessa två exempel illustrerar
+
+118
+00:04:57,920 --> 00:05:01,420
+de potentiella konsekvenserna av felidentifierande problem.
+
+119
+00:05:01,420 --> 00:05:03,520
+Oavsett om du har att göra med svårigheterna med
+
+120
+00:05:03,520 --> 00:05:05,380
+minskande produktivitet eller
+
+121
+00:05:05,380 --> 00:05:07,280
+lär dig av historiska misslyckanden som
+
+122
+00:05:07,280 --> 00:05:10,100
+Turkana-projektet, meddelandet är tydligt.
+
+123
+00:05:10,100 --> 00:05:13,540
+Noggrann problemidentifiering och engagemang av
+
+124
+00:05:13,540 --> 00:05:15,680
+alla berörda parter tidigt
+
+125
+00:05:15,680 --> 00:05:17,660
+i projektet är
+
+126
+00:05:17,660 --> 00:05:19,040
+affärsanalytikerns nyckelansvar.
+
+127
+00:05:19,040 --> 00:05:20,960
+Att påbörja ett projekt utan
+
+128
+00:05:20,960 --> 00:05:22,620
+en korrekt problemdefinition
+
+129
+00:05:22,620 --> 00:05:24,930
+är som att åka på en resa utan en karta.
+
+130
+00:05:24,930 --> 00:05:26,760
+Du kan nå en destination och
+
+131
+00:05:26,760 --> 00:05:29,160
+upptäcka att du är på fel plats.
+
+132
+00:05:29,160 --> 00:05:30,580
+Misstagen som gjorts med
+
+133
+00:05:30,580 --> 00:05:33,780
+projektet för fryst fisk är för många för att nämna.
+
+134
+00:05:33,780 --> 00:05:35,520
+Om analytikerna undersökte
+
+135
+00:05:35,520 --> 00:05:38,660
+djupare hur Turkana-folket levde och deras
+
+136
+00:05:38,660 --> 00:05:41,580
+uppfattning om fiske som deras sätt att leva och utmanade
+
+137
+00:05:41,580 --> 00:05:43,575
+Världsbankens antaganden om
+
+138
+00:05:43,575 --> 00:05:45,560
+att fattigdom var kärnproblemet,
+
+139
+00:05:45,560 --> 00:05:48,525
+skulle projektet ha fått ett helt annat resultat.
+
+140
+00:05:48,525 --> 00:05:50,570
+Sammanfattningsvis, att samarbeta med
+
+141
+00:05:50,570 --> 00:05:53,270
+alla relevanta parter, ställa sonderande frågor
+
+142
+00:05:53,270 --> 00:05:55,540
+och utmanande antaganden gör
+
+143
+00:05:55,540 --> 00:05:57,010
+det möjligt för affärsanalytikerna att få
+
+144
+00:05:57,010 --> 00:05:59,170
+insikter från olika perspektiv,
+
+145
+00:05:59,170 --> 00:06:01,350
+avslöja dolda utmaningar och
+
+146
+00:06:01,350 --> 00:06:03,470
+förstå den invecklade
+
+147
+00:06:03,470 --> 00:06:04,910
+dynamiken i affärsmiljön.
+
+148
+00:06:04,910 --> 00:06:08,710
+Denna grundliga analys säkerställer att förutfattade uppfattningar
+
+149
+00:06:08,710 --> 00:06:12,850
+eller begränsade synpunkter inte snedvrider identifierade problem.
+
+150
+00:06:12,850 --> 00:06:15,710
+Det fungerar också som en grund för att föreslå
+
+151
+00:06:15,710 --> 00:06:18,690
+lösningar som inte bara är ytliga korrigeringar,
+
+152
+00:06:18,690 --> 00:06:22,710
+men rätt lösningar som löser rätt problem.

@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+Bây giờ chúng ta sẽ nói về Lean Startup, Như chúng ta đã đề cập, các phương pháp
+
+2
+00:00:10,343 --> 00:00:17,517
+quản lý một công ty đã biết mô hình kinh doanh của mình khác với những phương pháp mà chúng ta đã khám phá
+
+3
+00:00:17,517 --> 00:00:26,526
+ra là tốt hơn khi chúng ta khởi nghiệp hoặc khởi nghiệp. Và một phương pháp đã chi phối
+
+4
+00:00:26,559 --> 00:00:35,101
+suy nghĩ của các doanh nhân và là phương pháp mà họ đã sử dụng. các doanh nhân rất thành công.
+
+5
+00:00:35,201 --> 00:00:45,145
+Nó được gọi là Lean Startup. Lean Startup là một phương pháp dựa
+
+6
+00:00:45,245 --> 00:00:52,819
+trên nhiều khái niệm mà trong những năm 80, chúng tôi đã làm việc với các nhà sản xuất Lean Manufacturing, Belt. Và
+
+7
+00:00:52,852 --> 00:00:59,859
+có một nhân vật, tác giả của cuốn sách... nhân tiện, trong phần đọc được đề xuất
+
+8
+00:00:59,893 --> 00:01:06,399
+của khóa học này, chính xác là nhân vật về Lean Startup, được viết bởi Eric Ries, người
+
+9
+00:01:06,733 --> 00:01:12,405
+đưa chúng ta từ cách sử dụng phương pháp này để có thể điều chỉnh phương pháp luận cho một công ty khởi nghiệp
+
+10
+00:01:12,439 --> 00:01:19,345
+chứ không phải là một công ty. Và đó là thử và sai. Vì vậy, chúng ta sẽ phải hiểu khái
+
+11
+00:01:19,379 --> 00:01:25,385
+niệm lặp lại và xoay. Nó sẽ đi theo thị trường, học hỏi từ nó, sửa chữa những gì
+
+12
+00:01:25,552 --> 00:01:34,394
+tôi tin tưởng, quay trở lại. Và theo cách rất tinh gọn, có thể học hỏi và sửa đổi những
+
+13
+00:01:34,694 --> 00:01:40,233
+ý tưởng ban đầu hoặc các giả thuyết ban đầu mà tôi tin rằng doanh nghiệp của mình
+
+14
+00:01:40,266 --> 00:01:49,342
+sẽ thành công. Lean Startup có thể được khái niệm hóa như ba phương pháp
+
+15
+00:01:49,375 --> 00:01:57,317
+trong Lean. Một là một phương pháp do Steve Blank cung cấp, đó là sự phát triển của
+
+16
+00:01:57,350 --> 00:02:05,592
+khách hàng hoặc khám phá khách hàng. Anh ấy nói với chúng tôi rằng trước tiên chúng tôi phải khám phá một khách hàng
+
+17
+00:02:05,625 --> 00:02:11,264
+và xác nhận nó. Đó là nơi mà quá trình tìm kiếm của doanh nhân, sự thử nghiệm của
+
+18
+00:02:11,297 --> 00:02:17,504
+doanh nhân, xuất hiện. Để xây dựng một công ty là thực thi, để có một công ty,
+
+19
+00:02:17,537 --> 00:02:24,677
+bán, bán và bán để trên đường có một công ty. Ngoài ra, một phần của Lean Startup là
+
+20
+00:02:24,677 --> 00:02:29,549
+làm kỹ thuật nhanh nhẹn. Kỹ thuật Agile là có một sản phẩm, nhưng không phải là có
+
+21
+00:02:29,582 --> 00:02:35,588
+sản phẩm cuối cùng để có thể bán nó, mà là học cách tạo ra một sản phẩm tối thiểu khả thi. Và với
+
+22
+00:02:35,622 --> 00:02:40,360
+sản phẩm khả thi này, hãy đưa nó ra thị trường và yêu cầu phản hồi và quay lại để thực
+
+23
+00:02:40,527 --> 00:02:47,200
+hiện các sửa đổi và do đó là một quá trình đi đến, một trục chính, một lần lặp lại
+
+24
+00:02:47,267 --> 00:02:55,108
+để có thể thực sự biết chính xác hơn những gì khách hàng đang tìm kiếm trong một sản phẩm. Và cuối cùng, công
+
+25
+00:02:55,141 --> 00:03:04,684
+cụ tập hợp tất cả các phương pháp luận này là khung vẽ mô hình kinh doanh
+
+26
+00:03:04,717 --> 00:03:10,723
+mà chúng ta đã nói trong phần trước của Osterwalder.
+
+27
+00:03:10,757 --> 00:03:18,565
+Khi chúng tôi sử dụng Le
+
+28
+00:03:18,665 --> 00:03:23,403
+an Satrtup, trước tiên chúng tôi muốn thực hiện xác nhận, để tìm một vấn đề thể hiện một vấn đề với một giải pháp. Đó là những gì chúng tôi gọi là nguồn cấp dữ liệu giải pháp vấn đề, nguồn cấp dữ liệu của giải pháp vấn đề.
+
+29
+00:03:23,836 --> 00:03:30,643
+Và có một vấn đề mà mọi người gặp phải, mà khách hàng của bạn gặp phải, và điều đó có liên quan và
+
+30
+00:03:30,710 --> 00:03:35,315
+điều đó quan trọng với rất nhiều người. Và đó là bước đầu tiên. Trước khi nghĩ về công nghệ, trước khi
+
+31
+00:03:35,348 --> 00:03:41,454
+nghĩ về một sản phẩm hoặc dịch vụ vật lý, chúng ta sẽ yêu vấn đề trước
+
+32
+00:03:41,621 --> 00:03:50,029
+tiên. Và vì điều đó, chúng tôi phải rời khỏi tòa nhà và nói chuyện với nhiều khách hàng của tôi, những người mà tôi nghĩ
+
+33
+00:03:50,029 --> 00:03:58,271
+có vấn đề hoặc nhu cầu đó. Và tôi có giải pháp để giải quyết vấn đề đó. Và ở đây chúng ta bước vào sự
+
+34
+00:03:58,338 --> 00:04:00,106
+đổi mới. Có sự đổi mới.
+
+35
+00:04:04,244 --> 00:04:09,249
+một cái gì đó có thể cải thiện cách vấn đề này đang được giải quyết. Và đó là
+
+36
+00:04:09,249 --> 00:04:14,320
+giai đoạn đầu tiên của quá trình học tập tinh gọn. Để có thể xác nhận nếu có vấn đề
+
+37
+00:04:14,387 --> 00:04:18,925
+và nếu tôi có giải pháp giải quyết vấn đề đó. Khi điều này được xác nhận, chúng tôi đi đến
+
+38
+00:04:18,992 --> 00:04:26,666
+thị trường để xem có sản phẩm nào trong kho hay không. Tôi dám nói rằng... Nhưng trước tiên, xác nhận
+
+39
+00:04:26,699 --> 00:04:34,307
+vấn đề. Thứ hai, tôi dám xây dựng một sản phẩm hoặc một dịch vụ để có thể trình bày nó với
+
+40
+00:04:34,340 --> 00:04:39,812
+khách hàng và học hỏi từ nó. Và điều này được gọi là sự phù hợp với thị trường sản phẩm.
+
+41
+00:04:39,846 --> 00:04:48,688
+Tôi có thể xây dựng một sản phẩm hoặc dịch vụ thực sự giải quyết vấn đề và cung cấp một
+
+42
+00:04:48,721 --> 00:04:56,262
+đề xuất giá trị cho phân khúc khách hàng đó không? Và tôi phải làm điều đó với khái niệm về một
+
+43
+00:04:56,296 --> 00:05:08,641
+sản phẩm khả thi. Tôi xây dựng một cái gì đó là một lối tắt để tìm hiểu nhanh hơn và rẻ hơn về những gì khách hàng
+
+44
+00:05:08,775 --> 00:05:16,316
+muốn. Vì vậy, với phương pháp này, Thị trường Sản phẩm phù hợp với việc kết hợp sản phẩm tối thiểu khả thi,
+
+45
+00:05:16,349 --> 00:05:23,289
+không hơn là một sản phẩm đơn giản có một số đề xuất giá trị và tôi trình bày cho
+
+46
+00:05:23,289 --> 00:05:29,395
+khách hàng để từ đó chúng tôi có thể bắt đầu cải thiện nó và tìm ra sản phẩm hoặc dịch vụ
+
+47
+00:05:29,429 --> 00:05:35,702
+mà anh ta muốn. Đó là phần thứ hai của phương pháp luận. Sau đó, một khi tôi có sản phẩm
+
+48
+00:05:35,735 --> 00:05:40,406
+và khách hàng cho tôi biết nó ở đâu, tôi muốn mua nó ở đâu, sau đó khi tôi đã có nó,
+
+49
+00:05:41,874 --> 00:05:47,647
+tôi có thể bắt đầu xác nhận cuối cùng về mô hình kinh doanh. Nếu có một
+
+50
+00:05:47,647 --> 00:05:57,156
+mô hình kinh doanh phù hợp, nói cách khác, nếu tôi có thể kiếm được tiền và tôi có thể tạo ra một doanh nghiệp bền vững kịp thời.
+
+51
+00:05:59,192 --> 00:06:05,398
+Và chúng tôi gọi phần này là mô hình kinh doanh phù hợp. Và làm thế nào để chúng ta làm tất cả điều này? Chúng tôi có, nó không được
+
+52
+00:06:05,431 --> 00:06:09,635
+thực hiện với các tìm kiếm của Google, nó không được thực hiện với các tìm kiếm trên internet. Nó được thực hiện bên ngoài tòa nhà.
+
+53
+00:06:09,669 --> 00:06:16,008
+Tôi phải ra ngoài ở mọi giai đoạn, bên ngoài tòa nhà, để nói chuyện với mọi người, với các phân khúc khách hàng,
+
+54
+00:06:16,042 --> 00:06:23,950
+với con người, cả để xác nhận vấn đề của tôi, để xác nhận xem tôi có giải pháp hay không,
+
+55
+00:06:24,384 --> 00:06:31,991
+để xác nhận khi tôi xây dựng một sản phẩm tối thiểu khả thi, nếu nó có các đặc điểm mà khách hàng
+
+56
+00:06:32,058 --> 00:06:38,364
+đang yêu cầu, để xác nhận xem có thị trường hay không. và cuối cùng để xác nhận xem tôi có kiếm
+
+57
+00:06:38,531 --> 00:06:43,069
+tiền với ý tưởng kinh doanh này hay không. Vì vậy, đó là ba giai đoạn. Hãy nhớ rằng sản phẩm thị trường phù hợp với
+
+58
+00:06:43,102 --> 00:06:51,077
+giải pháp vấn đề phù hợp và mô hình kinh doanh phù hợp. Làm thế nào để tôi làm điều đó? rời khỏi tòa nhà,
+
+59
+00:06:51,110 --> 00:06:56,582
+tiến hành phỏng vấn. Và bạn cũng cần có một cấu trúc để thực hiện các cuộc phỏng vấn này. Lên kế hoạch
+
+60
+00:06:56,582 --> 00:07:02,321
+cho cuộc phỏng vấn, thực hiện cuộc phỏng vấn, và một khi bạn có dữ liệu, bạn quay trở
+
+61
+00:07:02,388 --> 00:07:08,594
+lại tòa nhà, giải thích nó và bắt đầu sửa đổi các giả thuyết ban đầu mà bạn đã có. Bạn
+
+62
+00:07:08,628 --> 00:07:18,438
+đã viết chúng ở đâu? Trong khung vẽ mô hình kinh doanh của bạn. Vì vậy, đây là một bản tóm tắt về cách chúng ta sống trong Lean Startups.
+
+63
+00:07:18,671 --> 00:07:24,377
+và những gì chúng tôi đã phát hiện ra là với phương pháp này, chúng tôi giảm
+
+64
+00:07:24,377 --> 00:07:25,244
+xác suất thất bại.

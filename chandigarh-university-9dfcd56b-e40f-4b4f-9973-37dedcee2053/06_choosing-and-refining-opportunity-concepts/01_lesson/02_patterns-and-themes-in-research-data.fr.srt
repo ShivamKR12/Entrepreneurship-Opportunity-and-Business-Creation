@@ -1,0 +1,203 @@
+1
+00:00:01,240 --> 00:00:02,320
+Bon retour.
+
+2
+00:00:02,320 --> 00:00:06,440
+Je m'appelle Michael et vous vous souvenez peut-être de moi dès le premier cours du programme.
+
+3
+00:00:06,440 --> 00:00:09,510
+Dans cette vidéo, je vais aider votre professeur,
+
+4
+00:00:09,510 --> 00:00:14,140
+Jason, en lui présentant les prochaines étapes du traitement des données issues de l'étude d'utilisabilité.
+
+5
+00:00:14,140 --> 00:00:18,667
+Vous avez maintenant appris à rassembler toutes les données de vos recherches en un seul endroit
+
+6
+00:00:18,667 --> 00:00:22,340
+et à les organiser de manière à ce qu'elles soient faciles à comprendre.
+
+7
+00:00:22,340 --> 00:00:24,934
+Il est maintenant temps de trouver des thèmes dans ces données.
+
+8
+00:00:24,934 --> 00:00:28,840
+Pour cela, nous allons nous poser deux questions clés.
+
+9
+00:00:28,840 --> 00:00:32,997
+Quels modèles courants avez-vous identifiés dans les données que vous avez collectées et
+
+10
+00:00:32,997 --> 00:00:35,551
+que vous ont-ils appris sur la conception du produit ?
+
+11
+00:00:36,740 --> 00:00:38,340
+Pour identifier des thèmes ?
+
+12
+00:00:38,340 --> 00:00:41,840
+Le meilleur point de départ est d'utiliser votre diagramme des affinités.
+
+13
+00:00:41,840 --> 00:00:46,398
+Comme nous l'avons vu dans une vidéo précédente, les diagrammes d'audience d'affinité vous aident à
+
+14
+00:00:46,398 --> 00:00:51,740
+organiser les données des feuilles de calcul de prise de notes en grands groupes ou modèles.
+
+15
+00:00:51,740 --> 00:00:56,840
+Nous utilisons des notes autocollantes colorées pour créer des représentations visuelles de ces motifs.
+
+16
+00:00:56,840 --> 00:01:01,495
+Après avoir créé votre diagramme des affinités, prenez le temps d'observer quelles
+
+17
+00:01:01,495 --> 00:01:04,769
+notes autocollantes ont été regroupées en catégories. Les
+
+18
+00:01:04,769 --> 00:01:09,588
+zones du diagramme des affinités comportant plusieurs notes autocollantes
+
+19
+00:01:09,588 --> 00:01:12,761
+représentent généralement un motif, puis chaque motif devient un thème.
+
+20
+00:01:14,140 --> 00:01:19,068
+Examinons le diagramme des affinités des applications de promenade pour chiens créé à partir de notre étude d'utilisabilité.
+
+21
+00:01:19,068 --> 00:01:22,060
+Cinq participants ont rejoint l'étude. La
+
+22
+00:01:22,060 --> 00:01:27,440
+recherche de groupes de trois à cinq notes autocollantes est donc un bon point de départ.
+
+23
+00:01:27,440 --> 00:01:30,231
+Il y a trois notes autocollantes dans la section de planification sur
+
+24
+00:01:30,231 --> 00:01:32,240
+le côté gauche de la carte.
+
+25
+00:01:32,240 --> 00:01:37,535
+Celles-ci sont liées à la réservation, aux promenades de chiens récurrentes ou à des sessions multiples.
+
+26
+00:01:37,535 --> 00:01:41,140
+Sur cette base, nous avons identifié notre premier modèle.
+
+27
+00:01:41,140 --> 00:01:42,215
+Continuons.
+
+28
+00:01:42,215 --> 00:01:45,819
+Nous allons maintenant consulter le diagramme des affinités pour la réservation
+
+29
+00:01:45,819 --> 00:01:51,040
+et voir les tâches associées dans le coin supérieur droit de la carte d'affinité.
+
+30
+00:01:51,040 --> 00:01:55,162
+Ces tâches se trouvaient à la fin du parcours utilisateur et nous avons un autre groupe de
+
+31
+00:01:55,162 --> 00:02:00,540
+quatre notes autocollantes liées aux frustrations liées à l'absence de page de confirmation.
+
+32
+00:02:00,540 --> 00:02:03,237
+Maintenant que nous avons deux modèles clairs,
+
+33
+00:02:03,237 --> 00:02:06,370
+comment transformer ces informations en thèmes ?
+
+34
+00:02:06,370 --> 00:02:11,124
+Nous devons réfléchir à ce que ces modèles nous apprennent sur la conception des produits.
+
+35
+00:02:11,124 --> 00:02:16,030
+Commencez par extraire les données du modèle, puis développez-le.
+
+36
+00:02:16,030 --> 00:02:20,730
+Le meilleur moyen d'y parvenir est de relier le modèle à l'expérience de l'utilisateur.
+
+37
+00:02:20,730 --> 00:02:26,540
+Par exemple, le premier modèle consiste à pouvoir réserver un promeneur de chiens à plusieurs reprises.
+
+38
+00:02:26,540 --> 00:02:28,340
+Notre thème pourrait donc être.
+
+39
+00:02:28,340 --> 00:02:32,875
+La plupart des participants pensent que le fait de pouvoir effectuer une réservation récurrente
+
+40
+00:02:32,875 --> 00:02:34,551
+leur offrirait plus d'options sur l'application.
+
+41
+00:02:35,810 --> 00:02:37,340
+Essayons-en un autre.
+
+42
+00:02:37,340 --> 00:02:41,618
+La deuxième tendance observée pour quatre participants sur cinq était la
+
+43
+00:02:41,618 --> 00:02:45,761
+surprise qu'il n'y ait pas de page de confirmation avant de terminer le paiement.
+
+44
+00:02:46,840 --> 00:02:48,840
+Notre thème principal pourrait donc être.
+
+45
+00:02:48,840 --> 00:02:51,574
+La plupart des participants souhaitent confirmer les détails de
+
+46
+00:02:51,574 --> 00:02:54,740
+la séance de promenade pour chiens avant de réserver.
+
+47
+00:02:54,740 --> 00:02:58,361
+Grâce à l'organisation de nos données dans le diagramme des affinités
+
+48
+00:02:58,361 --> 00:03:00,840
+, nous pouvons identifier rapidement les thèmes.
+
+49
+00:03:00,840 --> 00:03:05,040
+C'est l'un des grands avantages de la création de diagrammes d'audience d'affinité. À l'
+
+50
+00:03:05,040 --> 00:03:08,540
+heure actuelle, vous savez comment trouver des thèmes dans les données.
+
+51
+00:03:08,540 --> 00:03:13,360
+Ensuite, nous apprendrons comment trouver des informations en fonction des thèmes que vous identifiez

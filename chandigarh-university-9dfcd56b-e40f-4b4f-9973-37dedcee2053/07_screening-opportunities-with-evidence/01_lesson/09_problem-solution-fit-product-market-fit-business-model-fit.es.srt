@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+Ahora hablaremos de Lean Startup, como ya hemos mencionado, las metodologías
+
+2
+00:00:10,343 --> 00:00:17,517
+para gestionar una empresa que ya conoce su modelo de negocio son diferentes
+
+3
+00:00:17,517 --> 00:00:26,526
+a las que ahora hemos descubierto que son mejores cuando emprendemos un emprendimiento o una startup. Y una metodología que ha dominado
+
+4
+00:00:26,559 --> 00:00:35,101
+el pensamiento de los emprendedores y es la que han utilizado. Emprendedores muy exitosos.
+
+5
+00:00:35,201 --> 00:00:45,145
+Ha sido esta que se llama Lean Startup. Lean Startup es una metodología que se
+
+6
+00:00:45,245 --> 00:00:52,819
+basa en muchos conceptos con los que en los años 80 trabajamos con Lean Manufacturing, fabricantes de correas. Y
+
+7
+00:00:52,852 --> 00:00:59,859
+había un personaje, el autor del libro... que por cierto está en la lectura recomendada
+
+8
+00:00:59,893 --> 00:01:06,399
+de este curso, es precisamente el de Lean Startup, escrito por Eric Ries, que
+
+9
+00:01:06,733 --> 00:01:12,405
+nos lleva desde cómo utilizar esta metodología para poder adaptar la metodología a una startup
+
+10
+00:01:12,439 --> 00:01:19,345
+y no a una empresa. Y eso es prueba y error. Así que vamos a tener que entender el concepto
+
+11
+00:01:19,379 --> 00:01:25,385
+de iteraciones y pivotes. Es dejarse llevar por el mercado, aprender de él, corregir lo que
+
+12
+00:01:25,552 --> 00:01:34,394
+creía, volver atrás. Y de una manera muy ágil, poder aprender y modificar
+
+13
+00:01:34,694 --> 00:01:40,233
+las ideas iniciales o las hipótesis iniciales con las que creía que mi negocio
+
+14
+00:01:40,266 --> 00:01:49,342
+tendría éxito. El Lean Startup puede conceptualizarse como tres metodologías
+
+15
+00:01:49,375 --> 00:01:57,317
+dentro del Lean. Una es una metodología proporcionada por Steve Blank, que es
+
+16
+00:01:57,350 --> 00:02:05,592
+el desarrollo del cliente o el descubrimiento del cliente. Nos dice que primero debemos descubrir un cliente
+
+17
+00:02:05,625 --> 00:02:11,264
+y validarlo. Ahí es donde
+
+18
+00:02:11,297 --> 00:02:17,504
+entra en juego el proceso de búsqueda del emprendedor, la experimentación del emprendedor. Construir una empresa que es la ejecución, tener una empresa, vender,
+
+19
+00:02:17,537 --> 00:02:24,677
+vender y vender para estar en camino de tener una empresa. Además, parte del Lean Startup consiste en
+
+20
+00:02:24,677 --> 00:02:29,549
+hacer ingeniería ágil. La ingeniería ágil consiste en tener un producto, pero no en tener el
+
+21
+00:02:29,582 --> 00:02:35,588
+producto final para poder venderlo, sino en aprender a crear un producto mínimo viable. Y con
+
+22
+00:02:35,622 --> 00:02:40,360
+este producto viable, llevarlo al mercado, solicitar comentarios y volver para
+
+23
+00:02:40,527 --> 00:02:47,200
+hacer modificaciones y, por lo tanto, un proceso de ir y venir, un pivote, una iteración
+
+24
+00:02:47,267 --> 00:02:55,108
+para poder saber realmente con mayor precisión lo que un cliente busca en un producto. Y, por último, la
+
+25
+00:02:55,141 --> 00:03:04,684
+herramienta que reúne todas estas dos metodologías es el
+
+26
+00:03:04,717 --> 00:03:10,723
+lienzo del modelo de negocio del que hablamos en la sección anterior de Osterwalder.
+
+27
+00:03:10,757 --> 00:03:18,565
+Cuando utilizamos Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Startup, primero queremos hacer una validación, para encontrar un problema que encarne un problema con una solución. Eso es lo que llamamos el feed de la solución del problema, el feed de la solución del problema.
+
+29
+00:03:23,836 --> 00:03:30,643
+Y hay un problema que tiene la gente, que tiene tu cliente, y que es relevante y que
+
+30
+00:03:30,710 --> 00:03:35,315
+le importa a mucha gente. Y ese es el primer paso. Antes de pensar en la tecnología, antes de
+
+31
+00:03:35,348 --> 00:03:41,454
+pensar en un producto o servicio físico,
+
+32
+00:03:41,621 --> 00:03:50,029
+primero nos vamos a enamorar del problema. Y para eso tenemos que salir del edificio y hablar con muchos de mis clientes que creo
+
+33
+00:03:50,029 --> 00:03:58,271
+que tienen ese problema o necesidad. Y tengo la solución para resolver ese problema. Y aquí entramos en
+
+34
+00:03:58,338 --> 00:04:00,106
+la innovación. Hay innovación.
+
+35
+00:04:04,244 --> 00:04:09,249
+algo que pueda mejorar la forma en que este problema se está resolviendo actualmente. Y esa es la
+
+36
+00:04:09,249 --> 00:04:14,320
+primera etapa del proceso de aprendizaje eficiente. Para poder validar si hay un problema
+
+37
+00:04:14,387 --> 00:04:18,925
+y si tengo la solución que resuelve ese problema. Una vez validado, vamos al
+
+38
+00:04:18,992 --> 00:04:26,666
+mercado para ver si hay un producto en stock. Me atrevo a decir que... Pero primero, validar
+
+39
+00:04:26,699 --> 00:04:34,307
+el problema. En segundo lugar, me atrevo a construir un producto o un servicio para poder presentárselo al
+
+40
+00:04:34,340 --> 00:04:39,812
+cliente y aprender de él. Y esto se denomina adaptación del producto al mercado.
+
+41
+00:04:39,846 --> 00:04:48,688
+¿Puedo crear un producto o un servicio que realmente resuelva el problema y ofrezca una
+
+42
+00:04:48,721 --> 00:04:56,262
+propuesta de valor a ese segmento del cliente? Y tengo que hacerlo con el concepto de un
+
+43
+00:04:56,296 --> 00:05:08,641
+producto viable. Construyo algo que es un atajo para aprender de forma más rápida y económica sobre lo que
+
+44
+00:05:08,775 --> 00:05:16,316
+quiere un cliente. Así que con esta metodología, el mercado de productos encaja incorporando el producto mínimo viable,
+
+45
+00:05:16,349 --> 00:05:23,289
+que no es más que un producto simple que tiene alguna propuesta de valor y que presento
+
+46
+00:05:23,289 --> 00:05:29,395
+al cliente para que a partir de ahí podamos empezar a mejorarlo y encontrar el producto o servicio
+
+47
+00:05:29,429 --> 00:05:35,702
+que desea. Esta es la segunda parte de la metodología. Más adelante, una vez que tenga
+
+48
+00:05:35,735 --> 00:05:40,406
+el producto y los clientes me digan dónde está, dónde quiero comprarlo, cuando ya lo tenga,
+
+49
+00:05:41,874 --> 00:05:47,647
+puedo empezar a hacer la validación final del modelo de negocio. Si hay un
+
+50
+00:05:47,647 --> 00:05:57,156
+modelo de negocio adecuado, en otras palabras, si puedo ganar dinero y hacer un negocio sostenible a tiempo.
+
+51
+00:05:59,192 --> 00:06:05,398
+Y a esta parte la denominamos adaptación del modelo de negocio. ¿Y cómo hacemos todo esto? Lo hemos hecho, no se
+
+52
+00:06:05,431 --> 00:06:09,635
+hace con las búsquedas en Google, no se hace con las búsquedas en Internet. Se hace fuera del edificio.
+
+53
+00:06:09,669 --> 00:06:16,008
+Tengo que salir en cada etapa, fuera del edificio, para hablar con la gente, con segmentos de clientes,
+
+54
+00:06:16,042 --> 00:06:23,950
+con humanos, con seres humanos, tanto para validar mi problema, para validar si tengo la solución,
+
+55
+00:06:24,384 --> 00:06:31,991
+para validar cuándo construyo un producto mínimo viable, si tiene las características que un cliente
+
+56
+00:06:32,058 --> 00:06:38,364
+pide, para validar si hay un mercado y, finalmente, para validar si voy a ganar
+
+57
+00:06:38,531 --> 00:06:43,069
+dinero con esta idea de negocio. Así que esas son las tres etapas. Recuerde que el producto del mercado se ajusta
+
+58
+00:06:43,102 --> 00:06:51,077
+al problema, la solución al problema y el modelo de negocio. ¿Cómo lo hago? salir del edificio,
+
+59
+00:06:51,110 --> 00:06:56,582
+realizar entrevistas. Y también necesitas tener una estructura para hacer estas entrevistas. Planifica
+
+60
+00:06:56,582 --> 00:07:02,321
+la entrevista, consigue la entrevista, realiza la entrevista y, una vez que tengas los datos, regresas
+
+61
+00:07:02,388 --> 00:07:08,594
+al edificio, los interpretas y comienzas a modificar las hipótesis iniciales que tenías. ¿Dónde
+
+62
+00:07:08,628 --> 00:07:18,438
+los escribiste? En el lienzo de su modelo de negocio. Así que este es un resumen de cómo vivimos las Lean Startups.
+
+63
+00:07:18,671 --> 00:07:24,377
+y lo que hemos descubierto es que con esta metodología disminuimos la
+
+64
+00:07:24,377 --> 00:07:25,244
+probabilidad de fracaso.

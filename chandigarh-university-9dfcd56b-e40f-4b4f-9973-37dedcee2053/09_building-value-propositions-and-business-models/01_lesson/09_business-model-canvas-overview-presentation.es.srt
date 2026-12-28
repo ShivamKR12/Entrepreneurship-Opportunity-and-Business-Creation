@@ -1,0 +1,694 @@
+1
+00:00:00,500 --> 00:00:05,000
+Bienvenido y gracias por registrarte en
+el Lienzo del Modelo de Negocio, 
+
+2
+00:00:05,000 --> 00:00:07,490
+una herramienta para
+emprendedores e innovadores.
+
+3
+00:00:07,490 --> 00:00:09,300
+De nuevo, soy Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Ya nos hemos conocido
+en el vídeo de introducción.
+
+5
+00:00:11,870 --> 00:00:15,120
+Tengo el placer y el privilegio
+de ser tu profesor principal.
+
+6
+00:00:16,280 --> 00:00:19,670
+Como ya hemos comentado,
+este programa es un curso 
+
+7
+00:00:19,670 --> 00:00:21,900
+basado en un proyecto.
+
+8
+00:00:21,900 --> 00:00:26,850
+Eso quiere decir que estaremos tanto
+aprendiendo como haciendo cosas.
+
+9
+00:00:26,850 --> 00:00:27,580
+Así que manos a la obra.
+
+10
+00:00:30,700 --> 00:00:34,320
+El punto de partida de una discusión
+sobre desarrollo de modelos de negocio
+
+11
+00:00:34,320 --> 00:00:37,389
+es tener un concepto compartido
+sobre lo que es un modelo de negocio.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder e Yves Pigneur,
+autores del best seller
+
+13
+00:00:42,880 --> 00:00:47,800
+"Generación de modelos de negocio", 
+lo definen como la racionalización
+
+14
+00:00:47,800 --> 00:00:52,450
+de la forma en la que una organización
+crea, proporciona y captura el valor.
+
+15
+00:00:52,450 --> 00:00:54,920
+Déjame repetir eso.
+
+16
+00:00:54,920 --> 00:00:59,810
+Un modelo de negocio es
+la racionalización de la forma
+
+17
+00:00:59,810 --> 00:01:01,550
+en la que una organización crea,
+proporciona y captura el valor.
+
+18
+00:01:04,730 --> 00:01:08,750
+Creen que la mejor de describir un modelo
+de negocio es por medio de nueve
+
+19
+00:01:08,750 --> 00:01:11,660
+bloques básicos que muestran
+
+20
+00:01:11,660 --> 00:01:15,940
+cómo una compañía piensa
+conseguir clientes y obtener beneficios.
+
+21
+00:01:15,940 --> 00:01:19,520
+Esa es la razón por la que inventaron
+el lienzo del modelo de negocio.
+
+22
+00:01:20,550 --> 00:01:26,230
+El primer módulo empieza con una descripción
+del programa y las tareas del proyecto.
+
+23
+00:01:26,230 --> 00:01:29,810
+Después hablaremos brevemente
+de los nueve bloques y
+
+24
+00:01:29,810 --> 00:01:32,870
+terminaremos con la explicación
+de tus tareas prácticas.
+
+25
+00:01:35,170 --> 00:01:37,760
+Así que comencemos con el final en mente.
+
+26
+00:01:37,760 --> 00:01:40,510
+Vamos a hablar
+de las tareas.
+
+27
+00:01:40,510 --> 00:01:45,230
+Al final de este programa, tendrás
+los conocimientos y capacidades para completar
+
+28
+00:01:45,230 --> 00:01:50,260
+un lienzo de modelo de negocio de
+una página, un requisito de este programa.
+
+29
+00:01:51,280 --> 00:01:57,660
+Y también una corta presentación en vídeo
+que explique tu nuevo modelo de negocio.
+
+30
+00:01:57,660 --> 00:02:01,680
+Esta segunda tarea es opcional,
+pero altamente recomendada.
+
+31
+00:02:01,680 --> 00:02:04,940
+Hablaremos de estas tareas
+más adelante en el programa.
+
+32
+00:02:08,720 --> 00:02:13,700
+Ahora, echemos un vistazo al proceso que
+vamos a seguir para realizar las tareas.
+
+33
+00:02:15,170 --> 00:02:18,110
+Antes incluso de iniciar el paso 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+debemos identificar el reto
+que queremos abordar o resolver. 
+
+35
+00:02:23,070 --> 00:02:27,880
+Con ese reto en mente,
+el paso 1 será seleccionar la idea
+
+36
+00:02:27,880 --> 00:02:31,460
+que tiene la mayor oportunidad de
+abordar el reto o solucionar el problema.
+
+37
+00:02:31,460 --> 00:02:35,550
+Para el propósito de este programa,
+emplearemos nuestra experiencia e
+
+38
+00:02:35,550 --> 00:02:37,110
+intuición para seleccionar la idea.
+
+39
+00:02:38,250 --> 00:02:41,340
+Y, por favor, recuerda
+que habrá cientos o 
+
+40
+00:02:41,340 --> 00:02:44,510
+miles de personas que también
+estarán siguiendo este programa.
+
+41
+00:02:44,510 --> 00:02:46,990
+Si quieres mantener
+tu idea en secreto,
+
+42
+00:02:46,990 --> 00:02:51,970
+quizá prefieras escoger una
+idea de práctica para el curso.
+
+43
+00:02:51,970 --> 00:02:52,870
+Esa decisión te la dejamos a ti.
+
+44
+00:02:54,608 --> 00:02:57,746
+En el paso 2, construiremos
+juntos el modelo
+
+45
+00:02:57,746 --> 00:03:03,630
+empleando como guía el lienzo del modelo
+de negocio y sus nueve bloques.
+
+46
+00:03:03,630 --> 00:03:09,100
+Como ya he mencionado, esta será
+tu principal tarea para el proyecto.
+
+47
+00:03:09,100 --> 00:03:13,590
+Por último, en el paso 3, usaremos
+el lienzo del modelo de negocio 
+
+48
+00:03:13,590 --> 00:03:18,180
+para contra la historia de por qué
+nuestra idea es importante,
+
+49
+00:03:18,180 --> 00:03:20,790
+cómo será implementada
+
+50
+00:03:20,790 --> 00:03:26,750
+y qué recursos vamos a necesitar
+para transformarla en una realidad rentable.
+
+51
+00:03:29,350 --> 00:03:31,930
+De acuerdo, vamos a resumir
+los nueve bloques de forma breve.
+
+52
+00:03:36,050 --> 00:03:41,200
+Los expertos recomiendan empezar
+por los segmentos de clientes.
+
+53
+00:03:41,200 --> 00:03:45,220
+Así que juntos identificaremos y haremos
+una lista de los segmentos de clientes.
+
+54
+00:03:45,220 --> 00:03:48,710
+Normalmente la lista tendrá entre
+cinco y siete segmentos de clientes.
+
+55
+00:03:48,710 --> 00:03:50,750
+Sin embargo, para el
+propósito de este programa,
+
+56
+00:03:50,750 --> 00:03:53,930
+te recomiendo que escojas
+un único segmento de clientes.
+
+57
+00:03:53,930 --> 00:03:56,450
+que utilizaremos para el
+proyecto del lienzo de negocio.
+
+58
+00:03:58,160 --> 00:04:01,720
+El bloque número 2
+son las propuestas de valor,
+
+59
+00:04:01,720 --> 00:04:05,220
+Lo mejor es completar este
+bloque el siguiente.
+
+60
+00:04:05,220 --> 00:04:09,180
+Debemos determinar qué valor
+que podamos crear y proporcionar
+
+61
+00:04:09,180 --> 00:04:12,590
+será el más importante para
+ese segmento de clientes.
+
+62
+00:04:14,360 --> 00:04:15,670
+Canales.
+
+63
+00:04:15,670 --> 00:04:18,560
+Debemos determinar cómo
+nos vamos a comunicar y
+
+64
+00:04:18,560 --> 00:04:21,469
+proporcionar las propuestas de
+valor al segmento de clientes.
+
+65
+00:04:24,050 --> 00:04:27,980
+El bloque 4, las relaciones
+con los clientes.
+
+66
+00:04:27,980 --> 00:04:29,750
+Estas son críticas.
+
+67
+00:04:29,750 --> 00:04:33,480
+Cómo podemos establecer relaciones
+auténticas con los clientes y
+
+68
+00:04:33,480 --> 00:04:37,020
+socios estratégicos que lleven
+a una profunda confianza y lealtad.
+
+69
+00:04:39,200 --> 00:04:41,270
+Flujos de ingresos.
+
+70
+00:04:41,270 --> 00:04:45,560
+Esto es lo que queremos decir con
+capturar el valor que creamos y ofrecemos.
+
+71
+00:04:45,560 --> 00:04:48,460
+¿Cómo generar una cantidad razonable
+de beneficios por nuestros esfuerzos?
+
+72
+00:04:50,040 --> 00:04:52,830
+Bloque número 6, recursos clave.
+
+73
+00:04:53,830 --> 00:04:57,010
+Este bloque se centra en los
+activos que vamos a necesitar
+
+74
+00:04:57,010 --> 00:04:59,880
+para proporcionar las propuestas de valor.
+
+75
+00:04:59,880 --> 00:05:03,300
+Los recursos clave normalmente
+corresponden a cuatro categorías.
+
+76
+00:05:03,300 --> 00:05:07,099
+físicos, humanos, intelectuales y financieros.
+
+77
+00:05:09,810 --> 00:05:12,200
+Lo siguiente son las actividades clave.
+
+78
+00:05:12,200 --> 00:05:17,680
+Son las acciones más importantes
+que una compañía realiza para operar.
+
+79
+00:05:17,680 --> 00:05:21,900
+Normalmente incluyen operaciones,
+producción, marketing y ventas,
+
+80
+00:05:21,900 --> 00:05:24,340
+y administración financiera.
+
+81
+00:05:28,480 --> 00:05:30,240
+Asociaciones clave.
+
+82
+00:05:30,240 --> 00:05:33,030
+Este bloque es muy importante.
+
+83
+00:05:33,030 --> 00:05:38,270
+Las asociaciones se han convertido
+en el pilar de la mayoría de modelos.
+
+84
+00:05:38,270 --> 00:05:42,059
+Normalmente incluyen alianzas
+estratégicas entre no competidores,
+
+85
+00:05:43,090 --> 00:05:48,420
+joint ventures, o más recientemente,
+la co-creación de valor con tus clientes.
+
+86
+00:05:51,010 --> 00:05:54,900
+Y el último, pero no el menos
+importante, es la estructura de costes.
+
+87
+00:05:54,900 --> 00:05:59,190
+Necesitaremos identificar todos
+los costes relacionados con crear
+
+88
+00:05:59,190 --> 00:06:03,880
+y proporcionar el valor para el cliente
+que prometemos en nuestro modelo.
+
+89
+00:06:06,793 --> 00:06:11,641
+Ahora vamos a hablar sobre las tareas
+que deberás completar como
+
+90
+00:06:11,641 --> 00:06:12,921
+parte del módulo 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Primero, en el área de discusiones,
+te pediremos que respondas a la pregunta:
+
+92
+00:06:17,710 --> 00:06:22,575
+¿Qué es lo más importante que he
+aprendido con el vídeo animado
+
+93
+00:06:22,575 --> 00:06:25,100
+"De la idea de negocio al modelo de negocio"?
+
+94
+00:06:26,140 --> 00:06:30,410
+De nuevo, ese vídeo se titula "De la idea
+de negocio al modelo de negocio".
+
+95
+00:06:30,410 --> 00:06:36,850
+Y, como los otros de la serie de seis,
+ha sido producido por Strategyzer
+
+96
+00:06:36,850 --> 00:06:41,800
+y puesto a nuestra disposición gracias a
+la generosidad de la Copemen Foundation.
+
+97
+00:06:41,800 --> 00:06:44,650
+Es posible que ya hayas
+completado esta tarea; si no,
+
+98
+00:06:44,650 --> 00:06:48,120
+vuelve al paso uno, mira ese vídeo y
+
+99
+00:06:48,120 --> 00:06:49,500
+responde a la pregunta
+"¿Qué he aprendido?".
+
+100
+00:06:50,870 --> 00:06:57,110
+Después, tu trabajo consiste en resolver
+lo que yo llamo "tareas prácticas".
+
+101
+00:06:57,110 --> 00:07:00,810
+La tarea número uno es
+identificar tu reto.
+
+102
+00:07:00,810 --> 00:07:03,260
+¿Qué reto o problema
+quieres resolver?
+
+103
+00:07:04,390 --> 00:07:08,840
+Y es importante recordar
+que la investigación nos dice
+
+104
+00:07:08,840 --> 00:07:11,460
+que los emprendedores e
+innovadores con más exito
+
+105
+00:07:11,460 --> 00:07:16,870
+escogen un reto por el que 
+sienten una profunda pasión.
+
+106
+00:07:16,870 --> 00:07:19,710
+Así que es posible que quieras pensar
+sobre ello en esta fase, quizá incluso
+
+107
+00:07:19,710 --> 00:07:24,180
+pulsa el botón de pausa y piensa por unos
+minutos en qué crees realmente.
+
+108
+00:07:24,180 --> 00:07:26,280
+Sobre qué reto te sientes apasionado.
+
+109
+00:07:29,010 --> 00:07:31,310
+Una vez que hayas completado esa tarea,
+
+110
+00:07:31,310 --> 00:07:35,260
+la número 2 es escribir la
+declaración del reto.
+
+111
+00:07:36,710 --> 00:07:42,130
+Debes escribir una declaración
+del reto en una sola frase.
+
+112
+00:07:42,130 --> 00:07:45,210
+Esto te servirá de guía para construir
+el lienzo del modelo de negocio.
+
+113
+00:07:46,540 --> 00:07:49,269
+Como ya he recomendado,
+para el propósito de este curso,
+
+114
+00:07:50,410 --> 00:07:53,930
+yo recomendaría que formules tu
+declaración como una pregunta.
+
+115
+00:07:53,930 --> 00:07:54,950
+Del tipo, ¿cómo podemos...?
+
+116
+00:07:54,950 --> 00:07:58,420
+Y te daré un ejemplo
+en la próxima diapositiva.
+
+117
+00:08:00,490 --> 00:08:04,420
+Y la tarea 3 consiste en
+identificar tu idea o
+
+118
+00:08:04,420 --> 00:08:05,500
+tu prototipo de solución.
+
+119
+00:08:05,500 --> 00:08:09,900
+Para este programa de Coursera,
+por favor, emplea tu experiencia
+
+120
+00:08:09,900 --> 00:08:12,619
+e intuición para seleccionar
+una idea preliminar.
+
+121
+00:08:13,830 --> 00:08:17,970
+Pero, como muchos emprendedores saben,
+en el mundo real, normalmente pasarás
+
+122
+00:08:17,970 --> 00:08:22,750
+mucho tiempo analizando
+antes de escoger tu idea.
+
+123
+00:08:22,750 --> 00:08:24,220
+Pero para el propósito de este curso,
+
+124
+00:08:24,220 --> 00:08:26,630
+simplemente escoge una idea
+que creas que funciona.
+
+125
+00:08:33,360 --> 00:08:37,855
+Y ya que debes completar el proyecto
+como parte de este curso,
+
+126
+00:08:37,855 --> 00:08:41,340
+he pensado que eso solo sería justo
+si yo completo un proyecto también.
+
+127
+00:08:42,980 --> 00:08:46,190
+Como he mencionado en la introducción,
+
+128
+00:08:46,190 --> 00:08:51,210
+la Kennesaw State University, donde
+trabajo, tiene 34.000 estudiantes y
+
+129
+00:08:51,210 --> 00:08:54,470
+somos una de las universidades de más
+rápido crecimiento en Estados Unidos.
+
+130
+00:08:56,350 --> 00:08:58,520
+¿Qué nos apasiona?
+
+131
+00:08:58,520 --> 00:09:04,120
+Proporcionar conocimiento y
+capacidades prácticas
+
+132
+00:09:04,120 --> 00:09:04,930
+para el mundo laboral.
+
+133
+00:09:06,790 --> 00:09:07,720
+¿Cuál es nuestro reto?
+
+134
+00:09:08,980 --> 00:09:13,729
+Con tantos alumnos y un número limitado
+de asesores de planificación de carrera,
+
+135
+00:09:15,020 --> 00:09:20,190
+¿cómo podemos ayudar de forma efectiva
+a que cada año 34.000 alumnos
+
+136
+00:09:20,190 --> 00:09:23,220
+encuentren los trabajos
+y las carreras de sus sueños?
+
+137
+00:09:26,420 --> 00:09:28,410
+¿Cuál es nuestra idea preliminar?
+
+138
+00:09:29,800 --> 00:09:34,990
+Queremos desarrollar un programa móvil
+de formación sobre aptitud para carreras con
+
+139
+00:09:34,990 --> 00:09:40,190
+investigación validada, y capacidades
+de planificación de carrera, empleando una
+
+140
+00:09:40,190 --> 00:09:46,070
+innovadora plataforma de gamificación que
+incluirá asesores de carrera online.
+
+141
+00:09:46,070 --> 00:09:47,400
+Esta es nuestra idea preliminar.
+
+142
+00:09:49,960 --> 00:09:52,560
+De acuerdo, ahora es tu turno.
+
+143
+00:09:52,560 --> 00:09:56,550
+En la siguiente sección, la revisión
+entre compañeros, tu tarea será
+
+144
+00:09:56,550 --> 00:10:00,850
+escribir tu declaración del reto y, recuerda,
+como parte de este programa,
+
+145
+00:10:00,850 --> 00:10:03,440
+estará disponible para que
+la revisen tus compañeros.
+
+146
+00:10:04,570 --> 00:10:09,235
+Así que buena suerte y volveremos
+a vernos al principio del módulo dos.

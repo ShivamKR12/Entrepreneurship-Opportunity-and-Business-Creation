@@ -1,0 +1,231 @@
+[MUSIC] Once goals have been defined, and
+quantitative measures of success have been defined and
+articulated as objective statements, as well as in ensuring that our
+stakeholders have an understanding of the capabilities of the solutions
+that we may be seeking to implement. It's important now that we focus
+on the problems and opportunities, those issues that are the gaps between
+the goals and objectives that we wish to realize from our current state and
+our current situation. These problem and opportunity statements
+are critical components of requirements. Clearly articulating the problems or opportunities is essential
+in ensuring the following, that the defined delta between the goal
+and the current state is understood. To define plan and execute the initiative, understanding what exactly
+we are trying to address. It's important in ensuring that there
+is clarity about both the selection and implication of approaches, options,
+and decisions that have been made for this initiative. And it's critical that we understand
+how the fulfillment of goals and objectives are realized
+by this initiative. As it reads, all members of a project
+team must be able to clearly understand how each initiative we
+work on is addressing key questions. These can include answering
+what problems are we solving, and what problems do our customers have
+that this opportunity can address? To help in standardizing
+our ability in articulating either a problem or
+an opportunity statement. We introduced the idea of a syntax for
+each of these, that will help to ensure standards in
+how the information that we collect and illicit can be framed in such
+a way that both problem and opportunity statements can be clear. Can be understood, and can be used by all
+stakeholders who need to leverage them. As a problem statement. Problem statements begin by
+describing the nature and the extent of the problem that we
+are seeking to address in current state. Problem statements should
+also identify the factors or variables that are contributing to the
+problem that we may be currently facing. When we capture this information, we can
+frame it using the following syntax. Syntax can be as follows. Currently, the problem of
+something affects someone, the impact of which occurs what and
+where and when opportunity statements don't
+simply focus on the current state. But they acknowledge where we have
+an opportunity for advancement or progress beyond our current state
+capabilities or existing processes. Opportunity statements are intended
+to articulate the opportunities that may allow us to extend our capabilities,
+extend our service offering or generate value beyond what we
+are currently able to today. The syntax for an opportunity
+statement can be as follows. The opportunity is to do
+something that will enable someone to achieve something again beyond
+their use of capabilities, services or their realization of
+value as best practice to think about in completing either a problem or
+an opportunity statement. We want to ensure the following
+best practices are followed. Statements must be supported
+by evidence and data. Both qualitative and quantitative data and
+measures can be used. We want to make sure that this data and
+evidence is up to date and relevant. The one thing we do not
+want to do is recommend a specific solution or way of solution. We do not want to indicate that
+the problem is that we haven't taken the following solution approach,
+or we've not implemented the following specific function or
+feature of a solution. Remember, when we're
+analyzing our current state, we're trying to evaluate what
+are the problems that currently exist, based on processes that may have
+been engineered years before. In many cases across numerous sectors,
+including healthcare, education, banking,
+insurance, and government. Many of the processes that
+you may be exploring today have likely been in place for years,
+in some cases a decade or more. So, our objective in explaining
+the problem is to identify what the issues with the process
+as it exists in current state is. Possibly if a process was created five
+years ago, seven years ago, 10 years ago, there was a good chance that the process
+at that time that was implemented, may have been created to support
+a certain number of cycles, or a certain number of transactions, or even as an assumed number of clients or
+customers or users. And over the course of a period of time,
+it may simply be that that process has
+actually become overused or that the number of cycles
+simply exceed that processes capability to continue
+to successfully execute. So we don't want to recommend
+the inclusion of a solution or a specific way of solution. In that we also want to
+avoid circular reasoning or argumentation, or
+the implication of a solution. We don't want to say
+the problem is that robotics process automation has
+not been implemented. We think back to the processes that
+we may be analyzing today if they were stood up 10 years ago,
+there was a good chance that very few people may have been
+aware of this technology. So as a result, the process exists and the process had come to
+exist to support the goals, the objectives, and
+the addressing of problems and opportunities at that point in time. So we don't want to state that the problem
+is that we don't have an RPA solution implemented. We need to be clear on what exactly
+within how the current process operates an RPA solution can address the
+underlying issues that are being faced. Now that you've been
+provided the syntax for how to create a problem and
+opportunity statement, it's important that we now evaluate the actual steps
+that we should follow in drafting. The syntax statements best practices
+can be defined in the steps below. Number one, to ensure that we
+understand who we are trying to address the problem for. We always want to start by conducting
+stakeholder identification and then analysis of those stakeholders. Understand who they are,
+what they are doing, why they do it ,when they do it and
+how they do it. It's critical to define
+clearly what is happening and who the identified problems or who potential opportunities
+have the greatest impact on. Number two,
+we want to analyze fully the current state that those stakeholders experience. We do this by evaluating many of the types
+of inputs that we may have captured, collected or
+analyzed through our discovery process. How is it that somebody interacts or
+executes the process? How does somebody interact with
+the systems or the interfaces? How does somebody ensure
+that the rules and standards are being followed and
+what critical information do stakeholders need from
+the current state process. When we are clear on that current state, we then rework that part of that
+process to determine exactly where within it those problems and
+or opportunities are. There is a good chance that the entire
+process itself is not the problem. Often times we see that there
+may be incremental issues that exist within a specific
+portion of the process that may themselves then result
+in significant impacts downstream of where that
+issue itself may arise. So our job is to identify where those
+specific points of pain may exist. And from there do and perform root cause analysis to
+identify what are all of the potential factors that are contributing to
+those problems that are being faced. Once we do that root cause analysis, we want to validate those problems and
+opportunities. We want to be able to socialize
+this with our stakeholders. We need to be able to validate this
+information with our subject matter experts and those who may more completely
+and fully understand the processes. The systems and user interfaces,
+the standards, rules and regulations and who understand the importance of the
+information that we are trying to manage. Once those problems and
+opportunities have been validated, we can then create draft statements and
+once again socialize these and refine them until we realize approval. It is these approved problem and opportunity statements that are so
+important to us because everything else that this initiative
+is going to work to solve. And address will have to point back to
+these problems and opportunity statements. So as I said, these are probably
+one of the most important types of requirements that we have to define
+because everything else we do is created. And everything else we produce
+from a requirements and specifications perspective is
+helping us to realize the issues and opportunities that were
+taking time to draft now. So clarity in understanding what
+we are attempting to solve is paramount in defining our success
+moving forward in this initiative. There are a number of critical
+techniques that we can apply in ensuring that we understand fully
+the root cause analysis that are contributing to the problems and
+opportunities that we may be facing. As I reads root cause analysis
+is used to identify and evaluate the underlying causes of
+the problems that we need to solve. Root cause analysis provides and defines
+techniques that will assist the business analyst in defining our problem and
+opportunity statements. And root cause analysis is used for really
+the following types of perspectives and leverages the techniques that
+we will take time to explore. We can conduct root cause analysis
+reactively or proactively. Reactive analysis means identifying
+the root causes of an occurring problem in which we may be
+seeking a corrective action. Proactive analysis
+generally means identifying potential problem areas for
+preventative action. These are often articulated
+as opportunities. The critical techniques that we want
+to explore in the coming slides will include focusing
+on question layering. Understanding how to critically structure
+the questions of asking the who, what, why, where, when, how and then understanding how to dig deeper
+from asking those preliminary questions. Current state analysis and
+when conducting current state analysis. This does not just mean
+mapping the activities and tasks in a format that is
+understandable by all stakeholders. But it also means taking the time to
+perform activity analysis that is conducting a deeper dive understanding
+of each of the critical activities that are involved within our
+current state, how they work? Who supports them? What are the inputs? What are the outputs? What are those elements that
+will help to guide structure and what are the assets that help
+to support those activities? We can also perform analysis on
+understanding cycle time that is in understanding how long the entire
+process cycle may take. As well as in clearly defining
+how long each critical activity of that process may take. We also want to explain value analysis and value analysis will help us to
+understand and put measure and value associated with each of the critical
+tasks that we may be exploring. SWOT analysis as we learned within
+discovery is another fantastic technique that we can also and
+continue to refine on and apply. As we're understanding the root
+cause issues that we are seeking to speak to within our problem and
+opportunity statements. Specific root cause analysis
+techniques can include five wise and fishbone diagramming. And even six thinking hats, which is
+another technique that allows us as facilitators to ask for our stakeholders
+to put on different perspectives or to analyze the situation
+from various perspectives. The six thinking hats
+represent the six different perspectives that one can
+evaluate a situation based on. Generally we want to ensure
+that we're implementing best practice when introducing a root
+cause analysis technique. Generally the root cause analysis
+technique consist of the following critical activities. We need to define a problem
+statement definition, describing the issues to be addressed. We need to ensure that we execute
+data collection regarding the nature, magnitude, location and
+timing of the effect. We need cause identification,
+investigating the patterns of effect, and we need to then take action identification
+in defining potential corrective measures. Some of the techniques that we
+will quickly speak through and that are also referenced within the BABOK
+chapter 10 where we focus on techniques will include some of the following. The fishbone diagram is
+known as the Ishikawa or cause and effect diagram. And this is used to identify and organize
+the potential causes of a problem. It helps to put focus on
+the cause of the problem and serve as a map that depicts the possible
+cause and effect relationships. To build a cause and effect diagram, it is recommended that you follow
+the steps that are outlined on this slide. The steps are also defined
+within the BABOK, chapter 10. Another technique that is
+critically important in conducting root cause analysis includes
+the five whys analysis. The five whys techniques represents or
+is an approach that allows us to ask a series of questions that
+we use to explore the nature and the causes of an underlying problem. Questions are repeatedly asked to get to the root cause of the problem
+we are seeking to solve. Five whys technique is probably one of
+the simplest facilitation techniques and tools that we have to understand problems. Specifically when we have the opportunity
+to engage with specific stakeholders through interviewing or through
+meetings or facilitation workshops. It's named the five whys
+technique because it often takes that many to truly reach
+the root cause of an issue. Make sure you follow the steps
+described on this slide in practicing and
+in executing were five whys analysis. Begin with the problem,
+ask why somebody, a stakeholder or sme may believe that this is a problem and
+capture their information. And then repeatedly ask again and continue
+to capture ideas below that first idea. You want to continue this process
+until the actual root cause of the issue does become more clearly
+evident for everyone involved. A critical technique that we have
+already introduced through the discovery process is that of understanding and
+analyzing the current state process. As it reads, analysis of current
+state assesses a process for its efficiency and effectiveness, as well as its ability to identify
+opportunities for change. We tend to leverage current state
+process analysis in trying to work towards defining critical
+process improvement methods. These can include the definition
+of value stream mapping, conducting statistical analysis and
+control, to simulate processes
+in identifying how and what occurs through process and situation. In benchmarking, in working to
+define clearly what best practice may exist with competitors or
+across an industry or sector. And in establishing process
+standard frameworks. Generally, when we conduct
+current state process analysis, we want to ensure that we take the time
+to evaluate what may be occurring, how it's occurring, and who is involved
+through current state process. We tend to use current state
+analysis to achieve the following. To help in identifying gaps within
+the process and identify areas for specific improvement. To identify the root causes of
+the gaps and improvement areas. To identify why things may
+be happening as they are and why is it that through a process,
+we may realize that there are defects. That there is waiting, that there
+is occurring, or that we may have individuals or stakeholders, or
+individuals involved in the process, who may not be fully utilizing their
+skills, who may be underutilized, or who may simply not be performing tasks
+that they should be performing at all. We also want to evaluate the current
+state process to generate and evaluate options and
+alternative solutions. We want to evaluate and
+see different points of view for how and where this process
+could potentially be improved.

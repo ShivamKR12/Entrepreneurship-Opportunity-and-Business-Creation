@@ -1,0 +1,555 @@
+1
+00:00:00,500 --> 00:00:05,000
+Selamat datang, dan terima kasih telah mendaftar di The Business Model Canvas, sebuah alat bantu bagi para
+
+2
+00:00:05,000 --> 00:00:07,490
+wirausahawan dan inovator.
+
+3
+00:00:07,490 --> 00:00:09,300
+Sekali lagi, ini adalah Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Kita sudah bertemu di video perkenalan.
+
+5
+00:00:11,870 --> 00:00:15,120
+Saya merasa senang dan mendapat kehormatan untuk menjadi instruktur utama.
+
+6
+00:00:16,280 --> 00:00:19,670
+Seperti yang telah kita diskusikan, program ini adalah kursus pembelajaran berbasis proyek.
+
+7
+00:00:19,670 --> 00:00:21,900
+Kursus pembelajaran berbasis proyek.
+
+8
+00:00:21,900 --> 00:00:26,850
+Jadi artinya adalah bersama-sama, kita akan belajar dan melakukan.
+
+9
+00:00:26,850 --> 00:00:27,580
+Jadi, mari kita mulai bekerja.
+
+10
+00:00:30,700 --> 00:00:34,320
+Titik awal dari setiap diskusi yang baik tentang pengembangan model bisnis adalah dengan
+
+11
+00:00:34,320 --> 00:00:37,389
+memiliki pemahaman yang sama tentang apa itu model bisnis.
+
+12
+00:00:42,880 --> 00:00:47,800
+Alex Osterwalder dan Yves Pigneur, penulis buku laris
+
+13
+00:00:47,800 --> 00:00:52,450
+the Business Model Generation mendefinisikan model bisnis sebagai dasar pemikiran
+
+14
+00:00:52,450 --> 00:00:54,920
+tentang bagaimana sebuah organisasi menciptakan, memberikan, dan menangkap nilai.
+
+15
+00:00:54,920 --> 00:00:59,810
+Biar saya ulangi lagi.
+
+16
+00:00:59,810 --> 00:01:01,550
+Model bisnis adalah dasar pemikiran tentang bagaimana sebuah organisasi menciptakan,
+
+17
+00:01:04,730 --> 00:01:08,750
+memberikan, dan menangkap nilai.
+
+18
+00:01:08,750 --> 00:01:11,660
+Alex dan e's percaya bahwa sebuah model bisnis paling baik digambarkan melalui sembilan blok bangunan dasar yang menunjukkan
+
+19
+00:01:11,660 --> 00:01:15,940
+logika tentang bagaimana sebuah perusahaan bermaksud untuk memenangkan pelanggan dan menghasilkan uang.
+
+20
+00:01:15,940 --> 00:01:19,520
+Jadi itulah mengapa mereka menciptakan kanvas model bisnis.
+
+21
+00:01:20,550 --> 00:01:26,230
+Dalam modul ini, kita akan mulai dengan tinjauan umum program dan hasil proyek.
+
+22
+00:01:26,230 --> 00:01:29,810
+Kemudian kita akan membahas secara singkat tentang sembilan blok bangunan, dan
+
+23
+00:01:29,810 --> 00:01:32,870
+kita akan mengakhirinya dengan penjelasan tentang tugas aplikasi Anda.
+
+24
+00:01:35,170 --> 00:01:37,760
+Jadi, mari kita mulai dengan yang terakhir.
+
+25
+00:01:37,760 --> 00:01:40,510
+Mari kita bicara tentang hasil proyek.
+
+26
+00:01:40,510 --> 00:01:45,230
+Pada akhir program ini, Anda akan memiliki pengetahuan dan keterampilan untuk menyelesaikan kanvas model bisnis satu
+
+27
+00:01:45,230 --> 00:01:50,260
+halaman yang merupakan persyaratan program Coursera ini.
+
+28
+00:01:51,280 --> 00:01:57,660
+Dan juga, presentasi video berdurasi sepuluh menit yang menjelaskan model bisnis baru Anda.
+
+29
+00:01:57,660 --> 00:02:01,680
+Hasil proyek kedua ini bersifat opsional, tetapi sangat disarankan.
+
+30
+00:02:01,680 --> 00:02:04,940
+Dan kita akan berbicara tentang hasil proyek ini lebih banyak di sepanjang program.
+
+31
+00:02:08,720 --> 00:02:13,700
+Selanjutnya, mari kita lihat proses yang akan kita gunakan untuk menyelesaikan hasil proyek.
+
+32
+00:02:15,170 --> 00:02:18,110
+Bahkan sebelum kita memulai langkah 1,
+
+33
+00:02:18,110 --> 00:02:21,750
+kita harus mengidentifikasi tantangan yang ingin kita selesaikan atau tangani.
+
+34
+00:02:23,070 --> 00:02:27,880
+Dengan mengingat tantangan tersebut, langkah pertama adalah memilih ide
+
+35
+00:02:27,880 --> 00:02:31,460
+yang memiliki peluang terbaik untuk mengatasi tantangan atau menyelesaikan masalah.
+
+36
+00:02:31,460 --> 00:02:35,550
+Tetapi tujuan dari program ini akan menggunakan pengalaman dan intuisi
+
+37
+00:02:35,550 --> 00:02:37,110
+kita untuk memilih ide.
+
+38
+00:02:38,250 --> 00:02:41,340
+Dan harap diingat, akan ada ratusan atau
+
+39
+00:02:41,340 --> 00:02:44,510
+ribuan orang yang akan mengikuti program ini juga.
+
+40
+00:02:44,510 --> 00:02:46,990
+Jika Anda ingin merahasiakan ide Anda,
+
+41
+00:02:46,990 --> 00:02:51,970
+Anda dapat memilih ide praktik untuk digunakan selama pelatihan.
+
+42
+00:02:51,970 --> 00:02:52,870
+Kami akan menyerahkan keputusan tersebut kepada Anda.
+
+43
+00:02:54,608 --> 00:02:57,746
+Pada langkah 2, bersama-sama kita akan membangun model,
+
+44
+00:02:57,746 --> 00:03:03,630
+menggunakan kanvas model bisnis dan sembilan blok pembangunnya sebagai panduan kita.
+
+45
+00:03:03,630 --> 00:03:09,100
+Seperti yang telah disebutkan sebelumnya, ini adalah hasil proyek utama Anda.
+
+46
+00:03:09,100 --> 00:03:13,590
+Terakhir, pada langkah 3, kita akan menggunakan kanvas model bisnis untuk
+
+47
+00:03:13,590 --> 00:03:18,180
+menceritakan mengapa ide kita penting.
+
+48
+00:03:18,180 --> 00:03:20,790
+Bagaimana ide tersebut akan diimplementasikan.
+
+49
+00:03:20,790 --> 00:03:26,750
+Dan sumber daya apa saja yang kita perlukan untuk mengubah ide baru kita menjadi bisnis yang menguntungkan.
+
+50
+00:03:29,350 --> 00:03:31,930
+Oke, mari kita bahas secara singkat kesembilan blok pembangunnya.
+
+51
+00:03:36,050 --> 00:03:41,200
+Para ahli model bisnis merekomendasikan agar kita mulai dengan segmen pelanggan.
+
+52
+00:03:41,200 --> 00:03:45,220
+Jadi, bersama-sama, kita akan mengidentifikasi dan mengangkat segmen pelanggan.
+
+53
+00:03:45,220 --> 00:03:48,710
+Biasanya, segmen pelanggan berkisar antara lima hingga tujuh segmen.
+
+54
+00:03:48,710 --> 00:03:50,750
+Namun, untuk tujuan program ini,
+
+55
+00:03:50,750 --> 00:03:53,930
+Saya sarankan agar Anda memilih satu segmen pelanggan saja.
+
+56
+00:03:53,930 --> 00:03:56,450
+Yang akan kita gunakan untuk proyek kanvas model bisnis.
+
+57
+00:03:58,160 --> 00:04:01,720
+Blok bangunan nomor 2, proposisi nilai.
+
+58
+00:04:01,720 --> 00:04:05,220
+Sebaiknya selesaikan blok bangunan ini selanjutnya.
+
+59
+00:04:05,220 --> 00:04:09,180
+Kita harus menentukan nilai apa yang dapat kita ciptakan untuk memberikan
+
+60
+00:04:09,180 --> 00:04:12,590
+yang paling penting bagi segmen pelanggan yang kita pilih.
+
+61
+00:04:14,360 --> 00:04:15,670
+Saluran.
+
+62
+00:04:15,670 --> 00:04:18,560
+Kita harus menentukan bagaimana kita akan berkomunikasi, dan
+
+63
+00:04:18,560 --> 00:04:21,469
+menyampaikan proposisi nilai kepada segmen pelanggan.
+
+64
+00:04:27,980 --> 00:04:29,750
+Blok bangunan nomor 4, hubungan dengan pelanggan.
+
+65
+00:04:29,750 --> 00:04:33,480
+Ini sangat penting.
+
+66
+00:04:33,480 --> 00:04:37,020
+Bagaimana cara terbaik untuk membangun hubungan yang otentik dengan pelanggan dan
+
+67
+00:04:39,200 --> 00:04:41,270
+mitra strategis yang mengarah pada kepercayaan yang mendalam dan loyalitas yang mendalam.
+
+68
+00:04:41,270 --> 00:04:45,560
+Aliran pendapatan.
+
+69
+00:04:45,560 --> 00:04:48,460
+Inilah yang dimaksud dengan menangkap nilai yang kita ciptakan dan berikan.
+
+70
+00:04:50,040 --> 00:04:52,830
+Bagaimana cara kita menghasilkan uang yang masuk akal untuk usaha kita?
+
+71
+00:04:53,830 --> 00:04:57,010
+Blok bangunan nomor 6, Sumber daya utama.
+
+72
+00:04:57,010 --> 00:04:59,880
+Blok bangunan ini berfokus pada aset yang kita perlukan untuk menyampaikan proposisi nilai.
+
+73
+00:05:03,300 --> 00:05:07,099
+Sumber daya utama biasanya terbagi dalam empat kategori, yaitu sumber daya fisik, manusia, intelektual, dan keuangan.
+
+74
+00:05:09,810 --> 00:05:12,200
+Berikutnya adalah kegiatan utama.
+
+75
+00:05:12,200 --> 00:05:17,680
+Ini adalah tindakan paling penting yang dilakukan perusahaan untuk beroperasi dengan sukses.
+
+76
+00:05:17,680 --> 00:05:21,900
+Kegiatan biasanya mencakup operasi, produksi, penjualan dan
+
+77
+00:05:21,900 --> 00:05:24,340
+pemasaran, serta administrasi keuangan.
+
+78
+00:05:30,240 --> 00:05:33,030
+Kemitraan utama.
+
+79
+00:05:33,030 --> 00:05:38,270
+Blok bangunan ini sangat penting.
+
+80
+00:05:38,270 --> 00:05:42,059
+Kemitraan dalam banyak hal telah menjadi landasan sebagian besar model bisnis.
+
+81
+00:05:43,090 --> 00:05:48,420
+Kemitraan biasanya mencakup aliansi strategis antara perusahaan yang tidak kompetitif, usaha patungan, atau yang terbaru adalah penciptaan nilai bersama dengan pelanggan Anda.
+
+82
+00:05:51,010 --> 00:05:54,900
+Dan yang terakhir adalah struktur biaya.
+
+83
+00:05:54,900 --> 00:05:59,190
+Kita harus mengidentifikasi semua biaya yang akan terlibat dalam menciptakan dan
+
+84
+00:05:59,190 --> 00:06:03,880
+memberikan proposisi nilai pelanggan, yang kita janjikan dalam model bisnis kita.
+
+85
+00:06:06,793 --> 00:06:11,641
+Oke, sekarang mari kita bahas tentang tugas yang harus Anda selesaikan sebagai
+
+86
+00:06:11,641 --> 00:06:12,921
+bagian dari modul 1.
+
+87
+00:06:12,921 --> 00:06:17,710
+Pertama, di area diskusi, Anda akan diminta untuk menjawab pertanyaan,
+
+88
+00:06:17,710 --> 00:06:22,575
+hal terpenting apa yang saya pelajari saat menonton video animasi
+
+89
+00:06:22,575 --> 00:06:25,100
+dari Ide Bisnis ke Model Bisnis?
+
+90
+00:06:26,140 --> 00:06:30,410
+Sekali lagi, video tersebut berjudul Dari Ide Bisnis ke Model Bisnis.
+
+91
+00:06:30,410 --> 00:06:36,850
+Video ini, seperti video lainnya dalam seri enam video ini diproduksi oleh perusahaan
+
+92
+00:06:36,850 --> 00:06:41,800
+dan disediakan untuk kita melalui yayasan Copemen.
+
+93
+00:06:41,800 --> 00:06:44,650
+Anda mungkin telah menyelesaikan tugas ini.
+
+94
+00:06:44,650 --> 00:06:48,120
+Jika belum, kembalilah ke belakang dan tonton video tersebut dan
+
+95
+00:06:48,120 --> 00:06:49,500
+jawablah pertanyaan apa yang telah saya pelajari.
+
+96
+00:06:50,870 --> 00:06:57,110
+Selanjutnya, tugas Anda adalah melakukan apa yang saya sebut sebagai tugas aplikasi.
+
+97
+00:06:57,110 --> 00:07:00,810
+Tugas nomor 1 adalah mengidentifikasi tantangan Anda.
+
+98
+00:07:04,390 --> 00:07:08,840
+Tantangan atau masalah apa yang ingin Anda tangani?
+
+99
+00:07:08,840 --> 00:07:11,460
+Dan penting untuk diingat bahwa penelitian memberi tahu kita
+
+100
+00:07:11,460 --> 00:07:16,870
+bahwa wirausahawan dan inovator paling sukses di dunia, biasanya memilih tantangan yang sangat mereka sukai.
+
+101
+00:07:16,870 --> 00:07:19,710
+Jadi, Anda mungkin ingin memikirkan hal ini pada tahap ini, bahkan mungkin
+
+102
+00:07:19,710 --> 00:07:24,180
+tekan tombol jeda dan pikirkan beberapa menit apa yang benar-benar Anda yakini.
+
+103
+00:07:24,180 --> 00:07:26,280
+Tantangan apa yang benar-benar Anda sukai?
+
+104
+00:07:29,010 --> 00:07:31,310
+Setelah Anda selesai dengan tugas tersebut.
+
+105
+00:07:31,310 --> 00:07:35,260
+Tugas nomor 2 adalah menulis pernyataan tantangan.
+
+106
+00:07:36,710 --> 00:07:42,130
+Tanggung jawab Anda adalah menulis satu kalimat pernyataan tantangan yang ringkas
+
+107
+00:07:42,130 --> 00:07:45,210
+yang akan memandu Anda saat Anda membuat kanvas model bisnis.
+
+108
+00:07:46,540 --> 00:07:49,269
+Seperti yang saya rekomendasikan sebelumnya untuk tujuan kursus ini.
+
+109
+00:07:50,410 --> 00:07:53,930
+Saya sarankan agar Anda menyusun pernyataan tantangan dalam bentuk pertanyaan,
+
+110
+00:07:53,930 --> 00:07:54,950
+seperti bagaimana kita bisa?
+
+111
+00:07:54,950 --> 00:07:58,420
+Dan saya akan memberi Anda contoh di slide berikutnya.
+
+112
+00:08:00,490 --> 00:08:04,420
+Dan kemudian tugas nomor 3 adalah mengidentifikasi ide atau
+
+113
+00:08:04,420 --> 00:08:05,500
+solusi prototipe Anda.
+
+114
+00:08:09,900 --> 00:08:12,619
+Untuk tujuan kursus ini, sekarang silakan gunakan pengalaman dan
+
+115
+00:08:13,830 --> 00:08:17,970
+intuisi Anda untuk memilih ide awal atau solusi.
+
+116
+00:08:17,970 --> 00:08:22,750
+Namun, seperti yang diketahui oleh sebagian besar wirausahawan, di dunia nyata, biasanya Anda akan menghabiskan banyak waktu untuk melakukan penemuan mendalam sebelum Anda memilih ide Anda.
+
+117
+00:08:22,750 --> 00:08:24,220
+Tetapi untuk tujuan kursus ini,
+
+118
+00:08:24,220 --> 00:08:26,630
+Anda hanya akan memilih ide yang menurut Anda akan bekerja paling baik.
+
+119
+00:08:33,360 --> 00:08:37,855
+Karena Anda diharuskan untuk menyelesaikan proyek sebagai bagian dari kursus ini,
+
+120
+00:08:37,855 --> 00:08:41,340
+Saya pikir akan adil jika saya menyelesaikan proyek juga.
+
+121
+00:08:46,190 --> 00:08:51,210
+Seperti yang saya sebutkan di video perkenalan,
+
+122
+00:08:51,210 --> 00:08:54,470
+Kennesaw State University tempat saya bekerja memiliki 34.000 mahasiswa dan
+
+123
+00:08:56,350 --> 00:08:58,520
+kami adalah salah satu universitas dengan pertumbuhan tercepat di Amerika Serikat.
+
+124
+00:08:58,520 --> 00:09:04,120
+Apa yang membuat kami bersemangat?
+
+125
+00:09:04,120 --> 00:09:04,930
+Kami bersemangat untuk memberikan pengetahuan dan keterampilan praktis yang siap pakai bagi para mahasiswa.
+
+126
+00:09:06,790 --> 00:09:07,720
+Apa tantangan kami?
+
+127
+00:09:08,980 --> 00:09:13,729
+Dengan begitu banyaknya mahasiswa dan terbatasnya jumlah penasihat perencanaan karier di kampus,
+
+128
+00:09:15,020 --> 00:09:20,190
+bagaimana kami dapat secara efektif membantu 34.000 mahasiswa setiap tahunnya dan
+
+129
+00:09:20,190 --> 00:09:23,220
+setiap tahun untuk mendapatkan pekerjaan dan karier impian mereka?
+
+130
+00:09:26,420 --> 00:09:28,410
+Apa ide awal kami?
+
+131
+00:09:29,800 --> 00:09:34,990
+Ada sebuah tim yang ingin mengembangkan program Kesiapan Karier yang memberikan pengetahuan dan keterampilan perencanaan karier yang telah divalidasi oleh penelitian
+
+132
+00:09:34,990 --> 00:09:40,190
+menggunakan platform gamifikasi
+
+133
+00:09:40,190 --> 00:09:46,070
+yang inovatif yang juga mencakup akses ke pelatih karier.
+
+134
+00:09:46,070 --> 00:09:47,400
+Itulah ide awal kami.
+
+135
+00:09:49,960 --> 00:09:52,560
+Oke, sekarang giliran Anda.
+
+136
+00:09:52,560 --> 00:09:56,550
+Pada bagian selanjutnya yang disebut peer review, tugas Anda adalah untuk
+
+137
+00:09:56,550 --> 00:10:00,850
+menulis pernyataan tantangan Anda, dan ingat, sebagai bagian dari program ini,
+
+138
+00:10:00,850 --> 00:10:03,440
+pernyataan tantangan Anda akan tersedia untuk direview oleh rekan-rekan Anda.
+
+139
+00:10:04,570 --> 00:10:09,235
+Selamat mencoba dan kita akan bertemu lagi di awal modul 2.

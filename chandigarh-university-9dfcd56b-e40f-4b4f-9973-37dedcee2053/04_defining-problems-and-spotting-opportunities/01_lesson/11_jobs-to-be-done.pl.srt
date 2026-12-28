@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done to inne podejście, które można
+
+2
+00:00:05,070 --> 00:00:09,315
+wykorzystać w kontraście lub jako uzupełnienie Analizy luk.
+
+3
+00:00:09,315 --> 00:00:13,080
+Jest to podejście do innowacji oparte na wynikach
+
+4
+00:00:13,080 --> 00:00:14,880
+, które wykorzystuje
+
+5
+00:00:14,880 --> 00:00:17,430
+ważność i
+
+6
+00:00:17,430 --> 00:00:18,900
+satysfakcję do ilościowego określenia możliwości podobnych do
+
+7
+00:00:18,900 --> 00:00:20,485
+Analizy luk, ale przez
+
+8
+00:00:20,485 --> 00:00:22,560
+trochę inną soczewkę.
+
+9
+00:00:22,560 --> 00:00:24,690
+Tutaj matematyka polega na tym, że bierzesz
+
+10
+00:00:24,690 --> 00:00:26,250
+ten ważny wynik, a następnie dodajesz
+
+11
+00:00:26,250 --> 00:00:29,655
+do niego maksimum z
+
+12
+00:00:29,655 --> 00:00:31,930
+ważności minus satysfakcja lub 0,
+
+13
+00:00:31,930 --> 00:00:34,725
+w zależności od tego, który z tych czynników jest wyższy,
+
+14
+00:00:34,725 --> 00:00:39,290
+a to da ci wynik możliwości.
+
+15
+00:00:39,290 --> 00:00:40,970
+To, co to robi, to daje poczucie oceny.
+
+16
+00:00:40,970 --> 00:00:43,130
+Można użyć 0-10,
+
+17
+00:00:43,130 --> 00:00:47,105
+na przykład dla każdej oceny.
+
+18
+00:00:47,105 --> 00:00:50,240
+To, co można zrobić z tego miejsca, to przypisać wynik
+
+19
+00:00:50,240 --> 00:00:51,320
+używając tego wzoru do
+
+20
+00:00:51,320 --> 00:00:52,835
+różnych cech lub
+
+21
+00:00:52,835 --> 00:00:54,805
+funkcji, które rozważasz.
+
+22
+00:00:54,805 --> 00:00:56,570
+Wyższe wyniki są lepsze.
+
+23
+00:00:56,570 --> 00:00:58,730
+Jesteś w stanie dalej
+
+24
+00:00:58,730 --> 00:01:00,830
+rozróżnić, które cechy możesz chcieć
+
+25
+00:01:00,830 --> 00:01:03,860
+priorytetowo lub jakie korzyści możesz chcieć
+
+26
+00:01:03,860 --> 00:01:07,145
+podkreślić w porównaniu z innymi.
+
+27
+00:01:07,145 --> 00:01:10,275
+W tej definicji "Jobs to be Done" widzimy tutaj metodologię,
+
+28
+00:01:10,275 --> 00:01:11,970
+sposób, w jaki można spojrzeć na klientów,
+
+29
+00:01:11,970 --> 00:01:13,695
+i dlaczego kupują produkty.
+
+30
+00:01:13,695 --> 00:01:15,120
+Jaki jest cel?
+
+31
+00:01:15,120 --> 00:01:16,940
+Jakie jest zadanie lub praca
+
+32
+00:01:16,940 --> 00:01:19,195
+, którą chcesz, aby ten produkt dla Ciebie wykonał?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen również wykonał
+
+34
+00:01:21,140 --> 00:01:22,520
+pewną pracę w tym obszarze i
+
+35
+00:01:22,520 --> 00:01:25,700
+promował to podejście Jobs to be Done.
+
+36
+00:01:25,700 --> 00:01:28,445
+Nie chodzi tylko o to, czy potrzebuje Pan/Pani slide advancera,
+
+37
+00:01:28,445 --> 00:01:31,625
+czy clickera, ale o to, dlaczego Pan/Pani tego potrzebuje,
+
+38
+00:01:31,625 --> 00:01:33,125
+i do czego będzie Pan/Pani tego używać,
+
+39
+00:01:33,125 --> 00:01:35,330
+i jaka jest tego korzyść i cel,
+
+40
+00:01:35,330 --> 00:01:36,470
+i jakie cechy i
+
+41
+00:01:36,470 --> 00:01:38,510
+funkcje są dla Pana/Pani ważne?
+
+42
+00:01:38,510 --> 00:01:41,850
+Ponownie, jest to inny sposób myślenia o tym, dlaczego.
+
+43
+00:01:42,620 --> 00:01:47,435
+Czy wyniki są lepsze od potrzeb lub korzyści klienta?
+
+44
+00:01:47,435 --> 00:01:51,320
+Prawdopodobnie. Kiedy myślimy o klientach,
+
+45
+00:01:51,320 --> 00:01:53,060
+często są oni być może nieco
+
+46
+00:01:53,060 --> 00:01:56,710
+niejednoznaczni lub nieprecyzyjni w języku, który wybierają,
+
+47
+00:01:56,710 --> 00:01:58,505
+a to, co chcemy rozpoznać
+
+48
+00:01:58,505 --> 00:02:00,710
+w naszej pracy w zarządzaniu produktem,
+
+49
+00:02:00,710 --> 00:02:02,750
+to to, że musimy zrozumieć, jak
+
+50
+00:02:02,750 --> 00:02:05,465
+rozróżnić i trochę się w tym zagłębić.
+
+51
+00:02:05,465 --> 00:02:08,090
+W ten sposób możemy pomóc zdefiniować te potrzeby
+
+52
+00:02:08,090 --> 00:02:10,405
+poprzez lepsze zrozumienie samej pracy,
+
+53
+00:02:10,405 --> 00:02:13,430
+i dlaczego chcą Państwo to zrobić?
+
+54
+00:02:13,660 --> 00:02:18,245
+Krótki cytat, który przeczytam tutaj razem z Państwem,
+
+55
+00:02:18,245 --> 00:02:21,860
+"Kiedy po raz pierwszy zaczynasz próbować rozwiązać problem,
+
+56
+00:02:21,860 --> 00:02:25,220
+pierwsze rozwiązania, które wymyślasz są bardzo złożone,
+
+57
+00:02:25,220 --> 00:02:26,990
+i większość ludzi na tym poprzestaje.
+
+58
+00:02:26,990 --> 00:02:28,580
+Ale jeśli nie przestajesz,
+
+59
+00:02:28,580 --> 00:02:30,095
+i żyjesz z problemem
+
+60
+00:02:30,095 --> 00:02:32,480
+i odkrywasz kolejne warstwy cebuli,
+
+61
+00:02:32,480 --> 00:02:35,060
+często możesz dojść
+
+62
+00:02:35,060 --> 00:02:37,625
+do bardzo eleganckich i prostych rozwiązań.
+
+63
+00:02:37,625 --> 00:02:39,800
+Większość ludzi po prostu nie poświęca
+
+64
+00:02:39,800 --> 00:02:42,715
+czasu lub energii, aby tam dotrzeć."
+
+65
+00:02:42,715 --> 00:02:45,410
+Pozwolę Państwu zastanowić się przez chwilę nad
+
+66
+00:02:45,410 --> 00:02:48,650
+osobą, o której mogą Państwo pomyśleć,
+
+67
+00:02:48,650 --> 00:02:52,630
+lub firmą, o której mogą Państwo pomyśleć,
+
+68
+00:02:52,630 --> 00:02:58,910
+która dostarcza eleganckie i proste produkty.
+
+69
+00:02:58,910 --> 00:03:04,470
+Rozwiązuje istotne problemy i robi to dobrze.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, założyciel Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+to właśnie jemu przypisuje się ten cytat.
+
+72
+00:03:12,680 --> 00:03:14,630
+Ponownie, proszę pomyśleć o tym trochę w
+
+73
+00:03:14,630 --> 00:03:16,745
+kontekście tego, co będzie potrzebne?
+
+74
+00:03:16,745 --> 00:03:18,320
+Ile wysiłku są Państwo skłonni
+
+75
+00:03:18,320 --> 00:03:20,530
+poświęcić, aby zrozumieć, dlaczego,
+
+76
+00:03:20,530 --> 00:03:23,090
+i jak uzyskać minimalną liczbę
+
+77
+00:03:23,090 --> 00:03:25,975
+funkcji, które mogą być potrzebne do rozwiązania tego problemu.
+
+78
+00:03:25,975 --> 00:03:29,460
+Uczyń to łatwym do zaprojektowania,
+
+79
+00:03:29,460 --> 00:03:32,280
+uczyń to łatwiejszym w użyciu,
+
+80
+00:03:32,280 --> 00:03:34,195
+wtedy ludzie mogą się tego spodziewać,
+
+81
+00:03:34,195 --> 00:03:38,010
+jednocześnie wykonując świetną robotę w rozwiązywaniu tego problemu.

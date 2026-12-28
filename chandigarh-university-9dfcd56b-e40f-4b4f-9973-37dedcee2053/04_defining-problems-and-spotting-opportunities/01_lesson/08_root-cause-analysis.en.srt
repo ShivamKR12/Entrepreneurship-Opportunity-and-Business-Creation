@@ -1,0 +1,621 @@
+1
+00:00:00,000 --> 00:00:01,920
+Imagine a scenario where you
+
+2
+00:00:01,920 --> 00:00:04,260
+solve the problem of
+a leaking pipe by
+
+3
+00:00:04,260 --> 00:00:06,720
+delivering a robotic
+floor mop to get
+
+4
+00:00:06,720 --> 00:00:09,860
+rid of the wet floor
+quickly, almost instantly.
+
+5
+00:00:09,860 --> 00:00:13,220
+The floor is dry and you
+consider the problem fixed.
+
+6
+00:00:13,220 --> 00:00:15,560
+But did you get to the
+root of the problem?
+
+7
+00:00:15,560 --> 00:00:17,480
+No. You never tackled
+
+8
+00:00:17,480 --> 00:00:19,300
+the real problem of
+the leaking pipe.
+
+9
+00:00:19,300 --> 00:00:20,940
+It's still leaking water.
+
+10
+00:00:20,940 --> 00:00:23,140
+Ever find yourself
+in a situation
+
+11
+00:00:23,140 --> 00:00:25,520
+where you're dealing with
+a recurring problem and
+
+12
+00:00:25,520 --> 00:00:27,340
+it feels like you're
+only addressing
+
+13
+00:00:27,340 --> 00:00:30,195
+the symptoms without truly
+getting to the core issue?
+
+14
+00:00:30,195 --> 00:00:32,705
+In the stressful world
+of problem-solving,
+
+15
+00:00:32,705 --> 00:00:34,960
+it's easy to get
+caught up in treating
+
+16
+00:00:34,960 --> 00:00:38,270
+symptoms rather than
+tackling the root issues.
+
+17
+00:00:38,270 --> 00:00:41,370
+But when you are trying to
+solve a complex problem,
+
+18
+00:00:41,370 --> 00:00:44,980
+understanding the why
+behind the what is crucial.
+
+19
+00:00:44,980 --> 00:00:46,560
+In this video, you'll
+
+20
+00:00:46,560 --> 00:00:49,420
+explore the root cause
+analysis process,
+
+21
+00:00:49,420 --> 00:00:52,080
+and one of the problem
+identification techniques,
+
+22
+00:00:52,080 --> 00:00:53,650
+the five whys.
+
+23
+00:00:53,650 --> 00:00:55,760
+You'll discover how
+they can help you
+
+24
+00:00:55,760 --> 00:00:58,280
+uncover the deeper
+layers of a problem and
+
+25
+00:00:58,280 --> 00:01:00,580
+go beyond surface-level fixes to
+
+26
+00:01:00,580 --> 00:01:03,600
+deliver a more effective
+and lasting solution.
+
+27
+00:01:03,600 --> 00:01:06,060
+Let's look at a
+real-life example of
+
+28
+00:01:06,060 --> 00:01:07,880
+a small but thriving company
+
+29
+00:01:07,880 --> 00:01:10,000
+that faced a
+difficult challenge.
+
+30
+00:01:10,000 --> 00:01:11,860
+Their sales were dwindling.
+
+31
+00:01:11,860 --> 00:01:15,380
+The sales team worked
+tirelessly to meet the targets.
+
+32
+00:01:15,380 --> 00:01:17,700
+They were offered extra bonuses,
+
+33
+00:01:17,700 --> 00:01:21,260
+additional sales training,
+and daily motivational talks.
+
+34
+00:01:21,260 --> 00:01:24,735
+Yet the sales numbers
+continued to slump.
+
+35
+00:01:24,735 --> 00:01:28,730
+The management was perplexed
+and panic started to set in.
+
+36
+00:01:28,730 --> 00:01:32,250
+In an emergency
+meeting, Jane, the CEO,
+
+37
+00:01:32,250 --> 00:01:34,230
+decided that rather than
+
+38
+00:01:34,230 --> 00:01:36,430
+trying to guess what
+the problem is,
+
+39
+00:01:36,430 --> 00:01:38,090
+it would be better to use
+
+40
+00:01:38,090 --> 00:01:41,130
+the tried and trusted root
+cause analysis technique
+
+41
+00:01:41,130 --> 00:01:43,970
+to unearth the reasons
+behind the sales decline.
+
+42
+00:01:43,970 --> 00:01:46,330
+Before checking what
+Jane does next,
+
+43
+00:01:46,330 --> 00:01:48,090
+let's understand the essence of
+
+44
+00:01:48,090 --> 00:01:50,565
+root cause analysis or RCA.
+
+45
+00:01:50,565 --> 00:01:54,730
+At its core, RCA is a
+structured method used to find
+
+46
+00:01:54,730 --> 00:01:56,030
+the underlying causes of
+
+47
+00:01:56,030 --> 00:01:59,205
+a problem rather than just
+looking at the symptoms.
+
+48
+00:01:59,205 --> 00:02:02,500
+It involves peeling back
+the layers of an issue,
+
+49
+00:02:02,500 --> 00:02:04,640
+identifying
+contributing factors,
+
+50
+00:02:04,640 --> 00:02:06,380
+and getting to the root cause,
+
+51
+00:02:06,380 --> 00:02:09,365
+the fundamental reason
+why the problem exists.
+
+52
+00:02:09,365 --> 00:02:11,360
+Let's get back to Jane's story.
+
+53
+00:02:11,360 --> 00:02:14,300
+Jane assembled a diverse
+team of people to
+
+54
+00:02:14,300 --> 00:02:17,520
+provide insights using
+staff from sales,
+
+55
+00:02:17,520 --> 00:02:21,000
+marketing, customer service,
+and product development.
+
+56
+00:02:21,000 --> 00:02:24,405
+Each member brought a unique
+perspective to the table.
+
+57
+00:02:24,405 --> 00:02:26,785
+Armed with whiteboards,
+sticky notes,
+
+58
+00:02:26,785 --> 00:02:29,010
+and a determination
+to crack the case,
+
+59
+00:02:29,010 --> 00:02:32,190
+they embarked on their root
+cause analysis journey.
+
+60
+00:02:32,190 --> 00:02:33,790
+The team began by clearly
+
+61
+00:02:33,790 --> 00:02:36,510
+defining the problem;
+dwindling sales.
+
+62
+00:02:36,510 --> 00:02:38,590
+However, they refrained from
+
+63
+00:02:38,590 --> 00:02:40,930
+jumping to conclusions
+about the causes.
+
+64
+00:02:40,930 --> 00:02:42,650
+Instead, they focused on
+
+65
+00:02:42,650 --> 00:02:44,730
+gathering the facts
+and insights from
+
+66
+00:02:44,730 --> 00:02:46,950
+many different sources and began
+
+67
+00:02:46,950 --> 00:02:50,160
+asking the famous
+five whys questions.
+
+68
+00:02:50,160 --> 00:02:52,065
+Why are sales declining?
+
+69
+00:02:52,065 --> 00:02:54,950
+Because customers are
+purchasing less than before.
+
+70
+00:02:54,950 --> 00:02:57,270
+Why are customers buying less?
+
+71
+00:02:57,270 --> 00:03:00,195
+Because the product
+quality has decreased.
+
+72
+00:03:00,195 --> 00:03:02,020
+Why has product quality
+
+73
+00:03:02,020 --> 00:03:05,220
+decreased due to a
+change in materials?
+
+74
+00:03:05,220 --> 00:03:07,440
+Why have the materials changed?
+
+75
+00:03:07,440 --> 00:03:11,265
+Because prices increased
+sharply in the past six months.
+
+76
+00:03:11,265 --> 00:03:14,070
+Why did the material
+prices increase?
+
+77
+00:03:14,070 --> 00:03:17,740
+Because we extended our
+payment terms to 90 days.
+
+78
+00:03:17,740 --> 00:03:19,920
+By repeatedly asking why
+
+79
+00:03:19,920 --> 00:03:22,840
+the team uncovered a
+fundamental issue:
+
+80
+00:03:22,840 --> 00:03:25,420
+A recent change in
+manufacturing materials
+
+81
+00:03:25,420 --> 00:03:28,200
+has adversely impacted
+product quality.
+
+82
+00:03:28,200 --> 00:03:30,340
+The team further
+explored the impact
+
+83
+00:03:30,340 --> 00:03:32,490
+of the change in
+manufacturing materials.
+
+84
+00:03:32,490 --> 00:03:34,880
+They discovered that
+the new materials,
+
+85
+00:03:34,880 --> 00:03:38,400
+while cost-effective, didn't
+meet the quality standards
+
+86
+00:03:38,400 --> 00:03:40,480
+expected by their
+loyal customers.
+
+87
+00:03:40,480 --> 00:03:43,520
+It was a contributing factor
+to the decline in sales.
+
+88
+00:03:43,520 --> 00:03:45,540
+But through probing
+even further,
+
+89
+00:03:45,540 --> 00:03:47,380
+they found out the cause behind
+
+90
+00:03:47,380 --> 00:03:49,610
+the cause. A domino effect.
+
+91
+00:03:49,610 --> 00:03:51,720
+Negotiating longer payment terms
+
+92
+00:03:51,720 --> 00:03:54,280
+caused a sharp rise
+in material prices,
+
+93
+00:03:54,280 --> 00:03:55,760
+which led to a change in
+
+94
+00:03:55,760 --> 00:03:58,520
+product materials to
+maintain the profit margins,
+
+95
+00:03:58,520 --> 00:04:01,040
+which led to a decline
+in product quality,
+
+96
+00:04:01,040 --> 00:04:03,100
+which led to a decline in sales.
+
+97
+00:04:03,100 --> 00:04:05,600
+The application of root
+cost analysis through
+
+98
+00:04:05,600 --> 00:04:07,220
+the five whys technique
+
+99
+00:04:07,220 --> 00:04:10,620
+uncovered the real reason
+behind their declining sales.
+
+100
+00:04:10,620 --> 00:04:12,800
+It wasn't a lack of
+marketing efforts
+
+101
+00:04:12,800 --> 00:04:15,085
+or a sudden shift in
+consumer preferences,
+
+102
+00:04:15,085 --> 00:04:16,620
+it was the tangible issue in
+
+103
+00:04:16,620 --> 00:04:19,550
+the manufacturing process
+affecting product quality.
+
+104
+00:04:19,550 --> 00:04:21,820
+Having identified
+the root cause of
+
+105
+00:04:21,820 --> 00:04:24,060
+the problem and the
+contributing factors,
+
+106
+00:04:24,060 --> 00:04:27,220
+the team could also recommend
+a practical solution.
+
+107
+00:04:27,220 --> 00:04:30,560
+To revert to the previous
+manufacturing material and get
+
+108
+00:04:30,560 --> 00:04:32,820
+discounts for shorter
+payment terms
+
+109
+00:04:32,820 --> 00:04:35,100
+or look for
+alternative suppliers.
+
+110
+00:04:35,100 --> 00:04:37,980
+As a result, product
+quality would improve,
+
+111
+00:04:37,980 --> 00:04:40,060
+customer satisfaction
+would increase,
+
+112
+00:04:40,060 --> 00:04:43,410
+and product sales would
+begin to climb once again.
+
+113
+00:04:43,410 --> 00:04:46,500
+What are the key takeaways
+from Jane's story?
+
+114
+00:04:46,500 --> 00:04:48,620
+Instead of focusing
+on the symptoms,
+
+115
+00:04:48,620 --> 00:04:51,160
+root cause analysis
+empowered the team
+
+116
+00:04:51,160 --> 00:04:54,570
+to identify and address the
+root cause of the problem.
+
+117
+00:04:54,570 --> 00:04:57,400
+The cross-functional
+collaboration allowed
+
+118
+00:04:57,400 --> 00:04:58,800
+them to examine the issue
+
+119
+00:04:58,800 --> 00:05:00,440
+from many different perspectives
+
+120
+00:05:00,440 --> 00:05:03,140
+and ensure that nothing
+was overlooked.
+
+121
+00:05:03,140 --> 00:05:05,880
+Instead of relying on
+assumptions and guesswork,
+
+122
+00:05:05,880 --> 00:05:07,960
+the team gathered important data
+
+123
+00:05:07,960 --> 00:05:10,280
+about the manufacturing
+materials change,
+
+124
+00:05:10,280 --> 00:05:11,760
+which was crucial in
+
+125
+00:05:11,760 --> 00:05:14,370
+pinpointing the root
+cause of the problem.
+
+126
+00:05:14,370 --> 00:05:17,860
+The tale of declining
+sales showed us the power
+
+127
+00:05:17,860 --> 00:05:21,520
+of root cause analysis and
+the five whys technique.
+
+128
+00:05:21,520 --> 00:05:24,640
+In our own lives, both
+personally and professionally,
+
+129
+00:05:24,640 --> 00:05:26,460
+understanding the why behind
+
+130
+00:05:26,460 --> 00:05:28,820
+our challenges can be
+the key to getting
+
+131
+00:05:28,820 --> 00:05:30,480
+to the bottom of the story and
+
+132
+00:05:30,480 --> 00:05:33,900
+unlocking effective
+and lasting solutions.

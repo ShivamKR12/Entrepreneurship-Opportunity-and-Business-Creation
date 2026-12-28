@@ -1,0 +1,359 @@
+1
+00:00:00,408 --> 00:00:04,116
+Hãy tiếp tục với hướng dẫn phỏng vấn này ở đây, chúng ta sẽ xem xét
+
+2
+00:00:04,116 --> 00:00:08,031
+một vài câu hỏi, cụ thể liên quan đến công việc cần hoàn thành của chúng ta, giả thuyết.
+
+3
+00:00:08,031 --> 00:00:12,618
+Bây giờ như tôi đã đề cập, không sao nếu có một số dư thừa với những câu hỏi này,
+
+4
+00:00:12,618 --> 00:00:14,985
+đặc biệt nếu đó là dự phòng logic.
+
+5
+00:00:14,985 --> 00:00:19,367
+Một đối tượng có thể trả lời chính xác cùng một câu hỏi, về cơ bản là cùng một câu hỏi
+
+6
+00:00:19,367 --> 00:00:21,567
+, khác nhau sau một cuộc phỏng vấn.
+
+7
+00:00:21,567 --> 00:00:23,552
+Bởi vì họ đang nghĩ về những điều khác nhau,
+
+8
+00:00:23,552 --> 00:00:26,205
+có lẽ họ đang hiểu những gì bạn đang theo đuổi tốt hơn một chút.
+
+9
+00:00:26,205 --> 00:00:31,039
+Và tương tự như vậy, câu hỏi tương tự về mặt logic
+
+10
+00:00:31,039 --> 00:00:33,578
+được hỏi theo một cách hơi khác, đôi khi sẽ giúp bạn có câu trả lời tốt hơn.
+
+11
+00:00:33,578 --> 00:00:36,017
+Hãy nói cụ thể hơn một chút,
+
+12
+00:00:36,017 --> 00:00:39,818
+về cách điều đó có thể hoạt động với một số hình thức câu hỏi mà chúng ta có ở đây.
+
+13
+00:00:39,818 --> 00:00:43,023
+Vì vậy, đây là một mục đích chung, một loại câu hỏi đóng khung chung cho
+
+14
+00:00:43,023 --> 00:00:43,971
+H-back một cách vội vàng.
+
+15
+00:00:43,971 --> 00:00:49,888
+Chúng tôi có thể, nếu chúng tôi đang nói chuyện với kỹ thuật viên Trent
+
+16
+00:00:49,888 --> 00:00:54,646
+, chúng tôi có thể hỏi, cho tôi biết về
+
+17
+00:00:54,646 --> 00:00:59,417
+quy trình của bạn để sửa chữa, bạn giải quyết như thế nào?
+
+18
+00:00:59,417 --> 00:01:03,633
+Và sau đó chúng tôi có thể hỏi, nếu chúng tôi không nghe về các bộ phận thay thế, nhưng
+
+19
+00:01:03,633 --> 00:01:05,858
+chúng tôi muốn nghe từ họ về điều đó.
+
+20
+00:01:05,858 --> 00:01:09,112
+Chúng tôi có thể hỏi một cái gì đó về,
+
+21
+00:01:09,112 --> 00:01:14,881
+làm thế nào để bạn đối phó với nhu cầu mua các bộ phận thay thế?
+
+22
+00:01:14,881 --> 00:01:19,345
+Nhưng tốt hơn hết là bắt đầu với một cái gì đó tổng quát hơn, và thu hẹp lại
+
+23
+00:01:19,345 --> 00:01:24,591
+những thứ cụ thể hơn, để giảm thiểu việc dẫn dắt chủ đề và lý tưởng nhất là tránh nó.
+
+24
+00:01:24,591 --> 00:01:29,579
+Bây giờ câu hỏi tiếp theo là, chúng tôi đang cố gắng giải quyết sự căng thẳng giữa giả thuyết
+
+25
+00:01:29,579 --> 00:01:34,589
+các công việc cần làm mà chúng tôi đã xác định với chúng và các lựa chọn thay thế hiện có.
+
+26
+00:01:34,589 --> 00:01:41,560
+Vì vậy, chúng ta có thể hỏi họ, điều gì khó khăn khi hoàn thành một công việc?
+
+27
+00:01:41,560 --> 00:01:47,848
+Có lẽ loại câu hỏi chung nhất mà chúng ta có thể hỏi, điều
+
+28
+00:01:47,848 --> 00:01:54,529
+gì khó khăn trong việc đảm bảo khách hàng
+
+29
+00:01:54,529 --> 00:02:01,480
+hài lòng, hài lòng, làm việc với công ty điều phối có gì khó khăn?
+
+30
+00:02:01,480 --> 00:02:06,136
+Bây giờ, bạn có thể không cần phải sử dụng tất cả những câu hỏi này trong mỗi cuộc phỏng vấn và
+
+31
+00:02:06,136 --> 00:02:07,863
+điều đó hoàn toàn bình thường.
+
+32
+00:02:07,863 --> 00:02:11,626
+Vì vậy, một số môn học rất nhiều nói và chúng sẽ cung cấp cho bạn rất nhiều,
+
+33
+00:02:11,626 --> 00:02:14,304
+một số môn bạn phải giữ cho chúng tiếp tục.
+
+34
+00:02:14,304 --> 00:02:16,997
+Với ngày càng nhiều câu hỏi như thế này,
+
+35
+00:02:16,997 --> 00:02:20,962
+để giúp họ giải thích những gì họ đã bắt đầu nói với bạn. Năm
+
+36
+00:02:20,962 --> 00:02:24,847
+điều khó khăn nhất này cũng vậy, bạn có thể bỏ qua điều này nếu bạn có
+
+37
+00:02:24,847 --> 00:02:28,255
+ai đó tiếp tục và tình nguyện cung cấp thông tin này về loại thông tin
+
+38
+00:02:28,255 --> 00:02:30,972
+này, đây là cách tôi làm, nhưng phần này thực sự khó khăn.
+
+39
+00:02:30,972 --> 00:02:37,768
+Nhưng, một lần nữa, chúng tôi đang thu hẹp, chúng tôi đang trở nên cụ thể hơn,
+
+40
+00:02:37,768 --> 00:02:41,957
+và một câu hỏi ở đây có thể là, được rồi, được rồi, hãy
+
+41
+00:02:41,957 --> 00:02:48,661
+cho tôi biết năm điều khó nhất khi hoàn thành sửa chữa là gì?
+
+42
+00:02:48,661 --> 00:02:52,278
+Năm điều khó khăn nhất khi làm việc với Dispatch,
+
+43
+00:02:52,278 --> 00:02:53,966
+về việc làm hài lòng khách hàng là gì?
+
+44
+00:02:53,966 --> 00:02:57,800
+Nếu chúng tôi hỏi họ và họ cho chúng tôi một câu trả lời chung như, à, tôi không biết,
+
+45
+00:02:57,800 --> 00:03:01,595
+chỉ là đôi khi họ xe tải, không được sửa chữa tốt như tôi muốn hoặc bất cứ điều gì.
+
+46
+00:03:01,595 --> 00:03:03,900
+Sau đó, bạn có thể hỏi họ năm điều hàng đầu này,
+
+47
+00:03:03,900 --> 00:03:08,011
+để có ý tưởng rằng bạn muốn cung cấp cho họ một loạt những điều khác nhau và một lần nữa,
+
+48
+00:03:08,011 --> 00:03:10,715
+đôi khi câu hỏi đúng không nằm trong danh sách này.
+
+49
+00:03:10,715 --> 00:03:13,522
+Bạn có thể nghe thấy điều gì đó từ họ và yêu cầu họ nói với bạn nhiều hơn, vì vậy
+
+50
+00:03:13,522 --> 00:03:14,724
+điều quan trọng là điều đó.
+
+51
+00:03:14,724 --> 00:03:19,200
+Hướng dẫn phỏng vấn này, giúp bạn định hình cuộc phỏng vấn và không bỏ lỡ mọi thứ
+
+52
+00:03:19,200 --> 00:03:22,619
+, và chọn ra bộ câu hỏi tốt nhất để hỏi một chủ đề nhất định.
+
+53
+00:03:22,619 --> 00:03:26,215
+Để không phải là một cái gì đó, bạn phải đảm bảo rằng bạn luôn hỏi tất cả
+
+54
+00:03:26,215 --> 00:03:30,125
+những câu hỏi này theo thứ tự, và vì vậy bạn có dữ liệu so sánh hoặc thứ gì đó.
+
+55
+00:03:30,125 --> 00:03:35,899
+Một lần nữa, bạn hoàn toàn có thể bỏ qua câu hỏi này,
+
+56
+00:03:35,899 --> 00:03:40,197
+nhưng năm điều hàng đầu bạn
+
+57
+00:03:40,197 --> 00:03:45,175
+muốn làm tốt hơn trong năm nay với việc sửa chữa là gì?
+
+58
+00:03:45,175 --> 00:03:48,632
+Điều này lại dẫn đến loại căng thẳng của họ, khát vọng của họ,
+
+59
+00:03:48,632 --> 00:03:52,592
+căng thẳng giữa mọi thứ như thế nào, họ thích nó như thế nào mà không dẫn dắt họ.
+
+60
+00:03:52,592 --> 00:03:56,654
+Và sau đó nếu bạn ngạc nhiên
+
+61
+00:03:59,129 --> 00:04:02,771
+rằng bạn không nghe thấy một điều nào đó, bạn có thể hỏi, tại sao nó không có trong danh sách của bạn, tôi đã nghe điều này từ các đối tượng khác, đó có phải là một câu hỏi hàng đầu?
+
+62
+00:04:02,771 --> 00:04:04,653
+Vâng, nó rất dẫn đầu, nhưng không sao,
+
+63
+00:04:04,653 --> 00:04:06,692
+bởi vì nó ở cuối hướng dẫn phỏng vấn.
+
+64
+00:04:06,692 --> 00:04:12,209
+Vì vậy, nó không thành kiến bất cứ điều gì khác, bạn đã nghe từ chủ đề này, vì vậy đó
+
+65
+00:04:12,209 --> 00:04:17,365
+là một số ý tưởng về việc soạn thảo và sử dụng hướng dẫn phỏng vấn với các chủ đề thực tế.
+
+66
+00:04:17,365 --> 00:04:20,138
+Một mục khác là làm thế nào để bạn ghi chú,
+
+67
+00:04:20,138 --> 00:04:21,792
+cá nhân bạn làm điều đó ở đâu?
+
+68
+00:04:21,792 --> 00:04:24,716
+Tôi chỉ thích gõ nhanh, tôi sẽ làm rất nhiều lỗi chính tả và
+
+69
+00:04:24,716 --> 00:04:26,837
+sau đó tôi sẽ dọn dẹp bảng điểm sau.
+
+70
+00:04:26,837 --> 00:04:30,530
+Đối tượng cuối cùng sẽ không phiền bạn gõ vào, hầu hết các trường hợp đều ổn,
+
+71
+00:04:30,530 --> 00:04:32,591
+một số người sẽ ghi lại các cuộc phỏng vấn.
+
+72
+00:04:32,591 --> 00:04:36,144
+Tôi thấy rằng những gì xảy ra trong thực tế ở đó, mặc dù bạn có thể gửi những
+
+73
+00:04:36,144 --> 00:04:40,116
+thứ này đến hầu hết các dịch vụ phiên âm tự động và phiên âm chúng.
+
+74
+00:04:40,116 --> 00:04:43,169
+Rằng dường như không ai, mà tôi từng làm việc cùng, có thời gian để quay lại và
+
+75
+00:04:43,169 --> 00:04:45,164
+thực sự làm bất cứ điều gì với các bảng điểm đó.
+
+76
+00:04:45,164 --> 00:04:48,199
+Vì vậy, cá nhân tôi thích viết cho anh ấy, một chút lộn xộn, dọn d
+
+77
+00:04:48,199 --> 00:04:50,326
+ẹp chúng ngay sau đó, và
+
+78
+00:04:50,326 --> 00:04:54,250
+đặc biệt là tách ra những phần mà tôi nghĩ thực sự là trọng tâm vào thời điểm đó.
+
+79
+00:04:54,250 --> 00:04:58,094
+Mặc dù, việc có một bảng điểm kỹ lưỡng tốt là điều quan trọng cần có, nhưng
+
+80
+00:04:58,094 --> 00:05:02,067
+bạn có thể quay lại với nó, khi quan điểm của bạn về những gì quan trọng thay đổi.
+
+81
+00:05:02,067 --> 00:05:05,935
+Cuối cùng, nếu bạn có một người thứ hai sẽ đi cùng bạn và ghi chú,
+
+82
+00:05:05,935 --> 00:05:07,976
+đó là một điều tuyệt vời để có thể làm.
+
+83
+00:05:07,976 --> 00:05:09,972
+Nhưng một lần nữa, tôi sẽ đảm bảo hội tụ với người đó,
+
+84
+00:05:09,972 --> 00:05:11,181
+đảm bảo rằng bạn hiểu ghi chú của họ.
+
+85
+00:05:11,181 --> 00:05:14,916
+Nếu bạn là người, người sẽ thực hiện những bước tiếp theo để soạn thảo nhân cách, những
+
+86
+00:05:14,916 --> 00:05:15,902
+công việc cần phải hoàn thành.
+
+87
+00:05:15,902 --> 00:05:20,442
+Được rồi, vì vậy hãy cân nhắc đi ra ngoài và nói chuyện với một số chủ đề,
+
+88
+00:05:20,442 --> 00:05:23,709
+tôi nghĩ bạn sẽ ngạc nhiên theo những cách thú vị.
+
+89
+00:05:23,709 --> 00:05:28,121
+Và bất kể điều đó, chúc may mắn với công việc của bạn trong việc tạo ra cá tính tốt hơn
+
+90
+00:05:28,121 --> 00:05:30,044
+và giả thuyết công việc phải làm.

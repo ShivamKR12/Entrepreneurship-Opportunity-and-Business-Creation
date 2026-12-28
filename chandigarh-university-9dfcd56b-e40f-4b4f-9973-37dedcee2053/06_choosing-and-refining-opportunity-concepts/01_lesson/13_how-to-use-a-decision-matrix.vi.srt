@@ -1,0 +1,358 @@
+1
+00:00:06,500 --> 00:00:10,380
+Trong video này, bạn sẽ học cách sử dụng
+
+2
+00:00:10,380 --> 00:00:12,840
+một ma trận quyết định để lựa chọn
+
+3
+00:00:12,840 --> 00:00:16,740
+ý tưởng hứa hẹn nhất
+cho dự án khóa học của bạn.
+
+4
+00:00:16,740 --> 00:00:19,560
+Đối với phần này,
+bạn sẽ cần một bản sao của
+
+5
+00:00:19,560 --> 00:00:23,340
+một ma trận quyết định mà
+bạn có thể làm việc trong thực tế.
+
+6
+00:00:23,340 --> 00:00:24,840
+Vậy, đây là bước một.
+
+7
+00:00:24,840 --> 00:00:28,350
+Liệt kê tất cả các lựa chọn
+mà bạn nghĩ ra,
+
+8
+00:00:28,350 --> 00:00:32,130
+như là bảng chỉ đường
+ở cột đầu tiên của bảng.
+
+9
+00:00:32,130 --> 00:00:35,520
+Tiếp theo, liệt kê các yếu tố bạn cần
+
+10
+00:00:35,520 --> 00:00:38,385
+như các tiêu đề cột
+
+11
+00:00:38,385 --> 00:00:41,640
+trên đầu bảng của bạn.
+
+12
+00:00:41,640 --> 00:00:45,709
+Những yếu tố này có thể là
+nguyên tắc thiết kế blockchain,
+
+13
+00:00:45,709 --> 00:00:49,115
+ví dụ như sự chính trực hoặc không đáng tin cậy.
+
+14
+00:00:49,115 --> 00:00:51,620
+Các yếu tố khác có thể là khả năng phân tán
+
+15
+00:00:51,620 --> 00:00:54,990
+liên kết khuyến khích, bảo mật,
+
+16
+00:00:54,990 --> 00:00:57,860
+quyền riêng tư của cá nhân,
+quyền bảo toàn tài sản
+
+17
+00:00:57,860 --> 00:01:01,220
+hoặc tính bao trùm.
+
+18
+00:01:01,220 --> 00:01:04,220
+Hoặc chúng có thể là
+các yếu tố kỹ thuật điển hình khác,
+
+19
+00:01:04,220 --> 00:01:09,810
+như khả năng mở rộng, độ chậm trễ,
+năng lượng tiêu thụ, kích thước,
+
+20
+00:01:09,810 --> 00:01:12,105
+kích thước của cơ sở cài đặt,
+
+21
+00:01:12,105 --> 00:01:16,889
+phí giao dịch, khả năng tương tác,
+giao thức mã nguồn mở,
+
+22
+00:01:16,889 --> 00:01:22,590
+riêng tư so với mạng được cấp phép, v.v.
+
+23
+00:01:22,590 --> 00:01:26,535
+Được rồi, tốt. Bây giờ là bước hai.
+
+24
+00:01:26,535 --> 00:01:30,545
+Ta hãy đi xuống
+từng cột trong bảng của bạn.
+
+25
+00:01:30,545 --> 00:01:33,710
+Trong mỗi lựa chọn
+cho điểm từ 0 đến 5
+
+26
+00:01:33,710 --> 00:01:37,085
+cho mỗi yếu tố
+trong quyết định của bạn.
+
+27
+00:01:37,085 --> 00:01:41,150
+Giả sử số 0 là
+kém và 5 là xuất sắc.
+
+28
+00:01:41,150 --> 00:01:45,035
+Bạn không cần phải cho
+điểm khác nhau cho mỗi lựa chọn.
+
+29
+00:01:45,035 --> 00:01:47,605
+Chúng ta không xếp hạng
+các tùy chọn ở đây,
+
+30
+00:01:47,605 --> 00:01:50,285
+chúng ta chỉ đơn thuần ghi điểm chúng.
+
+31
+00:01:50,285 --> 00:01:52,790
+Vì vậy, nếu tất cả các tùy chọn của bạn,
+
+32
+00:01:52,790 --> 00:01:55,580
+là tốt về một yếu tố cụ thể,
+
+33
+00:01:55,580 --> 00:02:00,125
+thì bạn có thể cho điểm
+chẳng hạn như 3.
+
+34
+00:02:00,125 --> 00:02:02,170
+Bây giờ chúng ta hãy chuyển sang bước ba.
+
+35
+00:02:02,170 --> 00:02:03,770
+Đây, bạn sẽ làm về
+
+36
+00:02:03,770 --> 00:02:05,990
+tầm quan trọng tương đối của
+
+37
+00:02:05,990 --> 00:02:08,855
+tất cả các yếu tố trong quyết định của bạn.
+
+38
+00:02:08,855 --> 00:02:11,330
+Một số yếu tố quan trọng hơn những cái khác
+
+39
+00:02:11,330 --> 00:02:14,285
+cho đối tượng mục tiêu của bạn.
+
+40
+00:02:14,285 --> 00:02:16,410
+Cho điểm chúng,
+
+41
+00:02:16,410 --> 00:02:18,415
+từ 0 đến 5,
+
+42
+00:02:18,415 --> 00:02:21,050
+trong đó 0 có nghĩa là
+yếu tố này
+
+43
+00:02:21,050 --> 00:02:23,810
+không quan trọng trong
+quyết định cuối cùng của bạn,
+
+44
+00:02:23,810 --> 00:02:28,340
+và 5 nghĩa là nó có
+tầm quan trọng cốt yếu, cần phải có.
+
+45
+00:02:28,340 --> 00:02:31,895
+Bạn có thể đánh các yếu tố
+cùng trọng số.
+
+46
+00:02:31,895 --> 00:02:34,610
+Một lần nữa, đây không phải là
+một bài tập xếp hạng.
+
+47
+00:02:34,610 --> 00:02:37,880
+Ví dụ
+yếu tố bảo mật và
+
+48
+00:02:37,880 --> 00:02:40,130
+quyền riêng tư của dữ liệu cá nhân có thể là
+
+49
+00:02:40,130 --> 00:02:42,745
+đều cần thiết cho
+thị trường mục tiêu của bạn,
+
+50
+00:02:42,745 --> 00:02:44,840
+nhưng tính minh bạch của hoạt động
+
+51
+00:02:44,840 --> 00:02:48,515
+trên mạng có thể không.
+
+52
+00:02:48,515 --> 00:02:52,610
+Được rồi, bây giờ cho bước bốn, tại đây,
+
+53
+00:02:52,610 --> 00:02:56,720
+nhân mỗi điểm của bạn từ bước hai
+
+54
+00:02:56,720 --> 00:03:01,340
+với các giá trị tính ở bước ba,
+
+55
+00:03:01,340 --> 00:03:06,160
+đối với sản phẩm, sự quan trọng liên quan của các yếu tố.
+
+56
+00:03:06,160 --> 00:03:08,995
+Điều này cho bạn điểm số có trọng số
+
+57
+00:03:08,995 --> 00:03:12,400
+cho từng lựa chọn theo từng yếu tố.
+
+58
+00:03:12,400 --> 00:03:14,185
+Tôi sẽ nói lại lần nữa,
+
+59
+00:03:14,185 --> 00:03:18,010
+nhân điểm cho mỗi lựa chọn với
+
+60
+00:03:18,010 --> 00:03:23,000
+điểm cho mỗi yếu tố quyết định trong mỗi ô.
+
+61
+00:03:23,000 --> 00:03:26,040
+Chúng ta kết thúc với bước năm.
+
+62
+00:03:26,040 --> 00:03:28,660
+Thêm điểm số có trọng số
+
+63
+00:03:28,660 --> 00:03:32,350
+trên các hàng cho
+mỗi lựa chọn của bạn.
+
+64
+00:03:32,350 --> 00:03:36,070
+Lựa chọn có
+điểm cao nhất cũng có thể
+
+65
+00:03:36,070 --> 00:03:40,210
+có thể là lựa chọn tốt nhất của bạn.
+
+66
+00:03:40,210 --> 00:03:42,040
+Nhưng đây là một mẹo chuyên nghiệp,
+
+67
+00:03:42,040 --> 00:03:43,720
+có lẽ bản năng của bạn đang nói với bạn
+
+68
+00:03:43,720 --> 00:03:47,075
+tùy chọn điểm cao nhất không phải là
+thực sự là điểm tốt nhất,
+
+69
+00:03:47,075 --> 00:03:51,080
+và điều đó không sao, bởi vì
+đây là một quá trình để
+
+70
+00:03:51,080 --> 00:03:55,580
+giúp bạn xác định điều gì là
+quan trọng và điều gì không.
+
+71
+00:03:55,580 --> 00:03:59,840
+Nghĩ về số điểm bạn đã cho
+trên mỗi hàng,
+
+72
+00:03:59,840 --> 00:04:02,810
+nghĩ về các trọng số
+mà bạn đã cho ở mỗi cột.
+
+73
+00:04:02,810 --> 00:04:05,750
+Bản năng của bạn có thể mách bảo rằng
+một số yếu tố thực sự
+
+74
+00:04:05,750 --> 00:04:08,920
+quan trọng đối với bạn hơn
+bạn nghĩ lúc đầu.
+
+75
+00:04:08,920 --> 00:04:11,510
+Ngoài ra, hãy tự hỏi
+liệu một tùy chọn với
+
+76
+00:04:11,510 --> 00:04:16,025
+điểm thấp trên hệ số
+có thực sự thuộc về danh sách của bạn.
+
+77
+00:04:16,025 --> 00:04:18,590
+Vì vậy, tóm lại,
+ma trận quyết định,
+
+78
+00:04:18,590 --> 00:04:21,860
+giúp bạn quyết định trong
+một số lựa chọn
+
+79
+00:04:21,860 --> 00:04:25,880
+bạn cần cân nhắc
+một số yếu tố khác nhau.
+
+80
+00:04:25,880 --> 00:04:31,050
+Nếu có câu hỏi nào?
+Hãy tới diễn đàn thảo luận, chúng ta có thể nói chuyện.

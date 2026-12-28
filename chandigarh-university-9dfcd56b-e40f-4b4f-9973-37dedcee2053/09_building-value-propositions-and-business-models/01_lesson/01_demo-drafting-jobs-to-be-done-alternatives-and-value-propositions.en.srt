@@ -1,0 +1,354 @@
+1
+00:00:00,000 --> 00:00:02,520
+Let's take a look
+at how we sketch
+
+2
+00:00:02,520 --> 00:00:04,920
+these trios of jobs to be done,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternatives, and
+value propositions
+
+4
+00:00:07,259 --> 00:00:08,430
+so that we have a nice,
+
+5
+00:00:08,430 --> 00:00:10,470
+tight, focused
+customer irrelevant,
+
+6
+00:00:10,470 --> 00:00:14,025
+and testable point of view
+on what really matters to
+
+7
+00:00:14,025 --> 00:00:15,720
+our user so that
+we make sure we're
+
+8
+00:00:15,720 --> 00:00:17,730
+driving forward to relevant,
+
+9
+00:00:17,730 --> 00:00:19,710
+focused user stories,
+and from there,
+
+10
+00:00:19,710 --> 00:00:23,115
+good, solid software implementations
+that minimize waste.
+
+11
+00:00:23,115 --> 00:00:24,900
+I'm back here on
+
+12
+00:00:24,900 --> 00:00:29,580
+the HDD template and will
+continue for HVAC in a hurry.
+
+13
+00:00:29,580 --> 00:00:33,735
+One job to be done they'd
+been considering is finding
+
+14
+00:00:33,735 --> 00:00:42,130
+HVAC documentation for
+finishing repairs and service.
+
+15
+00:00:42,130 --> 00:00:49,160
+Current alternatives are to
+Google for these docs on
+
+16
+00:00:49,160 --> 00:00:52,895
+the vendor's sites or
+
+17
+00:00:52,895 --> 00:00:59,085
+use limited docs
+system we have now.
+
+18
+00:00:59,085 --> 00:01:02,200
+Our value proposition,
+here again,
+
+19
+00:01:02,200 --> 00:01:04,970
+I would always write these
+as some a testable syllogism
+
+20
+00:01:04,970 --> 00:01:06,785
+so that it's falsifiable
+
+21
+00:01:06,785 --> 00:01:08,030
+and you know what
+you're looking for.
+
+22
+00:01:08,030 --> 00:01:15,995
+If we build a document repo that
+
+23
+00:01:15,995 --> 00:01:25,765
+standardizes and
+consolidates these manuals
+
+24
+00:01:25,765 --> 00:01:28,745
+then texts we'll use it in,
+
+25
+00:01:28,745 --> 00:01:34,660
+it will decrease
+their time on site.
+
+26
+00:01:34,660 --> 00:01:38,040
+There we are. Right or
+wrong. It's specific.
+
+27
+00:01:38,040 --> 00:01:40,500
+We know who it's relevant
+to hypothetically,
+
+28
+00:01:40,500 --> 00:01:42,905
+and we can do subject
+interviews if we
+
+29
+00:01:42,905 --> 00:01:46,130
+get promising interesting
+results back on this one,
+
+30
+00:01:46,130 --> 00:01:49,700
+we can move forward
+to maybe MVP testing.
+
+31
+00:01:49,700 --> 00:01:52,445
+Let's take another one
+just for good measure.
+
+32
+00:01:52,445 --> 00:01:59,040
+I'm getting replacement
+parts to a,
+
+33
+00:02:00,220 --> 00:02:02,630
+this is another one
+they've explored.
+
+34
+00:02:02,630 --> 00:02:05,795
+They can call or text dispatch
+
+35
+00:02:05,795 --> 00:02:12,135
+and act as go-between
+with the customer.
+
+36
+00:02:12,135 --> 00:02:14,800
+This isn't so great.
+
+37
+00:02:15,140 --> 00:02:24,635
+If we build a self-service
+parts ordering app then
+
+38
+00:02:24,635 --> 00:02:29,630
+the texts will use it and
+
+39
+00:02:29,630 --> 00:02:35,575
+it will decrease
+non-billable time.
+
+40
+00:02:35,575 --> 00:02:38,730
+There again, is this
+right, or is this wrong?
+
+41
+00:02:38,730 --> 00:02:40,100
+I don't know immediately,
+
+42
+00:02:40,100 --> 00:02:43,205
+but I know that these are
+specific enough where we can go
+
+43
+00:02:43,205 --> 00:02:45,410
+and validate or falsify
+
+44
+00:02:45,410 --> 00:02:47,865
+these hypotheses with
+subject interviews.
+
+45
+00:02:47,865 --> 00:02:51,185
+If we think the propositions
+look promising, MVPs.
+
+46
+00:02:51,185 --> 00:02:54,020
+One other small tactical
+thing you might want to do,
+
+47
+00:02:54,020 --> 00:02:56,810
+I find some handy sometimes
+if you go in here and you
+
+48
+00:02:56,810 --> 00:02:59,870
+go to Insert Bookmark,
+
+49
+00:02:59,870 --> 00:03:01,040
+then what you can do is you have
+
+50
+00:03:01,040 --> 00:03:01,910
+a little link that you can
+
+51
+00:03:01,910 --> 00:03:03,995
+copy and paste that into
+
+52
+00:03:03,995 --> 00:03:05,510
+either within this doc or
+
+53
+00:03:05,510 --> 00:03:08,090
+some other place wherever
+you're drafting, for example,
+
+54
+00:03:08,090 --> 00:03:09,530
+with your user stories or
+
+55
+00:03:09,530 --> 00:03:10,670
+just a note where you want to
+
+56
+00:03:10,670 --> 00:03:12,035
+reference this, for example,
+
+57
+00:03:12,035 --> 00:03:15,290
+a lot of the time
+being able to use
+
+58
+00:03:15,290 --> 00:03:17,390
+this stuff has an
+element of just
+
+59
+00:03:17,390 --> 00:03:18,620
+keeping it somewhat organized
+
+60
+00:03:18,620 --> 00:03:19,880
+in a way that works
+for everybody.
+
+61
+00:03:19,880 --> 00:03:21,140
+That may mean different things
+
+62
+00:03:21,140 --> 00:03:22,370
+in your particular context,
+
+63
+00:03:22,370 --> 00:03:24,400
+but it's a quick
+housekeeping note.
+
+64
+00:03:24,400 --> 00:03:26,180
+In general, I think
+the important thing is
+
+65
+00:03:26,180 --> 00:03:27,970
+that these are
+customer relevant.
+
+66
+00:03:27,970 --> 00:03:29,390
+There are specific enough to be
+
+67
+00:03:29,390 --> 00:03:31,380
+validated or falsified with
+
+68
+00:03:31,380 --> 00:03:33,080
+the testing that you've learned
+
+69
+00:03:33,080 --> 00:03:35,630
+about and that they're selling.
+
+70
+00:03:35,630 --> 00:03:37,370
+It's easy to do. You can
+do it on the whiteboard.
+
+71
+00:03:37,370 --> 00:03:39,410
+You could even do it
+in casual conversation
+
+72
+00:03:39,410 --> 00:03:41,630
+and not necessarily type
+it outright at the time.
+
+73
+00:03:41,630 --> 00:03:43,580
+A tool that you can just use on
+
+74
+00:03:43,580 --> 00:03:46,010
+a regular basis rather than
+making a big deal about it.
+
+75
+00:03:46,010 --> 00:03:47,540
+That's the important
+thing about making
+
+76
+00:03:47,540 --> 00:03:49,250
+sure we're building on a nice,
+
+77
+00:03:49,250 --> 00:03:52,860
+solid foundation of understanding
+about the customer.

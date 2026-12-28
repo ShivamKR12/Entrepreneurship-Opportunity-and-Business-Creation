@@ -1,0 +1,1075 @@
+1
+00:00:00,266 --> 00:00:05,200
+[MUSIK]
+
+2
+00:00:11,446 --> 00:00:16,787
+Setelah tujuan telah ditetapkan, dan ukuran kuantitatif keberhasilan
+
+3
+00:00:16,787 --> 00:00:21,576
+telah didefinisikan dan diartikulasikan sebagai pernyataan objektif,
+
+4
+00:00:21,576 --> 00:00:26,917
+serta dalam memastikan bahwa pemangku kepentingan kami memiliki pemahaman tentang
+
+5
+00:00:26,917 --> 00:00:32,466
+kemampuan solusi yang mungkin ingin kami terapkan.
+
+6
+00:00:32,466 --> 00:00:37,900
+Penting sekarang bahwa kita fokus pada masalah dan peluang,
+
+7
+00:00:37,900 --> 00:00:43,334
+isu-isu yang merupakan kesenjangan antara tujuan dan sasaran yang
+
+8
+00:00:43,334 --> 00:00:49,050
+ingin kita sadari dari keadaan kita saat ini dan situasi kita saat ini.
+
+9
+00:00:49,050 --> 00:00:55,553
+Pernyataan masalah dan peluang ini merupakan komponen penting dari persyaratan.
+
+10
+00:00:55,553 --> 00:00:58,648
+Mengartikulasikan masalah atau
+
+11
+00:00:58,648 --> 00:01:03,291
+peluang dengan jelas sangat penting dalam memastikan hal-hal berikut,
+
+12
+00:01:03,291 --> 00:01:09,587
+bahwa delta yang ditentukan antara tujuan dan keadaan saat ini dipahami.
+
+13
+00:01:09,587 --> 00:01:13,553
+Untuk menentukan rencana dan melaksanakan inisiatif,
+
+14
+00:01:13,553 --> 00:01:18,494
+memahami apa yang sebenarnya kami coba atasi.
+
+15
+00:01:18,494 --> 00:01:23,522
+Penting untuk memastikan bahwa ada kejelasan tentang pemilihan dan
+
+16
+00:01:23,522 --> 00:01:28,473
+implikasi dari pendekatan, opsi, dan keputusan yang telah dibuat untuk
+
+17
+00:01:28,473 --> 00:01:29,706
+inisiatif ini.
+
+18
+00:01:29,706 --> 00:01:35,921
+Dan sangat penting bagi kita untuk memahami bagaimana pemenuhan tujuan dan
+
+19
+00:01:35,921 --> 00:01:40,038
+sasaran diwujudkan dengan inisiatif ini.
+
+20
+00:01:40,038 --> 00:01:44,598
+Seperti yang dibaca, semua anggota tim proyek harus dapat
+
+21
+00:01:44,598 --> 00:01:50,090
+memahami dengan jelas bagaimana setiap inisiatif yang kami kerjakan menjawab pertanyaan kunci.
+
+22
+00:01:50,090 --> 00:01:55,280
+Ini dapat mencakup menjawab masalah apa yang kita pecahkan,
+
+23
+00:01:55,280 --> 00:02:01,934
+dan masalah apa yang dimiliki pelanggan kita yang dapat diatasi oleh kesempatan ini?
+
+24
+00:02:01,934 --> 00:02:06,606
+Untuk membantu dalam standarisasi kemampuan kita dalam mengartikulasikan
+
+25
+00:02:06,606 --> 00:02:10,769
+masalah atau pernyataan peluang.
+
+26
+00:02:10,769 --> 00:02:15,543
+Kami memperkenalkan gagasan sintaks untuk masing-masing ini,
+
+27
+00:02:15,543 --> 00:02:22,488
+yang akan membantu memastikan standar bagaimana informasi yang kami kumpulkan dan
+
+28
+00:02:22,488 --> 00:02:27,478
+terlarang dapat dibingkai sedemikian rupa sehingga
+
+29
+00:02:27,478 --> 00:02:31,085
+pernyataan masalah dan peluang dapat menjadi jelas.
+
+30
+00:02:31,085 --> 00:02:38,382
+Dapat dipahami, dan dapat digunakan oleh semua pemangku kepentingan yang perlu memanfaatkannya.
+
+31
+00:02:38,382 --> 00:02:41,081
+Sebagai pernyataan masalah.
+
+32
+00:02:41,081 --> 00:02:43,895
+Pernyataan masalah dimulai dengan menggambarkan sifat dan
+
+33
+00:02:43,895 --> 00:02:48,300
+sejauh mana masalah yang ingin kita atasi dalam keadaan saat ini.
+
+34
+00:02:48,300 --> 00:02:51,723
+Pernyataan masalah juga harus mengidentifikasi faktor atau
+
+35
+00:02:51,723 --> 00:02:56,690
+variabel yang berkontribusi terhadap masalah yang mungkin kita hadapi saat ini.
+
+36
+00:02:56,690 --> 00:03:04,101
+Saat kami menangkap informasi ini, kami dapat membingkainya menggunakan sintaks berikut.
+
+37
+00:03:04,101 --> 00:03:05,836
+Sintaks dapat sebagai berikut.
+
+38
+00:03:05,836 --> 00:03:11,934
+Saat ini, masalah sesuatu mempengaruhi seseorang,
+
+39
+00:03:11,934 --> 00:03:16,633
+dampaknya terjadi apa dan di mana dan
+
+40
+00:03:16,633 --> 00:03:24,398
+kapan pernyataan peluang tidak hanya berfokus pada keadaan saat ini.
+
+41
+00:03:24,398 --> 00:03:29,488
+Tetapi mereka mengakui di mana kita memiliki kesempatan untuk kemajuan atau
+
+42
+00:03:29,488 --> 00:03:34,938
+kemajuan di luar kemampuan negara kita saat ini atau proses yang ada.
+
+43
+00:03:34,938 --> 00:03:40,235
+Pernyataan peluang dimaksudkan untuk mengartikulasikan peluang yang
+
+44
+00:03:40,235 --> 00:03:45,279
+memungkinkan kami untuk memperluas kemampuan kami, memperluas penawaran layanan kami atau
+
+45
+00:03:45,279 --> 00:03:49,433
+menghasilkan nilai di luar apa yang saat ini dapat kami lakukan saat ini.
+
+46
+00:03:49,433 --> 00:03:53,250
+Sintaks untuk pernyataan peluang dapat sebagai berikut.
+
+47
+00:03:53,250 --> 00:03:57,876
+Kesempatan adalah melakukan sesuatu yang akan memungkinkan seseorang
+
+48
+00:03:57,876 --> 00:04:02,779
+untuk mencapai sesuatu lagi di luar penggunaan kemampuan,
+
+49
+00:04:02,779 --> 00:04:07,773
+layanan, atau realisasi nilai mereka sebagai praktik terbaik untuk
+
+50
+00:04:07,773 --> 00:04:13,064
+dipikirkan dalam menyelesaikan masalah atau pernyataan peluang.
+
+51
+00:04:13,064 --> 00:04:17,586
+Kami ingin memastikan praktik terbaik berikut diikuti.
+
+52
+00:04:17,586 --> 00:04:22,614
+Pernyataan harus didukung oleh bukti dan data.
+
+53
+00:04:22,614 --> 00:04:28,716
+Data dan ukuran kualitatif dan kuantitatif dapat digunakan.
+
+54
+00:04:28,716 --> 00:04:35,971
+Kami ingin memastikan bahwa data dan bukti ini mutakhir dan relevan.
+
+55
+00:04:35,971 --> 00:04:40,378
+Satu hal yang tidak ingin kami lakukan adalah merekomendasikan
+
+56
+00:04:40,378 --> 00:04:45,240
+solusi atau cara solusi tertentu.
+
+57
+00:04:45,240 --> 00:04:50,728
+Kami tidak ingin menunjukkan bahwa masalahnya adalah kami belum mengambil
+
+58
+00:04:50,728 --> 00:04:55,824
+pendekatan solusi berikut, atau kami belum menerapkan
+
+59
+00:04:55,824 --> 00:05:00,737
+fungsi atau fitur spesifik berikut dari suatu solusi.
+
+60
+00:05:00,737 --> 00:05:05,029
+Ingat, ketika kami menganalisis keadaan kami saat ini,
+
+61
+00:05:05,029 --> 00:05:10,628
+kami mencoba mengevaluasi masalah apa yang ada saat ini,
+
+62
+00:05:10,628 --> 00:05:15,683
+berdasarkan proses yang mungkin telah direkayasa bertahun-tahun sebelumnya.
+
+63
+00:05:15,683 --> 00:05:20,817
+Dalam banyak kasus di berbagai sektor, termasuk perawatan kesehatan,
+
+64
+00:05:20,817 --> 00:05:25,150
+pendidikan, perbankan, asuransi, dan pemerintah.
+
+65
+00:05:25,150 --> 00:05:30,210
+Banyak proses yang mungkin Anda jelajahi hari ini
+
+66
+00:05:30,210 --> 00:05:36,767
+kemungkinan telah berlangsung selama bertahun-tahun, dalam beberapa kasus satu dekade atau lebih.
+
+67
+00:05:36,767 --> 00:05:42,579
+Jadi, tujuan kami dalam menjelaskan masalah ini adalah untuk mengidentifikasi
+
+68
+00:05:42,579 --> 00:05:48,984
+apa masalah dengan proses yang ada dalam keadaan saat ini.
+
+69
+00:05:48,984 --> 00:05:55,446
+Mungkin jika suatu proses dibuat lima tahun yang lalu, tujuh tahun yang lalu, 10
+
+70
+00:05:55,446 --> 00:06:01,180
+tahun yang lalu, ada kemungkinan besar bahwa proses pada waktu itu yang dilaksanakan,
+
+71
+00:06:01,180 --> 00:06:06,003
+mungkin telah dibuat untuk mendukung sejumlah siklus tertentu, atau
+
+72
+00:06:06,003 --> 00:06:08,916
+sejumlah transaksi tertentu, atau
+
+73
+00:06:08,916 --> 00:06:13,501
+bahkan sebagai jumlah klien atau pelanggan atau pengguna yang diasumsikan.
+
+74
+00:06:13,501 --> 00:06:18,561
+Dan selama periode waktu tertentu,
+
+75
+00:06:18,561 --> 00:06:23,621
+mungkin saja proses itu sebenarnya telah digunakan secara berlebihan atau
+
+76
+00:06:23,621 --> 00:06:28,911
+bahwa jumlah siklus hanya melebihi
+
+77
+00:06:28,911 --> 00:06:33,860
+kemampuan proses untuk terus berhasil mengeksekusi.
+
+78
+00:06:33,860 --> 00:06:38,251
+Jadi kami tidak ingin merekomendasikan dimasukkannya
+
+79
+00:06:38,251 --> 00:06:40,408
+solusi atau cara solusi tertentu.
+
+80
+00:06:40,408 --> 00:06:44,430
+Dalam hal itu kami juga ingin menghindari penalaran atau
+
+81
+00:06:44,430 --> 00:06:49,370
+argumentasi melingkar, atau implikasi dari suatu solusi.
+
+82
+00:06:49,370 --> 00:06:53,858
+Kami tidak ingin mengatakan masalahnya adalah
+
+83
+00:06:53,858 --> 00:06:58,244
+otomatisasi proses robotika belum diterapkan.
+
+84
+00:06:58,244 --> 00:07:03,075
+Kami memikirkan kembali proses yang mungkin kami analisis hari ini jika
+
+85
+00:07:03,075 --> 00:07:07,821
+mereka berdiri 10 tahun yang lalu, ada kemungkinan besar bahwa sangat sedikit
+
+86
+00:07:07,821 --> 00:07:11,297
+orang yang menyadari teknologi ini.
+
+87
+00:07:11,297 --> 00:07:14,788
+Jadi sebagai hasilnya, proses itu ada dan
+
+88
+00:07:14,788 --> 00:07:19,480
+proses telah ada untuk mendukung tujuan,
+
+89
+00:07:19,480 --> 00:07:24,282
+sasaran, dan penanganan masalah dan
+
+90
+00:07:24,282 --> 00:07:27,794
+peluang pada saat itu.
+
+91
+00:07:27,794 --> 00:07:32,754
+Jadi kami tidak ingin menyatakan bahwa masalahnya adalah kami tidak
+
+92
+00:07:32,754 --> 00:07:34,260
+menerapkan solusi RPA.
+
+93
+00:07:34,260 --> 00:07:39,647
+Kita harus jelas tentang apa sebenarnya dalam bagaimana proses saat ini
+
+94
+00:07:39,647 --> 00:07:46,557
+mengoperasikan solusi RPA dapat mengatasi masalah mendasar yang sedang dihadapi.
+
+95
+00:07:48,327 --> 00:07:51,560
+Sekarang Anda telah diberikan sintaks
+
+96
+00:07:51,560 --> 00:07:56,495
+untuk cara membuat pernyataan masalah dan peluang, penting
+
+97
+00:07:56,495 --> 00:08:01,752
+bahwa kita sekarang mengevaluasi langkah-langkah aktual yang harus kita ikuti dalam penyusunan.
+
+98
+00:08:01,752 --> 00:08:08,380
+Praktik terbaik pernyataan sintaks dapat didefinisikan dalam langkah-langkah di bawah ini.
+
+99
+00:08:08,380 --> 00:08:13,379
+Nomor satu, untuk memastikan bahwa kami memahami
+
+100
+00:08:13,379 --> 00:08:15,836
+untuk siapa kami mencoba mengatasi masalah tersebut.
+
+101
+00:08:15,836 --> 00:08:21,385
+Kami selalu ingin memulai dengan melakukan identifikasi pemangku kepentingan dan
+
+102
+00:08:21,385 --> 00:08:24,494
+kemudian menganalisis para pemangku kepentingan tersebut.
+
+103
+00:08:24,494 --> 00:08:28,441
+Pahami siapa mereka, apa yang mereka lakukan,
+
+104
+00:08:28,441 --> 00:08:32,496
+mengapa mereka melakukannya, kapan mereka melakukannya dan bagaimana mereka melakukannya.
+
+105
+00:08:32,496 --> 00:08:37,500
+Sangat penting untuk mendefinisikan dengan jelas apa yang terjadi dan
+
+106
+00:08:37,500 --> 00:08:40,328
+siapa masalah yang diidentifikasi atau
+
+107
+00:08:40,328 --> 00:08:45,780
+siapa peluang potensial yang memiliki dampak terbesar.
+
+108
+00:08:45,780 --> 00:08:50,759
+Nomor dua, kami ingin menganalisis sepenuhnya
+
+109
+00:08:50,759 --> 00:08:55,382
+keadaan saat ini yang dialami para pemangku kepentingan tersebut.
+
+110
+00:08:55,382 --> 00:09:01,037
+Kami melakukan ini dengan mengevaluasi banyak jenis input yang mungkin telah kami tangkap,
+
+111
+00:09:01,037 --> 00:09:05,130
+kumpulkan, atau analisis melalui proses penemuan kami.
+
+112
+00:09:05,130 --> 00:09:09,731
+Bagaimana mungkin seseorang berinteraksi atau menjalankan proses?
+
+113
+00:09:09,731 --> 00:09:14,730
+Bagaimana seseorang berinteraksi dengan sistem atau antarmuka?
+
+114
+00:09:14,730 --> 00:09:18,715
+Bagaimana seseorang memastikan bahwa aturan dan
+
+115
+00:09:18,715 --> 00:09:24,362
+standar diikuti dan informasi penting apa yang
+
+116
+00:09:24,362 --> 00:09:29,464
+dibutuhkan pemangku kepentingan dari proses keadaan saat ini.
+
+117
+00:09:29,464 --> 00:09:33,214
+Ketika kita jelas tentang keadaan saat ini,
+
+118
+00:09:33,214 --> 00:09:38,840
+kita kemudian mengerjakan ulang bagian dari proses itu untuk menentukan dengan tepat
+
+119
+00:09:38,840 --> 00:09:44,269
+di mana di dalamnya masalah dan atau peluang itu berada.
+
+120
+00:09:44,269 --> 00:09:50,486
+Ada kemungkinan besar bahwa seluruh proses itu sendiri bukanlah masalah.
+
+121
+00:09:50,486 --> 00:09:55,475
+Sering kali kita melihat bahwa mungkin ada masalah tambahan
+
+122
+00:09:55,475 --> 00:10:00,572
+yang ada dalam bagian tertentu dari proses yang
+
+123
+00:10:00,572 --> 00:10:05,237
+mungkin dengan sendirinya menghasilkan dampak signifikan di
+
+124
+00:10:05,237 --> 00:10:09,809
+hilir di mana masalah itu sendiri mungkin muncul.
+
+125
+00:10:09,809 --> 00:10:17,046
+Jadi tugas kita adalah mengidentifikasi di mana titik-titik rasa sakit tertentu itu mungkin ada.
+
+126
+00:10:17,046 --> 00:10:18,611
+Dan dari sana
+
+127
+00:10:18,611 --> 00:10:23,952
+lakukan dan lakukan analisis akar penyebab untuk mengidentifikasi apa saja
+
+128
+00:10:23,952 --> 00:10:29,495
+faktor potensial yang berkontribusi terhadap masalah yang sedang dihadapi.
+
+129
+00:10:31,365 --> 00:10:33,891
+Setelah kami melakukan analisis akar penyebab itu,
+
+130
+00:10:33,891 --> 00:10:37,722
+kami ingin memvalidasi masalah dan peluang tersebut.
+
+131
+00:10:37,722 --> 00:10:42,427
+Kami ingin dapat mensosialisasikan hal ini dengan para pemangku kepentingan kami.
+
+132
+00:10:42,427 --> 00:10:47,459
+Kami harus dapat memvalidasi informasi ini dengan
+
+133
+00:10:47,459 --> 00:10:53,194
+pakar materi pelajaran kami dan mereka yang mungkin lebih memahami prosesnya.
+
+134
+00:10:53,194 --> 00:10:59,483
+Sistem dan antarmuka pengguna, standar, aturan dan peraturan dan
+
+135
+00:10:59,483 --> 00:11:05,982
+yang memahami pentingnya informasi yang kami coba kelola.
+
+136
+00:11:05,982 --> 00:11:11,245
+Setelah masalah dan peluang itu divalidasi,
+
+137
+00:11:11,245 --> 00:11:17,214
+kita kemudian dapat membuat rancangan pernyataan dan sekali lagi mensosialisasikannya dan
+
+138
+00:11:17,214 --> 00:11:20,668
+memperbaikinya sampai kita menyadari persetujuan.
+
+139
+00:11:23,059 --> 00:11:27,486
+Pernyataan masalah dan peluang yang disetujui inilah yang sangat penting bagi kami karena
+
+140
+00:11:27,486 --> 00:11:32,279
+segala hal lain yang akan diselesaikan oleh inisiatif ini.
+
+141
+00:11:32,279 --> 00:11:39,676
+Dan alamat harus menunjukkan kembali ke masalah dan pernyataan peluang ini.
+
+142
+00:11:39,676 --> 00:11:45,172
+Jadi seperti yang saya katakan, ini mungkin salah satu
+
+143
+00:11:45,172 --> 00:11:52,236
+jenis persyaratan terpenting yang harus kita definisikan karena semua hal lain yang kita lakukan dibuat.
+
+144
+00:11:52,236 --> 00:11:56,560
+Dan segala sesuatu yang kami hasilkan dari
+
+145
+00:11:56,560 --> 00:12:01,918
+perspektif persyaratan dan spesifikasi membantu kami mewujudkan masalah dan
+
+146
+00:12:01,918 --> 00:12:05,961
+peluang yang membutuhkan waktu untuk disusun sekarang.
+
+147
+00:12:05,961 --> 00:12:10,318
+Jadi kejelasan dalam memahami apa yang kami coba pecahkan adalah yang
+
+148
+00:12:10,318 --> 00:12:15,365
+terpenting dalam mendefinisikan kesuksesan kami bergerak maju dalam inisiatif ini.
+
+149
+00:12:18,392 --> 00:12:23,166
+Ada sejumlah teknik penting yang dapat kita terapkan dalam
+
+150
+00:12:23,166 --> 00:12:28,127
+memastikan bahwa kita memahami sepenuhnya analisis akar penyebab
+
+151
+00:12:28,127 --> 00:12:34,047
+yang berkontribusi pada masalah dan peluang yang mungkin kita hadapi.
+
+152
+00:12:34,047 --> 00:12:37,983
+Seperti yang saya baca, analisis akar penyebab digunakan untuk mengidentifikasi dan
+
+153
+00:12:37,983 --> 00:12:43,272
+mengevaluasi penyebab mendasar dari masalah yang perlu kita pecahkan.
+
+154
+00:12:43,272 --> 00:12:47,805
+Analisis akar penyebab menyediakan dan mendefinisikan teknik yang akan membantu
+
+155
+00:12:47,805 --> 00:12:51,248
+analis bisnis dalam mendefinisikan pernyataan masalah dan peluang kami.
+
+156
+00:12:51,248 --> 00:12:57,286
+Dan analisis akar penyebab digunakan untuk benar-benar jenis perspektif berikut dan
+
+157
+00:12:57,286 --> 00:13:01,762
+memanfaatkan teknik yang akan kita luangkan waktu untuk mengeksplorasi.
+
+158
+00:13:01,762 --> 00:13:06,131
+Kita dapat melakukan analisis akar penyebab secara reaktif atau proaktif.
+
+159
+00:13:06,131 --> 00:13:10,725
+Analisis reaktif berarti mengidentifikasi akar penyebab
+
+160
+00:13:10,725 --> 00:13:14,456
+masalah yang terjadi di mana kita mungkin mencari tindakan korektif.
+
+161
+00:13:14,456 --> 00:13:18,446
+Analisis proaktif umumnya berarti mengidentifikasi
+
+162
+00:13:18,446 --> 00:13:22,626
+area masalah potensial untuk tindakan pencegahan.
+
+163
+00:13:22,626 --> 00:13:27,362
+Ini sering diartikulasikan sebagai peluang.
+
+164
+00:13:27,362 --> 00:13:31,622
+Teknik-teknik penting yang ingin kita jelajahi dalam slide mendatang
+
+165
+00:13:31,622 --> 00:13:34,548
+akan mencakup fokus pada pelapisan pertanyaan.
+
+166
+00:13:34,548 --> 00:13:39,518
+Memahami bagaimana menyusun secara kritis pertanyaan tentang bertanya kepada siapa,
+
+167
+00:13:39,518 --> 00:13:41,811
+apa, mengapa, di mana, kapan, bagaimana dan
+
+168
+00:13:41,811 --> 00:13:47,026
+kemudian memahami bagaimana menggali lebih dalam dari mengajukan pertanyaan awal tersebut.
+
+169
+00:13:47,026 --> 00:13:50,834
+Analisis keadaan saat ini dan saat melakukan analisis keadaan saat ini.
+
+170
+00:13:50,834 --> 00:13:54,369
+Ini tidak hanya berarti memetakan kegiatan dan
+
+171
+00:13:54,369 --> 00:13:58,841
+tugas dalam format yang dapat dimengerti oleh semua pemangku kepentingan.
+
+172
+00:13:58,841 --> 00:14:03,307
+Tetapi itu juga berarti meluangkan waktu untuk melakukan analisis aktivitas yang
+
+173
+00:14:03,307 --> 00:14:08,159
+melakukan pemahaman menyelam yang lebih dalam dari setiap kegiatan penting
+
+174
+00:14:08,159 --> 00:14:12,099
+yang terlibat dalam keadaan kita saat ini, bagaimana mereka bekerja?
+
+175
+00:14:12,099 --> 00:14:12,964
+Siapa yang mendukung mereka?
+
+176
+00:14:12,964 --> 00:14:13,956
+Apa input?
+
+177
+00:14:13,956 --> 00:14:15,442
+Apa outputnya?
+
+178
+00:14:15,442 --> 00:14:19,713
+Apa saja elemen-elemen yang akan membantu memandu struktur dan
+
+179
+00:14:19,713 --> 00:14:23,912
+aset apa yang membantu mendukung kegiatan tersebut?
+
+180
+00:14:23,912 --> 00:14:28,561
+Kami juga dapat melakukan analisis pada pemahaman waktu siklus yang dalam
+
+181
+00:14:28,561 --> 00:14:32,722
+memahami berapa lama seluruh siklus proses dapat berlangsung.
+
+182
+00:14:32,722 --> 00:14:37,363
+Serta dalam mendefinisikan dengan jelas berapa lama setiap
+
+183
+00:14:37,363 --> 00:14:40,529
+aktivitas kritis dari proses itu mungkin berlangsung.
+
+184
+00:14:40,529 --> 00:14:43,686
+Kami juga ingin menjelaskan analisis nilai dan
+
+185
+00:14:43,686 --> 00:14:48,285
+analisis nilai akan membantu kami memahami dan menempatkan ukuran dan
+
+186
+00:14:48,285 --> 00:14:53,983
+nilai yang terkait dengan setiap tugas penting yang mungkin kami jelajahi.
+
+187
+00:14:53,983 --> 00:14:58,647
+Analisis SWOT seperti yang kita pelajari dalam penemuan adalah
+
+188
+00:14:58,647 --> 00:15:03,072
+teknik fantastis lainnya yang dapat dan terus kita perbaiki dan terapkan.
+
+189
+00:15:03,072 --> 00:15:08,041
+Saat kita memahami akar masalah yang
+
+190
+00:15:08,041 --> 00:15:12,664
+ingin kita bicarakan dalam pernyataan masalah dan peluang kita.
+
+191
+00:15:12,664 --> 00:15:17,114
+Teknik analisis akar penyebab spesifik dapat mencakup lima
+
+192
+00:15:17,114 --> 00:15:18,788
+diagram bijak dan tulang ikan.
+
+193
+00:15:18,788 --> 00:15:24,245
+Dan bahkan enam topi berpikir, yang merupakan teknik lain yang memungkinkan kita sebagai
+
+194
+00:15:24,245 --> 00:15:30,060
+fasilitator untuk meminta pemangku kepentingan kita untuk memakai perspektif yang berbeda atau
+
+195
+00:15:30,060 --> 00:15:34,191
+menganalisis situasi dari berbagai perspektif.
+
+196
+00:15:34,191 --> 00:15:38,580
+Enam topi berpikir mewakili enam
+
+197
+00:15:38,580 --> 00:15:43,713
+perspektif berbeda yang dapat dievaluasi berdasarkan situasi.
+
+198
+00:15:45,294 --> 00:15:49,350
+Umumnya kami ingin memastikan bahwa kami menerapkan
+
+199
+00:15:49,350 --> 00:15:53,664
+praktik terbaik saat memperkenalkan teknik analisis akar penyebab.
+
+200
+00:15:53,664 --> 00:15:57,853
+Umumnya teknik analisis akar penyebab terdiri dari
+
+201
+00:15:57,853 --> 00:15:59,170
+kegiatan kritis berikut.
+
+202
+00:16:00,290 --> 00:16:03,394
+Kita perlu mendefinisikan definisi pernyataan masalah,
+
+203
+00:16:03,394 --> 00:16:05,857
+menjelaskan masalah yang harus ditangani.
+
+204
+00:16:05,857 --> 00:16:11,334
+Kita perlu memastikan bahwa kita melakukan pengumpulan data mengenai sifat,
+
+205
+00:16:11,334 --> 00:16:15,029
+besarnya, lokasi, dan waktu efeknya.
+
+206
+00:16:15,029 --> 00:16:22,101
+Kita perlu identifikasi sebab, menyelidiki pola efek, dan
+
+207
+00:16:22,101 --> 00:16:30,400
+kita perlu kemudian mengambil identifikasi tindakan dalam mendefinisikan tindakan korektif potensial.
+
+208
+00:16:30,400 --> 00:16:33,919
+Beberapa teknik yang akan kita bicarakan dengan cepat dan
+
+209
+00:16:33,919 --> 00:16:38,749
+yang juga direferensikan dalam BABOK chapter 10 di mana kita fokus pada teknik
+
+210
+00:16:38,749 --> 00:16:41,730
+akan mencakup beberapa hal berikut.
+
+211
+00:16:41,730 --> 00:16:47,530
+Diagram tulang ikan dikenal sebagai Ishikawa atau diagram
+
+212
+00:16:47,530 --> 00:16:50,880
+sebab dan akibat.
+
+213
+00:16:50,880 --> 00:16:55,844
+Dan ini digunakan untuk mengidentifikasi dan mengatur potensi penyebab suatu masalah.
+
+214
+00:16:55,844 --> 00:16:59,796
+Ini membantu untuk menempatkan fokus pada penyebab masalah dan
+
+215
+00:16:59,796 --> 00:17:05,648
+berfungsi sebagai peta yang menggambarkan kemungkinan hubungan sebab dan akibat.
+
+216
+00:17:05,648 --> 00:17:08,225
+Untuk membuat diagram sebab dan akibat,
+
+217
+00:17:08,225 --> 00:17:13,553
+Anda disarankan untuk mengikuti langkah-langkah yang diuraikan pada slide ini.
+
+218
+00:17:13,553 --> 00:17:17,803
+Langkah-langkahnya juga didefinisikan dalam BABOK, Bab 10.
+
+219
+00:17:20,840 --> 00:17:25,751
+Teknik lain yang sangat penting dalam melakukan analisis
+
+220
+00:17:25,751 --> 00:17:30,330
+akar penyebab termasuk analisis lima mengapa.
+
+221
+00:17:30,330 --> 00:17:35,145
+Lima teknik mengapa mewakili atau merupakan pendekatan yang memungkinkan kita untuk
+
+222
+00:17:35,145 --> 00:17:39,308
+mengajukan serangkaian pertanyaan yang kita gunakan untuk mengeksplorasi sifat dan
+
+223
+00:17:39,308 --> 00:17:41,936
+penyebab masalah yang mendasarinya.
+
+224
+00:17:41,936 --> 00:17:44,866
+Pertanyaan berulang kali diajukan untuk sampai
+
+225
+00:17:44,866 --> 00:17:48,755
+ke akar penyebab masalah yang ingin kita selesaikan.
+
+226
+00:17:48,755 --> 00:17:54,538
+Teknik lima mengapa mungkin merupakan salah satu teknik dan
+
+227
+00:17:54,538 --> 00:17:57,692
+alat fasilitasi paling sederhana yang kita miliki untuk memahami masalah.
+
+228
+00:17:57,692 --> 00:18:03,472
+Khususnya ketika kita memiliki kesempatan untuk terlibat dengan pemangku kepentingan tertentu
+
+229
+00:18:03,472 --> 00:18:08,660
+melalui wawancara atau melalui pertemuan atau lokakarya fasilitasi.
+
+230
+00:18:08,660 --> 00:18:13,181
+Ini dinamakan teknik lima mengapa karena sering
+
+231
+00:18:13,181 --> 00:18:18,119
+dibutuhkan banyak orang untuk benar-benar mencapai akar penyebab suatu masalah.
+
+232
+00:18:18,119 --> 00:18:23,123
+Pastikan Anda mengikuti langkah-langkah yang dijelaskan pada slide ini dalam
+
+233
+00:18:23,123 --> 00:18:28,030
+berlatih dan dalam mengeksekusi adalah analisis lima mengapa.
+
+234
+00:18:28,030 --> 00:18:33,014
+Mulailah dengan masalah, tanyakan mengapa seseorang, pemangku kepentingan atau
+
+235
+00:18:33,014 --> 00:18:38,796
+UKM mungkin percaya bahwa ini adalah masalah dan menangkap informasi mereka.
+
+236
+00:18:38,796 --> 00:18:46,140
+Dan kemudian berulang kali bertanya lagi dan terus menangkap ide di bawah ide pertama itu.
+
+237
+00:18:46,140 --> 00:18:52,029
+Anda ingin melanjutkan proses ini sampai akar penyebab sebenarnya
+
+238
+00:18:52,029 --> 00:18:58,988
+dari masalah menjadi lebih jelas bagi semua orang yang terlibat.
+
+239
+00:18:58,988 --> 00:19:04,492
+Teknik penting yang telah kami perkenalkan melalui
+
+240
+00:19:04,492 --> 00:19:10,008
+proses penemuan adalah memahami dan menganalisis proses keadaan saat ini.
+
+241
+00:19:10,008 --> 00:19:15,803
+Seperti yang dibacanya, analisis keadaan saat ini menilai proses untuk
+
+242
+00:19:15,803 --> 00:19:19,259
+efisiensi dan efektivitasnya,
+
+243
+00:19:19,259 --> 00:19:25,068
+serta kemampuannya untuk mengidentifikasi peluang untuk perubahan.
+
+244
+00:19:25,068 --> 00:19:29,980
+Kami cenderung memanfaatkan analisis proses keadaan saat ini dalam mencoba
+
+245
+00:19:29,980 --> 00:19:34,996
+bekerja untuk mendefinisikan metode peningkatan proses kritis.
+
+246
+00:19:34,996 --> 00:19:39,986
+Ini dapat mencakup definisi pemetaan aliran nilai,
+
+247
+00:19:39,986 --> 00:19:44,080
+melakukan analisis dan kontrol statistik,
+
+248
+00:19:44,080 --> 00:19:47,873
+untuk mensimulasikan proses dalam mengidentifikasi bagaimana dan
+
+249
+00:19:47,873 --> 00:19:51,687
+apa yang terjadi melalui proses dan situasi.
+
+250
+00:19:51,687 --> 00:19:56,994
+Dalam benchmarking, dalam bekerja untuk mendefinisikan dengan jelas praktik terbaik apa yang
+
+251
+00:19:56,994 --> 00:20:01,838
+mungkin ada dengan pesaing atau di seluruh industri atau sektor.
+
+252
+00:20:01,838 --> 00:20:06,406
+Dan dalam membangun kerangka kerja standar proses.
+
+253
+00:20:08,761 --> 00:20:14,568
+Secara umum, ketika kami melakukan analisis proses keadaan saat ini,
+
+254
+00:20:14,568 --> 00:20:21,248
+kami ingin memastikan bahwa kami meluangkan waktu untuk mengevaluasi apa yang mungkin terjadi,
+
+255
+00:20:21,248 --> 00:20:28,169
+bagaimana hal itu terjadi, dan siapa yang terlibat melalui proses keadaan saat ini.
+
+256
+00:20:28,169 --> 00:20:32,759
+Kami cenderung menggunakan analisis keadaan saat ini untuk mencapai hal berikut.
+
+257
+00:20:32,759 --> 00:20:37,328
+Untuk membantu mengidentifikasi kesenjangan dalam proses dan mengidentifikasi area untuk
+
+258
+00:20:37,328 --> 00:20:38,991
+perbaikan spesifik.
+
+259
+00:20:38,991 --> 00:20:43,995
+Untuk mengidentifikasi akar penyebab kesenjangan dan area perbaikan.
+
+260
+00:20:43,995 --> 00:20:48,561
+Untuk mengidentifikasi mengapa hal-hal mungkin terjadi sebagaimana adanya dan
+
+261
+00:20:48,561 --> 00:20:54,760
+mengapa melalui suatu proses, kita mungkin menyadari bahwa ada cacat.
+
+262
+00:20:54,760 --> 00:20:59,692
+Bahwa ada menunggu, bahwa ada yang terjadi, atau bahwa kita mungkin memiliki
+
+263
+00:20:59,692 --> 00:21:05,060
+individu atau pemangku kepentingan, atau individu yang terlibat dalam proses,
+
+264
+00:21:05,060 --> 00:21:10,337
+yang mungkin tidak sepenuhnya memanfaatkan keterampilan mereka, yang mungkin kurang dimanfaatkan,
+
+265
+00:21:10,337 --> 00:21:16,160
+atau yang mungkin tidak melakukan tugas yang seharusnya mereka lakukan sama sekali.
+
+266
+00:21:16,160 --> 00:21:20,083
+Kami juga ingin mengevaluasi proses keadaan saat ini untuk menghasilkan dan
+
+267
+00:21:20,083 --> 00:21:22,960
+mengevaluasi opsi dan solusi alternatif.
+
+268
+00:21:22,960 --> 00:21:27,454
+Kami ingin mengevaluasi dan melihat berbagai sudut pandang
+
+269
+00:21:27,454 --> 00:21:32,351
+tentang bagaimana dan di mana proses ini berpotensi ditingkatkan.

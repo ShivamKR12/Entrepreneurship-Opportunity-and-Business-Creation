@@ -1,0 +1,315 @@
+1
+00:00:00,730 --> 00:00:02,940
+Bienvenido de nuevo, 
+este es el módulo cinco.
+
+2
+00:00:04,700 --> 00:00:08,960
+Hasta ahora, hemos tomado nuestras decisiones
+sobre el segmento de clientes,
+
+3
+00:00:08,960 --> 00:00:13,490
+las propuestas de valor, los canales
+y las relaciones con los clientes.
+
+4
+00:00:14,830 --> 00:00:19,116
+Ahora vamos a analizar
+los bloques cinco y seis,
+
+5
+00:00:19,116 --> 00:00:21,357
+flujos de ingresos y recursos clave.
+
+6
+00:00:26,282 --> 00:00:31,836
+En el nivel básico, el bloque de flujos
+de ingresos intenta responder
+
+7
+00:00:31,836 --> 00:00:38,020
+a la pregunta de qué valor o precio estará
+dispuesto a pagar el segmento de clientes.
+
+8
+00:00:38,020 --> 00:00:43,468
+Las técnicas comunes para determinar tu
+estrategia de precios son precios fijos,
+
+9
+00:00:43,468 --> 00:00:47,468
+precios de descuento, aquí es
+donde normalmente empiezas alto
+
+10
+00:00:47,468 --> 00:00:52,300
+y, quizá, ofreces descuentos significativos
+para atraer a clientes tempranos.
+
+11
+00:00:52,300 --> 00:00:56,030
+Precio en función del volumen y
+precio en función del mercado.
+
+12
+00:00:57,230 --> 00:01:02,460
+La dos categorías principales de flujos de
+ingresos incluyen los ingresos por transacciones,
+
+13
+00:01:02,460 --> 00:01:09,610
+como cuando compras un coche o algo
+en Amazon.com, e ingresos recurrentes.
+
+14
+00:01:09,610 --> 00:01:14,790
+Buenos ejemplos de esto son las tarifas
+de suscripción, las de uso y las licencias.
+
+15
+00:01:17,380 --> 00:01:21,740
+Después, debemos determinar los recursos
+clave necesarios para crear y
+
+16
+00:01:21,740 --> 00:01:23,510
+proporcionar nuestras propuestas de valor.
+
+17
+00:01:25,910 --> 00:01:30,250
+Los principales tipos de recursos clave
+incluyen recursos físicos. 
+
+18
+00:01:31,400 --> 00:01:35,930
+Esta categoría engloba activos
+físicos como maquinaria, plantas,
+
+19
+00:01:35,930 --> 00:01:41,270
+almacenes, vehículos o sistemas de
+punto de venta, por nombrar solo algunos.
+
+20
+00:01:43,720 --> 00:01:46,740
+La siguientes categoría es humana e intelectual.
+
+21
+00:01:48,380 --> 00:01:52,560
+Casi todos los negocios actuales
+requieren recursos humanos y
+
+22
+00:01:52,560 --> 00:01:56,510
+estos resultan más críticos que nunca en nuestro
+nuevo mercado intensivo en conocimiento.
+
+23
+00:01:58,320 --> 00:02:03,936
+Los recursos intelectuales a menudo incluyen
+tu marca, conocimiento propietario,
+
+24
+00:02:03,936 --> 00:02:07,770
+que a veces también se conoce
+como capital intelectual.
+
+25
+00:02:07,770 --> 00:02:11,116
+Otros ejemplos de recursos
+intelectuales son las patentes.
+
+26
+00:02:11,116 --> 00:02:13,430
+Y, por supuesto, tu base de datos de clientes.
+
+27
+00:02:15,042 --> 00:02:19,358
+Y por último, pero ciertamente no menos
+importante, los recursos financieros.
+
+28
+00:02:19,358 --> 00:02:24,958
+La mayoría de modelos de negocio requieren
+significativos recursos financieros que proceden
+
+29
+00:02:24,958 --> 00:02:30,158
+de una combinación de fuentes que incluyen
+efectivo, líneas de crédito de un banco y,
+
+30
+00:02:30,158 --> 00:02:34,399
+quizás, ofrecer opciones sobre acciones
+a cambio de inversiones.
+
+31
+00:02:34,399 --> 00:02:39,190
+Y para muchos negocios de nueva creación,
+los recursos financieros normalmente vienen
+
+32
+00:02:39,190 --> 00:02:42,277
+de tus propios activos y,
+a veces, de familia y amigos.
+
+33
+00:02:47,318 --> 00:02:49,935
+Para mi proyecto de modelo de
+negocio de campus,
+
+34
+00:02:49,935 --> 00:02:55,020
+estoy pensando que los flujos de ingresos
+provendrán de dos fuentes principales.
+
+35
+00:02:56,120 --> 00:03:01,440
+Primero, una tarifa por transacción por persona,
+con la que los padres comprarán
+
+36
+00:03:01,440 --> 00:03:05,340
+el programa móvil de aptitud
+para carreras para su hija o hijo.
+
+37
+00:03:06,890 --> 00:03:12,004
+El programa online gamificado ofrecerá
+cerca de 15 horas de profunda
+
+38
+00:03:12,004 --> 00:03:16,947
+formación sobre cómo desarrollar
+y llevar a cabo un plan de carrera ganador.
+
+39
+00:03:16,947 --> 00:03:22,095
+Estamos pensando que los precios
+fijos pueden estar
+
+40
+00:03:22,095 --> 00:03:26,746
+entre 195 y 395 dólares por persona.
+
+41
+00:03:26,746 --> 00:03:32,636
+La segunda fuente de ingresos pueden
+ser los patrocinios corporativos.
+
+42
+00:03:32,636 --> 00:03:38,334
+Si somos capaces de atraer patrocinadores
+que también crean profundamente en la necesidad de
+
+43
+00:03:38,334 --> 00:03:42,441
+programas de planificación de carrera
+de alta calidad para los jóvenes,
+
+44
+00:03:42,441 --> 00:03:46,906
+entonces la tarifa por persona podría
+ser más cercana a los 195 dólares por persona.
+
+45
+00:03:46,906 --> 00:03:49,239
+Si no podemos atraer
+patrocinadores coporativos,
+
+46
+00:03:49,239 --> 00:03:51,970
+entonces la tarifa por persona podría estar
+más cerca de los 395 dólares.
+
+47
+00:03:51,970 --> 00:03:57,551
+En cuanto a los recursos clave,
+preveo que serán
+
+48
+00:03:57,551 --> 00:04:03,915
+fundamentalmente humanos e
+intelectuales.
+
+49
+00:04:03,915 --> 00:04:08,754
+Los recursos intelectuales implicarán
+el acceso a plataformas móviles
+
+50
+00:04:08,754 --> 00:04:13,592
+de formación de alta calidad diseñadas
+empleando las mejores prácticas en gamificación y
+
+51
+00:04:13,592 --> 00:04:14,758
+formación online.
+
+52
+00:04:17,797 --> 00:04:22,510
+Los recursos humanos serán los equipos
+de profesionales que la universidad
+
+53
+00:04:22,510 --> 00:04:24,695
+pone a disposición del proyecto.
+
+54
+00:04:24,695 --> 00:04:30,010
+además de contratar asesores de carrera
+certificados para unirse a la causa.
+
+55
+00:04:34,238 --> 00:04:36,095
+Ahora es tu turno.
+
+56
+00:04:36,095 --> 00:04:40,274
+Tus tareas para el módulo cinco
+son, como recordarás,
+
+57
+00:04:40,274 --> 00:04:45,424
+participar en el grupo de discusión
+respondiendo a la pregunta de qué
+
+58
+00:04:45,424 --> 00:04:50,088
+es lo más importante
+que he aprendido.
+
+59
+00:04:50,088 --> 00:04:54,579
+con el vídeo animado titulado
+"Probándolo".
+
+60
+00:04:54,579 --> 00:04:57,060
+Después hay dos tareas
+de aplicación.
+
+61
+00:04:58,290 --> 00:05:01,000
+Con tu idea en mente, identifica y
+
+62
+00:05:01,000 --> 00:05:05,430
+describe tus flujos de ingresos y
+tus recursos clave.
+
+63
+00:05:06,590 --> 00:05:12,010
+Luego justo como yo he hecho,
+añade tus decisiones a tu lienzo.
+
+64
+00:05:12,010 --> 00:05:15,880
+Y, por cierto, felicidades, ya has cumplido
+más de la mitad del camino del programa.
+
+65
+00:05:17,040 --> 00:05:21,040
+Nos veremos de nuevo
+al principio del módulo seis.

@@ -1,0 +1,551 @@
+1
+00:00:07,070 --> 00:00:09,855
+Tekrar hoşgeldin. Bu hafta,
+
+2
+00:00:13,035 --> 00:00:16,035
+düşüncenin tüm geleceğinin temel yapı taşı olan sinyal ile nasıl çalışacağınızı öğreneceksiniz.
+
+3
+00:00:16,035 --> 00:00:19,950
+İşaretler fütüristlerdir, yazarlar için kelimelerin ne
+
+4
+00:00:19,950 --> 00:00:21,720
+olduğu, boya ressamlar için,
+
+5
+00:00:21,720 --> 00:00:23,385
+veya yemek şefler içindir,
+
+6
+00:00:23,385 --> 00:00:26,130
+veya bilgisayar kodu programcılar içindir.
+
+7
+00:00:26,130 --> 00:00:30,280
+Sinyaller, özelliklerin çalıştığı temel ortamdır.
+
+8
+00:00:30,280 --> 00:00:32,040
+Sinyaller,
+
+9
+00:00:32,040 --> 00:00:34,699
+yeni şeyler inşa ettiğimiz şeydir, ve şahsen,
+
+10
+00:00:34,699 --> 00:00:36,575
+Sinyalleri
+
+11
+00:00:36,575 --> 00:00:40,240
+karanlıkta görmemize yardımcı olacak bir araç olarak düşünmeyi seviyorum.
+
+12
+00:00:40,240 --> 00:00:41,825
+Ne demek istediğimi göstereyim.
+
+13
+00:00:43,790 --> 00:00:45,440
+Merhum büyük İngiliz yazar
+
+14
+00:00:45,440 --> 00:00:47,030
+Virginia Woolf bir keresinde şöyle yazmıştı:
+
+15
+00:00:47,030 --> 00:00:49,220
+“Gelecek
+
+16
+00:00:49,220 --> 00:00:51,140
+karanlıktır, ki bu geleceğin olabileceği en iyi şeydir,
+
+17
+00:00:51,140 --> 00:00:53,500
+bence,”
+
+18
+00:00:53,500 --> 00:00:56,175
+Karanlığın iç karartıcı veya korkunç şeylerle dolu olmadığını
+
+19
+00:00:56,175 --> 00:00:59,340
+kastetmiyordu, görünmez olduğu gibi karanlık demek istedi, bilinemez, ve katılıyorum.
+
+20
+00:00:59,340 --> 00:01:01,925
+Karanlık, görünmez bir gelecek
+
+21
+00:01:01,925 --> 00:01:03,680
+harika bir hediyedir çünkü
+
+22
+00:01:03,680 --> 00:01:06,230
+geleceğin tam olarak ne olacağını
+
+23
+00:01:06,230 --> 00:01:08,165
+göremezsek, o zaman yine de değiştirebilir,
+
+24
+00:01:08,165 --> 00:01:11,135
+şekillendirebilir, hayal edebileceğimiz her şeyi yapabiliriz.
+
+25
+00:01:11,135 --> 00:01:14,014
+Ama geleceği şekillendirmek
+
+26
+00:01:14,014 --> 00:01:17,165
+istiyorsak, bir şeye sahip
+
+27
+00:01:17,165 --> 00:01:20,905
+olmalıyız, karanlıkta körü körüne ellerimizi sallayamayız.
+
+28
+00:01:20,905 --> 00:01:24,550
+Fütüristler için, yakaladığımız
+
+29
+00:01:24,550 --> 00:01:26,900
+şey,
+
+30
+00:01:26,900 --> 00:01:29,480
+neredeyse modelleme kili gibi şekillendirmeye ve şekillendirmeye çalıştığımız şey,
+
+31
+00:01:29,480 --> 00:01:31,430
+bu bir sinyaldir.
+
+32
+00:01:31,430 --> 00:01:33,725
+Öyleyse size bir sinyal örneği vereyim,
+
+33
+00:01:33,725 --> 00:01:35,975
+sonra bazı tanımlara bakacağız.
+
+34
+00:01:35,975 --> 00:01:38,870
+Geçen gün yerel bir parktaydım ve
+
+35
+00:01:38,870 --> 00:01:41,705
+şu işareti gördüm, DRONE BÖLGESİ YOK.
+
+36
+00:01:41,705 --> 00:01:43,880
+İlk defa böyle bir işaret görmüştüm.
+
+37
+00:01:43,880 --> 00:01:45,290
+Dikkatimi çekti,
+
+38
+00:01:45,290 --> 00:01:48,015
+Bana şunu söyletti, bu yeni, bu
+
+39
+00:01:48,015 --> 00:01:49,760
+garip, ve
+
+40
+00:01:49,760 --> 00:01:51,620
+işaretin arkasında ne olduğunu merak etmeme neden oldu,
+
+41
+00:01:51,620 --> 00:01:53,315
+bu kuralın arkasında ne var.
+
+42
+00:01:53,315 --> 00:01:55,105
+Bu yüzden düşünmeye başladım.
+
+43
+00:01:55,105 --> 00:01:57,480
+Bu bir gürültü sorunu mu?
+
+44
+00:01:57,480 --> 00:01:59,150
+Ya da belki
+
+45
+00:01:59,150 --> 00:02:01,250
+bir parka gidip yukarı bakıp
+
+46
+00:02:01,250 --> 00:02:03,980
+mavi gökyüzünü görmek istemekle ilgili bir şey ve
+
+47
+00:02:05,240 --> 00:02:06,980
+bu adam dronlarla doluysa geleceğin nasıl olabileceğini hayal etmeye başladım,
+
+48
+00:02:06,980 --> 00:02:09,350
+sürekli arka planda vızıldıyor
+
+49
+00:02:09,350 --> 00:02:11,750
+ve bulutlar hakkındaki görüşümüzü gizliyor.
+
+50
+00:02:11,750 --> 00:02:14,810
+Sonra, Belki de bir güvenlik sorunu olduğunu merak ettim.
+
+51
+00:02:14,810 --> 00:02:19,250
+Son zamanlarda insansız hava araçları kullanan saldırı örnekleri olmuştur.
+
+52
+00:02:19,250 --> 00:02:21,980
+Örneğin, Venezuela Devlet Başkanı bir
+
+53
+00:02:21,980 --> 00:02:25,550
+askeri geçit töreninde halka açık bir konuşma sırasında bir insansız hava aracı tarafından saldırıya uğradı.
+
+54
+00:02:25,550 --> 00:02:27,910
+Sonra iyi merak etmeye başladım,
+
+55
+00:02:29,240 --> 00:02:30,935
+bu kuralı nasıl uygulayacaklar çünkü dronlar
+
+56
+00:02:30,935 --> 00:02:34,845
+uzun mesafeli nesneler ve son zamanlarda
+
+57
+00:02:36,350 --> 00:02:38,375
+Londra'da uçağa
+
+58
+00:02:40,160 --> 00:02:42,425
+müdahale edebilecek dronların alıntılandığına dair raporlar olduğu için kapalı bir havaalanı olduğunda,
+
+59
+00:02:42,425 --> 00:02:44,210
+kimse uçağı kimin
+
+60
+00:02:44,210 --> 00:02:46,160
+uçurduğunu anlayamadı nereden geliyorlar.
+
+61
+00:02:46,160 --> 00:02:49,070
+Peki böyle bir kuralı tam olarak nasıl uygulayacağız,
+
+62
+00:02:49,070 --> 00:02:51,740
+ve onları cezalandırın, veya cezalandırın.
+
+63
+00:02:51,740 --> 00:02:55,760
+Ayrıca polisin insansız hava araçlarını kullanmasının ne olduğunu merak etmeye başladım,
+
+64
+00:02:55,760 --> 00:02:57,980
+çünkü bu giderek daha popüler hale geliyor.
+
+65
+00:03:01,670 --> 00:03:05,510
+Polisin
+
+66
+00:03:05,510 --> 00:03:09,060
+dronlara kamera koyması ve bildirilen suç mahallerine uçurmasıyla ilgili birçok haber görmeye başlamak, polis
+
+67
+00:03:09,060 --> 00:03:12,870
+oraya varmadan önce fotoğraf çekmek,
+
+68
+00:03:12,870 --> 00:03:14,715
+ve HİR DRONE BÖLGESİ polis insansız hava araçlarına açık olmayacak, ama diğer herkes değil.
+
+69
+00:03:14,715 --> 00:03:16,940
+Tüm bu Fikirlerin ve
+
+70
+00:03:16,940 --> 00:03:19,820
+soruların oluşmaya başladığı şey
+
+71
+00:03:19,820 --> 00:03:22,205
+,
+
+72
+00:03:22,205 --> 00:03:25,010
+gerçekten dağınık ve bilinmeyen bir döneme girdiğimizin farkına varmaktır..
+
+73
+00:03:25,010 --> 00:03:27,860
+Bir sürü dronun olduğu bir dünya ve
+
+74
+00:03:27,860 --> 00:03:31,145
+hala o dünyanın nasıl görünmesini istediğimizi anlamaya çalışıyoruz.
+
+75
+00:03:31,145 --> 00:03:33,860
+Hâlâ gizlilik endişelerini
+
+76
+00:03:33,860 --> 00:03:35,915
+çözüyoruz, güvenlik endişelerini çözüyoruz,
+
+77
+00:03:35,915 --> 00:03:38,630
+yaşam kalitesi ve akıl sağlığı endişeleri,
+
+78
+00:03:38,630 --> 00:03:40,160
+ve
+
+79
+00:03:40,160 --> 00:03:43,760
+bu işareti bana gelecek hakkında bir sinyal yapan da buydu.
+
+80
+00:03:43,760 --> 00:03:46,010
+Durdurulabilir ve
+
+81
+00:03:46,010 --> 00:03:48,230
+devam eden bir değişikliğin farkına varabilir ve bu
+
+82
+00:03:49,610 --> 00:03:53,075
+değişimin gerçeklerinin ne olabileceğini düşünmeme yardımcı oldu.
+
+83
+00:03:53,075 --> 00:03:55,010
+Artık
+
+84
+00:03:55,010 --> 00:03:57,760
+bir sinyal örneğiniz olduğuna göre, tanımlardan bahsedelim.
+
+85
+00:03:57,760 --> 00:04:00,665
+Bir sinyalin ilk tanımı,
+
+86
+00:04:02,030 --> 00:04:03,740
+Marina Gorbis enstitüsündeki İcra Direktörümüzden geliyor.
+
+87
+00:04:03,740 --> 00:04:05,810
+“Bir sinyal,
+
+88
+00:04:05,810 --> 00:04:09,340
+şimdiki geleceğin özel bir örneğidir” diyor.
+
+89
+00:04:09,340 --> 00:04:13,325
+Bu, sinyallerin gerçekten önemli bir yönüne işaret ediyor.
+
+90
+00:04:13,325 --> 00:04:15,875
+Onlar gerçek ve somut.
+
+91
+00:04:15,875 --> 00:04:18,650
+Zaten varlar, gidip onlara
+
+92
+00:04:18,650 --> 00:04:19,910
+bakabilirsin, onları
+
+93
+00:04:19,910 --> 00:04:21,245
+deneyimleyebilirsin, onlarla konuşabilirsin.
+
+94
+00:04:21,245 --> 00:04:23,754
+Bunlar zaten olan şeyler,
+
+95
+00:04:23,754 --> 00:04:27,145
+şimdi varlar, gerçekler.
+
+96
+00:04:30,590 --> 00:04:31,970
+Sinyaller hakkında konuşmak için çok kullandığımız ikinci tanım,
+
+97
+00:04:31,970 --> 00:04:34,429
+bilim kurgu yazarı William Gibson"dan geliyor.,
+
+98
+00:04:34,429 --> 00:04:38,555
+ünlü dedi, “Gelecek zaten burada.
+
+99
+00:04:38,555 --> 00:04:41,205
+Sadece eşit olarak dağıtılmıyor.”
+
+100
+00:04:41,205 --> 00:04:44,570
+Bu da sinyallerin bir başka önemli yönüne işaret ediyor.
+
+101
+00:04:44,570 --> 00:04:48,410
+İlginçtirler çünkü
+
+102
+00:04:48,410 --> 00:04:52,340
+daha dağınık hale gelebilecekleri bir geleceğe işaret
+
+103
+00:04:52,340 --> 00:04:55,420
+ediyorlar, daha yaygın ve yaygın olabilirler.
+
+104
+00:04:55,420 --> 00:04:58,010
+Sinyalleri ilginç kılan şey,
+
+105
+00:04:58,010 --> 00:05:00,245
+tıpkı buzdağının görünen kısmı gibi olmalarıdır.
+
+106
+00:05:02,330 --> 00:05:04,880
+Geleceğin nasıl gelişeceğini ve dünyanın nasıl olabileceğini hayal etmeye başladığımızda,
+
+107
+00:05:04,880 --> 00:05:07,340
+sinyaller
+
+108
+00:05:07,340 --> 00:05:10,430
+yeni şeyler deneyen insanların küçük bir ipucu gibidir ve eşit olarak dağılmış
+
+109
+00:05:12,680 --> 00:05:16,390
+olsalardı dünyanın nasıl olacağını hayal etmemize yardımcı olabilirler.
+
+110
+00:05:16,390 --> 00:05:19,010
+Son tanım benim için geliyor.
+
+111
+00:05:19,010 --> 00:05:22,280
+Bir sinyalin,
+
+112
+00:05:22,280 --> 00:05:26,250
+işlerin yakında farklı olabileceğine dair bir ipucu olduğunu söylemeyi seviyorum, ve farklı, Nasıl?
+
+113
+00:05:26,250 --> 00:05:29,900
+Sinyallerin gerçekten eğlenceli ve büyüleyici kısmı budur.
+
+114
+00:05:29,900 --> 00:05:34,085
+Durup ha ya da aha
+
+115
+00:05:34,085 --> 00:05:37,710
+diyorlar, çünkü bize biraz değişiklik, biraz
+
+116
+00:05:37,710 --> 00:05:40,515
+değişim, biraz bozulma gösteriyorlar.
+
+117
+00:05:40,515 --> 00:05:43,640
+Bu, oynamak için sinyallerin en sevdiğim yönü, değişimin
+
+118
+00:05:43,640 --> 00:05:46,250
+doğasının ne olduğunu,
+
+119
+00:05:46,250 --> 00:05:47,510
+böyle bir yön değişikliğinin ne olduğunu, değişimin
+
+120
+00:05:47,510 --> 00:05:49,110
+sebebinin ne olduğunu anlamaya çalışmak
+
+121
+00:05:49,110 --> 00:05:51,680
+ve bu değişim yönüne bakarak,
+
+122
+00:05:51,680 --> 00:05:55,220
+çok daha net bir resim elde ederiz. hepimizin nereye gittiğine dair.
+
+123
+00:05:55,220 --> 00:05:57,590
+Şimdi, sinyaller genellikle
+
+124
+00:05:57,590 --> 00:06:01,250
+yeni bir teknoloji veya yeni bir bilimsel atılımdır,
+
+125
+00:06:01,250 --> 00:06:02,675
+ancak bunlar olmak zorunda değildir.
+
+126
+00:06:02,675 --> 00:06:06,735
+Sinyaller ayrıca yeni bir iş modeli
+
+127
+00:06:06,735 --> 00:06:08,804
+olabilir, bir hükümet projesi
+
+128
+00:06:08,804 --> 00:06:11,565
+olabilir, demografide bir değişiklik
+
+129
+00:06:11,565 --> 00:06:14,330
+olabilir, hatta
+
+130
+00:06:14,330 --> 00:06:15,680
+insanların daha
+
+131
+00:06:15,680 --> 00:06:17,740
+önce hiç görmediğimiz tuhaf davranışlar bile olabilir.
+
+132
+00:06:17,740 --> 00:06:20,700
+Çoğu zaman, sinyaller yeni yasalar
+
+133
+00:06:20,700 --> 00:06:22,640
+, politikalar veya düzenlemelerdir
+
+134
+00:06:22,640 --> 00:06:24,200
+ve bir
+
+135
+00:06:24,200 --> 00:06:25,865
+sonraki videoda
+
+136
+00:06:25,865 --> 00:06:27,740
+tüm bu farklı sinyal türlerine bakacağız.
+
+137
+00:06:27,740 --> 00:06:30,590
+Sonra, gerçekten eğlenceli kısımdan bahsedeceğiz,
+
+138
+00:06:32,000 --> 00:06:34,840
+bu sinyalle ne yaparsınız, bir tanesini yakaladığınızda.

@@ -1,0 +1,315 @@
+1
+00:00:00,000 --> 00:00:15,399
+Welcome back learners, in case you went off for a little break, or I'm sure that many
+
+2
+00:00:15,399 --> 00:00:21,559
+of you are doing this along with your line jobs or probably along with a full time education
+
+3
+00:00:21,559 --> 00:00:29,920
+and had source to you to want to equip yourself and aspire to become entrepreneurs. On my
+
+4
+00:00:29,920 --> 00:00:37,240
+end, trying my best to give you as much value as possible in this course on technology entrepreneurship.
+
+5
+00:00:37,240 --> 00:00:43,400
+In this module, which we've called the customer value proposition. So far, we have done the
+
+6
+00:00:43,400 --> 00:00:49,959
+figuring out the problem, figuring out our customer segment, crafting non customer discovery,
+
+7
+00:00:49,959 --> 00:00:55,080
+crafted our customer value proposition, try to build the features and benefits for the
+
+8
+00:00:55,080 --> 00:01:00,560
+product. And now we are up to pricing. And for me, product and pricing are completely
+
+9
+00:01:00,560 --> 00:01:08,120
+intricately closely intertwined, like you can't have a product really without a price.
+
+10
+00:01:08,120 --> 00:01:12,319
+In physics, everything exists in vacuums, but here they don't exist in a vacuum, they
+
+11
+00:01:12,319 --> 00:01:18,279
+are they kind of belong together. There are a couple of methods in which pricing is done
+
+12
+00:01:18,400 --> 00:01:22,599
+and I'll walk you through those. I'll also bring a life to you what are the costs that
+
+13
+00:01:22,599 --> 00:01:29,559
+you need to take care of or be cognizant of when you design your product and your price.
+
+14
+00:01:29,559 --> 00:01:35,279
+The fundamental concepts on price are the middle two concepts, you know, what is price
+
+15
+00:01:35,279 --> 00:01:40,239
+and what is cost. Price is what you sell your product at, cost is what you make your product
+
+16
+00:01:40,239 --> 00:01:46,760
+at. There are two more concepts added here. Higher than price is a word called willingness
+
+17
+00:01:46,760 --> 00:01:52,000
+to pay. Sometimes we charge our customers a price of X, but maybe their willingness
+
+18
+00:01:52,000 --> 00:01:58,080
+to pay is 1.3 X or 1.5 X or some number higher than X. The difference between the two is
+
+19
+00:01:58,080 --> 00:02:02,879
+called the buyer's surplus or the buyer's share, which is left with the customer because
+
+20
+00:02:02,879 --> 00:02:07,959
+we have undercharged versus the value that they perceive from us. We never get this right
+
+21
+00:02:07,959 --> 00:02:12,800
+and very often, therefore, we are happy to charge X when it is possible to charge higher.
+
+22
+00:02:12,800 --> 00:02:18,199
+On the other side, we believe that we have bought at the lowest possible cost, but it
+
+23
+00:02:18,199 --> 00:02:23,320
+does not necessarily have to be true. There is an opportunity cost, maybe there is another
+
+24
+00:02:23,320 --> 00:02:27,880
+vendor, maybe there is another partner, maybe there is another process by which we can buy
+
+25
+00:02:27,880 --> 00:02:32,639
+our raw material or our cost of manufacturing cheaper and therefore there is an opportunity
+
+26
+00:02:32,639 --> 00:02:38,880
+cost which is lower than our current cost. So this simply says that price and cost are
+
+27
+00:02:38,960 --> 00:02:43,839
+what you need to focus on, see if you can drive prices up and see if you can drive costs down.
+
+28
+00:02:43,839 --> 00:02:51,279
+So simple rule of thumb, we should try and be the lowest cost producers as can be. Of course,
+
+29
+00:02:51,279 --> 00:02:56,639
+there is the lowest cost producers are often the ones who have the highest economies of scale,
+
+30
+00:02:56,639 --> 00:03:02,000
+but for the scale that you have, you should be the lowest cost producer and your price should
+
+31
+00:03:02,000 --> 00:03:07,600
+not be directly pitched on the cost, but you should be able to charge what you want to charge
+
+32
+00:03:07,600 --> 00:03:12,479
+and those are the two methods of pricing. One is called the cost plus pricing, which is that
+
+33
+00:03:12,479 --> 00:03:20,559
+you produce at X and you sell it for 1.5 times X or some multiple of X or probably just a delta
+
+34
+00:03:20,559 --> 00:03:26,080
+over X. So that's called cost plus pricing. The other is perceived value pricing, which is
+
+35
+00:03:26,639 --> 00:03:31,600
+depending on the customer segment, you decide what the price of your product is,
+
+36
+00:03:31,600 --> 00:03:38,160
+cost is only a hygiene factor in it, cost is not the deciding factor for your price.
+
+37
+00:03:38,960 --> 00:03:44,160
+With something as simple and something as fundamental as this, there are multiple
+
+38
+00:03:44,160 --> 00:03:50,000
+manifestations to pricing and I'm going to show you a few of them. So this is a flip card,
+
+39
+00:03:50,000 --> 00:03:55,839
+big billion day. It says that in this week, you will not find products cheaper anywhere,
+
+40
+00:03:56,559 --> 00:04:02,399
+and here is a counter to that, not in India, elsewhere in the world, this is I think Walmart,
+
+41
+00:04:02,399 --> 00:04:07,520
+which says everyday low price. You don't have to wait for Halloween, you don't have to wait
+
+42
+00:04:07,520 --> 00:04:12,720
+for Black Friday, you don't have to wait for Diwali, Christmas, Eid, whatever,
+
+43
+00:04:12,720 --> 00:04:19,040
+our prices are low price every day. There is another dimension to price,
+
+44
+00:04:19,040 --> 00:04:25,679
+this is Best Buy, a retailer in the U.S. that says if you show us that somebody has a better
+
+45
+00:04:25,679 --> 00:04:31,359
+price than us, typically means lower price than us, we will match that price. So they are a
+
+46
+00:04:31,359 --> 00:04:36,640
+retailer that says this is our price, but if you tell us somebody has a better price, we will give
+
+47
+00:04:36,640 --> 00:04:42,320
+you that price. So with something as simple as low price, you have seen three different
+
+48
+00:04:42,320 --> 00:04:47,760
+manifestations of it. I'm going to show you an example of many years back when all our mobile
+
+49
+00:04:47,760 --> 00:04:53,200
+phones looked the same, and there was so little brand price trade-off that people just bought the
+
+50
+00:04:53,200 --> 00:04:59,279
+lowest possible price. Thankfully, this is not the situation in our market today, and mobile phones
+
+51
+00:04:59,279 --> 00:05:05,600
+have become established as brands and specific products within those brands also. Here is
+
+52
+00:05:05,600 --> 00:05:13,440
+another view on price, which is wedding wear, I'm assuming it's wedding wear, and at the bottom is
+
+53
+00:05:13,440 --> 00:05:20,640
+written price on request. So here is someone who says, please reach out to us if you want these
+
+54
+00:05:22,320 --> 00:05:29,920
+wedding wear garments, or if you want these looks, or if you aspire to be part of a wedding like this,
+
+55
+00:05:29,920 --> 00:05:35,359
+so please reach out to us and we will then tell you a price. They are not selling it on price,
+
+56
+00:05:35,359 --> 00:05:41,440
+they are selling it on aspiration. So just a simple price and multiple manifestations of it
+
+57
+00:05:41,440 --> 00:05:47,359
+as you can see on this chart. I wanted to bring alive some cost dimensions to you, which we will
+
+58
+00:05:47,359 --> 00:05:52,720
+focus a little more on as we go to the third module, which is on entrepreneurial finance,
+
+59
+00:05:52,720 --> 00:05:57,600
+and this is about unit economics, which is very key to pricing. The first dimension I want to
+
+60
+00:05:57,600 --> 00:06:01,760
+bring alive or to talk to you about is the contribution margin, which is simply unit
+
+61
+00:06:01,760 --> 00:06:07,760
+revenue minus unit cost. If I sell it at price A and the cost of it is A minus B is contribution
+
+62
+00:06:07,760 --> 00:06:14,399
+margin, and the minimum expectation is that it be positive. We cannot be selling anything
+
+63
+00:06:14,399 --> 00:06:22,320
+lower than our cost of production of that product, product service as the case may be.
+
+64
+00:06:22,880 --> 00:06:27,760
+The second term I would like to walk you through is the customer acquisition cost,
+
+65
+00:06:27,760 --> 00:06:33,279
+CAC is the acronym for it, and here this is the total cost sales and marketing cost
+
+66
+00:06:33,839 --> 00:06:40,799
+divided by the total number of new customers won. So it is a derived number, let's say X
+
+67
+00:06:40,799 --> 00:06:46,239
+crores are spent on sales and marketing and Y thousand customers are reached, then X crores
+
+68
+00:06:46,239 --> 00:06:52,160
+divided by Y thousand is the customer acquisition cost. It is important in the context of customer
+
+69
+00:06:52,160 --> 00:07:00,480
+lifetime value, which is that we may be, it may cost us 300, some unit called 300 to win a new
+
+70
+00:07:00,480 --> 00:07:06,160
+customer and the customer lifetime value should be at least five times of that number for it to be
+
+71
+00:07:06,880 --> 00:07:12,160
+economical for us. So it's a rule of thumb, five is a rule of thumb, you can take 10, you can take
+
+72
+00:07:12,160 --> 00:07:16,799
+a number that you want, the rule of thumb is it should be at least five times the customer
+
+73
+00:07:16,799 --> 00:07:22,320
+lifetime, customer acquisition cost. So CLV divided by CAC should be at least five.
+
+74
+00:07:23,600 --> 00:07:29,679
+In a business that I used to do on cookies, we were selling these diabetic cookies for people who
+
+75
+00:07:30,320 --> 00:07:37,279
+needed a snack between two large meals. And unfortunately, diabetes is not a condition
+
+76
+00:07:37,279 --> 00:07:43,600
+that goes away very easily. So the customer acquisition cost is one time, but the revenue
+
+77
+00:07:43,600 --> 00:07:51,600
+from the customer comes lifetime. So number of packs they would buy in a month multiplied by 12
+
+78
+00:07:51,600 --> 00:07:55,679
+months a year multiplied by the number of years that they would continue to buy us. So that's
+
+79
+00:07:55,679 --> 00:08:04,959
+a way of looking at customer lifetime value divided by customer acquisition cost.

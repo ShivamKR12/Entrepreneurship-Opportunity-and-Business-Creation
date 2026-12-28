@@ -1,0 +1,471 @@
+1
+00:00:04,040 --> 00:00:07,560
+Så nu är du redo att gå från
+
+2
+00:00:07,560 --> 00:00:09,690
+idégenerering till testning med
+
+3
+00:00:09,690 --> 00:00:12,345
+ditt projekt. Spännande arbete.
+
+4
+00:00:12,345 --> 00:00:14,430
+Vi undersökte de två sista frågorna
+
+5
+00:00:14,430 --> 00:00:16,275
+vi kommer att titta på i den här kursen,
+
+6
+00:00:16,275 --> 00:00:19,830
+vad som händer och vad som fungerar genom historien om
+
+7
+00:00:19,830 --> 00:00:24,060
+IBMs arbete för att omforma sin mässupplevelse.
+
+8
+00:00:24,060 --> 00:00:26,585
+Vi tittade på hur deras frontend
+
+9
+00:00:26,585 --> 00:00:28,760
+forskning om mänsklig interaktion och lärande,
+
+10
+00:00:28,760 --> 00:00:30,950
+översatt till en serie
+
+11
+00:00:30,950 --> 00:00:35,200
+prototyper som sedan samlades i en inlärningslansering.
+
+12
+00:00:35,200 --> 00:00:38,690
+Nu, i steg 11 ska vi ta dina
+
+13
+00:00:38,690 --> 00:00:42,625
+servettplatser en i taget och göra samma process.
+
+14
+00:00:42,625 --> 00:00:44,540
+Vi börjar med att undersöka
+
+15
+00:00:44,540 --> 00:00:47,360
+varför du tycker att ditt nya koncept är bra.
+
+16
+00:00:47,360 --> 00:00:49,370
+Med andra ord kommer du att visa upp
+
+17
+00:00:49,370 --> 00:00:51,860
+de viktigaste antagandena som ligger till
+
+18
+00:00:51,860 --> 00:00:54,410
+grund för attraktiviteten för
+
+19
+00:00:54,410 --> 00:00:56,935
+vart och ett av dina nya affärsidéer.
+
+20
+00:00:56,935 --> 00:01:00,800
+Tänk sedan på hur man samlar in data för att testa
+
+21
+00:01:00,800 --> 00:01:02,600
+dessa antaganden och bedöma
+
+22
+00:01:02,600 --> 00:01:05,600
+sannolikheten för att de faktiskt är sanna.
+
+23
+00:01:05,600 --> 00:01:08,990
+Ett annat sätt att tänka på vad vi ska göra
+
+24
+00:01:08,990 --> 00:01:11,735
+är att tänka på vad forskare gör.
+
+25
+00:01:11,735 --> 00:01:16,840
+När vi vill försöka aktivt upphäva vår hypotes.
+
+26
+00:01:16,840 --> 00:01:19,820
+Det vill säga, vi ägnar särskild uppmärksamhet
+
+27
+00:01:19,820 --> 00:01:23,530
+åt varför våra antaganden kanske inte är sanna.
+
+28
+00:01:23,530 --> 00:01:25,985
+Nu, som chefer naturligtvis,
+
+29
+00:01:25,985 --> 00:01:28,870
+hoppas vi alltid att våra idéer är bra.
+
+30
+00:01:28,870 --> 00:01:31,910
+Men om nyckeln till framgång faktiskt är att
+
+31
+00:01:31,910 --> 00:01:35,750
+snabbt och effektivt rensa bort de dåliga idéerna,
+
+32
+00:01:35,750 --> 00:01:38,875
+då måste vi tänka nollhypotesen.
+
+33
+00:01:38,875 --> 00:01:40,760
+Tänk tillbaka på våra diskussioner om
+
+34
+00:01:40,760 --> 00:01:43,280
+riskkapitalister och de är 10 projekt
+
+35
+00:01:43,280 --> 00:01:44,390
+som de vet att
+
+36
+00:01:44,390 --> 00:01:47,675
+mindre än två kommer att visa sig vara bra.
+
+37
+00:01:47,675 --> 00:01:50,945
+Problemet är att de inte kan veta vilka två i förväg.
+
+38
+00:01:50,945 --> 00:01:55,040
+Så att rikta uppmärksamheten på att ta reda på vilka åtta som ska
+
+39
+00:01:55,040 --> 00:01:59,320
+sluta undersöka är lika viktigt.
+
+40
+00:01:59,320 --> 00:02:01,280
+Kanske ännu mer,
+
+41
+00:02:01,280 --> 00:02:04,220
+att mildra risken och maximera
+
+42
+00:02:04,220 --> 00:02:08,305
+investeringarna än att ta reda på vilka två som är vinnarna.
+
+43
+00:02:08,305 --> 00:02:11,205
+Om du vill misslyckas snabbt och billigt kan
+
+44
+00:02:11,205 --> 00:02:13,560
+det gamla Silicon Valley-mottot,
+
+45
+00:02:13,560 --> 00:02:16,010
+då bekräfta data som
+
+46
+00:02:16,010 --> 00:02:19,085
+säger att dina antaganden är falska,
+
+47
+00:02:19,085 --> 00:02:23,990
+visa sig vara den mest värdefulla informationen av alla.
+
+48
+00:02:23,990 --> 00:02:27,200
+Nu måste olika antaganden
+
+49
+00:02:27,200 --> 00:02:29,570
+testas med olika tillvägagångssätt.
+
+50
+00:02:29,570 --> 00:02:32,090
+Med andra ord finns det olika typer
+
+51
+00:02:32,090 --> 00:02:34,735
+av experiment som vi kan föreställa oss.
+
+52
+00:02:34,735 --> 00:02:37,565
+För vissa antaganden till exempel,
+
+53
+00:02:37,565 --> 00:02:39,895
+du kanske redan har användbara data.
+
+54
+00:02:39,895 --> 00:02:42,235
+Okej, och så vill vi använda det.
+
+55
+00:02:42,235 --> 00:02:44,330
+Om det låter dig genomföra
+
+56
+00:02:44,330 --> 00:02:47,155
+tankeexperiment, använd det.
+
+57
+00:02:47,155 --> 00:02:49,340
+Det här är den typ av experiment som
+
+58
+00:02:49,340 --> 00:02:51,965
+strategikonsulter traditionellt gör.
+
+59
+00:02:51,965 --> 00:02:55,295
+Den typ av traditionell analys hjälper oss med.
+
+60
+00:02:55,295 --> 00:02:57,440
+Det använder befintliga data
+
+61
+00:02:57,440 --> 00:02:59,905
+för att göra bedömningar om framtiden.
+
+62
+00:02:59,905 --> 00:03:02,960
+Vi börjar alltid med den här typen av
+
+63
+00:03:02,960 --> 00:03:06,140
+experiment eftersom de är den billigaste
+
+64
+00:03:06,140 --> 00:03:10,315
+och minst påträngande typen av experiment att göra.
+
+65
+00:03:10,315 --> 00:03:13,535
+Men om vi inte har den relativa informationen,
+
+66
+00:03:13,535 --> 00:03:16,445
+måste vi gå över till fältförsök.
+
+67
+00:03:16,445 --> 00:03:18,170
+Det vill säga experiment som
+
+68
+00:03:18,170 --> 00:03:20,300
+innebär att gå ut i fältet,
+
+69
+00:03:20,300 --> 00:03:21,830
+komma ur säkerheten på
+
+70
+00:03:21,830 --> 00:03:23,915
+ditt kontor och dina Excel-kalkylblad
+
+71
+00:03:23,915 --> 00:03:26,375
+för att interagera med riktiga kunder
+
+72
+00:03:26,375 --> 00:03:28,565
+eller andra viktiga intressenter.
+
+73
+00:03:32,450 --> 00:03:34,550
+Den enklaste formen av dessa andra experiment är att
+
+74
+00:03:34,550 --> 00:03:37,025
+simulera marknaden genom att
+
+75
+00:03:37,025 --> 00:03:39,920
+ha samtal med kunder,
+
+76
+00:03:39,920 --> 00:03:42,070
+använda prototyper med låg trohet
+
+77
+00:03:42,070 --> 00:03:43,790
+för att hjälpa dem att ge dig korrekt feedback,
+
+78
+00:03:43,790 --> 00:03:46,370
+och vi kommer att prata mer i steg 12 om dessa prototyper.
+
+79
+00:03:46,370 --> 00:03:50,780
+Den mest exakta typen av experiment av alla
+
+80
+00:03:50,780 --> 00:03:52,710
+är dock i den tredje kategorin.
+
+81
+00:03:52,710 --> 00:03:54,895
+Detta är experiment som utförs
+
+82
+00:03:54,895 --> 00:03:57,040
+på den faktiska marknaden genom att
+
+83
+00:03:57,040 --> 00:04:02,000
+erbjuda prototyper med högre trovärdighet till försäljning om möjligt.
+
+84
+00:04:02,000 --> 00:04:04,990
+För vissa antaganden, särskilt de som
+
+85
+00:04:04,990 --> 00:04:08,035
+bygger på intressenters konsumentbeteende,
+
+86
+00:04:08,035 --> 00:04:12,365
+är dessa viktiga för att få ett korrekt test.
+
+87
+00:04:12,365 --> 00:04:14,890
+Men de är också den
+
+88
+00:04:14,890 --> 00:04:17,290
+dyraste och mest tidskrävande
+
+89
+00:04:17,290 --> 00:04:18,835
+typen av experiment att göra.
+
+90
+00:04:18,835 --> 00:04:20,845
+Så vi vill spara dem för
+
+91
+00:04:20,845 --> 00:04:25,015
+våra starkaste nya koncept och använda de två första typerna,
+
+92
+00:04:25,015 --> 00:04:28,715
+Tanke- och Simuleringsexperimenten först,
+
+93
+00:04:28,715 --> 00:04:31,880
+för att försöka rensa bort de mindre framgångsrika idéerna.
+
+94
+00:04:31,880 --> 00:04:35,265
+Vi vill alltid välja den lägsta kostnaden,
+
+95
+00:04:35,265 --> 00:04:38,275
+lägsta riskmetoden för att få jobbet gjort,
+
+96
+00:04:38,275 --> 00:04:40,955
+och vi vill också alltid börja
+
+97
+00:04:40,955 --> 00:04:44,790
+med dina mest kritiska antaganden.
+
+98
+00:04:45,430 --> 00:04:48,965
+Alla dessa experiment börjar med förutsättningen att
+
+99
+00:04:48,965 --> 00:04:51,140
+alla nya koncept du har utvecklat
+
+100
+00:04:51,140 --> 00:04:53,750
+faktiskt är en hypotes,
+
+101
+00:04:53,750 --> 00:04:56,750
+en välinformerad gissning om
+
+102
+00:04:56,750 --> 00:05:00,215
+vad dina intressenter önskar och vad de kommer att värdesätta.
+
+103
+00:05:00,215 --> 00:05:04,010
+Som alla hypoteser bygger ett nytt koncept på
+
+104
+00:05:04,010 --> 00:05:09,020
+vissa antaganden om vad som gör en idé attraktiv.
+
+105
+00:05:09,020 --> 00:05:11,735
+När innovationsprojekt misslyckas
+
+106
+00:05:11,735 --> 00:05:14,180
+beror det alltid på att
+
+107
+00:05:14,180 --> 00:05:15,770
+verkligheten visar sig vara
+
+108
+00:05:15,770 --> 00:05:18,160
+annorlunda än du trodde att den skulle vara.
+
+109
+00:05:18,160 --> 00:05:21,890
+Kanske vill kunderna inte ha ett nytt erbjudande eller
+
+110
+00:05:21,890 --> 00:05:23,870
+intressenter ignorerar den nya processen helt och
+
+111
+00:05:23,870 --> 00:05:25,790
+hållet eller undergräver den.
+
+112
+00:05:25,790 --> 00:05:28,580
+Kanske kan din organisation utföra det,
+
+113
+00:05:28,580 --> 00:05:30,530
+eller viktiga partners gillar det inte
+
+114
+00:05:30,530 --> 00:05:33,115
+eller konkurrenter kopierar det snabbt.
+
+115
+00:05:33,115 --> 00:05:36,685
+Att lansera nya koncept för att se om de säljer,
+
+116
+00:05:36,685 --> 00:05:37,970
+är ett riskabelt och
+
+117
+00:05:37,970 --> 00:05:40,580
+potentiellt mycket dyrt tillvägagångssätt som du
+
+118
+00:05:40,580 --> 00:05:45,610
+vill undvika för alla utom de mest attraktiva.

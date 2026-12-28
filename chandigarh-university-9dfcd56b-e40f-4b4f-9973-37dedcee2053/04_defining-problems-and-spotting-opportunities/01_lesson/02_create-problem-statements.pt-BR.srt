@@ -1,0 +1,203 @@
+1
+00:00:00,110 --> 00:00:02,460
+É o momento que esperávamos, toque a
+
+2
+00:00:02,460 --> 00:00:04,815
+bateria, por favor.
+
+3
+00:00:04,815 --> 00:00:07,455
+Estamos prontos para escrever uma definição do problema.
+
+4
+00:00:07,455 --> 00:00:10,035
+A definição do problema é uma descrição clara
+
+5
+00:00:10,035 --> 00:00:12,775
+das necessidades do usuário que devem ser atendidas.
+
+6
+00:00:12,775 --> 00:00:15,125
+As declarações do problema alinham a equipe
+
+7
+00:00:15,125 --> 00:00:17,405
+no problema do usuário em que se concentrar,
+
+8
+00:00:17,405 --> 00:00:19,540
+dando a todos uma meta clara.
+
+9
+00:00:19,540 --> 00:00:23,010
+Uma forte definição do problema é centrada no ser humano.
+
+10
+00:00:23,010 --> 00:00:24,770
+Deve ser amplo o suficiente
+
+11
+00:00:24,770 --> 00:00:26,795
+para permitir alguma liberdade criativa,
+
+12
+00:00:26,795 --> 00:00:29,060
+mas estreito o suficiente para que possa realmente
+
+13
+00:00:29,060 --> 00:00:31,430
+ser resolvido por uma solução de design.
+
+14
+00:00:31,430 --> 00:00:35,255
+As declarações do problema podem ser escritas usando uma fórmula simples.
+
+15
+00:00:35,255 --> 00:00:38,200
+Comece com o nome do usuário.
+
+16
+00:00:38,200 --> 00:00:42,065
+Adicione uma breve descrição das características do usuário.
+
+17
+00:00:42,065 --> 00:00:44,795
+Descreva claramente a necessidade do usuário
+
+18
+00:00:44,795 --> 00:00:47,945
+e explique por que ele tem essa necessidade.
+
+19
+00:00:47,945 --> 00:00:50,795
+Em outras palavras, um insight sobre o usuário.
+
+20
+00:00:50,795 --> 00:00:54,980
+Por exemplo, Amal é o nome do usuário.
+
+21
+00:00:54,980 --> 00:00:58,325
+Sua característica de usuário é que ele é um atleta.
+
+22
+00:00:58,325 --> 00:01:00,380
+A necessidade de seu usuário é que ele
+
+23
+00:01:00,380 --> 00:01:02,660
+queira se inscrever em uma aula de ginástica,
+
+24
+00:01:02,660 --> 00:01:05,000
+e o insight ou por que ele
+
+25
+00:01:05,000 --> 00:01:06,170
+precisa é que
+
+26
+00:01:06,170 --> 00:01:09,050
+as aulas de ginástica estejam se esgotando rapidamente.
+
+27
+00:01:09,050 --> 00:01:12,815
+O que podemos aprender com uma definição do problema eficaz?
+
+28
+00:01:12,815 --> 00:01:16,890
+Primeiro, as declarações de problemas nos ajudam a estabelecer metas.
+
+29
+00:01:16,890 --> 00:01:18,845
+Uma definição do problema eficaz
+
+30
+00:01:18,845 --> 00:01:21,350
+mostra o que o usuário realmente precisa.
+
+31
+00:01:21,350 --> 00:01:24,695
+Definir a meta de forma clara e concisa faz
+
+32
+00:01:24,695 --> 00:01:26,015
+com que todos da equipe de design
+
+33
+00:01:26,015 --> 00:01:28,570
+se concentrem na mesma coisa.
+
+34
+00:01:28,570 --> 00:01:30,710
+Em segundo lugar, as declarações de problemas
+
+35
+00:01:30,710 --> 00:01:32,960
+nos ajudam a entender as restrições.
+
+36
+00:01:32,960 --> 00:01:34,670
+Queremos saber o que está impedindo
+
+37
+00:01:34,670 --> 00:01:37,120
+os usuários de satisfazer suas necessidades.
+
+38
+00:01:37,120 --> 00:01:41,480
+Em terceiro lugar, as declarações de problemas nos ajudam a definir os resultados.
+
+39
+00:01:41,480 --> 00:01:43,895
+Quando finalmente resolvermos o problema,
+
+40
+00:01:43,895 --> 00:01:45,680
+o que teremos a mostrar?
+
+41
+00:01:45,680 --> 00:01:48,925
+É útil saber o que nossa solução produzirá.
+
+42
+00:01:48,925 --> 00:01:51,350
+Finalmente, as declarações de problemas nos ajudam a
+
+43
+00:01:51,350 --> 00:01:53,660
+criar parâmetros de referência para o sucesso.
+
+44
+00:01:53,660 --> 00:01:56,150
+Como saberemos quando tivermos sucesso?
+
+45
+00:01:56,150 --> 00:01:59,419
+Se seu objetivo é abrir uma porta, por exemplo,
+
+46
+00:01:59,419 --> 00:02:01,070
+você saberá que teve sucesso quando
+
+47
+00:02:01,070 --> 00:02:03,065
+puder ver o que está por trás da porta.
+
+48
+00:02:03,065 --> 00:02:04,820
+A maioria dos problemas de design será
+
+49
+00:02:04,820 --> 00:02:06,980
+mais complicada do que abrir uma porta,
+
+50
+00:02:06,980 --> 00:02:08,180
+mas a referência para
+
+51
+00:02:08,180 --> 00:02:11,520
+o sucesso deve ser igualmente simples.

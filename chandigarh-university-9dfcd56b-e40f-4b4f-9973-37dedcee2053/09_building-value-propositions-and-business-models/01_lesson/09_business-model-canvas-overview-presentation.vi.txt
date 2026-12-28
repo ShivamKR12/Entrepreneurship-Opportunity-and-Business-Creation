@@ -1,0 +1,111 @@
+Chào mừng, và cảm ơn các bạn đã đăng ký
+khoá học về Mô hình Kinh doanh Canvas, một công cụ dành cho doanh nhân và những nhà cải cách Một lần nữa, tôi là Dan Stoz, Chúng ta đã gặp nhau trong video giới thiệu. Tôi rất vui và vinh dự khi được là
+người giảng viên chính. Như chúng ta đã thảo luận,
+chương trình này là học qua dự án của Coursera. Điều đó có nghĩa là chúng ta sẽ
+cùng nhau học tập và thực hành. Nào ta cùng bắt đầu Điểm xuất phát của mọi cuộc thảo luận hay
+về phát triển mô hình kinh doanh chính là có một hiểu biết chung
+về mô hình kinh doanh là gì Alex Osterwalder và Yves Pigneur,
+các tác giả của cuốn sách bán chạy nhất "Bussiness Model Generation"(Tạo dựng mô hình kinh doanh) định nghĩa
+một mô hình kinh doanh là một cơ sở về cách thức mà một tổ thức tạo lập,
+phân phối và nắm bắt giá trị. Tôi lặp lại nhé. Một mô hình kinh doanh là một cơ sở về cách thức
+một tổ chức tạo lập, phân phối và nắm bắt giá trị. Alex và Yves tin rằng một mô hình kinh doanh
+có thể được mô tả tốt nhất thông qua chín khối thành tố cơ bản thể hiện logic trong cách thức một công ty dự định dùng để
+có được các khách hàng và tạo ra lợi nhuận. Đó là lý do vì sao họ đã phát minh ra
+mô hình kinh doanh canvas. Trong mô-đun này, chúng ta sẽ bắt đầu với
+tổng quan về chương trình và các sản phẩm bàn giao của dự án. Sau đó chúng ta sẽ nói ngắn gọn về
+9 khối thành tố cơ bản, và cuối cùng chúng ta sẽ kết thúc với
+giải thích về các nhiệm vụ ứng dụng của bạn. Vậy hãy bắt đầu với những gì
+là mục đích cuối cùng Hãy cùng thảo luận về các bài tập cần hoàn thành của dự án
+hay còn gọi là sản phẩm bàn giao của dự án. Đến cuối chương trình này,
+bạn sẽ có được kiến thức và kỹ năng để hoàn thành mô hình kinh doanh canvas trong một trang,
+và đó là một yêu cầu của khoá học này trên Coursera. Thêm vào đó, là một video 10 phút trình bày
+về mô hình kinh doanh mới của bạn. Sản phẩm bàn giao thứ hai
+là không bắt buộc, nhưng lại rất được khuyến khích. Chúng ta sẽ nói về những sản phẩm bàn giao
+nhiều hơn trong suốt chương trình. Tiếp theo hãy nhìn vào quy trình chúng ta sử dụng
+để hoàn thành sản phẩm bàn giao của dự án. Trước khi chúng ta kịp bắt đầu với bước 1, chúng ta cần phải xác định thử thách thứ
+mà ta muốn giải quyết hay tìm ra. Cùng với thách thức đó,
+bước thứ nhất sẽ là chọn ra ý tưởng có khả năng cao nhất để nhận biết thách thức
+hay giải quyết vấn đề. Nhưng mục đích của chương trình
+sẽ sử dụng kinh nghiệm và trực giác của chúng ta để lựa chọn ý tưởng. Và xin hãy nhớ rằng,
+đó sẽ có hàng trăm hay hàng nghìn người
+cùng thực hiện chương trình này. Nếu như bạn muốn giữ bí mật
+ý tưởng của mình, bạn có thể muốn chọn sử dụng
+một ý tưởng thực tiễn trong suốt khoá học này. Chúng tôi sẽ để các bạn ⏎quyết định điều đó. Bước 2, chúng ta sẽ cùng nhau
+xây dựng một mô hình, sử dụng mô hình kinh doanh canvas và
+9 khối thành tố của nó như là bản hướng dẫn của chúng ta. Như đã đề cập ở trước, đây là
+sản phẩm bàn giao ban đầu của dự án của bạn. Cuối cùng, bước 3, chúng ta sẽ
+sử dụng mô hình kinh doanh canvas để giải thích vì sao
+ý tưởng của bạn quan trọng. Cách để thực hiện
+ý tưởng. Và chúng ta sẽ cần những nguồn lực gì để
+chuyển đổi ý tưởng mới của chúng ta thành một công việc kinh doanh có lợi nhuận Hãy cùng điểm qua
+9 thành tố cơ bản. Các chuyên gia về mô hình kinh doanh khuyên rằng
+chúng ta nên bắt đầu với phân khúc khách hàng. Vậy chúng ta hãy cùng nhau xác định
+và liệt kê ra các phân khúc khách hàng. Thông thường, có khoảng từ 5 đến
+7 phân khúc. Tuy nhiên, vì mục đích của chương trình này, tôi khuyên các bạn chỉ nên
+chọn một phân khúc khách hàng. để sử dụng cho dự án
+mô hình kinh doanh canvas. Thành tố thứ hai,
+đề xuất giá trị. Tốt nhất chúng ta nên hoàn thành
+thành tố này tiếp theo. Chúng ta sẽ cần xác định xem
+chúng ta có thể tạo ra và phân phối giá trị nào là quan trọng nhất đối với
+phân khúc khách hàng mà chúng ta lựa chọn. Các kênh truyền thông và phân phối. Chúng ta cần xác định xem
+cách chúng ta truyền tải và phân phối các đề xuất giá trị
+cho phân khúc khách hàng. Thành tố thứ 4,
+quan hệ khách hàng. Đây là điều rất quan trọng. Làm thế nào để có thể xây dựng
+các mối quan hệ tin cậy với khách hàng và các đối tác chiến lược
+để có được niềm tin và lòng trung thành sâu sắc. Dòng doanh thu. Điều này có nghĩa là nắm bắt giá trị
+mà chúng ta tạo ra và phân phối. Làm thế nào để tạo ra được một số tiền hợp lý
+cho những nỗ lực của mình? Thành tố thứ 6, nguồn lực chủ chốt. Thành tố này tập trung
+vào tài sản mà chúng ta cần để mang đến các đề xuất giá trị. Nguồn lực chủ chốt
+thông thường được chia thành 4 loại, nguồn lực về cơ sở vật chất, con người, trí tuệ
+và tài chính. Tiếp theo đó là hoạt động trọng yếu. Đây là những hoạt động quan trọng nhất
+mà công ty cần thực hiện để vận hành thành công. Các hoạt động chủ yếu bao gồm cách vận hành,
+sản xuất, bán hàng, marketing, và quản lý tài chính. Quan hệ đối tác chính. Thành tố này cũng rất quan trọng. Quan hệ đối tác bằng nhiều cách đã trở thành
+nền tảng của hầu hết các mô hình kinh doanh. Quan hệ đối tác bao gồm liên minh chiến lược
+giữa các tổ chức phi cạnh tranh, liên doanh hay gần đây nhất
+là đồng sáng tạo giá trị với khách hàng của bạn. Và cuối cùng nhưng không kém quan trọng chính là
+cấu trúc chi phí. Chúng ta sẽ cần xác định mọi chi phí
+có liên quan đến tạo lập và phân phối các đề xuất giá trị cho khách hàng,
+mà chúng ta đã cam kết trong mô hình kinh doanh của mình. Và bây giờ hãy nói về các nhiệm vụ
+mà các bạn cần hoàn thành trong mô-đun 1. Đầu tiên, trong phần thảo luận,
+bạn sẽ cần trả lời câu hỏi, thứ quan trọng nhất mà mình đã học được
+khi xem video hoạt hình "Từ ý tưởng kinh doanh đến mô hình kinh doanh"? Video đó có tên là "Từ ý tưởng kinh doanh đến mô hình kinh doanh" Trong video này, cũng giống như các video khác
+trong chuỗi 6 video được sản xuất và được cung cấp cho chúng ta
+thông qua công ty Copemen Foundation. Các bạn có thể đã hoàn thành bài tập này rồi. Nếu không, hãy quay trở lại
+và xem video, rồi trả lời tôi đã học được gì. Việc tiếp theo của bạn đó là
+giải quyết các nhiệm vụ ứng dụng. Bài tập số 1 là
+xác định thách thức của bạn Những thách thức hay vấn đề
+mà bạn muốn giải quyết là gì? Và quan trọng là nhớ rằng
+nghiên cứu đó chỉ cho chúng ta những doanh nhân và
+những người đổi mới thành công nhất trên thế giới, thường sẽ lựa chọn một thử thách
+mà họ vô cùng tâm huyết với nó. Vì vậy bạn có thể muốn suy nghĩ về điều này
+ở trong giai đoạn này, thậm chí có thể dừng lại một chút và suy nghĩ xem
+mình thực sự tin vào điều gì? Bạn có thực sự đam mê với
+thách thức gì? Một khi bạn đã hoàn thành xong
+bài tập này,. Bài tập thứ hai là viết ra
+lời tuyên bố thách thức của mình. Nhiệm vụ của bạn là viết ra
+một câu tuyên bố thách thức ngắn gọn cái mà sẽ dẫn dắt bạn
+khi xây dựng mô hình kinh doanh canvas. Như tôi đã đề nghị trước đó
+về mục đích của khoá học này. Tôi khuyên rằng các bạn nên
+đưa câu tuyên bố thách thức là một câu hỏi, ví dụ như câu hỏi làm thế nào chúng ta có thể? Và tôi sẽ đưa cho các bạn
+ví dụ ở slide tiếp theo. Và bài tập thứ 3
+là xác định ý tưởng hay giải pháp nguyên mẫu của bạn. Với mục đích của khoá học này,
+hãy sử dụng kinh nghiệm và trực giác của bạn để lựa chọn
+một ý tưởng hay giải pháp sơ bộ. Tuy nhiên, như hầu hết các doanh nhân đều biết,
+trong thế giới thực, thường thì bạn sẽ dành rất nhiều thời gian để nghiên cứu sâu
+trước khi lựa chọn ý tưởng. Nhưng với mục đích của khoá học này, bạn sẽ chỉ cần chọn một ý tưởng
+mà bạn cho rằng sẽ hiệu quả nhất. Bởi vì các bạn được yêu cầu hoàn thành
+một dự án như là một phần của khoá học, Tôi nghĩ để công bằng thì
+tôi cũng nên hoàn thành một dự án. Như đã đề cập ở đoạn video giới thiệu, trường Đại học Tiểu bang Kennesaw nơi
+tôi làm việc, có khoảng 34,000 sinh viên và chúng tôi là một trong những tường đại học
+phát triển nhanh nhất ở Mỹ. Chúng tôi đam mê với điều gì? Chúng tôi tâm huyết với việc cung cấp
+cho sinh viên những kiến thức và các kỹ năng thực tế sẵn sàng cho công việc sau này. Thách thức của chúng tôi là gì? Với vô số sinh viên và số người cố vấn
+về hoạch định nghề nghiệp bị hạn chế trong trường, làm thế nào để chúng tôi có thể
+giúp đỡ từng người trong số 34,000 sinh viên một cách hiệu quả và giúp họ tìm thấy công việc
+hay nghề nghiệp mà họ mơ ước mỗi năm? Ý tưởng ban đầu của chúng tôi là gì? Có một nhóm của chúng tôi muốn phát triển
+một Chương trình kỹ năng nghề nghiệp để cung cấp những kiến thức và kỹ năng hoạch định nghề nghiệp
+đã được chứng minh qua nghiên cứu sử dụng một nền tảng ứng dụng trò chơi được cải tiến
+bao gồm quyền truy cập tới người hướng dẫn nghề nghiệp. Đó là ý tưởng ban đầu của chúng tôi. Và bây giờ đến lượt các bạn. Trong phần tiếp theo được gọi là chấm bài chéo,
+nhiệm vụ của các bạn là hãy viết ra câu tuyên bố thách thức,
+và nhớ rằng, là như một phần của chương trình này tuyên bố thách thức của bạn
+phải có thể được chấm chéo Chúc các bạn may mắn,
+và chúng ta sẽ cùng trở lại ở đầu mô- đun 2

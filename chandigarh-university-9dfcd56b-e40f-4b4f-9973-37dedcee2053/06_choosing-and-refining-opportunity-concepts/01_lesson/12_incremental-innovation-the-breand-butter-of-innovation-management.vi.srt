@@ -1,0 +1,587 @@
+1
+00:00:04,130 --> 00:00:06,720
+Này. Chào mừng bạn đến
+
+2
+00:00:06,720 --> 00:00:09,660
+với tuần thứ hai của khóa học quản lý đổi mới của chúng tôi.
+
+3
+00:00:09,660 --> 00:00:12,690
+Trong tuần đầu tiên, chúng tôi đã giới thiệu một số khái niệm chính,
+
+4
+00:00:12,690 --> 00:00:14,610
+thảo luận về sự khác biệt giữa
+
+5
+00:00:14,610 --> 00:00:16,560
+đổi mới gia tăng, triệt để và đưa ra
+
+6
+00:00:16,560 --> 00:00:18,209
+ý tưởng rằng sự không chắc chắn
+
+7
+00:00:18,209 --> 00:00:19,860
+quan trọng đối với quản lý đổi mới.
+
+8
+00:00:19,860 --> 00:00:23,600
+Trong mô-đun này, chúng ta sẽ xem xét sâu hơn về cách chúng ta
+
+9
+00:00:23,600 --> 00:00:26,330
+có thể quản lý các dự án đổi mới gia tăng.
+
+10
+00:00:26,330 --> 00:00:27,610
+Chúng ta hãy bắt đầu.
+
+11
+00:00:27,610 --> 00:00:29,210
+Theo
+
+12
+00:00:29,210 --> 00:00:30,890
+nhiều nghĩa, đổi mới gia tăng là bánh mì
+
+13
+00:00:30,890 --> 00:00:32,720
+và bơ của quản lý đổi mới.
+
+14
+00:00:32,720 --> 00:00:34,280
+Đây là hoạt động chính của các
+
+15
+00:00:34,280 --> 00:00:36,620
+bộ phận R & D trong các tổ chức lớn hơn
+
+16
+00:00:36,620 --> 00:00:38,210
+và nó chịu trách nhiệm cho hầu hết
+
+17
+00:00:38,210 --> 00:00:40,810
+công việc dữ liệu của các nhà quản lý đổi mới.
+
+18
+00:00:40,810 --> 00:00:43,220
+Tuy nhiên, chúng ta hiếm khi đọc về nó
+
+19
+00:00:43,220 --> 00:00:44,960
+trong tin tức công nghệ và không thường được
+
+20
+00:00:44,960 --> 00:00:47,225
+thảo luận khi họ nói về sự đổi mới.
+
+21
+00:00:47,225 --> 00:00:51,845
+Chắc chắn, mẫu xe mới 2023 của General Motors
+
+22
+00:00:51,845 --> 00:00:53,810
+có thể không thú vị bằng những
+
+23
+00:00:53,810 --> 00:00:56,825
+chiếc xe điện tự lái mà họ đang làm việc.
+
+24
+00:00:56,825 --> 00:00:58,070
+Nhưng đối với công ty,
+
+25
+00:00:58,070 --> 00:00:59,515
+nó cũng quan trọng không kém.
+
+26
+00:00:59,515 --> 00:01:02,550
+Hãy bắt đầu, hãy xua tan một số huyền thoại.
+
+27
+00:01:02,550 --> 00:01:05,430
+Tăng dần không có nghĩa là công nghệ thấp.
+
+28
+00:01:05,430 --> 00:01:07,230
+Như chúng ta đã thấy, có
+
+29
+00:01:07,230 --> 00:01:10,160
+nhiều công nghệ liên quan đến việc phát triển một
+
+30
+00:01:10,160 --> 00:01:13,300
+điện thoại thông minh hiện đại mới hơn là tạo ra bài đăng.
+
+31
+00:01:13,300 --> 00:01:15,920
+Rất nhiều tiến bộ công nghệ
+
+32
+00:01:15,920 --> 00:01:18,425
+diễn ra và được sử dụng để đổi mới gia tăng.
+
+33
+00:01:18,425 --> 00:01:20,870
+Thứ hai, đổi mới gia tăng là thứ
+
+34
+00:01:20,870 --> 00:01:23,330
+trả các hóa đơn trong khi đầu tư các
+
+35
+00:01:23,330 --> 00:01:27,380
+dự án đổi mới triệt để kéo dài 10 năm rất không chắc chắn
+
+36
+00:01:27,380 --> 00:01:31,040
+là rất quan trọng đối với sự tồn tại lâu dài của công ty,
+
+37
+00:01:31,040 --> 00:01:32,810
+nó sẽ không tạo ra số tiền
+
+38
+00:01:32,810 --> 00:01:34,930
+cần thiết trong ngắn hạn.
+
+39
+00:01:34,930 --> 00:01:37,290
+Duy trì tính cạnh tranh và cập nhật
+
+40
+00:01:37,290 --> 00:01:39,765
+sản phẩm của mình sẽ làm được điều đó.
+
+41
+00:01:39,765 --> 00:01:42,740
+Đây là lý do tại sao sự đổi mới gia tăng lại quan trọng đến vậy.
+
+42
+00:01:42,740 --> 00:01:44,630
+Đó là cách chính mà các công ty sử dụng để
+
+43
+00:01:44,630 --> 00:01:47,645
+tăng hoặc ít nhất là duy trì dòng tiền của họ.
+
+44
+00:01:47,645 --> 00:01:50,635
+Thứ ba, sự đổi mới gia tăng rất phong phú.
+
+45
+00:01:50,635 --> 00:01:52,730
+Nó vượt trội hơn những đổi mới triệt
+
+46
+00:01:52,730 --> 00:01:54,960
+để trong mọi tổ chức lớn hơn mà tôi biết.
+
+47
+00:01:54,960 --> 00:01:56,465
+Để cung cấp cho bạn một con số,
+
+48
+00:01:56,465 --> 00:01:59,390
+tôi sẽ nghiên cứu tổ chức lớn của Brazil trong
+
+49
+00:01:59,390 --> 00:02:01,730
+lĩnh vực hóa dầu có tính đổi mới cao
+
+50
+00:02:01,730 --> 00:02:04,490
+và có một bộ phận R & D khổng lồ.
+
+51
+00:02:04,490 --> 00:02:06,410
+Vào thời điểm đó, họ
+
+52
+00:02:11,270 --> 00:02:14,630
+đang quản lý khoảng 400 dự án đổi mới gia tăng cùng một lúc và họ có khoảng năm dự án đổi mới triệt để.
+
+53
+00:02:14,630 --> 00:02:17,735
+Sự đổi mới gia tăng có thể không hào nhoáng,
+
+54
+00:02:17,735 --> 00:02:19,640
+nhưng nó chịu trách nhiệm cho
+
+55
+00:02:19,640 --> 00:02:22,850
+khoảng 90-95%
+
+56
+00:02:22,850 --> 00:02:25,010
+nỗ lực đổi mới của các công ty.
+
+57
+00:02:25,010 --> 00:02:27,085
+Điều này đúng vì một lý do chính đáng.
+
+58
+00:02:27,085 --> 00:02:29,630
+Điều hợp lý là các công ty đang
+
+59
+00:02:29,630 --> 00:02:32,345
+cạnh tranh thị trường cần tạo ra
+
+60
+00:02:32,345 --> 00:02:34,820
+lợi nhuận ngắn hạn mà sau này có thể được
+
+61
+00:02:34,820 --> 00:02:37,640
+tái đầu tư vào các dự án đổi mới triệt để,
+
+62
+00:02:37,640 --> 00:02:39,835
+thường mất nhiều thời gian.
+
+63
+00:02:39,835 --> 00:02:41,545
+Bây giờ tôi nghĩ,
+
+64
+00:02:41,545 --> 00:02:43,420
+một định nghĩa chính thức là đúng.
+
+65
+00:02:43,420 --> 00:02:46,040
+Chúng ta có thể định nghĩa đổi mới gia tăng là
+
+66
+00:02:46,040 --> 00:02:47,570
+một loạt các cải tiến nhỏ/sản phẩm
+
+67
+00:02:47,570 --> 00:02:49,629
+, dịch vụ hoặc quy trình.
+
+68
+00:02:49,629 --> 00:02:51,800
+Thông thường, nó liên quan đến việc tăng
+
+69
+00:02:51,800 --> 00:02:53,600
+một số thuộc tính kỹ thuật
+
+70
+00:02:53,600 --> 00:02:55,570
+hoặc giảm chi phí sản xuất.
+
+71
+00:02:55,570 --> 00:02:57,800
+Thật trực quan khi nghĩ về
+
+72
+00:02:57,800 --> 00:02:59,200
+thị trường điện thoại thông minh
+
+73
+00:02:59,200 --> 00:03:01,190
+vượt trội ở loại đổi mới này.
+
+74
+00:03:01,190 --> 00:03:03,200
+Hàng năm, những cải tiến nhỏ
+
+75
+00:03:03,200 --> 00:03:05,320
+được thực hiện cho các dòng dự án mới.
+
+76
+00:03:05,320 --> 00:03:07,310
+Tuy nhiên, cuối cùng, những cải tiến này
+
+77
+00:03:07,310 --> 00:03:08,945
+tích lũy theo thời gian
+
+78
+00:03:08,945 --> 00:03:10,700
+và mặc dù có rất ít sự khác biệt giữa
+
+79
+00:03:10,700 --> 00:03:14,000
+điện thoại 2010 và model 2011, nhưng
+
+80
+00:03:14,000 --> 00:03:16,850
+có rất nhiều sự khác biệt về thuộc tính kỹ thuật
+
+81
+00:03:16,850 --> 00:03:20,860
+cho model 2021 so với model 2011.
+
+82
+00:03:20,860 --> 00:03:23,600
+Như chúng ta đã thấy, các công ty cần quản lý rất nhiều
+
+83
+00:03:23,600 --> 00:03:26,450
+dự án đổi mới gia tăng cùng một lúc.
+
+84
+00:03:26,450 --> 00:03:30,425
+Do đó, điều này đòi hỏi một quá trình có cấu trúc tốt.
+
+85
+00:03:30,425 --> 00:03:33,605
+Nếu bạn có 400 dự án để quản lý,
+
+86
+00:03:33,605 --> 00:03:36,160
+bạn sẽ phải tiêu chuẩn hóa cách chúng được quản lý.
+
+87
+00:03:36,160 --> 00:03:39,065
+Đây chính xác là những gì xảy ra trong cuộc sống thực.
+
+88
+00:03:39,065 --> 00:03:41,630
+Quản lý sự đổi mới gia tăng là
+
+89
+00:03:41,630 --> 00:03:43,900
+điều mà các công ty lớn giỏi nhất.
+
+90
+00:03:43,900 --> 00:03:45,530
+Họ làm điều đó theo các
+
+91
+00:03:45,530 --> 00:03:48,290
+giao thức quản lý dự án rất nghiêm ngặt.
+
+92
+00:03:48,290 --> 00:03:50,330
+Mặc dù có sự khác biệt trong cách các
+
+93
+00:03:50,330 --> 00:03:52,475
+tổ chức quản lý các dự án của họ, nhưng
+
+94
+00:03:52,475 --> 00:03:54,305
+hầu hết, nếu không phải tất cả, đều
+
+95
+00:03:54,305 --> 00:03:55,975
+tuân theo một cấu trúc tương tự.
+
+96
+00:03:55,975 --> 00:03:57,390
+Đây được gọi là
+
+97
+00:03:57,390 --> 00:04:00,155
+mô hình Stage-Gate để quản lý đổi mới.
+
+98
+00:04:00,155 --> 00:04:03,100
+Trong hình này, bạn có thể thấy mô hình Stage-Gate.
+
+99
+00:04:03,100 --> 00:04:05,060
+Nó được mô tả lần đầu tiên bởi
+
+100
+00:04:05,060 --> 00:04:08,780
+Giáo sư Cooper vào những năm 1980 sau khi ông tiến hành
+
+101
+00:04:08,780 --> 00:04:12,530
+một nghiên cứu nghiêm ngặt cho các công ty sáng tạo nhất thế giới
+
+102
+00:04:12,530 --> 00:04:14,810
+với mục tiêu là hiểu cách
+
+103
+00:04:14,810 --> 00:04:17,120
+họ thực sự quản lý các dự án đổi mới của họ.
+
+104
+00:04:17,120 --> 00:04:19,220
+Sau đó, ông hợp nhất tất cả
+
+105
+00:04:19,220 --> 00:04:21,140
+thông tin đó thành một
+
+106
+00:04:21,140 --> 00:04:23,860
+mô hình quản lý dự án đơn giản để hiểu.
+
+107
+00:04:23,860 --> 00:04:26,260
+Mô hình này, hoặc những mô hình tương tự
+
+108
+00:04:26,260 --> 00:04:28,150
+như cách tiếp cận Innovation Funnel,
+
+109
+00:04:28,150 --> 00:04:30,445
+tuân theo một logic rất đơn giản.
+
+110
+00:04:30,445 --> 00:04:34,075
+Quản lý đổi mới phải được chuẩn hóa.
+
+111
+00:04:34,075 --> 00:04:37,355
+Tất cả các dự án phải tuân theo các bước giống nhau.
+
+112
+00:04:37,355 --> 00:04:40,270
+Các nhà quản lý phải đưa ra quyết định về
+
+113
+00:04:40,270 --> 00:04:43,430
+việc có nên hủy bỏ dự án hay không, giữa mỗi giai đoạn.
+
+114
+00:04:43,430 --> 00:04:45,925
+Có những giai đoạn mà công việc được hoàn thành,
+
+115
+00:04:45,925 --> 00:04:47,560
+thường là phát triển một báo cáo về
+
+116
+00:04:47,560 --> 00:04:49,585
+chất lượng và khả năng tồn tại của ý tưởng,
+
+117
+00:04:49,585 --> 00:04:51,775
+thu thập dữ liệu về sở thích của người tiêu dùng
+
+118
+00:04:51,775 --> 00:04:53,470
+và ước tính dòng tiền trong tương lai.
+
+119
+00:04:53,470 --> 00:04:56,380
+Sau đó, cũng có những cổng nơi các nhà quản lý
+
+120
+00:04:56,380 --> 00:04:57,820
+đưa ra quyết định tiếp tục với
+
+121
+00:04:57,820 --> 00:04:59,850
+dự án hoặc từ bỏ nó.
+
+122
+00:04:59,850 --> 00:05:03,345
+Vấn đề là, để làm như vậy, bạn cần dữ liệu.
+
+123
+00:05:03,345 --> 00:05:05,985
+Để tạo ra một dự báo tài chính tốt
+
+124
+00:05:05,985 --> 00:05:08,290
+về khả năng tồn tại
+
+125
+00:05:08,290 --> 00:05:09,890
+của một sự đổi mới, công ty
+
+126
+00:05:09,890 --> 00:05:11,875
+của bạn cần biết bao nhiêu thị phần cần nắm bắt,
+
+127
+00:05:11,875 --> 00:05:14,840
+chi phí sản xuất sẽ là bao nhiêu, v.v.
+
+128
+00:05:14,840 --> 00:05:16,640
+Vì vậy, nó hoạt động tuyệt vời để quản
+
+129
+00:05:16,640 --> 00:05:19,250
+lý các đổi mới gia tăng khi có một số rủi ro,
+
+130
+00:05:19,250 --> 00:05:20,765
+có ít sự không chắc chắn.
+
+131
+00:05:20,765 --> 00:05:22,865
+Quản lý đổi mới nguyên thủy là
+
+132
+00:05:22,865 --> 00:05:24,815
+cốt lõi của nó, quản lý rủi ro.
+
+133
+00:05:28,670 --> 00:05:30,260
+Ví dụ, chúng ta có thể và nên tính toán lợi ích của phiên bản mới của sản phẩm này.
+
+134
+00:05:30,260 --> 00:05:32,420
+Chúng tôi cũng có thể ước tính các rủi ro,
+
+135
+00:05:32,420 --> 00:05:35,290
+công nghệ và liên quan đến thị trường đã phải đối mặt.
+
+136
+00:05:35,290 --> 00:05:37,490
+Càng đổi mới gia tăng,
+
+137
+00:05:37,490 --> 00:05:38,510
+chúng ta càng có thể dựa vào các dự báo
+
+138
+00:05:38,510 --> 00:05:41,255
+tài chính để hướng dẫn các quyết định của mình.
+
+139
+00:05:41,255 --> 00:05:44,095
+Đây là những gì mô hình Stage-Gate hướng đến.
+
+140
+00:05:44,095 --> 00:05:46,880
+Thu thập dữ liệu và sử dụng nó để giúp chúng tôi
+
+141
+00:05:46,880 --> 00:05:48,650
+hiểu mức độ khả thi của dự án
+
+142
+00:05:48,650 --> 00:05:50,630
+từ góc độ tài chính.
+
+143
+00:05:50,630 --> 00:05:52,040
+Trong bài học tiếp theo,
+
+144
+00:05:52,040 --> 00:05:53,450
+chúng ta sẽ thảo luận về cách chúng ta có thể sử dụng
+
+145
+00:05:53,450 --> 00:05:55,310
+phương pháp quản lý rủi ro và
+
+146
+00:05:55,310 --> 00:05:57,655
+áp dụng nó vào các dự án đổi mới gia tăng.
+
+147
+00:05:57,655 --> 00:05:59,650
+Chúng ta hãy bắt đầu.

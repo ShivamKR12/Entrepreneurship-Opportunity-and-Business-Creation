@@ -1,0 +1,403 @@
+1
+00:00:00,000 --> 00:00:17,799
+After having understood the concept of value in the context of problems or opportunities
+
+2
+00:00:17,799 --> 00:00:22,479
+or ideas that you may have for your venture or startup, I actually want to introduce the
+
+3
+00:00:22,479 --> 00:00:28,760
+concept of customer segmentation and customer persona to you.
+
+4
+00:00:28,760 --> 00:00:32,360
+At the end of it, you will build a customer and a value and a proposition.
+
+5
+00:00:32,360 --> 00:00:35,560
+We've started with value and now I'm going to customer segmentation.
+
+6
+00:00:35,560 --> 00:00:38,959
+I use a mathematical concept to explain segmentation.
+
+7
+00:00:38,959 --> 00:00:45,599
+A line extends till infinity on both sides and a line segment has two endpoints to it.
+
+8
+00:00:45,599 --> 00:00:48,020
+So a customer segment is something similar.
+
+9
+00:00:48,020 --> 00:00:55,520
+It is a microcosm or a macrocosm of the larger customer base that exists.
+
+10
+00:00:55,919 --> 00:01:03,479
+I don't think that there can be any startup that wants to serve the 8 billion people that
+
+11
+00:01:03,479 --> 00:01:09,239
+live on the earth today and therefore we all need to make our choices about which customer
+
+12
+00:01:09,239 --> 00:01:14,680
+segment do we wish to serve and that's the basis for customer segmentation.
+
+13
+00:01:14,680 --> 00:01:18,680
+Before going into customer segmentation, let me walk you through market segmentation and
+
+14
+00:01:18,680 --> 00:01:22,599
+you will have to place your product in one of these markets.
+
+15
+00:01:22,599 --> 00:01:27,199
+Mass market, I actually think it's the toughest, which is that the same product serves the
+
+16
+00:01:27,199 --> 00:01:30,559
+need of a large group of consumers.
+
+17
+00:01:30,559 --> 00:01:37,480
+Same product, sometimes you can imagine it as being a mobile telephony service.
+
+18
+00:01:37,480 --> 00:01:41,680
+The product is the same, maybe plans are different, so maybe even there the product is not really
+
+19
+00:01:41,680 --> 00:01:47,440
+the same, but let's say some consumer electronic products serve a very large mass market.
+
+20
+00:01:47,440 --> 00:01:48,739
+That's a mass market.
+
+21
+00:01:48,739 --> 00:01:53,300
+As a marketer myself, I have always enjoyed the second and the third, which is a niche
+
+22
+00:01:53,300 --> 00:01:55,339
+market and a segmented market.
+
+23
+00:01:55,339 --> 00:02:00,540
+A niche market by definition targets a niche, it targets a small or a specific segment.
+
+24
+00:02:00,540 --> 00:02:03,639
+It's very easy to imagine in the context of luxury.
+
+25
+00:02:03,639 --> 00:02:11,380
+So luxury market, whether it's a top-end car or it is a top-end jewelry or top-end fashion
+
+26
+00:02:11,380 --> 00:02:15,460
+are very clear that they don't want to serve every customer in the world.
+
+27
+00:02:15,460 --> 00:02:19,580
+In fact, by design, they want to say this is not meant for everybody.
+
+28
+00:02:19,580 --> 00:02:21,860
+That is how they classify luxury.
+
+29
+00:02:21,860 --> 00:02:27,220
+If it starts getting meant for everybody, how will it have the luxury appeal?
+
+30
+00:02:27,220 --> 00:02:28,580
+So that's a niche market.
+
+31
+00:02:28,580 --> 00:02:35,139
+And the moment you think of it, you can think of maybe cars, maybe clothing brands, maybe
+
+32
+00:02:35,139 --> 00:02:42,179
+jewelry brands, maybe housing, the kind of real estate that you aspire for, which is
+
+33
+00:02:42,179 --> 00:02:44,399
+luxurious, which is niche.
+
+34
+00:02:44,399 --> 00:02:47,119
+So all of that constitutes a niche market.
+
+35
+00:02:47,119 --> 00:02:52,800
+It is not always true that niche markets are built on higher price and on premium pricing.
+
+36
+00:02:52,800 --> 00:02:58,520
+For example, let's say there is a cancer cure for senior citizens suffering from a specific
+
+37
+00:02:58,520 --> 00:03:05,360
+form of cancer or a cancer cure for children, for pediatrics, which is targeting pediatrics
+
+38
+00:03:05,360 --> 00:03:07,759
+for a specific kind of cancer.
+
+39
+00:03:07,759 --> 00:03:14,759
+Even those are niche markets because they are classified by the kind of customer segment
+
+40
+00:03:14,759 --> 00:03:16,039
+that needs them.
+
+41
+00:03:16,039 --> 00:03:20,440
+Going back to my original description, it has two endpoints and it is not infinity like
+
+42
+00:03:20,440 --> 00:03:22,960
+a line, but more like a line segment.
+
+43
+00:03:22,960 --> 00:03:29,279
+A segmented market is where there are different products for different customer segments.
+
+44
+00:03:29,279 --> 00:03:34,479
+They may or may not come from the same company or the same stable, but they're different
+
+45
+00:03:34,479 --> 00:03:38,399
+products because different customer segments need different things.
+
+46
+00:03:38,399 --> 00:03:42,039
+And an easy example to explain this is actually mobile phones.
+
+47
+00:03:42,039 --> 00:03:44,800
+There are some of us who value music more than anything else.
+
+48
+00:03:44,800 --> 00:03:48,000
+Some of us who value better cameras than anything else.
+
+49
+00:03:48,000 --> 00:03:53,720
+Some of us who value not even wanting a smartphone, but please give me my old feature phone back
+
+50
+00:03:53,720 --> 00:03:58,320
+because I don't want this barrage of screen time all the time.
+
+51
+00:03:58,320 --> 00:04:00,360
+So that's a segmented market.
+
+52
+00:04:00,360 --> 00:04:04,759
+I actually think Samsung is a great example of a segmented market.
+
+53
+00:04:04,759 --> 00:04:10,240
+It has a top-end phone and it used to, or it probably still does, a feature phone at
+
+54
+00:04:10,240 --> 00:04:12,240
+the bottom end of the market.
+
+55
+00:04:12,240 --> 00:04:16,880
+But it has different phones, different prices, different product features for different sets
+
+56
+00:04:16,880 --> 00:04:18,440
+of customer segments.
+
+57
+00:04:18,440 --> 00:04:24,920
+Multi-sided platforms are those where you have two sets of customers.
+
+58
+00:04:24,920 --> 00:04:29,079
+You could have riders and drivers for a taxi app, for example.
+
+59
+00:04:29,079 --> 00:04:33,160
+For an e-commerce site, you have sellers and you have buyers.
+
+60
+00:04:33,160 --> 00:04:37,559
+For a credit card company, you have merchant establishments on one side and consumers on
+
+61
+00:04:37,559 --> 00:04:38,679
+the other side.
+
+62
+00:04:38,679 --> 00:04:45,079
+So here are examples of a market segment where you have to recruit both types of customers.
+
+63
+00:04:45,079 --> 00:04:49,440
+There are customers that come from the seller side and there are customers that come from
+
+64
+00:04:49,440 --> 00:04:50,440
+the buyer side.
+
+65
+00:04:50,440 --> 00:04:53,920
+Very broad view on market segmentation.
+
+66
+00:04:53,920 --> 00:04:56,399
+Let me walk you through customer segmentation.
+
+67
+00:04:56,399 --> 00:05:00,399
+There are four variables along which you can segment customers.
+
+68
+00:05:00,399 --> 00:05:05,399
+And typically you would use at least two of these to define your customer segment.
+
+69
+00:05:05,399 --> 00:05:12,839
+Demographic customer segment is defined by age, by income, by gender, by joint family,
+
+70
+00:05:12,839 --> 00:05:20,399
+nuclear family, by the occupation of the chief wage earner of the family, or by the educational
+
+71
+00:05:20,399 --> 00:05:22,200
+status of the family.
+
+72
+00:05:22,200 --> 00:05:27,040
+All these are variables along which demographics can be defined.
+
+73
+00:05:27,040 --> 00:05:33,079
+So we can target young people, we can target young girls, not for fashion products, not
+
+74
+00:05:33,079 --> 00:05:36,779
+just young girls and boys, for example.
+
+75
+00:05:36,779 --> 00:05:39,239
+So that's a demographic segmentation.
+
+76
+00:05:39,239 --> 00:05:44,279
+A psychographic segmentation, which is the second dimension, is about lifestyle.
+
+77
+00:05:44,279 --> 00:05:50,320
+And it will come intuitively to you when you think of words like health conscious, passion
+
+78
+00:05:50,320 --> 00:05:57,359
+conscious, starved, time starved, convenience seeking, fitness seeking.
+
+79
+00:05:57,359 --> 00:06:03,760
+All these are within the same demographic segment, you will find psychographic segments.
+
+80
+00:06:03,760 --> 00:06:09,399
+So within young people, 18 to 30 years of age, living in metro cities in India, there
+
+81
+00:06:09,399 --> 00:06:13,160
+will be a bunch who are health conscious and there'll be another who's not health conscious.
+
+82
+00:06:13,160 --> 00:06:18,440
+So the psychographic variable is a lifestyle variable that allows you to understand your
+
+83
+00:06:18,559 --> 00:06:21,239
+audience beyond just the demographics of it.
+
+84
+00:06:21,239 --> 00:06:27,320
+Geography, very important in the Indian context, 1.5 billion people, every suburb is perhaps
+
+85
+00:06:27,320 --> 00:06:31,679
+a market by itself, every city definitely is a market by itself.
+
+86
+00:06:31,679 --> 00:06:37,480
+And therefore, where will you start from and where will you extend to is very important
+
+87
+00:06:37,480 --> 00:06:44,480
+for an entrepreneur to start with their planning, to base it as part of their planning.
+
+88
+00:06:44,480 --> 00:06:49,640
+The last one is behavioural, are we going to target people who are high users, are we
+
+89
+00:06:49,640 --> 00:06:54,239
+going to target people who are low users, are we going to target people who are flirtatious
+
+90
+00:06:54,239 --> 00:06:59,160
+by nature, which means they try product A and they try product B, or do we want to go
+
+91
+00:06:59,160 --> 00:07:02,119
+and catch the extremely loyal customer.
+
+92
+00:07:02,119 --> 00:07:06,399
+These are choices that you have when you launch your product or long before you launch your
+
+93
+00:07:06,399 --> 00:07:10,359
+product and you're thinking of who's the customer that you want to target.
+
+94
+00:07:10,359 --> 00:07:16,279
+So demographic, psychographic, geographic and behavioural, those are the four attributes
+
+95
+00:07:16,279 --> 00:07:18,880
+along which you can segment customers.
+
+96
+00:07:18,880 --> 00:07:27,079
+Here is how detailed or here is how specific you can define your customer's persona.
+
+97
+00:07:27,079 --> 00:07:31,279
+If you close your eyes, you will get a picture of the customer you want to target and you
+
+98
+00:07:31,279 --> 00:07:38,279
+will get an idea of who are the people, what is their triggers, what are their barriers,
+
+99
+00:07:38,279 --> 00:07:43,200
+why are they even considering the category that you are present in and this level of
+
+100
+00:07:43,200 --> 00:07:49,160
+detail if you get about the idea that you have, about the target customer for your idea,
+
+101
+00:07:49,160 --> 00:07:51,559
+then you are in a very good place to go to be.

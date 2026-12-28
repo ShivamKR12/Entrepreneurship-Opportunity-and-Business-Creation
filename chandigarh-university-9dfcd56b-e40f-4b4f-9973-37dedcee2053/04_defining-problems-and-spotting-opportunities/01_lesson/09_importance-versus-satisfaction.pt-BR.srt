@@ -1,0 +1,379 @@
+1
+00:00:01,270 --> 00:00:03,843
+ao conversar com os clientes,
+
+2
+00:00:03,843 --> 00:00:09,327
+entenda que você precisa diferenciar importância versus satisfação.
+
+3
+00:00:09,327 --> 00:00:13,270
+Assim, os clientes podem ter uma longa lista de coisas que gostariam.
+
+4
+00:00:13,270 --> 00:00:16,850
+Talvez eles queiram que seu produto tenha 10 recursos diferentes.
+
+5
+00:00:16,850 --> 00:00:18,960
+Você deveria construir isso?
+
+6
+00:00:18,960 --> 00:00:21,160
+Provavelmente não.
+
+7
+00:00:21,160 --> 00:00:22,967
+Não é a resposta curta.
+
+8
+00:00:22,967 --> 00:00:24,179
+Por quê?
+
+9
+00:00:24,179 --> 00:00:26,650
+Pode levar muito tempo para construir a coisa.
+
+10
+00:00:26,650 --> 00:00:30,650
+No momento em que você o construir, eles podem querer algo totalmente diferente.
+
+11
+00:00:30,650 --> 00:00:32,840
+Pode ser muito complicado.
+
+12
+00:00:32,840 --> 00:00:34,794
+Pode estar fora do seu conjunto de habilidades.
+
+13
+00:00:34,794 --> 00:00:38,362
+Fora dos conjuntos de habilidades da equipe que você está tentando montar.
+
+14
+00:00:38,362 --> 00:00:42,595
+E você pode ter dificuldade até mesmo em descobrir como fazer algumas das coisas,
+
+15
+00:00:42,595 --> 00:00:45,010
+mesmo que traga experiência externa.
+
+16
+00:00:45,010 --> 00:00:47,861
+Além disso, há uma questão de despesas.
+
+17
+00:00:47,861 --> 00:00:50,394
+Se você construísse tudo o
+
+18
+00:00:50,394 --> 00:00:54,491
+que eles pudessem imaginar e contratasse os principais especialistas do setor para descobrir como construí-lo.
+
+19
+00:00:54,491 --> 00:00:59,740
+E então você traz para eles e custa cinco vezes mais do que eles querem pagar.
+
+20
+00:00:59,740 --> 00:01:01,345
+Eles não vão comprá-lo.
+
+21
+00:01:01,345 --> 00:01:03,730
+E você fez tudo isso sem motivo.
+
+22
+00:01:03,730 --> 00:01:08,762
+Foi um projeto científico interessante, mas não é um produto valioso para o mercado.
+
+23
+00:01:08,762 --> 00:01:11,780
+E não é algo que faça algum sentido econômico para você.
+
+24
+00:01:11,780 --> 00:01:17,256
+Então, novamente, entenda que você não precisa atender a todos os desejos e
+
+25
+00:01:17,256 --> 00:01:20,451
+desejos que um cliente possa expressar.
+
+26
+00:01:21,950 --> 00:01:23,540
+Você quer priorizar.
+
+27
+00:01:23,540 --> 00:01:27,929
+Você quer entender a importância de diferentes elementos com base no
+
+28
+00:01:27,929 --> 00:01:29,080
+valor para o cliente.
+
+29
+00:01:29,080 --> 00:01:32,580
+Você quer se concentrar no que será satisfatório para eles.
+
+30
+00:01:32,580 --> 00:01:37,690
+Você também quer estar atento ao tempo e às extensões associadas a essas coisas.
+
+31
+00:01:37,690 --> 00:01:41,940
+Seus recursos não são ilimitados, principalmente a startup.
+
+32
+00:01:41,940 --> 00:01:43,780
+Você não tem muito tempo e dinheiro.
+
+33
+00:01:43,780 --> 00:01:45,850
+Cada vez mais, é uma grande empresa.
+
+34
+00:01:45,850 --> 00:01:47,476
+Você não tem muito tempo ou
+
+35
+00:01:47,476 --> 00:01:51,010
+dinheiro suficiente para fazer tudo o que a empresa possa querer fazer.
+
+36
+00:01:51,010 --> 00:01:54,040
+Portanto, você precisa ser criterioso com seus recursos e
+
+37
+00:01:54,040 --> 00:01:57,650
+entender a disposição do cliente em pagar.
+
+38
+00:01:57,650 --> 00:01:59,430
+E eu não consigo enfatizar isso o suficiente.
+
+39
+00:01:59,430 --> 00:02:04,065
+Há muitos exemplos de ótimos produtos chegando ao mercado e nossos
+
+40
+00:02:04,065 --> 00:02:05,344
+preços estão errados. O
+
+41
+00:02:05,344 --> 00:02:07,068
+preço é muito alto.
+
+42
+00:02:07,068 --> 00:02:11,703
+Porque o valor que eles entregaram não correspondia ao que o cliente quer pagar
+
+43
+00:02:11,703 --> 00:02:12,810
+por aquele produto.
+
+44
+00:02:12,810 --> 00:02:16,277
+Então, você quer ter uma boa noção disso desde o início e
+
+45
+00:02:16,277 --> 00:02:21,159
+deve estar muito ciente do valor e da concorrência nesse contexto.
+
+46
+00:02:21,159 --> 00:02:24,479
+Portanto, essa é uma maneira simples de comparar esses dois elementos.
+
+47
+00:02:24,479 --> 00:02:28,515
+Onde no eixo y você tem a importância da necessidade do usuário e
+
+48
+00:02:28,515 --> 00:02:32,890
+no eixo X você tem a satisfação do usuário com as soluções atuais.
+
+49
+00:02:32,890 --> 00:02:36,085
+E enquanto você faz suas entrevistas de descoberta de clientes e
+
+50
+00:02:36,085 --> 00:02:38,904
+pergunta a eles sobre a importância das necessidades e
+
+51
+00:02:38,904 --> 00:02:42,047
+sua satisfação com as ofertas competitivas atuais.
+
+52
+00:02:42,047 --> 00:02:47,144
+Você pode começar a categorizar oportunidades e uma das quatro áreas.
+
+53
+00:02:47,144 --> 00:02:49,310
+No lado inferior esquerdo.
+
+54
+00:02:49,310 --> 00:02:54,138
+Se não for muito importante e eles não estiverem muito satisfeitos com o que está lá fora,
+
+55
+00:02:54,138 --> 00:02:56,750
+você provavelmente não precisa se concentrar nisso.
+
+56
+00:02:56,750 --> 00:03:00,850
+Não é importante começar à medida que avançamos para a direita.
+
+57
+00:03:00,850 --> 00:03:04,411
+Se há algo de baixa importância e eles estão muito satisfeitos
+
+58
+00:03:04,411 --> 00:03:08,490
+com soluções concorrentes, provavelmente esse também não é um terreno fértil para você.
+
+59
+00:03:08,490 --> 00:03:13,006
+Se os concorrentes já estão fazendo um ótimo trabalho resolvendo esse problema,
+
+60
+00:03:13,006 --> 00:03:17,770
+você provavelmente terá dificuldade em convencer esse cliente a mudar.
+
+61
+00:03:17,770 --> 00:03:20,024
+Se passarmos para o quadrante superior direito.
+
+62
+00:03:20,024 --> 00:03:23,918
+Aqui, estamos começando a obter algo importante para os clientes e para
+
+63
+00:03:23,918 --> 00:03:25,630
+essa alta área de necessidades dos usuários.
+
+64
+00:03:25,630 --> 00:03:30,118
+Mas se os concorrentes novamente estiverem fazendo um ótimo trabalho, você provavelmente não vai querer
+
+65
+00:03:30,118 --> 00:03:34,420
+enfrentar os operadores estabelecidos com os quais os clientes já estão satisfeitos.
+
+66
+00:03:34,420 --> 00:03:37,543
+Isso nos deixa com o quadrante superior esquerdo.
+
+67
+00:03:37,543 --> 00:03:43,079
+Onde o usuário, os possíveis clientes, têm algumas necessidades importantes, têm algo
+
+68
+00:03:43,079 --> 00:03:48,120
+que desejam resolver, têm um problema que é convincente e urgente para eles.
+
+69
+00:03:48,120 --> 00:03:52,440
+E os concorrentes estão fazendo um péssimo trabalho tentando resolver esse problema.
+
+70
+00:03:52,440 --> 00:03:54,020
+Esse é o ponto ideal.
+
+71
+00:03:54,020 --> 00:03:55,350
+É onde você quer estar.
+
+72
+00:03:55,350 --> 00:03:59,940
+Esteja em um lugar onde os clientes tenham um problema urgente e mal atendido.
+
+73
+00:03:59,940 --> 00:04:04,456
+E onde os concorrentes não estão fazendo isso, não estão fazendo um trabalho bom o suficiente e
+
+74
+00:04:04,456 --> 00:04:06,251
+tentando resolver esse problema.
+
+75
+00:04:07,840 --> 00:04:12,300
+Então, focando novamente nos joelhos altos, na baixa satisfação com os concorrentes.
+
+76
+00:04:12,300 --> 00:04:16,889
+Área O que também queremos reconhecer é que nem todas as necessidades dos
+
+77
+00:04:16,889 --> 00:04:17,750
+clientes são iguais.
+
+78
+00:04:17,750 --> 00:04:20,140
+Precisamos priorizá-los um pouco.
+
+79
+00:04:20,140 --> 00:04:25,267
+E procure entender quais são os elementos-chave, seus elementos aquáticos,
+
+80
+00:04:25,267 --> 00:04:31,140
+que podem ser bugs, problemas ou problemas com o software atual ou outras coisas.
+
+81
+00:04:31,140 --> 00:04:33,791
+Quais também são essas grandes necessidades que existem?
+
+82
+00:04:34,880 --> 00:04:39,611
+Também queremos pensar em onde os produtos concorrentes podem não ser bons o suficiente.
+
+83
+00:04:39,611 --> 00:04:42,784
+Portanto, mesmo que seu produto seja melhor como novo participante,
+
+84
+00:04:42,784 --> 00:04:47,331
+você precisa ser muito melhor do que os concorrentes para fazer com que os clientes mudem.
+
+85
+00:04:47,331 --> 00:04:50,622
+Na maioria dos casos, você é uma marca nova, talvez uma marca não confiável, ou
+
+86
+00:04:50,622 --> 00:04:52,540
+mesmo se você for uma empresa existente.
+
+87
+00:04:52,540 --> 00:04:55,512
+Se você ainda não é conhecido por fazer esse tipo de produto,
+
+88
+00:04:55,512 --> 00:04:56,921
+é uma colina íngreme para escalar.
+
+89
+00:04:56,921 --> 00:04:59,528
+Fazer com que os clientes vejam você de uma maneira diferente.
+
+90
+00:04:59,528 --> 00:05:02,166
+Você tem que ser suficientemente diferenciado.
+
+91
+00:05:02,166 --> 00:05:06,582
+E significativamente melhor do que o que eles já estão acostumados.
+
+92
+00:05:06,582 --> 00:05:10,922
+Portanto, procure clientes que se beneficiariam com esse produto.
+
+93
+00:05:10,922 --> 00:05:14,307
+Procure clientes que tenham a necessidade mais significativa,
+
+94
+00:05:14,307 --> 00:05:18,105
+a necessidade mais urgente ou a maior disposição para pagar, talvez.
+
+95
+00:05:18,105 --> 00:05:21,739
+E deixe que isso o guie em direção ao que seu mercado-alvo inicial deveria ser.

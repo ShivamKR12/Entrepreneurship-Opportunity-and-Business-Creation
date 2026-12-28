@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done é uma abordagem diferente que você pode
+
+2
+00:00:05,070 --> 00:00:09,315
+usar em contraste ou como complemento da Gap Analysis.
+
+3
+00:00:09,315 --> 00:00:13,080
+Essa é uma abordagem de inovação orientada por resultados
+
+4
+00:00:13,080 --> 00:00:14,880
+que usa importância e
+
+5
+00:00:14,880 --> 00:00:17,430
+satisfação para quantificar oportunidades semelhantes à
+
+6
+00:00:17,430 --> 00:00:18,900
+Análise de lacunas, mas através
+
+7
+00:00:18,900 --> 00:00:20,485
+de uma lente um pouco diferente.
+
+8
+00:00:20,485 --> 00:00:22,560
+Aqui, a matemática é
+
+9
+00:00:22,560 --> 00:00:24,690
+que você pegaria essa pontuação importante e adicionaria
+
+10
+00:00:24,690 --> 00:00:26,250
+a ela o máximo da
+
+11
+00:00:26,250 --> 00:00:29,655
+importância menos satisfação ou 0,
+
+12
+00:00:29,655 --> 00:00:31,930
+qualquer um desses fatores que fosse maior,
+
+13
+00:00:31,930 --> 00:00:34,725
+e isso lhe daria uma pontuação de oportunidade.
+
+14
+00:00:34,725 --> 00:00:39,290
+O que isso faz é dar a você uma sensação de classificação.
+
+15
+00:00:39,290 --> 00:00:40,970
+Você pode usar de 0 a 10,
+
+16
+00:00:40,970 --> 00:00:43,130
+por exemplo, para cada classificação.
+
+17
+00:00:43,130 --> 00:00:47,105
+O que você pode fazer a partir daí é atribuir uma pontuação
+
+18
+00:00:47,105 --> 00:00:50,240
+usando essa fórmula
+
+19
+00:00:50,240 --> 00:00:51,320
+aos vários recursos ou
+
+20
+00:00:51,320 --> 00:00:52,835
+funções que você está considerando.
+
+21
+00:00:52,835 --> 00:00:54,805
+Pontuações mais altas são melhores.
+
+22
+00:00:54,805 --> 00:00:56,570
+Você
+
+23
+00:00:56,570 --> 00:00:58,730
+pode diferenciar ainda mais quais recursos você gostaria de
+
+24
+00:00:58,730 --> 00:01:00,830
+priorizar ou quais benefícios você gostaria de
+
+25
+00:01:00,830 --> 00:01:03,860
+enfatizar em relação a outros.
+
+26
+00:01:03,860 --> 00:01:07,145
+Nesta definição de Jobs to be Done,
+
+27
+00:01:07,145 --> 00:01:10,275
+o que vemos aqui é sua metodologia,
+
+28
+00:01:10,275 --> 00:01:11,970
+a maneira como você pode ver os clientes
+
+29
+00:01:11,970 --> 00:01:13,695
+e por que eles compram produtos.
+
+30
+00:01:13,695 --> 00:01:15,120
+Qual é o propósito?
+
+31
+00:01:15,120 --> 00:01:16,940
+Qual é a tarefa ou o trabalho
+
+32
+00:01:16,940 --> 00:01:19,195
+que você deseja que o produto faça por você?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen também
+
+34
+00:01:21,140 --> 00:01:22,520
+trabalhou nessa área e
+
+35
+00:01:22,520 --> 00:01:25,700
+promoveu essa abordagem de Jobs to be Done.
+
+36
+00:01:25,700 --> 00:01:28,445
+Não é só: você precisa de um adiantador de slides
+
+37
+00:01:28,445 --> 00:01:31,625
+ou de um clicker, mas sim, por que você precisa dele
+
+38
+00:01:31,625 --> 00:01:33,125
+e para que vai usá-lo,
+
+39
+00:01:33,125 --> 00:01:35,330
+qual é o benefício e o propósito, e
+
+40
+00:01:35,330 --> 00:01:36,470
+quais recursos e
+
+41
+00:01:36,470 --> 00:01:38,510
+funções são importantes para você com isso?
+
+42
+00:01:38,510 --> 00:01:41,850
+Novamente, é outra maneira de pensar sobre o porquê.
+
+43
+00:01:42,620 --> 00:01:47,435
+Os resultados são superiores às necessidades ou benefícios do cliente?
+
+44
+00:01:47,435 --> 00:01:51,320
+Provavelmente. Quando você pensa em clientes,
+
+45
+00:01:51,320 --> 00:01:53,060
+eles geralmente são um pouco
+
+46
+00:01:53,060 --> 00:01:56,710
+ambíguos ou imprecisos no idioma que escolhem,
+
+47
+00:01:56,710 --> 00:01:58,505
+e o que queremos reconhecer em
+
+48
+00:01:58,505 --> 00:02:00,710
+nosso trabalho em gerenciamento de produtos
+
+49
+00:02:00,710 --> 00:02:02,750
+é que precisamos entender como nos
+
+50
+00:02:02,750 --> 00:02:05,465
+diferenciar e nos aprofundar um pouco.
+
+51
+00:02:05,465 --> 00:02:08,090
+Dessa forma, podemos ajudar a definir essas necessidades
+
+52
+00:02:08,090 --> 00:02:10,405
+entendendo melhor o trabalho em si
+
+53
+00:02:10,405 --> 00:02:13,430
+e por que você quer fazer isso?
+
+54
+00:02:13,660 --> 00:02:18,245
+Vou ler uma breve citação com você aqui
+
+55
+00:02:18,245 --> 00:02:21,860
+: “Quando você começa tentando resolver um problema,
+
+56
+00:02:21,860 --> 00:02:25,220
+as primeiras soluções que você encontra são muito complexas
+
+57
+00:02:25,220 --> 00:02:26,990
+e a maioria das pessoas para por aí.
+
+58
+00:02:26,990 --> 00:02:28,580
+Mas se você continuar,
+
+59
+00:02:28,580 --> 00:02:30,095
+conviver com o problema
+
+60
+00:02:30,095 --> 00:02:32,480
+e descascar mais camadas da cebola,
+
+61
+00:02:32,480 --> 00:02:35,060
+muitas vezes poderá chegar a
+
+62
+00:02:35,060 --> 00:02:37,625
+algumas soluções muito elegantes e simples.
+
+63
+00:02:37,625 --> 00:02:39,800
+A maioria das pessoas simplesmente não investe
+
+64
+00:02:39,800 --> 00:02:42,715
+tempo ou energia para chegar lá.”
+
+65
+00:02:42,715 --> 00:02:45,410
+Vou lhe dar um momento para refletir sobre
+
+66
+00:02:45,410 --> 00:02:48,650
+a pessoa que você acha que é,
+
+67
+00:02:48,650 --> 00:02:52,630
+ou talvez a empresa em que você possa pensar,
+
+68
+00:02:52,630 --> 00:02:58,910
+que oferece produtos simples e elegantes.
+
+69
+00:02:58,910 --> 00:03:04,470
+Isso resolve problemas convincentes e funciona bem.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, fundador da Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+é a quem essa citação é atribuída.
+
+72
+00:03:12,680 --> 00:03:14,630
+Novamente, pense um pouco sobre isso
+
+73
+00:03:14,630 --> 00:03:16,745
+no contexto do que será necessário?
+
+74
+00:03:16,745 --> 00:03:18,320
+Quanto esforço você está disposto a
+
+75
+00:03:18,320 --> 00:03:20,530
+gastar para entender o porquê
+
+76
+00:03:20,530 --> 00:03:23,090
+e como obter o número mínimo
+
+77
+00:03:23,090 --> 00:03:25,975
+de recursos necessários para resolver esse problema.
+
+78
+00:03:25,975 --> 00:03:29,460
+Facilite o design,
+
+79
+00:03:29,460 --> 00:03:32,280
+torne-o mais fácil de usar, do jeito que
+
+80
+00:03:32,280 --> 00:03:34,195
+as pessoas imaginam,
+
+81
+00:03:34,195 --> 00:03:38,010
+ao mesmo tempo em que faz um ótimo trabalho na solução desse problema.

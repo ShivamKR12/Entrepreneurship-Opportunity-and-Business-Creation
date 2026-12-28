@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobb som ska göras är ett annat tillvägagångssätt som du kan
+
+2
+00:00:05,070 --> 00:00:09,315
+använda i kontrast eller som en följeslagare till Gap Analysis.
+
+3
+00:00:09,315 --> 00:00:13,080
+Detta är en resultatdriven innovationsmetod
+
+4
+00:00:13,080 --> 00:00:14,880
+som använder betydelse och
+
+5
+00:00:14,880 --> 00:00:17,430
+tillfredsställelse för att kvantifiera möjligheter som liknar
+
+6
+00:00:17,430 --> 00:00:18,900
+Gap Analysis men genom
+
+7
+00:00:18,900 --> 00:00:20,485
+lite av en annan lins.
+
+8
+00:00:20,485 --> 00:00:22,560
+Här är matematiken
+
+9
+00:00:22,560 --> 00:00:24,690
+att du skulle ta den viktiga poängen och sedan lägga
+
+10
+00:00:24,690 --> 00:00:26,250
+till den maximala
+
+11
+00:00:26,250 --> 00:00:29,655
+vikten minus tillfredsställelse eller 0,
+
+12
+00:00:29,655 --> 00:00:31,930
+beroende på vilken av dessa faktorer som är högre,
+
+13
+00:00:31,930 --> 00:00:34,725
+och det ger dig en möjlighetspoäng.
+
+14
+00:00:34,725 --> 00:00:39,290
+Vad detta gör, är att det ger dig en känsla av ett betyg.
+
+15
+00:00:39,290 --> 00:00:40,970
+Du kan till
+
+16
+00:00:40,970 --> 00:00:43,130
+exempel använda 0-10 för varje betyg.
+
+17
+00:00:43,130 --> 00:00:47,105
+Vad du kan göra därifrån är att tilldela en poäng
+
+18
+00:00:47,105 --> 00:00:50,240
+med denna formel till
+
+19
+00:00:50,240 --> 00:00:51,320
+de olika funktioner eller
+
+20
+00:00:51,320 --> 00:00:52,835
+funktioner som du funderar på.
+
+21
+00:00:52,835 --> 00:00:54,805
+Högre poäng är bättre.
+
+22
+00:00:54,805 --> 00:00:56,570
+Du kan ytterligare
+
+23
+00:00:56,570 --> 00:00:58,730
+skilja vilka funktioner du kanske vill
+
+24
+00:00:58,730 --> 00:01:00,830
+prioritera eller vilka fördelar du kanske vill
+
+25
+00:01:00,830 --> 00:01:03,860
+betona jämfört med andra.
+
+26
+00:01:03,860 --> 00:01:07,145
+I denna Jobs to be Done definition,
+
+27
+00:01:07,145 --> 00:01:10,275
+vad vi ser här är dess metodik,
+
+28
+00:01:10,275 --> 00:01:11,970
+hur du kan titta på kunder,
+
+29
+00:01:11,970 --> 00:01:13,695
+och varför de köper produkter.
+
+30
+00:01:13,695 --> 00:01:15,120
+Vad är syftet?
+
+31
+00:01:15,120 --> 00:01:16,940
+Vad är uppgiften eller jobbet
+
+32
+00:01:16,940 --> 00:01:19,195
+som du vill att produkten ska göra för dig?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen har också
+
+34
+00:01:21,140 --> 00:01:22,520
+gjort en del arbete på detta område och har
+
+35
+00:01:22,520 --> 00:01:25,700
+främjat detta tillvägagångssätt för Jobs to be Done.
+
+36
+00:01:25,700 --> 00:01:28,445
+Det är inte bara, behöver du en slide advancer,
+
+37
+00:01:28,445 --> 00:01:31,625
+eller en klicker, det är bra, varför behöver du det,
+
+38
+00:01:31,625 --> 00:01:33,125
+och vad ska du använda det till,
+
+39
+00:01:33,125 --> 00:01:35,330
+och vad är fördelen och syftet,
+
+40
+00:01:35,330 --> 00:01:36,470
+och vilka
+
+41
+00:01:36,470 --> 00:01:38,510
+funktioner är viktiga för dig med det?
+
+42
+00:01:38,510 --> 00:01:41,850
+Återigen är det ett annat sätt att tänka på varför.
+
+43
+00:01:42,620 --> 00:01:47,435
+Är resultaten överlägsna kundernas behov eller fördelar?
+
+44
+00:01:47,435 --> 00:01:51,320
+Förmodligen. När du tänker på kunder
+
+45
+00:01:51,320 --> 00:01:53,060
+är de ofta lite
+
+46
+00:01:53,060 --> 00:01:56,710
+tvetydiga eller oprecisa på det språk de väljer,
+
+47
+00:01:56,710 --> 00:01:58,505
+och det vi vill känna igen
+
+48
+00:01:58,505 --> 00:02:00,710
+med vårt jobb inom produkthantering,
+
+49
+00:02:00,710 --> 00:02:02,750
+är att vi måste förstå hur vi ska
+
+50
+00:02:02,750 --> 00:02:05,465
+differentiera och gräva ner där lite.
+
+51
+00:02:05,465 --> 00:02:08,090
+På så sätt kan vi hjälpa till att definiera dessa behov
+
+52
+00:02:08,090 --> 00:02:10,405
+genom att bättre förstå själva jobbet,
+
+53
+00:02:10,405 --> 00:02:13,430
+och varför är det så att du vill göra saken?
+
+54
+00:02:13,660 --> 00:02:18,245
+Ett kort citat, jag kommer att läsa tillsammans med dig här,
+
+55
+00:02:18,245 --> 00:02:21,860
+”När du först börjar försöka lösa ett problem,
+
+56
+00:02:21,860 --> 00:02:25,220
+de första lösningarna du kommer med är mycket komplexa,
+
+57
+00:02:25,220 --> 00:02:26,990
+och de flesta stannar där.
+
+58
+00:02:26,990 --> 00:02:28,580
+Men om du fortsätter
+
+59
+00:02:28,580 --> 00:02:30,095
+och lever med problemet
+
+60
+00:02:30,095 --> 00:02:32,480
+och skalar fler lager av löken,
+
+61
+00:02:32,480 --> 00:02:35,060
+kan du ofta komma fram till
+
+62
+00:02:35,060 --> 00:02:37,625
+några mycket eleganta och enkla lösningar.
+
+63
+00:02:37,625 --> 00:02:39,800
+De flesta människor lägger bara inte in
+
+64
+00:02:39,800 --> 00:02:42,715
+tid eller energi för att komma dit.
+
+65
+00:02:42,715 --> 00:02:45,410
+Jag ger dig en stund att reflektera över
+
+66
+00:02:45,410 --> 00:02:48,650
+den person som du kanske tror att detta är,
+
+67
+00:02:48,650 --> 00:02:52,630
+eller kanske företaget du kan tänka dig,
+
+68
+00:02:52,630 --> 00:02:58,910
+som levererar eleganta och enkla produkter.
+
+69
+00:02:58,910 --> 00:03:04,470
+Detta löser övertygande problem och gör det bra.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, grundaren av Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+är vem detta citat tillskrivs.
+
+72
+00:03:12,680 --> 00:03:14,630
+Återigen, tänk på det lite
+
+73
+00:03:14,630 --> 00:03:16,745
+i samband med vad som kommer att krävas?
+
+74
+00:03:16,745 --> 00:03:18,320
+Hur mycket ansträngning är du villig att
+
+75
+00:03:18,320 --> 00:03:20,530
+spendera för att förstå varför,
+
+76
+00:03:20,530 --> 00:03:23,090
+och hur du får det minsta
+
+77
+00:03:23,090 --> 00:03:25,975
+antalet funktioner du kan behöva för att lösa det problemet.
+
+78
+00:03:25,975 --> 00:03:29,460
+Gör det enkelt att designa,
+
+79
+00:03:29,460 --> 00:03:32,280
+gör det lättare att använda,
+
+80
+00:03:32,280 --> 00:03:34,195
+då kan folk förutse,
+
+81
+00:03:34,195 --> 00:03:38,010
+samtidigt som de gör ett bra jobb med att lösa det problemet.

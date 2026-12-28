@@ -1,0 +1,607 @@
+1
+00:00:17,510 --> 00:00:20,490
+Az innovációt általában
+
+2
+00:00:20,490 --> 00:00:24,210
+általános jellegű, mindenkinek megfelelő kifejezésként használják.
+
+3
+00:00:24,210 --> 00:00:28,080
+A valóságban az innovációknak számos kategóriája létezik.
+
+4
+00:00:28,080 --> 00:00:29,550
+Az ipar kialakulóban lévő szakaszá
+
+5
+00:00:29,550 --> 00:00:33,525
+ban a termékinnováció dominál.
+
+6
+00:00:33,525 --> 00:00:35,910
+Idővel a
+
+7
+00:00:35,910 --> 00:00:39,415
+termékinnováció mértéke valóban csökken.
+
+8
+00:00:39,415 --> 00:00:43,430
+Másrészt a folyamatinnováció
+
+9
+00:00:43,430 --> 00:00:44,780
+alacsonyabb ütemben kezdődik az
+
+10
+00:00:44,780 --> 00:00:48,935
+ipar kezdetén, majd később indul.
+
+11
+00:00:48,935 --> 00:00:51,410
+Amikor egyre több fogyasztó
+
+12
+00:00:51,410 --> 00:00:52,850
+jön be a rendszerbe.
+
+13
+00:00:52,850 --> 00:00:55,490
+Amikor a méretarány beépül az iparágba, a
+
+14
+00:00:55,490 --> 00:00:57,620
+vállalatok valóban amortizálhatják
+
+15
+00:00:57,620 --> 00:00:59,450
+a költségeket egy nagyobb bázisra, ezáltal
+
+16
+00:00:59,450 --> 00:01:02,345
+költségalapú előnyöket biztosítva. En@@
+
+17
+00:01:02,345 --> 00:01:06,005
+nél is fontosabb, hogy
+
+18
+00:01:07,850 --> 00:01:10,970
+egy bizonyos időpontban
+
+19
+00:01:13,700 --> 00:01:16,445
+az ipar egyetlen formatervezéshez vonzódik, amelyet domináns formatervezésnek neveznek, amely elősegíti a szabványosítást és ezáltal a hatékonyságot az iparág szempontjából. V
+
+20
+00:01:16,445 --> 00:01:17,600
+együk példát az
+
+21
+00:01:17,600 --> 00:01:20,805
+1900-as évek elején az autóipar számára.
+
+22
+00:01:20,805 --> 00:01:24,485
+Kerékpár- és kocsi eredetétől kezdve
+
+23
+00:01:24,485 --> 00:01:28,205
+az
+
+24
+00:01:28,205 --> 00:01:30,350
+1900-as évek elején jelentős termékújítások történtek az autóiparban.
+
+25
+00:01:30,350 --> 00:01:32,690
+Elöl szerelt négyhengeres motorod volt.
+
+26
+00:01:32,690 --> 00:01:35,030
+Tengelyhajtású sebességváltóid voltak.
+
+27
+00:01:35,030 --> 00:01:36,815
+Préselt acélvázod volt.
+
+28
+00:01:36,815 --> 00:01:40,595
+Mindez segített elmozdulni a luxusautók felé,
+
+29
+00:01:40,595 --> 00:01:45,590
+amelyek valójában az első Ford T-modelljében tetőztek,
+
+30
+00:01:45,590 --> 00:01:48,320
+amely számos
+
+31
+00:01:48,320 --> 00:01:50,150
+termékfejlesztési erőfeszítés csúcspontja volt, amelyek az
+
+32
+00:01:50,150 --> 00:01:52,550
+első tömegpiaci autót fejlesztették ki.
+
+33
+00:01:52,550 --> 00:01:54,950
+1909-ben az értékesítés felemelkedése az
+
+34
+00:01:54,950 --> 00:01:57,290
+autóiparban történt.
+
+35
+00:01:57,290 --> 00:02:01,730
+A szerelősort Henry Ford vezette be 1913-ban.
+
+36
+00:02:01,730 --> 00:02:05,270
+Ezt követően azt láttuk, hogy a termék
+
+37
+00:02:05,270 --> 00:02:07,760
+fejlesztések aránya sokkal
+
+38
+00:02:07,760 --> 00:02:10,595
+alacsonyabb volt, mint a folyamatfejlesztések. A
+
+39
+00:02:10,595 --> 00:02:14,435
+termékinnováció csökkenésének az
+
+40
+00:02:14,435 --> 00:02:15,905
+érett fázisban
+
+41
+00:02:15,905 --> 00:02:18,980
+és a folyamatinnováció ezzel járó növekedésének tendenciája olyan
+
+42
+00:02:18,980 --> 00:02:22,295
+tendencia, amely minden iparágban megismétlődik.
+
+43
+00:02:22,295 --> 00:02:24,320
+Mi az a domináns design?
+
+44
+00:02:24,320 --> 00:02:25,790
+Amikor új a
+
+45
+00:02:25,790 --> 00:02:29,825
+világ innovációja van, az alternatív dizájnok versenyeznek.
+
+46
+00:02:29,825 --> 00:02:34,115
+Gondoljunk például a videókazettás iparra.
+
+47
+00:02:34,115 --> 00:02:38,375
+Két versengő szabványod volt, a VHS és a Betamax.
+
+48
+00:02:38,375 --> 00:02:40,400
+Természetesen a VHS győzött.
+
+49
+00:02:40,400 --> 00:02:43,270
+Gondolj az írógépiparra.
+
+50
+00:02:43,270 --> 00:02:47,795
+A QWERTY billentyűzet volt a Dvorak billentyűzettel szemben.
+
+51
+00:02:47,795 --> 00:02:50,875
+És természetesen a QWERTY billentyűzet nyert.
+
+52
+00:02:50,875 --> 00:02:54,455
+Gondolj az áramlatok háborújára az 1800-as évek végén.
+
+53
+00:02:54,455 --> 00:02:56,075
+A váltakozó áramok
+
+54
+00:02:56,075 --> 00:02:58,285
+voltak az egyenáramokkal szemben.
+
+55
+00:02:58,285 --> 00:03:00,740
+A lényeg az, hogy ha
+
+56
+00:03:00,740 --> 00:03:02,930
+több terve van, amelyek versenyeznek,
+
+57
+00:03:02,930 --> 00:03:05,270
+csak egy architektú
+
+58
+00:03:05,270 --> 00:03:07,010
+ra válik hosszú távon szabvánnyá.
+
+59
+00:03:07,010 --> 00:03:11,645
+Ezt az építészetet nevezzük domináns formatervezésnek. A
+
+60
+00:03:11,645 --> 00:03:15,320
+domináns design az a design, amelyet
+
+61
+00:03:15,320 --> 00:03:19,130
+például a mainstream fogyasztók részesítenek előnyben.
+
+62
+00:03:19,130 --> 00:03:22,275
+MS Dos vagy Windows.
+
+63
+00:03:22,275 --> 00:03:24,795
+Ezek mind domináns formatervezéssé váltak.
+
+64
+00:03:24,795 --> 00:03:27,680
+A domináns formatervezés fejlődése miatt Ön szabván
+
+65
+00:03:27,680 --> 00:03:30,575
+yosítja az iparban, és ezt
+
+66
+00:03:30,575 --> 00:03:34,055
+követi a kiegészítő termékek fejlesztését.
+
+67
+00:03:34,055 --> 00:03:36,950
+Az egyik hangsúlyozandó pont, hogy a
+
+68
+00:03:36,950 --> 00:03:41,030
+domináns minták általában nem mindig jobbak, de me
+
+69
+00:03:41,030 --> 00:03:43,985
+gragadják a piac hűségét.
+
+70
+00:03:43,985 --> 00:03:45,980
+Megragadják a piac hűségét
+
+71
+00:03:45,980 --> 00:03:47,990
+akár hálózati hatások,
+
+72
+00:03:47,990 --> 00:03:50,930
+akár technológiai fölényük miatt,
+
+73
+00:03:50,930 --> 00:03:52,850
+vagy néha mindkettő miatt.
+
+74
+00:03:52,850 --> 00:03:55,130
+De a kritikus pont az
+
+75
+00:03:55,130 --> 00:03:57,230
+, hogy érvényesítik az iparág szabványosí
+
+76
+00:03:57,230 --> 00:03:59,180
+tását, hogy valóban
+
+77
+00:03:59,180 --> 00:04:02,450
+kiegészítő gazdaságokat lehessen keresni.
+
+78
+00:04:02,450 --> 00:04:06,485
+Amikor a különféle innovációkra gondolunk,
+
+79
+00:04:06,485 --> 00:04:08,240
+általában ötféle újítás létezik,
+
+80
+00:04:08,240 --> 00:04:10,820
+amelyek kiemelkednek.
+
+81
+00:04:10,820 --> 00:04:14,960
+Az első a folyamatinnováció,
+
+82
+00:04:14,960 --> 00:04:19,355
+amely biztosítja, hogy a vállalatok hatékonyabbá váljanak.
+
+83
+00:04:19,355 --> 00:04:24,635
+Általában a szabványosítás után történik, és ezáltal
+
+84
+00:04:24,635 --> 00:04:27,395
+lehetővé teszi a vállalatok számára, hogy csökkentsék a költségeket vagy
+
+85
+00:04:27,395 --> 00:04:30,980
+a rendszert, és költséghatékony módon kiszolgálják a fogyasztókat.
+
+86
+00:04:30,980 --> 00:04:33,860
+Az innováció második típusa az, amit növe
+
+87
+00:04:33,860 --> 00:04:36,830
+kményes innovációnak nevezünk.
+
+88
+00:04:36,830 --> 00:04:39,725
+Amikor a fogyasztók terméket vásárol
+
+89
+00:04:39,725 --> 00:04:41,870
+nak, általában nullát egy attribútu
+
+90
+00:04:41,870 --> 00:04:46,560
+mot vagy előre megrendelt attribútumkészletet.
+
+91
+00:04:46,560 --> 00:04:49,400
+Az inkrementális innováció általában
+
+92
+00:04:49,400 --> 00:04:51,410
+enyhe ugrás
+
+93
+00:04:51,410 --> 00:04:54,485
+a fogyasztók számára leginkább fontos dimenzióba. A
+
+94
+00:04:54,485 --> 00:04:56,630
+radikális nagyon hasonlí
+
+95
+00:04:56,630 --> 00:04:58,460
+t az inkrementálhoz abban az értelemben, hogy
+
+96
+00:04:58,460 --> 00:05:02,465
+a fogyasztók számára fontos dimenzió ugrása.
+
+97
+00:05:02,465 --> 00:05:08,020
+De ez általában drasztikus ugrás vagy szakadt ugrás.
+
+98
+00:05:08,020 --> 00:05:11,030
+Az innováció negyedik típusa az,
+
+99
+00:05:11,030 --> 00:05:13,340
+amit zavaró innovációnak nevezünk. A
+
+100
+00:05:13,340 --> 00:05:15,200
+zavaró innováció a következő p
+
+101
+00:05:15,200 --> 00:05:17,815
+éldával példázható.
+
+102
+00:05:17,815 --> 00:05:21,420
+Gondolj a határokra az 1990-es évek elején.
+
+103
+00:05:21,420 --> 00:05:24,200
+A
+
+104
+00:05:24,200 --> 00:05:26,355
+Borders nagyon sikeres tégla-kiskereskedő volt, aki könyveket értékesített.
+
+105
+00:05:26,355 --> 00:05:31,295
+Az amazon.com online kiskereskedőként indult.
+
+106
+00:05:31,295 --> 00:05:34,130
+Bár el tudott menni a Borders oldalára,
+
+107
+00:05:34,130 --> 00:05:37,220
+vásárolni egy könyvet, és azonnal hazatérni, meg
+
+108
+00:05:37,220 --> 00:05:38,780
+kellett rendelned egy könyvet az
+
+109
+00:05:38,780 --> 00:05:42,160
+amazon.com-on, és várnod kellett néhány napot.
+
+110
+00:05:42,160 --> 00:05:45,200
+A verseny elsődleges alapja alapján,
+
+111
+00:05:45,200 --> 00:05:47,915
+ami az időbe telik,
+
+112
+00:05:47,915 --> 00:05:51,305
+amíg átveszed a könyvet, az
+
+113
+00:05:51,305 --> 00:05:55,520
+amazon.com valójában rosszul teljesít a Borders-hez képest.
+
+114
+00:05:55,520 --> 00:05:59,390
+De az idő múlásával egyre jobbak lettek.
+
+115
+00:05:59,390 --> 00:06:01,460
+Több terméket adtak hozzá, és
+
+116
+00:06:01,460 --> 00:06:03,755
+jobb társasággá váltak, ha akarod. A
+
+117
+00:06:03,755 --> 00:06:07,939
+megszakítás alapvetően egyfajta innováció, ahol
+
+118
+00:06:07,939 --> 00:06:11,600
+a kezdeti minőség jóval
+
+119
+00:06:11,600 --> 00:06:13,850
+alacsonyabb, mint amit a mainstream
+
+120
+00:06:13,850 --> 00:06:16,880
+akar, és ezáltal kiszolgálja a répiacot.
+
+121
+00:06:16,880 --> 00:06:23,000
+De az idő múlásával a réspiac tömegpiacmá nő.
+
+122
+00:06:23,000 --> 00:06:25,549
+Az innováció utolsó típusa
+
+123
+00:06:25,549 --> 00:06:27,335
+egy üzleti modell innováció,
+
+124
+00:06:27,335 --> 00:06:29,465
+amelyet egy példával szemléltetek.
+
+125
+00:06:29,465 --> 00:06:31,775
+Vegyük egy olyan vállalat esetét,
+
+126
+00:06:31,775 --> 00:06:35,480
+amely elektromos szerszámokat értékesít vállalkozások közötti piacra, ahol a
+
+127
+00:06:35,480 --> 00:06:38,060
+vállalat elektromos szerszámokat értékesít
+
+128
+00:06:38,060 --> 00:06:42,065
+ügyfeleinek, akik a munkahelyükön használják őket.
+
+129
+00:06:42,065 --> 00:06:45,370
+Ez több fájdalompont ebben az üzleti modellben.
+
+130
+00:06:45,370 --> 00:06:48,155
+Az ügyfelek felelősek a szolgáltatásért. A
+
+131
+00:06:48,155 --> 00:06:50,900
+pótalkatrészeket készletben kell tartaniuk.
+
+132
+00:06:50,900 --> 00:06:52,370
+Ennél is fontosabb, gondoskodniuk kell arról,
+
+133
+00:06:52,370 --> 00:06:54,830
+hogy megfelelő eszközökkel rendelkezzenek
+
+134
+00:06:54,830 --> 00:06:57,560
+az álláshelyhez, mivel a
+
+135
+00:06:57,560 --> 00:07:00,800
+megfelelő eszköz hiánya bevételek elvesztésével jár.
+
+136
+00:07:00,800 --> 00:07:06,770
+Ha ez a vállalat úgy dönt, hogy enyhíti a fájdalompontokat, és
+
+137
+00:07:06,770 --> 00:07:08,960
+az üzleti modellt
+
+138
+00:07:08,960 --> 00:07:10,955
+termék-orientált üzleti modellről
+
+139
+00:07:10,955 --> 00:07:13,160
+szolgáltatásorientált üzleti modellre változtatja.
+
+140
+00:07:13,160 --> 00:07:16,490
+Ezt üzleti modell-innovációnak nevezzük.
+
+141
+00:07:16,490 --> 00:07:18,215
+Mit jelent ez?
+
+142
+00:07:18,215 --> 00:07:20,345
+Szolgáltatásorientálóvá válás?
+
+143
+00:07:20,345 --> 00:07:22,070
+A vállalat most
+
+144
+00:07:22,070 --> 00:07:25,235
+felelős az eszközök időszakos szervizeléséért.
+
+145
+00:07:25,235 --> 00:07:27,320
+A cég karbantartja a pótalkatrész
+
+146
+00:07:27,320 --> 00:07:29,165
+eket ügyfelei számára,
+
+147
+00:07:29,165 --> 00:07:33,530
+és teljes mértékben biztosítja a megfelelő eszközöket a megfelelő munkához.
+
+148
+00:07:33,530 --> 00:07:35,660
+Ennél is fontosabb, hogy kölcsönző
+
+149
+00:07:35,660 --> 00:07:39,035
+eszközt ad arra az esetre, ha egy szerszám megszakad.
+
+150
+00:07:39,035 --> 00:07:42,215
+Ezt nevezzük üzleti modellváltozásnak,
+
+151
+00:07:42,215 --> 00:07:46,160
+ahol a termékközpontú fókusz
+
+152
+00:07:46,160 --> 00:07:51,000
+holisztikus szolgáltatóközpontú fókuszra változott.

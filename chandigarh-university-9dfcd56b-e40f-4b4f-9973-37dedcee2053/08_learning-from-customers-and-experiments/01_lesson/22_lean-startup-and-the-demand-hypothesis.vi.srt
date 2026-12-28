@@ -1,0 +1,731 @@
+1
+00:00:00,000 --> 00:00:02,475
+Giả thuyết nhu cầu là gì?
+
+2
+00:00:02,475 --> 00:00:03,540
+Nó phù hợp với
+
+3
+00:00:03,540 --> 00:00:06,195
+bức tranh lớn hơn này về việc vận hành một đường ống với sự phát triển dựa
+
+4
+00:00:06,195 --> 00:00:09,180
+trên giả thuyết? Làm thế nào để thực
+
+5
+00:00:09,180 --> 00:00:10,650
+hiện công việc này cải thiện sức khỏe
+
+6
+00:00:10,650 --> 00:00:12,255
+của đường ống và kết quả của bạn? Chúng
+
+7
+00:00:12,255 --> 00:00:14,970
+ta hãy xem xét điều đó. Bây giờ, nếu bạn chỉ mới bắt đầu,
+
+8
+00:00:14,970 --> 00:00:16,050
+nếu bạn đang làm chuyên môn hóa,
+
+9
+00:00:16,050 --> 00:00:17,460
+bạn chỉ đang rời khỏi
+
+10
+00:00:17,460 --> 00:00:18,870
+khóa học phát triển dựa trên giả thuyết,
+
+11
+00:00:18,870 --> 00:00:20,130
+đây sẽ là một bài đánh giá nhỏ,
+
+12
+00:00:20,130 --> 00:00:21,180
+nhưng sau đó chúng ta sẽ đi vào một số
+
+13
+00:00:21,180 --> 00:00:22,440
+ví dụ mới hay và một số
+
+14
+00:00:22,440 --> 00:00:25,455
+giải thích sâu sắc hơn về thực hành.
+
+15
+00:00:25,455 --> 00:00:28,710
+Chúng tôi có đường ống sản phẩm của chúng tôi.
+
+16
+00:00:28,710 --> 00:00:30,330
+Chúng tôi đang ở trong lĩnh vực
+
+17
+00:00:30,330 --> 00:00:32,960
+thiết kế liên tục này, và chúng tôi đang hỏi,
+
+18
+00:00:32,960 --> 00:00:34,790
+làm thế nào
+
+19
+00:00:34,790 --> 00:00:36,830
+để chúng tôi cải thiện phần tính năng mà chúng tôi phát hành có giá trị đối với người dùng, mức độ tương tác
+
+20
+00:00:36,830 --> 00:00:38,630
+ở mức
+
+21
+00:00:38,630 --> 00:00:40,880
+hoặc cao hơn mục tiêu của chúng tôi, ý định của chúng tôi?
+
+22
+00:00:40,880 --> 00:00:42,950
+Thông thường, thay vì đi qua
+
+23
+00:00:42,950 --> 00:00:44,060
+toàn bộ đường ống này và xây dựng
+
+24
+00:00:44,060 --> 00:00:45,335
+nhiều thứ và giải phóng nó,
+
+25
+00:00:45,335 --> 00:00:47,030
+chúng tôi đang cố gắng tìm ra cách chúng tôi có thể làm
+
+26
+00:00:47,030 --> 00:00:49,280
+ngắn mạch này để giảm thiểu lãng phí.
+
+27
+00:00:49,280 --> 00:00:51,035
+Đó là những gì chúng tôi đang theo đuổi với việc
+
+28
+00:00:51,035 --> 00:00:53,480
+kiểm tra giả thuyết nhu cầu và toàn bộ công việc xung quanh điều
+
+29
+00:00:53,480 --> 00:00:56,180
+này xuất phát từ một cuốn sách
+
+30
+00:00:59,360 --> 00:01:01,220
+của Eric Ries có tên Lean Startup và bây giờ cũng có nhiều học viên khác, nó thực sự đã thay đổi cách
+
+31
+00:01:01,220 --> 00:01:03,425
+chúng ta đổi mới, làm khởi nghiệp.
+
+32
+00:01:03,425 --> 00:01:05,290
+Đi sâu vào chi tiết hơn một chút ở đây.
+
+33
+00:01:05,290 --> 00:01:07,580
+Ý tưởng là chúng tôi đã
+
+34
+00:01:07,580 --> 00:01:09,950
+thử nghiệm và xác định ngay cả
+
+35
+00:01:09,950 --> 00:01:11,490
+trước đó một giả thuyết vấn đề đúng đắn.
+
+36
+00:01:11,490 --> 00:01:13,670
+Chúng tôi có một người dùng rất cụ thể trong tâm trí mà chúng tôi có thể
+
+37
+00:01:13,670 --> 00:01:16,040
+sàng lọc bằng một câu hỏi sàng lọc như Trent,
+
+38
+00:01:16,040 --> 00:01:19,820
+kỹ thuật viên, và chúng tôi có một giả thuyết công việc phải hoàn thành, cái
+
+39
+00:01:19,820 --> 00:01:22,445
+nhìn về những gì trong danh sách Trent A
+
+40
+00:01:22,445 --> 00:01:24,530
+và sự căng thẳng giữa các
+
+41
+00:01:24,530 --> 00:01:26,540
+công việc hiện tại cần làm của
+
+42
+00:01:26,540 --> 00:01:28,490
+anh ấy và các lựa chọn thay thế hiện tại,
+
+43
+00:01:28,490 --> 00:01:30,275
+đó là điều mà chúng tôi có thể xác định
+
+44
+00:01:30,275 --> 00:01:32,240
+bằng các cuộc phỏng vấn định tính,
+
+45
+00:01:32,240 --> 00:01:33,980
+nhưng nơi chúng tôi hỏi những câu hỏi không dẫn đầu
+
+46
+00:01:33,980 --> 00:01:36,175
+và chúng tôi thấy những gì chúng tôi có xu hướng nghe.
+
+47
+00:01:36,175 --> 00:01:39,470
+Ở đây, chúng tôi chuyển sang ý tưởng kiểm tra nhu cầu này.
+
+48
+00:01:39,470 --> 00:01:41,000
+Chúng tôi đang hỏi, liệu chúng tôi có
+
+49
+00:01:41,000 --> 00:01:43,730
+một đề xuất đủ tốt hơn các
+
+50
+00:01:43,730 --> 00:01:45,530
+lựa chọn thay thế hiện tại
+
+51
+00:01:47,180 --> 00:01:48,560
+để thực hiện công việc này, nơi chúng tôi sẽ nhận được hành động từ phía người dùng không.
+
+52
+00:01:48,560 --> 00:01:49,910
+Và điều tuyệt vời về Lean Startup
+
+53
+00:01:49,910 --> 00:01:51,260
+là nó cung cấp cho chúng ta một số cách để làm điều
+
+54
+00:01:51,260 --> 00:01:52,745
+đó mà không cần phải trải qua
+
+55
+00:01:52,745 --> 00:01:54,725
+và xây dựng toàn bộ sản phẩm lớn.
+
+56
+00:01:54,725 --> 00:01:56,945
+Bây giờ, một cách để nhìn vào điều này,
+
+57
+00:01:56,945 --> 00:01:58,420
+mà tôi nghĩ là hữu ích,
+
+58
+00:01:58,420 --> 00:02:00,855
+là với Đường cong của BJ Fogg.
+
+59
+00:02:00,855 --> 00:02:04,080
+BJ Fogg là giảng viên tại Trường Kinh doanh Stanford,
+
+60
+00:02:04,080 --> 00:02:06,140
+và ông có đường cong này về
+
+61
+00:02:06,140 --> 00:02:08,540
+cơ bản nói rằng có mối quan hệ giữa
+
+62
+00:02:08,540 --> 00:02:13,010
+động lực hoặc thực sự đóng khung nó như nhu cầu và khả năng,
+
+63
+00:02:13,010 --> 00:02:14,720
+điều này hoàn toàn trái ngược với khả năng sử dụng.
+
+64
+00:02:14,720 --> 00:02:16,475
+Khả năng là một cái gì đó dễ dàng như thế nào
+
+65
+00:02:16,475 --> 00:02:19,670
+, khả năng sử dụng trên một đường cong là nó khó đến mức nào?
+
+66
+00:02:19,670 --> 00:02:20,975
+Hãy tưởng tượng một điểm ở đây.
+
+67
+00:02:20,975 --> 00:02:23,360
+Đây là một phương pháp chữa trị ung thư,
+
+68
+00:02:23,360 --> 00:02:24,500
+rất khó đối phó,
+
+69
+00:02:24,500 --> 00:02:26,515
+nhưng bạn có động lực cao để có được nó,
+
+70
+00:02:26,515 --> 00:02:28,170
+và đây là một thanh kẹo cao su,
+
+71
+00:02:28,170 --> 00:02:30,275
+và điều này nói với chúng ta là
+
+72
+00:02:30,275 --> 00:02:33,080
+hai thứ này có liên quan với nhau, nhưng chúng khác nhau.
+
+73
+00:02:33,080 --> 00:02:35,510
+Điều hữu ích về điều đó là suy nghĩ
+
+74
+00:02:35,510 --> 00:02:38,030
+về cách chúng tôi tách những thứ này ra
+
+75
+00:02:44,150 --> 00:02:45,950
+để chúng tôi không nhầm lẫn vấn đề trong khi thừa nhận rằng khi chúng tôi nhìn ra ngoài tự nhiên và phân tích lĩnh vực phân tích của chúng tôi, giả sử người dùng làm hoặc không làm điều gì đó.
+
+76
+00:02:45,950 --> 00:02:47,630
+Nó sẽ là sự kết hợp của
+
+77
+00:02:47,630 --> 00:02:49,890
+nhu cầu hoặc động lực và khả năng.
+
+78
+00:02:49,890 --> 00:02:51,635
+Tuy nhiên, trong thực tế, tôi sẽ nói rằng
+
+79
+00:02:51,635 --> 00:02:54,485
+các đội có xu hướng bị kiểm tra ở đây và kiểm tra lại ở đây,
+
+80
+00:02:54,485 --> 00:02:56,450
+đó là kết quả thực tế.
+
+81
+00:02:56,450 --> 00:02:59,195
+Với việc kiểm tra nhu cầu theo cách này, về
+
+82
+00:02:59,195 --> 00:03:00,620
+cơ bản chúng tôi nói, được rồi,
+
+83
+00:03:00,620 --> 00:03:02,525
+chúng tôi có một ý tưởng,
+
+84
+00:03:02,525 --> 00:03:07,380
+trong trường hợp của chúng tôi đó là một giả thuyết vấn đề đã được xác thực,
+
+85
+00:03:07,380 --> 00:03:09,200
+và chúng tôi có một giả thuyết
+
+86
+00:03:09,200 --> 00:03:10,590
+về nhu cầu mà chỉ đơn giản là
+
+87
+00:03:10,590 --> 00:03:13,610
+nếu chúng tôi cung cấp ứng dụng này cho Trent, Kỹ
+
+88
+00:03:13,610 --> 00:03:16,175
+thuật viên, giả sử, thì anh ta sẽ
+
+89
+00:03:16,175 --> 00:03:18,840
+sử dụng nó và sử dụng nó để sắp xếp hầu hết các bộ phận của mình.
+
+90
+00:03:18,840 --> 00:03:22,415
+Thật đơn giản, nhưng chỉ cần tuyên bố ý định
+
+91
+00:03:22,415 --> 00:03:24,275
+đó trong diễn đàn có thể kiểm tra được đó sẽ đưa bạn
+
+92
+00:03:24,275 --> 00:03:26,605
+một chặng đường dài đến thực hành này,
+
+93
+00:03:26,605 --> 00:03:28,835
+và sau đó đây là phần thú vị,
+
+94
+00:03:30,860 --> 00:03:32,180
+sản phẩm khả thi tối thiểu MVP mà bạn có thể đã nghe nói đến,
+
+95
+00:03:32,180 --> 00:03:33,770
+và ý tưởng là nó là một phương tiện để
+
+96
+00:03:33,770 --> 00:03:36,185
+kiểm tra nhu cầu, không phải 1.0.
+
+97
+00:03:36,185 --> 00:03:38,560
+Đó là một sự khác biệt lớn. [không nghe được] là một điều.
+
+98
+00:03:38,560 --> 00:03:40,910
+1.0 và MVP không giống nhau theo
+
+99
+00:03:40,910 --> 00:03:42,020
+cách mà chúng đối lập bởi vì
+
+100
+00:03:42,020 --> 00:03:43,310
+toàn bộ ý tưởng với MVP là,
+
+101
+00:03:43,310 --> 00:03:45,830
+làm thế nào để chúng ta kiểm tra yêu cầu và xác nhận hoặc
+
+102
+00:03:45,830 --> 00:03:48,470
+vô hiệu hóa nó mà không cần xây dựng một loạt phần mềm.
+
+103
+00:03:48,470 --> 00:03:50,570
+Đó thực sự là thực hành, thực
+
+104
+00:03:50,570 --> 00:03:52,735
+hành tốt mà chúng ta đang theo đuổi với điều này.
+
+105
+00:03:52,735 --> 00:03:55,880
+Dưới đây là một vài nguyên mẫu của các MVP này.
+
+106
+00:03:55,880 --> 00:03:58,130
+Đây không phải là tất cả các loại MVP của họ,
+
+107
+00:03:58,130 --> 00:03:59,675
+và nếu bạn sử dụng các
+
+108
+00:03:59,675 --> 00:04:01,625
+thuật ngữ khác cho một cái gì đó nghe có vẻ tương tự, thì không sao.
+
+109
+00:04:01,625 --> 00:04:02,990
+Lời nói là
+
+110
+00:04:02,990 --> 00:04:05,700
+những công cụ sai lầm, nhưng chúng đáng để làm.
+
+111
+00:04:05,700 --> 00:04:08,145
+Thử nghiệm khói là MVP cổ điển của bạn.
+
+112
+00:04:08,145 --> 00:04:09,330
+Nếu chúng tôi đang nghĩ đến việc
+
+113
+00:04:09,330 --> 00:04:13,095
+rửa xe trong ứng dụng, California,
+
+114
+00:04:13,095 --> 00:04:16,100
+chúng tôi có thể chạy quảng cáo cho những người dùng đang tìm kiếm dịch vụ
+
+115
+00:04:16,100 --> 00:04:17,585
+rửa xe trong khu vực đó
+
+116
+00:04:17,585 --> 00:04:19,260
+và xem liệu mọi người có nhấp vào tiệm rửa xe của chúng tôi hay không,
+
+117
+00:04:19,260 --> 00:04:21,185
+và điều đó cho phép chúng tôi kiểm tra
+
+118
+00:04:21,185 --> 00:04:23,520
+xem họ có đang tìm kiếm một giải pháp thay thế hay không.
+
+119
+00:04:23,520 --> 00:04:25,910
+Điều đó cung cấp cho chúng
+
+120
+00:04:25,910 --> 00:04:27,235
+ta bằng chứng khá tốt để thực hiện bước tiếp theo.
+
+121
+00:04:27,235 --> 00:04:30,050
+Tôi sẽ nói rằng giá trị suy luận ở đó là khá cao.
+
+122
+00:04:30,050 --> 00:04:31,490
+Độ sâu quan sát,
+
+123
+00:04:31,490 --> 00:04:32,935
+tuy nhiên, nó khá thấp.
+
+124
+00:04:32,935 --> 00:04:34,210
+Tại sao ai đó nhấp vào đó?
+
+125
+00:04:34,210 --> 00:04:35,530
+Tại sao ai đó không click vào đó?
+
+126
+00:04:35,530 --> 00:04:36,730
+Thực sự không biết nhiều về nó.
+
+127
+00:04:36,730 --> 00:04:39,040
+Chúng tôi biết rất ít về người dùng đó.
+
+128
+00:04:39,040 --> 00:04:40,390
+Có ai đó ngoài kia trên Internet.
+
+129
+00:04:40,390 --> 00:04:41,935
+Chúng tôi thực sự không biết nhiều.
+
+130
+00:04:41,935 --> 00:04:45,780
+Mô hình tiếp theo này cung cấp cho chúng ta nhiều quan sát hơn.
+
+131
+00:04:45,780 --> 00:04:47,840
+Đây là nơi chúng ta có thể tạo ra trải nghiệm người dùng.
+
+132
+00:04:47,840 --> 00:04:49,340
+Tại HVAC in a Hurry,
+
+133
+00:04:49,340 --> 00:04:50,915
+điều này sẽ giống như theo
+
+134
+00:04:50,915 --> 00:04:52,460
+dõi các kỹ thuật viên xung quanh
+
+135
+00:04:52,460 --> 00:04:53,600
+bằng điện thoại di động và chỉ nói,
+
+136
+00:04:53,600 --> 00:04:55,115
+Này, nếu bạn cần một bộ phận được đặt hàng,
+
+137
+00:04:55,115 --> 00:04:58,020
+tôi sẽ chỉ cần bước ra và xử lý nó cho bạn.
+
+138
+00:04:58,020 --> 00:04:59,720
+Cho bạn câu trả lời, giúp bạn hoàn thành đơn đặt hàng
+
+139
+00:04:59,720 --> 00:05:01,955
+và chúng tôi chỉ xem trải nghiệm đó là như thế nào.
+
+140
+00:05:01,955 --> 00:05:03,245
+Khi nào họ cần chúng ta làm điều đó?
+
+141
+00:05:03,245 --> 00:05:04,970
+Họ đang làm gì khác vào thời điểm đó?
+
+142
+00:05:04,970 --> 00:05:06,870
+Những câu hỏi nào khác xuất hiện trong quá trình đó?
+
+143
+00:05:06,870 --> 00:05:08,630
+Đây là một cách để tìm hiểu về
+
+144
+00:05:08,630 --> 00:05:11,255
+trải nghiệm của khách hàng trước khi chúng ta bắt đầu và xây dựng công cụ,
+
+145
+00:05:11,255 --> 00:05:13,000
+một ý tưởng rất hay
+
+146
+00:05:13,000 --> 00:05:15,905
+và nó mang lại cho chúng ta chiều sâu tuyệt vời về quan sát.
+
+147
+00:05:15,905 --> 00:05:17,990
+Tuy nhiên, suy luận hợp lệ là khá thấp.
+
+148
+00:05:17,990 --> 00:05:19,430
+Đây thực sự là một sự cải thiện rất nhiều về
+
+149
+00:05:19,430 --> 00:05:21,575
+nhu cầu vì ở đây chúng tôi đang ở bên người này.
+
+150
+00:05:21,575 --> 00:05:22,790
+Nếu chúng tôi hỏi họ, Này,
+
+151
+00:05:22,790 --> 00:05:24,335
+bạn có muốn chúng tôi làm điều này cho bạn không,
+
+152
+00:05:24,335 --> 00:05:25,970
+thì có lẽ họ sẽ chỉ nói có,
+
+153
+00:05:25,970 --> 00:05:27,710
+để tránh sự lúng túng của những điều không biết,
+
+154
+00:05:27,710 --> 00:05:29,980
+chúng tôi nhận được kết quả dương tính giả.
+
+155
+00:05:29,980 --> 00:05:33,260
+Cuối cùng, Wizard of Oz là một mô hình trong
+
+156
+00:05:33,260 --> 00:05:35,750
+đó chúng tôi xây dựng một giao diện trông giống như một thứ có thật,
+
+157
+00:05:35,750 --> 00:05:37,835
+nhưng sau đó chúng tôi giả mạo sự tương tác đằng sau nó.
+
+158
+00:05:37,835 --> 00:05:40,070
+Ví dụ mẫu, nếu chúng ta nói, Này,
+
+159
+00:05:40,070 --> 00:05:42,050
+chúng ta sẽ thử giao diện dựa trên văn bản để các
+
+160
+00:05:42,050 --> 00:05:44,345
+kỹ thuật viên có thể nhắn tin cho một bot,
+
+161
+00:05:44,345 --> 00:05:45,665
+nhưng đó thực sự là một người thực sự.
+
+162
+00:05:45,665 --> 00:05:48,270
+Đó là pháp sư, và họ đang nhắn tin lại.
+
+163
+00:05:48,270 --> 00:05:50,330
+Kỹ thuật viên có thể trả lời các câu hỏi như,
+
+164
+00:05:50,330 --> 00:05:52,520
+phần này giá bao nhiêu và khi nào
+
+165
+00:05:52,520 --> 00:05:54,800
+chúng ta có thể nhận được nó và bot văn
+
+166
+00:05:54,800 --> 00:05:56,630
+bản, người thực sẽ nhắn tin lại cho họ.
+
+167
+00:05:56,630 --> 00:05:59,270
+Nó giống như thể hiện rằng trong một nhân viên hướng dẫn là chúng tôi đang
+
+168
+00:05:59,270 --> 00:06:00,620
+trình bày một cái gì đó cho người dùng
+
+169
+00:06:00,620 --> 00:06:02,600
+trông giống như một sản phẩm thực sự.
+
+170
+00:06:02,600 --> 00:06:04,580
+Nhưng nó không thực sự hoạt động
+
+171
+00:06:04,580 --> 00:06:06,190
+như một phù thủy đằng sau hậu trường thực hiện công việc,
+
+172
+00:06:06,190 --> 00:06:08,870
+và đó là một cách tốt khác để kiểm tra nhu cầu,
+
+173
+00:06:08,870 --> 00:06:10,010
+hoặc ít nhất là hiểu
+
+174
+00:06:10,010 --> 00:06:11,540
+hành trình của khách hàng trước khi
+
+175
+00:06:11,540 --> 00:06:13,720
+chúng ta ra ngoài và thực sự xây dựng công việc.
+
+176
+00:06:13,720 --> 00:06:17,180
+Đó là những điều cơ bản về những gì chúng tôi muốn nói về thử nghiệm theo yêu cầu. Nó phù
+
+177
+00:06:17,180 --> 00:06:19,190
+hợp với bức tranh lớn hơn về sự
+
+178
+00:06:19,190 --> 00:06:20,510
+phát triển theo định hướng giả thuyết như thế nào
+
+179
+00:06:20,510 --> 00:06:22,040
+khi chúng ta cần nó và
+
+180
+00:06:22,040 --> 00:06:24,050
+thực hành tốt thực sự trông như thế nào.
+
+181
+00:06:24,050 --> 00:06:25,250
+Bây giờ, chúng ta sẽ xem xét một
+
+182
+00:06:25,250 --> 00:06:26,600
+số ví dụ cụ thể về cách giải
+
+183
+00:06:26,600 --> 00:06:30,270
+nén nó và thực sự chạy một số thí nghiệm này.

@@ -1,0 +1,343 @@
+1
+00:00:00,290 --> 00:00:03,420
+Sekaranglah saatnya untuk
+
+2
+00:00:03,420 --> 00:00:05,565
+menjabarkan asumsi spesifik yang Anda buat
+
+3
+00:00:05,565 --> 00:00:08,040
+tentang mengapa konsep khusus ini
+
+4
+00:00:08,040 --> 00:00:10,590
+melewati setiap tes tersebut.
+
+5
+00:00:10,590 --> 00:00:12,870
+Anda mungkin menemukan ini sebagai waktu yang tepat untuk kembali ke
+
+6
+00:00:12,870 --> 00:00:15,645
+ringkasan desain Anda dan kriteria desain Anda.
+
+7
+00:00:15,645 --> 00:00:17,880
+Ringkasan desain harus mengingatkan Anda tentang
+
+8
+00:00:17,880 --> 00:00:20,670
+tujuan organisasi strategis yang
+
+9
+00:00:20,670 --> 00:00:22,080
+ingin Anda capai saat Anda
+
+10
+00:00:22,080 --> 00:00:24,150
+memulai perjalanan inovasi ini.
+
+11
+00:00:24,150 --> 00:00:27,840
+Kriteria desain mengandung elemen penting
+
+12
+00:00:27,840 --> 00:00:29,580
+yang harus dipenuhi konsep untuk
+
+13
+00:00:29,580 --> 00:00:31,650
+menciptakan nilai bagi pengguna Anda.
+
+14
+00:00:31,650 --> 00:00:33,570
+Ini didasarkan pada pekerjaan penemuan Anda,
+
+15
+00:00:33,570 --> 00:00:35,475
+ingat selama apa yang ada.
+
+16
+00:00:35,475 --> 00:00:38,405
+Anda ingin memastikan bahwa asumsi Anda terkait dengan
+
+17
+00:00:38,405 --> 00:00:41,330
+setiap pengujian individu, nilai,
+
+18
+00:00:41,330 --> 00:00:44,420
+eksekusi, skalabilitas, dan
+
+19
+00:00:44,420 --> 00:00:49,225
+tes defensibilitas sama eksplisit dan dapat diuji seperti yang Anda dapat membuatnya.
+
+20
+00:00:49,225 --> 00:00:52,130
+Sekarang, ingat, asumsi ini
+
+21
+00:00:52,130 --> 00:00:55,555
+berkisar pada serangkaian tebakan terdidik yang telah Anda buat.
+
+22
+00:00:55,555 --> 00:00:59,220
+Dengan ketidakpastian, yang bisa kita lakukan hanyalah menebak,
+
+23
+00:00:59,220 --> 00:01:02,690
+jadi Anda sudah menebak tentang pemangku kepentingan utama dan
+
+24
+00:01:02,690 --> 00:01:04,580
+pelanggan Anda dan mengapa menurut Anda
+
+25
+00:01:04,580 --> 00:01:07,435
+konsep ini akan menciptakan nilai superior bagi mereka.
+
+26
+00:01:07,435 --> 00:01:09,710
+Anda telah membuat beberapa tebakan terdidik tentang
+
+27
+00:01:09,710 --> 00:01:11,240
+organisasi Anda dan bagaimana
+
+28
+00:01:11,240 --> 00:01:13,310
+Anda akan menciptakan dan memberikan nilai ini,
+
+29
+00:01:13,310 --> 00:01:15,200
+dan mitra dan
+
+30
+00:01:15,200 --> 00:01:18,160
+kemampuan apa yang perlu Anda manfaatkan.
+
+31
+00:01:18,160 --> 00:01:20,990
+Anda telah membuat beberapa tebakan yang lebih terdidik
+
+32
+00:01:20,990 --> 00:01:22,370
+tentang keuntungan yang
+
+33
+00:01:22,370 --> 00:01:24,110
+dinikmati konsep baru Anda terhadap
+
+34
+00:01:24,110 --> 00:01:26,930
+alternatif lain yang tersedia bagi pengguna.
+
+35
+00:01:26,930 --> 00:01:29,390
+Apa organisasi lain yang mungkin
+
+36
+00:01:29,390 --> 00:01:32,080
+terpengaruh dan bagaimana mereka akan bereaksi?
+
+37
+00:01:32,080 --> 00:01:35,120
+Apakah mereka mampu menyalin ide-ide Anda dengan cepat,
+
+38
+00:01:35,120 --> 00:01:38,015
+atau mengganggu dengan cara lain?
+
+39
+00:01:38,015 --> 00:01:40,550
+Sekarang pada titik ini, Anda mungkin telah menciptakan
+
+40
+00:01:40,550 --> 00:01:43,415
+lebih banyak asumsi daripada yang dapat Anda uji.
+
+41
+00:01:43,415 --> 00:01:46,850
+Sekarang penting untuk menyoroti beberapa dari mereka yang
+
+42
+00:01:46,850 --> 00:01:51,415
+benar-benar membuat atau menghancurkan asumsi di balik ide Anda.
+
+43
+00:01:51,415 --> 00:01:54,530
+Pengaturan waktu sangat penting
+
+44
+00:01:54,530 --> 00:01:56,425
+untuk dipertimbangkan dalam semua ini.
+
+45
+00:01:56,425 --> 00:01:58,580
+Secara umum, dua tes
+
+46
+00:01:58,580 --> 00:02:00,560
+yang paling penting pada
+
+47
+00:02:00,560 --> 00:02:04,610
+tahap awal inovasi adalah uji nilai dan uji eksekusi.
+
+48
+00:02:04,610 --> 00:02:07,370
+Penskalaan dan keberlanjutan hampir selalu
+
+49
+00:02:07,370 --> 00:02:10,600
+datang kemudian saat Anda mempelajari lebih lanjut tentang penawaran baru.
+
+50
+00:02:10,600 --> 00:02:12,215
+Seperti yang saya katakan sebelumnya,
+
+51
+00:02:12,215 --> 00:02:15,295
+sebagian besar konsep baru gagal dalam tes nilai,
+
+52
+00:02:15,295 --> 00:02:16,760
+jadi di situlah kami
+
+53
+00:02:16,760 --> 00:02:19,915
+menyarankan Anda memfokuskan eksperimen awal Anda.
+
+54
+00:02:19,915 --> 00:02:22,490
+Setelah mempersempit asumsi Anda ke
+
+55
+00:02:22,490 --> 00:02:24,635
+angka yang dapat dikelola sekarang untuk pengujian,
+
+56
+00:02:24,635 --> 00:02:26,420
+Anda harus mencari tahu
+
+57
+00:02:26,420 --> 00:02:29,030
+data apa yang Anda perlukan untuk mengujinya,
+
+58
+00:02:29,030 --> 00:02:31,640
+dan di mana Anda akan menemukan data itu.
+
+59
+00:02:31,640 --> 00:02:34,250
+Saat Anda memulai, sangat penting untuk
+
+60
+00:02:34,250 --> 00:02:36,560
+memikirkan seperti apa data yang
+
+61
+00:02:36,560 --> 00:02:41,665
+akan mengkonfirmasi atau menyangkal hipotesis Anda.
+
+62
+00:02:41,665 --> 00:02:45,755
+Sekarang, mengingat betapa terobsesi dengan data banyak dari kita,
+
+63
+00:02:45,755 --> 00:02:49,490
+Anda akan berpikir ini semua akan menjadi sepotong kue.
+
+64
+00:02:49,490 --> 00:02:51,830
+Yah, aku harus memperingatkanmu.
+
+65
+00:02:51,830 --> 00:02:53,945
+Tugas ini ternyata
+
+66
+00:02:53,945 --> 00:02:57,195
+sangat sulit. Mengapa itu?
+
+67
+00:02:57,195 --> 00:03:00,470
+Yah, itu karena kebanyakan dari kita telah diajarkan untuk mengambil
+
+68
+00:03:00,470 --> 00:03:04,225
+informasi yang diberikan seseorang kepada kita dan bekerja dengannya.
+
+69
+00:03:04,225 --> 00:03:06,380
+Tapi sekarang kami meminta Anda untuk
+
+70
+00:03:06,380 --> 00:03:08,765
+bertindak dengan cara yang didorong oleh hipotesis,
+
+71
+00:03:08,765 --> 00:03:11,645
+yang berarti kami melakukan yang sebaliknya.
+
+72
+00:03:11,645 --> 00:03:14,600
+Kami pertama-tama mengidentifikasi informasi yang kami butuhkan,
+
+73
+00:03:14,600 --> 00:03:17,290
+dan kemudian kami mencari tahu di mana mendapatkannya.
+
+74
+00:03:17,290 --> 00:03:20,675
+Ini membutuhkan kesabaran dan latihan,
+
+75
+00:03:20,675 --> 00:03:24,665
+dan dibutuhkan tim dengan berbagai perspektif.
+
+76
+00:03:24,665 --> 00:03:27,710
+Di sinilah para keraguan
+
+77
+00:03:27,710 --> 00:03:30,655
+yang ditunjuk yang telah kita bicarakan sangat berguna.
+
+78
+00:03:30,655 --> 00:03:34,445
+Para skeptis mahir mencari kekurangan dalam logika, di
+
+79
+00:03:34,445 --> 00:03:36,185
+mana sebagai pemimpin inovasi,
+
+80
+00:03:36,185 --> 00:03:39,215
+yah, kita cenderung optimis tanpa harapan.
+
+81
+00:03:39,215 --> 00:03:40,925
+Tetapi Anda membutuhkan kualitas,
+
+82
+00:03:40,925 --> 00:03:46,320
+skeptisisme, dan optimisme untuk menemukan dan melaksanakan inovasi,
+
+83
+00:03:46,320 --> 00:03:48,680
+dan di sinilah Anda mencari cara untuk
+
+84
+00:03:48,680 --> 00:03:50,840
+mendapatkan orang-orang yang ragu, skeptis itu,
+
+85
+00:03:50,840 --> 00:03:54,230
+ke tim Anda sehingga mereka dapat berbagi keprihatinan mereka dengan
+
+86
+00:03:54,230 --> 00:03:59,100
+cara yang produktif dan membantu Anda merancang eksperimen yang lebih baik.

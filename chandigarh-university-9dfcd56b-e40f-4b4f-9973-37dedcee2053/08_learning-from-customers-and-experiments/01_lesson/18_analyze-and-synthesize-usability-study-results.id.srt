@@ -1,0 +1,139 @@
+1
+00:00:01,250 --> 00:00:02,420
+Selamat datang kembali.
+
+2
+00:00:02,420 --> 00:00:06,130
+Kami sedang berjalan melalui langkah-langkah dalam studi riset UX.
+
+3
+00:00:06,130 --> 00:00:11,260
+Sejauh ini, kami telah membahas dua langkah pertama: merencanakan studi dan melakukan penelitian.
+
+4
+00:00:11,260 --> 00:00:15,000
+Sekarang, saatnya untuk beralih ke langkah ketiga dari studi riset UX:
+
+5
+00:00:15,000 --> 00:00:20,190
+menganalisis dan mensintesis data yang Anda kumpulkan selama studi kegunaan Anda.
+
+6
+00:00:20,190 --> 00:00:21,910
+Mari kita mulai ulasan kami.
+
+7
+00:00:21,910 --> 00:00:24,860
+Sekarang setelah Anda merencanakan studi riset UX Anda dengan hati-hati dan
+
+8
+00:00:24,860 --> 00:00:28,945
+melakukan penelitian dengan peserta, Anda siap untuk mengubah pengamatan Anda
+
+9
+00:00:28,945 --> 00:00:31,830
+dari penelitian menjadi wawasan yang dapat ditindaklanjuti.
+
+10
+00:00:31,830 --> 00:00:35,749
+Ingat, wawasan adalah pengamatan yang membantu Anda memahami pengguna atau
+
+11
+00:00:35,749 --> 00:00:37,630
+kebutuhan mereka dari perspektif baru.
+
+12
+00:00:38,670 --> 00:00:41,750
+Wawasan membantu menjelaskan apa arti data dan apa yang harus dilakukan dengannya.
+
+13
+00:00:42,940 --> 00:00:43,960
+Hanya dalam empat langkah,
+
+14
+00:00:43,960 --> 00:00:48,400
+kita dapat mengubah pengamatan dari penelitian kita menjadi wawasan yang dapat ditindaklanjuti.
+
+15
+00:00:48,400 --> 00:00:53,200
+Pertama, kami mengumpulkan semua data dari studi kegunaan kami di satu tempat.
+
+16
+00:00:53,200 --> 00:00:55,231
+Ini termasuk setiap catatan dan coretan yang Anda dan
+
+17
+00:00:55,231 --> 00:00:57,170
+pengamat lain ambil selama penelitian.
+
+18
+00:00:58,580 --> 00:01:03,660
+Kedua, kita mengatur data. Bagaimana Anda mengaturnya terserah Anda.
+
+19
+00:01:03,660 --> 00:01:07,740
+Dua metode yang kami eksplorasi adalah diagram minat dan pencatatan spreadsheet.
+
+20
+00:01:08,750 --> 00:01:12,200
+Apa pun metode yang Anda pilih, konsisten selama penelitian.
+
+21
+00:01:12,200 --> 00:01:14,300
+Ketiga, kami menemukan tema dalam data.
+
+22
+00:01:15,310 --> 00:01:18,517
+Salah satu tujuan utama penelitian pengguna adalah untuk mengidentifikasi tema atau
+
+23
+00:01:18,517 --> 00:01:21,960
+pola yang umum di seluruh peserta.
+
+24
+00:01:21,960 --> 00:01:23,418
+Setelah Anda mengenali tema,
+
+25
+00:01:23,418 --> 00:01:26,280
+lebih mudah untuk mengubah masukan menjadi sesuatu yang dapat ditindaklanjuti.
+
+26
+00:01:27,370 --> 00:01:31,200
+Dan akhirnya, kami membuat daftar wawasan berdasarkan tema.
+
+27
+00:01:31,200 --> 00:01:33,158
+Wawasan yang kuat didasarkan pada data nyata dan
+
+28
+00:01:33,158 --> 00:01:36,870
+menjawab pertanyaan penelitian yang ditata dalam rencana Anda.
+
+29
+00:01:36,870 --> 00:01:40,550
+Wawasan harus mudah dipahami dan meningkatkan empati untuk pengalaman pengguna.
+
+30
+00:01:41,650 --> 00:01:43,876
+Dan wawasan terbaik menginspirasi tindakan langsung dan
+
+31
+00:01:43,876 --> 00:01:45,790
+membantu tim desain meningkatkan produk.
+
+32
+00:01:47,000 --> 00:01:49,634
+Sekarang setelah Anda memiliki daftar wawasan dari studi kegunaan Anda
+
+33
+00:01:49,634 --> 00:01:52,570
+, Anda siap untuk melakukan perbaikan pada desain Anda.
+
+34
+00:01:52,570 --> 00:01:54,500
+Itulah yang akan kita bahas di video berikutnya: Mengulangi
+
+35
+00:01:54,500 --> 00:01:57,150
+desain dengan fidelitas tinggi Anda. Temui Anda di sana.

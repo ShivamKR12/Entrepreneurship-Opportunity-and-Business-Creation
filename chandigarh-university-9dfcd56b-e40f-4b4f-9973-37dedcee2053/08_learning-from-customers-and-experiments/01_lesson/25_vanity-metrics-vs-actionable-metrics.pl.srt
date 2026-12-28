@@ -1,0 +1,307 @@
+1
+00:00:07,960 --> 00:00:12,520
+Po obejrzeniu tego filmu będziesz w stanie zidentyfikować ograniczenia wskaźników próżności,
+
+2
+00:00:12,520 --> 00:00:14,721
+opisać wartość metryk wykonalnych i
+
+3
+00:00:14,721 --> 00:00:18,240
+wymienić przykłady metryk wykonalnych.
+
+4
+00:00:18,240 --> 00:00:20,910
+Uważaj na metryki próżności.
+
+5
+00:00:20,910 --> 00:00:24,660
+Wskaźniki próżności są dobre, aby poczuć się niesamowicie, ale złe do podejmowania działań.
+
+6
+00:00:24,660 --> 00:00:28,000
+Na przykład, weź pod uwagę metrykę „trafień” do strony internetowej.
+
+7
+00:00:28,000 --> 00:00:31,730
+Możesz ogłosić: „To niesamowite, dostaliśmy 10 000 odsłon na naszej stronie!”
+
+8
+00:00:31,730 --> 00:00:34,120
+Ale... co oznacza hit?
+
+9
+00:00:34,120 --> 00:00:36,060
+Co reprezentuje hit?
+
+10
+00:00:36,060 --> 00:00:38,890
+Czy jedna osoba nerwowo kliknęła 10 000 razy?
+
+11
+00:00:38,890 --> 00:00:42,230
+Czy 10 000 osób kliknęło raz i odeszło?
+
+12
+00:00:42,230 --> 00:00:43,640
+Nie wiesz.
+
+13
+00:00:43,640 --> 00:00:47,080
+Nie wiesz, jakie działanie powinieneś podjąć dalej, ponieważ nie wiesz, jakie działanie skł
+
+14
+00:00:47,080 --> 00:00:51,929
+oniło odwiedzających Twoją witrynę w pierwszej kolejności, a więc nie wiesz, jakie
+
+15
+00:00:51,929 --> 00:00:54,010
+działania podjąć dalej.
+
+16
+00:00:54,010 --> 00:00:57,300
+Sama liczba kliknięć nie jest metryką wykonalną.
+
+17
+00:00:57,300 --> 00:01:01,420
+Wskazuje na aktywność, ale nie wiesz, czy jest to dobra, czy zła aktywność.
+
+18
+00:01:01,420 --> 00:01:05,830
+W większości przypadków nie jest to bardzo pomocna metryka.
+
+19
+00:01:05,830 --> 00:01:10,230
+Zamiast tego chcesz użyć metryk wykonalnych. Zast@@
+
+20
+00:01:10,230 --> 00:01:14,530
+anów się nad tym: wyobraź sobie, że dodajesz nową funkcję do swojej witryny i początkowo wprowadzas
+
+21
+00:01:14,530 --> 00:01:20,180
+z ją za pomocą testu podzielonego A/B, w którym 50% klientów w grupie B widzi nową funkcję,
+
+22
+00:01:20,180 --> 00:01:22,920
+a pozostałe 50% w grupie A nie.
+
+23
+00:01:22,920 --> 00:01:28,170
+Kilka dni później porównujesz przychody, które zarobiłeś od każdej grupy klientów,
+
+24
+00:01:28,170 --> 00:01:33,380
+zauważając, że grupa B ma 20% wyższe przychody na klienta.
+
+25
+00:01:33,380 --> 00:01:35,500
+Pomyśl o wszystkich decyzjach, które możesz podjąć.
+
+26
+00:01:35,500 --> 00:01:39,939
+Oczywiście będziesz chciał wprowadzić tę funkcję do 100% swoich klientów, aby zacząć
+
+27
+00:01:39,939 --> 00:01:42,189
+zwiększać przychody z nich wszystkich.
+
+28
+00:01:42,189 --> 00:01:45,549
+Możesz nadal eksperymentować z większą liczbą funkcji, takich jak ta.
+
+29
+00:01:45,549 --> 00:01:48,000
+Teraz masz przyczynę i skutek.
+
+30
+00:01:48,000 --> 00:01:53,730
+Wiesz, co zrobiłeś i możesz podjąć działania, aby uzyskać mniej więcej taki sam pożądany wynik.
+
+31
+00:01:53,730 --> 00:01:57,799
+Uświadom sobie, że prawdopodobnie odkryłeś również coś, co jest szczególnie cenne
+
+32
+00:01:57,799 --> 00:01:59,009
+dla Twoich klientów.
+
+33
+00:01:59,009 --> 00:02:04,340
+To jest moc wykonalnych metryk; więc upewnij się, że Twoje dane są wykonalne.
+
+34
+00:02:04,340 --> 00:02:07,189
+Oto kilka przykładów przydatnych do użycia metryk.
+
+35
+00:02:07,189 --> 00:02:11,170
+Pochodzą one od Erica Riesa, autora książki The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Skróć czas wprowadzania na rynek nowych funkcji.
+
+37
+00:02:13,010 --> 00:02:16,980
+Bardzo ważne jest, aby móc jak
+
+38
+00:02:16,980 --> 00:02:19,560
+najszybciej wprowadzić nowe funkcje, aby zachwycić klientów.
+
+39
+00:02:19,560 --> 00:02:21,750
+Zwiększenie ogólnej dostępności produktu.
+
+40
+00:02:21,750 --> 00:02:25,300
+Nie ma znaczenia, jakie nowe funkcje wprowadzasz, jeśli produkt nie jest dostępny
+
+41
+00:02:25,300 --> 00:02:27,840
+dla klientów, aby z nich korzystać.
+
+42
+00:02:27,840 --> 00:02:30,440
+Skróć czas potrzebny na wdrożenie wydania oprogramowania.
+
+43
+00:02:30,440 --> 00:02:34,866
+Jest to część pierwszej metryki, ale koncentruje się na wdrożeniu, gdy wydanie będzie gotowe do
+
+44
+00:02:34,866 --> 00:02:35,866
+wysyłki.
+
+45
+00:02:36,173 --> 00:02:40,640
+Zwiększ odsetek defektów wykrytych podczas testowania przed produkcją.
+
+46
+00:02:40,640 --> 00:02:44,630
+Bardzo ważne jest, aby wykryć wady tak wcześnie, jak to możliwe.
+
+47
+00:02:44,630 --> 00:02:49,340
+Innym sposobem spojrzenia na to jest zmniejszenie wad na poziomie produkcyjnym.
+
+48
+00:02:49,340 --> 00:02:52,120
+Bardziej efektywne wykorzystanie infrastruktury sprzętowej.
+
+49
+00:02:52,120 --> 00:02:54,390
+Wpływa to bezpośrednio na koszt sprzedanych towarów.
+
+50
+00:02:54,390 --> 00:02:59,200
+Jeśli zmniejszysz koszty, oznacza to większy zysk, więc efektywne wykorzystanie zasobów, które już
+
+51
+00:02:59,200 --> 00:03:02,690
+posiadasz, jest czymś, co możesz mierzyć i na podstawie których działasz.
+
+52
+00:03:02,690 --> 00:03:06,690
+Szybkie dostarczanie wydajności i opinii użytkowników menedżerowi produktu.
+
+53
+00:03:06,690 --> 00:03:11,416
+Posiadanie informacji, gdy ma to znaczenie, jest ważne dla podejmowania świadomych decyzji.
+
+54
+00:03:12,546 --> 00:03:18,530
+Podczas swojego wystąpienia w 2017 roku zatytułowanym „Tools Won't Fix Your Broken DevOps” Nicole Forsgren
+
+55
+00:03:18,530 --> 00:03:22,470
+zidentyfikowała, co uważa za cztery najważniejsze wskaźniki, które można zastosować.
+
+56
+00:03:22,470 --> 00:03:24,660
+Pierwszy to średni czas realizacji.
+
+57
+00:03:24,660 --> 00:03:28,300
+Ile czasu zajmuje, zanim pomysł dostanie się do produkcji?
+
+58
+00:03:28,300 --> 00:03:32,290
+Od momentu, gdy Twój interesariusz poprosi o nową funkcję, ile czasu zajmuje,
+
+59
+00:03:32,290 --> 00:03:34,710
+aby ta funkcja trafiła w ich ręce?
+
+60
+00:03:34,710 --> 00:03:36,500
+Drugi to częstotliwość uwalniania.
+
+61
+00:03:36,500 --> 00:03:38,420
+Jak szybko możesz uwolnić rzeczy?
+
+62
+00:03:38,420 --> 00:03:41,500
+Mam nadzieję, że tak szybko, jak potrzebujesz i nie wcześniej.
+
+63
+00:03:41,500 --> 00:03:46,640
+Nie chcesz być zakłócany przez konkurenta i potrzebujesz dużo czasu, aby odpowiedzieć.
+
+64
+00:03:46,640 --> 00:03:49,070
+Trzeci to wskaźnik awarii zmian.
+
+65
+00:03:49,070 --> 00:03:52,120
+Kiedy wypychasz rzeczy, jak często zawodzą?
+
+66
+00:03:52,120 --> 00:03:56,900
+Chcesz mieć pewność, że chociaż możesz wydawać szybciej, zmiany nie zawod
+
+67
+00:03:56,900 --> 00:03:58,240
+zą podczas ich wdrażania.
+
+68
+00:03:58,240 --> 00:04:02,570
+Prędkość nie ma znaczenia, jeśli destabilizuje system.
+
+69
+00:04:02,570 --> 00:04:04,870
+Po czwarte, oznacza czas na powrót do zdrowia.
+
+70
+00:04:04,870 --> 00:04:08,460
+Jak długo trwa, gdy coś nie wyzdrowieje po awarii?
+
+71
+00:04:08,460 --> 00:04:13,330
+Zamiast martwić się średnim czasem do porażki, chcesz być odporny na porażkę
+
+72
+00:04:13,330 --> 00:04:16,250
+i szybko odzyskać siły, gdy to nastąpi.
+
+73
+00:04:16,250 --> 00:04:20,910
+W tym filmie dowiedziałeś się, że wskaźniki próżności mogą być atrakcyjne na pierwszy rzut oka, ale oferują
+
+74
+00:04:20,910 --> 00:04:23,323
+ograniczone praktyczne spostrzeżenia. Met@@
+
+75
+00:04:23,323 --> 00:04:28,800
+ryki, które można zastosować, zapewniają znaczące sposoby pomiaru procesu i pracy w osiąganiu celów. Met@@
+
+76
+00:04:28,800 --> 00:04:34,889
+ryki wykonalne DevOps obejmują średni czas realizacji, częstotliwość wydania, wskaźnik awarii zmian
+
+77
+00:04:34,889 --> 00:04:36,868
+i średni czas do odzyskania.

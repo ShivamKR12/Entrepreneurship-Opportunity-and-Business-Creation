@@ -1,0 +1,76 @@
+Welcome back. Earlier, you checked out an example
+design critique session. Then we discussed some
+strategies about how to take feedback and use it to generate action items to
+improve your designs. In this video, I'll
+use the feedback from the design critique to make
+a few updates to my mockups. As a reminder, here are the five items I decided
+to take action on: Create more screens for the dog selection part
+of the user flow. Make sure the buttons are
+the same heights and widths. Review the placement
+of the buttons. Iterate on icon designs across
+the top of the screen. And check if the color contrast passes accessibility standards. Let's get started with
+the first action item, which is creating
+more screens for the dog selection part
+of the user flow. As you might remember, Salvador asked what the user
+experience would entail, if the user has only one dog. To address this, I iterated
+on my designs right away. I created alternative
+versions of a few screens that show the user flow
+for single dog owners. Let me show you one of them. Before, on the book
+appointments screen, there were three dog names listed and the user had to
+select at least one. Now, my new additional screens, like this one, show only one dog name, and it's
+automatically selected. This will save the user time. Now, onto the second action item: Make sure the buttons are
+the same heights and widths. I did a detailed check
+of every button of the schedule a dog
+walker user flow in Figma. Almost all of the buttons were the same heights and
+widths except for one. So I made a quick adjustment. The third action item was to review the placement
+of the buttons. The good news is that all
+of my related buttons, like the "Next" button,
+were already at the same x and
+y-axis of the grid. You might be wondering
+how I check this. To check for placement in Figma, I can click on a button
+like the "Next" button and check the right-side panel to see where it's positioned
+on the screen. The "Next" button should have an x value of 16
+and y value of 8 to indicate that the button is in the same place
+across screens. The fourth action item
+was to iterate on the three icon designs across
+the top of the screen. Shabi suggested that I review these icons because
+it looked a bit busy. I did a few rounds of
+iteration on this part of my mockup to figure out how
+to address this feedback. Keep in mind that some of
+the feedback you might receive can take time to
+implement in your designs, but that's just part
+of the process. In the earlier
+version of my design, the three icons across the top of the screen
+were each surrounded by a circle and had accompanying text
+labels beneath them. Now, the icon stand alone without circles and without
+accompanying text labels. This new iteration of my design looks cleaner and less busy. Finally, the fifth action item was to check the shade
+of orange that's used throughout my
+design to see if the color contrast passes
+accessibility standards. WebAIM, which stands for
+Web Accessibility in Mind, allows you to check the contrast between two colors and
+compare them against WCAG, or the Web Content Accessibility
+Guidelines' standards. After checking the color
+contrast on WebAIM, I decided to use
+a darker shade of orange for the color
+palette in my app. This darker shade passes
+AAA accessibility, so it's a more inclusive
+choice for app users. The suggested hex value
+for the updated orange is D53E0B. I'll make this change to the buttons in all
+screens of my mockup. For example, you can see the
+change in the color from a lighter shade of orange to a darker shade on
+the buttons here. I'll also change the color to this darker shade of orange
+in my sticker sheet, to save myself time
+in the future. I'll update the color
+of the buttons, icons, the review
+stars, and text. Here's a pro tip.
+You don't need to change the color of each
+button individually. If you hold and
+drag your cursor to select all of the buttons and
+icons in the sticker sheet, you can simply change the
+color in the right-side panel. Look for the header
+called "Selection colors" and edit your style color. Okay, we've made it through the five action items from the design critique
+session feedback. And with that, you've learned
+how to take feedback from a design critique
+session and use it to make practical changes to
+your designs in Figma. Now it's your turn to iterate on your own mockups
+based on feedback.

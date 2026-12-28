@@ -1,0 +1,255 @@
+1
+00:00:00,730 --> 00:00:02,940
+Tekrar hoş geldiniz, bu modül beşinci.
+
+2
+00:00:04,700 --> 00:00:08,960
+Şimdiye kadar müşteri segmenti,
+
+3
+00:00:08,960 --> 00:00:13,490
+değer önerileri, kanallar ve müşteri ilişkileri ile ilgili kararlarımızı aldık.
+
+4
+00:00:14,830 --> 00:00:19,116
+Şimdi, beş ve altı numaralı yapı taşlarına dönüyoruz.
+
+5
+00:00:19,116 --> 00:00:21,357
+Gelir Akışları ve Temel Kaynaklar.
+
+6
+00:00:26,282 --> 00:00:31,836
+Temel düzeyde, gelir akışları yapı taşı
+
+7
+00:00:31,836 --> 00:00:38,020
+soruyu cevaplamaya çalışır, müşteri segmenti hangi değer veya fiyat için ödemeye istekli olacak?
+
+8
+00:00:38,020 --> 00:00:43,468
+Fiyatlandırma stratejinizi belirlemek için kullanılan bu yaygın teknikler, sabit liste
+
+9
+00:00:43,468 --> 00:00:47,468
+fiyatlandırması, indirimli fiyatlandırma, genellikle yüksek başladığınız yerdir.
+
+10
+00:00:47,468 --> 00:00:52,300
+Ve belki de, erken müşterileri çekmek için önemli indirimler sunun.
+
+11
+00:00:52,300 --> 00:00:56,030
+Hacme bağlı fiyatlandırma ve pazara bağlı fiyatlandırma.
+
+12
+00:00:57,230 --> 00:01:02,460
+Gelir akışlarının iki ana kategorisi,
+
+13
+00:01:02,460 --> 00:01:09,610
+amazon.com'da bir araba veya başka bir şey satın aldığınızda ve yinelenen gelirlerde olduğu gibi işlem gelirlerini içerir.
+
+14
+00:01:09,610 --> 00:01:14,790
+Bunların iyi örnekleri abonelik ücretleridir, kullanım ücretleri ve lisans ücretleri.
+
+15
+00:01:17,380 --> 00:01:21,740
+Daha sonra,
+
+16
+00:01:21,740 --> 00:01:23,510
+değer önerilerimizi oluşturmak ve sunmak için gereken temel kaynakları belirlememiz gerekiyor.
+
+17
+00:01:25,910 --> 00:01:30,250
+Ana anahtar kaynak türleri fiziksel kaynakları içerir.
+
+18
+00:01:31,400 --> 00:01:35,930
+Bu kategori, makineler, tesisler,
+
+19
+00:01:35,930 --> 00:01:41,270
+depolar, araçlar veya satış noktası sistemleri gibi fiziksel varlıkları içerir.
+
+20
+00:01:43,720 --> 00:01:46,740
+Bir sonraki kategori insan ve entelektüel.
+
+21
+00:01:48,380 --> 00:01:52,560
+Bugün hemen hemen her işletme insan kaynağına ihtiyaç duyuyor ve
+
+22
+00:01:52,560 --> 00:01:56,510
+bunlar yeni bilgi yoğun pazarımızda en kritik öneme sahip.
+
+23
+00:01:58,320 --> 00:02:03,936
+Entelektüel kaynaklar genellikle markalaşmanızı,
+
+24
+00:02:03,936 --> 00:02:07,770
+bazen entelektüel sermaye olarak da adlandırılan özel bilginizi içerir.
+
+25
+00:02:07,770 --> 00:02:11,116
+Entelektüel kaynakların diğer örnekleri patentlerdir.
+
+26
+00:02:11,116 --> 00:02:13,430
+Ve tabii ki, müşteri veritabanınız.
+
+27
+00:02:15,042 --> 00:02:19,358
+Ve son ama kesinlikle en az değil, finansal kaynaklar.
+
+28
+00:02:19,358 --> 00:02:24,958
+İş modellerinin çoğunluğu
+
+29
+00:02:24,958 --> 00:02:30,158
+, nakit dahil olmak üzere kaynakların bir kombinasyonundan gelen önemli finansal kaynaklar gerektirir., bir bankadan kredi limitleri ve
+
+30
+00:02:30,158 --> 00:02:34,399
+belki, yatırımlar karşılığında hisse senedi opsiyonları sunmak.
+
+31
+00:02:34,399 --> 00:02:39,190
+Ve birçok yeni işletme için, finansal kaynaklar genellikle
+
+32
+00:02:39,190 --> 00:02:42,277
+kendi varlıklarınızdan ve bazen aileniz ve arkadaşlarınızla gelir.
+
+33
+00:02:47,318 --> 00:02:49,935
+İş modeli kampüs projem için,
+
+34
+00:02:49,935 --> 00:02:55,020
+gelir akışlarının iki ana kaynaktan geleceğini düşünüyorum.
+
+35
+00:02:56,120 --> 00:03:01,440
+İlk, ebeveynlerin
+
+36
+00:03:01,440 --> 00:03:05,340
+oğulları veya kızları için kariyere hazırlık mobil öğrenme programını satın alacakları kişi başına ücret işlemleri.
+
+37
+00:03:06,890 --> 00:03:12,004
+Çevrimiçi oyunlaştırılmış program,
+
+38
+00:03:12,004 --> 00:03:16,947
+kazanan bir kariyer planının nasıl geliştirileceği ve uygulanacağı konusunda yaklaşık 15 saatlik derinlemesine eğitim sunacaktır.
+
+39
+00:03:16,947 --> 00:03:22,095
+Sabit liste fiyatının kişi
+
+40
+00:03:22,095 --> 00:03:26,746
+başına 195 ila 395 dolar arasında değişeceğini düşünüyoruz.
+
+41
+00:03:26,746 --> 00:03:32,636
+İkinci gelir kaynağı kurumsal sponsorluklar olabilir.
+
+42
+00:03:38,334 --> 00:03:42,441
+Gençler için yüksek kaliteli kariyer planlama programlarına duyulan ihtiyaca derinden inanan kurumsal sponsorları
+
+43
+00:03:42,441 --> 00:03:46,906
+çekebilirsek, kişi başı ücret kişi başına 195 dolara yakın olacaktır.
+
+44
+00:03:46,906 --> 00:03:49,239
+Kurumsal sponsorları
+
+45
+00:03:49,239 --> 00:03:51,970
+çekemezsek, kişi başı ücret 395'e yakın olabilir.
+
+46
+00:03:51,970 --> 00:03:57,551
+Temel kaynaklarla,
+
+47
+00:03:57,551 --> 00:04:03,915
+doğada öncelikle insan ve entelektüel olacağımızı tahmin ediyorum.
+
+48
+00:04:03,915 --> 00:04:08,754
+Entelektüel kaynak,
+
+49
+00:04:08,754 --> 00:04:13,592
+oyunlaştırma ve
+
+50
+00:04:13,592 --> 00:04:14,758
+çevrimiçi öğrenmede en iyi uygulamalar kullanılarak tasarlanmış yüksek kaliteli mobil öğrenme platformlarına erişmeyi içerecektir..
+
+51
+00:04:17,797 --> 00:04:22,510
+İnsan kaynakları, üniversitenin
+
+52
+00:04:22,510 --> 00:04:24,695
+proje için uygun hale getirdiği profesyonellerden oluşan ekipler olacaktır.
+
+53
+00:04:24,695 --> 00:04:30,010
+Ek olarak, davaya katılmak için sertifikalı kariyer planlama koçlarını işe almak.
+
+54
+00:04:34,238 --> 00:04:36,095
+Şimdi sıra senin.
+
+55
+00:04:36,095 --> 00:04:40,274
+Modül beş ödeviniz hatırladığınız gibi,
+
+56
+00:04:40,274 --> 00:04:45,424
+işiniz
+
+57
+00:04:45,424 --> 00:04:50,088
+soruyu cevaplayarak tartışma grubuna katılmak, Proving It başlıklı
+
+58
+00:04:50,088 --> 00:04:54,579
+animasyon videosunu izlerken öğrendiğim en önemli şey nedir?
+
+59
+00:04:54,579 --> 00:04:57,060
+Ardından, iki uygulama ödevi vardır.
+
+60
+00:04:58,290 --> 00:05:01,000
+Fikrinizi göz önünde bulundurarak,
+
+61
+00:05:01,000 --> 00:05:05,430
+gelir akışlarınızı ve temel kaynaklarınızı belirleyin ve tanımlayın.
+
+62
+00:05:06,590 --> 00:05:12,010
+Sonra tıpkı benim yaptığım gibi, kararlarınızı iş modeli tuvalinize ekleyin.
+
+63
+00:05:12,010 --> 00:05:15,880
+Ve bu arada, tebrikler, programın yarısından fazlasındasın.
+
+64
+00:05:17,040 --> 00:05:21,040
+Altıncı modülün başında tekrar bir araya geleceğiz.

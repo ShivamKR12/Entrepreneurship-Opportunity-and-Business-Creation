@@ -1,0 +1,459 @@
+1
+00:00:01,275 --> 00:00:06,307
+Ebben a videóban szeretnék beszélni az alternatívák létrehozásának és összehasonlításának erejéről.
+
+2
+00:00:06,307 --> 00:00:08,723
+És ehhez meg fogok osztani velem néhány kutatást,
+
+3
+00:00:08,723 --> 00:00:13,572
+amelyet Steven Dow posztdoktori tudósként végzett a Stanford Egyetemen.
+
+4
+00:00:14,741 --> 00:00:18,340
+Tervezéskor érdemesebb a minőséget keresni, és meg
+
+5
+00:00:18,340 --> 00:00:21,940
+próbálni a lehető legjobb dizájnt előállítani?
+
+6
+00:00:21,940 --> 00:00:29,131
+Vagy van értelmesebb először a mennyiséget keresni, mint a tanulás és megértés útjaként?
+
+7
+00:00:29,131 --> 00:00:34,967
+Van egy történet, amelyet Bayles és Orland mesélt el egy művészettanárról, aki felosztja
+
+8
+00:00:34,967 --> 00:00:37,046
+az osztályt, és azt mondja az osztály egyik felének:
+
+9
+00:00:37,046 --> 00:00:42,779
+„Kizárólag a legjobb dolog minősége alapján fogsz osztályozni.”
+
+10
+00:00:42,779 --> 00:00:44,557
+Azt mondja az osztály másik felének:
+
+11
+00:00:44,557 --> 00:00:48,281
+„Az elkészített dolgok mennyisége alapján fogsz osztályozni.
+
+12
+00:00:48,281 --> 00:00:52,446
+Nem számít, mennyire jó, csak az számít, hogy mennyit keresel.” És
+
+13
+00:00:52,446 --> 00:00:57,799
+ez a tanár azt találta, hogy miközben a mennyiségi csoport elfoglalta a munkánkat -
+
+14
+00:00:57,799 --> 00:00:59,842
+és tanulta a hibáikból -, a
+
+15
+00:00:59,842 --> 00:01:02,613
+minőségcsoport elméletezés mellett ült, és a nap végén alig volt mit
+
+16
+00:01:02,613 --> 00:01:07,705
+mutatniuk erőfeszítéseikről, mint grandiózus elméletek és halott agyaghalmok.
+
+17
+00:01:07,705 --> 00:01:14,096
+Tehát ez némi intuíciót ad nekünk, hogy sok alternatíva gyors előállításának nagy értéke van.
+
+18
+00:01:14,096 --> 00:01:19,095
+És hogy ezt tovább vizsgáljuk, Steven és én megkértük az embereket, hogy tojáscsökkentő eszközöket hozzanak létre.
+
+19
+00:01:19,095 --> 00:01:21,096
+Lehet, hogy ezt akkor csináltad, amikor középiskolás voltál.
+
+20
+00:01:21,096 --> 00:01:23,898
+Ha nem tette meg, nagyon szórakoztató, és azt javaslom, hogy próbálja ki.
+
+21
+00:01:23,898 --> 00:01:25,708
+És amit tehet
+
+22
+00:01:25,708 --> 00:01:30,286
+sz egy tojáscsökkentő készülékkel, az az, hogy olyan berendezést épít, amely megvédi a tojást az eséstől.
+
+23
+00:01:30,286 --> 00:01:36,432
+Itt dobtunk ki egyet a harmadik emeleti irodai ablakomból, és íme, a tojás életben marad.
+
+24
+00:01:36,432 --> 00:01:42,083
+És egy csomó embert teszteltünk ennek a kialakításnak ellentétben, és az emberek mindenféle cuccsal találnak ki.
+
+25
+00:01:42,083 --> 00:01:47,588
+Jó ötletekkel, rossz ötletekkel, kreatív megoldásokkal és igazán képzeletlenekkel állnak elő.
+
+26
+00:01:47,588 --> 00:01:50,460
+És egy igazán érdekes dolog az, hogy
+
+27
+00:01:50,460 --> 00:01:58,479
+összességében az emberek gyakran korán választanak egy ötletet, és kárára ragaszkodnak hozzá.
+
+28
+00:01:58,479 --> 00:02:02,582
+És itt van egy pár résztvevő, aki erről a tapasztalatról beszél.
+
+29
+00:02:02,582 --> 00:02:07,395
+(Nem, nem tudom, valamilyen oknál fogva ez az... úgy tűnik,
+
+30
+00:02:07,395 --> 00:02:12,163
+hogy ez az egyetlen ötlet, mivel egy platformra van szükség, és ha lehetséges, az anyagokkal fog párnázni.
+
+31
+00:02:12,163 --> 00:02:14,286
+Én... nem látok semmilyen más módot.
+
+32
+00:02:14,286 --> 00:02:18,331
+>> Nem vagyok túl jó gondolkodó,
+
+33
+00:02:18,331 --> 00:02:21,977
+szóval csak egy ötletem volt, és megpróbáltam működni.
+
+34
+00:02:21,977 --> 00:02:27,512
+>> Valahogy az egész ejtőernyős ötlettel jártam, és azzal, ami az elejétől fogva volt. Szóval.
+
+35
+00:02:27,512 --> 00:02:33,249
+>> Ez a legjobb megközelítés egy ilyen tervezéshez.)
+
+36
+00:02:34,172 --> 00:02:38,970
+Amit itt látunk, az egy példa arra, amit Karl Duncker „funkcionális rögzítésnek” nevezett.
+
+37
+00:02:38,970 --> 00:02:44,585
+Számos kísérletében, amelyeket az 1940-es években végzett, a következő feladatokat adott az embereknek:
+
+38
+00:02:44,585 --> 00:02:50,103
+„Rögzítse a gyertyát a falhoz úgy, hogy egyik viasz sem csepegjen az asztalra.”
+
+39
+00:02:50,103 --> 00:02:53,352
+Az emberek tíz, húsz százaléka rájött.
+
+40
+00:02:53,352 --> 00:03:03,245
+Szánj egy percet, és nézd meg, tud-e kitalálni.
+
+41
+00:03:03,245 --> 00:03:07,665
+A megoldás - ahogy néhányuknak megvan, de lefogadom,
+
+42
+00:03:07,665 --> 00:03:13,495
+hogy sokan nem - az, hogy elveszik a dobozt, amelyben a csapokat tartják, és azt a gyertya tartályaként használják.
+
+43
+00:03:13,495 --> 00:03:16,619
+Ez megvédi a viaszt az asztalra való csepegtetéstől.
+
+44
+00:03:16,619 --> 00:03:24,239
+És ami ebben az érdekes, hogy mivel a csapok egy dobozban vannak, nem látjuk a dobozt.
+
+45
+00:03:24,239 --> 00:03:29,640
+Ha pontosan ugyanazt a beállítást adjuk meg az embereknek, ahol a csapok a dobozon kívül vannak,
+
+46
+00:03:29,640 --> 00:03:33,851
+hirtelen a doboz nyilvánvalóan elérhetővé válik erőforrásként,
+
+47
+00:03:33,851 --> 00:03:37,074
+és szinte mindenki pontosan ugyanazt a problémát oldja meg.
+
+48
+00:03:37,074 --> 00:03:39,463
+Tehát Stephen és én elindultunk, és
+
+49
+00:03:39,463 --> 00:03:44,788
+megpróbáltuk kitalálni, hogy bővíthetünk-e az emberek tervezési folyamatát, hogy több alternatívát fedezjenek fel.
+
+50
+00:03:44,788 --> 00:03:49,533
+És az egyik dolog, amit tettünk, az az, hogy arra kényszerítettük az embereket, hogy párhuzamosan több alternatívát találjanak ki.
+
+51
+00:03:49,533 --> 00:03:52,162
+Ezt párhuzamos prototípusnak nevezz
+
+52
+00:03:52,162 --> 00:03:58,653
+ük, és ebben a tanulmányban az emberek grafikus hirdetéseket terveztek az internetre.
+
+53
+00:03:58,653 --> 00:04:01,509
+Tehát két feltétel egyikébe fogjuk helyez
+
+54
+00:04:01,509 --> 00:04:07,824
+ni az embereket: vagy soros állapotban leszel, ahol iteratív módon hat prototípust hozunk létre az elejétől a végéig;
+
+55
+00:04:07,824 --> 00:04:13,635
+vagy párhuzamos állapotban, ahol három alternatívát hozunk létre, visszajelzést kapsz, még kettőt készítsünk, vissz
+
+56
+00:04:13,635 --> 00:04:16,080
+ajelzést kapsz, majd végsőt készítsünk. T@@
+
+57
+00:04:16,080 --> 00:04:20,834
+isztázzam, hogy a rendelkezésre álló idő mindkét körülmények között pontosan azonos volt,
+
+58
+00:04:20,834 --> 00:04:24,506
+és mindkét körülmények között az emberek pontosan ugyanolyan mennyiségű visszajelzést kaptak.
+
+59
+00:04:24,506 --> 00:04:27,631
+Az egyetlen különbség az, hogy mikor és hogyan kapták meg.
+
+60
+00:04:29,354 --> 00:04:33,709
+És ismét az emberek mindenféle dolgot találnak elő: kreatív ötletekkel és zűrös ötletekkel,
+
+61
+00:04:33,709 --> 00:04:41,923
+jól kivitelezve és rosszul kivitelezve, és összességében a webes elemzések segítségével meg tudjuk mérni
+
+62
+00:04:41,923 --> 00:04:46,617
+azt a kattintási arányt, amelyre az emberek rákattintottak ezekre a hirdetésekre.
+
+63
+00:04:46,617 --> 00:04:52,580
+És így, az elmúlt években, több millió hirdetést mutattunk be az interneten. Összességé@@
+
+64
+00:04:52,580 --> 00:04:57,868
+ben azt látjuk, hogy azok a résztvevők, akik párhuzamos tervezési gyógyszert kaptak -
+
+65
+00:04:57,868 --> 00:05:02,806
+akik kénytelenek voltak párhuzamosan több alternatívát létrehozni - magasabb a kattintási arány:
+
+66
+00:05:02,806 --> 00:05:07,168
+az általuk létrehozott hirdetésekre többet kattintottak, mint a sorozatú hirdetésekre.
+
+67
+00:05:07,168 --> 00:05:13,247
+És nem csak ez, de azok az emberek, akik rákattintottak ezekre a hirdetésekre, majd elmentek a webhelyre, később sokkal
+
+68
+00:05:13,247 --> 00:05:16,329
+több időt töltöttek ezen a webhelyen,
+
+69
+00:05:16,329 --> 00:05:21,500
+és ez azt mondja nekünk, hogy a megfelelő embereket juttatjuk el ezekhez a hirdetésekhez.
+
+70
+00:05:22,039 --> 00:05:27,799
+Szakértőink is voltak - mind a hirdetési szakemberek, mind a weboldal ügyfelei -
+
+71
+00:05:27,799 --> 00:05:34,171
+értékelték a hirdetések minőségét, és a szakértők a párhuzamos hirdetések minőségét is magasabbnak értékelték.
+
+72
+00:05:34,171 --> 00:05:38,720
+Aztán a hirdetéseket egy tömeg online értékelte a hirdetések sokfélesége miatt.
+
+73
+00:05:38,720 --> 00:05:42,592
+És azt látjuk, hogy a párhuzamos állapotban lévő hirdetések is változatosabbak.
+
+74
+00:05:44,330 --> 00:05:48,625
+És miért hoz jobb eredményeket a párhuzamos megközelítés?
+
+75
+00:05:49,379 --> 00:05:53,754
+Azt hiszem, az egyik fontos dolog, amit több alternatíva párhuzamos létrehozása tesz,
+
+76
+00:05:53,754 --> 00:05:56,904
+az, hogy elválasztja az egódat attól a dologtól, amit létrehozol.
+
+77
+00:05:56,904 --> 00:06:02,655
+Ha csak egy öt
+
+78
+00:06:02,655 --> 00:06:06,412
+letem
+
+79
+00:06:12,150 --> 00:06:18,083
+van, és te kritizálod, akkor ezt visszajelzésként fogom kezelni rólam; míg ha több különböző elképzelésem van, és kritikát kapok róluk, látom, hogy visszajelzést kapunk az ötletekről, nem pedig népszavazás, automatikusan, több alternatí
+
+80
+00:06:18,083 --> 00:06:23,213
+va létrehozásával, az emberek inspirálódnak arra, hogy összehasonlítsák az alkotásukat, és megpróbálják átadni azt, amit egy tervezésből folytatnak előre.
+
+81
+00:06:24,029 --> 00:06:27,173
+És ezt az átvitelt sokféle tartományban látjuk.
+
+82
+00:06:27,173 --> 00:06:30,847
+Például Dedre Gentner üzleti tárgyalásokról szóló kutatásában azt
+
+83
+00:06:30,847 --> 00:06:34,524
+mondta, hogy a résztvevők üzleti iskol
+
+84
+00:06:34,524 --> 00:06:40,286
+ai eseteket olvassák el, és vagy azt kérte, hogy az emberek egyenként olvassák el az eseteket, és mindegyikre gondolkodjanak,
+
+85
+00:06:40,286 --> 00:06:44,555
+vagy azt kérte, hogy az emberek egyszerre kettőt olvassák el és összehasonlítsák őket.
+
+86
+00:06:44,555 --> 00:06:49,219
+És azt találta, hogy ha az emberek két esetet hasonlítanak össze -
+
+87
+00:06:49,219 --> 00:06:53,057
+hogy ellentétesse őket és láthatják a hasonlóságokat -
+
+88
+00:06:53,057 --> 00:06:58,804
+háromszorosára nőtt a bölcsesség mennyisége, amelyet ezekből az
+
+89
+00:06:58,804 --> 00:07:04,506
+esetekből kijuttatni tudtak és új tárgyalási feladatra átvinni.
+
+90
+00:07:04,506 --> 00:07:10,410
+Tehát ebből kiderült, hogy talán van néhány nagy előnye a több alternatíva létrehozásának,
+
+91
+00:07:10,410 --> 00:07:13,980
+különösen a tervezőcsapatok számára, és nem csak az egyéni tervezéshez.
+
+92
+00:07:13,980 --> 00:07:18,925
+Tehát a következő kísérlet, amelyet elvégeztünk, több alternatíva megosztását vizsgálta.
+
+93
+00:07:20,064 --> 00:07:23,846
+Ugyanaz az alapötlet - ezúttal új ügyfelünk van.
+
+94
+00:07:23,846 --> 00:07:27,048
+És az emberek vagy hoznak létre és osztanak meg többet, hoznak létre többszöröket és megoszt
+
+95
+00:07:27,048 --> 00:07:29,423
+ják a legjobbakat,
+
+96
+00:07:29,423 --> 00:07:32,319
+vagy csak egyet hoznak létre és osztanak meg. A
+
+97
+00:07:32,319 --> 00:07:35,758
+résztvevők rengeteg különböző dizájnnal álltak elő.
+
+98
+00:07:35,758 --> 00:07:37,781
+És láthatja, hogy a
+
+99
+00:07:37,781 --> 00:07:42,327
+„többszörös megosztás” feltétel drasztikusan felülmúlja a másik két feltételt.
+
+100
+00:07:42,327 --> 00:07:48,257
+Tehát a több terv létrehozásának és megosztásának lehetősége különösen jelentős előnyökkel jár a csapatok számára.
+
+101
+00:07:48,257 --> 00:07:50,826
+És ennek számos oka van.
+
+102
+00:07:50,826 --> 00:07:55,117
+Különösen szeretnék rámutatni egyet, ami a csoportos kapcsolat növekedése.
+
+103
+00:07:55,117 --> 00:07:59,745
+Amikor megkérdeztük az embereket, hogy mit éreznek csapattársukkal kapcsolatban, mind a feladat előtt, mind után, mind
+
+104
+00:07:59,745 --> 00:08:06,784
+a létrehozási és megosztási körülmények között, az emberek rosszabbul érezték magukat a csapattársaikkal kapcsolatban - az
+
+105
+00:08:06,784 --> 00:08:13,907
+egyetlen tervezési megközelítés ellenségeskedést és ellenségeskedést hozhat létre a csapattársak között -
+
+106
+00:08:13,907 --> 00:08:19,404
+míg több terv készítésekor és megosztásakor az emberek utána jobban érezték magukat csapattársaikkal kapcsolatban. A
+
+107
+00:08:20,465 --> 00:08:25,290
+több design megosztásának egyik fontos előnye, mind a felhasználókkal, mind a tervezőkkel, az,
+
+108
+00:08:25,290 --> 00:08:30,898
+hogy az alternatívák szókincset biztosítanak a lehetséges tervek helyéről való beszélgetéshez.
+
+109
+00:08:30,898 --> 00:08:35,072
+Ahogy Tohidi és munkatársai kimutatták, ez különösen értékes lehet a felhasználók számára,
+
+110
+00:08:35,072 --> 00:08:38,220
+mivel a felhasználók nem tudják, mi a lehetséges tervek területe.
+
+111
+00:08:38,220 --> 00:08:42,407
+És így több alternatíva adja ezt a szókincset.
+
+112
+00:08:43,268 --> 00:08:46,559
+Remélem, hogy a mai előadás megadta Önö
+
+113
+00:08:46,559 --> 00:08:49,490
+knek azokat a fogalmi eszközöket, amelyek alapján miért érdemes sokféle alternatívát létrehozni.
+
+114
+00:08:49,490 --> 00:08:53,302
+És remélem, hogy ez nagyon hasznos lesz az Ön számára a tervezési projektek során.
+
+115
+00:08:53,302 --> 00:08:56,640
+Találkozunk legközelebb.

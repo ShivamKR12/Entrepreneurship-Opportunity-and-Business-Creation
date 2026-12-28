@@ -1,0 +1,883 @@
+1
+00:00:01,840 --> 00:00:04,200
+Hej, jag heter Shlomo Maital,
+
+2
+00:00:04,200 --> 00:00:09,450
+välkommen tillbaka till Cracking the Creativity Code del Two, Delivering Ideas.
+
+3
+00:00:09,450 --> 00:00:11,480
+Vi går till vår verktygslåda, och
+
+4
+00:00:11,480 --> 00:00:16,700
+vi kommer att öppna den, och dyker upp verktyg nummer åtta.
+
+5
+00:00:16,700 --> 00:00:21,070
+Verktyg nummer åtta är ett viktigt verktyg, det har att göra med kartläggningsrisk.
+
+6
+00:00:22,430 --> 00:00:27,590
+Kan du göra en visuell presentation av risken som din start står inför?
+
+7
+00:00:28,940 --> 00:00:29,780
+Vill vi göra det?
+
+8
+00:00:30,830 --> 00:00:33,840
+Vi vet att nystartade företag är riskabla affärer, men
+
+9
+00:00:33,840 --> 00:00:39,520
+vill vi verkligen visualisera den risken och skrämma våra investerare och skrämma
+
+10
+00:00:39,520 --> 00:00:45,390
+oss själva, och svaret är absolut, ja det gör vi.
+
+11
+00:00:45,390 --> 00:00:50,910
+Låt mig se om jag kan ge dig ett användbart verktyg som hjälper dig att kartlägga risker
+
+12
+00:00:50,910 --> 00:00:53,680
+och kartlägga det, hantera det och
+
+13
+00:00:53,680 --> 00:00:59,550
+kanske på vissa sätt till och med minska det.
+
+14
+00:00:59,550 --> 00:01:04,720
+Det finns ett uttryck på engelska, ett ordspråk, förvarnat är förarmat.
+
+15
+00:01:05,940 --> 00:01:09,760
+Om du på något sätt kan försöka förutse de dåliga saker som kan hända,
+
+16
+00:01:10,960 --> 00:01:16,250
+du kan vara mentalt och annars, beredd att hantera de dåliga sakerna.
+
+17
+00:01:17,290 --> 00:01:21,660
+Så ibland tror vi att när vi gör en presentation till en investerare, eller
+
+18
+00:01:21,660 --> 00:01:22,950
+de människor som vi vill anställa.
+
+19
+00:01:24,452 --> 00:01:29,850
+Vi är som någon som försöker hitta en kompis, en make.
+
+20
+00:01:29,850 --> 00:01:33,380
+Vi vill presentera den vackra sidan av vår personlighet och
+
+21
+00:01:33,380 --> 00:01:38,270
+inte några av de mörka sidorna, och det är ett felaktigt antagande.
+
+22
+00:01:38,270 --> 00:01:40,620
+Vi måste presentera verkligheten.
+
+23
+00:01:40,620 --> 00:01:43,991
+För investerare som är kunniga vanligtvis och mycket erfarna
+
+24
+00:01:43,991 --> 00:01:48,070
+vill de höra att vi är medvetna om alla risker som kan pågå,
+
+25
+00:01:48,070 --> 00:01:50,530
+som kan hända, alla dåliga saker som kan hända.
+
+26
+00:01:50,530 --> 00:01:56,860
+Vi vill se människor som är redo att hantera dessa saker även om det alltid,
+
+27
+00:01:56,860 --> 00:02:02,890
+alltid, finns saker som händer som helt enkelt inte kan förutses.
+
+28
+00:02:02,890 --> 00:02:06,960
+Så på vissa sätt är en startup som Rocky Horror Show.
+
+29
+00:02:06,960 --> 00:02:10,500
+Många läskiga och dåliga saker händer,
+
+30
+00:02:10,500 --> 00:02:15,190
+många av dem kan vi inte förutse, några av dem som vi kan, och
+
+31
+00:02:15,190 --> 00:02:20,240
+vi måste helt enkelt vara smidiga och motståndskraftiga och redo att hantera dem.
+
+32
+00:02:22,080 --> 00:02:25,190
+Så jag har framför mig en affärsplan, och
+
+33
+00:02:25,190 --> 00:02:29,220
+jag skulle vilja berätta historien om denna affärsplan.
+
+34
+00:02:29,220 --> 00:02:34,392
+Det skrevs i februari 2004 av en student vid Babson College,
+
+35
+00:02:34,392 --> 00:02:38,040
+Babson College är en privat högskola i förorten Boston.
+
+36
+00:02:39,420 --> 00:02:45,150
+Det betraktas som den främsta högskolan i grundutbildning i entreprenörskap,
+
+37
+00:02:45,150 --> 00:02:46,390
+har ett MBA-program.
+
+38
+00:02:47,760 --> 00:02:52,772
+James Poss som skrev affärsplanen med kollegor, vann en tävling,
+
+39
+00:02:52,772 --> 00:02:57,170
+[HOSTA] 20 000 dollar och en affärsplanstävling,
+
+40
+00:02:57,170 --> 00:03:00,990
+startade ett företag och verksamheten blev framgångsrik.
+
+41
+00:03:02,280 --> 00:03:06,440
+Han har gjort affärsplanen tillgänglig, men på ett mycket användbart sätt,
+
+42
+00:03:06,440 --> 00:03:12,050
+han har kommenterat den, och gick sedan tillbaka senare och sa vilka saker som var bra, vilka
+
+43
+00:03:12,050 --> 00:03:17,190
+var mindre bra, vilka lärdomar han lärde sig av erfarenhet som han kan dela
+
+44
+00:03:17,190 --> 00:03:22,080
+med oss när han läser denna fina prisvinnande affärsplan.
+
+45
+00:03:22,080 --> 00:03:29,080
+Spola framåt, jag var i Boston förra året, och var upphetsad när jag såg i Brookline,
+
+46
+00:03:29,080 --> 00:03:34,970
+en förort till Boston, produkten som James Poss företag kallade Sea Horse Power.
+
+47
+00:03:34,970 --> 00:03:36,870
+Jag såg själva produkten.
+
+48
+00:03:36,870 --> 00:03:40,710
+Det är en solskräpkomprimator.
+
+49
+00:03:40,710 --> 00:03:45,600
+Så på gatorna i Brookline ser du dessa iögonfallande typ av svarta
+
+50
+00:03:45,600 --> 00:03:48,730
+skräpbehållare, så de är faktiskt ganska attraktiva.
+
+51
+00:03:48,730 --> 00:03:51,796
+På toppen är en blank svart fotovoltaisk cell.
+
+52
+00:03:51,796 --> 00:03:55,020
+Så fotovoltaicellen laddar batteriet,
+
+53
+00:03:55,020 --> 00:04:00,220
+batteriet driver en elmotor, elmotorn komprimerar papperskorgen
+
+54
+00:04:00,220 --> 00:04:05,700
+till en fjärdedel av sin storlek, och så behöver du en fjärdedel av antalet
+
+55
+00:04:05,700 --> 00:04:10,780
+insamlingsresor med dieselsopbilar, vilket sparar miljön en hel del.
+
+56
+00:04:10,780 --> 00:04:13,430
+Och jag var så glad att se den här produkten eftersom
+
+57
+00:04:13,430 --> 00:04:18,170
+den indikerade att James Poss verksamhet verkligen är framgångsrik.
+
+58
+00:04:18,170 --> 00:04:23,010
+Nu är poängen jag vill göra här att denna prisvinnande affärsplan innehåller
+
+59
+00:04:23,010 --> 00:04:28,130
+ett detaljerat avsnitt om risk, och
+
+60
+00:04:28,130 --> 00:04:32,900
+författarna har varit mycket noga med att ange att
+
+61
+00:04:32,900 --> 00:04:36,630
+de är medvetna om alla olika saker som kan gå fel.
+
+62
+00:04:36,630 --> 00:04:40,830
+Så det finns operativa risker, försenad produktion,
+
+63
+00:04:40,830 --> 00:04:46,920
+leverantörerna levererar inte i tid, vi samlar inte in tillräckligt med kapital som vi planerat,
+
+64
+00:04:46,920 --> 00:04:51,080
+teknikrisk, maskinerna fungerar inte, tunga påsar,
+
+65
+00:04:51,080 --> 00:04:56,210
+läckande vätskor, dåligt väder, IP, immateriell egendom.
+
+66
+00:04:56,210 --> 00:05:00,060
+Företag bryter mot ditt patent, och du har inte pengar att stämma dem. Fackföreningar
+
+67
+00:05:01,110 --> 00:05:05,500
+, fackföreningar är inte glada när du måste göra en fjärdedel
+
+68
+00:05:05,500 --> 00:05:10,540
+av antalet resor med sopbilar som drivs av fackföreningsmedlemmar.
+
+69
+00:05:10,540 --> 00:05:13,650
+Medlemmar i Teamsters,
+
+70
+00:05:13,650 --> 00:05:17,300
+till exempel, avfallstransporter, som minskar deras intäkter.
+
+71
+00:05:17,300 --> 00:05:19,070
+De kommer inte att bli glada.
+
+72
+00:05:19,070 --> 00:05:22,910
+Så det finns en detaljerad lista här över alla operativa och
+
+73
+00:05:22,910 --> 00:05:25,580
+andra risker som kan gå fel i affärsplanen,
+
+74
+00:05:25,580 --> 00:05:31,150
+och poängen här är att detta borde vara en del av din egen personliga färdplan.
+
+75
+00:05:31,150 --> 00:05:33,530
+Det borde vara en del av din affärsplan.
+
+76
+00:05:33,530 --> 00:05:35,370
+Du måste kartlägga riskerna och
+
+77
+00:05:35,370 --> 00:05:39,040
+tänka på alla olika saker som kan gå fel.
+
+78
+00:05:39,040 --> 00:05:43,020
+Så, vad är din starts riskkarta?
+
+79
+00:05:43,020 --> 00:05:47,950
+Ta din idé och sedan ta reda på hur du ska göra den operativ,
+
+80
+00:05:47,950 --> 00:05:52,766
+leverera värdet till kunden, och du har använt verktygen hittills.
+
+81
+00:05:52,766 --> 00:05:57,525
+Vi har utvecklat sju verktyg, och detta är det åttonde, riskkartan,
+
+82
+00:05:57,525 --> 00:06:02,600
+listar de olika typerna av risker, operationer,
+
+83
+00:06:02,600 --> 00:06:07,181
+vad du gör för att producera värde, teknik, juridik, patent,
+
+84
+00:06:07,181 --> 00:06:13,680
+immateriell egendom, konkurrenter, regelverk, marknaden.
+
+85
+00:06:13,680 --> 00:06:17,725
+Så försök att uppskatta de dåliga saker som kan hända,
+
+86
+00:06:17,725 --> 00:06:24,650
+kanske med hjälp av någon scenarioanalys, berätta små historier om vad som kan gå fel.
+
+87
+00:06:24,650 --> 00:06:26,810
+Berätta historierna till dina lagkamrater, och
+
+88
+00:06:26,810 --> 00:06:31,830
+prata om vad du skulle göra för att hantera dem om de faktiskt hände, och
+
+89
+00:06:31,830 --> 00:06:36,840
+hur jag skulle vilja att du tänker på att göra detta är att skapa en riskkarta.
+
+90
+00:06:36,840 --> 00:06:41,146
+Så en riskkarta, och jag ska visa dig ett exempel på ett ögonblick, en riskkarta är en karta,
+
+91
+00:06:41,146 --> 00:06:43,600
+det är ett X, Y-diagram.
+
+92
+00:06:43,600 --> 00:06:53,600
+På X-axeln har du den troliga huven på att något händer,
+
+93
+00:06:53,600 --> 00:06:57,980
+och på Y-axeln har du påverkan, eller
+
+94
+00:06:57,980 --> 00:07:02,310
+den totala effekten av risken om det händer.
+
+95
+00:07:03,340 --> 00:07:07,570
+Y-axelns påverkan, X axel sannolikhet.
+
+96
+00:07:07,570 --> 00:07:11,680
+Så du kommer att ha något som är mycket troligt, men inte mycket påverkan, eller
+
+97
+00:07:11,680 --> 00:07:16,590
+något riktigt stor inverkan, men mycket osannolikt, men de saker du vill
+
+98
+00:07:16,590 --> 00:07:22,540
+tänka på är risker med hög sannolikhet med stor sannolikhet och stor inverkan.
+
+99
+00:07:22,540 --> 00:07:25,560
+Det är de vi verkligen vill kunna hantera.
+
+100
+00:07:27,170 --> 00:07:32,020
+Innan vi tittar på en faktisk riskkarta, Jag skulle vilja göra denna punkt.
+
+101
+00:07:32,020 --> 00:07:34,230
+Det är mycket svårt att hantera osäkerhet.
+
+102
+00:07:35,630 --> 00:07:39,650
+Osäkerhet är tillståndet att vara osäker på något.
+
+103
+00:07:39,650 --> 00:07:42,640
+Vi vet att dåliga saker händer, vi vet inte vad de är,
+
+104
+00:07:42,640 --> 00:07:47,692
+vi vet inte vad deras sannolikhet är, så i princip allt vi kan göra är att oroa oss.
+
+105
+00:07:47,692 --> 00:07:55,290
+Du måste omvandla osäkerhet om du är osäker på något till risk,
+
+106
+00:07:55,290 --> 00:08:01,220
+och risk är en sannolikhet för något som orsakar skada eller skada.
+
+107
+00:08:01,220 --> 00:08:03,460
+Det är ganska svårt att hantera osäkerhet.
+
+108
+00:08:03,460 --> 00:08:05,990
+Allt du kan göra är att oroa dig och oroa
+
+109
+00:08:05,990 --> 00:08:11,140
+dig, men du kan hantera risker, men för att göra det, vi måste ha några siffror.
+
+110
+00:08:11,140 --> 00:08:18,080
+Så hur förvandlar du osäkerhet, att vara osäker till risk, och vi gör det genom att
+
+111
+00:08:18,080 --> 00:08:23,300
+lista de dåliga saker som kan hända, och sedan tillhandahålla två siffror för varje.
+
+112
+00:08:23,300 --> 00:08:27,560
+Det kommer att finnas gissningar jag är säker på, men vi måste ha dessa siffror.
+
+113
+00:08:27,560 --> 00:08:32,050
+Storleken på påverkan, det är storleken på skadan, och
+
+114
+00:08:32,050 --> 00:08:37,140
+sedan sannolikheten, eller sannolikheten för att denna dåliga sak faktiskt kommer
+
+115
+00:08:37,140 --> 00:08:43,480
+att hända, och sedan när du har det kan du skapa den här kartan, denna riskkarta.
+
+116
+00:08:43,480 --> 00:08:47,690
+Så jag skulle vilja visa dig på din skärm en global riskkarta.
+
+117
+00:08:48,890 --> 00:08:53,600
+Nu är denna globala riskkarta en som utvecklas varje år
+
+118
+00:08:53,600 --> 00:08:58,435
+av World Economic Forum baserat i Davos, Schweiz,
+
+119
+00:08:58,435 --> 00:09:01,570
+startat av Klaus Schwab och Michael Porter och andra.
+
+120
+00:09:02,650 --> 00:09:06,760
+Och varje år pratar de med experter över hela världen, och
+
+121
+00:09:06,760 --> 00:09:09,550
+de försöker göra en riskkarta för världen.
+
+122
+00:09:09,550 --> 00:09:14,980
+Alla de olika dåliga sakerna som kan gå fel när det gäller ekonomi,
+
+123
+00:09:14,980 --> 00:09:19,930
+miljö, teknik, samhälle
+
+124
+00:09:19,930 --> 00:09:24,770
+och andra saker, och var och en är färgkodad, och
+
+125
+00:09:24,770 --> 00:09:29,760
+var och en är en punkt i X, Y-utrymme baserat på sannolikhet och påverkan.
+
+126
+00:09:30,770 --> 00:09:36,468
+Så, de saker vi behöver oroa oss för som har stor sannolikhet och
+
+127
+00:09:36,468 --> 00:09:39,640
+stor inverkan, detta är för 2014.
+
+128
+00:09:39,640 --> 00:09:45,890
+Våra vattenkriser, krig mellan länder, mellanstatliga konflikter,
+
+129
+00:09:45,890 --> 00:09:51,601
+arbetslöshet, klimatförändringar och vårt misslyckande med att anpassa oss till det,
+
+130
+00:09:51,601 --> 00:09:56,666
+arbetslöshet, finanskriser, stora budgetunderskott,
+
+131
+00:09:56,666 --> 00:10:01,946
+cyberattacker, spridning av infektionssjukdomar, ebola,
+
+132
+00:10:01,946 --> 00:10:06,950
+fågelinfluensa och så vidare, integrerar många andra saker.
+
+133
+00:10:06,950 --> 00:10:11,991
+Så den här globala riskkartan ändras från år till år, och min poäng är
+
+134
+00:10:11,991 --> 00:10:18,310
+att det är bra för din start att se om du kan göra en liknande typ av riskkarta.
+
+135
+00:10:18,310 --> 00:10:22,520
+Kanske vill du färgkoda det för verksamhetsrisk, teknikrisk,
+
+136
+00:10:23,830 --> 00:10:29,148
+finansieringsrisk, immateriell äganderisk och så vidare.
+
+137
+00:10:29,148 --> 00:10:32,200
+Sannolikhet kontra påverkan, och
+
+138
+00:10:32,200 --> 00:10:38,560
+försök sedan fokusera på hög sannolikhet och händelser med hög effekt.
+
+139
+00:10:38,560 --> 00:10:42,335
+Så när man tittar på skärmen finns det fyra rutor,
+
+140
+00:10:42,335 --> 00:10:47,970
+risker med låg påverkan och låg sannolikhet är mindre oroande.
+
+141
+00:10:47,970 --> 00:10:51,510
+De vi oroar oss för är högre sannolikhet och
+
+142
+00:10:51,510 --> 00:10:55,850
+högre påverkan, och den beige fyrkanten på den här skärmen,
+
+143
+00:10:55,850 --> 00:10:59,511
+det är en som vi verkligen skulle vilja tänka på noggrant i förväg,
+
+144
+00:10:59,511 --> 00:11:04,478
+och kanske utveckla en beredskapsplan för hur vi kan hantera det.
+
+145
+00:11:04,478 --> 00:11:11,700
+Nu finns det en annan vinkel på detta ämne som ger oss en annan synvinkel,
+
+146
+00:11:12,740 --> 00:11:19,650
+och detta presenterades verkligen effektivt i en bok som publicerades 2007 av
+
+147
+00:11:19,650 --> 00:11:24,750
+Nassim Taleb, kallad den svarta svanen, effekten av det mycket osannolika.
+
+148
+00:11:25,830 --> 00:11:30,131
+Lägg märke till att den här boken publicerades strax före den globala
+
+149
+00:11:30,131 --> 00:11:35,770
+finansiella kraschen, vilket för många var oförutsägbart,
+
+150
+00:11:35,770 --> 00:11:40,730
+även om en handfull människor förutspådde det, även om det signalerade att det
+
+151
+00:11:40,730 --> 00:11:45,740
+skulle komma på många sätt som vi kan se med fördel i efterhand.
+
+152
+00:11:45,740 --> 00:11:51,670
+Detta är en underbar metafor, den svarta svanen och Taleb författaren, talar
+
+153
+00:11:51,670 --> 00:11:56,900
+om det faktum att vi en gång trodde att det inte fanns något sådant som en svart svan.
+
+154
+00:11:56,900 --> 00:12:01,700
+Vi vet att svanar alla är vita, och sedan en gång i Australien
+
+155
+00:12:01,700 --> 00:12:06,880
+observerades svarta svanar, överraskande, och efter att vi observerat dem,
+
+156
+00:12:06,880 --> 00:12:12,470
+så var vi naturligtvis alla nya, att svarta svanar är fullt möjliga.
+
+157
+00:12:17,009 --> 00:12:21,986
+Så han använder denna metafor för att förklara att när oväntade och
+
+158
+00:12:21,986 --> 00:12:25,760
+oförutsägbara händelser inträffar analyserar vi dem i efterhand, och plötsligt blir de helt förståeliga.
+
+159
+00:12:25,760 --> 00:12:31,140
+Och hans poäng och råd är att vi överskattar våra förmågor,
+
+160
+00:12:31,140 --> 00:12:37,130
+vad vi kan göra, och vi underskattar vad som kan gå fel.
+
+161
+00:12:37,130 --> 00:12:42,753
+I en Harvard Business Review-artikel talar Taleb och medförfattare om
+
+162
+00:12:42,753 --> 00:12:50,270
+de sex misstag chefer gör i riskhantering, detta är värt att tänka på.
+
+163
+00:12:50,270 --> 00:12:56,440
+Det första misstaget är att vi tror att vi kan hantera risker genom att förutsäga extrema händelser.
+
+164
+00:12:56,440 --> 00:13:02,510
+Så alltid, dåliga saker kommer att hända med din start som du inte förväntade dig
+
+165
+00:13:02,510 --> 00:13:09,060
+i förväg, och för detta behöver vi motståndskraft, smidighet och flexibilitet,
+
+166
+00:13:10,490 --> 00:13:15,100
+eftersom saker alltid kommer att hända som var oförutsägbara.
+
+167
+00:13:17,210 --> 00:13:17,880
+Risk nummer två,
+
+168
+00:13:17,880 --> 00:13:22,490
+vi är övertygade om att studera det förflutna kommer att hjälpa oss att hantera risker.
+
+169
+00:13:22,490 --> 00:13:27,500
+Vi hade en global finanskris 2008, vi återhämtar oss bara från den nu.
+
+170
+00:13:27,500 --> 00:13:30,420
+Det kan vara en ny finanskris på väg.
+
+171
+00:13:30,420 --> 00:13:33,510
+Jag känner experter som tror att så är fallet.
+
+172
+00:13:33,510 --> 00:13:38,930
+Det kommer att skilja sig helt från subprime-hypotekskrisen 2008.
+
+173
+00:13:38,930 --> 00:13:43,862
+Det kommer att ta helt olika former, att studera subprime-hypotekskrisen
+
+174
+00:13:43,862 --> 00:13:48,278
+kommer inte att hjälpa oss mycket att hantera nästa finanskris,
+
+175
+00:13:48,278 --> 00:13:51,440
+som kan utvecklas när vi talar.
+
+176
+00:13:51,440 --> 00:13:56,980
+Och slutligen, en annan risk som Nassim Taleb talar om,
+
+177
+00:13:56,980 --> 00:14:02,070
+uppskattar vi inte att det som är matematiskt ekvivalent inte är psykologiskt.
+
+178
+00:14:03,080 --> 00:14:08,960
+Poängen här är att risken uppfattas psykologiskt,
+
+179
+00:14:08,960 --> 00:14:13,560
+och du kan manipulera människors uppfattning om risk genom det sätt du ramar in problemet.
+
+180
+00:14:13,560 --> 00:14:20,020
+Så var försiktig så att du inte manipuleras av hur människor utgör risk.
+
+181
+00:14:20,020 --> 00:14:23,210
+Ibland utses risk som en möjlighet.
+
+182
+00:14:24,790 --> 00:14:30,560
+Så när du undersöker en riskabel situation, behandla den som ett mynt.
+
+183
+00:14:30,560 --> 00:14:32,821
+Titta på det från olika vinklar,
+
+184
+00:14:32,821 --> 00:14:36,300
+omformulera det för att undvika den psykologiska partiskheten och
+
+185
+00:14:36,300 --> 00:14:41,220
+undvik att manipuleras av människor som försöker manipulera vår uppfattning,
+
+186
+00:14:41,220 --> 00:14:46,420
+antingen öka vår riskuppfattning eller i många fall minska den.
+
+187
+00:14:49,010 --> 00:14:53,170
+Testa din förståelse, så gå till uppdragsavsnittet och
+
+188
+00:14:53,170 --> 00:14:58,410
+svara på dessa flervalsfrågor, och slutligen actioninlärning.
+
+189
+00:14:59,450 --> 00:15:04,070
+Så ta din idé, du har kommit med en idé.
+
+190
+00:15:04,070 --> 00:15:09,570
+Du har en kreativ idé som kan förändra människors liv och skapa värde.
+
+191
+00:15:09,570 --> 00:15:15,280
+Vi försöker nu använda verktyg för att implementera det, detta är det åttonde verktyget, riskkartor.
+
+192
+00:15:15,280 --> 00:15:19,690
+För din idé, när du tänker på hur du implementerar den,
+
+193
+00:15:20,950 --> 00:15:24,590
+gör en lista över alla saker som kan gå fel.
+
+194
+00:15:24,590 --> 00:15:29,470
+Alla dåliga saker som kan hända, och försök att inte hoppa över saker som
+
+195
+00:15:30,770 --> 00:15:35,060
+är något troliga, eller troliga, eller mycket påverkande.
+
+196
+00:15:36,060 --> 00:15:41,090
+Gör sedan en riskkarta, så för var och en av de viktigaste riskerna, och ett X-, Y-diagram,
+
+197
+00:15:42,120 --> 00:15:47,870
+sannolikhet eller sannolikhet på X-axeln, påverkan på Y-axeln.
+
+198
+00:15:47,870 --> 00:15:50,860
+Jag vet att det är svårt att uppskatta dessa sannolikheter.
+
+199
+00:15:50,860 --> 00:15:54,500
+Du kan använda låg, medium och hög, om du vill.
+
+200
+00:15:54,500 --> 00:15:57,540
+Det är nog tillräckligt bra, eller till och med bara lågt och högt.
+
+201
+00:15:58,580 --> 00:16:05,280
+Kartlägg var och en av riskerna, och lägg sedan detta på en vägg och tänk sedan på scenarier.
+
+202
+00:16:05,280 --> 00:16:06,570
+Hur kunde detta utvecklas?
+
+203
+00:16:06,570 --> 00:16:07,350
+Hur skulle det hända?
+
+204
+00:16:07,350 --> 00:16:09,480
+Hur skulle jag upptäcka att det händer?
+
+205
+00:16:09,480 --> 00:16:13,430
+Hur skulle jag organisera mitt team för att hantera det.
+
+206
+00:16:13,430 --> 00:16:18,209
+Alibaba bildades 1999, slutet av 1999,
+
+207
+00:16:18,209 --> 00:16:22,660
+och .com-bubblan brast i mars 2000.
+
+208
+00:16:22,660 --> 00:16:29,588
+Så ett .com-företag föddes mindre än ett år innan .com-bubblan sprack,
+
+209
+00:16:29,588 --> 00:16:34,841
+och finansmarknaderna gick från att kasta pengar på
+
+210
+00:16:34,841 --> 00:16:40,764
+varten.com-företag till att tvivla på lönsamheten hos något .com-företag, till och
+
+211
+00:16:40,764 --> 00:16:47,440
+med ett livskraftigt företag som Alibaba, hur skulle du hantera det?
+
+212
+00:16:47,440 --> 00:16:51,110
+Det är intressant hur Alibaba hanterade det, med stort mod och
+
+213
+00:16:51,110 --> 00:16:54,030
+stor motståndskraft och flexibilitet.
+
+214
+00:16:56,000 --> 00:17:01,344
+Förbered en plan, det kan vara mentalt, det kan vara en skriftlig plan, en beredskapsplan,
+
+215
+00:17:01,344 --> 00:17:06,296
+tänk på hur du skulle hantera varje risk, särskilt de stora effekterna och den
+
+216
+00:17:06,296 --> 00:17:07,890
+höga sannolikheten.
+
+217
+00:17:07,890 --> 00:17:10,370
+Detta slutför verktyg åtta, riskkarta.
+
+218
+00:17:10,370 --> 00:17:12,671
+Verktyg nio är relaterat till risk,
+
+219
+00:17:12,671 --> 00:17:18,474
+det har att göra med att risker blir en möjlighet även om det är en kliché,
+
+220
+00:17:18,474 --> 00:17:24,850
+det finns verkligen ett verktyg som kan hjälpa oss att göra det och det här verktyget kallas verkliga alternativ.
+
+221
+00:17:24,850 --> 00:17:27,430
+Gå med oss för verktyg nummer nio.

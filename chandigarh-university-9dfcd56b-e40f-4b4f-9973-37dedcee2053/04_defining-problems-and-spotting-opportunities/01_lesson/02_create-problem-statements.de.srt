@@ -1,0 +1,203 @@
+1
+00:00:00,110 --> 00:00:02,460
+Das ist der Moment, auf den wir
+
+2
+00:00:02,460 --> 00:00:04,815
+gewartet haben, Trommelwirbel, bitte.
+
+3
+00:00:04,815 --> 00:00:07,455
+Wir sind bereit, eine Problembeschreibung zu verfassen.
+
+4
+00:00:07,455 --> 00:00:10,035
+Eine Problembeschreibung ist eine klare Beschreibung
+
+5
+00:00:10,035 --> 00:00:12,775
+der Bedürfnisse des Benutzers, auf die eingegangen werden sollte.
+
+6
+00:00:12,775 --> 00:00:15,125
+Problemstellungen stimmen das Team darauf
+
+7
+00:00:15,125 --> 00:00:17,405
+ab, auf welches Benutzerproblem es sich konzentrieren soll, und
+
+8
+00:00:17,405 --> 00:00:19,540
+geben allen ein klares Ziel.
+
+9
+00:00:19,540 --> 00:00:23,010
+Eine starke Problembeschreibung ist menschenzentriert.
+
+10
+00:00:23,010 --> 00:00:24,770
+Es sollte breit genug sein, um einen
+
+11
+00:00:24,770 --> 00:00:26,795
+gewissen Gestaltungsspielraum zu lassen,
+
+12
+00:00:26,795 --> 00:00:29,060
+aber schmal genug, dass es tatsächlich
+
+13
+00:00:29,060 --> 00:00:31,430
+durch eine Designlösung gelöst werden kann.
+
+14
+00:00:31,430 --> 00:00:35,255
+Problemstellungen können mit einer einfachen Formel geschrieben werden.
+
+15
+00:00:35,255 --> 00:00:38,200
+Beginnen Sie mit dem Namen des Nutzer.
+
+16
+00:00:38,200 --> 00:00:42,065
+Fügen Sie eine kurze Beschreibung der Eigenschaften des Benutzers hinzu.
+
+17
+00:00:42,065 --> 00:00:44,795
+Beschreiben Sie klar die Bedürfnisse des Nutzer
+
+18
+00:00:44,795 --> 00:00:47,945
+und erklären Sie, warum der Benutzer dieses Bedürfnis hat.
+
+19
+00:00:47,945 --> 00:00:50,795
+Mit anderen Worten, ein Statistik den Nutzer.
+
+20
+00:00:50,795 --> 00:00:54,980
+Zum Beispiel ist Amal der Name des Nutzer.
+
+21
+00:00:54,980 --> 00:00:58,325
+Sein Nutzermerkmal ist, dass er ein Athlet ist.
+
+22
+00:00:58,325 --> 00:01:00,380
+Sein Nutzer braucht, dass er sich
+
+23
+00:01:00,380 --> 00:01:02,660
+für einen Trainingskurs anmelden möchte,
+
+24
+00:01:02,660 --> 00:01:05,000
+und die Statistik, warum er
+
+25
+00:01:05,000 --> 00:01:06,170
+das braucht, ist, dass
+
+26
+00:01:06,170 --> 00:01:09,050
+die Trainingskurse schnell ausgebucht sind.
+
+27
+00:01:09,050 --> 00:01:12,815
+Was können wir aus einer effektiven Problembeschreibung lernen?
+
+28
+00:01:12,815 --> 00:01:16,890
+Erstens helfen uns Problemstellungen dabei, Ziele festzulegen.
+
+29
+00:01:16,890 --> 00:01:18,845
+Eine effektive Problembeschreibung
+
+30
+00:01:18,845 --> 00:01:21,350
+sagt Ihnen, was der Nutzer wirklich braucht. Wenn
+
+31
+00:01:21,350 --> 00:01:24,695
+Sie das Ziel klar und präzise definieren, sind
+
+32
+00:01:24,695 --> 00:01:26,015
+alle Mitglieder des Designteams
+
+33
+00:01:26,015 --> 00:01:28,570
+an Bord und konzentrieren sich auf dasselbe.
+
+34
+00:01:28,570 --> 00:01:30,710
+Zweitens
+
+35
+00:01:30,710 --> 00:01:32,960
+helfen uns Problemstellungen, Einschränkungen zu verstehen.
+
+36
+00:01:32,960 --> 00:01:34,670
+Wir wollen wissen, was
+
+37
+00:01:34,670 --> 00:01:37,120
+Nutzer davon abhält, ihre Bedürfnisse zu befriedigen.
+
+38
+00:01:37,120 --> 00:01:41,480
+Drittens helfen uns Problemstellungen bei der Definition der zu erbringenden Leistungen.
+
+39
+00:01:41,480 --> 00:01:43,895
+Wenn wir das Problem endlich lösen,
+
+40
+00:01:43,895 --> 00:01:45,680
+was müssen wir dafür vorweisen?
+
+41
+00:01:45,680 --> 00:01:48,925
+Es ist hilfreich zu wissen, was unsere Lösung bewirken wird.
+
+42
+00:01:48,925 --> 00:01:51,350
+Schließlich helfen uns Problemstellungen dabei,
+
+43
+00:01:51,350 --> 00:01:53,660
+Maßstäbe für den Erfolg zu setzen.
+
+44
+00:01:53,660 --> 00:01:56,150
+Woher wissen wir, wann wir Erfolg haben?
+
+45
+00:01:56,150 --> 00:01:59,419
+Wenn Ihr Ziel beispielsweise darin besteht, eine Tür zu öffnen,
+
+46
+00:01:59,419 --> 00:02:01,070
+wissen Sie, dass Sie erfolgreich waren, wenn Sie
+
+47
+00:02:01,070 --> 00:02:03,065
+sehen können, was sich hinter der Tür befindet.
+
+48
+00:02:03,065 --> 00:02:04,820
+Die meisten Konstruktionsprobleme sind
+
+49
+00:02:04,820 --> 00:02:06,980
+komplizierter als das Öffnen einer Tür,
+
+50
+00:02:06,980 --> 00:02:08,180
+aber der Maßstab für den
+
+51
+00:02:08,180 --> 00:02:11,520
+Erfolg sollte genauso einfach sein.

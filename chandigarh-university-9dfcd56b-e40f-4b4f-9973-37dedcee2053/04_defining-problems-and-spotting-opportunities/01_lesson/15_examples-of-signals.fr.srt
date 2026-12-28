@@ -1,0 +1,963 @@
+1
+00:00:07,130 --> 00:00:09,615
+Parlons des signaux.
+
+2
+00:00:09,615 --> 00:00:11,280
+Ici, à l'Institute For The Future,
+
+3
+00:00:11,280 --> 00:00:14,235
+nous avons une base de données pour collecter des signaux,
+
+4
+00:00:14,235 --> 00:00:16,500
+et nous nous envoyons constamment des e-mails
+
+5
+00:00:16,500 --> 00:00:19,190
+avec des liens vers des signaux et nous nous demandons
+
+6
+00:00:19,190 --> 00:00:20,995
+: « Hé, qu'en pensez-vous ?
+
+7
+00:00:20,995 --> 00:00:22,805
+Que pensez-vous que cela signifie ? »
+
+8
+00:00:22,805 --> 00:00:24,780
+Jetons un coup d'œil à certains des signaux dont
+
+9
+00:00:24,780 --> 00:00:26,955
+nous avons tous parlé récemment.
+
+10
+00:00:26,955 --> 00:00:30,590
+Signal numéro un, la Chine envoie des
+
+11
+00:00:30,590 --> 00:00:34,280
+adolescents dans une colonie simulée sur Mars.
+
+12
+00:00:34,280 --> 00:00:36,920
+Dans la ville chinoise de Mangshi,
+
+13
+00:00:36,920 --> 00:00:38,690
+le climat et le paysage sont parmi
+
+14
+00:00:38,690 --> 00:00:41,750
+les plus proches de Mars sur Terre.
+
+15
+00:00:41,750 --> 00:00:43,865
+Cela en fait le cadre idéal pour
+
+16
+00:00:43,865 --> 00:00:47,570
+une base de simulation martienne récemment ouverte qui, selon la
+
+17
+00:00:47,570 --> 00:00:50,660
+Chine, attirera les touristes et
+
+18
+00:00:50,660 --> 00:00:54,320
+aidera peut-être même l'humanité à atteindre la vraie planète Mars.
+
+19
+00:00:54,320 --> 00:00:56,060
+Les visiteurs de la base auront l'
+
+20
+00:00:56,060 --> 00:00:58,220
+occasion de s'immerger dans
+
+21
+00:00:58,220 --> 00:00:59,900
+l'environnement et d'essayer de résoudre les
+
+22
+00:00:59,900 --> 00:01:02,795
+problèmes auxquels ils pourraient être confrontés sur Mars,
+
+23
+00:01:02,795 --> 00:01:05,150
+tels que la plantation de pommes de terre sur Mars pour l'
+
+24
+00:01:05,150 --> 00:01:08,500
+approvisionnement alimentaire et la production d'énergie solaire.
+
+25
+00:01:08,500 --> 00:01:10,820
+Si la base peut fournir aux chercheurs
+
+26
+00:01:10,820 --> 00:01:13,695
+une approximation de Mars pour leurs expériences,
+
+27
+00:01:13,695 --> 00:01:16,490
+tout en
+
+28
+00:01:16,490 --> 00:01:19,535
+suscitant l'intérêt du public et des jeunes en particulier pour l'exploration spatiale,
+
+29
+00:01:19,535 --> 00:01:21,620
+elle pourrait avoir un rôle positif à jouer dans le
+
+30
+00:01:21,620 --> 00:01:24,515
+façonnement de l'avenir des sciences humaines dans le domaine spatial.
+
+31
+00:01:24,515 --> 00:01:27,115
+En tant que futuriste, ce signal me fait réfléchir :
+
+32
+00:01:27,115 --> 00:01:29,000
+sommes-nous en train de passer d'un monde dans lequel
+
+33
+00:01:29,000 --> 00:01:31,040
+les enfants grandissent en espérant vivre sur terre
+
+34
+00:01:31,040 --> 00:01:34,490
+toute leur vie à celui d'une première génération de
+
+35
+00:01:34,490 --> 00:01:37,070
+jeunes qui peuvent raisonnablement
+
+36
+00:01:37,070 --> 00:01:40,100
+espérer vivre sur une autre planète ?
+
+37
+00:01:40,100 --> 00:01:41,540
+Je me demande
+
+38
+00:01:41,540 --> 00:01:43,195
+quels seront les impacts psychologiques
+
+39
+00:01:43,195 --> 00:01:44,805
+sur cette génération.
+
+40
+00:01:44,805 --> 00:01:49,305
+Deuxième signal : les colliers intelligents connectés à la 5G
+
+41
+00:01:49,305 --> 00:01:53,900
+permettent aux vaches de choisir quand elles veulent être traites par des robots. Dans
+
+42
+00:01:53,900 --> 00:01:56,325
+les fermes traditionnelles, les vaches sont trayées
+
+43
+00:01:56,325 --> 00:01:58,625
+chaque fois que le fermier décide de les traire.
+
+44
+00:01:58,625 --> 00:01:59,720
+Mais dans cette nouvelle ferme,
+
+45
+00:01:59,720 --> 00:02:00,980
+au Royaume-Uni, ce sont
+
+46
+00:02:00,980 --> 00:02:02,780
+les vaches qui sont aux commandes.
+
+47
+00:02:02,780 --> 00:02:05,930
+Ici, 50 vaches portent des
+
+48
+00:02:05,930 --> 00:02:09,980
+colliers intelligents connectés au Wi-Fi qui sont reliés à un système de traite robotisé.
+
+49
+00:02:09,980 --> 00:02:11,765
+Lorsqu'une vache veut être trayée,
+
+50
+00:02:11,765 --> 00:02:13,430
+elle se dirige vers le robot.
+
+51
+00:02:13,430 --> 00:02:15,170
+Le robot sait quelle vache est
+
+52
+00:02:15,170 --> 00:02:17,090
+laquelle et il peut s'ajuster pour s'
+
+53
+00:02:17,090 --> 00:02:18,455
+accrocher parfaitement aux trayons de
+
+54
+00:02:18,455 --> 00:02:21,245
+chaque vache pour la traite.
+
+55
+00:02:21,245 --> 00:02:23,510
+Le système donne à la vache une friandise à grignoter
+
+56
+00:02:23,510 --> 00:02:26,045
+et la traite juste à temps, ce qui
+
+57
+00:02:26,045 --> 00:02:29,360
+évite aux vaches de cette ferme de ressentir la douleur
+
+58
+00:02:29,360 --> 00:02:31,340
+et d'éviter les infections qui peuvent
+
+59
+00:02:31,340 --> 00:02:33,335
+découler d'un retard dans la traite.
+
+60
+00:02:33,335 --> 00:02:35,150
+L'entreprise technologique Cisco
+
+61
+00:02:35,150 --> 00:02:38,060
+dirige ce programme pilote visant à explorer comment l'
+
+62
+00:02:38,060 --> 00:02:40,130
+Internet 5G peut transformer
+
+63
+00:02:40,130 --> 00:02:42,715
+l'avenir de l'agriculture et de l'agriculture.
+
+64
+00:02:42,715 --> 00:02:45,345
+En tant que futuriste, ce signal me fait réfléchir :
+
+65
+00:02:45,345 --> 00:02:47,330
+sommes-nous en train de passer d'un monde dans lequel
+
+66
+00:02:47,330 --> 00:02:49,940
+les humains prennent les décisions concernant toutes les espèces que nous
+
+67
+00:02:49,940 --> 00:02:52,115
+élevons à la ferme et que nous élevons comme animaux de compagnie
+
+68
+00:02:52,115 --> 00:02:54,440
+à un monde dans lequel les animaux sont habilités
+
+69
+00:02:54,440 --> 00:02:56,330
+par les robots et Internet à
+
+70
+00:02:56,330 --> 00:02:59,180
+exprimer leurs propres désirs et à répondre à leurs propres besoins ?
+
+71
+00:02:59,180 --> 00:03:00,350
+Je me demande si
+
+72
+00:03:00,350 --> 00:03:03,155
+ce sera un avenir plus humain pour les animaux.
+
+73
+00:03:03,155 --> 00:03:04,729
+Ou y a-t-il des inconvénients
+
+74
+00:03:04,729 --> 00:03:06,955
+à connecter des animaux à Internet ?
+
+75
+00:03:06,955 --> 00:03:09,450
+Qu'est-ce qui va nous surprendre dans cette fonctionnalité ?
+
+76
+00:03:09,450 --> 00:03:12,205
+Troisième signal : le
+
+77
+00:03:12,205 --> 00:03:13,775
+fait de zapper le cerveau des personnes âgées stimule
+
+78
+00:03:13,775 --> 00:03:16,640
+leur mémoire de travail.
+
+79
+00:03:16,640 --> 00:03:18,575
+Voici quelques avancées scientifiques.
+
+80
+00:03:18,575 --> 00:03:20,750
+De nouvelles recherches montrent que
+
+81
+00:03:20,750 --> 00:03:23,675
+le fait de stimuler le cerveau des personnes âgées
+
+82
+00:03:23,675 --> 00:03:26,240
+à l'aide de courants électriques leur permet de réussir aussi bien
+
+83
+00:03:26,240 --> 00:03:29,530
+un test de mémoire que les personnes dans la vingtaine.
+
+84
+00:03:29,530 --> 00:03:31,310
+Cela est salué comme un signe
+
+85
+00:03:31,310 --> 00:03:33,230
+que les chercheurs ont peut-être trouvé
+
+86
+00:03:33,230 --> 00:03:36,200
+un moyen non invasif de revenir en arrière en
+
+87
+00:03:36,200 --> 00:03:39,290
+ce qui concerne la mémoire humaine.
+
+88
+00:03:39,290 --> 00:03:41,120
+La recherche a comparé des sujets âgés de
+
+89
+00:03:41,120 --> 00:03:43,610
+70 ans qui avaient déjà connu
+
+90
+00:03:43,610 --> 00:03:46,580
+une baisse significative de leurs capacités cognitives
+
+91
+00:03:46,580 --> 00:03:48,700
+à des sujets âgés de 20 ans.
+
+92
+00:03:48,700 --> 00:03:50,585
+Lorsque les personnes âgées ont reçu
+
+93
+00:03:50,585 --> 00:03:53,240
+25 minutes de stimulation légère
+
+94
+00:03:53,240 --> 00:03:55,460
+administrée par des électrodes du cuir chevelu et
+
+95
+00:03:55,460 --> 00:03:58,220
+personnalisée
+
+96
+00:03:58,220 --> 00:04:00,020
+en fonction de leurs circuits cérébraux individuels, la différence de mémoire de travail
+
+97
+00:04:00,020 --> 00:04:02,285
+entre les deux groupes a disparu.
+
+98
+00:04:02,285 --> 00:04:05,075
+L'augmentation de la mémoire a duré une heure complète.
+
+99
+00:04:05,075 --> 00:04:07,260
+À la fin de l'expérience,
+
+100
+00:04:07,260 --> 00:04:10,070
+il est possible que le boost dure encore plus longtemps.
+
+101
+00:04:10,070 --> 00:04:11,870
+L'équipe de recherche à l'origine de l'
+
+102
+00:04:11,870 --> 00:04:13,880
+étude espère que cette découverte permettra un jour de mettre au
+
+103
+00:04:13,880 --> 00:04:15,920
+point un traitement pour les millions de personnes
+
+104
+00:04:15,920 --> 00:04:18,450
+atteintes de troubles cognitifs dans le monde,
+
+105
+00:04:18,450 --> 00:04:21,345
+en particulier celles atteintes de la maladie d'Alzheimer.
+
+106
+00:04:21,345 --> 00:04:23,625
+En tant que futuriste, cela me fait penser :
+
+107
+00:04:23,625 --> 00:04:25,835
+passons-nous d'un monde dans lequel nous
+
+108
+00:04:25,835 --> 00:04:29,390
+perdons inévitablement nos capacités cognitives en vieillissant à
+
+109
+00:04:29,390 --> 00:04:30,440
+un monde dans lequel nous pouvons
+
+110
+00:04:30,440 --> 00:04:32,900
+ressentir au moins quelques heures
+
+111
+00:04:32,900 --> 00:04:35,000
+par jour la même clarté mentale
+
+112
+00:04:35,000 --> 00:04:37,220
+et les mêmes capacités que nous avions dans notre jeunesse ?
+
+113
+00:04:37,220 --> 00:04:40,460
+Je me demande comment nous utiliserons cette technologie,
+
+114
+00:04:40,460 --> 00:04:42,755
+non seulement pour les personnes ayant des troubles de la mémoire,
+
+115
+00:04:42,755 --> 00:04:46,220
+mais peut-être aussi pour améliorer les performances des élèves à
+
+116
+00:04:46,220 --> 00:04:49,775
+l'école, aux examens ou sur le lieu de travail.
+
+117
+00:04:49,775 --> 00:04:51,590
+Est-ce le futur que nous voulons ?
+
+118
+00:04:51,590 --> 00:04:55,190
+Signal numéro quatre, une nouvelle
+
+119
+00:04:55,190 --> 00:04:59,480
+loi de l'État de Californie interdit aux robots de se faire passer pour des humains.
+
+120
+00:04:59,480 --> 00:05:03,575
+Vous parlez à une personne réelle en ligne ou à un bot ?
+
+121
+00:05:03,575 --> 00:05:06,560
+En Californie, vous avez de meilleures chances de connaître
+
+122
+00:05:06,560 --> 00:05:10,190
+la vérité car les robots devront s'identifier.
+
+123
+00:05:10,190 --> 00:05:12,710
+Grâce à un nouveau projet de loi qui vient d'être promulgué.
+
+124
+00:05:12,710 --> 00:05:14,990
+La loi interdit aux comptes automatisés de
+
+125
+00:05:14,990 --> 00:05:17,450
+se faire passer pour de vraies personnes afin d'
+
+126
+00:05:17,450 --> 00:05:20,000
+inciter à l'achat ou à la
+
+127
+00:05:20,000 --> 00:05:23,330
+vente de biens ou de services dans le cadre d'une transaction commerciale,
+
+128
+00:05:23,330 --> 00:05:26,560
+ou d'influencer un vote lors d'une élection.
+
+129
+00:05:26,560 --> 00:05:27,950
+Les comptes automatisés
+
+130
+00:05:27,950 --> 00:05:29,380
+pourront toujours interagir avec les utilisateurs,
+
+131
+00:05:29,380 --> 00:05:31,520
+mais ils devront indiquer qu'ils
+
+132
+00:05:31,520 --> 00:05:33,890
+ne sont pas en fait des humains.
+
+133
+00:05:33,890 --> 00:05:36,595
+En tant que futuriste, je me demande si
+
+134
+00:05:36,595 --> 00:05:40,070
+nous sommes en train de passer d'un monde dans lequel, pour une bonne raison,
+
+135
+00:05:40,070 --> 00:05:42,365
+nous sommes de plus en plus inquiets quant à savoir si
+
+136
+00:05:42,365 --> 00:05:45,725
+ce que nous rencontrons en ligne est vrai ou faux,
+
+137
+00:05:45,725 --> 00:05:48,380
+à un monde dans lequel nous commencerons à voir des
+
+138
+00:05:48,380 --> 00:05:52,315
+lois intelligentes interdire et empêcher les technologies trompeuses,
+
+139
+00:05:52,315 --> 00:05:54,200
+afin que nous puissions être plus sûrs que
+
+140
+00:05:54,200 --> 00:05:57,350
+nos interactions en ligne sont réelles et authentiques ?
+
+141
+00:05:57,350 --> 00:05:58,820
+Je me demande de
+
+142
+00:05:58,820 --> 00:06:01,220
+quelles autres lois aurons-nous besoin à l'avenir pour
+
+143
+00:06:01,220 --> 00:06:04,805
+faire face aux risques éthiques liés aux robots et à l'IA.
+
+144
+00:06:04,805 --> 00:06:06,790
+Signal numéro cinq,
+
+145
+00:06:06,790 --> 00:06:08,780
+la consommation de musique en streaming entraîne des
+
+146
+00:06:08,780 --> 00:06:11,370
+coûts environnementaux énormes,
+
+147
+00:06:11,370 --> 00:06:14,375
+plus que tout autre moment de l'histoire de la musique.
+
+148
+00:06:14,375 --> 00:06:17,690
+De nouvelles recherches montrent que si le coût de l'écoute de
+
+149
+00:06:17,690 --> 00:06:18,980
+la musique a diminué pour
+
+150
+00:06:18,980 --> 00:06:21,350
+les consommateurs au cours des dernières décennies,
+
+151
+00:06:21,350 --> 00:06:24,035
+les impacts environnementaux ont augmenté.
+
+152
+00:06:24,035 --> 00:06:25,355
+Selon l'étude, la
+
+153
+00:06:25,355 --> 00:06:27,560
+transition mondiale vers le streaming
+
+154
+00:06:27,560 --> 00:06:30,680
+de musique enregistrée à partir d'appareils connectés à Internet a
+
+155
+00:06:30,680 --> 00:06:33,919
+entraîné des émissions de carbone nettement plus élevées
+
+156
+00:06:33,919 --> 00:06:37,055
+qu'à aucun autre moment de l'histoire de la musique.
+
+157
+00:06:37,055 --> 00:06:39,830
+En effet, le stockage et le traitement de musique en ligne
+
+158
+00:06:39,830 --> 00:06:42,860
+consomment une quantité énorme de ressources et d'énergie,
+
+159
+00:06:42,860 --> 00:06:44,420
+encore plus que la production de
+
+160
+00:06:44,420 --> 00:06:46,370
+plastiques utilisés auparavant pour fabriquer
+
+161
+00:06:46,370 --> 00:06:48,800
+des disques vinyles ou la fabrication
+
+162
+00:06:48,800 --> 00:06:50,480
+et la distribution de CD.
+
+163
+00:06:50,480 --> 00:06:52,460
+Aujourd'hui, le streaming de musique génère plus de
+
+164
+00:06:52,460 --> 00:06:54,755
+deux fois plus d'équivalents de gaz à effet de serre
+
+165
+00:06:54,755 --> 00:06:56,725
+que les CD d'il y a 20 ans.
+
+166
+00:06:56,725 --> 00:06:58,460
+Les chercheurs ont souligné que même lorsqu'il
+
+167
+00:06:58,460 --> 00:07:00,110
+semble que nous réduisons les
+
+168
+00:07:00,110 --> 00:07:02,105
+impacts environnementaux en passant de
+
+169
+00:07:02,105 --> 00:07:04,160
+produits physiques réels à des produits numériques, il est
+
+170
+00:07:05,960 --> 00:07:08,165
+important de mesurer et de réduire les impacts les plus difficiles à voir.
+
+171
+00:07:08,165 --> 00:07:10,540
+En tant que futuriste, ce signal me fait réfléchir :
+
+172
+00:07:10,540 --> 00:07:13,685
+quels autres impacts environnementaux sous-estimons-nous ?
+
+173
+00:07:13,685 --> 00:07:15,710
+Sommes-nous en train de passer d'un monde que nous
+
+174
+00:07:15,710 --> 00:07:17,705
+ne connaissons tout simplement pas à un monde dans lequel
+
+175
+00:07:17,705 --> 00:07:19,820
+nous pouvons peut-être disposer de meilleures données sur les
+
+176
+00:07:19,820 --> 00:07:22,190
+impacts environnementaux difficiles à voir, afin
+
+177
+00:07:22,190 --> 00:07:24,440
+de transformer
+
+178
+00:07:24,440 --> 00:07:26,825
+plus efficacement toutes nos industries manufacturières ?
+
+179
+00:07:26,825 --> 00:07:28,820
+Signal numéro six,
+
+180
+00:07:28,820 --> 00:07:31,955
+les Nations unies viennent de dévoiler le design
+
+181
+00:07:31,955 --> 00:07:34,280
+d'une nouvelle ville flottante capable de
+
+182
+00:07:34,280 --> 00:07:37,725
+résister aux ouragans de catégorie 5.
+
+183
+00:07:37,725 --> 00:07:40,520
+Comment les humains pourront-ils survivre aux conditions météorologiques extrêmes et
+
+184
+00:07:40,520 --> 00:07:43,460
+aux changements climatiques auxquels nous serons confrontés au cours du prochain siècle ?
+
+185
+00:07:43,460 --> 00:07:46,340
+Les Nations Unies veulent tester leur conception de
+
+186
+00:07:46,340 --> 00:07:48,200
+villes flottantes qui, espérent-elles,
+
+187
+00:07:48,200 --> 00:07:50,525
+rendront l'humanité plus résiliente.
+
+188
+00:07:50,525 --> 00:07:52,220
+La ville qu'ils ont conçue serait
+
+189
+00:07:52,220 --> 00:07:53,600
+composée d'un ensemble de
+
+190
+00:07:53,600 --> 00:07:57,125
+plateformes hexagonales ancrées au fond de l'océan.
+
+191
+00:07:57,125 --> 00:08:00,785
+Chaque plateforme peut accueillir environ 300 personnes.
+
+192
+00:08:00,785 --> 00:08:04,055
+Un groupe de six plateformes connectées constitue un village.
+
+193
+00:08:04,055 --> 00:08:06,770
+Six villages connectés forment une ville,
+
+194
+00:08:06,770 --> 00:08:10,940
+qui pourrait accueillir un total d'environ 10 000 habitants.
+
+195
+00:08:10,940 --> 00:08:13,010
+Les villages seraient ancrés à moins
+
+196
+00:08:13,010 --> 00:08:15,385
+d'un kilomètre des principales villes côtières.
+
+197
+00:08:15,385 --> 00:08:17,660
+Les plateformes pourraient également être remorquées vers
+
+198
+00:08:17,660 --> 00:08:20,825
+des endroits plus sûrs en cas de sinistre.
+
+199
+00:08:20,825 --> 00:08:23,090
+Tous les bâtiments seraient construits avec des
+
+200
+00:08:23,090 --> 00:08:26,735
+matériaux durables tels que le bois et le bambou.
+
+201
+00:08:26,735 --> 00:08:29,540
+Le directeur exécutif d'ONU pour les habitats a indiqué que
+
+202
+00:08:29,540 --> 00:08:32,345
+l'agence prévoyait de travailler avec l'Oceanics,
+
+203
+00:08:32,345 --> 00:08:34,505
+le Massachusetts Institute of Technology
+
+204
+00:08:34,505 --> 00:08:36,680
+et l'Explorers Club pour construire
+
+205
+00:08:36,680 --> 00:08:39,380
+un prototype de ville amarré sur l'East River, près du
+
+206
+00:08:39,380 --> 00:08:42,320
+siège de l'ONU à New York cette année.
+
+207
+00:08:42,320 --> 00:08:45,075
+En tant que futuriste, ce signal me fait réfléchir :
+
+208
+00:08:45,075 --> 00:08:48,770
+sommes-nous en train de passer d'un monde dans lequel les humains s'adaptent à
+
+209
+00:08:48,770 --> 00:08:50,360
+la surface de la terre et
+
+210
+00:08:50,360 --> 00:08:52,879
+vivent partout où ils se
+
+211
+00:08:52,879 --> 00:08:56,435
+trouvent, à un monde dans lequel nous redessinons constamment
+
+212
+00:08:56,435 --> 00:08:58,040
+la surface de la Terre et
+
+213
+00:08:58,040 --> 00:09:00,965
+créons de nouvelles terres où nous le voulons ?
+
+214
+00:09:00,965 --> 00:09:02,990
+Je me demande qui va occuper la place
+
+215
+00:09:02,990 --> 00:09:05,525
+dans ces nouvelles villes flottantes.
+
+216
+00:09:05,525 --> 00:09:09,335
+Y a-t-il une chance d'expérimenter avec de nouveaux gouvernements ?
+
+217
+00:09:09,335 --> 00:09:13,040
+Peut même ouvrir les frontières et ouvrir la citoyenneté.
+
+218
+00:09:13,040 --> 00:09:14,990
+Maintenant tu comprends.
+
+219
+00:09:14,990 --> 00:09:17,610
+Vous êtes en train de déterminer ce qui constitue un bon signal ?
+
+220
+00:09:17,610 --> 00:09:21,755
+Alors, que faites-vous avec un signal lorsque vous en recevez un ?
+
+221
+00:09:21,755 --> 00:09:25,220
+Eh bien, écoutez, le plus important à propos des signaux, c'est
+
+222
+00:09:25,220 --> 00:09:27,200
+qu'ils vous permettent de vous assurer que
+
+223
+00:09:27,200 --> 00:09:29,720
+l'avenir ne vous
+
+224
+00:09:33,980 --> 00:09:38,500
+attend pas, que vous ne subissiez pas de chocs futurs imprévus et que vous ne puissiez pas adapter le changement assez rapidement.
+
+225
+00:09:38,500 --> 00:09:40,970
+Avec les signaux, vous le voyez venir.
+
+226
+00:09:40,970 --> 00:09:42,860
+Vous avez le temps de vous
+
+227
+00:09:42,860 --> 00:09:44,749
+préparer, de vous adapter, de changer de stratégie
+
+228
+00:09:44,749 --> 00:09:46,550
+ou d'orienter l'avenir dans
+
+229
+00:09:46,550 --> 00:09:49,685
+une autre direction si vous n'aimez pas la direction qu'il prend.
+
+230
+00:09:49,685 --> 00:09:53,390
+Donc, si vous ne faites que suivre les signaux et
+
+231
+00:09:53,390 --> 00:09:55,655
+continuez à vous exposer constamment
+
+232
+00:09:55,655 --> 00:09:57,335
+à de nouveaux signaux de changement,
+
+233
+00:09:57,335 --> 00:10:01,070
+vous vous créerez un avantage vraiment incroyable
+
+234
+00:10:01,070 --> 00:10:04,310
+, tant sur le plan professionnel que personnel.
+
+235
+00:10:04,310 --> 00:10:07,865
+L'étape suivante avec les signaux consiste à les analyser,
+
+236
+00:10:07,865 --> 00:10:09,290
+à traiter les indices,
+
+237
+00:10:09,290 --> 00:10:10,730
+pour avoir une idée claire
+
+238
+00:10:10,730 --> 00:10:13,475
+des possibilités futures intrigantes.
+
+239
+00:10:13,475 --> 00:10:14,960
+Dans la vidéo suivante,
+
+240
+00:10:14,960 --> 00:10:17,510
+je vais vous présenter les quatre questions clés que nous avons
+
+241
+00:10:17,510 --> 00:10:21,030
+posées à propos de chaque signal que nous rencontrons.

@@ -1,0 +1,239 @@
+1
+00:00:01,445 --> 00:00:02,652
+Bonjour encore une fois.
+
+2
+00:00:02,652 --> 00:00:05,533
+Vous avez maintenant découvert les méthodes de recherche
+
+3
+00:00:05,533 --> 00:00:08,470
+couramment utilisées dans le domaine de l'UX.
+
+4
+00:00:08,470 --> 00:00:11,017
+Avec de nombreuses méthodes différentes parmi lesquelles choisir,
+
+5
+00:00:11,017 --> 00:00:13,800
+il peut être difficile de savoir laquelle utiliser.
+
+6
+00:00:13,800 --> 00:00:15,450
+Nous avons ce qu'il vous faut.
+
+7
+00:00:15,450 --> 00:00:19,745
+Nous passerons bientôt en revue les avantages et les inconvénients des méthodes de recherche,
+
+8
+00:00:19,745 --> 00:00:24,590
+telles que la recherche secondaire, les entretiens, les enquêtes et les études d'utilisabilité.
+
+9
+00:00:24,590 --> 00:00:28,050
+Nous expliquerons également pourquoi vous choisiriez une méthode plutôt qu'une autre.
+
+10
+00:00:29,190 --> 00:00:31,170
+Vous vous souvenez de ce que nous avons mentionné plus tôt ?
+
+11
+00:00:31,170 --> 00:00:35,720
+La méthode de recherche que nous choisissons dépend de la question à laquelle nous essayons de répondre.
+
+12
+00:00:35,720 --> 00:00:40,366
+Si nous commençons tout juste un projet, nous pouvons utiliser la recherche secondaire
+
+13
+00:00:40,366 --> 00:00:45,370
+pour connaître les statistiques, les faits et les chiffres qui existent déjà sur nos utilisateurs.
+
+14
+00:00:45,370 --> 00:00:49,100
+Par exemple, imaginez que vous concevez une application de budgétisation.
+
+15
+00:00:49,100 --> 00:00:53,590
+Vous voudrez peut-être passer en revue les tendances historiques des dépenses des personnes dans la vingtaine.
+
+16
+00:00:53,590 --> 00:00:58,440
+Ou vous voudrez peut-être savoir à quoi ces jeunes adultes dépensent réellement leur argent. Il
+
+17
+00:00:58,440 --> 00:01:02,470
+y a de fortes chances qu'une étude crédible existe déjà à ce sujet.
+
+18
+00:01:02,470 --> 00:01:06,120
+En trouver un peut faire économiser du temps et de l'argent à votre équipe.
+
+19
+00:01:06,120 --> 00:01:09,960
+De plus, pourquoi refaire un travail déjà fait ?
+
+20
+00:01:10,080 --> 00:01:13,601
+Un autre avantage de la recherche secondaire est qu'elle est immédiatement
+
+21
+00:01:13,601 --> 00:01:15,030
+accessible.
+
+22
+00:01:15,030 --> 00:01:18,400
+En général, tout ce dont vous avez besoin est une bonne connexion Internet.
+
+23
+00:01:18,400 --> 00:01:24,280
+Enfin, la recherche secondaire peut être utilisée pour étayer votre propre recherche primaire.
+
+24
+00:01:24,280 --> 00:01:26,825
+Si les utilisateurs ont mentionné quelque chose lors des entretiens,
+
+25
+00:01:26,825 --> 00:01:30,490
+vous souhaiterez peut-être consulter des recherches secondaires pour le confirmer.
+
+26
+00:01:30,490 --> 00:01:34,190
+Mais la recherche secondaire présente également des inconvénients.
+
+27
+00:01:34,190 --> 00:01:38,368
+Les recherches secondaires ne vous permettent pas d'observer les utilisateurs en train d'interagir avec votre
+
+28
+00:01:38,368 --> 00:01:40,020
+application de budgétisation.
+
+29
+00:01:40,020 --> 00:01:44,950
+Vous n'aurez donc pas de commentaires sur ce que les utilisateurs pensent de votre produit.
+
+30
+00:01:44,950 --> 00:01:47,730
+Parlons maintenant des interviews.
+
+31
+00:01:47,730 --> 00:01:51,200
+Les entretiens vous permettent de comprendre ce que pensent les utilisateurs et pourquoi.
+
+32
+00:01:52,210 --> 00:01:56,640
+Lors des entretiens, il est également possible de poser des questions complémentaires et de
+
+33
+00:01:56,640 --> 00:01:59,790
+vraiment comprendre l'expérience de l'utilisateur.
+
+34
+00:01:59,790 --> 00:02:03,890
+Le principal inconvénient est que les entretiens prennent beaucoup de temps et d'argent.
+
+35
+00:02:03,890 --> 00:02:06,541
+Cela signifie que vous vous retrouverez avec un échantillon de petite taille,
+
+36
+00:02:06,541 --> 00:02:09,390
+ce qui peut être risqué lors du lancement d'un tout nouveau produit. Les
+
+37
+00:02:10,620 --> 00:02:12,960
+enquêtes constituent un compromis.
+
+38
+00:02:12,960 --> 00:02:14,415
+Comme nous l'avons appris précédemment, les
+
+39
+00:02:14,415 --> 00:02:19,320
+enquêtes nous permettent de recueillir les commentaires d'un plus grand échantillon d'utilisateurs.
+
+40
+00:02:19,320 --> 00:02:23,860
+Les enquêtes présentent également l'avantage d'être rapides et peu coûteuses.
+
+41
+00:02:23,860 --> 00:02:26,780
+Vous pouvez entendre les points de vue de nombreux utilisateurs très rapidement.
+
+42
+00:02:27,860 --> 00:02:32,890
+L'un des principaux inconvénients de l'utilisation des enquêtes est que les commentaires des utilisateurs sont limités.
+
+43
+00:02:32,890 --> 00:02:35,630
+Les questions de l'Enquête ne permettent pas de recueillir des commentaires approfondis.
+
+44
+00:02:36,820 --> 00:02:40,720
+Enfin et surtout, pensons aux études d'utilisabilité.
+
+45
+00:02:40,720 --> 00:02:45,370
+Les études d'utilisabilité nous permettent d'observer de première main l'
+
+46
+00:02:45,370 --> 00:02:46,750
+interaction de l'utilisateur avec notre produit.
+
+47
+00:02:46,750 --> 00:02:50,860
+Nos designs ont du sens pour nous, car c'est nous qui les avons créés.
+
+48
+00:02:50,860 --> 00:02:54,640
+Mais cela ne garantit pas qu'ils auront du sens pour tous les utilisateurs.
+
+49
+00:02:54,640 --> 00:02:58,741
+Les études d'utilisabilité empêchent nos hypothèses d'empêcher la
+
+50
+00:02:58,741 --> 00:03:01,190
+reconnaissance de l'expérience réelle de l'utilisateur.
+
+51
+00:03:01,190 --> 00:03:05,270
+De plus, les études d'utilisabilité permettent à l'utilisateur de donner des commentaires approfondis.
+
+52
+00:03:06,280 --> 00:03:10,781
+L'inconvénient des études d'utilisabilité est qu'elles ne mesurent qu'une seule chose :
+
+53
+00:03:10,781 --> 00:03:13,580
+la facilité d'utilisation du produit.
+
+54
+00:03:13,580 --> 00:03:17,183
+Un autre inconvénient des études d'utilisabilité est qu'elles sont coûteuses,
+
+55
+00:03:17,183 --> 00:03:22,230
+car il faut faire venir les utilisateurs dans un laboratoire et les rembourser pour leur temps.
+
+56
+00:03:22,230 --> 00:03:26,550
+Enfin, la façon dont un utilisateur interagit avec votre produit dans un environnement de laboratoire
+
+57
+00:03:26,550 --> 00:03:30,260
+est différente de la manière dont il l'utilisera réellement dans la vie réelle.
+
+58
+00:03:30,260 --> 00:03:34,066
+Très bien, vous avez maintenant une compréhension de base des avantages et des
+
+59
+00:03:34,066 --> 00:03:37,630
+inconvénients de quatre méthodes courantes de recherche sur les utilisateurs.
+
+60
+00:03:37,630 --> 00:03:41,690
+Ensuite, nous passerons à la vitesse supérieure et identifierons les biais dans la recherche UX.

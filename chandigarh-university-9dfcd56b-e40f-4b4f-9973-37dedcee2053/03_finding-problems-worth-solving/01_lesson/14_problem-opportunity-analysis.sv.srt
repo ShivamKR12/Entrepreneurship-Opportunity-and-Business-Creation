@@ -1,0 +1,1079 @@
+1
+00:00:00,266 --> 00:00:05,200
+[MUSIK]
+
+2
+00:00:11,446 --> 00:00:16,787
+När mål har definierats och kvantitativa mått på framgång
+
+3
+00:00:16,787 --> 00:00:21,576
+har definierats och formulerats som objektiva uttalanden,
+
+4
+00:00:21,576 --> 00:00:26,917
+samt för att säkerställa att våra intressenter har en förståelse för
+
+5
+00:00:26,917 --> 00:00:32,466
+kapaciteten hos de lösningar som vi kan försöka implementera.
+
+6
+00:00:32,466 --> 00:00:37,900
+Det är viktigt nu att vi fokuserar på problemen och möjligheterna,
+
+7
+00:00:37,900 --> 00:00:43,334
+de frågor som är klyftorna mellan de mål och mål som vi
+
+8
+00:00:43,334 --> 00:00:49,050
+vill förverkliga från vårt nuvarande tillstånd och vår nuvarande situation.
+
+9
+00:00:49,050 --> 00:00:55,553
+Dessa problem- och möjlighetsförklaringar är kritiska komponenter i kraven. Att
+
+10
+00:00:55,553 --> 00:00:58,648
+tydligt formulera problemen eller
+
+11
+00:00:58,648 --> 00:01:03,291
+möjligheterna är avgörande för att säkerställa följande,
+
+12
+00:01:03,291 --> 00:01:09,587
+att det definierade deltaet mellan målet och det aktuella tillståndet förstås.
+
+13
+00:01:09,587 --> 00:01:13,553
+Att definiera planera och genomföra initiativet,
+
+14
+00:01:13,553 --> 00:01:18,494
+förstå vad vi exakt försöker ta itu med.
+
+15
+00:01:18,494 --> 00:01:23,522
+Det är viktigt att se till att det finns tydlighet om både valet och
+
+16
+00:01:23,522 --> 00:01:28,473
+implikationen av tillvägagångssätt, alternativ och beslut som har fattats för
+
+17
+00:01:28,473 --> 00:01:29,706
+detta initiativ.
+
+18
+00:01:29,706 --> 00:01:35,921
+Och det är viktigt att vi förstår hur uppfyllandet av mål och
+
+19
+00:01:35,921 --> 00:01:40,038
+mål realiseras genom detta initiativ.
+
+20
+00:01:40,038 --> 00:01:44,598
+Som det står, alla medlemmar i ett projektteam måste kunna tydligt
+
+21
+00:01:44,598 --> 00:01:50,090
+förstå hur varje initiativ vi arbetar med tar upp nyckelfrågor.
+
+22
+00:01:50,090 --> 00:01:55,280
+Dessa kan inkludera att svara på vilka problem vi löser,
+
+23
+00:01:55,280 --> 00:02:01,934
+och vilka problem har våra kunder som denna möjlighet kan ta itu med?
+
+24
+00:02:01,934 --> 00:02:06,606
+Att hjälpa till med att standardisera vår förmåga att formulera
+
+25
+00:02:06,606 --> 00:02:10,769
+antingen ett problem eller ett möjlighetsuttalande.
+
+26
+00:02:10,769 --> 00:02:15,543
+Vi introducerade idén om en syntax för var och en av dessa,
+
+27
+00:02:15,543 --> 00:02:22,488
+som kommer att bidra till att säkerställa standarder för hur informationen som vi samlar in och
+
+28
+00:02:22,488 --> 00:02:27,478
+olaglig kan utformas på ett sådant sätt att både problem- och
+
+29
+00:02:27,478 --> 00:02:31,085
+möjlighetsuttalanden kan vara tydliga.
+
+30
+00:02:31,085 --> 00:02:38,382
+Kan förstås och kan användas av alla intressenter som behöver utnyttja dem.
+
+31
+00:02:38,382 --> 00:02:41,081
+Som ett problemuttalande.
+
+32
+00:02:41,081 --> 00:02:43,895
+Problemförklaringar börjar med att beskriva arten och
+
+33
+00:02:43,895 --> 00:02:48,300
+omfattningen av problemet som vi försöker ta itu med i nuvarande tillstånd.
+
+34
+00:02:48,300 --> 00:02:51,723
+Problemuttalanden bör också identifiera de faktorer eller
+
+35
+00:02:51,723 --> 00:02:56,690
+variabler som bidrar till det problem som vi för närvarande står inför.
+
+36
+00:02:56,690 --> 00:03:04,101
+När vi fångar denna information kan vi rama in den med följande syntax.
+
+37
+00:03:04,101 --> 00:03:05,836
+Syntax kan vara som följer.
+
+38
+00:03:05,836 --> 00:03:11,934
+För närvarande påverkar problemet med något någon,
+
+39
+00:03:11,934 --> 00:03:16,633
+vars inverkan inträffar vad och var och
+
+40
+00:03:16,633 --> 00:03:24,398
+när möjlighetsuttalanden inte bara fokuserar på det aktuella tillståndet.
+
+41
+00:03:24,398 --> 00:03:29,488
+Men de erkänner var vi har en möjlighet till framsteg eller
+
+42
+00:03:29,488 --> 00:03:34,938
+framsteg utöver vår nuvarande statliga kapacitet eller befintliga processer.
+
+43
+00:03:34,938 --> 00:03:40,235
+Möjlighetsuttalanden är avsedda att formulera de möjligheter som
+
+44
+00:03:40,235 --> 00:03:45,279
+kan göra det möjligt för oss att utöka vår kapacitet, utöka vårt tjänsteerbjudande eller
+
+45
+00:03:45,279 --> 00:03:49,433
+generera värde utöver vad vi för närvarande kan idag.
+
+46
+00:03:49,433 --> 00:03:53,250
+Syntaxen för en möjlighetsförklaring kan vara följande.
+
+47
+00:03:53,250 --> 00:03:57,876
+Möjligheten är att göra något som gör det möjligt
+
+48
+00:03:57,876 --> 00:04:02,779
+för någon att uppnå något igen utöver deras användning av kapacitet,
+
+49
+00:04:02,779 --> 00:04:07,773
+tjänster eller deras förverkligande av värde som bästa praxis att
+
+50
+00:04:07,773 --> 00:04:13,064
+tänka på för att slutföra antingen ett problem eller ett möjlighetsuttalande.
+
+51
+00:04:13,064 --> 00:04:17,586
+Vi vill se till att följande bästa praxis följs.
+
+52
+00:04:17,586 --> 00:04:22,614
+Uttalanden måste stödjas av bevis och data.
+
+53
+00:04:22,614 --> 00:04:28,716
+Både kvalitativa och kvantitativa data och mått kan användas.
+
+54
+00:04:28,716 --> 00:04:35,971
+Vi vill se till att dessa uppgifter och bevis är uppdaterade och relevanta.
+
+55
+00:04:35,971 --> 00:04:40,378
+Det enda vi inte vill göra är att rekommendera
+
+56
+00:04:40,378 --> 00:04:45,240
+en specifik lösning eller ett sätt att lösa.
+
+57
+00:04:45,240 --> 00:04:50,728
+Vi vill inte ange att problemet är att vi inte har tagit
+
+58
+00:04:50,728 --> 00:04:55,824
+följande lösningsmetod, eller att vi inte har implementerat
+
+59
+00:04:55,824 --> 00:05:00,737
+följande specifika funktion eller funktion i en lösning.
+
+60
+00:05:00,737 --> 00:05:05,029
+Kom ihåg att när vi analyserar vårt nuvarande tillstånd
+
+61
+00:05:05,029 --> 00:05:10,628
+försöker vi utvärdera vilka problem som för närvarande finns,
+
+62
+00:05:10,628 --> 00:05:15,683
+baserat på processer som kan ha konstruerats år tidigare.
+
+63
+00:05:15,683 --> 00:05:20,817
+I många fall inom många sektorer, inklusive sjukvård
+
+64
+00:05:20,817 --> 00:05:25,150
+, utbildning, bank, försäkring och regering.
+
+65
+00:05:25,150 --> 00:05:30,210
+Många av de processer som du kanske utforskar idag
+
+66
+00:05:30,210 --> 00:05:36,767
+har sannolikt funnits i flera år, i vissa fall ett decennium eller mer.
+
+67
+00:05:36,767 --> 00:05:42,579
+Så vårt mål med att förklara problemet är att identifiera
+
+68
+00:05:42,579 --> 00:05:48,984
+vad problemen med processen som den existerar i nuvarande tillstånd är.
+
+69
+00:05:48,984 --> 00:05:55,446
+Möjligen om en process skapades för fem år sedan, för sju år sedan, för 10 år sedan,
+
+70
+00:05:55,446 --> 00:06:01,180
+fanns det en god chans att processen vid den tiden som implementerades,
+
+71
+00:06:01,180 --> 00:06:06,003
+kan ha skapats för att stödja ett visst antal cykler, eller
+
+72
+00:06:06,003 --> 00:06:08,916
+ett visst antal transaktioner, eller
+
+73
+00:06:08,916 --> 00:06:13,501
+till och med som ett antaget antal kunder eller kunder eller användare.
+
+74
+00:06:13,501 --> 00:06:18,561
+Och under en tidsperiod kan det helt enkelt
+
+75
+00:06:18,561 --> 00:06:23,621
+vara så att den processen faktiskt har blivit överanvänd eller
+
+76
+00:06:23,621 --> 00:06:28,911
+att antalet cykler helt enkelt överstiger den processens
+
+77
+00:06:28,911 --> 00:06:33,860
+förmåga att fortsätta att framgångsrikt utföra.
+
+78
+00:06:33,860 --> 00:06:38,251
+Så vi vill inte rekommendera införandet av en lösning eller
+
+79
+00:06:38,251 --> 00:06:40,408
+ett specifikt sätt att lösa.
+
+80
+00:06:40,408 --> 00:06:44,430
+Genom att vi också vill undvika cirkulärt resonemang eller
+
+81
+00:06:44,430 --> 00:06:49,370
+argumentation, eller implikationen av en lösning.
+
+82
+00:06:49,370 --> 00:06:53,858
+Vi vill inte säga att problemet är att
+
+83
+00:06:53,858 --> 00:06:58,244
+automatisering av robotikprocesser inte har implementerats.
+
+84
+00:06:58,244 --> 00:07:03,075
+Vi tänker tillbaka på de processer som vi kanske analyserar idag om de
+
+85
+00:07:03,075 --> 00:07:07,821
+stod upp för 10 år sedan, det fanns en god chans att väldigt få
+
+86
+00:07:07,821 --> 00:07:11,297
+människor kan ha varit medvetna om denna teknik.
+
+87
+00:07:11,297 --> 00:07:14,788
+Så som ett resultat finns processen och
+
+88
+00:07:14,788 --> 00:07:19,480
+processen hade kommit att existera för att stödja målen,
+
+89
+00:07:19,480 --> 00:07:24,282
+målen, och hanteringen av problem och
+
+90
+00:07:24,282 --> 00:07:27,794
+möjligheter vid den tidpunkten.
+
+91
+00:07:27,794 --> 00:07:32,754
+Så vi vill inte säga att problemet är att vi inte har en RPA-lösning
+
+92
+00:07:32,754 --> 00:07:34,260
+implementerad.
+
+93
+00:07:34,260 --> 00:07:39,647
+Vi måste vara tydliga med vad exakt inom hur den nuvarande processen
+
+94
+00:07:39,647 --> 00:07:46,557
+fungerar en RPA-lösning kan ta itu med de underliggande problem som står inför.
+
+95
+00:07:48,327 --> 00:07:51,560
+Nu när du har fått syntaxen för
+
+96
+00:07:51,560 --> 00:07:56,495
+hur du skapar ett problem- och möjlighetsuttalande är det viktigt
+
+97
+00:07:56,495 --> 00:08:01,752
+att vi nu utvärderar de faktiska stegen som vi bör följa i utarbetandet.
+
+98
+00:08:01,752 --> 00:08:08,380
+Bästa praxis för syntaxsatser kan definieras i stegen nedan.
+
+99
+00:08:08,380 --> 00:08:13,379
+Nummer ett, för att se till att vi förstår vem vi
+
+100
+00:08:13,379 --> 00:08:15,836
+försöker ta itu med problemet för.
+
+101
+00:08:15,836 --> 00:08:21,385
+Vi vill alltid börja med att genomföra intressentidentifiering och
+
+102
+00:08:21,385 --> 00:08:24,494
+sedan analys av dessa intressenter.
+
+103
+00:08:24,494 --> 00:08:28,441
+Förstå vem de är, vad de gör,
+
+104
+00:08:28,441 --> 00:08:32,496
+varför de gör det, när de gör det och hur de gör det.
+
+105
+00:08:32,496 --> 00:08:37,500
+Det är viktigt att tydligt definiera vad som händer och
+
+106
+00:08:37,500 --> 00:08:40,328
+vem de identifierade problemen eller
+
+107
+00:08:40,328 --> 00:08:45,780
+vilka potentiella möjligheter som har störst inverkan på.
+
+108
+00:08:45,780 --> 00:08:50,759
+Nummer två, vi vill analysera fullständigt det nuvarande
+
+109
+00:08:50,759 --> 00:08:55,382
+tillståndet som dessa intressenter upplever.
+
+110
+00:08:55,382 --> 00:09:01,037
+Vi gör detta genom att utvärdera många av de typer av ingångar som vi kan ha fångat,
+
+111
+00:09:01,037 --> 00:09:05,130
+samlat in eller analyserat genom vår upptäcktsprocess.
+
+112
+00:09:05,130 --> 00:09:09,731
+Hur kommer det sig att någon interagerar eller genomför processen?
+
+113
+00:09:09,731 --> 00:09:14,730
+Hur interagerar någon med systemen eller gränssnitten?
+
+114
+00:09:14,730 --> 00:09:18,715
+Hur ser någon till att reglerna och
+
+115
+00:09:18,715 --> 00:09:24,362
+standarderna följs och vilken kritisk information
+
+116
+00:09:24,362 --> 00:09:29,464
+behöver intressenter från den nuvarande tillståndsprocessen.
+
+117
+00:09:29,464 --> 00:09:33,214
+När vi är klara över det nuvarande tillståndet,
+
+118
+00:09:33,214 --> 00:09:38,840
+omarbetar vi sedan den delen av den processen för att avgöra exakt
+
+119
+00:09:38,840 --> 00:09:44,269
+var inom den dessa problem och/eller möjligheter finns.
+
+120
+00:09:44,269 --> 00:09:50,486
+Det finns en god chans att hela processen i sig inte är problemet.
+
+121
+00:09:50,486 --> 00:09:55,475
+Ofta ser vi att det kan finnas inkrementella problem
+
+122
+00:09:55,475 --> 00:10:00,572
+som finns inom en viss del av processen som
+
+123
+00:10:00,572 --> 00:10:05,237
+i sig kan leda till betydande effekter
+
+124
+00:10:05,237 --> 00:10:09,809
+nedströms var själva problemet kan uppstå.
+
+125
+00:10:09,809 --> 00:10:17,046
+Så vårt jobb är att identifiera var dessa specifika smärtpunkter kan existera.
+
+126
+00:10:17,046 --> 00:10:18,611
+Och därifrån gör och
+
+127
+00:10:18,611 --> 00:10:23,952
+utför grundorsaksanalys för att identifiera vad
+
+128
+00:10:23,952 --> 00:10:29,495
+som är alla potentiella faktorer som bidrar till de problem som står inför.
+
+129
+00:10:31,365 --> 00:10:33,891
+När vi väl har gjort den grundorsaksanalysen
+
+130
+00:10:33,891 --> 00:10:37,722
+vill vi validera dessa problem och möjligheter.
+
+131
+00:10:37,722 --> 00:10:42,427
+Vi vill kunna umgås med våra intressenter.
+
+132
+00:10:42,427 --> 00:10:47,459
+Vi måste kunna validera denna information med våra
+
+133
+00:10:47,459 --> 00:10:53,194
+ämnesexperter och de som kanske mer fullständigt och fullständigt förstår processerna.
+
+134
+00:10:53,194 --> 00:10:59,483
+Systemen och användargränssnitten, standarderna, reglerna och förordningarna och
+
+135
+00:10:59,483 --> 00:11:05,982
+vem förstår vikten av den information som vi försöker hantera.
+
+136
+00:11:05,982 --> 00:11:11,245
+När dessa problem och möjligheter har validerats,
+
+137
+00:11:11,245 --> 00:11:17,214
+vi kan sedan skapa utkast till uttalanden och återigen socialisera dessa och
+
+138
+00:11:17,214 --> 00:11:20,668
+förfina dem tills vi inser godkännande.
+
+139
+00:11:20,668 --> 00:11:23,059
+Det är dessa godkända problem- och
+
+140
+00:11:23,059 --> 00:11:27,486
+möjlighetsuttalanden som är så viktiga för oss eftersom
+
+141
+00:11:27,486 --> 00:11:32,279
+allt annat som detta initiativ kommer att fungera för att lösa.
+
+142
+00:11:32,279 --> 00:11:39,676
+Och adressen måste peka tillbaka på dessa problem och möjlighetsuttalanden.
+
+143
+00:11:39,676 --> 00:11:45,172
+Så som sagt, det här är förmodligen en av de viktigaste typerna
+
+144
+00:11:45,172 --> 00:11:52,236
+av krav som vi måste definiera eftersom allt annat vi gör skapas.
+
+145
+00:11:52,236 --> 00:11:56,560
+Och allt annat vi producerar ur ett krav- och
+
+146
+00:11:56,560 --> 00:12:01,918
+specifikationsperspektiv hjälper oss att förverkliga de problem och
+
+147
+00:12:01,918 --> 00:12:05,961
+möjligheter som tog tid att utarbeta nu.
+
+148
+00:12:05,961 --> 00:12:10,318
+Så tydlighet i att förstå vad vi försöker lösa är
+
+149
+00:12:10,318 --> 00:12:15,365
+avgörande för att definiera vår framgång framåt i detta initiativ.
+
+150
+00:12:18,392 --> 00:12:23,166
+Det finns ett antal kritiska tekniker som vi kan använda för
+
+151
+00:12:23,166 --> 00:12:28,127
+att säkerställa att vi fullt ut förstår grundorsaksanalysen som
+
+152
+00:12:28,127 --> 00:12:34,047
+bidrar till de problem och möjligheter som vi kan möta.
+
+153
+00:12:34,047 --> 00:12:37,983
+Som jag läser används grundorsaksanalys för att identifiera och
+
+154
+00:12:37,983 --> 00:12:43,272
+utvärdera de bakomliggande orsakerna till de problem som vi behöver lösa.
+
+155
+00:12:43,272 --> 00:12:47,805
+Root orsaksanalys tillhandahåller och definierar tekniker som hjälper
+
+156
+00:12:47,805 --> 00:12:51,248
+affärsanalytikern att definiera våra problem- och möjlighetsuttalanden.
+
+157
+00:12:51,248 --> 00:12:57,286
+Och grundorsaksanalys används för egentligen följande typer av perspektiv och
+
+158
+00:12:57,286 --> 00:13:01,762
+utnyttjar de tekniker som vi tar tid att utforska.
+
+159
+00:13:01,762 --> 00:13:06,131
+Vi kan genomföra grundorsaksanalys reaktivt eller proaktivt.
+
+160
+00:13:06,131 --> 00:13:10,725
+Reaktiv analys innebär att identifiera grundorsakerna till ett förekommande
+
+161
+00:13:10,725 --> 00:13:14,456
+problem där vi kan söka en korrigerande åtgärd.
+
+162
+00:13:14,456 --> 00:13:18,446
+Proaktiv analys innebär i allmänhet att identifiera
+
+163
+00:13:18,446 --> 00:13:22,626
+potentiella problemområden för förebyggande åtgärder.
+
+164
+00:13:22,626 --> 00:13:27,362
+Dessa formuleras ofta som möjligheter.
+
+165
+00:13:27,362 --> 00:13:31,622
+De kritiska teknikerna som vi vill utforska i de kommande bilderna
+
+166
+00:13:31,622 --> 00:13:34,548
+kommer att inkludera fokus på frågelagring.
+
+167
+00:13:34,548 --> 00:13:39,518
+Förstå hur man kritiskt strukturerar frågorna om att ställa vem,
+
+168
+00:13:39,518 --> 00:13:41,811
+Vad, Varför, var, när, hur och
+
+169
+00:13:41,811 --> 00:13:47,026
+sedan förstå hur man gräver djupare från att ställa de preliminära frågorna.
+
+170
+00:13:47,026 --> 00:13:50,834
+Nuvarande tillståndsanalys och vid genomförande av aktuell tillståndsanalys.
+
+171
+00:13:50,834 --> 00:13:54,369
+Detta innebär inte bara att kartlägga aktiviteterna och
+
+172
+00:13:54,369 --> 00:13:58,841
+uppgifterna i ett format som är förståeligt för alla intressenter.
+
+173
+00:13:58,841 --> 00:14:03,307
+Men det innebär också att ta sig tid att utföra aktivitetsanalys som
+
+174
+00:14:03,307 --> 00:14:08,159
+genomför en djupare dykförståelse för var och en av de kritiska aktiviteter
+
+175
+00:14:08,159 --> 00:14:12,099
+som är involverade i vårt nuvarande tillstånd, hur de fungerar?
+
+176
+00:14:12,099 --> 00:14:12,964
+Vem stöder dem?
+
+177
+00:14:12,964 --> 00:14:13,956
+Vilka är ingångarna?
+
+178
+00:14:13,956 --> 00:14:15,442
+Vad är utgångarna?
+
+179
+00:14:15,442 --> 00:14:19,713
+Vilka är de element som hjälper till att styra strukturen och
+
+180
+00:14:19,713 --> 00:14:23,912
+vilka är de tillgångar som hjälper till att stödja dessa aktiviteter?
+
+181
+00:14:23,912 --> 00:14:28,561
+Vi kan också utföra analyser för att förstå cykeltid som är att
+
+182
+00:14:28,561 --> 00:14:32,722
+förstå hur lång tid hela processcykeln kan ta.
+
+183
+00:14:32,722 --> 00:14:37,363
+Samt att tydligt definiera hur lång tid varje kritisk
+
+184
+00:14:37,363 --> 00:14:40,529
+aktivitet i den processen kan ta.
+
+185
+00:14:40,529 --> 00:14:43,686
+Vi vill också förklara värdeanalys och
+
+186
+00:14:43,686 --> 00:14:48,285
+värdeanalys hjälper oss att förstå och sätta mått och
+
+187
+00:14:48,285 --> 00:14:53,983
+värde i samband med var och en av de kritiska uppgifter som vi kan utforska.
+
+188
+00:14:53,983 --> 00:14:58,647
+SWOT-analys som vi lärde oss inom upptäckten är en annan fantastisk
+
+189
+00:14:58,647 --> 00:15:03,072
+teknik som vi också kan och fortsätta att förfina och tillämpa.
+
+190
+00:15:03,072 --> 00:15:08,041
+När vi förstår grundorsakerna som vi
+
+191
+00:15:08,041 --> 00:15:12,664
+försöker prata med inom våra problem- och möjlighetsuttalanden.
+
+192
+00:15:12,664 --> 00:15:17,114
+Specifika analystekniker för grundorsak kan inkludera fem kloka och
+
+193
+00:15:17,114 --> 00:15:18,788
+fiskbensdiagram.
+
+194
+00:15:18,788 --> 00:15:24,245
+Och till och med sex tänkande hattar, vilket är en annan teknik som gör att vi som
+
+195
+00:15:24,245 --> 00:15:30,060
+facilitatorer kan be våra intressenter att sätta på olika perspektiv eller
+
+196
+00:15:30,060 --> 00:15:34,191
+analysera situationen ur olika perspektiv.
+
+197
+00:15:34,191 --> 00:15:38,580
+De sex tänkande hattarna representerar de sex olika
+
+198
+00:15:38,580 --> 00:15:43,713
+perspektiv som man kan utvärdera en situation utifrån.
+
+199
+00:15:45,294 --> 00:15:49,350
+Generellt vill vi se till att vi implementerar bästa
+
+200
+00:15:49,350 --> 00:15:53,664
+praxis när vi introducerar en grundorsaksanalysteknik.
+
+201
+00:15:53,664 --> 00:15:57,853
+Generellt består grundorsaksanalystekniken av följande
+
+202
+00:15:57,853 --> 00:15:59,170
+kritiska aktiviteter.
+
+203
+00:16:00,290 --> 00:16:03,394
+Vi måste definiera en definition av problemförklaringen,
+
+204
+00:16:03,394 --> 00:16:05,857
+som beskriver de frågor som ska tas upp.
+
+205
+00:16:05,857 --> 00:16:11,334
+Vi måste se till att vi utför datainsamling om effektens art,
+
+206
+00:16:11,334 --> 00:16:15,029
+storlek, plats och tidpunkt.
+
+207
+00:16:15,029 --> 00:16:22,101
+Vi behöver orsaksidentifiering, undersöka effektmönstren, och
+
+208
+00:16:22,101 --> 00:16:30,400
+vi måste sedan vidta åtgärdsidentifiering för att definiera potentiella korrigerande åtgärder.
+
+209
+00:16:30,400 --> 00:16:33,919
+Några av de tekniker som vi snabbt kommer att tala igenom och
+
+210
+00:16:33,919 --> 00:16:38,749
+som också hänvisas till i BABOK kapitel 10 där vi fokuserar på tekniker
+
+211
+00:16:38,749 --> 00:16:41,730
+kommer att innehålla några av följande.
+
+212
+00:16:41,730 --> 00:16:47,530
+Fiskbendiagrammet är känt som Ishikawa eller
+
+213
+00:16:47,530 --> 00:16:50,880
+orsak och effektdiagram.
+
+214
+00:16:50,880 --> 00:16:55,844
+Och detta används för att identifiera och organisera de potentiella orsakerna till ett problem.
+
+215
+00:16:55,844 --> 00:16:59,796
+Det hjälper till att fokusera på orsaken till problemet och
+
+216
+00:16:59,796 --> 00:17:05,648
+fungera som en karta som visar de möjliga orsaks- och effektförhållandena.
+
+217
+00:17:05,648 --> 00:17:08,225
+För att skapa ett orsaks- och effektdiagram
+
+218
+00:17:08,225 --> 00:17:13,553
+rekommenderas att du följer stegen som beskrivs på den här bilden.
+
+219
+00:17:13,553 --> 00:17:17,803
+Stegen definieras också i BABOK, kapitel 10.
+
+220
+00:17:20,840 --> 00:17:25,751
+En annan teknik som är kritiskt viktig för att genomföra
+
+221
+00:17:25,751 --> 00:17:30,330
+grundorsaksanalys inkluderar analysen av fem varför.
+
+222
+00:17:30,330 --> 00:17:35,145
+De fem varför-teknikerna representerar eller är ett tillvägagångssätt som gör att vi kan
+
+223
+00:17:35,145 --> 00:17:39,308
+ställa en serie frågor som vi använder för att utforska naturen och
+
+224
+00:17:39,308 --> 00:17:41,936
+orsakerna till ett underliggande problem.
+
+225
+00:17:41,936 --> 00:17:44,866
+Frågor ställs upprepade gånger för att komma
+
+226
+00:17:44,866 --> 00:17:48,755
+till grundorsaken till problemet vi försöker lösa.
+
+227
+00:17:48,755 --> 00:17:54,538
+Fem varför-teknik är förmodligen en av de enklaste underlättande teknikerna och
+
+228
+00:17:54,538 --> 00:17:57,692
+verktygen som vi har för att förstå problem.
+
+229
+00:17:57,692 --> 00:18:03,472
+Specifikt när vi har möjlighet att samarbeta med specifika intressenter
+
+230
+00:18:03,472 --> 00:18:08,660
+genom intervjuer eller genom möten eller faciliteringsworkshops.
+
+231
+00:18:08,660 --> 00:18:13,181
+Den heter fem varför-tekniken eftersom det ofta
+
+232
+00:18:13,181 --> 00:18:18,119
+krävs så många för att verkligen nå grundorsaken till ett problem.
+
+233
+00:18:18,119 --> 00:18:23,123
+Se till att du följer stegen som beskrivs på den här bilden i
+
+234
+00:18:23,123 --> 00:18:28,030
+övningen och vid utförandet var fem varför-analyser.
+
+235
+00:18:28,030 --> 00:18:33,014
+Börja med problemet, fråga varför någon, en intressent eller
+
+236
+00:18:33,014 --> 00:18:38,796
+små och medelstora företag kan tro att detta är ett problem och fånga deras information.
+
+237
+00:18:38,796 --> 00:18:46,140
+Och fråga sedan upprepade gånger igen och fortsätt att fånga idéer under den första idén.
+
+238
+00:18:46,140 --> 00:18:52,029
+Du vill fortsätta denna process tills den faktiska
+
+239
+00:18:52,029 --> 00:18:58,988
+grundorsaken till problemet blir tydligare för alla inblandade.
+
+240
+00:18:58,988 --> 00:19:04,492
+En kritisk teknik som vi redan har introducerat genom
+
+241
+00:19:04,492 --> 00:19:10,008
+upptäcktsprocessen är att förstå och analysera den aktuella tillståndsprocessen.
+
+242
+00:19:10,008 --> 00:19:15,803
+Som det står bedömer analys av nuvarande tillstånd en process för
+
+243
+00:19:15,803 --> 00:19:19,259
+dess effektivitet och effektivitet,
+
+244
+00:19:19,259 --> 00:19:25,068
+liksom dess förmåga att identifiera möjligheter till förändring.
+
+245
+00:19:25,068 --> 00:19:29,980
+Vi tenderar att utnyttja nuvarande tillståndsprocessanalys för att försöka
+
+246
+00:19:29,980 --> 00:19:34,996
+arbeta för att definiera kritiska processförbättringsmetoder.
+
+247
+00:19:34,996 --> 00:19:39,986
+Dessa kan inkludera definitionen av värdeflödeskartläggning,
+
+248
+00:19:39,986 --> 00:19:44,080
+genomförande av statistisk analys och kontroll,
+
+249
+00:19:44,080 --> 00:19:47,873
+för att simulera processer för att identifiera hur och
+
+250
+00:19:47,873 --> 00:19:51,687
+vad som sker genom process och situation.
+
+251
+00:19:51,687 --> 00:19:56,994
+I benchmarking, genom att arbeta för att tydligt definiera vilken bästa praxis som
+
+252
+00:19:56,994 --> 00:20:01,838
+kan finnas med konkurrenter eller inom en bransch eller sektor.
+
+253
+00:20:01,838 --> 00:20:06,406
+Och vid upprättandet av processstandardramar.
+
+254
+00:20:08,761 --> 00:20:14,568
+I allmänhet, när vi genomför nuvarande tillståndsprocessanalys,
+
+255
+00:20:14,568 --> 00:20:21,248
+vill vi se till att vi tar oss tid att utvärdera vad som kan hända,
+
+256
+00:20:21,248 --> 00:20:28,169
+hur det händer och vem som är involverad genom nuvarande tillståndsprocess.
+
+257
+00:20:28,169 --> 00:20:32,759
+Vi brukar använda nuvarande tillståndsanalys för att uppnå följande.
+
+258
+00:20:32,759 --> 00:20:37,328
+Att hjälpa till att identifiera luckor i processen och identifiera områden för
+
+259
+00:20:37,328 --> 00:20:38,991
+specifika förbättringar.
+
+260
+00:20:38,991 --> 00:20:43,995
+Att identifiera grundorsakerna till luckorna och förbättringsområdena.
+
+261
+00:20:43,995 --> 00:20:48,561
+För att identifiera varför saker kan hända som de är och
+
+262
+00:20:48,561 --> 00:20:54,760
+varför är det så att vi genom en process kan inse att det finns defekter.
+
+263
+00:20:54,760 --> 00:20:59,692
+Att det väntar, att det inträffar, eller att vi kan ha
+
+264
+00:20:59,692 --> 00:21:05,060
+individer eller intressenter, eller individer som är involverade i processen,
+
+265
+00:21:05,060 --> 00:21:10,337
+som kanske inte utnyttjar sina färdigheter fullt ut, som kan vara underutnyttjade
+
+266
+00:21:10,337 --> 00:21:16,160
+eller som helt enkelt inte utför uppgifter som de borde utföra alls.
+
+267
+00:21:16,160 --> 00:21:20,083
+Vi vill också utvärdera den nuvarande tillståndsprocessen för att generera och
+
+268
+00:21:20,083 --> 00:21:22,960
+utvärdera alternativ och alternativa lösningar.
+
+269
+00:21:22,960 --> 00:21:27,454
+Vi vill utvärdera och se olika synpunkter på
+
+270
+00:21:27,454 --> 00:21:32,351
+hur och var denna process potentiellt skulle kunna förbättras.

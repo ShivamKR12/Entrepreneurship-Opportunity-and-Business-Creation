@@ -1,0 +1,239 @@
+1
+00:00:01,445 --> 00:00:02,652
+Tekrar merhaba.
+
+2
+00:00:02,652 --> 00:00:05,533
+Şimdi
+
+3
+00:00:05,533 --> 00:00:08,470
+UX alanında yaygın olarak kullanılan araştırma yöntemleriyle tanıştınız.
+
+4
+00:00:08,470 --> 00:00:11,017
+Aralarından seçim yap
+
+5
+00:00:11,017 --> 00:00:13,800
+abileceğiniz birçok farklı yöntemle, hangi yöntemin kullanılacağını bilmek zor olabilir.
+
+6
+00:00:13,800 --> 00:00:15,450
+Sizi koruduk.
+
+7
+00:00:15,450 --> 00:00:19,745
+Gelecekte,
+
+8
+00:00:19,745 --> 00:00:24,590
+ikincil araştırma, görüşmeler, anketler ve kullanılabilirlik çalışmaları gibi araştırma yöntemlerinin yararlarını ve dezavantajlarını gözden geçireceğiz.
+
+9
+00:00:24,590 --> 00:00:28,050
+Ayrıca neden bir yöntemi diğerine tercih ettiğinizi tartışacağız. Daha
+
+10
+00:00:29,190 --> 00:00:31,170
+önce bahsettiklerimizi hatırlıyor musunuz?
+
+11
+00:00:31,170 --> 00:00:35,720
+Seçtiğimiz araştırma yöntemi, cevaplamaya çalıştığımız soruya bağlıdır.
+
+12
+00:00:35,720 --> 00:00:40,366
+Bir projeye yeni başlıyorsak,
+
+13
+00:00:40,366 --> 00:00:45,370
+kullanıcılarımız hakkında zaten var olan istatistikleri, gerçekleri ve rakamları bilmek için ikincil araştırma kullanabiliriz.
+
+14
+00:00:45,370 --> 00:00:49,100
+Örneğin, bir bütçeleme uygulaması tasarladığınızı hayal edin.
+
+15
+00:00:49,100 --> 00:00:53,590
+20'li yaşlarındaki insanların tarihsel harcama eğilimlerini gözden geçirmek isteyebilirsiniz.
+
+16
+00:00:53,590 --> 00:00:58,440
+Ya da bu genç yetişkinlerin paralarını gerçekte neye harcadıklarını öğrenmek isteyebilirsiniz..
+
+17
+00:00:58,440 --> 00:01:02,470
+Muhtemelen, bu konuda güvenilir bir çalışma zaten var.
+
+18
+00:01:02,470 --> 00:01:06,120
+Birini bulmak ekibinizin zamandan ve paradan tasarruf etmesini sağlayabilir.
+
+19
+00:01:06,120 --> 00:01:09,960
+Artı, zaten yapılmış olan işi neden yeniden yapalım? İkin@@
+
+20
+00:01:10,080 --> 00:01:13,601
+cil araştırmayla ilgili bir başka harika şey de hemen
+
+21
+00:01:13,601 --> 00:01:15,030
+erişilebilir olmasıdır.
+
+22
+00:01:15,030 --> 00:01:18,400
+Genellikle ihtiyacınız olan tek şey iyi bir internet bağlantısıdır.
+
+23
+00:01:18,400 --> 00:01:24,280
+Son olarak, ikincil araştırma kendi birincil araştırmanızı desteklemek için kullanılabilir.
+
+24
+00:01:24,280 --> 00:01:26,825
+Kullanıcılar röportajlar sırasında bir şeyden bahsetti
+
+25
+00:01:26,825 --> 00:01:30,490
+yse, bunu desteklemek için ikincil araştırma bulmak isteyebilirsiniz.
+
+26
+00:01:30,490 --> 00:01:34,190
+Ancak ikincil araştırmanın dezavantajları da vardır.
+
+27
+00:01:34,190 --> 00:01:38,368
+İkincil araştırma,
+
+28
+00:01:38,368 --> 00:01:40,020
+bütçeleme uygulamanızla etkileşime giren kullanıcıları gözlemlemenize izin vermez.
+
+29
+00:01:40,020 --> 00:01:44,950
+Dolayısıyla, kullanıcıların ürününüz hakkında ne düşündükleri hakkında geri bildiriminiz olmayacak.
+
+30
+00:01:44,950 --> 00:01:47,730
+Sonra röportajlardan bahsedelim.
+
+31
+00:01:47,730 --> 00:01:51,200
+Röportajlar, kullanıcıların ne düşündüğünü ve neden düşündüğünü anlamanızı sağlar.
+
+32
+00:01:52,210 --> 00:01:56,640
+Görüşmeler sırasında, takip soruları sorma ve
+
+33
+00:01:56,640 --> 00:01:59,790
+kullanıcının deneyimini gerçekten anlama fırsatı da vardır. En
+
+34
+00:01:59,790 --> 00:02:03,890
+büyük dezavantajı, görüşmelerin çok zaman ve para almasıdır.
+
+35
+00:02:03,890 --> 00:02:06,541
+Bu, yepyeni bir
+
+36
+00:02:06,541 --> 00:02:09,390
+ürün piyasaya sürerken riskli olabilecek küçük bir örneklem boyutuna sahip olacağınız anlamına gelir.
+
+37
+00:02:10,620 --> 00:02:12,960
+Bir uzlaşma anketlerdir. Daha
+
+38
+00:02:12,960 --> 00:02:14,415
+önce öğrendiğimiz gibi,
+
+39
+00:02:14,415 --> 00:02:19,320
+anketler daha büyük bir örneklem büyüklüğünden geri bildirim almamızı sağlar. An@@
+
+40
+00:02:19,320 --> 00:02:23,860
+ketlerin diğer faydaları hızlı ve ucuz olmalarıdır.
+
+41
+00:02:23,860 --> 00:02:26,780
+Birçok kullanıcının bakış açılarını çok hızlı bir şekilde duyabilirsiniz.
+
+42
+00:02:27,860 --> 00:02:32,890
+Anketleri kullanmanın büyük bir dezavantajı, kullanıcılardan gelen geri bildirimlerin sınırlı olmasıdır.
+
+43
+00:02:32,890 --> 00:02:35,630
+Anket soruları derinlemesine geri bildirimlere izin vermez.
+
+44
+00:02:36,820 --> 00:02:40,720
+Son olarak, kullanılabilirlik çalışmalarını düşünelim.
+
+45
+00:02:40,720 --> 00:02:45,370
+Kullanılabilirlik çalışmaları, ürünümüzle ilk elden kullanıcı
+
+46
+00:02:45,370 --> 00:02:46,750
+etkileşimini gözlemlememizi sağlar.
+
+47
+00:02:46,750 --> 00:02:50,860
+Tasarımlarımız bize mantıklı geliyor çünkü onları yaratan biziz.
+
+48
+00:02:50,860 --> 00:02:54,640
+Ancak bu, her kullanıcı için mantıklı olacaklarını garanti etmez.
+
+49
+00:02:54,640 --> 00:02:58,741
+Kullanılabilirlik çalışmaları, varsayımlarımızın kullanıcının
+
+50
+00:02:58,741 --> 00:03:01,190
+gerçek deneyimini kabul etmenin önüne geçmesini engeller.
+
+51
+00:03:01,190 --> 00:03:05,270
+Ek olarak, kullanılabilirlik çalışmaları kullanıcının derinlemesine geri bildirim vermesini sağlar. Kullan@@
+
+52
+00:03:06,280 --> 00:03:10,781
+ılabilirlik çalışmalarının dezavantajı, yalnızca bir şeyi ölçmeleridir: ürünün
+
+53
+00:03:10,781 --> 00:03:13,580
+kullanımının ne kadar kolay olduğu. Kullanıl@@
+
+54
+00:03:13,580 --> 00:03:17,183
+abilirlik çalışmalarının bir başka dezavantajı da pahalı ol
+
+55
+00:03:17,183 --> 00:03:22,230
+malarıdır, çünkü kullanıcıları bir laboratuvara getirmeniz ve zamanlarını geri ödemeniz gerekir.
+
+56
+00:03:22,230 --> 00:03:26,550
+Son olarak, bir kullanıcının ürününüzle laboratuvar ortamında nasıl etkileşime gir
+
+57
+00:03:26,550 --> 00:03:30,260
+diği, onu gerçek hayatta nasıl kullanacağından farklıdır.
+
+58
+00:03:30,260 --> 00:03:34,066
+Pekala, şimdi
+
+59
+00:03:34,066 --> 00:03:37,630
+dört yaygın kullanıcı araştırma yönteminin yararları ve dezavantajları hakkında temel bir anlayışa sahipsiniz.
+
+60
+00:03:37,630 --> 00:03:41,690
+Daha sonra, UX araştırmalarındaki vites değiştireceğiz ve önyargıları belirleyeceğiz.

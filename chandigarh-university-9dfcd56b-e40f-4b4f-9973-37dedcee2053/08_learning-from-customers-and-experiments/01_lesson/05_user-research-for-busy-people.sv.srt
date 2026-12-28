@@ -1,0 +1,507 @@
+1
+00:00:00,740 --> 00:00:04,627
+Vi har pratat om vikten av bra användarberättelser,
+
+2
+00:00:04,627 --> 00:00:09,560
+både som en kvalitetsförankringspunkt för ditt arbete med ett agilt team.
+
+3
+00:00:09,560 --> 00:00:14,134
+Och som en slags signal för att ringa ut det, när du verkligen inte vet tillräckligt för att
+
+4
+00:00:14,134 --> 00:00:18,134
+gå och bygga något och vad du behöver göra är att bara spendera
+
+5
+00:00:18,134 --> 00:00:21,789
+lite tid på att gå och göra lite upptäckt om dina användare.
+
+6
+00:00:21,789 --> 00:00:24,141
+Och vi pratade specifikt om hur,
+
+7
+00:00:24,141 --> 00:00:28,220
+varje användarberättelse ska gå tillbaka till en persona och ett jobb som ska göras.
+
+8
+00:00:28,220 --> 00:00:32,775
+Var och en bör ha denna testbara belöning som vi vet är viktig för kunden
+
+9
+00:00:32,775 --> 00:00:34,492
+på grund av vårt förslag och
+
+10
+00:00:34,492 --> 00:00:38,610
+på grund av vårt förslag förhållande till ett av deras jobb som ska utföras.
+
+11
+00:00:38,610 --> 00:00:39,915
+Så inga problem, eller hur?
+
+12
+00:00:39,915 --> 00:00:40,731
+Du går bara iväg och gör det.
+
+13
+00:00:40,731 --> 00:00:43,941
+Tja, de flesta av oss tycker att även om vi är en enda person startup eller
+
+14
+00:00:43,941 --> 00:00:48,640
+vi arbetar på 100 000 personers företag, är det alltid svårt att hitta tid att göra forskning.
+
+15
+00:00:48,640 --> 00:00:53,131
+Du kommer att höra, till exempel, från dina intressenter, saker som detta.
+
+16
+00:00:53,131 --> 00:00:55,930
+Väl, vi det skulle vara bra, men vi har bara inte tid nu.
+
+17
+00:00:55,930 --> 00:01:00,714
+Jag tror att vi redan har lite clipart och gjort några personas.
+
+18
+00:01:00,714 --> 00:01:02,338
+Vi måste bara få detta gjort.
+
+19
+00:01:02,338 --> 00:01:05,372
+Vi vill inte göra ett vetenskapsprojekt av det.
+
+20
+00:01:05,372 --> 00:01:08,936
+Och det finns en helt legitim känsla bakom dessa saker.
+
+21
+00:01:08,936 --> 00:01:13,666
+De hade förmodligen dåliga erfarenheter av forskning som inte var ekonomiskt särskilt
+
+22
+00:01:13,666 --> 00:01:18,059
+relevant, som inte gjordes bra, det var kanske stor forskning på förhand.
+
+23
+00:01:18,059 --> 00:01:22,182
+Och de är lite pistolblyga, är vad du förmodligen tenderar att hitta.
+
+24
+00:01:22,182 --> 00:01:26,087
+Och ändå är statistiken inte till vår fördel, om vi tror att mycket
+
+25
+00:01:26,087 --> 00:01:30,090
+av avfallet händer eftersom vi inte vet tillräckligt om användaren.
+
+26
+00:01:30,090 --> 00:01:34,610
+Så förutsatt att vi prenumererar på denna idé att vi borde göra precis tillräckligt med
+
+27
+00:01:34,610 --> 00:01:38,855
+arbete för att se till att vi vet att något är viktigt för användaren innan vi spenderar
+
+28
+00:01:38,855 --> 00:01:42,500
+geometriskt mer tid och pengar och bygger det i programvara.
+
+29
+00:01:42,500 --> 00:01:47,478
+Tja, låt oss prata lite mer om dessa forskningsmetoder
+
+30
+00:01:47,478 --> 00:01:49,659
+inom kontinuerlig design.
+
+31
+00:01:49,659 --> 00:01:54,542
+Vi har pratat, det finns tre huvudsakliga sådana, egentligen vad vi har pratat om
+
+32
+00:01:54,542 --> 00:01:58,529
+hittills och vad vi är fokuserade på just den här kursen är denna,
+
+33
+00:01:58,529 --> 00:02:02,856
+frågan om hur vi går ut och gör ämnesintervjuer där vi har ett ämne,
+
+34
+00:02:02,856 --> 00:02:06,340
+vi screenar och vi gör dessa ämnesintervjuer.
+
+35
+00:02:06,340 --> 00:02:07,880
+Vi frågade dem till exempel,
+
+36
+00:02:07,880 --> 00:02:12,010
+vilka är de tre svåraste sakerna med att slutföra dessa VVS-reparationer?
+
+37
+00:02:12,010 --> 00:02:13,970
+Vi säger inget annat, vi berättar inte för dem.
+
+38
+00:02:13,970 --> 00:02:16,679
+Vi skulle inte nödvändigtvis berätta för dem att vi arbetar med en mjukvara och
+
+39
+00:02:16,679 --> 00:02:19,191
+vi ser vad vi hör, det är instrumentet du lär dig om.
+
+40
+00:02:19,191 --> 00:02:22,911
+Det är instrumentet vi använder för detta och du gör ingen stor sak om det.
+
+41
+00:02:22,911 --> 00:02:24,631
+Du kan ta en eftermiddag, du kan ta en dag.
+
+42
+00:02:24,631 --> 00:02:27,024
+Det behöver inte vara en veckolång sprint.
+
+43
+00:02:27,024 --> 00:02:29,501
+Och du bör behandla detta dock som en hypotes.
+
+44
+00:02:29,501 --> 00:02:33,230
+Det är inte som att du gör en persona och det är som att lägga en cementfundament.
+
+45
+00:02:33,230 --> 00:02:36,667
+Det är en tillgång som svarar på frågor som du hade vid den tiden.
+
+46
+00:02:36,667 --> 00:02:41,019
+Och det är helt normalt och perfekt förutsägbart att du kommer att stöta på
+
+47
+00:02:41,019 --> 00:02:44,091
+en situation, där den forskningen och de personligheter du
+
+48
+00:02:44,091 --> 00:02:48,451
+skapade inte svarar på de frågor du har just nu och det är bra.
+
+49
+00:02:48,451 --> 00:02:50,680
+Det är bara en signal om att du ska gå och fräscha upp dem.
+
+50
+00:02:50,680 --> 00:02:54,186
+Gå och få de svar som du nu vet att du behöver ha.
+
+51
+00:02:54,186 --> 00:02:58,072
+Här kommer vi bara snabbt att sammanfatta med kravhypotesen vi säger,
+
+52
+00:02:58,072 --> 00:03:00,540
+har vi bevis för att personan vill ha detta?
+
+53
+00:03:00,540 --> 00:03:03,980
+Hur använder vi MVP och verktygen för lean startup för att göra det.
+
+54
+00:03:03,980 --> 00:03:06,567
+Det är något vi kommer att lägga mycket mer tid på i
+
+55
+00:03:06,567 --> 00:03:10,598
+nästa kurs i specialiseringshypotesdriven utveckling samt
+
+56
+00:03:10,598 --> 00:03:12,778
+kursen efter det, agil analys.
+
+57
+00:03:12,778 --> 00:03:16,636
+Men i huvudsak vad vi gör är att skapa experiment där
+
+58
+00:03:16,636 --> 00:03:18,318
+användaren får ett val och
+
+59
+00:03:18,318 --> 00:03:22,396
+de gör valet att de är intresserade av det förslaget.
+
+60
+00:03:22,396 --> 00:03:25,182
+Jag ska visa dig ett exempel och ett motexempel på det på en sekund.
+
+61
+00:03:25,182 --> 00:03:29,803
+Och slutligen har vi den här användbarhetshypotesen där vi gör
+
+62
+00:03:29,803 --> 00:03:34,370
+användbarhetstester för enskilda ämnen, vi är inte oroliga för rätt problem.
+
+63
+00:03:34,370 --> 00:03:35,890
+Vi är inte oroliga för efterfrågan.
+
+64
+00:03:35,890 --> 00:03:39,211
+Vi är specifikt fokuserade på att svara på frågan om,
+
+65
+00:03:39,211 --> 00:03:40,973
+kan användaren använda denna programvara.
+
+66
+00:03:40,973 --> 00:03:44,753
+Alla dessa saker under hela specialiseringen kommer du att lära dig att göra
+
+67
+00:03:44,753 --> 00:03:48,473
+på en eftermiddag och du kan få övning nog där du bara kan plocka upp och
+
+68
+00:03:48,473 --> 00:03:51,806
+göra tillräckligt med forskning för att svara på de frågor du har.
+
+69
+00:03:51,806 --> 00:03:54,767
+Och hoppas att du kommer att bli bekväm med
+
+70
+00:03:54,767 --> 00:03:59,479
+den vanan och bekväm med tanken att bra designforskning och bra kundupptäckt
+
+71
+00:03:59,479 --> 00:04:03,810
+inte är något som håller upp till alla möjliga frågor som kan komma upp.
+
+72
+00:04:03,810 --> 00:04:07,608
+Det är något som är tillräckligt med forskning för att svara på de frågor som är viktiga för dig
+
+73
+00:04:07,608 --> 00:04:08,140
+just nu.
+
+74
+00:04:08,140 --> 00:04:11,040
+Mer är för mycket, mindre är för lite.
+
+75
+00:04:11,040 --> 00:04:15,483
+Här är en riktigt intressant historia, Phillips hade en fokusgrupp tror jag,
+
+76
+00:04:15,483 --> 00:04:19,591
+där de hade ungdomar och man tittar på deras nya boombox-mönster.
+
+77
+00:04:19,591 --> 00:04:23,217
+Och de hade en ny gul som de tänkte göra frågade, Hallå,
+
+78
+00:04:23,217 --> 00:04:25,340
+gillar ni den här gula?
+
+79
+00:04:25,340 --> 00:04:28,285
+Och de sa alla naturligtvis ja, det låter bra.
+
+80
+00:04:28,285 --> 00:04:31,289
+Jag kommer att ha mina $30 nu för att delta i detta och
+
+81
+00:04:31,289 --> 00:04:35,306
+jag ska åka hem för att titta på vad ungdomar tittar på TV nuförtiden.
+
+82
+00:04:35,306 --> 00:04:38,974
+Vad de fann var dock att de också erbjöd dem en boombox, de kunde
+
+83
+00:04:38,974 --> 00:04:42,951
+faktiskt ta en på väg ut, ganska intressant och du vet vad som hände?
+
+84
+00:04:44,340 --> 00:04:45,890
+De tog alla den svarta boomboxen.
+
+85
+00:04:45,890 --> 00:04:47,215
+Så, varför är det?
+
+86
+00:04:47,215 --> 00:04:50,131
+Var det så att de, varför ljög de för denna moderator?
+
+87
+00:04:50,131 --> 00:04:55,723
+Tja, detta är anledningen till att när vi tittar på dessa olika forskningsmetoder,
+
+88
+00:04:55,723 --> 00:05:00,250
+det finns en skillnad mellan vad vi gör här och vad vi gör här.
+
+89
+00:05:00,250 --> 00:05:04,040
+Om vi bara gick och gjorde ämnesintervjuerna och vi kunde fråga ämnet,
+
+90
+00:05:04,040 --> 00:05:07,830
+nu när vi förstår dina problem, skulle du vilja köpa en av dessa och
+
+91
+00:05:07,830 --> 00:05:09,054
+få ett tillförlitligt svar.
+
+92
+00:05:09,054 --> 00:05:12,230
+Det skulle vara så mycket bättre, det skulle det verkligen, men vi kan inte göra det.
+
+93
+00:05:12,230 --> 00:05:17,780
+Och så den här typen av gul boombox-berättelse visar oss varför vi behöver göra dessa saker.
+
+94
+00:05:17,780 --> 00:05:22,717
+Och så skulle jag tänka på din kravhypotes som skiljer sig från det material
+
+95
+00:05:22,717 --> 00:05:26,073
+du lär dig om nu med ämnesintervjuer.
+
+96
+00:05:26,073 --> 00:05:27,932
+Senare kommer kursen att fokusera på detta.
+
+97
+00:05:27,932 --> 00:05:32,223
+Men ett sätt är det, vi vill alltid utforma denna kravhypotes så här,
+
+98
+00:05:32,223 --> 00:05:36,271
+om vi gör något för personan kommer de att svara på ett visst sätt.
+
+99
+00:05:36,271 --> 00:05:39,570
+Och istället för att bara fråga dem, skulle du vilja ha detta som hypotetiskt?
+
+100
+00:05:39,570 --> 00:05:42,001
+Vi måste presentera dem med ett riktigt val och
+
+101
+00:05:42,001 --> 00:05:44,564
+det kan innebära att sätta upp en Google AdWords och
+
+102
+00:05:44,564 --> 00:05:48,131
+se om någon där ute på internet klickar på det eller inte.
+
+103
+00:05:48,131 --> 00:05:50,813
+Det kan betyda i ett företagssammanhang att säga, hej, ja,
+
+104
+00:05:50,813 --> 00:05:54,180
+om du tycker att det här är väldigt viktigt, vad tycker du om att förbetala för
+
+105
+00:05:54,180 --> 00:05:55,810
+en massa licenser eller något?
+
+106
+00:05:55,810 --> 00:05:59,762
+Men vi lär oss mer om det i deras resurser i slutet av kursen, men
+
+107
+00:05:59,762 --> 00:06:04,025
+det är annorlunda än det arbete vi gör här där vi pratar om ämnen som också
+
+108
+00:06:04,025 --> 00:06:05,654
+skiljer sig från det arbete vi gör.
+
+109
+00:06:05,654 --> 00:06:07,191
+Vi gör användbarhetstestning,
+
+110
+00:06:07,191 --> 00:06:10,340
+som du också lär dig om senare i specialiseringen.
+
+111
+00:06:10,340 --> 00:06:14,483
+Så punchline är, lära dig att fokusera din forskning och svara på de frågor du
+
+112
+00:06:14,483 --> 00:06:17,905
+har, erkände att, bara för att du gjorde lite forskning tidigare,
+
+113
+00:06:17,905 --> 00:06:21,807
+betyder det inte att det kommer att svara på alla frågor du någonsin kommer
+
+114
+00:06:21,807 --> 00:06:22,728
+att ha och det är normalt.
+
+115
+00:06:22,728 --> 00:06:24,510
+Och försök att få tid att göra det.
+
+116
+00:06:24,510 --> 00:06:27,483
+Det behöver inte nödvändigtvis vara mycket tid, särskilt
+
+117
+00:06:27,483 --> 00:06:29,538
+när du får mer övning på att göra detta.
+
+118
+00:06:29,538 --> 00:06:32,057
+Och ett par naturligtvis resurser, om du känner för det,
+
+119
+00:06:32,057 --> 00:06:34,476
+Jag vill veta mer om detta nu och det är bra.
+
+120
+00:06:34,476 --> 00:06:39,192
+Ett, du kan se en länk här till ett föredrag som heter Just Enough Research av en kvinna
+
+121
+00:06:39,192 --> 00:06:40,430
+som heter Erika Hall.
+
+122
+00:06:40,430 --> 00:06:43,600
+Det är ett utmärkt samtal, i huvudsak om just detta ämne.
+
+123
+00:06:43,600 --> 00:06:47,315
+Och sedan är den andra länken till kundupptäckningshandboken som jag
+
+124
+00:06:47,315 --> 00:06:48,041
+publicerade.
+
+125
+00:06:48,041 --> 00:06:51,600
+Vilket har typ av fuskfusk, en uppsättning kokböcker om hur man gör dessa tre
+
+126
+00:06:51,600 --> 00:06:55,442
+olika typer av förfrågningar, beroende på var du befinner dig i den kontinuerliga
+
+127
+00:06:55,442 --> 00:06:57,861
+designprocessen och vilka frågor du har just nu.

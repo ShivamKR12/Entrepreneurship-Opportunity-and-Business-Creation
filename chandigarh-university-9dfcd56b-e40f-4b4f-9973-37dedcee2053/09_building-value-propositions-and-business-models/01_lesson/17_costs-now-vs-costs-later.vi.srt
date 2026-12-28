@@ -1,0 +1,411 @@
+1
+00:00:01,170 --> 00:00:05,330
+Chúng ta sẽ đề cập đến yếu tố cuối cùng này của cấu trúc chi phí Canvas.
+
+2
+00:00:05,330 --> 00:00:08,810
+Và đây là cách nó có thể tìm kiếm cho Enable Quiz.
+
+3
+00:00:08,810 --> 00:00:13,471
+Họ có sự phát triển đánh giá này về việc tạo ra các câu đố.
+
+4
+00:00:13,471 --> 00:00:16,969
+Và sự phát triển sản phẩm này là tạo ra nền tảng mà người dùng sử dụng để chạy
+
+5
+00:00:16,969 --> 00:00:19,090
+chúng và họ sử dụng để quản lý chúng.
+
+6
+00:00:19,090 --> 00:00:22,810
+Cả hai đều được gọi là chi phí cố định.
+
+7
+00:00:22,810 --> 00:00:27,650
+Vì vậy, chúng tương đối cố định, có nghĩa là nếu họ thêm một khách hàng khác,
+
+8
+00:00:27,650 --> 00:00:29,890
+họ không thực sự phải chịu nhiều chi phí bổ sung ở đây.
+
+9
+00:00:31,310 --> 00:00:35,010
+Trong khi chi phí biến đổi là một, giống như quảng cáo, trong
+
+10
+00:00:35,010 --> 00:00:37,280
+đó đặc biệt nếu họ đang sử dụng phương tiện trả phí,
+
+11
+00:00:37,280 --> 00:00:40,840
+đặc biệt nếu họ đang sử dụng phương tiện trả tiền cho mỗi nhấp chuột, điều đó rất thay đổi.
+
+12
+00:00:40,840 --> 00:00:44,270
+Vì vậy, chúng tôi chi thêm hai đô la, chúng tôi có thêm một khách hàng.
+
+13
+00:00:44,270 --> 00:00:46,370
+Chúng tôi chi thêm 2 đô la, chúng tôi có thêm một khách hàng.
+
+14
+00:00:46,370 --> 00:00:46,950
+Nó có thể thay đổi.
+
+15
+00:00:46,950 --> 00:00:49,170
+Trong khi việc phát triển sản phẩm là, chúng tôi đã xây dựng nó,
+
+16
+00:00:49,170 --> 00:00:52,200
+bây giờ chúng ta hãy cố gắng bán càng nhiều người thông qua nó càng tốt.
+
+17
+00:00:52,200 --> 00:00:55,940
+Đó là một điều cơ bản rõ ràng để suy nghĩ về chi phí của bạn.
+
+18
+00:00:57,420 --> 00:01:00,890
+Các chi phí chung và hành chính này thường là chi phí cố định.
+
+19
+00:01:00,890 --> 00:01:03,348
+Điều này giống như kế toán và nhân sự,
+
+20
+00:01:03,348 --> 00:01:07,359
+những thứ tương tự là một phần của việc điều hành một công ty.
+
+21
+00:01:07,359 --> 00:01:09,718
+Ý tôi là, chúng hơi thay đổi với mức độ lớn của công ty của bạn,
+
+22
+00:01:09,718 --> 00:01:10,870
+nhưng chúng tương đối cố định.
+
+23
+00:01:12,020 --> 00:01:16,059
+Hỗ trợ là một điều khác mà tôi không đưa vào đây.
+
+24
+00:01:16,059 --> 00:01:20,996
+Và có thể tư vấn hoặc bất kỳ hình thức giới thiệu nào, những việc họ làm bằng tay.
+
+25
+00:01:20,996 --> 00:01:21,700
+Bạn nghĩ chúng là gì?
+
+26
+00:01:23,090 --> 00:01:26,990
+Tôi sẽ nói thay đổi vì chúng tương quan khá trực tiếp với số lượng
+
+27
+00:01:26,990 --> 00:01:27,900
+khách hàng họ có.
+
+28
+00:01:27,900 --> 00:01:29,290
+Nhiều khách hàng hơn, nhiều hỗ trợ
+
+29
+00:01:29,290 --> 00:01:32,010
+hơn, trợ giúp giới thiệu nhiều hơn, ít khách hàng hơn và ít hơn.
+
+30
+00:01:32,010 --> 00:01:36,200
+Vì vậy, bạn muốn suy nghĩ về điều đó và những điều này liên quan đến doanh thu như thế nào.
+
+31
+00:01:36,200 --> 00:01:38,500
+Đó là điều thực sự quan trọng.
+
+32
+00:01:38,500 --> 00:01:40,383
+Một lăng kính tốt để quay lại cho điều
+
+33
+00:01:40,383 --> 00:01:44,713
+này có thể là ba loại động cơ cơ bản của sự phát triển này.
+
+34
+00:01:44,713 --> 00:01:47,774
+Ở chỗ, chúng là một cách tốt để suy nghĩ về việc chúng ta
+
+35
+00:01:47,774 --> 00:01:50,910
+cần doanh thu của mình kết hợp với chi phí của chúng ta như thế nào.
+
+36
+00:01:50,910 --> 00:01:57,430
+Nếu nó được trả tiền, thì chúng tôi thực sự đang xem xét mối quan hệ giữa khuyến mãi và thúc
+
+37
+00:01:57,430 --> 00:02:02,470
+đẩy doanh thu đăng ký, đây thực sự là nguồn doanh thu chính của họ.
+
+38
+00:02:02,470 --> 00:02:05,380
+Họ đã đưa ra giả thuyết rằng có thể họ có thể nhận được phí giới thiệu
+
+39
+00:02:05,380 --> 00:02:08,040
+nếu họ bán những thứ hoặc quảng cáo khác trên nền tảng của họ.
+
+40
+00:02:08,040 --> 00:02:10,600
+Nhưng đó không phải là điều họ đang tập trung vào ngay bây giờ bởi vì
+
+41
+00:02:10,600 --> 00:02:13,380
+nó không liên quan gì đến sự phù hợp với thị trường sản phẩm cốt lõi của họ.
+
+42
+00:02:13,380 --> 00:02:17,040
+Và thậm chí không rõ nó có liên quan đến mô hình kinh doanh của họ.
+
+43
+00:02:17,040 --> 00:02:18,750
+Công cụ trả phí, thực sự,
+
+44
+00:02:18,750 --> 00:02:21,640
+chúng tôi đang xem xét mối quan hệ giữa hai thứ này.
+
+45
+00:02:21,640 --> 00:02:25,370
+Chi phí của chúng ta để có được một khách hàng mới có thấp hơn
+
+46
+00:02:25,370 --> 00:02:28,570
+giá trị trọn đời của số tiền chúng ta kiếm được từ khách hàng đó không?
+
+47
+00:02:30,130 --> 00:02:35,384
+Nếu động cơ bị dính, những gì chúng ta thực sự đang xem xét là giá trị trọn đời này và
+
+48
+00:02:35,384 --> 00:02:38,875
+nó tương quan như thế nào với cách chúng ta xử lý mọi thứ.
+
+49
+00:02:38,875 --> 00:02:42,593
+Giống như những điều xảy ra trong hành trình khách hàng và
+
+50
+00:02:42,593 --> 00:02:46,144
+chúng ta có thể phải chi thêm tiền cho hỗ trợ, hoặc
+
+51
+00:02:46,144 --> 00:02:51,560
+thậm chí là loại tư vấn chủ động và những thứ tương tự, có thể thay đổi.
+
+52
+00:02:51,560 --> 00:02:54,294
+Và điều đó có thực sự hiệu quả không?
+
+53
+00:02:54,294 --> 00:02:57,893
+Nếu chúng tôi gọi cho một khách hàng mà chúng tôi thấy không hoạt động và thể hiện tình yêu của họ, và
+
+54
+00:02:57,893 --> 00:03:01,553
+hỏi họ, này, chúng tôi có thể giúp bạn sử dụng nền tảng không, những gì đang xảy ra,
+
+55
+00:03:01,553 --> 00:03:04,440
+thay vì chỉ gửi cho họ một e-mail làm phiền họ.
+
+56
+00:03:04,440 --> 00:03:08,540
+Điều đó có dẫn đến nhiều hoạt động hơn và giá trị trọn đời lớn hơn hay không?
+
+57
+00:03:08,540 --> 00:03:13,198
+Đó là những thứ chúng tôi có thể muốn kiểm tra và tập trung thử nghiệm của mình vào.
+
+58
+00:03:13,198 --> 00:03:17,640
+Và lan truyền, chúng tôi thực sự đang xem xét hành trình khách hàng này và
+
+59
+00:03:17,640 --> 00:03:20,740
+công việc quảng bá của chúng tôi sẽ cố định hơn một chút.
+
+60
+00:03:20,740 --> 00:03:24,300
+Bởi vì những gì chúng tôi đang cố gắng làm là tổ chức hành trình khách hàng có thể
+
+61
+00:03:24,300 --> 00:03:29,810
+trực tuyến, để khách hàng, chúng tôi đang thực hiện các thử nghiệm
+
+62
+00:03:29,810 --> 00:03:34,450
+để tăng xu hướng chia sẻ và nói về nền tảng một cách hữu cơ và thúc đẩy doanh thu.
+
+63
+00:03:34,450 --> 00:03:38,810
+Vì vậy, chúng tôi sẽ có thể có nhiều chi phí cố định hơn vì về
+
+64
+00:03:38,810 --> 00:03:42,490
+cơ bản chúng tôi là một công ty cơ sở hạ tầng và chúng tôi có một hành trình khách hàng tương đối cố định
+
+65
+00:03:42,490 --> 00:03:46,030
+để cố gắng khuếch đại điều này, ít nhất là trong trường hợp của Enable Quizzes.
+
+66
+00:03:46,030 --> 00:03:50,356
+Khi bạn nghĩ về chi phí, một điều khác mà tôi sẽ xem xét là, và
+
+67
+00:03:50,356 --> 00:03:55,196
+một nơi mà chi phí vượt khỏi tầm kiểm soát, đặc biệt là với các công ty trưởng thành là,
+
+68
+00:03:55,196 --> 00:03:59,621
+nếu chúng ta đang xây dựng một cái gì đó mới và chúng ta không biết nó là sáng tạo.
+
+69
+00:03:59,621 --> 00:04:02,070
+Vì vậy, theo định nghĩa, chúng tôi không biết liệu nó có hoạt động hay không.
+
+70
+00:04:02,070 --> 00:04:07,230
+Chúng ta có nghĩ về chi phí theo cách giảm thiểu sự không chắc chắn xung quanh chúng không?
+
+71
+00:04:07,230 --> 00:04:12,290
+Ví dụ, nếu chúng ta định xây dựng một chiếc la bàn xe đạp biết nói, kiểu, tôi sẽ
+
+72
+00:04:12,290 --> 00:04:16,940
+gọi nó là cái nhìn kế thừa thân thiện với quy mô về cách chúng tôi sẽ làm điều này là, chúng tôi viết một kế hoạch dài
+
+73
+00:04:16,940 --> 00:04:21,880
+hạn, chúng tôi phân bổ ngân sách cho nó, chúng tôi sẽ giảm chi phí xuống thấp nhất có thể.
+
+74
+00:04:21,880 --> 00:04:26,890
+Chúng tôi đóng gói nó và lo lắng về việc phân phối có thể mở rộng quy mô lớn.
+
+75
+00:04:26,890 --> 00:04:28,810
+Có lẽ chúng ta tổ chức các nhóm tập trung.
+
+76
+00:04:28,810 --> 00:04:32,190
+Và sau đó, chúng tôi hy vọng rằng nó thành công.
+
+77
+00:04:32,190 --> 00:04:36,740
+Nhưng bất kỳ sản phẩm mới nào, đặc biệt là trong môi trường siêu cạnh tranh ngày nay,
+
+78
+00:04:36,740 --> 00:04:40,360
+chỉ có tỷ lệ thành công vừa phải, riêng lẻ.
+
+79
+00:04:40,360 --> 00:04:44,400
+Trong khi cách tiếp cận thân thiện với sự đổi mới hơn là chúng ta đi ra ngoài và
+
+80
+00:04:44,400 --> 00:04:47,970
+chúng ta quan sát các nhân vật và các kịch bản vấn đề, và chúng ta chỉ bắt đầu từ đó.
+
+81
+00:04:47,970 --> 00:04:49,396
+Chúng ta tìm hiểu về những điều đó.
+
+82
+00:04:49,396 --> 00:04:51,738
+Chúng tôi tìm hiểu những gì thực sự nằm trong danh sách A của họ và
+
+83
+00:04:51,738 --> 00:04:55,050
+liệu chúng tôi có thấy một vấn đề quan trọng có một giải pháp thay thế yếu hay không.
+
+84
+00:04:55,050 --> 00:04:56,093
+Trong trường hợp đó,
+
+85
+00:04:56,093 --> 00:05:00,930
+chúng tôi sử dụng proxy sản phẩm để kiểm tra xem khách hàng có thực sự tham gia hay không.
+
+86
+00:05:00,930 --> 00:05:06,080
+Ví dụ, với la bàn xe đạp nói chuyện, có thể chúng ta đưa điện thoại mà chúng ta
+
+87
+00:05:06,080 --> 00:05:10,065
+đã gọi điện thoại và bật theo dõi vị trí cho một người đi xe đạp.
+
+88
+00:05:10,065 --> 00:05:14,190
+Và chúng tôi có thể theo dõi họ và chúng tôi cung cấp cho họ hướng dẫn bằng lời nói khi họ cần,
+
+89
+00:05:14,190 --> 00:05:15,130
+khi họ đang thực hiện một chuyến đi.
+
+90
+00:05:15,130 --> 00:05:17,940
+Và chúng tôi xem liệu họ có thích điều đó hay không, họ quan tâm đến nó.
+
+91
+00:05:17,940 --> 00:05:21,761
+Rất không thực tế, hoàn toàn không có khả năng mở rộng, theo bất kỳ cách nào, nhưng
+
+92
+00:05:21,761 --> 00:05:23,472
+rất thân thiện với sự đổi mới.
+
+93
+00:05:23,472 --> 00:05:27,017
+bởi vì nó giúp chúng ta không lãng phí nhiều tiền để có khả năng làm tất cả những
+
+94
+00:05:27,017 --> 00:05:29,690
+thứ này và nhận được thứ gì đó không bán được.
+
+95
+00:05:30,940 --> 00:05:35,730
+Và sau đó trong môi trường thân thiện với đổi mới, chúng tôi đang lặp đi lặp lại quy
+
+96
+00:05:35,730 --> 00:05:39,850
+mô phát triển của chúng tôi về thứ này dựa trên bằng chứng mà chúng tôi thấy từ khách hàng.
+
+97
+00:05:39,850 --> 00:05:43,740
+Và vì vậy đây là một chút vấn đề tiếp cận vĩ mô cũng sẽ
+
+98
+00:05:43,740 --> 00:05:45,350
+giúp bạn giảm thiểu chi phí.
+
+99
+00:05:45,350 --> 00:05:48,180
+Và tôi chắc chắn sẽ nghĩ về điều đó nếu
+
+100
+00:05:48,180 --> 00:05:52,950
+dự án đổi mới mô hình kinh doanh của bạn liên quan đến việc ra ngoài và
+
+101
+00:05:52,950 --> 00:05:56,850
+làm một cái gì đó mới và suy nghĩ lại về doanh nghiệp theo kiểu đó.
+
+102
+00:05:56,850 --> 00:06:00,177
+Vì vậy, đó là một số ý tưởng về chi phí, nơi để tập trung, những gì cần xem xét, những
+
+103
+00:06:00,177 --> 00:06:01,493
+câu hỏi để tự hỏi mình.

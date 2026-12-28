@@ -1,0 +1,307 @@
+1
+00:00:07,960 --> 00:00:12,520
+Après avoir visionné cette vidéo, vous serez en mesure d'identifier les limites des métriques personnalisées, de
+
+2
+00:00:12,520 --> 00:00:14,721
+décrire la valeur des mesures exploitables et de
+
+3
+00:00:14,721 --> 00:00:18,240
+répertorier des exemples de mesures exploitables.
+
+4
+00:00:18,240 --> 00:00:20,910
+Méfiez-vous des statistiques de vanité.
+
+5
+00:00:20,910 --> 00:00:24,660
+Les indicateurs de vanité sont bons pour se sentir bien, mais mauvais pour passer à l'action.
+
+6
+00:00:24,660 --> 00:00:28,000
+Par exemple, considérez la métrique des « visites » d'un site Web.
+
+7
+00:00:28,000 --> 00:00:31,730
+Vous pourriez proclamer : « C'est génial, notre site Web a été visité 10 000 fois ! »
+
+8
+00:00:31,730 --> 00:00:34,120
+Mais... que signifie un hit ?
+
+9
+00:00:34,120 --> 00:00:36,060
+Que représente un hit ?
+
+10
+00:00:36,060 --> 00:00:38,890
+Une personne a-t-elle cliqué 10 000 fois avec nervosité ?
+
+11
+00:00:38,890 --> 00:00:42,230
+Est-ce que 10 000 personnes ont cliqué une fois et sont parties ?
+
+12
+00:00:42,230 --> 00:00:43,640
+Tu ne sais pas
+
+13
+00:00:43,640 --> 00:00:47,080
+Vous ne savez pas quelle action vous devez entreprendre ensuite, car vous ne savez pas quelle
+
+14
+00:00:47,080 --> 00:00:51,929
+action a incité les visiteurs à visiter votre site Web en premier lieu et vous ne savez donc pas quelle
+
+15
+00:00:51,929 --> 00:00:54,010
+action entreprendre ensuite.
+
+16
+00:00:54,010 --> 00:00:57,300
+Le nombre de clics à lui seul ne constitue pas un indicateur exploitable.
+
+17
+00:00:57,300 --> 00:01:01,420
+Cela indique une activité, mais vous ne savez pas si c'est une bonne ou une mauvaise activité.
+
+18
+00:01:01,420 --> 00:01:05,830
+Dans la plupart des cas, il ne s'agit pas d'un indicateur très utile.
+
+19
+00:01:05,830 --> 00:01:10,230
+Vous souhaitez plutôt utiliser des mesures exploitables.
+
+20
+00:01:10,230 --> 00:01:14,530
+Imaginez que vous ajoutiez une nouvelle fonctionnalité à votre site Web et que vous l'introduisiez initialement à
+
+21
+00:01:14,530 --> 00:01:20,180
+l'aide de tests A/B fractionnés, au cours desquels 50 % des clients du groupe B voient la nouvelle fonctionnalité
+
+22
+00:01:20,180 --> 00:01:22,920
+et les 50 % restants du groupe A ne le voient pas.
+
+23
+00:01:22,920 --> 00:01:28,170
+Quelques jours plus tard, vous comparez les revenus que vous avez réalisés auprès de chaque groupe de clients, en
+
+24
+00:01:28,170 --> 00:01:33,380
+remarquant que le chiffre d'affaires par client du groupe B est 20 % plus élevé.
+
+25
+00:01:33,380 --> 00:01:35,500
+Pense à toutes les décisions que tu peux prendre.
+
+26
+00:01:35,500 --> 00:01:39,939
+De toute évidence, vous souhaiterez déployer cette fonctionnalité auprès de 100 % de vos clients afin de commencer à
+
+27
+00:01:39,939 --> 00:01:42,189
+augmenter les revenus de chacun d'entre eux.
+
+28
+00:01:42,189 --> 00:01:45,549
+Vous pourriez continuer à expérimenter d'autres fonctionnalités comme celle-ci.
+
+29
+00:01:45,549 --> 00:01:48,000
+Vous avez maintenant une cause et un effet.
+
+30
+00:01:48,000 --> 00:01:53,730
+Vous savez ce que vous avez fait et vous pouvez prendre des mesures pour obtenir plus ou moins le même résultat souhaité.
+
+31
+00:01:53,730 --> 00:01:57,799
+Sachez que vous avez également probablement découvert quelque chose de particulièrement précieux pour
+
+32
+00:01:57,799 --> 00:01:59,009
+vos clients.
+
+33
+00:01:59,009 --> 00:02:04,340
+C'est le pouvoir des indicateurs exploitables ; assurez-vous donc que vos indicateurs sont exploitables.
+
+34
+00:02:04,340 --> 00:02:07,189
+Voici quelques exemples de mesures exploitables.
+
+35
+00:02:07,189 --> 00:02:11,170
+Elles proviennent d'Eric Ries, auteur de The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Réduisez les délais de mise sur le marché des nouvelles fonctionnalités.
+
+37
+00:02:13,010 --> 00:02:16,980
+Il est très important de pouvoir proposer de nouvelles fonctionnalités pour satisfaire vos clients le plus
+
+38
+00:02:16,980 --> 00:02:19,560
+rapidement possible.
+
+39
+00:02:19,560 --> 00:02:21,750
+Augmentez la disponibilité globale du produit.
+
+40
+00:02:21,750 --> 00:02:25,300
+Peu importe les nouvelles fonctionnalités que vous introduisez si le produit n'est pas disponible
+
+41
+00:02:25,300 --> 00:02:27,840
+pour que vos clients puissent les utiliser.
+
+42
+00:02:27,840 --> 00:02:30,440
+Réduisez le temps nécessaire au déploiement d'une version logicielle.
+
+43
+00:02:30,440 --> 00:02:34,866
+Cela fait partie de la première métrique mais se concentre sur le déploiement une fois que la version est prête à être
+
+44
+00:02:34,866 --> 00:02:35,866
+expédiée.
+
+45
+00:02:36,173 --> 00:02:40,640
+Augmentez le pourcentage de défauts détectés lors des tests avant la production.
+
+46
+00:02:40,640 --> 00:02:44,630
+Il est très important de détecter les défauts le plus tôt possible.
+
+47
+00:02:44,630 --> 00:02:49,340
+Une autre façon de voir cela est de réduire les défauts au niveau de la production.
+
+48
+00:02:49,340 --> 00:02:52,120
+Utilisez plus efficacement l'infrastructure matérielle.
+
+49
+00:02:52,120 --> 00:02:54,390
+Cela a une incidence directe sur le coût des biens vendus.
+
+50
+00:02:54,390 --> 00:02:59,200
+Si vous réduisez les coûts, cela signifie plus de profits. Vous
+
+51
+00:02:59,200 --> 00:03:02,690
+pouvez donc mesurer et agir efficacement en utilisant les ressources dont vous disposez déjà.
+
+52
+00:03:02,690 --> 00:03:06,690
+Et en fournissant rapidement des informations sur les performances et les commentaires des utilisateurs au chef de produit.
+
+53
+00:03:06,690 --> 00:03:11,416
+Il est important de disposer d'informations au moment opportun pour prendre des décisions éclairées.
+
+54
+00:03:12,546 --> 00:03:18,530
+Lors de sa conférence de 2017 intitulée « Tools Won't Fix Your Broken DevOps », Nicole Forsgren a
+
+55
+00:03:18,530 --> 00:03:22,470
+identifié ce qu'elle considère comme les quatre indicateurs les plus exploitables.
+
+56
+00:03:22,470 --> 00:03:24,660
+Le premier est le délai de livraison moyen.
+
+57
+00:03:24,660 --> 00:03:28,300
+Combien de temps faut-il pour qu'une idée soit mise en production ?
+
+58
+00:03:28,300 --> 00:03:32,290
+À partir du moment où votre partie prenante demande la nouvelle fonctionnalité, combien de temps lui faudra-t-il
+
+59
+00:03:32,290 --> 00:03:34,710
+pour qu'elle soit disponible ?
+
+60
+00:03:34,710 --> 00:03:36,500
+Le second est la fréquence de libération.
+
+61
+00:03:36,500 --> 00:03:38,420
+En combien de temps pouvez-vous publier des articles ?
+
+62
+00:03:38,420 --> 00:03:41,500
+J'espère, aussi vite que nécessaire et pas plus tôt.
+
+63
+00:03:41,500 --> 00:03:46,640
+Vous ne voulez pas être dérangé par un concurrent et mettre du temps à réagir.
+
+64
+00:03:46,640 --> 00:03:49,070
+Le troisième est le taux d'échec des modifications.
+
+65
+00:03:49,070 --> 00:03:52,120
+Lorsque vous faites avancer les choses, à quelle fréquence échouent-elles ?
+
+66
+00:03:52,120 --> 00:03:56,900
+Vous voulez vous assurer que, même si vous pouvez publier plus rapidement, les modifications n'échouent pas
+
+67
+00:03:56,900 --> 00:03:58,240
+lorsqu'elles sont déployées.
+
+68
+00:03:58,240 --> 00:04:02,570
+La vitesse n'a aucun sens si elle déstabilise le système.
+
+69
+00:04:02,570 --> 00:04:04,870
+Quatrièmement, le temps moyen de guérison.
+
+70
+00:04:04,870 --> 00:04:08,460
+Combien de temps faut-il pour que quelque chose ne se remette pas d'une panne ?
+
+71
+00:04:08,460 --> 00:04:13,330
+Au lieu de vous préoccuper du délai moyen avant une panne, vous devez faire preuve de résilience face à une défaillance
+
+72
+00:04:13,330 --> 00:04:16,250
+et vous rétablir rapidement lorsqu'elle se produit.
+
+73
+00:04:16,250 --> 00:04:20,910
+Dans cette vidéo, vous avez découvert que les statistiques de vanité peuvent être intéressantes à première vue, mais qu'elles ne fournissent que des
+
+74
+00:04:20,910 --> 00:04:23,323
+informations exploitables limitées.
+
+75
+00:04:23,323 --> 00:04:28,800
+Les indicateurs exploitables fournissent des moyens significatifs de mesurer votre processus et d'atteindre vos objectifs.
+
+76
+00:04:28,800 --> 00:04:34,889
+Les indicateurs exploitables DevOps incluent le délai moyen, la fréquence de publication, le taux d'échec des modifications
+
+77
+00:04:34,889 --> 00:04:36,868
+et le délai moyen de restauration.

@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Pekerjaan yang harus dilakukan adalah pendekatan berbeda yang dapat Anda
+
+2
+00:00:05,070 --> 00:00:09,315
+gunakan secara kontras atau sebagai pendamping Analisis Kesenjangan.
+
+3
+00:00:09,315 --> 00:00:13,080
+Ini adalah pendekatan inovasi berbasis hasil
+
+4
+00:00:13,080 --> 00:00:14,880
+yang menggunakan kepentingan dan
+
+5
+00:00:14,880 --> 00:00:17,430
+kepuasan untuk mengukur peluang yang mirip dengan
+
+6
+00:00:17,430 --> 00:00:18,900
+Analisis Kesenjangan tetapi melalui
+
+7
+00:00:18,900 --> 00:00:20,485
+sedikit lensa yang berbeda.
+
+8
+00:00:20,485 --> 00:00:22,560
+Di sini, matematikanya adalah Anda akan mengambil
+
+9
+00:00:22,560 --> 00:00:24,690
+skor penting itu dan kemudian
+
+10
+00:00:24,690 --> 00:00:26,250
+menambahkannya maksimum
+
+11
+00:00:26,250 --> 00:00:29,655
+kepentingan dikurangi kepuasan atau 0,
+
+12
+00:00:29,655 --> 00:00:31,930
+mana pun dari faktor-faktor tersebut yang lebih tinggi,
+
+13
+00:00:31,930 --> 00:00:34,725
+dan itu akan memberi Anda skor peluang.
+
+14
+00:00:34,725 --> 00:00:39,290
+Apa yang dilakukannya, adalah memberi Anda rasa peringkat.
+
+15
+00:00:39,290 --> 00:00:40,970
+Anda dapat menggunakan 0-10,
+
+16
+00:00:40,970 --> 00:00:43,130
+misalnya, untuk setiap peringkat.
+
+17
+00:00:43,130 --> 00:00:47,105
+Apa yang dapat Anda lakukan dari sana adalah menetapkan skor
+
+18
+00:00:47,105 --> 00:00:50,240
+menggunakan rumus ini ke
+
+19
+00:00:50,240 --> 00:00:51,320
+berbagai fitur atau
+
+20
+00:00:51,320 --> 00:00:52,835
+fungsi yang Anda pertimbangkan.
+
+21
+00:00:52,835 --> 00:00:54,805
+Skor yang lebih tinggi lebih baik.
+
+22
+00:00:54,805 --> 00:00:56,570
+Anda dapat lebih
+
+23
+00:00:56,570 --> 00:00:58,730
+membedakan fitur apa yang mungkin ingin Anda
+
+24
+00:00:58,730 --> 00:01:00,830
+prioritaskan atau manfaat apa yang mungkin ingin Anda
+
+25
+00:01:00,830 --> 00:01:03,860
+tekankan dibandingkan yang lain.
+
+26
+00:01:03,860 --> 00:01:07,145
+Dalam definisi Jobs to be Done ini,
+
+27
+00:01:07,145 --> 00:01:10,275
+apa yang kita lihat di sini adalah metodologinya,
+
+28
+00:01:10,275 --> 00:01:11,970
+cara Anda dapat melihat pelanggan,
+
+29
+00:01:11,970 --> 00:01:13,695
+dan mengapa mereka membeli produk.
+
+30
+00:01:13,695 --> 00:01:15,120
+Apa tujuannya?
+
+31
+00:01:15,120 --> 00:01:16,940
+Apa tugas atau pekerjaan
+
+32
+00:01:16,940 --> 00:01:19,195
+yang Anda ingin produk itu lakukan untuk Anda?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen juga telah
+
+34
+00:01:21,140 --> 00:01:22,520
+melakukan beberapa pekerjaan di bidang ini dan telah
+
+35
+00:01:22,520 --> 00:01:25,700
+mempromosikan pendekatan Jobs to Done ini.
+
+36
+00:01:25,700 --> 00:01:28,445
+Bukan hanya, apakah Anda memerlukan slide advancer,
+
+37
+00:01:28,445 --> 00:01:31,625
+atau clicker, itu baik, mengapa Anda membutuhkannya,
+
+38
+00:01:31,625 --> 00:01:33,125
+dan untuk apa Anda akan menggunakannya,
+
+39
+00:01:33,125 --> 00:01:35,330
+dan apa manfaat dan tujuannya, dan
+
+40
+00:01:35,330 --> 00:01:36,470
+fitur dan
+
+41
+00:01:36,470 --> 00:01:38,510
+fungsi apa yang penting bagi Anda dengan itu?
+
+42
+00:01:38,510 --> 00:01:41,850
+Sekali lagi, ini cara lain untuk memikirkan alasannya.
+
+43
+00:01:42,620 --> 00:01:47,435
+Apakah hasil lebih unggul dari kebutuhan atau manfaat pelanggan?
+
+44
+00:01:47,435 --> 00:01:51,320
+Mungkin. Ketika Anda berpikir tentang pelanggan,
+
+45
+00:01:51,320 --> 00:01:53,060
+mereka sering sedikit mungkin
+
+46
+00:01:53,060 --> 00:01:56,710
+ambigu atau tidak tepat dalam bahasa yang mereka pilih,
+
+47
+00:01:56,710 --> 00:01:58,505
+dan apa yang ingin kita kenali
+
+48
+00:01:58,505 --> 00:02:00,710
+dengan pekerjaan kita dalam manajemen produk,
+
+49
+00:02:00,710 --> 00:02:02,750
+adalah kita perlu memahami bagaimana
+
+50
+00:02:02,750 --> 00:02:05,465
+membedakan dan menggali di sana sedikit.
+
+51
+00:02:05,465 --> 00:02:08,090
+Dengan cara itu, kami dapat membantu mendefinisikan kebutuhan ini
+
+52
+00:02:08,090 --> 00:02:10,405
+dengan lebih memahami pekerjaan itu sendiri,
+
+53
+00:02:10,405 --> 00:02:13,430
+dan mengapa Anda ingin melakukan hal itu?
+
+54
+00:02:13,660 --> 00:02:18,245
+Kutipan singkat, saya akan membaca bersama Anda di sini,
+
+55
+00:02:18,245 --> 00:02:21,860
+“Ketika Anda pertama kali mulai mencoba memecahkan masalah,
+
+56
+00:02:21,860 --> 00:02:25,220
+solusi pertama yang Anda temukan sangat kompleks,
+
+57
+00:02:25,220 --> 00:02:26,990
+dan kebanyakan orang berhenti di situ.
+
+58
+00:02:26,990 --> 00:02:28,580
+Tetapi jika Anda terus berjalan,
+
+59
+00:02:28,580 --> 00:02:30,095
+dan hidup dengan masalah
+
+60
+00:02:30,095 --> 00:02:32,480
+dan mengupas lebih banyak lapisan bawang,
+
+61
+00:02:32,480 --> 00:02:35,060
+Anda seringkali bisa sampai
+
+62
+00:02:35,060 --> 00:02:37,625
+pada beberapa solusi yang sangat elegan dan sederhana.
+
+63
+00:02:37,625 --> 00:02:39,800
+Kebanyakan orang tidak
+
+64
+00:02:39,800 --> 00:02:42,715
+meluangkan waktu atau energi untuk sampai ke sana.”
+
+65
+00:02:42,715 --> 00:02:45,410
+Saya akan memberi Anda waktu untuk merenungkan
+
+66
+00:02:45,410 --> 00:02:48,650
+orang yang mungkin Anda pikirkan,
+
+67
+00:02:48,650 --> 00:02:52,630
+atau mungkin perusahaan yang dapat Anda pikirkan, yang
+
+68
+00:02:52,630 --> 00:02:58,910
+memberikan produk yang elegan dan sederhana.
+
+69
+00:02:58,910 --> 00:03:04,470
+Ini memecahkan masalah yang menarik dan melakukannya dengan baik.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, pendiri Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+adalah siapa kutipan ini dikaitkan dengan.
+
+72
+00:03:12,680 --> 00:03:14,630
+Sekali lagi, pikirkan tentang itu sedikit dalam
+
+73
+00:03:14,630 --> 00:03:16,745
+konteks apa yang akan diambil?
+
+74
+00:03:16,745 --> 00:03:18,320
+Berapa banyak usaha yang bersedia Anda
+
+75
+00:03:18,320 --> 00:03:20,530
+keluarkan untuk memahami alasannya,
+
+76
+00:03:20,530 --> 00:03:23,090
+dan bagaimana mendapatkan
+
+77
+00:03:23,090 --> 00:03:25,975
+jumlah minimum fitur yang mungkin Anda perlukan untuk memecahkan masalah itu.
+
+78
+00:03:25,975 --> 00:03:29,460
+Buatlah mudah untuk mendesain,
+
+79
+00:03:29,460 --> 00:03:32,280
+membuatnya lebih mudah digunakan,
+
+80
+00:03:32,280 --> 00:03:34,195
+maka orang mungkin mengantisipasi,
+
+81
+00:03:34,195 --> 00:03:38,010
+sambil melakukan pekerjaan yang hebat dalam memecahkan masalah itu.

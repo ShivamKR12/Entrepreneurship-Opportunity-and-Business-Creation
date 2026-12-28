@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+A problémafelvetés megírása segít a probléma legfontosabb tényeinek összerendezésében,
+
+2
+00:00:02,400 --> 00:00:04,740
+és a probléma tömör,
+
+3
+00:00:04,740 --> 00:00:06,074
+pontos leírásában.
+
+4
+00:00:06,074 --> 00:00:08,175
+A probléma-megállapítás megírásához,
+
+5
+00:00:08,175 --> 00:00:09,780
+meg kell adnia a helyzet ki,
+
+6
+00:00:09,780 --> 00:00:12,840
+mikor,
+
+7
+00:00:12,840 --> 00:00:15,705
+hol és mire vonatkozó kulcsinformációkat,
+
+8
+00:00:15,705 --> 00:00:18,420
+és ki kell hagynia a helyzet okait,
+
+9
+00:00:18,420 --> 00:00:20,235
+mint például a miértet és a hogyanot,
+
+10
+00:00:20,235 --> 00:00:22,980
+és nem szabad megjósolnia a megoldásokat, mivel túl korai még
+
+11
+00:00:22,980 --> 00:00:26,130
+a folyamatnak ahhoz, hogy elkezdje azonosítani a lehetséges megoldásokat.
+
+12
+00:00:26,130 --> 00:00:28,260
+Ez az agilis technika segít abban,
+
+13
+00:00:28,260 --> 00:00:30,975
+tisztán megfogalmazni, hogy mit szeretne elérni.
+
+14
+00:00:30,975 --> 00:00:34,120
+Nézzünk néhány probléma-megállapítást.

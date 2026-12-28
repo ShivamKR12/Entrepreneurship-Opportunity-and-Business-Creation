@@ -1,0 +1,307 @@
+1
+00:00:07,960 --> 00:00:12,520
+Después de ver este vídeo, podrás identificar las limitaciones de las métricas personalizadas,
+
+2
+00:00:12,520 --> 00:00:14,721
+describir el valor de las métricas procesables y
+
+3
+00:00:14,721 --> 00:00:18,240
+enumerar ejemplos de métricas procesables.
+
+4
+00:00:18,240 --> 00:00:20,910
+Cuidado con las métricas de vanidad.
+
+5
+00:00:20,910 --> 00:00:24,660
+Las métricas de vanidad son buenas para sentirse bien, pero malas para tomar medidas.
+
+6
+00:00:24,660 --> 00:00:28,000
+Por ejemplo, considere la métrica de «visitas» a un sitio web.
+
+7
+00:00:28,000 --> 00:00:31,730
+Podrías proclamar: «¡Esto es increíble, tenemos 10 000 visitas a nuestro sitio web!»
+
+8
+00:00:31,730 --> 00:00:34,120
+Pero... ¿qué significa un golpe?
+
+9
+00:00:34,120 --> 00:00:36,060
+¿Qué representa un éxito?
+
+10
+00:00:36,060 --> 00:00:38,890
+¿Alguna persona hizo clic nerviosamente 10 000 veces?
+
+11
+00:00:38,890 --> 00:00:42,230
+¿10 000 personas hicieron clic una vez y se fueron?
+
+12
+00:00:42,230 --> 00:00:43,640
+No lo sabes.
+
+13
+00:00:43,640 --> 00:00:47,080
+No sabes qué acción debes tomar a continuación porque no sabes qué acción
+
+14
+00:00:47,080 --> 00:00:51,929
+llevó a los visitantes a tu sitio web en primer lugar y, por lo tanto, no sabes qué
+
+15
+00:00:51,929 --> 00:00:54,010
+acción tomar a continuación.
+
+16
+00:00:54,010 --> 00:00:57,300
+La cantidad de clics por sí sola no es una métrica procesable.
+
+17
+00:00:57,300 --> 00:01:01,420
+Indica actividad, pero no sabes si es una actividad buena o mala.
+
+18
+00:01:01,420 --> 00:01:05,830
+En la mayoría de los casos, no es una métrica muy útil.
+
+19
+00:01:05,830 --> 00:01:10,230
+En su lugar, debes usar métricas procesables.
+
+20
+00:01:10,230 --> 00:01:14,530
+Considera lo siguiente: imagina que añades una nueva función a tu sitio web y la presentas inicialmente
+
+21
+00:01:14,530 --> 00:01:20,180
+mediante pruebas divididas A/B, en las que el 50% de los clientes del grupo B ven la nueva función
+
+22
+00:01:20,180 --> 00:01:22,920
+y el otro 50% del grupo A no.
+
+23
+00:01:22,920 --> 00:01:28,170
+Unos días después, comparas los ingresos que has obtenido de cada grupo de clientes y observas
+
+24
+00:01:28,170 --> 00:01:33,380
+que el grupo B tiene un 20% más de ingresos por cliente.
+
+25
+00:01:33,380 --> 00:01:35,500
+Piensa en todas las decisiones que puedes tomar.
+
+26
+00:01:35,500 --> 00:01:39,939
+Obviamente, querrás implementar esa función para el 100% de tus clientes para empezar a
+
+27
+00:01:39,939 --> 00:01:42,189
+aumentar los ingresos de todos ellos.
+
+28
+00:01:42,189 --> 00:01:45,549
+Puedes seguir experimentando con más funciones como esta.
+
+29
+00:01:45,549 --> 00:01:48,000
+Ahora tienes una causa y un efecto.
+
+30
+00:01:48,000 --> 00:01:53,730
+Usted sabe lo que hizo y puede tomar medidas para obtener más o menos el mismo resultado deseado. Ten en
+
+31
+00:01:53,730 --> 00:01:57,799
+cuenta que es probable que también hayas descubierto algo que sea especialmente valioso para
+
+32
+00:01:57,799 --> 00:01:59,009
+tus clientes.
+
+33
+00:01:59,009 --> 00:02:04,340
+Este es el poder de las métricas procesables; por lo tanto, asegúrate de que tus métricas sean procesables.
+
+34
+00:02:04,340 --> 00:02:07,189
+Estos son algunos ejemplos de métricas procesables.
+
+35
+00:02:07,189 --> 00:02:11,170
+Estos provienen de Eric Ries, autor de The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Reduzca el tiempo de comercialización de nuevas funciones.
+
+37
+00:02:13,010 --> 00:02:16,980
+Es muy importante poder ofrecer nuevas funciones para deleitar a sus clientes
+
+38
+00:02:16,980 --> 00:02:19,560
+lo antes posible.
+
+39
+00:02:19,560 --> 00:02:21,750
+Aumente la disponibilidad general del producto.
+
+40
+00:02:21,750 --> 00:02:25,300
+No importa qué funciones nuevas introduzcas si el producto no está disponible
+
+41
+00:02:25,300 --> 00:02:27,840
+para que lo usen tus clientes.
+
+42
+00:02:27,840 --> 00:02:30,440
+Reduzca el tiempo necesario para implementar una versión de software.
+
+43
+00:02:30,440 --> 00:02:34,866
+Esto forma parte de la primera métrica, pero se centra en la implementación una vez que la versión está lista para su
+
+44
+00:02:34,866 --> 00:02:35,866
+envío.
+
+45
+00:02:36,173 --> 00:02:40,640
+Aumente el porcentaje de defectos detectados en las pruebas previas a la producción.
+
+46
+00:02:40,640 --> 00:02:44,630
+Es muy importante detectar los defectos lo antes posible.
+
+47
+00:02:44,630 --> 00:02:49,340
+Otra forma de ver esto es reducir los defectos a nivel de producción.
+
+48
+00:02:49,340 --> 00:02:52,120
+Haga un uso más eficiente de la infraestructura de hardware.
+
+49
+00:02:52,120 --> 00:02:54,390
+Esto afecta directamente al costo de los bienes vendidos.
+
+50
+00:02:54,390 --> 00:02:59,200
+Si reduce los costos, significa más ganancias, por lo que
+
+51
+00:02:59,200 --> 00:03:02,690
+puede medir y actuar de manera eficiente utilizando los recursos que ya tiene.
+
+52
+00:03:02,690 --> 00:03:06,690
+Y proporcionar rápidamente comentarios sobre el rendimiento y los usuarios al gerente de producto.
+
+53
+00:03:06,690 --> 00:03:11,416
+Disponer de información cuando es importante es importante para tomar decisiones informadas.
+
+54
+00:03:12,546 --> 00:03:18,530
+En su charla de 2017 titulada «Las herramientas no arreglarán tus DevOps rotas», Nicole Forsgren
+
+55
+00:03:18,530 --> 00:03:22,470
+identificó lo que considera las cuatro métricas más procesables.
+
+56
+00:03:22,470 --> 00:03:24,660
+El primero es el tiempo medio de entrega.
+
+57
+00:03:24,660 --> 00:03:28,300
+¿Cuánto tiempo tarda una idea en ponerse en producción?
+
+58
+00:03:28,300 --> 00:03:32,290
+Desde el momento en que la parte interesada solicita la nueva función, ¿cuánto tiempo tarda esa función
+
+59
+00:03:32,290 --> 00:03:34,710
+en llegar a sus manos?
+
+60
+00:03:34,710 --> 00:03:36,500
+La segunda es la frecuencia de lanzamiento.
+
+61
+00:03:36,500 --> 00:03:38,420
+¿Qué tan rápido puedes publicar las cosas?
+
+62
+00:03:38,420 --> 00:03:41,500
+Con suerte, tan rápido como lo necesites y no antes.
+
+63
+00:03:41,500 --> 00:03:46,640
+No querrás que un competidor te interrumpa y que tardes mucho en responder.
+
+64
+00:03:46,640 --> 00:03:49,070
+El tercero es la tasa de fallos de cambio.
+
+65
+00:03:49,070 --> 00:03:52,120
+Cuando postergas las cosas, ¿con qué frecuencia fallan?
+
+66
+00:03:52,120 --> 00:03:56,900
+Debes asegurarte de que, si bien puedes publicar más rápido, los cambios no
+
+67
+00:03:56,900 --> 00:03:58,240
+fallan cuando se implementan.
+
+68
+00:03:58,240 --> 00:04:02,570
+La velocidad no tiene sentido si desestabiliza el sistema.
+
+69
+00:04:02,570 --> 00:04:04,870
+La cuarta, el tiempo medio de recuperación.
+
+70
+00:04:04,870 --> 00:04:08,460
+¿Cuánto tiempo lleva cuando algo no se recupera de la falla?
+
+71
+00:04:08,460 --> 00:04:13,330
+En lugar de preocuparte por el tiempo medio hasta el fracaso, debes ser resiliente ante el fracaso
+
+72
+00:04:13,330 --> 00:04:16,250
+y recuperarte rápidamente cuando ocurre.
+
+73
+00:04:16,250 --> 00:04:20,910
+En este vídeo, descubriste que las métricas de vanidad pueden resultar atractivas a primera vista, pero ofrecen
+
+74
+00:04:20,910 --> 00:04:23,323
+información procesable limitada.
+
+75
+00:04:23,323 --> 00:04:28,800
+Las métricas procesables proporcionan formas significativas de medir su proceso y trabajar para alcanzar los objetivos.
+
+76
+00:04:28,800 --> 00:04:34,889
+Las métricas procesables de DevOps incluyen el tiempo medio de entrega, la frecuencia de lanzamiento, la tasa de errores por cambio
+
+77
+00:04:34,889 --> 00:04:36,868
+y el tiempo medio de recuperación.

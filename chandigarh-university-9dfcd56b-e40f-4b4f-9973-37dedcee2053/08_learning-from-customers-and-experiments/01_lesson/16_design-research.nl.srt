@@ -1,0 +1,431 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MUZIEK]
+
+2
+00:00:06,116 --> 00:00:08,113
+Hallo, ik ben Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+In de volgende video's
+
+4
+00:00:10,778 --> 00:00:14,980
+gaan mijn collega Martha Cotton en ik ons concentreren op hoe we ontwerponderzoek gebruiken om inzichten te ontdekken.
+
+5
+00:00:14,980 --> 00:00:19,590
+En hoe deze inzichten ons ertoe brengen om een breder scala aan ideeën beter te verkennen.
+
+6
+00:00:19,590 --> 00:00:23,440
+We zullen onderzoeken hoe je ideeën kunt visualiseren zodat anderen ze kunnen begrijpen en
+
+7
+00:00:23,440 --> 00:00:27,250
+ermee kunnen communiceren en hoe je je ideeën tot leven kunt brengen.
+
+8
+00:00:27,250 --> 00:00:30,960
+Laten we dus eens kijken naar ontwerponderzoek en hoe we dat doen.
+
+9
+00:00:30,960 --> 00:00:34,320
+Je hebt al geleerd hoe belangrijk het is om in context te gaan en
+
+10
+00:00:34,320 --> 00:00:36,510
+ontwerponderzoek te doen in het veld.
+
+11
+00:00:36,510 --> 00:00:39,720
+In plaats van achter je computer om echte mensen te begrijpen in
+
+12
+00:00:39,720 --> 00:00:41,900
+de context van hun dagelijks leven.
+
+13
+00:00:41,900 --> 00:00:46,630
+Nu vraag je je misschien af: is designeronderzoek anders dan marktonderzoek?
+
+14
+00:00:46,630 --> 00:00:50,560
+Ontwerponderzoek is gebaseerd op kleine steekproeven die de menselijke
+
+15
+00:00:50,560 --> 00:00:54,530
+ervaring contextualiseren, waardoor vaak ongearticuleerde behoeften aan het licht komen.
+
+16
+00:00:54,530 --> 00:00:57,160
+Het is kwalitatief, niet kwantitatief.
+
+17
+00:00:57,160 --> 00:01:02,070
+Marktonderzoek is daarentegen vaak gebaseerd op big data met als doel
+
+18
+00:01:02,070 --> 00:01:06,880
+gedrag te isoleren, te valideren en/of te bewijzen met statistische middelen.
+
+19
+00:01:06,880 --> 00:01:09,580
+Door de toenemende druk op de industrie om te innoveren, is
+
+20
+00:01:09,580 --> 00:01:14,160
+ontwerponderzoek in een stroomversnelling gekomen als een manier om rijkere inzichten te verkrijgen
+
+21
+00:01:14,160 --> 00:01:18,570
+die leiden tot betekenisvollere producten, diensten en systemen.
+
+22
+00:01:18,570 --> 00:01:22,140
+Begrijp alsjeblieft dat we niet beweren dat ontwerponderzoek beter is
+
+23
+00:01:22,140 --> 00:01:23,480
+dan marktonderzoek.
+
+24
+00:01:23,480 --> 00:01:25,710
+Ze hebben allebei verschillende doelen.
+
+25
+00:01:25,710 --> 00:01:29,450
+En uiteindelijk samenwerken om de besluitvorming te onderbouwen.
+
+26
+00:01:29,450 --> 00:01:34,380
+In de vorige video's werd je blootgesteld aan het idee van onderzoek als inspiratiebron.
+
+27
+00:01:34,380 --> 00:01:37,790
+Een startpunt om kansen te ontdekken.
+
+28
+00:01:37,790 --> 00:01:42,300
+Het is belangrijk om te onthouden dat het doel van ontwerponderzoek begrip is.
+
+29
+00:01:42,300 --> 00:01:46,570
+Het is een leerproces, niet van bewijzen of rechtvaardigen.
+
+30
+00:01:46,570 --> 00:01:50,430
+Ontwerpvernieuwers zijn erop uit om echte menselijke ervaringen
+
+31
+00:01:50,430 --> 00:01:53,910
+te begrijpen en staan open voor meer informatie over mensen en hun leven.
+
+32
+00:01:53,910 --> 00:01:56,460
+Leren en innoveren gaan hand in hand.
+
+33
+00:01:56,460 --> 00:02:00,530
+Door je in te schrijven voor deze cursus omarm je deze leiderschapskarakteristiek.
+
+34
+00:02:00,530 --> 00:02:02,830
+Voorbeelden van twee van de technieken die we gebruiken voor
+
+35
+00:02:02,830 --> 00:02:07,680
+ontwerponderzoek zijn immersieve observatie en gestructureerde interviews.
+
+36
+00:02:07,680 --> 00:02:12,420
+Immersieve observatie, dat is onderzoek dat wordt uitgevoerd in een context waarin producten of
+
+37
+00:02:12,420 --> 00:02:14,440
+diensten daadwerkelijk worden ervaren,
+
+38
+00:02:14,440 --> 00:02:19,430
+kan worden gebruikt om zowel kansen te identificeren als ideeën te verkennen.
+
+39
+00:02:19,430 --> 00:02:25,370
+Context biedt uitgebreide aanwijzingen die veel verder gaan dan wat in een meer anonieme omgeving te zien is.
+
+40
+00:02:25,370 --> 00:02:28,380
+Gestructureerde interviews zijn begeleide gesprekken die
+
+41
+00:02:28,380 --> 00:02:32,260
+ons helpen om een gebruiker en zijn of haar behoeften beter te begrijpen.
+
+42
+00:02:32,260 --> 00:02:35,400
+Om dit te doen, moeten we ervoor zorgen dat de gebruiker zich op zijn gemak voelt.
+
+43
+00:02:35,400 --> 00:02:39,020
+Hem of haar in staat stellen hun verhaal te vertellen.
+
+44
+00:02:39,020 --> 00:02:43,630
+Door deze methoden worden onvervulde en ongearticuleerde behoeften onthuld.
+
+45
+00:02:43,630 --> 00:02:46,530
+De ontwerpinnovator een empathisch perspectief geven
+
+46
+00:02:46,530 --> 00:02:49,030
+dat informatie geeft over het besluitvormingsproces en
+
+47
+00:02:49,030 --> 00:02:52,960
+tegelijkertijd helpt om een toekomstige staat van wat mogelijk zou kunnen zijn te belichten.
+
+48
+00:02:52,960 --> 00:02:55,860
+Ontwerponderzoek leert ons om er nooit van uit te gaan dat we al
+
+49
+00:02:55,860 --> 00:03:00,890
+weten wat de ervaringen van mensen zijn voordat we ze zelf hebben gezien.
+
+50
+00:03:00,890 --> 00:03:05,050
+Het proces van ontwerponderzoek is jezelf openstellen om te leren en je
+
+51
+00:03:05,050 --> 00:03:06,450
+te laten verrassen.
+
+52
+00:03:06,450 --> 00:03:10,510
+Zelfs als ze werken, gaat het bij jou om zoiets schijnbaar alledaags en
+
+53
+00:03:10,510 --> 00:03:13,770
+gewoons als het bestuderen van hoe mensen voedsel kopen.
+
+54
+00:03:13,770 --> 00:03:18,980
+Dus je vraagt je misschien af, wat voor soort resultaten zijn het resultaat van ontwerponderzoek?
+
+55
+00:03:18,980 --> 00:03:21,620
+Hoe ziet het Capture Design-onderzoek eruit?
+
+56
+00:03:21,620 --> 00:03:26,550
+Hier is een voorbeeld van wat een ontwerpteam vastlegt door ontwerponderzoek uit te voeren.
+
+57
+00:03:26,550 --> 00:03:29,640
+Het project onderzocht de consumentenervaring van bestellen en
+
+58
+00:03:29,640 --> 00:03:32,090
+afhalen in een snelbedieningsrestaurant.
+
+59
+00:03:32,090 --> 00:03:35,590
+Door middel van diepgaande observaties en gestructureerde interviews ontdekte het team
+
+60
+00:03:35,590 --> 00:03:38,600
+verschillende pijnpunten die zowel gearticuleerd als
+
+61
+00:03:38,600 --> 00:03:42,290
+ongearticuleerd waren en die een aantal mogelijkheden voor innovatie aan het licht brachten.
+
+62
+00:03:43,550 --> 00:03:47,110
+Laten we het nu hebben over hoe je je zou voorbereiden op ontwerponderzoek.
+
+63
+00:03:47,110 --> 00:03:50,580
+Ontwerponderzoek is meer dan rondhangen en vragen stellen.
+
+64
+00:03:50,580 --> 00:03:55,870
+Het moet zorgvuldig worden gepland, ontwikkeld en rigoureus worden uitgevoerd.
+
+65
+00:03:55,870 --> 00:03:59,069
+Het eerste waar u aan moet denken, zijn uw onderzoeksdoelstellingen.
+
+66
+00:04:00,110 --> 00:04:03,700
+Wat wil je leren en waar wil je dat van leren?
+
+67
+00:04:03,700 --> 00:04:06,540
+Je onderzoeksdoelstellingen komen het best tot stand wanneer ze beginnen met
+
+68
+00:04:06,540 --> 00:04:08,570
+werkwoorden zoals begrijpen.
+
+69
+00:04:08,570 --> 00:04:12,160
+Laten we dus eens kijken naar de uitdaging om nieuwe productmogelijkheden voor
+
+70
+00:04:12,160 --> 00:04:14,940
+gezinnen te ontwikkelen tijdens het drukke ontbijt.
+
+71
+00:04:14,940 --> 00:04:17,570
+Een goed doel van ontwerponderzoek zou kunnen zijn
+
+72
+00:04:17,570 --> 00:04:20,577
+om de ontbijtroutines van drukke gezinnen te begrijpen.
+
+73
+00:04:20,577 --> 00:04:25,020
+Omgekeerd zou een niet zo goede doelstelling van ontwerponderzoek zijn:
+
+74
+00:04:25,020 --> 00:04:27,060
+waarom eten gezinnen minder ontbijtgranen?
+
+75
+00:04:27,060 --> 00:04:31,020
+Het eerste doel geeft je de ruimte om verschillende gezinsinteracties,
+
+76
+00:04:31,020 --> 00:04:35,160
+activiteiten en omgevingen te observeren, terwijl het laatste een probleem definieert dat al dan
+
+77
+00:04:35,160 --> 00:04:38,130
+niet het meest betekenisvolle probleem is om op te lossen.
+
+78
+00:04:38,130 --> 00:04:39,710
+Nadat u uw doelstellingen hebt bereikt,
+
+79
+00:04:39,710 --> 00:04:43,350
+moet u overwegen waar u heen gaat om ontwerponderzoek uit te voeren.
+
+80
+00:04:43,350 --> 00:04:46,930
+Vergeet niet dat het belangrijk is om te erkennen dat ontwerponderzoek
+
+81
+00:04:46,930 --> 00:04:48,500
+buiten het kantoor moet plaatsvinden.
+
+82
+00:04:48,500 --> 00:04:52,820
+Observaties in combinatie met diepgaande interviews zijn van fundamenteel belang voor een
+
+83
+00:04:52,820 --> 00:04:56,150
+zinvol begrip van mensen en omgevingen.
+
+84
+00:04:56,150 --> 00:04:58,500
+Gebeurtenissen, gedragingen en interacties.
+
+85
+00:04:58,500 --> 00:05:01,630
+Dus als uw uitdaging ligt in nieuwe productmogelijkheden voor
+
+86
+00:05:01,630 --> 00:05:05,560
+gezinnen tijdens het drukke ontbijt, kunt u overwegen om
+
+87
+00:05:05,560 --> 00:05:09,440
+tijdens het ontbijt uw onderzoek uit te voeren bij de familie thuis.
+
+88
+00:05:09,440 --> 00:05:13,580
+Als dat gezin in de auto zou eten, zou je met hen in de auto gaan.
+
+89
+00:05:13,580 --> 00:05:18,830
+Die persoonlijke onderdompeling, hoe ongemakkelijk dat op het eerste gezicht ook mag lijken, is belangrijk
+
+90
+00:05:18,830 --> 00:05:22,830
+voor de ontwerpinnovator om een empathische lens te vormen van waaruit hij kan ontwerpen.
+
+91
+00:05:22,830 --> 00:05:26,500
+Voor alle duidelijkheid: empathie is de actie van begrip en
+
+92
+00:05:26,500 --> 00:05:30,860
+het vermogen om de gevoelens van iemand anders te delen door middel van een ervaring.
+
+93
+00:05:30,860 --> 00:05:34,970
+Ontwerpvernieuwers worden niet alleen beter geïnformeerd door een doorleefde ervaring en de
+
+94
+00:05:34,970 --> 00:05:38,980
+ontwikkeling van een empathische lens, ze zijn ook geïnspireerd.
+
+95
+00:05:38,980 --> 00:05:39,960
+Om dit verder uit te breiden,
+
+96
+00:05:39,960 --> 00:05:43,990
+raad ik aan om je te concentreren op extreme gebruikers om unieke
+
+97
+00:05:43,990 --> 00:05:48,100
+gedragswijzen te begrijpen, die niet alleen nieuwe mogelijkheden kunnen inspireren, maar
+
+98
+00:05:48,100 --> 00:05:53,190
+ook mythes of algemeen aanvaarde waarheden over het gebied waarin je aan het ontwerpen bent, kunnen ontkrachten.
+
+99
+00:05:53,190 --> 00:05:57,150
+Het is ook belangrijk om in gedachten te houden dat voor dit soort onderzoek
+
+100
+00:05:57,150 --> 00:06:01,510
+uw deelnemers experts zijn en dat u ze ook als zodanig moet behandelen.
+
+101
+00:06:01,510 --> 00:06:04,940
+Je bent de leerling en een gast in hun wereld.
+
+102
+00:06:04,940 --> 00:06:07,790
+Jouw rol is om ruimdenkend, geduldig en
+
+103
+00:06:07,790 --> 00:06:11,924
+respectvol te zijn voor hoe gebruikers hun leven leiden en nooit veroordelend te zijn.
+
+104
+00:06:13,160 --> 00:06:16,040
+Zodra je bezwaren en je gids zijn bevestigd,
+
+105
+00:06:16,040 --> 00:06:20,810
+moet je nadenken over welke ontwerponderzoeksmethoden je in het veld wilt gebruiken.
+
+106
+00:06:20,810 --> 00:06:23,454
+In de volgende video verkennen we de tools en
+
+107
+00:06:23,454 --> 00:06:27,151
+technieken die nodig zijn om effectief ontwerponderzoek uit te voeren.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MUZIEK]

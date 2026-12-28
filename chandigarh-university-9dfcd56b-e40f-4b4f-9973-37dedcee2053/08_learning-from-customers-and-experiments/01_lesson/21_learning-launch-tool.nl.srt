@@ -1,0 +1,943 @@
+1
+00:00:07,380 --> 00:00:09,960
+Welkom dames en heren, ik ben Ed Hesse.
+
+2
+00:00:09,960 --> 00:00:13,450
+Ik ben een collega van Jeanne Liedtka, professor Liedtka en je hebt
+
+3
+00:00:13,450 --> 00:00:17,340
+net een geweldige tijd met haar doorgebracht op het gebied van design thinking.
+
+4
+00:00:17,340 --> 00:00:20,150
+En als resultaat van je cursus Design Thinking heb je
+
+5
+00:00:20,150 --> 00:00:24,600
+veel manieren geleerd om met nieuwe zakelijke ideeën te komen.
+
+6
+00:00:24,600 --> 00:00:28,850
+en ik heb 15 minuten om je in feite
+
+7
+00:00:28,850 --> 00:00:32,530
+een concept uit te leggen van, wat doe je met die ideeën.
+
+8
+00:00:32,530 --> 00:00:34,260
+En als je naar onze eerste slide kijkt,
+
+9
+00:00:34,260 --> 00:00:38,300
+zie je dat deze Learning Launches heet. Wat komt er daarna?
+
+10
+00:00:38,300 --> 00:00:40,060
+En al die lampen.
+
+11
+00:00:40,060 --> 00:00:43,790
+Deze lampen, dit is geen discussie over elektrotechniek.
+
+12
+00:00:43,790 --> 00:00:47,710
+Stuk voor stuk lampen is een idee.
+
+13
+00:00:47,710 --> 00:00:48,740
+Dus wat doe jij?
+
+14
+00:00:48,740 --> 00:00:54,670
+Nou, als je in de zakenwereld zit, is je onmiddellijke reactie, ik heb een idee.
+
+15
+00:00:54,670 --> 00:00:56,830
+Ik heb een idee, ik heb vast een bedrijfsplan nodig.
+
+16
+00:00:58,080 --> 00:01:01,250
+Dat is uw traditionele aanpak, en eerlijk gezegd
+
+17
+00:01:01,250 --> 00:01:04,660
+is een bedrijfsplan niet de juiste beslissing.
+
+18
+00:01:04,660 --> 00:01:05,610
+Waarom
+
+19
+00:01:05,610 --> 00:01:07,880
+Als je een bedrijfsplan gaat maken, doe je veel werk
+
+20
+00:01:07,880 --> 00:01:10,620
+om financiële gegevens op te stellen, veronderstellingen te verzinnen,
+
+21
+00:01:10,620 --> 00:01:13,460
+en veel ideeën zijn nieuw voor je.
+
+22
+00:01:13,460 --> 00:01:18,780
+En je weet niet wat er daarbuiten is. Je gaat het onbekende in.
+
+23
+00:01:18,780 --> 00:01:23,890
+Als je op nee, onbekend ingaat, hoe maak je dan financiële projecties?
+
+24
+00:01:23,890 --> 00:01:25,820
+Oh, vertel het me maar.
+
+25
+00:01:25,820 --> 00:01:30,110
+Je verzint veronderstellingen, maar waar zijn de aannames op gebaseerd?
+
+26
+00:01:30,110 --> 00:01:32,304
+Je zegt, naar mijn beste oordeel.
+
+27
+00:01:32,304 --> 00:01:36,970
+Poppycock, het zijn gissingen, het zijn gissingen.
+
+28
+00:01:36,970 --> 00:01:38,700
+Dus je maakt gissingen, om
+
+29
+00:01:38,700 --> 00:01:42,470
+aannames te maken, om financiële projecties te maken.
+
+30
+00:01:42,470 --> 00:01:44,350
+En wat gebeurt er als financiële projecties
+
+31
+00:01:44,350 --> 00:01:47,610
+niet voldoen aan het rendementspercentage van uw bedrijf?
+
+32
+00:01:47,610 --> 00:01:49,170
+Of het nu gaat om een
+
+33
+00:01:49,170 --> 00:01:53,130
+rendement op investering, rendement op activa, irr, al die formules met een r
+
+34
+00:01:53,130 --> 00:01:57,010
+zijn rendement, wat als het dat rendement niet oplevert?
+
+35
+00:01:57,010 --> 00:01:58,580
+Wat doe jij
+
+36
+00:01:58,580 --> 00:02:04,180
+Oh, mijn tweede meest favoriete woord in de zakenwereld, jij past ze aan.
+
+37
+00:02:04,180 --> 00:02:06,240
+Je past je aannames aan.
+
+38
+00:02:06,240 --> 00:02:10,020
+En je blijft ze aanpassen tot wat? Tot je het tarief bereikt.
+
+39
+00:02:10,020 --> 00:02:14,360
+Ik denk dat dat proces tijdverspilling is, het is complete idiotie,
+
+40
+00:02:14,360 --> 00:02:15,960
+er is een betere manier.
+
+41
+00:02:15,960 --> 00:02:17,230
+Nu, degenen onder u die niet in de
+
+42
+00:02:17,230 --> 00:02:20,360
+zakenwereld zitten, wat is volgens u die betere manier?
+
+43
+00:02:20,360 --> 00:02:25,330
+Oh, laten we eens kijken, draai een munt om. Nee, dat is ook geen goede manier.
+
+44
+00:02:27,720 --> 00:02:29,980
+Je moet een experiment gaan doen.
+
+45
+00:02:29,980 --> 00:02:34,330
+Hoeveel van jullie hebben ooit een wetenschapscursus gevolgd waar je experimenten hebt gedaan?
+
+46
+00:02:34,330 --> 00:02:37,140
+Wat is het doel van een experiment?
+
+47
+00:02:37,140 --> 00:02:41,160
+Om een hypothese te testen. Wat is een hypothese?
+
+48
+00:02:41,160 --> 00:02:44,810
+Het is een bewering. Het is een idee in een specifieke vorm.
+
+49
+00:02:46,260 --> 00:02:51,180
+En het belangrijkste hier is om experimenten uit te voeren die snel en goedkoop zijn.
+
+50
+00:02:51,180 --> 00:02:53,830
+Omdat je veel experimenten wilt doen.
+
+51
+00:02:53,830 --> 00:02:57,920
+Als ze er lang over zouden doen, zou je nooit tot een goed idee komen.
+
+52
+00:02:57,920 --> 00:03:00,770
+Je zou nooit een nieuw product krijgen dat op de markt komt.
+
+53
+00:03:00,770 --> 00:03:04,710
+Als het echt duur was omdat je veel lange experimenten hebt gedaan,
+
+54
+00:03:04,710 --> 00:03:08,770
+zou je geen geld meer hebben voordat je een nieuwe bron van inkomsten zou vinden.
+
+55
+00:03:10,990 --> 00:03:14,090
+Dus deze leerlancering, en ik vind dat een mooi plaatje, bij
+
+56
+00:03:14,090 --> 00:03:18,050
+Learning Launch lanceer je het onbekende in.
+
+57
+00:03:18,050 --> 00:03:21,790
+En er is een proces, hoe je dat moet doen.
+
+58
+00:03:21,790 --> 00:03:25,880
+En dat proces omvat het bedenken van, wat
+
+59
+00:03:25,880 --> 00:03:31,660
+zijn mijn belangrijkste veronderstellingen op het gebied van uitvoering en verdedigbaarheid van klanten.
+
+60
+00:03:31,660 --> 00:03:36,320
+Want bij de meeste leerlanceringen moet je uitzoeken wat de
+
+61
+00:03:36,320 --> 00:03:44,530
+klant nodig heeft, dat iemand jouw antwoord op die behoefte gaat kopen.
+
+62
+00:03:44,530 --> 00:03:47,020
+En bij de meeste leerlanceringen moet je
+
+63
+00:03:47,020 --> 00:03:50,770
+heel, heel snel naar buiten gaan en met klanten praten.
+
+64
+00:03:50,770 --> 00:03:54,530
+En ik ga een beetje snel verder tot ik klaar ben met het, naar het proces om het je te laten zien.
+
+65
+00:03:55,560 --> 00:03:59,050
+Oké, wat is het startproces van leren?
+
+66
+00:03:59,050 --> 00:04:01,250
+Het eerste wat je nodig hebt is een hypothese.
+
+67
+00:04:02,310 --> 00:04:06,226
+Je hoeft geen wetenschapper te zijn. Het is gemakkelijk om een hypothese te maken.
+
+68
+00:04:06,226 --> 00:04:16,226
+Je hebt een idee, dus het idee moet betrekking hebben op een specifieke groep klanten.
+
+69
+00:04:18,060 --> 00:04:20,710
+Of het nu gaat om een persoon of een groep personen, je
+
+70
+00:04:20,710 --> 00:04:26,020
+hoopt dat er veel klanten zijn die dit specifieke probleem hebben.
+
+71
+00:04:26,020 --> 00:04:27,590
+Dus je hebt een specifieke
+
+72
+00:04:27,590 --> 00:04:31,110
+groep klanten, en zie je die frons?
+
+73
+00:04:31,110 --> 00:04:35,620
+Ze hebben pijn, een klantenpijn die je gaat proberen op te lossen.
+
+74
+00:04:35,620 --> 00:04:41,860
+Ze hebben die specifieke behoefte die de pijn veroorzaakt, en jij hebt een idee
+
+75
+00:04:41,860 --> 00:04:47,200
+dat aan die behoefte voldoet of die behoefte beter oplost dan de concurrentie.
+
+76
+00:04:47,200 --> 00:04:50,489
+Dat is wat jij denkt. De hypothese is dus dat
+
+77
+00:04:52,540 --> 00:04:59,340
+Jims en Janes een specifieke behoefte hebben, ze willen dit kunnen doen.
+
+78
+00:04:59,340 --> 00:05:02,960
+Mijn idee voldoet beter aan die behoefte dan de
+
+79
+00:05:02,960 --> 00:05:06,810
+huidige alternatieven, want wat de lege ruimte ook is.
+
+80
+00:05:08,040 --> 00:05:13,670
+Zo kun je beginnen met uitpakken en een ui pellen.
+
+81
+00:05:13,670 --> 00:05:15,430
+Wat ik de artisjok pellen noem en
+
+82
+00:05:15,430 --> 00:05:18,000
+tot de kern komen van wat die brandende behoefte is.
+
+83
+00:05:20,510 --> 00:05:26,170
+Wat moet waar zijn om een goed idee te hebben?
+
+84
+00:05:26,170 --> 00:05:30,730
+Want kijk, een experimentele leerlancering is een zoektocht naar de waarheid.
+
+85
+00:05:31,750 --> 00:05:35,120
+Het doel van een leerlancering is niet om te bewijzen dat je slim bent.
+
+86
+00:05:35,120 --> 00:05:39,030
+Het doel van een leerlancering is niet om te bewijzen dat je een goed idee hebt.
+
+87
+00:05:39,030 --> 00:05:42,000
+Het doel van een leerlancering is om achter
+
+88
+00:05:42,000 --> 00:05:46,705
+de waarheid te komen en vervolgens bevestigt of
+
+89
+00:05:46,705 --> 00:05:50,579
+ontkracht de waarheid je veronderstellingen.
+
+90
+00:05:51,960 --> 00:05:57,170
+De waarheid zien is zo belangrijk omdat de waarheid je in de meeste gevallen geld bespaart.
+
+91
+00:05:57,170 --> 00:06:03,940
+Dat bespaart je tijd, want in de meeste gevallen kun je je idee aanpassen of aanpassen.
+
+92
+00:06:03,940 --> 00:06:06,460
+Zodat je de waarheid kunt oplossen,
+
+93
+00:06:08,630 --> 00:06:14,940
+dus wat waar moet zijn, en ik noem dat, moet waar zijn, of er zijn veronderstellingen.
+
+94
+00:06:14,940 --> 00:06:20,800
+Wat moet voor mij waar zijn om deze dringende behoefte te hebben om dit probleem op te lossen?
+
+95
+00:06:22,660 --> 00:06:28,110
+Dan moet ik gegevens gaan halen. Gegevens, ik ben op zoek naar gegevens, ik ben niet
+
+96
+00:06:28,110 --> 00:06:34,530
+op zoek naar meningen, ik ben niet op zoek naar iemands ongegronde schatting.
+
+97
+00:06:34,530 --> 00:06:36,900
+En het probleem is dat je een idee hebt.
+
+98
+00:06:36,900 --> 00:06:39,350
+En je weet wie dat een geweldig idee vindt, jij.
+
+99
+00:06:41,280 --> 00:06:45,620
+Je bent een probleem, je bent een risico dat beheerd moet worden.
+
+100
+00:06:46,690 --> 00:06:50,506
+Want je hebt wat wij bevestigingsbias noemen.
+
+101
+00:06:50,506 --> 00:06:58,540
+Je gaat onbewust op zoek naar gegevens die je idee bevestigen.
+
+102
+00:06:59,690 --> 00:07:02,350
+En we zullen in een minuut bespreken hoe je dat probleem oplost.
+
+103
+00:07:05,620 --> 00:07:08,600
+Er zit in totaal een motief in de meesten van jullie.
+
+104
+00:07:08,600 --> 00:07:13,060
+Toen ik klein was, was er een tv-programma, een detective genaamd Dragnet.
+
+105
+00:07:13,060 --> 00:07:16,260
+Sargent Friday was de hoofddetective, en hij
+
+106
+00:07:16,260 --> 00:07:19,240
+ging op onderzoek uit, op zoek naar de feiten.
+
+107
+00:07:19,240 --> 00:07:24,580
+En hij zou zeggen, gewoon de feiten, meneer, gewoon de feiten, mevrouw.
+
+108
+00:07:24,580 --> 00:07:27,490
+Geef me gewoon de feiten. Dat is wat je zoekt.
+
+109
+00:07:27,490 --> 00:07:31,050
+Corning Glass, een zeer innovatief bedrijf,
+
+110
+00:07:31,050 --> 00:07:34,500
+noemt deze zoektocht de zoektocht naar de grote leugen.
+
+111
+00:07:34,500 --> 00:07:36,850
+Wat is er daarbuiten dat ons zou kunnen verrassen?
+
+112
+00:07:36,850 --> 00:07:39,890
+We willen dat ontmoedigende feit ontdekken.
+
+113
+00:07:41,160 --> 00:07:47,330
+Bevestigende feiten zijn feiten die je in feite wat vertrouwen geven.
+
+114
+00:07:47,330 --> 00:07:49,201
+Dat het idee de moeite waard is om door te gaan.
+
+115
+00:07:49,201 --> 00:07:54,702
+Onbevestigende feiten zijn feiten die zeggen dat het idee niet zo goed is.
+
+116
+00:07:54,702 --> 00:07:56,177
+Hoe kijk je nu
+
+117
+00:07:56,177 --> 00:07:59,470
+naar deze bevestigende feiten? Hoe denk jij?
+
+118
+00:07:59,470 --> 00:08:01,990
+Neem even de tijd.
+
+119
+00:08:03,660 --> 00:08:07,990
+Ja, ik hoor je denken, ik hoor je hersenen werken.
+
+120
+00:08:07,990 --> 00:08:12,780
+Je denkt erover na, oké, waarom zal het idee, onder
+
+121
+00:08:12,780 --> 00:08:16,600
+welke omstandigheden, een slecht idee zijn?
+
+122
+00:08:16,600 --> 00:08:22,190
+Onder welke omstandigheden worden het idee, het product of de dienst niet verkocht?
+
+123
+00:08:22,190 --> 00:08:27,540
+Waarom koopt iemand niet? En je maakt daar een lijst van
+
+124
+00:08:27,540 --> 00:08:33,849
+onbevestigende feiten en je gaat eropuit, ja dat doe je, en je stelt ongeoorloofde vragen.
+
+125
+00:08:34,910 --> 00:08:41,110
+Of die onbevestigende feiten er zijn, oké?
+
+126
+00:08:41,110 --> 00:08:44,830
+Je zoekt ze in gesprek of door te observeren.
+
+127
+00:08:44,830 --> 00:08:47,050
+En jij, en jij leert van professor Litka.
+
+128
+00:08:47,050 --> 00:08:50,870
+Die observatie is een belangrijke manier om te leren.
+
+129
+00:08:52,090 --> 00:08:55,700
+Kruip in de huid van je potentiële klant, oké?
+
+130
+00:08:57,050 --> 00:09:03,390
+Nog iets dat belangrijk is, is dat we allemaal erg bevooroordeeld zijn, oké?
+
+131
+00:09:04,460 --> 00:09:10,340
+Mensen met verschillende functionele specialiteiten, marketing, verkoop, operations,
+
+132
+00:09:11,760 --> 00:09:16,719
+engineering, brengen verschillende kennis in het proces.
+
+133
+00:09:17,820 --> 00:09:22,450
+Als jij en ik, iemand van jullie, Bob, jij daarbuiten bent, Jane, jij daarbuiten.
+
+134
+00:09:22,450 --> 00:09:25,450
+Als we met zijn drieën een team vormen, en we gaan naar buiten,
+
+135
+00:09:25,450 --> 00:09:31,160
+en we zien en observeren, dan zul je iets anders zien dan ik.
+
+136
+00:09:31,160 --> 00:09:36,840
+Omdat mijn cognitieve processen me zullen beletten
+
+137
+00:09:36,840 --> 00:09:41,850
+dingen te zien die ik niet geloof of niet weet, en de jouwe zal hetzelfde met jou doen.
+
+138
+00:09:41,850 --> 00:09:44,050
+En de reden dat ik een klein, divers
+
+139
+00:09:44,050 --> 00:09:48,250
+team wil, is dat mijn cognitieve blindheid anders is dan die van jou.
+
+140
+00:09:48,250 --> 00:09:50,510
+We zullen dus allemaal verschillende dingen zien, en
+
+141
+00:09:50,510 --> 00:09:52,680
+daarom moeten we delen en samenwerken.
+
+142
+00:09:53,920 --> 00:09:57,730
+En mijn favoriete persoon in het team is een scepticus.
+
+143
+00:09:57,730 --> 00:09:59,910
+Waarom is een scepticus zo belangrijk?
+
+144
+00:09:59,910 --> 00:10:02,760
+De scepticus is hoe we onszelf beschermen,
+
+145
+00:10:02,760 --> 00:10:07,370
+onszelf beschermen tegen vooringenomenheid bij bevestiging, en wat
+
+146
+00:10:07,370 --> 00:10:13,540
+is volgens mij bevestigingsbias? Ik heb een onderbewuste behoefte
+
+147
+00:10:13,540 --> 00:10:19,210
+om bewijs te vinden dat mijn idee goed was, omdat het mijn idee was.
+
+148
+00:10:19,210 --> 00:10:22,320
+Dat is de menselijke natuur, die kun je niet veranderen.
+
+149
+00:10:22,320 --> 00:10:25,270
+Dus je kunt net zo goed uitzoeken hoe je dit kunt verminderen.
+
+150
+00:10:28,020 --> 00:10:30,090
+We hebben het gehad over bevestigingsbias.
+
+151
+00:10:31,260 --> 00:10:35,140
+Hoeveel gegevens heb ik nodig en wat is de kwaliteit van de gegevens?
+
+152
+00:10:35,140 --> 00:10:39,620
+Ruim voordat je op pad gaat, kun je het beste een gesprek hebben met je team.
+
+153
+00:10:40,740 --> 00:10:45,260
+Met hoeveel klanten, potentiële klanten moeten we praten?
+
+154
+00:10:45,260 --> 00:10:47,840
+Ik heb gewerkt aan leerlanceringen met grote bedrijven.
+
+155
+00:10:47,840 --> 00:10:50,390
+Ze zijn in feite, ze beschouwen het leerproces als
+
+156
+00:10:50,390 --> 00:10:53,220
+een succes wanneer ze één persoon lieten
+
+157
+00:10:53,220 --> 00:10:56,150
+zeggen wat ze wilden horen. Het verbaasde me.
+
+158
+00:10:56,150 --> 00:11:00,150
+En zoals je je kunt voorstellen, heb ik ze weer het veld in gestuurd.
+
+159
+00:11:00,150 --> 00:11:01,090
+Ik heb mijn lesje geleerd.
+
+160
+00:11:01,090 --> 00:11:05,770
+Dit was jaren geleden. Je stelt een minimumaantal in, een percentage van
+
+161
+00:11:05,770 --> 00:11:12,300
+de mensen met wie je praat, omdat je een voldoende hoeveelheid data
+
+162
+00:11:12,300 --> 00:11:18,360
+nodig hebt en je de juiste datakwaliteit nodig hebt. Als je het aan iemand vraagt, Bob, denk je dat
+
+163
+00:11:18,360 --> 00:11:22,280
+Jane dit probleem heeft? Dat zijn geen goede gegevens.
+
+164
+00:11:22,280 --> 00:11:28,220
+Wat moet je doen? Jane, wat is je grootste probleem?
+
+165
+00:11:28,220 --> 00:11:30,190
+Je vraagt Jane niet of ze dat probleem heeft.
+
+166
+00:11:30,190 --> 00:11:31,293
+Wat is je belangrijkste probleem?
+
+167
+00:11:31,293 --> 00:11:33,600
+Heb je een probleem met je computer? Heb je een probleem met je
+
+168
+00:11:35,620 --> 00:11:37,860
+broodrooster? Heb je een probleem met je auto?
+
+169
+00:11:38,950 --> 00:11:42,360
+En je begint een gesprek. Groepsdenken.
+
+170
+00:11:42,360 --> 00:11:45,770
+Daarom heb je diverse teams. Je hoeft dus niet in groepsverband te denken.
+
+171
+00:11:48,910 --> 00:11:50,790
+Als de veronderstellingen je uitgaan en
+
+172
+00:11:50,790 --> 00:11:53,820
+je leert, en je verzamelt feiten.
+
+173
+00:11:53,820 --> 00:11:57,230
+Als de kans groter is dat ze waar zijn, merk dan op dat ik dat zei, waarschijnlijk
+
+174
+00:11:57,230 --> 00:12:00,020
+omdat je niet genoeg gegevens hebt om te weten of het waar is of niet.
+
+175
+00:12:00,020 --> 00:12:02,830
+In feite zul je nooit weten of het waar is.
+
+176
+00:12:02,830 --> 00:12:07,080
+Als het meer is, merk op dat ik niet veel heb gezegd, maar waarschijnlijk is het
+
+177
+00:12:07,080 --> 00:12:10,840
+waar, je gaat naar de tweede fase van een leerlancering.
+
+178
+00:12:10,840 --> 00:12:15,540
+Als ze waarschijnlijk niet waar zijn, heb je twee keuzes, oké?
+
+179
+00:12:15,540 --> 00:12:18,270
+Je komt naar die splitsing in de weg en je neemt hem.
+
+180
+00:12:18,270 --> 00:12:20,240
+Dat zei een zeer beroemde academicus, Yogi Berra.
+
+181
+00:12:20,240 --> 00:12:25,730
+Goed, ik maak een grap, hij is een, was een catcher voor de New York Yankees.
+
+182
+00:12:25,730 --> 00:12:31,260
+Je draait, wat betekent dat je je idee verandert, je wijzigt het en gaat door.
+
+183
+00:12:31,260 --> 00:12:36,450
+Of je stopt het idee in een vuilnisbak, terwijl het geen echte vuilnisbak is, het is een
+
+184
+00:12:36,450 --> 00:12:42,260
+schijnvertoning omdat je het op de plank legt, want jaren later kan het waardevol zijn.
+
+185
+00:12:42,260 --> 00:12:47,830
+Corning ontdekte dat met het glas dat ze maakten, genaamd Gorilla Glass.
+
+186
+00:12:47,830 --> 00:12:50,120
+Het is jaren geleden uitgevonden.
+
+187
+00:12:50,120 --> 00:12:54,850
+Het werd groot toen Apple het wilde. Het heeft jaren op de plank gestaan.
+
+188
+00:12:57,245 --> 00:13:02,190
+Is dat geen prachtige foto? Ja, Kyle, mijn cameraman, ziet zichzelf nu
+
+189
+00:13:02,190 --> 00:13:06,670
+op dat strand. Niet alle ideeën zijn goed.
+
+190
+00:13:08,530 --> 00:13:13,180
+Een leerlancering is geen mislukking, zolang je maar iets leert, oké.
+
+191
+00:13:13,180 --> 00:13:16,740
+Ideeën zijn als zand op het strand: overvloedig.
+
+192
+00:13:16,740 --> 00:13:19,420
+Vertrouw niet met een idee.
+
+193
+00:13:19,420 --> 00:13:22,270
+Jij bent niet het idee. Er
+
+194
+00:13:22,270 --> 00:13:23,170
+zullen altijd meer ideeën zijn. Er zijn
+
+195
+00:13:24,660 --> 00:13:27,140
+veel ideeën nodig om tot een paar
+
+196
+00:13:27,140 --> 00:13:30,670
+goede groei-initiatieven te komen om te resulteren in één grote naaldmover.
+
+197
+00:13:30,670 --> 00:13:34,020
+Ik heb het woord naaldverhuizer geleerd van een CEO met wie ik heb samengewerkt.
+
+198
+00:13:34,020 --> 00:13:35,780
+Hij bleef het me vertellen; Ed, ik heb
+
+199
+00:13:35,780 --> 00:13:38,810
+naaldverhuizers nodig, en hij bewoog zijn arm zo.
+
+200
+00:13:38,810 --> 00:13:42,690
+Naaldverhuizers, dat is een naaldbeweger, innovatie
+
+201
+00:13:42,690 --> 00:13:47,900
+is een kansspel, beste praktijken maken gebruik van ondernemend
+
+202
+00:13:47,900 --> 00:13:52,280
+leren terwijl u processen uitvoert. Maak mislukking goedkoop en persoonlijk goedkoop.
+
+203
+00:13:53,440 --> 00:13:55,460
+Als een leerlancering niet werkt, zolang
+
+204
+00:13:55,460 --> 00:13:58,500
+je maar aan het leren bent, is dat geen mislukking, geen vergissing.
+
+205
+00:13:58,500 --> 00:14:01,090
+Het mag je carrière niet schaden, en je moet je niet slecht voelen.
+
+206
+00:14:01,090 --> 00:14:03,480
+Je hebt iets geleerd, ga door.
+
+207
+00:14:03,480 --> 00:14:06,100
+Stel kleine, diverse teams samen om de experimenten uit te voeren.
+
+208
+00:14:06,100 --> 00:14:07,980
+Vooringenomenheid bij de bevestiging beperken.
+
+209
+00:14:07,980 --> 00:14:10,750
+Maak je zorgen over de kwantiteit en kwaliteit van gegevens.
+
+210
+00:14:10,750 --> 00:14:14,220
+Ik hou van dat woord, maak je geen zorgen. Toestemming om vrijuit te spreken.
+
+211
+00:14:14,220 --> 00:14:20,210
+Alle leden van het team kunnen hun stem laten horen. Beste innovatiepraktijken
+
+212
+00:14:20,210 --> 00:14:26,360
+, vraag me voortdurend af: wat weet ik wel, wat weet ik niet?
+
+213
+00:14:27,930 --> 00:14:30,500
+Wat moeten we weten en hoe leren we dat?
+
+214
+00:14:30,500 --> 00:14:34,920
+En tijdens uw zakelijke leven of uw leven in welke organisatie dan ook.
+
+215
+00:14:34,920 --> 00:14:40,050
+Als je in het algemeen door het leven gaat,
+
+216
+00:14:40,050 --> 00:14:42,500
+is de belangrijkste vraag die je jezelf kunt stellen: wat weet ik niet?
+
+217
+00:14:44,610 --> 00:14:46,200
+Want dan kun je erachter komen wat
+
+218
+00:14:46,200 --> 00:14:48,140
+je moet leren om je doel te bereiken.
+
+219
+00:14:49,730 --> 00:14:52,520
+Hier is het proces, zet je idee om
+
+220
+00:14:52,520 --> 00:14:56,170
+in een hypothese, zoek je belangrijkste aannames uit.
+
+221
+00:14:56,170 --> 00:14:58,510
+Klant, uitvoering.
+
+222
+00:14:58,510 --> 00:15:05,800
+Dit is een klant. Uitvoering, verdedigbaarheid, en ik had het niet
+
+223
+00:15:05,800 --> 00:15:09,620
+over schaalbaarheid omdat ik dat altijd doe met de, op het einde van de test.
+
+224
+00:15:09,620 --> 00:15:14,170
+Geef prioriteit aan uw belangrijkste veronderstellingen. Ontwerp de test, zoals we besproken hebben.
+
+225
+00:15:14,170 --> 00:15:18,120
+Voer de test uit en bevestig de gegevens waarmee u doorgaat met ontwikkelen.
+
+226
+00:15:18,120 --> 00:15:21,680
+Onbevestigend, je draait of je legt het op de plank.
+
+227
+00:15:22,770 --> 00:15:27,850
+Elke belangrijke veronderstelling die je uitzoekt, wie de verantwoordelijke persoon is, wie zit er in het team.
+
+228
+00:15:27,850 --> 00:15:31,370
+Hoe ga je daar achter komen, of het nu bestaat of niet?
+
+229
+00:15:31,370 --> 00:15:34,060
+Hoe lang gaat het duren en wat gaat het kosten?
+
+230
+00:15:34,060 --> 00:15:34,690
+De meeste
+
+231
+00:15:34,690 --> 00:15:37,340
+leerlanceringen kunnen snel en goedkoop zijn.
+
+232
+00:15:38,390 --> 00:15:42,620
+Dat is in een notendop, dames en heren, in de 15 minuten die ik heb
+
+233
+00:15:42,620 --> 00:15:46,910
+gekregen een introductie tot wat ik met dit idee moet doen?
+
+234
+00:15:46,910 --> 00:15:52,640
+Ik test het, ik test het. Ga veel testen doen, het leven is een test.
+
+235
+00:15:52,640 --> 00:15:57,230
+I, Innovatie komt voort uit testen. Ga testen en leren.
+
+236
+00:15:57,230 --> 00:15:58,120
+Heel erg bedankt.

@@ -1,0 +1,259 @@
+1
+00:00:00,000 --> 00:00:02,520
+Vessünk egy pillantást arra, hogyan vázoljuk fel
+
+2
+00:00:02,520 --> 00:00:04,920
+ezeket az elvégzendő feladatokat,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternatívákat és értékjavaslatokat,
+
+4
+00:00:07,259 --> 00:00:08,430
+hogy szép,
+
+5
+00:00:08,430 --> 00:00:10,470
+szoros, összpontosított ügyfél-irreleváns
+
+6
+00:00:10,470 --> 00:00:14,025
+és tesztelhető nézőpontot kapjunk a
+
+7
+00:00:14,025 --> 00:00:15,720
+felhasználónk számára igazán fontos szempon
+
+8
+00:00:17,730 --> 00:00:19,710
+tokra, így gondoskodjunk arról, hogy a releváns, koncentrált felhasználói történetek és a hulladékot minimálisra csökkentő
+
+9
+00:00:19,710 --> 00:00:23,115
+jó, szilárd szoftverimplementációk kerüljenek.
+
+10
+00:00:23,115 --> 00:00:24,900
+Visszatértem
+
+11
+00:00:24,900 --> 00:00:29,580
+a HDD sablonra, és sietve folytatom a HVAC alkalmazást.
+
+12
+00:00:29,580 --> 00:00:33,735
+Az egyik elvégzendő munka, amelyet fontolgattak, a
+
+13
+00:00:33,735 --> 00:00:42,130
+HVAC dokumentáció megtalálása a befejező javításokhoz és szervizhez. A
+
+14
+00:00:42,130 --> 00:00:49,160
+jelenlegi alternatívák a Google ezeket a dokumentumokat a szállító
+
+15
+00:00:49,160 --> 00:00:52,895
+webhelyein, vagy
+
+16
+00:00:52,895 --> 00:00:59,085
+korlátozott dokumentumrendszert használunk, amelyet most rendelkezünk.
+
+17
+00:00:59,085 --> 00:01:02,200
+Értékjavaslatunk, itt ismét,
+
+18
+00:01:02,200 --> 00:01:04,970
+ezeket mindig tesztelhető szillogizmusként írnám,
+
+19
+00:01:04,970 --> 00:01:06,785
+hogy hamisítható legyen,
+
+20
+00:01:06,785 --> 00:01:08,030
+és tudjátok, mit keresnek.
+
+21
+00:01:08,030 --> 00:01:15,995
+Ha olyan dokumentumrepót készítünk, amely
+
+22
+00:01:15,995 --> 00:01:25,765
+szabványosítja és egységesíti ezeket a kézikönyveket,
+
+23
+00:01:25,765 --> 00:01:28,745
+akkor a szövegek, amelyekben felhasználjuk, csökkenti a hely
+
+24
+00:01:28,745 --> 00:01:34,660
+színen töltött időt.
+
+25
+00:01:34,660 --> 00:01:38,040
+Ott vagyunk. Helyes vagy rossz. Ez konkrét.
+
+26
+00:01:38,040 --> 00:01:40,500
+Tudjuk, hogy hipotetikusan kinek releváns,
+
+27
+00:01:40,500 --> 00:01:42,905
+és tárgyinterjúkat készíthetünk, ha
+
+28
+00:01:42,905 --> 00:01:46,130
+ígéretes érdekes eredményeket kapunk ezzel kapcsolatban, továbblép
+
+29
+00:01:46,130 --> 00:01:49,700
+hetünk talán az MVP tesztelésre.
+
+30
+00:01:49,700 --> 00:01:52,445
+Vegyünk egy másikat, csak jó mérés kedvéért.
+
+31
+00:01:52,445 --> 00:01:59,040
+Pótalkatrészeket szerzek a számára,
+
+32
+00:02:00,220 --> 00:02:02,630
+ez egy másik, amit felfedeztek.
+
+33
+00:02:02,630 --> 00:02:05,795
+Hívhatnak vagy küldhetnek SMS-t,
+
+34
+00:02:05,795 --> 00:02:12,135
+és közvetítőként működhetnek az ügyféllel.
+
+35
+00:02:12,135 --> 00:02:14,800
+Ez nem olyan nagyszerű.
+
+36
+00:02:15,140 --> 00:02:24,635
+Ha önkiszolgáló alkatrészrendelő alkalmazást építünk, akkor
+
+37
+00:02:24,635 --> 00:02:29,630
+a szövegek használni fogják, és
+
+38
+00:02:29,630 --> 00:02:35,575
+ez csökkenti a nem számlázható időt.
+
+39
+00:02:35,575 --> 00:02:38,730
+Ismét ez helyes, vagy ez rossz?
+
+40
+00:02:38,730 --> 00:02:40,100
+Nem tudom azonnal, de tudom,
+
+41
+00:02:40,100 --> 00:02:43,205
+hogy ezek elég specifikusak, ahová mehetünk,
+
+42
+00:02:43,205 --> 00:02:45,410
+és tárgyinterjúkkal validálhatjuk vagy meghamisíthatjuk ezeket a
+
+43
+00:02:45,410 --> 00:02:47,865
+hipotéziseket.
+
+44
+00:02:47,865 --> 00:02:51,185
+Ha úgy gondoljuk, hogy a javaslatok ígéretesnek tűnnek, MVP-k.
+
+45
+00:02:51,185 --> 00:02:54,020
+Egy másik apró taktikai dolog, amit érdemes megtenni,
+
+46
+00:02:54,020 --> 00:02:56,810
+néha jól találom,
+
+47
+00:03:15,290 --> 00:03:17,390
+ha bemész ide, és a Könyvjelző beszúrása menübe megy, akkor van egy kis linke, amit átmásolhatsz és beilleszthetsz ebbe a dokumentumba, vagy bárhol máshol rajzolsz, például felhasználói történeteivel vagy csak egy megjegyzéssel, ahol erre hivatkozni akarsz, például sokszor használhatod ezt a dolgot. Ez az eleme annak, hogy valamivel
+
+48
+00:03:17,390 --> 00:03:18,620
+szervezve tartsuk úgy,
+
+49
+00:03:18,620 --> 00:03:19,880
+hogy mindenki számára megfelelő módon működjön.
+
+50
+00:03:19,880 --> 00:03:21,140
+Ez különböző dolgokat jelenthet
+
+51
+00:03:21,140 --> 00:03:22,370
+az adott kontextusban, de
+
+52
+00:03:22,370 --> 00:03:24,400
+ez egy gyors takarítási megjegyzés.
+
+53
+00:03:24,400 --> 00:03:26,180
+Általában úgy gondolom, hogy a fontos dolog az,
+
+54
+00:03:26,180 --> 00:03:27,970
+hogy ezek az ügyfelek szempontjából relevánsak legyenek.
+
+55
+00:03:27,970 --> 00:03:29,390
+Elég specifikusok vannak ahhoz,
+
+56
+00:03:31,380 --> 00:03:33,080
+hogy hitelesíthetők vagy hamisíthatók azokkal a tesztekkel, amelyek
+
+57
+00:03:33,080 --> 00:03:35,630
+ről megtudtál, és amelyeket eladnak.
+
+58
+00:03:35,630 --> 00:03:37,370
+Könnyű megtenni. Megteheti a táblán.
+
+59
+00:03:37,370 --> 00:03:39,410
+Akár alkalmi beszélgetésben is megteheti,
+
+60
+00:03:39,410 --> 00:03:41,630
+és nem feltétlenül gépelheti be egyenesen abban az időben.
+
+61
+00:03:41,630 --> 00:03:43,580
+Olyan eszköz, amelyet csak
+
+62
+00:03:43,580 --> 00:03:46,010
+rendszeresen használhat, ahelyett, hogy nagy dolgot tenne vele.
+
+63
+00:03:46,010 --> 00:03:47,540
+Ez a fontos dolog abban,
+
+64
+00:03:47,540 --> 00:03:49,250
+hogy megbizonyosodjunk arról, hogy az ügyfél meg
+
+65
+00:03:49,250 --> 00:03:52,860
+értésének szép, szilárd alapjára építünk.

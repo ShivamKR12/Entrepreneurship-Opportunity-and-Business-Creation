@@ -1,0 +1,242 @@
+1
+00:00:01,240 --> 00:00:02,320
+Welcome back.
+
+2
+00:00:02,320 --> 00:00:06,440
+I'm Michael and you may remember me
+from the first course of the program.
+
+3
+00:00:06,440 --> 00:00:09,510
+In this video,
+I'll be helping out your instructor,
+
+4
+00:00:09,510 --> 00:00:14,140
+Jason by presenting the next steps for
+processing data from the usability study.
+
+5
+00:00:14,140 --> 00:00:18,667
+You've now learned how to gather all of
+the data from your research in one place
+
+6
+00:00:18,667 --> 00:00:22,340
+and organize it so
+that it's easy to understand.
+
+7
+00:00:22,340 --> 00:00:24,934
+Now it's time to find themes in that data.
+
+8
+00:00:24,934 --> 00:00:28,840
+To do this we'll ask
+ourselves two key questions.
+
+9
+00:00:28,840 --> 00:00:32,997
+What common patterns have you identified
+in the data that you've collected and
+
+10
+00:00:32,997 --> 00:00:35,551
+what did they tell you
+about the product design?
+
+11
+00:00:36,740 --> 00:00:38,340
+To identify themes?
+
+12
+00:00:38,340 --> 00:00:41,840
+The best place to start is
+with your affinity diagram.
+
+13
+00:00:41,840 --> 00:00:46,398
+As we discussed in an earlier video
+affinity diagrams, help you organize
+
+14
+00:00:46,398 --> 00:00:51,740
+the data from the note taking spreadsheets
+into broad groupings or patterns.
+
+15
+00:00:51,740 --> 00:00:56,840
+We use colorful sticky notes to create
+visual representations of these patterns.
+
+16
+00:00:56,840 --> 00:01:01,495
+After creating your affinity diagram, take
+some time to observe which sticky notes
+
+17
+00:01:01,495 --> 00:01:04,769
+have been grouped
+together into categories.
+
+18
+00:01:04,769 --> 00:01:09,588
+Areas of the affinity diagram with
+multiple sticky notes usually represent
+
+19
+00:01:09,588 --> 00:01:12,761
+a pattern and
+later each pattern becomes a theme.
+
+20
+00:01:14,140 --> 00:01:19,068
+Let's examine the dog walker app affinity
+diagram created from our usability study,
+
+21
+00:01:19,068 --> 00:01:22,060
+there were five participants
+who joined the study.
+
+22
+00:01:22,060 --> 00:01:27,440
+So looking for groupings of three to five
+sticky notes is a good place to start.
+
+23
+00:01:27,440 --> 00:01:30,231
+There are three sticky notes
+in the scheduling section on
+
+24
+00:01:30,231 --> 00:01:32,240
+the left side of the map.
+
+25
+00:01:32,240 --> 00:01:37,535
+These are related to booking, recurring
+dog walkers or multiple sessions.
+
+26
+00:01:37,535 --> 00:01:41,140
+Based on this we have
+identified our first pattern.
+
+27
+00:01:41,140 --> 00:01:42,215
+Let's keep going.
+
+28
+00:01:42,215 --> 00:01:45,819
+Now we'll check the affinity diagram for
+the booking and
+
+29
+00:01:45,819 --> 00:01:51,040
+check out related tasks on the upper
+right hand corner of the affinity map.
+
+30
+00:01:51,040 --> 00:01:55,162
+These tasks were at the end of the user
+flow and there we have another group of
+
+31
+00:01:55,162 --> 00:02:00,540
+four sticky notes related to frustrations
+about there not being a confirmation page.
+
+32
+00:02:00,540 --> 00:02:03,237
+So now that we have two clear patterns,
+
+33
+00:02:03,237 --> 00:02:06,370
+how do we turn this
+information into themes?
+
+34
+00:02:06,370 --> 00:02:11,124
+We need to think about what these patterns
+tell us about the products design.
+
+35
+00:02:11,124 --> 00:02:16,030
+Start by taking the data from
+the pattern and then expanding on it.
+
+36
+00:02:16,030 --> 00:02:20,730
+Connecting the pattern to the user's
+experience is the best way to do this.
+
+37
+00:02:20,730 --> 00:02:26,540
+For example, the first pattern is being
+able to book a dog walker repeatedly.
+
+38
+00:02:26,540 --> 00:02:28,340
+So our theme might be.
+
+39
+00:02:28,340 --> 00:02:32,875
+Most participants feel that being able to
+make a re occurring booking would offer
+
+40
+00:02:32,875 --> 00:02:34,551
+them more options on the app.
+
+41
+00:02:35,810 --> 00:02:37,340
+Let's try another one.
+
+42
+00:02:37,340 --> 00:02:41,618
+The second pattern be observed for
+four out of five participants was being
+
+43
+00:02:41,618 --> 00:02:45,761
+surprised there is no confirmation
+page before completing checkout.
+
+44
+00:02:46,840 --> 00:02:48,840
+So our main theme might be.
+
+45
+00:02:48,840 --> 00:02:51,574
+Most participants want to
+confirm the details for
+
+46
+00:02:51,574 --> 00:02:54,740
+the dog walking session before booking.
+
+47
+00:02:54,740 --> 00:02:58,361
+Thanks to our data being
+organized in the affinity diagram,
+
+48
+00:02:58,361 --> 00:03:00,840
+we can quickly identify themes.
+
+49
+00:03:00,840 --> 00:03:05,040
+This is one of the great benefits
+of creating affinity diagrams.
+
+50
+00:03:05,040 --> 00:03:08,540
+All right now,
+you know how to find themes in data.
+
+51
+00:03:08,540 --> 00:03:13,360
+Next, we'll learn how to come up with
+insights based on the themes you identify

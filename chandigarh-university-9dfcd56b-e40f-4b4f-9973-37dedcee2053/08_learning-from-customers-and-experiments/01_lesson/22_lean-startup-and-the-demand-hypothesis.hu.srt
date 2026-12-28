@@ -1,0 +1,691 @@
+1
+00:00:00,000 --> 00:00:02,475
+Mi a keresleti hipotézis?
+
+2
+00:00:02,475 --> 00:00:03,540
+Hol illeszkedik ebbe a
+
+3
+00:00:03,540 --> 00:00:06,195
+nagyobb képbe a
+
+4
+00:00:06,195 --> 00:00:09,180
+hipotézisvezérelt fejlesztéssel rendelkező csővezeték üzemeltetéséről? Hogyan
+
+5
+00:00:09,180 --> 00:00:10,650
+javítja ez a munka a cső
+
+6
+00:00:10,650 --> 00:00:12,255
+vezeték egészségét és eredményeit?
+
+7
+00:00:12,255 --> 00:00:14,970
+Vessünk egy pillantást erre. Ha csak most jössz,
+
+8
+00:00:14,970 --> 00:00:16,050
+ha szakosodsz,
+
+9
+00:00:16,050 --> 00:00:17,460
+csak a
+
+10
+00:00:17,460 --> 00:00:18,870
+hipotézisvezérelt fejlesztési kurzusról, ez
+
+11
+00:00:18,870 --> 00:00:20,130
+egy kis áttekintés lesz, de az
+
+12
+00:00:20,130 --> 00:00:21,180
+tán néhány
+
+13
+00:00:21,180 --> 00:00:22,440
+szép új példát és
+
+14
+00:00:22,440 --> 00:00:25,455
+mélyebb magyarázatot fogunk találni a gyakorlatról.
+
+15
+00:00:25,455 --> 00:00:28,710
+Megvan a termékcsaládunk. A
+
+16
+00:00:30,330 --> 00:00:32,960
+folyamatos tervezés ezen a területén vagyunk, és azt kérdezzük,
+
+17
+00:00:32,960 --> 00:00:34,790
+hogyan javíthatjuk az általunk kiadott
+
+18
+00:00:34,790 --> 00:00:36,830
+funkciók részét, amelyek értékesek a felhasználó számára, azt a
+
+19
+00:00:36,830 --> 00:00:38,630
+tengerszintet, amely a célunk felett
+
+20
+00:00:38,630 --> 00:00:40,880
+vagy meghaladja a célunkat, a szándékunkat?
+
+21
+00:00:40,880 --> 00:00:42,950
+Gyakran, ahelyett,
+
+22
+00:00:45,335 --> 00:00:47,030
+hogy átmennénk ezen az egész csővezetéken és sok dolgot építenénk és felszabadítanánk, próbáljuk kitalálni, hogyan tudjuk
+
+23
+00:00:47,030 --> 00:00:49,280
+rövidzárlatot tenni a hulladék minimalizálása érdekében. Erre tö@@
+
+24
+00:00:49,280 --> 00:00:51,035
+rekszünk a
+
+25
+00:00:51,035 --> 00:00:53,480
+keresleti hipotézis tesztelésével, és az
+
+26
+00:00:53,480 --> 00:00:56,180
+ezzel kapcsolatos munka Eric Ries
+
+27
+00:00:56,180 --> 00:00:59,360
+Lean Startup című könyvéből származik, és most sok más szakember is,
+
+28
+00:00:59,360 --> 00:01:01,220
+ez valóban megváltoztatta az
+
+29
+00:01:01,220 --> 00:01:03,425
+innováció és a startupok módját.
+
+30
+00:01:03,425 --> 00:01:05,290
+Itt egy kicsit részletesebben bemutatom.
+
+31
+00:01:05,290 --> 00:01:07,580
+Az ötlet az, hogy
+
+32
+00:01:07,580 --> 00:01:09,950
+még ezt megelőzően teszteltük és meghatároz
+
+33
+00:01:09,950 --> 00:01:11,490
+tuk a helyes problémahipotézist.
+
+34
+00:01:11,490 --> 00:01:13,670
+Van egy nagyon konkrét felhasználónk, akit
+
+35
+00:01:13,670 --> 00:01:16,040
+egy szűrőkérdéssel lehet átvizsgálni, mint például Trent, a
+
+36
+00:01:16,040 --> 00:01:19,820
+technikus, és van egy elvégzendő hipotézis, áttekin
+
+37
+00:01:19,820 --> 00:01:22,445
+tés arról, mi szerepel a Trent A listán,
+
+38
+00:01:22,445 --> 00:01:24,530
+és hol van a feszültség a
+
+39
+00:01:26,540 --> 00:01:28,490
+számára fontos meglévő munkái
+
+40
+00:01:28,490 --> 00:01:30,275
+és a jelenlegi alternatívák között, amit
+
+41
+00:01:30,275 --> 00:01:32,240
+kvalitatív interjúkkal tudunk megállapítani, de
+
+42
+00:01:32,240 --> 00:01:33,980
+ahol nem vezető kérdéseket tettünk fel, és
+
+43
+00:01:33,980 --> 00:01:36,175
+látjuk, amit hajlamosak vagyunk hallani.
+
+44
+00:01:36,175 --> 00:01:39,470
+Itt áttértünk erre a kereslettesztelésre.
+
+45
+00:01:39,470 --> 00:01:41,000
+Azt kérdezzük, van-e
+
+46
+00:01:41,000 --> 00:01:43,730
+olyan javaslatunk, amely elég jobb, mint
+
+47
+00:01:43,730 --> 00:01:45,530
+a jelenlegi alternatívák e
+
+48
+00:01:45,530 --> 00:01:47,180
+munka elvégzésében,
+
+49
+00:01:47,180 --> 00:01:48,560
+ahol a felhasználó részéről cselekvésre szorulunk.
+
+50
+00:01:49,910 --> 00:01:51,260
+És a nagyszerű dolog a Lean Startup-ban, mivel ez megad nekünk néhány lehetőséget, hogy ezt megtegyük anél
+
+51
+00:01:51,260 --> 00:01:52,745
+kül, hogy átmennénk
+
+52
+00:01:52,745 --> 00:01:54,725
+és építenénk át egy egész nagy terméket.
+
+53
+00:01:54,725 --> 00:01:56,945
+Az egyik módja annak, hogy ezt megvizsgáljuk,
+
+54
+00:01:56,945 --> 00:01:58,420
+ami szerintem hasznos, a
+
+55
+00:01:58,420 --> 00:02:00,855
+BJ Fogg görbéje.
+
+56
+00:02:00,855 --> 00:02:04,080
+BJ Fogg a Stanford Business School oktatója, és van
+
+57
+00:02:04,080 --> 00:02:06,140
+ilyen görbéje, amely
+
+58
+00:02:06,140 --> 00:02:08,540
+alapvetően azt mondja, hogy kapcsolat van a
+
+59
+00:02:08,540 --> 00:02:13,010
+motiváció vagy annak tényleges keresletként
+
+60
+00:02:13,010 --> 00:02:14,720
+és képességként történő meghatározása között, ami éppen ellentéte a használhatósággal. A
+
+61
+00:02:14,720 --> 00:02:16,475
+képesség az, hogy milyen könnyű valami
+
+62
+00:02:16,475 --> 00:02:19,670
+, a görbén való használhatóság milyen nehéz?
+
+63
+00:02:19,670 --> 00:02:20,975
+Képzeljen el egy pontot itt fent.
+
+64
+00:02:20,975 --> 00:02:23,360
+Ez egy gyógymód
+
+65
+00:02:23,360 --> 00:02:24,500
+a rákra, nagyon nehéz kezelni,
+
+66
+00:02:26,515 --> 00:02:28,170
+de nagyon motivált vagy rá, és ez egy gumi, és ez
+
+67
+00:02:28,170 --> 00:02:30,275
+azt mondja nekünk, hogy ez a
+
+68
+00:02:30,275 --> 00:02:33,080
+két dolog összefügg egymással, de különböznek egymástól. A@@
+
+69
+00:02:33,080 --> 00:02:35,510
+mi ebben hasznos, az a
+
+70
+00:02:35,510 --> 00:02:38,030
+gondolkodás, hogyan külön
+
+71
+00:02:42,230 --> 00:02:44,150
+íthetjük el ezeket a dolgokat, hogy ne keverjük össze a problémát, miközben elismerjük, hogy amikor a vadonban látjuk az elemzési területeket,
+
+72
+00:02:44,150 --> 00:02:45,950
+tegyük fel, hogy a felhasználók csinálnak vagy nem tesznek valamit.
+
+73
+00:02:45,950 --> 00:02:47,630
+Ez a
+
+74
+00:02:47,630 --> 00:02:49,890
+kereslet vagy a motiváció és a képesség kombinációja lesz.
+
+75
+00:02:49,890 --> 00:02:51,635
+A gyakorlatban azonban azt fogom mondani, hogy
+
+76
+00:02:51,635 --> 00:02:54,485
+a csapatok hajlamosak itt tesztelni és itt túltesztel
+
+77
+00:02:54,485 --> 00:02:56,450
+ni, ez a gyakorlati eredmény. Az ilyen
+
+78
+00:02:56,450 --> 00:02:59,195
+módon végzett kereslettesztel
+
+79
+00:03:00,620 --> 00:03:02,525
+és során alapvetően azt mondjuk, oké, nos van egy ötletünk, ami a mi
+
+80
+00:03:02,525 --> 00:03:07,380
+esetünkben egy validált problémás hipotézis,
+
+81
+00:03:09,200 --> 00:03:10,590
+és van egy keresleti hipotézisünk, ami egyszerűen fogalmaz
+
+82
+00:03:13,610 --> 00:03:16,175
+va, ha felajánljuk ezt az alkalmazást Trentnek, mondjuk a Technikusnak, akkor
+
+83
+00:03:16,175 --> 00:03:18,840
+használhatja és felhasználja a legtöbb alkatrész megrendelésére.
+
+84
+00:03:18,840 --> 00:03:22,415
+Ez olyan egyszerű, de ha ezt a
+
+85
+00:03:30,860 --> 00:03:32,180
+szándékot azon a tesztelhető fórumon kijelentjük, messze elvezet ehhez a gyakorlathoz, és ez az érdekes rész, az MVP minimálisan életképes termék, amelyről talán hallottál,
+
+86
+00:03:32,180 --> 00:03:33,770
+és az ötlet az, hogy ez egy eszköz a
+
+87
+00:03:33,770 --> 00:03:36,185
+kereslet tesztelésére, nem pedig az 1.0.
+
+88
+00:03:36,185 --> 00:03:38,560
+Ez nagy különbség. [hallhatatlan] egy dolog. Az
+
+89
+00:03:38,560 --> 00:03:40,910
+1.0 és az MVP bizonyos értelemben nem ugyanaz, hanem ellentétek
+
+90
+00:03:40,910 --> 00:03:42,020
+, mert az
+
+91
+00:03:42,020 --> 00:03:43,310
+MVP-vel az egész ötlet az, hogy
+
+92
+00:03:43,310 --> 00:03:45,830
+teszteljük a keresletet, validáljuk vagy
+
+93
+00:03:45,830 --> 00:03:48,470
+érvénytelenítjük anélkül, hogy egy csomó szoftvert építenénk.
+
+94
+00:03:48,470 --> 00:03:50,570
+Igazán ez a gyakorlat, a
+
+95
+00:03:50,570 --> 00:03:52,735
+jó gyakorlat, amit ezzel keresünk.
+
+96
+00:03:52,735 --> 00:03:55,880
+Íme néhány archetípus ezekről az MVP-kről.
+
+97
+00:03:55,880 --> 00:03:58,130
+Ez nem minden típusú MVP,
+
+98
+00:03:58,130 --> 00:03:59,675
+és ha más kifejezéseket használ valamire, ami
+
+99
+00:03:59,675 --> 00:04:01,625
+hasonlóan hangzik, akkor rendben van. A
+
+100
+00:04:01,625 --> 00:04:02,990
+szavak hibás eszközök, de
+
+101
+00:04:02,990 --> 00:04:05,700
+ezeket érdemes megtenni. A
+
+102
+00:04:05,700 --> 00:04:08,145
+füsttesztek a klasszikus MVP.
+
+103
+00:04:08,145 --> 00:04:09,330
+Ha arra gondolunk, hogy
+
+104
+00:04:09,330 --> 00:04:13,095
+autómosót készítünk
+
+105
+00:04:13,095 --> 00:04:16,100
+a kaliforniai App Toss alkalmazásban, akkor hirdetéseket jeleníthetünk meg
+
+106
+00:04:16,100 --> 00:04:17,585
+azoknak a felhasználóknak, akik autómosót keresnek ezen a területen,
+
+107
+00:04:17,585 --> 00:04:19,260
+és megnézzük, hogy az emberek rákattintanak az autómosónkra,
+
+108
+00:04:19,260 --> 00:04:21,185
+és ez lehetővé teszi számunkra,
+
+109
+00:04:21,185 --> 00:04:23,520
+hogy teszteljék, keresnek-e alternatívát vagy sem.
+
+110
+00:04:23,520 --> 00:04:25,910
+Ez elég jó bizonyítékot ad
+
+111
+00:04:25,910 --> 00:04:27,235
+nekünk a következő lépésre.
+
+112
+00:04:27,235 --> 00:04:30,050
+Azt mondanám, hogy a következtetési érték elég magas.
+
+113
+00:04:30,050 --> 00:04:31,490
+A megfigyelés mély
+
+114
+00:04:31,490 --> 00:04:32,935
+sége azonban elég alacsony.
+
+115
+00:04:32,935 --> 00:04:34,210
+Miért kattintott rá valaki?
+
+116
+00:04:34,210 --> 00:04:35,530
+Miért nem kattintott rá valaki?
+
+117
+00:04:35,530 --> 00:04:36,730
+Tényleg nem sokat tudok róla.
+
+118
+00:04:36,730 --> 00:04:39,040
+Nagyon keveset tudunk erről a felhasználóról.
+
+119
+00:04:39,040 --> 00:04:40,390
+Van valaki odakint az interneten.
+
+120
+00:04:40,390 --> 00:04:41,935
+Nem igazán tudunk sokat.
+
+121
+00:04:41,935 --> 00:04:45,780
+Ez a következő minta sokkal több megfigyelést ad nekünk.
+
+122
+00:04:45,780 --> 00:04:47,840
+Itt tudjuk létrehozni a felhasználói élményt.
+
+123
+00:04:47,840 --> 00:04:49,340
+A HVAC in a Hurry esetében
+
+124
+00:04:49,340 --> 00:04:50,915
+ez olyan lenne, mintha
+
+125
+00:04:52,460 --> 00:04:53,600
+egy mobiltelefonnal követhetnénk a technikusokat, és azt mondanánk:
+
+126
+00:04:53,600 --> 00:04:55,115
+Hé, ha rendel
+
+127
+00:04:55,115 --> 00:04:58,020
+ésre van szüksége egy alkatrészre, akkor én csak kimegyek az utból, és elintézem helyetted.
+
+128
+00:04:58,020 --> 00:04:59,720
+Megkapod a választ, elkészítem a megrendelést,
+
+129
+00:04:59,720 --> 00:05:01,955
+és csak meglátjuk, milyen ez az élmény.
+
+130
+00:05:01,955 --> 00:05:03,245
+Mikor van szükségük arra, hogy ezt megtegyük?
+
+131
+00:05:03,245 --> 00:05:04,970
+Mit csinálnak még abban az időben?
+
+132
+00:05:04,970 --> 00:05:06,870
+Milyen további kérdések merülnek fel ebben a folyamatban?
+
+133
+00:05:06,870 --> 00:05:08,630
+Ez egy mód
+
+134
+00:05:08,630 --> 00:05:11,255
+ja annak, hogy megismerjük az ügyfélélményt, mielőtt elindulunk dolgokat építeni,
+
+135
+00:05:11,255 --> 00:05:13,000
+nagyon jó ötlet,
+
+136
+00:05:13,000 --> 00:05:15,905
+és kiváló mélységet biztosít számunkra a megfigyelésben. Az
+
+137
+00:05:15,905 --> 00:05:17,990
+érvényes következtetés azonban meglehetősen alacsony.
+
+138
+00:05:17,990 --> 00:05:19,430
+Ez valóban sokat javult a
+
+139
+00:05:19,430 --> 00:05:21,575
+keresletben, mert itt vagyunk ezzel a személlyel.
+
+140
+00:05:21,575 --> 00:05:22,790
+Ha megkérdezzük tőlük: Hé,
+
+141
+00:05:22,790 --> 00:05:24,335
+szeretnéd, ha ezt megtennénk helyetted,
+
+142
+00:05:24,335 --> 00:05:25,970
+akkor valószínűleg igent fognak mondani,
+
+143
+00:05:25,970 --> 00:05:27,710
+hogy elkerüljük az ismeretlen kellemetlenségét, hamis pozitívumo
+
+144
+00:05:27,710 --> 00:05:29,980
+t kapunk.
+
+145
+00:05:29,980 --> 00:05:33,260
+Végül, a Wizard of Oz egy olyan minta, amelyben
+
+146
+00:05:33,260 --> 00:05:35,750
+olyan felületet építünk, amely valódi dolognak tűnik, de az
+
+147
+00:05:35,750 --> 00:05:37,835
+tán hamisítjuk a mögötte lévő interakciót.
+
+148
+00:05:37,835 --> 00:05:40,070
+Az űrlappélda, ha azt mondtuk,
+
+149
+00:05:40,070 --> 00:05:42,050
+hogy Hé, megpróbáljuk a
+
+150
+00:05:42,050 --> 00:05:44,345
+szöveges felületet használni, hogy a technikusok SMS-t küldjenek egy botnak, de
+
+151
+00:05:44,345 --> 00:05:45,665
+valójában valódi ember.
+
+152
+00:05:45,665 --> 00:05:48,270
+Ő a varázsló, és visszaküzdenek. A
+
+153
+00:05:48,270 --> 00:05:50,330
+technikusok olyan kérdéseket tehetnek fel, mint,
+
+154
+00:05:50,330 --> 00:05:52,520
+mennyibe kerül ez a rész, és mikor
+
+155
+00:05:52,520 --> 00:05:54,800
+kaphatjuk meg, és a szöveges botot,
+
+156
+00:05:54,800 --> 00:05:56,630
+az igazi személy visszaköl nekik.
+
+157
+00:05:56,630 --> 00:05:59,270
+Olyan, mintha bemutathatjuk, hogy egy concierge-ben olyat mutatunk
+
+158
+00:05:59,270 --> 00:06:00,620
+be a felhasználónak, ami
+
+159
+00:06:00,620 --> 00:06:02,600
+valódi terméknek tűnik.
+
+160
+00:06:02,600 --> 00:06:04,580
+De valójában nem
+
+161
+00:06:04,580 --> 00:06:06,190
+varázslóként működik a kulisszák mögött, és
+
+162
+00:06:06,190 --> 00:06:08,870
+ez egy másik jó módja annak, hogy teszteljük
+
+163
+00:06:08,870 --> 00:06:10,010
+a keresletet, vagy legalábbis megértsük az
+
+164
+00:06:10,010 --> 00:06:11,540
+ügyfelek
+
+165
+00:06:11,540 --> 00:06:13,720
+útját, mielőtt kimegyünk és ténylegesen építünk dolgokat.
+
+166
+00:06:13,720 --> 00:06:17,180
+Ezek az alapjai annak, amit kereslettesztelés alatt értünk.
+
+167
+00:06:17,180 --> 00:06:19,190
+Hogyan illeszkedik a
+
+168
+00:06:19,190 --> 00:06:20,510
+hipotézisvezérelt fejlődés szélesebb képébe,
+
+169
+00:06:20,510 --> 00:06:22,040
+amikor szükségünk van rá, és
+
+170
+00:06:22,040 --> 00:06:24,050
+milyen a helyes gyakorlat valójában.
+
+171
+00:06:24,050 --> 00:06:25,250
+Most megnézünk
+
+172
+00:06:25,250 --> 00:06:26,600
+néhány konkrét példát arra, hogyan lehet ezt kicsomagolni
+
+173
+00:06:26,600 --> 00:06:30,270
+, és ténylegesen végrehajtani ezeket a kísérleteket.

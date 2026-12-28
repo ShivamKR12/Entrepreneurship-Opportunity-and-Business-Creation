@@ -1,0 +1,675 @@
+1
+00:00:00,337 --> 00:00:04,644
+Az utolsó videóban arról beszéltünk, hogy személyiségeit és
+
+2
+00:00:04,644 --> 00:00:07,775
+problémás forgatókönyveit hipotézisterületként gondoljuk.
+
+3
+00:00:07,775 --> 00:00:11,803
+Tehát ezek a dolgok soha nem lesznek 100% -ban helyesek, de
+
+4
+00:00:11,803 --> 00:00:16,591
+ha továbbra is megpróbáljuk javítani őket, sokkal jobban fogunk teljesíteni,
+
+5
+00:00:16,591 --> 00:00:20,400
+mint az alternatíva vagy valószínűleg a legtöbb versenytársunk.
+
+6
+00:00:20,400 --> 00:00:24,470
+Tehát itt konkrétan megvizsgáljuk a személy
+
+7
+00:00:24,470 --> 00:00:28,452
+iséget és azt, hogyan lehet kimenni és beszélni valódi felhasználókkal és valódi ügyfelekkel,
+
+8
+00:00:28,452 --> 00:00:33,710
+és kérdéseket tegyünk fel
+
+9
+00:00:33,710 --> 00:00:38,836
+nekik, amelyek gyorsan és hatékonyan válaszolnak, ahol jobban megértheti, mi lesz értékes számukra.
+
+10
+00:00:38,836 --> 00:00:43,507
+Ha emlékszel, megvizsgáljuk, hogy megteszik-e ezt, amit arra használunk, hogy részletezzük és működtesszük
+
+11
+00:00:43,507 --> 00:00:46,667
+személyiségünket az érdeklődési területünkön.
+
+12
+00:00:46,667 --> 00:00:53,845
+És amire összpontosítunk, az az az elképzelés, hogy egy adott személyre gondolunk.
+
+13
+00:00:53,845 --> 00:00:56,177
+Szeretnénk válaszolni ezekre a kérdésekre például,
+
+14
+00:00:56,177 --> 00:00:57,176
+tudjuk-e, kik ők?
+
+15
+00:00:57,176 --> 00:00:58,579
+Azonosíthatjuk őket?
+
+16
+00:00:58,579 --> 00:01:03,437
+És ezt át fogjuk vezetni a hipotézisünk többi részén, miszerint rögzítjük
+
+17
+00:01:03,437 --> 00:01:08,155
+magunkat, hogy megbizonyosodjunk arról, hogy amit csinálunk, értékes.
+
+18
+00:01:08,155 --> 00:01:12,397
+Ezek a kérdések, amelyeket itt lát, megfelelnek a sablon
+
+19
+00:01:12,397 --> 00:01:17,236
+interjúútmutatónak, amely a google doc sablonján található, amelyet hamarosan megvizsgálunk.
+
+20
+00:01:17,236 --> 00:01:21,457
+És ezeknek az interjúknak a legfontosabb az, hogy
+
+21
+00:01:21,457 --> 00:01:26,263
+nagyon általános kérdésekkel kezdjük, és szűkítjük a konkrétabb kérdésekre.
+
+22
+00:01:26,263 --> 00:01:30,055
+És az oka annak, hogy ez fontos,
+
+23
+00:01:30,055 --> 00:01:35,051
+használjuk a másik példánkat egy második engedélyezési kvízhez. O@@
+
+24
+00:01:35,051 --> 00:01:40,068
+tt a problémás hipotézisünk, főbb az, hogy
+
+25
+00:01:40,068 --> 00:01:45,586
+Helen számára fontos a technikai tehetségek megkérdezése, de a szűrés elvégzése után rendelkezik-e ennek a
+
+26
+00:01:45,586 --> 00:01:51,622
+jelöltnek azokkal a technikai készségekkel, amelyeket ez a pozíció kezdetben megkövetel tőlük?
+
+27
+00:01:51,622 --> 00:01:54,518
+Ez nehéz neki, és ez fontos neki.
+
+28
+00:01:54,518 --> 00:01:58,956
+Tehát, ha megkérdezzük tőle, hé Helen, nehéz megvizsgálni a mérnöki jelölteket, hogy megbizonyosodjanak
+
+29
+00:01:58,956 --> 00:02:00,466
+arról, hogy megfelelő készségekkel rendelkeznek?
+
+30
+00:02:00,466 --> 00:02:04,445
+Szerinted valószínűleg mit mond egy témát ezen a területen?
+
+31
+00:02:04,445 --> 00:02:08,919
+Szin
+
+32
+00:02:08,919 --> 00:02:11,043
+te biztosan igent mond, mert az alanyok mindig ezt teszik, amikor vezető kérdést teszel fel nekik.
+
+33
+00:02:11,043 --> 00:02:15,131
+De ha megkérdezzük, Helen, mi nehéz a mérnöki jelöltek megkérdezésében és szű
+
+34
+00:02:15,131 --> 00:02:17,471
+résében. Az@@
+
+35
+00:02:17,471 --> 00:02:21,464
+tán elmondja nekünk, nos, az egyik dolog, amit először
+
+36
+00:02:21,464 --> 00:02:25,335
+is elmondok neked, hogy tényleg nehéz kitalálni, hogy rendelkezik-e a megfelelő készségkészletem,
+
+37
+00:02:25,335 --> 00:02:29,341
+és vajon át kell-e vinnem őket, hogy beszéljek a funkcionális menedzserrel.
+
+38
+00:02:29,341 --> 00:02:34,021
+Nos, ennek a két példának valójában ugyanaz a válas
+
+39
+00:02:34,021 --> 00:02:37,515
+z, de az egyiknek hatalmas bizonyítási értéke van, és nagyon jó
+
+40
+00:02:37,515 --> 00:02:41,103
+nekünk abban a szempontból, hogy tudjuk, mi értékes ebben a témában.
+
+41
+00:02:41,103 --> 00:02:44,761
+És a másik valószínűleg csak mi kérdezünk tőlük valamit, ők ud
+
+42
+00:02:44,761 --> 00:02:47,929
+variasságból és kényelméből igent mondtak.
+
+43
+00:02:47,929 --> 00:02:49,703
+Tehát, ahogy ezeken haladunk át,
+
+44
+00:02:49,703 --> 00:02:53,406
+látni fogja, hogy általában általánosról a konkrétra lépünk.
+
+45
+00:02:53,406 --> 00:02:58,468
+Tehát most váltsunk át sietve vállalati példánkra a HVAC -re.
+
+46
+00:02:58,468 --> 00:03:01,865
+Ez az interjúútmutató a Trenton technikusának készült.
+
+47
+00:03:01,865 --> 00:03:05,679
+Szóval,
+
+48
+00:03:05,679 --> 00:03:07,880
+hé, először is feltesszük neki ezt az általános kérdést, milyen légkondicionáló technikusnak lenni?
+
+49
+00:03:07,880 --> 00:03:09,469
+És hogyan döntöttél úgy, hogy ezt csinálod?
+
+50
+00:03:09,469 --> 00:03:12,001
+Mi tetszik a legjobban és legkevésbé a munkában?
+
+51
+00:03:12,001 --> 00:03:15,220
+És szeretnénk hallani, mi a legfontosabb számukra.
+
+52
+00:03:15,220 --> 00:03:18,759
+És azt is szeretnénk, hogy ezen a ponton beszéljenek.
+
+53
+00:03:18,759 --> 00:03:21,680
+Most, ahogy a blokkokba lépünk, most
+
+54
+00:03:21,680 --> 00:03:25,739
+van egy kicsit vezetőbb kérdésed, amit használhatsz, ha úgy érzed, szükséged van rá.
+
+55
+00:03:25,739 --> 00:03:28,516
+Tehát néhány téma, csak nehéz rávenni őket beszélgetni.
+
+56
+00:03:28,516 --> 00:03:32,149
+Szóval talán felteszel valamit, például, h
+
+57
+00:03:32,149 --> 00:03:37,030
+é, hallottam, hogy komoly problémát okoz a mindennapi munkáddal.
+
+58
+00:03:37,030 --> 00:03:37,986
+Ez vonatkozik rád?
+
+59
+00:03:37,986 --> 00:03:39,347
+Gondolod, hogy?
+
+60
+00:03:39,347 --> 00:03:41,446
+És ha egy
+
+61
+00:03:41,446 --> 00:03:46,386
+kicsit, néha önkéntességet tesznek, így a kevésbé beszédes alanyok többet beszélnek.
+
+62
+00:03:46,386 --> 00:03:50,141
+Aztán, oké, továbblépünk a kapcsolódó dologhoz, nos, mes
+
+63
+00:03:50,141 --> 00:03:53,080
+éljen arról, hogy dolgoztál HVAC technikusként.
+
+64
+00:03:53,080 --> 00:03:57,184
+Most, logikusan jól gondolhatja, hogy sok ilyen kérdés átfedik egymást.
+
+65
+00:03:57,184 --> 00:04:00,216
+Ugyanazt jelentik, és ez teljesen igaz.
+
+66
+00:04:00,216 --> 00:04:04,806
+De gyakran a különböző módon feltett kérdések eltérő
+
+67
+00:04:04,806 --> 00:04:06,746
+válaszokat váltanak ki az alanyoktól.
+
+68
+00:04:06,746 --> 00:04:09,959
+És gyakran jó ötlet visszatérni valamire, amit
+
+69
+00:04:09,959 --> 00:04:14,308
+korábban kérdeztél tőlük, mert az emberek nem számítógépek, nem keresőmotorok.
+
+70
+00:04:14,308 --> 00:04:18,087
+Nem fognak automatikusan emlékezni mindazokra, amit elképzelhet
+
+71
+00:04:18,087 --> 00:04:20,652
+etlenül elmondhatnak, ami
+
+72
+00:04:20,652 --> 00:04:24,310
+releváns, mert a valódi emberek egyszerűen nem így működnek.
+
+73
+00:04:24,310 --> 00:04:26,733
+Gyakran akarnak visszatérni valamire.
+
+74
+00:04:26,733 --> 00:04:29,945
+Emlékezni fognak valamire, ami releváns valamire, amit
+
+75
+00:04:29,945 --> 00:04:34,252
+korábban kérdeztél tőlük, mert vagy később felidézett számukra, vagy tal
+
+76
+00:04:34,252 --> 00:04:39,217
+án nem egészen értették meg a kérdést úgy, ahogy gondoltad.
+
+77
+00:04:39,217 --> 00:04:41,875
+Tehát egy kis ismétlés rendben van.
+
+78
+00:04:41,875 --> 00:04:44,041
+De itt egy kicsit inkább a következő irányba haladunk, h
+
+79
+00:04:44,041 --> 00:04:45,370
+é, mit csinálsz konkrétan?
+
+80
+00:04:45,370 --> 00:04:49,755
+Mit mondanál, az a konkrét terület, amelyben nagyon jó vagy HVAC
+
+81
+00:04:49,755 --> 00:04:52,577
+technikusként, meséljen nekem az utolsó munkájáról.
+
+82
+00:04:52,577 --> 00:04:56,945
+És ezekbe a konkrét példákba való belépés valóban, nagyon fontos.
+
+83
+00:04:56,945 --> 00:04:58,191
+És trükkös lehet.
+
+84
+00:04:58,191 --> 00:05:01,259
+Egyrészt az alanyok gyakran azt mondják,
+
+85
+00:05:01,259 --> 00:05:04,195
+hogy a múlt kedden nem volt igazán tipikus, szer
+
+86
+00:05:04,195 --> 00:05:08,350
+intem minden nem jellemző, csak azt kell mondanod nekik, hogy menjenek tovább.
+
+87
+00:05:08,350 --> 00:05:12,237
+És ugyanakkor azt gondolják, hogy valamilyen átlagolt általánosított
+
+88
+00:05:12,237 --> 00:05:14,740
+választ szeretne, ami egyáltalán nem az, amit akarsz.
+
+89
+00:05:14,740 --> 00:05:16,550
+Szeretnénk részleteket megtudni,
+
+90
+00:05:16,550 --> 00:05:21,906
+majd megnézzük, hogyan általánosíthatjuk ezeket általában értékes dolgokká.
+
+91
+00:05:21,906 --> 00:05:24,166
+Tehát ösztönözze őket, hogy gondoljanak egy példára,
+
+92
+00:05:24,166 --> 00:05:27,332
+még akkor is, ha úgy gondolják, hogy ez nem tökéletesen reprezentatív,
+
+93
+00:05:27,332 --> 00:05:31,219
+és mutasd meg nekik, hogy hallani akarsz a részletekről, ami nem normális.
+
+94
+00:05:31,219 --> 00:05:33,217
+De ha egyszer meglát
+
+95
+00:05:33,217 --> 00:05:36,704
+ják, hogy ez tetszik neked, örömmel fogják elmondani a legtöbb témát.
+
+96
+00:05:36,704 --> 00:05:39,296
+Meséljen az utolsó munkájáról?
+
+97
+00:05:39,296 --> 00:05:42,928
+És ha olyanok, mint Gee, nem tudom, mindannyian ugyanazt szeretik,
+
+98
+00:05:42,928 --> 00:05:45,899
+menjetek el valami ilyesmire, mondd el, mit csináltál múlt kedden.
+
+99
+00:05:45,899 --> 00:05:49,590
+Most, ahogy továbblépünk, belekerülünk abba a gondolatba, hogy a mezőny dolgokat csinál.
+
+100
+00:05:49,590 --> 00:05:54,356
+Tehát amint azt korábban tárgyaltuk, a gondolkodási rész valójában a feszültségről
+
+101
+00:05:54,356 --> 00:05:57,130
+szól a dolgok és az ideális körülmények között.
+
+102
+00:05:57,130 --> 00:06:02,505
+Tehát itt látsz egy ilyen kérdést, és néhány nyomon követést.
+
+103
+00:06:02,505 --> 00:06:07,520
+Ne feledje, hogy ez egy interjúútmutató, segít emlékezni a dolgokra,
+
+104
+00:06:07,520 --> 00:06:11,521
+segít elgondolkodni a jól működő kérdésmegfogalmazásokon.
+
+105
+00:06:11,521 --> 00:06:15,756
+Feltétlenül szerkesztenie kell, ahogy haladsz, és meg
+
+106
+00:06:15,756 --> 00:06:21,510
+tanulod, mi működik, és ez egy jó felhasználói kutató jellemzője.
+
+107
+00:06:21,510 --> 00:06:24,567
+És rendben van, ha nem ragaszkodsz hozzá pontosan, mert úgy érzed, hogy lefedted a
+
+108
+00:06:24,567 --> 00:06:25,296
+dolgokat. Nem
+
+109
+00:06:25,296 --> 00:06:30,067
+próbálsz statisztikailag összehasonlítható adatokat szerezni, vagy mindenkit arra, hogy
+
+110
+00:06:30,067 --> 00:06:34,838
+pontosan ugyanúgy válaszoljon egy kérdésre, hanem próbálsz olyan normálisabb beszélgetést folytatni ezekkel az
+
+111
+00:06:34,838 --> 00:06:39,359
+emberekkel, miközben még mindig ezekre a fontos területekre törekedsz.
+
+112
+00:06:39,359 --> 00:06:40,651
+Mit látsz ezen a területen?
+
+113
+00:06:40,651 --> 00:06:45,407
+Tehát itt azon tűnődünk, hogy mi befolyásolja konkrét nézőpontjukat a
+
+114
+00:06:45,407 --> 00:06:45,993
+dolgokra.
+
+115
+00:06:45,993 --> 00:06:47,695
+Hol hallanak a dolgokról?
+
+116
+00:06:47,695 --> 00:06:49,085
+Szóval ez az a kérdés.
+
+117
+00:06:49,085 --> 00:06:51,884
+És akkor ez nagyon jó dolog, hé, szerinted ki csinálja jól? Ön
+
+118
+00:06:51,884 --> 00:06:53,495
+szerint
+
+119
+00:06:53,495 --> 00:06:57,531
+ki a leghatékonyabb HVAC technikus az Ön területén?
+
+120
+00:06:57,531 --> 00:07:01,801
+Vagy szerinted ki volt igazán okos abban, hogyan irányították karrierjét, és
+
+121
+00:07:01,801 --> 00:07:03,151
+hogyan viszonyulsz ehhez?
+
+122
+00:07:03,151 --> 00:07:08,003
+Ez egy nagyszerű módja annak, hogy elérjük az ilyen szempontokat.
+
+123
+00:07:08,003 --> 00:07:09,166
+Hogy érzed magad most?
+
+124
+00:07:09,166 --> 00:07:12,182
+Ez valószínűleg az egyik nehezebb és furcsább.
+
+125
+00:07:12,182 --> 00:07:16,593
+Ezt mindenképpen egy konkrét példa hátterében szeretné megtenni.
+
+126
+00:07:16,593 --> 00:07:20,802
+Tehát tökéletesen rendben van, ha elkezded ezt elhagyni ezzel a periódussal,
+
+127
+00:07:20,802 --> 00:07:24,363
+ahol talán elkezdtél velük beszélni egy konkrét példával, és
+
+128
+00:07:24,363 --> 00:07:27,232
+ezzel jobban kényelmesebb lesz, ahogy gyakorolsz.
+
+129
+00:07:27,232 --> 00:07:31,543
+Tehát egy nagyon tipikus mód
+
+130
+00:07:31,543 --> 00:07:36,388
+ja annak, hogy jó információkat szerezzünk itt, ha megkérdezzük őket, meséljük el a legutóbb, aztán megkérdezzük őket, és aztán megkérdezzük, hogy milyen volt ez?
+
+131
+00:07:36,388 --> 00:07:37,912
+Hogy érezted magad?
+
+132
+00:07:37,912 --> 00:07:42,011
+És ezt valószínűleg elmondják neked, különösen, ha mondjuk
+
+133
+00:07:42,011 --> 00:07:43,343
+tíz-20 percig beszélsz.
+
+134
+00:07:43,343 --> 00:07:47,584
+És akkor ez egy másik jó, egy kicsit vezetőbb, de megtalálja azt
+
+135
+00:07:47,584 --> 00:07:49,715
+is, mi motivál téged? A
+
+136
+00:07:49,715 --> 00:07:51,894
+munka mely részei a legkifizetődőbbek?
+
+137
+00:07:51,894 --> 00:07:54,896
+Tehát itt beszélnek motivációjukról, ami az
+
+138
+00:07:54,896 --> 00:07:59,337
+egyik legfontosabb dolog számunkra, hogy összeállítsuk azt, ami számukra értékes.
+
+139
+00:07:59,337 --> 00:08:01,595
+És végül eljutunk a tényszerű dolgokhoz.
+
+140
+00:08:01,595 --> 00:08:04,869
+Tehát a mi esetünkben szeretnénk tudni, hány munkát végeznek hetente,
+
+141
+00:08:04,869 --> 00:08:08,572
+mennyi utazási időd van, mennyit vezetsz végül?
+
+142
+00:08:08,572 --> 00:08:10,091
+És akkor milyen felszerelést használ?
+
+143
+00:08:10,091 --> 00:08:13,984
+Mivel érdekel, hogy olyan szoftvereket adjunk nekik, amelyeket használni fog
+
+144
+00:08:13,984 --> 00:08:15,227
+nak, itt szeretnénk megtudni.
+
+145
+00:08:15,227 --> 00:08:18,141
+Tudjuk, hogy a cég ad nekik bizonyos dolgokat,
+
+146
+00:08:18,141 --> 00:08:22,771
+kézikönyvet ad nekik, amikor kilépnek az ajtón, vagy kiadja a cég tablettát.
+
+147
+00:08:22,771 --> 00:08:24,102
+De mit csinálnak valójában?
+
+148
+00:08:24,102 --> 00:08:28,914
+És ez az a dolog, amikor ezekhez a részletekhez jutva azt gondolhatják, hogy az a tény,
+
+149
+00:08:28,914 --> 00:08:33,316
+hogy hajlamosak a HVAC berendezések szállítói kézikönyveit keres
+
+150
+00:08:33,316 --> 00:08:37,759
+ni személyes iPhone-jukon, semmi sem érdekel, vagy talán még azt sem kellene tenniük.
+
+151
+00:08:37,759 --> 00:08:39,549
+Tehát nem mondják el azonnal.
+
+152
+00:08:39,549 --> 00:08:43,235
+De ezek az apró részletek valóban segítenek átgondolt
+
+153
+00:08:43,235 --> 00:08:45,844
+értékes megoldások elérésében.
+
+154
+00:08:45,844 --> 00:08:49,268
+És megtanulja kihozni azokat egy kis gyakorlással, és meg
+
+155
+00:08:49,268 --> 00:08:53,325
+mutatja a témának, hogy érdekelnek ezek a vicces apró részletek.
+
+156
+00:08:53,325 --> 00:08:55,783
+Miután megértik, hogy ezt akarod,
+
+157
+00:08:55,783 --> 00:08:58,801
+általában elég szabadon önkéntesítik őket.
+
+158
+00:08:58,801 --> 00:09:03,679
+Mint itt láthatja, ez az első oszlop a kérdés általános formája, a
+
+159
+00:09:03,679 --> 00:09:06,408
+második oszlop pedig néhány konkrét példát tartalmaz,
+
+160
+00:09:06,408 --> 00:09:09,441
+amelyeket felhasználhat saját kérdéseinek megfogalmazásához.
+
+161
+00:09:09,441 --> 00:09:14,127
+Amikor belép a google dokumentumba, előfordulhat, hogy mindezt el szeretné venni,
+
+162
+00:09:14,127 --> 00:09:16,044
+egyetlen oszlopba egyesíteni,
+
+163
+00:09:16,044 --> 00:09:19,184
+majd ezt a helyet használja az interjúútmutató kitöltéséhez.
+
+164
+00:09:19,184 --> 00:09:21,926
+Tedd azt, amit gondolsz, hogy van értelme, nem,
+
+165
+00:09:21,926 --> 00:09:26,391
+ez csak azért van itt, hogy segítsen elgondolkodni azon, hogy mit akarsz kérdezni a témáról.
+
+166
+00:09:26,391 --> 00:09:30,769
+A következő videóban pedig megvizsgáljuk, hogyan lehet kiegészíteni az interjúútmutatót, hogy meg
+
+167
+00:09:30,769 --> 00:09:32,637
+ismerjük a problémás forgatókönyveket.
+
+168
+00:09:32,637 --> 00:09:36,955
+És ezek a dolgok együtt alkotják az interjúútmutatót, amelyet el szeretne vinni
+
+169
+00:09:36,955 --> 00:09:38,576
+a tárgyinterjúkra.

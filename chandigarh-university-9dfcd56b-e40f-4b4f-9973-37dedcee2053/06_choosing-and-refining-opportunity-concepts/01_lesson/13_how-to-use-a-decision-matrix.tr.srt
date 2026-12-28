@@ -1,0 +1,295 @@
+1
+00:00:06,500 --> 00:00:10,380
+Bu videoda,
+
+2
+00:00:12,840 --> 00:00:16,740
+kurs projeniz için en umut verici fikri seçmek için bir karar matrisini nasıl kullanacağınızı öğreneceksiniz.
+
+3
+00:00:16,740 --> 00:00:19,560
+Bu oturum için,
+
+4
+00:00:19,560 --> 00:00:23,340
+gerçek zamanlı olarak çalışabileceğiniz bir karar matrisinin bir kopyasına ihtiyacınız olacak.
+
+5
+00:00:23,340 --> 00:00:24,840
+İşte birinci adım.
+
+6
+00:00:24,840 --> 00:00:28,350
+Beyin fırtınası yaptığınız tüm seçenekleri
+
+7
+00:00:28,350 --> 00:00:32,130
+tablonun ilk sütununda yol etiketleri olarak listeleyin.
+
+8
+00:00:32,130 --> 00:00:35,520
+Ardından,
+
+9
+00:00:38,385 --> 00:00:41,640
+tablonuzun üst kısmındaki sütun başlıkları olarak göz önünde bulundurmanız gereken faktörleri listeleyin.
+
+10
+00:00:41,640 --> 00:00:45,709
+Bu faktörler,
+
+11
+00:00:45,709 --> 00:00:49,115
+bütünlük veya güvensizlik gibi blockchain tasarım ilkeleri olabilir.
+
+12
+00:00:49,115 --> 00:00:51,620
+Diğer faktörler dağıtılmış
+
+13
+00:00:51,620 --> 00:00:54,990
+güç, uyumlu teşvikler, güvenlik,
+
+14
+00:00:54,990 --> 00:00:57,860
+bireylerin mahremiyeti, mülkiyet
+
+15
+00:00:57,860 --> 00:01:01,220
+haklarının korunması veya kapsayıcılık olabilir.
+
+16
+00:01:01,220 --> 00:01:04,220
+Veya
+
+17
+00:01:04,220 --> 00:01:09,810
+ölçeklenebilirlik, gecikme süresi, tüketilen enerji, boyut,
+
+18
+00:01:09,810 --> 00:01:12,105
+kurulu tabanın boyutu,
+
+19
+00:01:12,105 --> 00:01:16,889
+işlem ücretleri, birlikte çalışabilirlik, açık kaynak protokolleri,
+
+20
+00:01:16,889 --> 00:01:22,590
+özel ve izin verilen ağlar vb. Gibi daha tipik teknik faktörler olabilirler.
+
+21
+00:01:22,590 --> 00:01:26,535
+Tamam, güzel. Şimdi işte ikinci adım.
+
+22
+00:01:26,535 --> 00:01:30,545
+Masanızın her sütununda ilerleyin.
+
+23
+00:01:33,710 --> 00:01:37,085
+Kararınızdaki her faktör için her seçeneğe sıfırdan beşe kadar bir puan verin.
+
+24
+00:01:37,085 --> 00:01:41,150
+Diyelim ki sıfır zayıf ve beş mükemmel.
+
+25
+00:01:41,150 --> 00:01:45,035
+Her seçeneğe farklı bir puan vermenize gerek yoktur.
+
+26
+00:01:45,035 --> 00:01:47,605
+Buradaki seçenekleri
+
+27
+00:01:47,605 --> 00:01:50,285
+sıralamıyoruz, sadece puanlama yapıyoruz.
+
+28
+00:01:50,285 --> 00:01:52,790
+Bu nedenle, tüm seçenekleriniz,
+
+29
+00:01:52,790 --> 00:01:55,580
+belirli bir faktör için iyi deyin,
+
+30
+00:01:55,580 --> 00:02:00,125
+o zaman onlara bir puan vermekte sorun yok, üç söyle.
+
+31
+00:02:00,125 --> 00:02:02,170
+Şimdi üçüncü adıma geçelim.
+
+32
+00:02:02,170 --> 00:02:03,770
+Burada,
+
+33
+00:02:05,990 --> 00:02:08,855
+kararınızdaki tüm faktörlerin göreceli önemini çözeceksiniz.
+
+34
+00:02:08,855 --> 00:02:11,330
+Bazı faktörlerin
+
+35
+00:02:11,330 --> 00:02:14,285
+hedef kitleniz için diğerlerinden daha önemli olduğu gibi.
+
+36
+00:02:14,285 --> 00:02:16,410
+Bunları
+
+37
+00:02:16,410 --> 00:02:18,415
+sıfırdan beşe kadar sayılar olarak işaretleyin;
+
+38
+00:02:18,415 --> 00:02:21,050
+burada sıfır, faktörün
+
+39
+00:02:21,050 --> 00:02:23,810
+nihai kararınızda önemli olmadığı
+
+40
+00:02:23,810 --> 00:02:28,340
+anlamına gelir ve beş, sahip olunması gereken çok önemli olduğu anlamına gelir.
+
+41
+00:02:28,340 --> 00:02:31,895
+Aynı ağırlıktaki faktörleri alabilirsiniz.
+
+42
+00:02:31,895 --> 00:02:34,610
+Yine, bu bir sıralama alıştırması değil.
+
+43
+00:02:34,610 --> 00:02:37,880
+Örneğin,
+
+44
+00:02:37,880 --> 00:02:40,130
+kişisel verilerin güvenliği ve gizliliği faktörlerinin
+
+45
+00:02:40,130 --> 00:02:42,745
+her ikisi de hedef pazarınız için gerekli olabilir,
+
+46
+00:02:42,745 --> 00:02:44,840
+ancak
+
+47
+00:02:44,840 --> 00:02:48,515
+ağdaki faaliyetin şeffaflığı olmayabilir.
+
+48
+00:02:48,515 --> 00:02:52,610
+Tamam, şimdi dördüncü adım için, burada,
+
+49
+00:02:56,720 --> 00:03:01,340
+ikinci adımdaki puanlarınızın her birini üçüncü adımda hesaplanan değerlerle
+
+50
+00:03:01,340 --> 00:03:06,160
+, ürün için faktörlerin göreceli önemi ile çarpın.
+
+51
+00:03:06,160 --> 00:03:08,995
+Bu size her bir
+
+52
+00:03:08,995 --> 00:03:12,400
+faktöre göre her görüş için ağırlıklı puanlar verir.
+
+53
+00:03:12,400 --> 00:03:14,185
+Tekrar söyleyeceğim,
+
+54
+00:03:14,185 --> 00:03:18,010
+her seçenek için puanı, her
+
+55
+00:03:18,010 --> 00:03:23,000
+kutudaki her karar faktörü için puanla çarpın.
+
+56
+00:03:23,000 --> 00:03:26,040
+Beşinci adımla bitiriyoruz.
+
+57
+00:03:28,660 --> 00:03:32,350
+Seçeneklerinizin her biri için satırlar arasında ağırlıklı puanları ekleyin.
+
+58
+00:03:32,350 --> 00:03:36,070
+En yüksek puana sahip seçenek
+
+59
+00:03:36,070 --> 00:03:40,210
+muhtemelen en iyi seçeneğiniz olabilir.
+
+60
+00:03:40,210 --> 00:03:42,040
+Ama işte profesyonel bir ipucu,
+
+61
+00:03:42,040 --> 00:03:43,720
+belki de içgüdüleriniz size
+
+62
+00:03:43,720 --> 00:03:47,075
+en yüksek puan seçeneğinin gerçekten en iyi puan olmadığını söylüyordur,
+
+63
+00:03:47,075 --> 00:03:51,080
+ve sorun değil, çünkü bu, neyin
+
+64
+00:03:51,080 --> 00:03:55,580
+önemli neyin olmadığını tanımlamanıza yardımcı olacak bir süreçti.
+
+65
+00:03:55,580 --> 00:03:59,840
+Her satırda verdiğiniz puanları
+
+66
+00:03:59,840 --> 00:04:02,810
+düşünün, her sütuna verdiğiniz ağırlıkları düşünün.
+
+67
+00:04:02,810 --> 00:04:05,750
+Bağırsaklarınız size bazı faktörlerin
+
+68
+00:04:05,750 --> 00:04:08,920
+sizin için ilk başta düşündüğünüzden gerçekten daha önemli olduğunu söylüyor olabilir..
+
+69
+00:04:08,920 --> 00:04:11,510
+Ayrıca, kendinize bir
+
+70
+00:04:11,510 --> 00:04:16,025
+faktörde düşük puana sahip bir seçeneğin gerçekten listenize ait olup olmadığını sorun.
+
+71
+00:04:16,025 --> 00:04:18,590
+Özetlemek gerekirse, karar matrisi,
+
+72
+00:04:18,590 --> 00:04:21,860
+birkaç farklı faktörü
+
+73
+00:04:21,860 --> 00:04:25,880
+tartmanız gereken çeşitli seçenekler arasından karar vermenize yardımcı olur.
+
+74
+00:04:25,880 --> 00:04:31,050
+Herhangi bir sorunuz var mı? Tartışma forumuna gidin, konuşabilirsiniz.

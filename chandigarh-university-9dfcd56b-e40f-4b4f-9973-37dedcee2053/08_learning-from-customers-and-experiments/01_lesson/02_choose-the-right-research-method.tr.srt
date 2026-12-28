@@ -1,0 +1,499 @@
+1
+00:00:00,470 --> 00:00:03,390
+Merhaba, tekrar. Artık
+
+2
+00:00:03,390 --> 00:00:05,445
+kullanıcı araştırmasına neyin dahil olduğunu bildiğinize göre,
+
+3
+00:00:05,445 --> 00:00:08,055
+kullanıcı araştırma yöntemleri hakkında konuşalım.
+
+4
+00:00:08,055 --> 00:00:12,145
+Yöntemler terimi, araştırmayı nasıl yaptığınızı ifade eder.
+
+5
+00:00:12,145 --> 00:00:14,580
+Kullanıcılardan
+
+6
+00:00:14,580 --> 00:00:16,680
+ihtiyacımız olan cevapları almanın birçok farklı yolu vardır
+
+7
+00:00:16,680 --> 00:00:18,840
+ve yanıtlanması gereken
+
+8
+00:00:18,840 --> 00:00:21,855
+sorulara dayanarak hangi araştırma yöntemini kullanacağınıza siz karar vereceksiniz.
+
+9
+00:00:21,855 --> 00:00:24,600
+Her yöntemin olumlu ve olumsuz yanları vardır ve bunları
+
+10
+00:00:24,600 --> 00:00:26,000
+başka bir videoda ele alacağız.
+
+11
+00:00:27,000 --> 00:00:29,190
+Her araştırma yöntemine geçmeden önce,
+
+12
+00:00:29,190 --> 00:00:30,825
+temelleri ele alalım.
+
+13
+00:00:30,825 --> 00:00:34,385
+Araştırma yöntemlerini kategorize etmenin iki yolu vardır.
+
+14
+00:00:34,385 --> 00:00:38,255
+İlk yol, araştırmayı kimin yürüttüğüne dayanır.
+
+15
+00:00:38,255 --> 00:00:42,065
+İkinci yol, toplanan verilerin türüne dayanmaktadır.
+
+16
+00:00:42,065 --> 00:00:45,890
+İlk önce araştırmayı kimin yürüttüğünü düşünelim.
+
+17
+00:00:45,890 --> 00:00:49,810
+Birincil araştırma, kendi yaptığınız araştırmadır.
+
+18
+00:00:49,810 --> 00:00:52,715
+Örneğin, kullanıcılarla görüşebilir, kullanıcılarla
+
+19
+00:00:52,715 --> 00:00:54,650
+anket yapabilir veya kullanıcılardan
+
+20
+00:00:54,650 --> 00:00:57,740
+doğrudan haber almak için bir kullanılabilirlik çalışması yapabilirsiniz.
+
+21
+00:00:57,740 --> 00:01:00,590
+İkincil araştırma, bir başkasının
+
+22
+00:01:00,590 --> 00:01:03,745
+bir araya getirdiği bilgileri kullanan araştırmadır.
+
+23
+00:01:03,745 --> 00:01:06,290
+İkincil araştırma
+
+24
+00:01:06,290 --> 00:01:08,885
+kitaplardan, makalelerden veya dergilerden gelen bilgiler olabilir.
+
+25
+00:01:08,885 --> 00:01:11,210
+Muhtemelen daha
+
+26
+00:01:11,210 --> 00:01:13,205
+önce ikincil araştırma yaptınız ve fark etmediniz bile.
+
+27
+00:01:13,205 --> 00:01:15,500
+Bir
+
+28
+00:01:15,500 --> 00:01:18,320
+spor takımının istatistiklerine bakmanın ikincil araştırma sayıldığını biliyor muydunuz?
+
+29
+00:01:18,320 --> 00:01:20,825
+Çoğu zaman, ikincil araştırma,
+
+30
+00:01:24,545 --> 00:01:26,960
+herhangi bir fikir oluşmadan önce ürün geliştirme yaşam döngüsünün en başında yapılır.
+
+31
+00:01:26,960 --> 00:01:29,420
+İkincil araştırma genellikle
+
+32
+00:01:29,420 --> 00:01:31,895
+ürün liderleri tarafından yapılır, UX tasarımcıları tarafından değil.
+
+33
+00:01:31,895 --> 00:01:33,800
+Ancak paylaştıkları içgörüler,
+
+34
+00:01:35,510 --> 00:01:39,725
+tasarım seçimleriniz için daha güçlü bir savunma oluşturmanıza ve kullanıcılarınız için daha fazla empati kazanmanıza yardımcı olabilir.
+
+35
+00:01:39,725 --> 00:01:42,545
+Araştırma yöntemlerini kategorize etmenin bir başka yolu,
+
+36
+00:01:42,545 --> 00:01:45,455
+toplanan verilerin türünü düşünmektir.
+
+37
+00:01:45,455 --> 00:01:47,210
+Veriler
+
+38
+00:01:47,210 --> 00:01:50,065
+nitel veya nicel araştırma yoluyla toplanabilir.
+
+39
+00:01:50,065 --> 00:01:52,340
+Nicel araştırma,
+
+40
+00:01:52,340 --> 00:01:55,445
+sayma veya ölçme yoluyla toplanabilecek verilere odaklanır.
+
+41
+00:01:55,445 --> 00:01:58,700
+Nicel araştırmalar genellikle
+
+42
+00:01:58,700 --> 00:02:01,990
+sayısal cevaplar kullanan büyük insan gruplarının anketlerine dayanır.
+
+43
+00:02:01,990 --> 00:02:05,195
+Bu tür araştırmalar genellikle aşağıdaki gibi soruları yanıtlar:
+
+44
+00:02:05,195 --> 00:02:07,685
+Kaç tane? Ne kadar?
+
+45
+00:02:07,685 --> 00:02:09,770
+Kullanıcıların çoğunun bir ürünü nasıl deneyimle
+
+46
+00:02:09,770 --> 00:02:11,915
+diğini bilmek
+
+47
+00:02:11,915 --> 00:02:13,760
+istiyorsanız, nicel araştırma kullanmalısınız.
+
+48
+00:02:14,760 --> 00:02:17,090
+Öte yandan, nitel araştırma
+
+49
+00:02:17,090 --> 00:02:19,360
+gözlemlere odaklanır.
+
+50
+00:02:19,360 --> 00:02:22,880
+Nitel araştırma genellikle daha az
+
+51
+00:02:22,880 --> 00:02:24,770
+sayıda
+
+52
+00:02:24,770 --> 00:02:28,430
+kullanıcıya odaklandığımız ve ihtiyaçlarını daha ayrıntılı olarak anladığımız görüşmelere dayanır.
+
+53
+00:02:28,430 --> 00:02:32,140
+Bu tür araştırmalar aşağıdaki gibi soruları yanıtlar: Neden?
+
+54
+00:02:32,140 --> 00:02:34,095
+Veya, bu nasıl oldu?
+
+55
+00:02:34,095 --> 00:02:36,590
+Kullanıcıların ürününüzle neden
+
+56
+00:02:36,590 --> 00:02:40,130
+kötü bir deneyim yaşadıklarını ve onu nasıl geliştireceğinizi bilmek
+
+57
+00:02:40,130 --> 00:02:42,340
+istiyorsanız, nitel araştırma kullanmalısınız.
+
+58
+00:02:42,340 --> 00:02:44,944
+İşte farkı hatırlamanın hızlı bir yolu.
+
+59
+00:02:44,944 --> 00:02:47,350
+Nicel araştırma size “ne”
+
+60
+00:02:47,350 --> 00:02:50,545
+ve nitel araştırma size “neden” yi verir.
+
+61
+00:02:50,545 --> 00:02:52,490
+Artık araştırmayı
+
+62
+00:02:52,490 --> 00:02:54,335
+nasıl kategorize ettiğimizin temellerini bildiğinize göre,
+
+63
+00:02:54,335 --> 00:02:57,350
+bazı yaygın araştırma yöntemlerine dalmanın zamanı geldi. Rö@@
+
+64
+00:02:57,350 --> 00:02:59,260
+portajlarla başlayalım.
+
+65
+00:02:59,260 --> 00:03:02,030
+Görüşmeler,
+
+66
+00:03:02,030 --> 00:03:05,494
+insanların görüşleri,
+
+67
+00:03:05,494 --> 00:03:08,610
+düşünceleri, deneyimleri ve duyguları hakkında derinlemesine bilgi toplamak için kullanılan araştırma yöntemidir.
+
+68
+00:03:08,610 --> 00:03:10,850
+Görüşmeler genellikle yüz
+
+69
+00:03:10,850 --> 00:03:13,055
+yüze yapılır ve
+
+70
+00:03:13,055 --> 00:03:15,440
+araştırmacının kullanıcıya
+
+71
+00:03:15,440 --> 00:03:18,040
+deneyimlerini sorduğu bir dizi açık uçlu soru içerir.
+
+72
+00:03:18,040 --> 00:03:20,150
+Sorularınız
+
+73
+00:03:20,150 --> 00:03:22,420
+ayrıntılı bir yanıt gerektirdiğinde röportajları kullanın.
+
+74
+00:03:22,420 --> 00:03:24,470
+Örneğin,
+
+75
+00:03:24,470 --> 00:03:26,825
+bu iki soru arasındaki farkı görebilir misiniz?
+
+76
+00:03:26,825 --> 00:03:28,894
+Uygulamayı
+
+77
+00:03:28,894 --> 00:03:31,310
+kullanma deneyiminizi 1-10 arasında nasıl değerlendirirsiniz?
+
+78
+00:03:31,310 --> 00:03:35,140
+Versus, uygulamayı kullanma deneyiminiz nasıldı?
+
+79
+00:03:35,140 --> 00:03:37,730
+İkinci soru açık uçludur ve
+
+80
+00:03:37,730 --> 00:03:40,520
+kullanıcının deneyimleri hakkında daha fazla bilgi paylaşmasına olanak tanır.
+
+81
+00:03:41,520 --> 00:03:43,185
+Sırada, anketler.
+
+82
+00:03:43,185 --> 00:03:46,490
+Anketler, çoğu insanın bir
+
+83
+00:03:48,440 --> 00:03:51,685
+ürün hakkında ne düşündüğünü anlamak için birçok kişiye aynı soruların sorulduğu bir etkinliktir.
+
+84
+00:03:51,685 --> 00:03:53,690
+Anketler,
+
+85
+00:03:53,690 --> 00:03:57,125
+görüşmeler sırasında alabileceğimizden daha fazla sayıda kullanıcıdan haber almamızı sağlar.
+
+86
+00:03:57,125 --> 00:03:59,020
+Anketler
+
+87
+00:03:59,020 --> 00:04:01,900
+nicel ve nitel soruların bir karışımını içerir.
+
+88
+00:04:01,900 --> 00:04:04,570
+Anketler,
+
+89
+00:04:04,570 --> 00:04:07,030
+kullanıcıların sorun
+
+90
+00:04:07,030 --> 00:04:09,070
+noktalarını ilk kez anladıktan ve daha fazla sayıda insanı araştır
+
+91
+00:04:09,070 --> 00:04:12,305
+arak bunu sağlamlaştırmak istediğinizden sonra en yararlıdır.
+
+92
+00:04:12,305 --> 00:04:15,880
+Son olarak, kullanılabilirlik çalışmaları hakkında konuşalım.
+
+93
+00:04:15,880 --> 00:04:18,850
+Kullanılabilirlik çalışmaları, bir ürünü
+
+94
+00:04:18,850 --> 00:04:22,015
+kullanıcılar üzerinde test ederek değerlendirmemize yardımcı olan bir tekniktir. Kullanıl@@
+
+95
+00:04:22,015 --> 00:04:25,210
+abilirlik çalışmasının amacı, kullanıcının
+
+96
+00:04:26,350 --> 00:04:29,320
+farklı prototiplerle yaşadığı sorun noktalarını belirlemektir,
+
+97
+00:04:29,320 --> 00:04:30,865
+böylece sorunlar ni
+
+98
+00:04:30,865 --> 00:04:33,115
+hai ürün lansmanından önce düzeltilebilir.
+
+99
+00:04:33,115 --> 00:04:35,140
+Kullanılabilirlik çalışması sırasında,
+
+100
+00:04:35,140 --> 00:04:37,600
+son kullanıcılarınızın
+
+101
+00:04:37,600 --> 00:04:40,090
+yeni ürününüz veya özelliğinizle nasıl etkileşime girdiğini görme şansınız olur
+
+102
+00:04:40,090 --> 00:04:41,660
+ve daha sonra
+
+103
+00:04:41,660 --> 00:04:44,630
+deneyimleri hakkında daha fazla bilgi edinmek için kullanıcılarla röportaj yapabilirsiniz.
+
+104
+00:04:44,630 --> 00:04:46,940
+Kullanılabilirlik çalışması verileri daha sonra
+
+105
+00:04:46,940 --> 00:04:49,760
+tasarımın UX'sini geliştirmek için kullanılır.
+
+106
+00:04:49,760 --> 00:04:52,490
+Ürün zaten piyasaya sürülmüş
+
+107
+00:04:59,000 --> 00:05:01,640
+se, lansman sonrası kullanılabilirlik çalışması, genellikle KPI'lar olarak bilinen başarı metrikleri ve temel performans göstergeleri gibi verileri içerebilir.
+
+108
+00:05:01,640 --> 00:05:03,590
+Temel performans göstergeleri, nihai
+
+109
+00:05:03,590 --> 00:05:06,595
+hedefe doğru ilerlemenin kritik ölçütleridir.
+
+110
+00:05:06,595 --> 00:05:08,600
+Bir uygulamanın veya
+
+111
+00:05:08,600 --> 00:05:11,210
+yeni ürün lansmanının KPI'ları, kullanıcının bir göreve
+
+112
+00:05:14,540 --> 00:05:16,610
+ne kadar zaman harcadığı veya bir satın alma işlemi yapmak için kullandığı tıklama sayısı gibi şeyleri içerebilir.
+
+113
+00:05:16,610 --> 00:05:18,110
+Yakında
+
+114
+00:05:18,110 --> 00:05:19,620
+kendi kullanılabilirlik çalışmanızı nasıl yürüteceğinizi öğreneceksiniz.
+
+115
+00:05:20,620 --> 00:05:22,820
+Artık tüm araştırma yöntemlerini bildiğ
+
+116
+00:05:22,820 --> 00:05:25,750
+inize göre, nasıl birini seçebileceğinizi merak ediyor olabilirsiniz.
+
+117
+00:05:25,750 --> 00:05:29,030
+Hatırlanması gereken en önemli şey,
+
+118
+00:05:29,030 --> 00:05:30,800
+seçtiğimiz araştırma yöntemine
+
+119
+00:05:30,800 --> 00:05:33,065
+cevap vermeye çalıştığımız soru tarafından kararlaştırılmasıdır.
+
+120
+00:05:33,065 --> 00:05:36,110
+Belirli bir proje üzerinde çalışmaya başladığınızda,
+
+121
+00:05:36,110 --> 00:05:37,460
+sizi en
+
+122
+00:05:37,460 --> 00:05:40,285
+iyi yönteme götürecek soruları tanımlayabileceksiniz.
+
+123
+00:05:40,285 --> 00:05:43,220
+Daha sonra, az önce tanıttığımız
+
+124
+00:05:43,220 --> 00:05:46,070
+yöntemlerin avantaj ve dezavantajlarını inceleyeceğiz:
+
+125
+00:05:46,070 --> 00:05:49,950
+röportajlar, anketler ve kullanılabilirlik çalışmaları.

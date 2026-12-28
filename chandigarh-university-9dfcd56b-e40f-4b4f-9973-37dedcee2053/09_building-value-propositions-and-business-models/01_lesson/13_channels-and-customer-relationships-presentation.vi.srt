@@ -1,0 +1,276 @@
+1
+00:00:01,190 --> 00:00:04,423
+Chào mừng bạn quay trở lại, 
+đây là mô-đun 4.
+
+2
+00:00:04,423 --> 00:00:08,899
+Bây giờ, chúng ta đã chọn phân khúc khách hàng quan trọng nhất của mình và làm rõ
+
+3
+00:00:08,899 --> 00:00:13,939
+các tuyên bố giá trị, đã đế lúc tập trung vào 
+các kênh và quan hệ khách hàng.
+
+4
+00:00:16,410 --> 00:00:19,317
+Ở mức độ căn bản nhất,
+
+5
+00:00:24,023 --> 00:00:26,871
+các kênh chính là cơ chế để chúng ta giao tiếp và
+
+6
+00:00:26,871 --> 00:00:30,290
+phân phối đề xuất giá trị 
+tới phân khúc khách hàng .
+
+7
+00:00:31,430 --> 00:00:36,343
+Điểm chung của các kênh là chúng đóng vai trò mấu chốt 
+
+8
+00:00:36,343 --> 00:00:39,487
+trong việc làm hài lòng và giữ chân khách hàng.
+
+9
+00:00:41,962 --> 00:00:47,245
+Các kênh thường được chia ra 
+các loại và các giai đoạn,
+
+10
+00:00:49,633 --> 00:00:54,566
+Ví dụ về các loại kênh như lực lượng kinh donah bán hàng, trang web bán hàng, cửa hàng,
+
+11
+00:00:54,566 --> 00:01:00,099
+đại lý bán buôn, phụ thuộc vào loại sản phẩm, trung tâm phân phối.
+
+12
+00:01:04,003 --> 00:01:07,056
+Các giai đoạn kênh, như chúng ta đã thảo luận,
+
+13
+00:01:07,056 --> 00:01:13,010
+kênh có vai trò cực kỳ quan trọng trong việc liên lạc với khách hàng.
+
+14
+00:01:13,010 --> 00:01:17,886
+Các giai đoạn kênh truyền thống như nhận thức, đánh giá, 
+
+15
+00:01:17,886 --> 00:01:20,929
+mua hàng, giao hàng và dịch vụ sau bán hàng.
+
+16
+00:01:23,582 --> 00:01:26,301
+Thành tố thứ 4, quan hệ khách hàng.
+
+17
+00:01:31,171 --> 00:01:36,373
+Quan hệ khách hàng có mối liên hệ chặt chẽ với kênh.
+
+18
+00:01:36,373 --> 00:01:40,927
+Mỗi doanh nghiệp cần quyết định loại quan hệ cần thiết
+
+19
+00:01:40,927 --> 00:01:43,750
+để mô hình kinh doanh hoạt động hiệu quả.
+
+20
+00:01:43,750 --> 00:01:45,220
+Phân khúc khách hàng và
+
+21
+00:01:45,220 --> 00:01:49,630
+quan hệ khách hàng có thể dao động từ vô cùng riêng tư đến hết mức tự động. 
+
+22
+00:01:51,210 --> 00:01:57,667
+Các hạng mục cơ bản thường bao gồm trợ lý cá nhân, trợ lý chuyên môn,
+
+23
+00:01:57,667 --> 00:02:02,024
+việc này xảy ra rất phổ biến từ doanh nghiệp tới thị trường kinh doanh,
+
+24
+00:02:02,024 --> 00:02:06,634
+các hình thức tự phục vụ hay tự động ở mức cao nhất,
+
+25
+00:02:06,634 --> 00:02:11,269
+sự đồng sáng tạo các sản phẩm và dịch vụ với khách hàng.
+
+26
+00:02:14,048 --> 00:02:16,875
+Điều quan trọng là tất cả các doanh nhân và
+
+27
+00:02:16,875 --> 00:02:22,144
+các nhà sáng lập phải nhớ rằng chiến lược bạn sử dụng để thu hút khách hàng,
+
+28
+00:02:22,144 --> 00:02:28,000
+có thể sẽ khác xa với chiến lược bạn dùng để giữ chân khách hàng.
+
+29
+00:02:28,000 --> 00:02:32,787
+Thực tế, các nghiên cứu đã chỉ ra rằng cách tốt nhất để tạo ra lợi nhuận
+
+30
+00:02:32,787 --> 00:02:37,501
+thường đến từ việc giữ chân khách hàng hơn là việc lôi kéo khách hàng.
+
+31
+00:02:43,050 --> 00:02:47,554
+Ví dụ như thế này, đối với dự án về mô hình kinh doanh Canvas của tôi,
+
+32
+00:02:47,554 --> 00:02:52,663
+Tôi nghĩ rằng kênh quan trọng nhất đó là việc tạo ra
+
+33
+00:02:52,663 --> 00:02:58,776
+một lực lượng bán hàng, và một trang web sáng tạo và hấp dẫn
+
+34
+00:03:01,393 --> 00:03:06,533
+mà đưa ra các bản demo của chương trình sẽ giúp phụ huynh của các sinh viên đại học
+
+35
+00:03:06,533 --> 00:03:11,096
+nhanh chóng nắm bắt và trải nghiệm được tuyên bố giá trị của chúng tôi.
+
+36
+00:03:13,561 --> 00:03:17,410
+Bây giờ hãy tìm hiểu về mối quan hệ khách hàng.
+
+37
+00:03:18,410 --> 00:03:22,660
+Nghiên cứu cho chúng ta biết rằng chúng ta, là những con người,
+
+38
+00:03:22,660 --> 00:03:27,020
+không phải những loài động vật có tư duy mà có cảm xúc, nhưng vào đó là những loài động vật có cảm xúc mà lại biết tư duy.
+
+39
+00:03:28,250 --> 00:03:28,929
+Tôi lặp lại nhé.
+
+40
+00:03:30,290 --> 00:03:34,490
+Là con người, chúng ta không phải những động vật biết tư duy mà có cả cảm xúc,
+
+41
+00:03:34,490 --> 00:03:37,550
+mà thay vào đó chúng ta là những động vật có cảm xúc mà lại biết tư duy.
+
+42
+00:03:37,550 --> 00:03:42,105
+Chúng ta cần quyết định cảm xúc 
+tích cực nào mà chúng ta cần tập trung
+
+43
+00:03:42,105 --> 00:03:46,135
+để có thể tạo lập, phân phối 
+và nắm bắt giá trị hiệu quả.
+
+44
+00:03:49,186 --> 00:03:51,155
+Nói đến sản phẩm mới của chúng tôi,
+
+45
+00:03:51,155 --> 00:03:55,445
+được biết đến với tên gọi chương trình học tập trên điện thoại về kỹ năng nghề nghiệp,
+
+46
+00:03:55,445 --> 00:03:59,821
+chúng tôi sẽ đem lại một giao diện xúc cảm sản phẩm mà tập trung vào ba xúc cảm tích cực.
+
+47
+00:04:02,625 --> 00:04:07,114
+Tự tin,
+
+48
+00:04:07,114 --> 00:04:11,391
+Mục tiêu của chúng tôi là khiến cho các phụ huynh nhìn nhận chúng tôi là những người "trông nom" đáng tin cậy
+
+49
+00:04:11,391 --> 00:04:15,980
+đối với việc tìm kiếm những thông tin, kỹ thuật và công cụ hoạch định nghề nghiệp hiệu quả nhất.
+
+50
+00:04:18,184 --> 00:04:20,190
+Xúc cảm tích cực số hai, vững mạnh.
+
+51
+00:04:21,650 --> 00:04:25,978
+Chúng tôi muốn các phụ huynh cảm thấy mình 
+có những chuyên gia nghề nghiệp chất lượng cao, vững mạnh
+
+52
+00:04:25,978 --> 00:04:29,553
+những người mà có thể giúp đỡ và
+
+53
+00:04:29,553 --> 00:04:35,408
+gây ảnh hưởng tới con cái họ để 
+tạo nên một kế hoạch nghề nghiệp thực tế và thành công
+
+54
+00:04:35,408 --> 00:04:39,240
+Và sau đó là xúc cảm tích cực cuối cùng, lạc quan.
+
+55
+00:04:39,240 --> 00:04:44,005
+Nếu các bậc cha mẹ mua sản phẩm của chúng tôi, họ sẽ trở nên lạc quan hơn
+
+56
+00:04:44,005 --> 00:04:48,390
+khoản đầu tư mà họ dành cho sự giáo dục của những đứa con ở độ tuổi học đại học của mình
+
+57
+00:04:48,390 --> 00:04:53,097
+sẽ được đền đáp bằng việc con cái họ có được công việc tốt trong lĩnh vự nghề nghiệp mà chúng khao khát nhất.
+
+58
+00:04:56,942 --> 00:04:58,070
+Bây giờ tới lượt bạn.
+
+59
+00:04:59,100 --> 00:05:01,880
+Đây là các nhiệm vụ trong phần học 4.
+
+60
+00:05:01,880 --> 00:05:06,794
+Đầu tiên, hãy đảm bảo rằng bạn có tham gia vào thảo luận và trả lời các câu hỏi.
+
+61
+00:05:06,794 --> 00:05:12,154
+thứ quan trọng nhất mà mình đã học được 
+khi xem video hoạt hình
+
+62
+00:05:12,154 --> 00:05:14,099
+Điều hướng các môi trường?
+
+63
+00:05:16,208 --> 00:05:20,270
+Thứ hai, ta có hai nhiệm vụ ứng dụng.
+
+64
+00:05:21,340 --> 00:05:25,129
+Với ý tưởng của bạn, hãy xác định và mô tả các kênh của bản thân mình.
+
+65
+00:05:28,280 --> 00:05:32,550
+Hãy xác định và mô tả các mối quan hệ khách hàng mà bạn kỳ vọng.
+
+66
+00:05:33,760 --> 00:05:39,050
+Và đưa vào các quyết định của bạn vào mô hình kinh doanh Canvas của bạn như tôi đã làm.
+
+67
+00:05:40,840 --> 00:05:44,078
+Chúc may mắn, và tôi mong chờ làm việc với bạn trong phần học 5.

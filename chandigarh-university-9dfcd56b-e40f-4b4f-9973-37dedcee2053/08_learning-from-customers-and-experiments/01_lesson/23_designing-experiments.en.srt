@@ -1,0 +1,396 @@
+1
+00:00:01,680 --> 00:00:05,370
+We've looked at how different MVP Vehicles
+perform in terms of the depth of
+
+2
+00:00:05,370 --> 00:00:07,150
+observation and
+
+3
+00:00:07,150 --> 00:00:10,960
+the amount of inference they're able to
+give you about your demand hypothesis.
+
+4
+00:00:10,960 --> 00:00:16,180
+Another good way of looking at that is
+are we getting are we after the why
+
+5
+00:00:16,180 --> 00:00:18,560
+in which case we need qualitative
+evidence and then for
+
+6
+00:00:18,560 --> 00:00:21,290
+example, the concierge MVP is a good fit.
+
+7
+00:00:21,290 --> 00:00:25,720
+Or do we really want to just
+see what behaviors the the user
+
+8
+00:00:25,720 --> 00:00:30,660
+demonstrates in which case
+we're more after the what,
+
+9
+00:00:30,660 --> 00:00:33,020
+especially if we specifically
+know what we want to look for.
+
+10
+00:00:34,770 --> 00:00:39,592
+As students go out advisees go out and I
+and and they've created an interview guy.
+
+11
+00:00:39,592 --> 00:00:43,970
+They're going to work hopefully first
+on their persona their problem or
+
+12
+00:00:43,970 --> 00:00:45,150
+job to be done hypothesis.
+
+13
+00:00:45,150 --> 00:00:46,790
+They interview subjects and
+
+14
+00:00:46,790 --> 00:00:50,160
+most people can't resist the temptation
+of just asking the subject.
+
+15
+00:00:50,160 --> 00:00:51,667
+Hey, do you want to buy this
+thing I'm trying to make?
+
+16
+00:00:51,667 --> 00:00:53,774
+And that there's nothing
+wrong with that but
+
+17
+00:00:53,774 --> 00:00:57,267
+the reality is users are not good at
+predicting their future behavior, and
+
+18
+00:00:57,267 --> 00:00:59,660
+they're also going to tell
+you what you want to hear.
+
+19
+00:00:59,660 --> 00:01:03,790
+There's this great story about
+the Yellow Walkman where
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony held a focus group there
+were Yellow and Black Walkmans.
+
+21
+00:01:07,060 --> 00:01:09,150
+They were thinking about making
+this new Yellow Walkman or
+
+22
+00:01:09,150 --> 00:01:11,040
+thinking about how they're
+going to market it and
+
+23
+00:01:11,040 --> 00:01:13,660
+they asked the subjects which one would
+you prefer the yellow or the black?
+
+24
+00:01:13,660 --> 00:01:16,510
+Everyone said, the yellow looks great.
+
+25
+00:01:16,510 --> 00:01:18,150
+And then on the way out in addition,
+
+26
+00:01:18,150 --> 00:01:20,180
+I supposed to paying them
+to be in this focus group.
+
+27
+00:01:20,180 --> 00:01:21,030
+They said hey, you know what?
+
+28
+00:01:21,030 --> 00:01:23,260
+You can have a Walkman you can
+have a yellow one or black one.
+
+29
+00:01:23,260 --> 00:01:28,560
+Everybody took the black one and the
+finding from that is that users will tell
+
+30
+00:01:28,560 --> 00:01:32,520
+you what you want to hear particularly
+if their income awkward situation,
+
+31
+00:01:32,520 --> 00:01:35,060
+which they almost always are when
+you're doing this type of research and
+
+32
+00:01:35,060 --> 00:01:37,400
+that we really need
+the tools of Lean Startup.
+
+33
+00:01:37,400 --> 00:01:42,400
+We need some kind of evidence which is
+an exchange of value to really make
+
+34
+00:01:42,400 --> 00:01:47,290
+any kind of useful actionable conclusions
+about our demand or value hypothesis.
+
+35
+00:01:47,290 --> 00:01:48,670
+How do we actually do that?
+
+36
+00:01:48,670 --> 00:01:51,570
+We're going to step through
+an experiment template here.
+
+37
+00:01:51,570 --> 00:01:54,890
+And this is really just
+a general kind of checklist for
+
+38
+00:01:54,890 --> 00:01:58,230
+thinking through how you're going
+to run one of these experiments.
+
+39
+00:01:59,730 --> 00:02:01,842
+First and foremost you want to
+identify what hypothesis this test.
+
+40
+00:02:01,842 --> 00:02:06,917
+And we've looked at what
+these might be from
+
+41
+00:02:06,917 --> 00:02:11,854
+the the HVAC in a hurry
+examples the enabled
+
+42
+00:02:11,854 --> 00:02:17,340
+quiz examples, but
+these things are in the form
+
+43
+00:02:17,340 --> 00:02:22,294
+of if we do X then y
+customer will do Z thing.
+
+44
+00:02:22,294 --> 00:02:25,340
+So we want to this isn't
+always have to be the format.
+
+45
+00:02:25,340 --> 00:02:29,330
+But you do want to make sure that whatever
+is your idea about cause and effect and
+
+46
+00:02:29,330 --> 00:02:32,880
+who you're going to do this for
+that those are clear and
+
+47
+00:02:32,880 --> 00:02:34,360
+delineate it up here in the hypothesis.
+
+48
+00:02:34,360 --> 00:02:37,950
+Otherwise, it's easy to kind of lose
+the forest through the trees as you're
+
+49
+00:02:37,950 --> 00:02:40,850
+going through the details
+here another failure mode.
+
+50
+00:02:40,850 --> 00:02:45,990
+I see a lot of is if you clearly screen
+for the subject you want in these tests?
+
+51
+00:02:45,990 --> 00:02:51,236
+Your results are likely to be very
+inconsistent because it matters a lot
+
+52
+00:02:51,236 --> 00:02:56,762
+if you're running a test for
+a grandparent versus a middle schooler or
+
+53
+00:02:56,762 --> 00:03:02,780
+a person that sits at home every night
+versus goes out to dinner every night.
+
+54
+00:03:02,780 --> 00:03:07,365
+And there's a space here for making some
+general notes about how the test going to
+
+55
+00:03:07,365 --> 00:03:12,033
+work and then you want to make sure that
+you have some pivotal metrics identified.
+
+56
+00:03:12,033 --> 00:03:16,196
+And this is whatever observation you're
+going to instrument into this thing
+
+57
+00:03:16,196 --> 00:03:19,655
+to make a decision about whether
+it's a positive or negative and
+
+58
+00:03:19,655 --> 00:03:21,910
+that's the that's the next thing here.
+
+59
+00:03:23,410 --> 00:03:26,130
+What's the threshold for
+a true versus a fall?
+
+60
+00:03:26,130 --> 00:03:31,000
+So for example, let's say you're just
+running a simple AdWords test and
+
+61
+00:03:31,000 --> 00:03:34,410
+you it's good to put a line in the sand
+and their comparables out there that you
+
+62
+00:03:34,410 --> 00:03:39,070
+can find about what constitutes
+a failure versus a success in advance.
+
+63
+00:03:39,070 --> 00:03:41,830
+Even if you're not positive
+the practical finding,
+
+64
+00:03:41,830 --> 00:03:45,410
+is that if you don't have a line
+in the sand kind of metric.
+
+65
+00:03:45,410 --> 00:03:48,380
+You'll you it's very hard to get in
+the habit of making decisions this way.
+
+66
+00:03:48,380 --> 00:03:51,130
+You can always re-evaluate them, but
+it's good to have a working threshold.
+
+67
+00:03:51,130 --> 00:03:55,450
+So for example, we might say well,
+for this campaign,
+
+68
+00:03:55,450 --> 00:03:58,425
+we want to see at least a five percent
+click-through rate to our site.
+
+69
+00:03:58,425 --> 00:04:03,096
+Otherwise, it's a fail we're going
+to iterate and do something else.
+
+70
+00:04:03,096 --> 00:04:05,460
+What are you going to do if
+the results are true versus false?
+
+71
+00:04:05,460 --> 00:04:07,486
+It's really important to know this so
+
+72
+00:04:07,486 --> 00:04:11,920
+that we can move downstream in our product
+Pipeline and think about what's next and
+
+73
+00:04:11,920 --> 00:04:16,477
+if we don't know the actionability of this
+result, then it's going to be really hard
+
+74
+00:04:16,477 --> 00:04:20,278
+for it to enable Agile Analytics
+purposeful iteration in our ability to
+
+75
+00:04:20,278 --> 00:04:23,929
+make good decisions and think forward
+to the place we want to get to.
+
+76
+00:04:25,529 --> 00:04:27,930
+And then finally there's some notes about
+how much money time will this take?
+
+77
+00:04:27,930 --> 00:04:29,705
+How long will it take to run?
+
+78
+00:04:29,705 --> 00:04:34,500
+And these are good things to have both for
+planning and also for maybe sketching out
+
+79
+00:04:34,500 --> 00:04:37,970
+a few of these and thinking about
+which one you want to actually run.
+
+80
+00:04:37,970 --> 00:04:41,270
+Okay in the next video, we're going to
+go through a specific example of this so
+
+81
+00:04:41,270 --> 00:04:45,190
+you can start to think about how
+you might apply this approach to
+
+82
+00:04:45,190 --> 00:04:47,040
+testing your demand hypothesis.

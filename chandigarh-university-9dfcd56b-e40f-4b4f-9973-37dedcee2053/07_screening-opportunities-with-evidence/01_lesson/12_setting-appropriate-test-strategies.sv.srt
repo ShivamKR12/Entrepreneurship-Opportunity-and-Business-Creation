@@ -1,0 +1,343 @@
+1
+00:00:00,290 --> 00:00:03,420
+Nu är det dags att lägga
+
+2
+00:00:03,420 --> 00:00:05,565
+fram de specifika antaganden du gör
+
+3
+00:00:05,565 --> 00:00:08,040
+om varför just detta koncept
+
+4
+00:00:08,040 --> 00:00:10,590
+klarar vart och ett av dessa tester.
+
+5
+00:00:10,590 --> 00:00:12,870
+Du kanske tycker att detta är en bra tid att gå tillbaka till
+
+6
+00:00:12,870 --> 00:00:15,645
+din designbrief och dina designkriterier.
+
+7
+00:00:15,645 --> 00:00:17,880
+Designbriefen bör påminna dig om
+
+8
+00:00:17,880 --> 00:00:20,670
+de strategiska organisatoriska mål du
+
+9
+00:00:20,670 --> 00:00:22,080
+ville uppnå när du
+
+10
+00:00:22,080 --> 00:00:24,150
+började denna innovationsresa.
+
+11
+00:00:24,150 --> 00:00:27,840
+Designkriterierna innehåller de väsentliga element
+
+12
+00:00:27,840 --> 00:00:29,580
+som konceptet måste uppfylla för att
+
+13
+00:00:29,580 --> 00:00:31,650
+skapa värde för dina användare.
+
+14
+00:00:31,650 --> 00:00:33,570
+Detta är baserat på ditt upptäcktsarbete,
+
+15
+00:00:33,570 --> 00:00:35,475
+minns under vad som är.
+
+16
+00:00:35,475 --> 00:00:38,405
+Du vill se till att dina antaganden relaterade till
+
+17
+00:00:38,405 --> 00:00:41,330
+varje enskilt test, värdet,
+
+18
+00:00:41,330 --> 00:00:44,420
+utförandet, skalbarheten och
+
+19
+00:00:44,420 --> 00:00:49,225
+försvarbarhetstesterna är så tydliga och testbara som du kan göra dem.
+
+20
+00:00:49,225 --> 00:00:52,130
+Kom ihåg att dessa antaganden
+
+21
+00:00:52,130 --> 00:00:55,555
+kretsar kring en uppsättning utbildade gissningar du har gjort.
+
+22
+00:00:55,555 --> 00:00:59,220
+Med osäkerhet är allt vi kan göra att gissa,
+
+23
+00:00:59,220 --> 00:01:02,690
+och så har du gissat om dina viktigaste intressenter och
+
+24
+00:01:02,690 --> 00:01:04,580
+kunder och varför du tror att
+
+25
+00:01:04,580 --> 00:01:07,435
+detta koncept kommer att skapa överlägset värde för dem.
+
+26
+00:01:07,435 --> 00:01:09,710
+Du har gjort några välgrundade gissningar om
+
+27
+00:01:09,710 --> 00:01:11,240
+din organisation och hur
+
+28
+00:01:11,240 --> 00:01:13,310
+du kommer att skapa och leverera detta värde,
+
+29
+00:01:13,310 --> 00:01:15,200
+och vilka partners och
+
+30
+00:01:15,200 --> 00:01:18,160
+funktioner du kommer att behöva utnyttja.
+
+31
+00:01:18,160 --> 00:01:20,990
+Du har gjort några mer utbildade gissningar
+
+32
+00:01:20,990 --> 00:01:22,370
+om fördelen som
+
+33
+00:01:22,370 --> 00:01:24,110
+ditt nya koncept har gentemot
+
+34
+00:01:24,110 --> 00:01:26,930
+de andra alternativen som är tillgängliga för användare.
+
+35
+00:01:26,930 --> 00:01:29,390
+Vilka andra organisationer kommer sannolikt att
+
+36
+00:01:29,390 --> 00:01:32,080
+påverkas och hur kommer de att reagera?
+
+37
+00:01:32,080 --> 00:01:35,120
+Kan de kopiera dina idéer snabbt
+
+38
+00:01:35,120 --> 00:01:38,015
+eller störa det på andra sätt?
+
+39
+00:01:38,015 --> 00:01:40,550
+Nu vid denna tidpunkt har du förmodligen skapat
+
+40
+00:01:40,550 --> 00:01:43,415
+mycket fler antaganden än du kan testa.
+
+41
+00:01:43,415 --> 00:01:46,850
+Nu är det viktigt att lyfta fram en handfull av dem som
+
+42
+00:01:46,850 --> 00:01:51,415
+verkligen gör eller bryter antaganden bakom din idé.
+
+43
+00:01:51,415 --> 00:01:54,530
+Timing är kritiskt viktigt
+
+44
+00:01:54,530 --> 00:01:56,425
+att tänka på i allt detta.
+
+45
+00:01:56,425 --> 00:01:58,580
+I allmänhet är de två testerna
+
+46
+00:01:58,580 --> 00:02:00,560
+som betyder mest i de tidiga stadierna
+
+47
+00:02:00,560 --> 00:02:04,610
+av innovation värderingstestet och exekveringstestet.
+
+48
+00:02:04,610 --> 00:02:07,370
+Skalning och hållbarhet
+
+49
+00:02:07,370 --> 00:02:10,600
+kommer nästan alltid senare när du lär dig mer om det nya erbjudandet.
+
+50
+00:02:10,600 --> 00:02:12,215
+Som jag sa tidigare
+
+51
+00:02:12,215 --> 00:02:15,295
+misslyckas de flesta nya koncept med värdetestet,
+
+52
+00:02:15,295 --> 00:02:16,760
+så det är där vi
+
+53
+00:02:16,760 --> 00:02:19,915
+föreslår att du fokuserar dina tidiga experiment.
+
+54
+00:02:19,915 --> 00:02:22,490
+Efter att ha minskat dina antaganden till
+
+55
+00:02:22,490 --> 00:02:24,635
+ett hanterbart nummer nu för testning,
+
+56
+00:02:24,635 --> 00:02:26,420
+måste du ta reda på
+
+57
+00:02:26,420 --> 00:02:29,030
+vad som är de data du kommer att behöva för att testa dem,
+
+58
+00:02:29,030 --> 00:02:31,640
+och var hittar du den informationen.
+
+59
+00:02:31,640 --> 00:02:34,250
+När du kommer igång är det viktigt att tänka
+
+60
+00:02:34,250 --> 00:02:36,560
+igenom hur data ser ut som
+
+61
+00:02:36,560 --> 00:02:41,665
+antingen skulle bekräfta eller motbevisa din hypotes.
+
+62
+00:02:41,665 --> 00:02:45,755
+Nu, med tanke på hur besatta av data många av oss är,
+
+63
+00:02:45,755 --> 00:02:49,490
+skulle du tro att allt detta skulle bli en bit kaka.
+
+64
+00:02:49,490 --> 00:02:51,830
+Tja, jag måste varna dig.
+
+65
+00:02:51,830 --> 00:02:53,945
+Denna uppgift visar sig vara
+
+66
+00:02:53,945 --> 00:02:57,195
+förvånansvärt svår. Varför är det så?
+
+67
+00:02:57,195 --> 00:03:00,470
+Tja, det beror på att de flesta av oss har lärt oss att ta
+
+68
+00:03:00,470 --> 00:03:04,225
+den information som någon ger oss och arbeta med den.
+
+69
+00:03:04,225 --> 00:03:06,380
+Men nu ber vi dig att
+
+70
+00:03:06,380 --> 00:03:08,765
+agera på ett hypotesdrivet sätt,
+
+71
+00:03:08,765 --> 00:03:11,645
+vilket innebär att vi gör exakt motsatsen.
+
+72
+00:03:11,645 --> 00:03:14,600
+Vi identifierar först den information vi behöver,
+
+73
+00:03:14,600 --> 00:03:17,290
+och sedan räknar vi ut var vi ska få den.
+
+74
+00:03:17,290 --> 00:03:20,675
+Detta kräver tålamod och övning,
+
+75
+00:03:20,675 --> 00:03:24,665
+och det krävs ett team med en rad perspektiv.
+
+76
+00:03:24,665 --> 00:03:27,710
+Här är där de utsedda tvivlarna
+
+77
+00:03:27,710 --> 00:03:30,655
+som vi har pratat om kommer till hands.
+
+78
+00:03:30,655 --> 00:03:34,445
+Skeptikerna är skickliga på att leta efter brister i logiken,
+
+79
+00:03:34,445 --> 00:03:36,185
+där
+
+80
+00:03:36,185 --> 00:03:39,215
+vi som ledare för innovation tenderar att vara hopplösa optimister.
+
+81
+00:03:39,215 --> 00:03:40,925
+Men du behöver både kvaliteter,
+
+82
+00:03:40,925 --> 00:03:46,320
+skepsis och optimism för att hitta och genomföra innovation,
+
+83
+00:03:46,320 --> 00:03:48,680
+och det är här du räknar ut hur du
+
+84
+00:03:48,680 --> 00:03:50,840
+får dessa tvivlare, dessa skeptiker, till
+
+85
+00:03:50,840 --> 00:03:54,230
+ditt team så att de kan dela sina bekymmer på
+
+86
+00:03:54,230 --> 00:03:59,100
+ett produktivt sätt och hjälpa dig att utforma bättre experiment.

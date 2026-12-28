@@ -1,0 +1,538 @@
+1
+00:00:00,000 --> 00:00:03,270
+Welcome back. So far you've
+
+2
+00:00:03,270 --> 00:00:06,240
+identified and added tasks
+to your project plan.
+
+3
+00:00:06,240 --> 00:00:07,950
+You've gathered information from
+
+4
+00:00:07,950 --> 00:00:09,765
+relevant project documentation,
+
+5
+00:00:09,765 --> 00:00:12,945
+online research, and other
+people on the project team.
+
+6
+00:00:12,945 --> 00:00:15,450
+In this video, I'll
+discuss how to order
+
+7
+00:00:15,450 --> 00:00:17,010
+your task list and share
+
+8
+00:00:17,010 --> 00:00:19,845
+several techniques for
+identifying milestones.
+
+9
+00:00:19,845 --> 00:00:21,510
+Maybe you've already identified
+
+10
+00:00:21,510 --> 00:00:23,400
+a few milestones on your own.
+
+11
+00:00:23,400 --> 00:00:26,160
+These techniques will be
+helpful to keep in mind when
+
+12
+00:00:26,160 --> 00:00:29,070
+you're working through the
+activity after this video.
+
+13
+00:00:29,070 --> 00:00:32,055
+Let's start with
+ordering your task list.
+
+14
+00:00:32,055 --> 00:00:35,939
+By now, you should have a
+long list of project tasks.
+
+15
+00:00:35,939 --> 00:00:37,485
+To finalize the list,
+
+16
+00:00:37,485 --> 00:00:39,430
+review what you have so far.
+
+17
+00:00:39,430 --> 00:00:42,080
+Check for any remaining
+larger tasks that could
+
+18
+00:00:42,080 --> 00:00:44,840
+still be broken down
+into smaller subtasks,
+
+19
+00:00:44,840 --> 00:00:47,275
+and add those tasks to your list.
+
+20
+00:00:47,275 --> 00:00:48,770
+When you think you've listed
+
+21
+00:00:48,770 --> 00:00:52,025
+all the necessary project
+tasks in your project plan,
+
+22
+00:00:52,025 --> 00:00:53,780
+the next step is to arrange
+
+23
+00:00:53,780 --> 00:00:56,675
+the tasks in the order that
+they need to be completed.
+
+24
+00:00:56,675 --> 00:00:59,510
+Determining the proper
+task order will help
+
+25
+00:00:59,510 --> 00:01:02,420
+you assign start and end
+dates for each task.
+
+26
+00:01:02,420 --> 00:01:05,060
+When determining priority, first
+
+27
+00:01:05,060 --> 00:01:07,625
+consider the basic
+order of operations.
+
+28
+00:01:07,625 --> 00:01:11,825
+In other words, what is the
+natural sequence of tasks?
+
+29
+00:01:11,825 --> 00:01:15,050
+Are there any dependencies
+or prerequisites?
+
+30
+00:01:15,050 --> 00:01:17,900
+For example, you can't
+train staff on how to
+
+31
+00:01:17,900 --> 00:01:21,200
+use the tablets before they've
+been installed and tested.
+
+32
+00:01:21,200 --> 00:01:23,405
+To help you order tasks,
+
+33
+00:01:23,405 --> 00:01:25,910
+you can have a conversation
+with your team to uncover
+
+34
+00:01:25,910 --> 00:01:28,685
+dependencies or
+prerequisites from
+
+35
+00:01:28,685 --> 00:01:30,710
+each person who owns a task.
+
+36
+00:01:30,710 --> 00:01:32,720
+You might ask each person what
+
+37
+00:01:32,720 --> 00:01:35,195
+needs to happen before
+they can start their work.
+
+38
+00:01:35,195 --> 00:01:37,310
+Similarly, you can search
+
+39
+00:01:37,310 --> 00:01:38,840
+the internet for information with
+
+40
+00:01:38,840 --> 00:01:43,075
+terms such as "prerequisites
+for launching new hardware."
+
+41
+00:01:43,075 --> 00:01:45,560
+After you've thought
+through the order,
+
+42
+00:01:45,560 --> 00:01:48,890
+adjust the tasks in your
+project plan to reflect this.
+
+43
+00:01:48,890 --> 00:01:51,560
+To do this, simply rearrange
+
+44
+00:01:51,560 --> 00:01:55,175
+the spreadsheet rows to set
+the order for your tasks.
+
+45
+00:01:55,175 --> 00:01:57,440
+For example, the task of
+
+46
+00:01:57,440 --> 00:01:59,840
+researching different
+models of menu tablets
+
+47
+00:01:59,840 --> 00:02:02,240
+needs to happen before
+the task of signing
+
+48
+00:02:02,240 --> 00:02:04,900
+a contract with the
+menu tablet supplier.
+
+49
+00:02:04,900 --> 00:02:06,600
+Makes sense, right?
+
+50
+00:02:06,600 --> 00:02:09,170
+You probably wouldn't want
+to sign a contract with
+
+51
+00:02:09,170 --> 00:02:10,820
+the supplier before you'd
+
+52
+00:02:10,820 --> 00:02:12,860
+researched every possible option.
+
+53
+00:02:12,860 --> 00:02:14,690
+Once your tasks are in order,
+
+54
+00:02:14,690 --> 00:02:17,135
+you'll begin
+identifying milestones.
+
+55
+00:02:17,135 --> 00:02:19,640
+Remember that milestones
+are important points
+
+56
+00:02:19,640 --> 00:02:22,685
+within the project schedule
+that indicate progress.
+
+57
+00:02:22,685 --> 00:02:25,640
+Milestones usually
+signify the completion
+
+58
+00:02:25,640 --> 00:02:28,565
+of the deliverable or
+phase of the project.
+
+59
+00:02:28,565 --> 00:02:32,074
+To determine milestones
+within your list of tasks,
+
+60
+00:02:32,074 --> 00:02:34,820
+identify points in the
+project plan where you
+
+61
+00:02:34,820 --> 00:02:37,935
+and your team can evaluate
+the work completed so far.
+
+62
+00:02:37,935 --> 00:02:39,910
+For example, if there are
+
+63
+00:02:39,910 --> 00:02:43,270
+multiple tasks related to
+menu tablet installation,
+
+64
+00:02:43,270 --> 00:02:44,620
+a milestone might be
+
+65
+00:02:44,620 --> 00:02:46,330
+the first internal test run of
+
+66
+00:02:46,330 --> 00:02:48,565
+the tablet's ordering
+capabilities.
+
+67
+00:02:48,565 --> 00:02:50,920
+These types of
+milestones may be the
+
+68
+00:02:50,920 --> 00:02:53,815
+same as some of the deliverables
+you listed earlier.
+
+69
+00:02:53,815 --> 00:02:57,040
+Another way to determine
+milestones is to identify
+
+70
+00:02:57,040 --> 00:02:58,960
+important tasks that
+your stakeholders
+
+71
+00:02:58,960 --> 00:03:00,895
+have a particular interest in.
+
+72
+00:03:00,895 --> 00:03:03,370
+To do this, review
+your notes from
+
+73
+00:03:03,370 --> 00:03:05,560
+previous conversations
+with stakeholders,
+
+74
+00:03:05,560 --> 00:03:08,335
+and identify tasks that
+stakeholders seemed
+
+75
+00:03:08,335 --> 00:03:09,775
+eager to know more about
+
+76
+00:03:09,775 --> 00:03:12,085
+or wanted to review
+when complete.
+
+77
+00:03:12,085 --> 00:03:14,470
+If your stakeholder
+has a high interest in
+
+78
+00:03:14,470 --> 00:03:16,720
+a given task or point
+in the project,
+
+79
+00:03:16,720 --> 00:03:19,029
+label that task as a milestone.
+
+80
+00:03:19,029 --> 00:03:21,160
+For example, one of the Sauce
+
+81
+00:03:21,160 --> 00:03:23,360
+and Spoon stakeholders
+might be interested in
+
+82
+00:03:23,360 --> 00:03:25,190
+knowing when a tablet
+supplier has been
+
+83
+00:03:25,190 --> 00:03:28,705
+selected since that decision
+will impact the budget.
+
+84
+00:03:28,705 --> 00:03:30,695
+As you review your list,
+
+85
+00:03:30,695 --> 00:03:33,020
+you should also identify
+tasks that carry
+
+86
+00:03:33,020 --> 00:03:34,460
+a high risk or signal
+
+87
+00:03:34,460 --> 00:03:37,145
+the completion of a
+phase or major task.
+
+88
+00:03:37,145 --> 00:03:40,400
+These tasks are often
+considered milestones because
+
+89
+00:03:40,400 --> 00:03:41,810
+they have a major impact on
+
+90
+00:03:41,810 --> 00:03:43,820
+the project's overall progress.
+
+91
+00:03:43,820 --> 00:03:47,270
+For example, the first
+successful test run of
+
+92
+00:03:47,270 --> 00:03:49,505
+the menu tablet's
+ordering capabilities
+
+93
+00:03:49,505 --> 00:03:51,715
+might be considered a milestone.
+
+94
+00:03:51,715 --> 00:03:53,490
+Amazing job.
+
+95
+00:03:53,490 --> 00:03:56,150
+Let's review. Once you've listed
+
+96
+00:03:56,150 --> 00:03:58,790
+all of the necessary tasks
+in your project plan,
+
+97
+00:03:58,790 --> 00:04:00,800
+you'll need to
+rearrange the tasks in
+
+98
+00:04:00,800 --> 00:04:03,515
+the order in which your team
+needs to complete them.
+
+99
+00:04:03,515 --> 00:04:06,590
+It's also important to consider
+the natural sequence of
+
+100
+00:04:06,590 --> 00:04:08,120
+tasks, as well as
+
+101
+00:04:08,120 --> 00:04:11,255
+the dependencies or
+prerequisites for each task.
+
+102
+00:04:11,255 --> 00:04:13,130
+Once your tasks are in order,
+
+103
+00:04:13,130 --> 00:04:15,515
+you'll need to
+identify milestones.
+
+104
+00:04:15,515 --> 00:04:19,250
+When determining milestones,
+it's crucial to identify
+
+105
+00:04:19,250 --> 00:04:21,110
+the points in the project
+plan where you can
+
+106
+00:04:21,110 --> 00:04:23,595
+evaluate the work
+completed so far,
+
+107
+00:04:23,595 --> 00:04:25,340
+identify the tasks that
+
+108
+00:04:25,340 --> 00:04:27,695
+stakeholders have a
+particular interest in,
+
+109
+00:04:27,695 --> 00:04:30,680
+and identify tasks that
+carry a high risk or
+
+110
+00:04:30,680 --> 00:04:33,970
+signal the completion of
+a phase or major task.
+
+111
+00:04:33,970 --> 00:04:37,545
+Okay, ready to get back
+into your project plan?
+
+112
+00:04:37,545 --> 00:04:39,170
+Head to the next activity to
+
+113
+00:04:39,170 --> 00:04:41,570
+reorder your list
+of project tasks
+
+114
+00:04:41,570 --> 00:04:44,185
+and identify your
+project milestones.
+
+115
+00:04:44,185 --> 00:04:47,090
+Then, meet me in the next
+video where I'll take you
+
+116
+00:04:47,090 --> 00:04:50,670
+through adding time
+estimates to each task.

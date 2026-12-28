@@ -1,0 +1,411 @@
+1
+00:00:01,170 --> 00:00:05,330
+We gaan dit laatste element van de Canvas-kostenstructuur behandelen.
+
+2
+00:00:05,330 --> 00:00:08,810
+En hier is hoe het eruit zou kunnen zien voor Enable Quiz.
+
+3
+00:00:08,810 --> 00:00:13,471
+Ze hebben deze beoordelingsontwikkeling van het maken van de quizzen.
+
+4
+00:00:13,471 --> 00:00:16,969
+En deze productontwikkeling bestaat uit het creëren van het platform dat de gebruikers
+
+5
+00:00:16,969 --> 00:00:19,090
+gebruiken om ze te beheren.
+
+6
+00:00:19,090 --> 00:00:22,810
+Beide zijn zogenaamde vaste kosten.
+
+7
+00:00:22,810 --> 00:00:27,650
+Ze zijn dus relatief vast, wat betekent dat als ze nog een klant toevoegen,
+
+8
+00:00:27,650 --> 00:00:29,890
+ze hier niet echt veel extra kosten met zich meebrengen.
+
+9
+00:00:31,310 --> 00:00:35,010
+Variabele kosten zijn, net als bij promotie,
+
+10
+00:00:35,010 --> 00:00:37,280
+waarbij, vooral als ze betaalde media gebruiken,
+
+11
+00:00:37,280 --> 00:00:40,840
+vooral als ze pay-per-click-media gebruiken, die zeer variabel zijn.
+
+12
+00:00:40,840 --> 00:00:44,270
+Dus we geven nog twee dollar uit, we krijgen nog een klant.
+
+13
+00:00:44,270 --> 00:00:46,370
+We geven nog eens $2 uit, we krijgen nog een klant.
+
+14
+00:00:46,370 --> 00:00:46,950
+Het is variabel.
+
+15
+00:00:46,950 --> 00:00:49,170
+Waar de productontwikkeling is, wij hebben het gebouwd,
+
+16
+00:00:49,170 --> 00:00:52,200
+laten we nu proberen om er zoveel mogelijk mensen mee te verkopen.
+
+17
+00:00:52,200 --> 00:00:55,940
+Dat is een voor de hand liggend basispunt om over na te denken bij uw kosten.
+
+18
+00:00:57,420 --> 00:01:00,890
+Deze algemene en administratieve kosten zijn meestal vaste kosten.
+
+19
+00:01:00,890 --> 00:01:03,348
+Dit is net als boekhouding en HR,
+
+20
+00:01:03,348 --> 00:01:07,359
+dat soort dingen die deel uitmaken van het runnen van een bedrijf.
+
+21
+00:01:07,359 --> 00:01:09,718
+Ik bedoel, ze variëren een beetje met hoe groot je bedrijf is,
+
+22
+00:01:09,718 --> 00:01:10,870
+maar ze zijn relatief vast.
+
+23
+00:01:12,020 --> 00:01:16,059
+Ondersteuning is iets anders dat ik hier niet heb ingevoerd.
+
+24
+00:01:16,059 --> 00:01:20,996
+En misschien advies of een andere vorm van onboarding, dingen die ze met de hand doen.
+
+25
+00:01:20,996 --> 00:01:21,700
+Wat denk je dat ze zijn?
+
+26
+00:01:23,090 --> 00:01:26,990
+Ik zou variabel zeggen omdat ze vrij direct correleren met het aantal
+
+27
+00:01:26,990 --> 00:01:27,900
+klanten dat ze hebben.
+
+28
+00:01:27,900 --> 00:01:29,290
+Meer klanten, meer ondersteuning,
+
+29
+00:01:29,290 --> 00:01:32,010
+meer onboardingshulp, minder klanten en minder. Daar
+
+30
+00:01:32,010 --> 00:01:36,200
+wil je dus over nadenken en hoe deze zaken zich verhouden tot inkomsten.
+
+31
+00:01:36,200 --> 00:01:38,500
+Dat is echt cruciaal.
+
+32
+00:01:38,500 --> 00:01:40,383
+Een goede lens om hierop terug te komen
+
+33
+00:01:40,383 --> 00:01:44,713
+zouden deze drie soorten fundamentele groeimotoren kunnen zijn.
+
+34
+00:01:44,713 --> 00:01:47,774
+In die zin zijn ze een goede manier om na te denken over hoe we
+
+35
+00:01:47,774 --> 00:01:50,910
+onze inkomsten nodig hebben om te combineren met onze kosten.
+
+36
+00:01:50,910 --> 00:01:57,430
+Als het wordt betaald, dan kijken we echt naar de relatie tussen promotie en het verhogen van
+
+37
+00:01:57,430 --> 00:02:02,470
+de inkomsten uit abonnementen, wat in feite hun belangrijkste bron van inkomsten is.
+
+38
+00:02:02,470 --> 00:02:05,380
+Ze hebben de hypothese dat ze misschien verwijzingskosten kunnen krijgen
+
+39
+00:02:05,380 --> 00:02:08,040
+als ze andere dingen of advertenties op hun platform verkopen.
+
+40
+00:02:08,040 --> 00:02:10,600
+Maar daar zijn ze op dit moment niet op gefocust, omdat
+
+41
+00:02:10,600 --> 00:02:13,380
+het niets te maken heeft met de marktpositie van hun kernproduct.
+
+42
+00:02:13,380 --> 00:02:17,040
+En het is niet eens duidelijk dat het te maken heeft met hun bedrijfsmodel.
+
+43
+00:02:17,040 --> 00:02:18,750
+De betaalde motor is, eigenlijk,
+
+44
+00:02:18,750 --> 00:02:21,640
+we kijken naar de relatie tussen deze twee dingen.
+
+45
+00:02:21,640 --> 00:02:25,370
+Zijn onze kosten voor het werven van een nieuwe klant lager dan
+
+46
+00:02:25,370 --> 00:02:28,570
+de levenslange waarde van hoeveel we met die klant verdienen?
+
+47
+00:02:30,130 --> 00:02:35,384
+Als de motor plakkerig is, kijken we eigenlijk naar deze levenslange waarde en
+
+48
+00:02:35,384 --> 00:02:38,875
+hoe deze samenhangt met de manier waarop we met de dingen omgaan.
+
+49
+00:02:38,875 --> 00:02:42,593
+Zoals dingen die tijdens de klantreis gebeuren en waarvoor
+
+50
+00:02:42,593 --> 00:02:46,144
+we misschien extra geld moeten uitgeven aan ondersteuning, of
+
+51
+00:02:46,144 --> 00:02:51,560
+zelfs proactief advies en dat soort dingen, die variabel zijn.
+
+52
+00:02:51,560 --> 00:02:54,294
+En werkt dat echt?
+
+53
+00:02:54,294 --> 00:02:57,893
+Als we een klant bellen waarvan we zien dat hij inactief is en hem de liefde tonen, en
+
+54
+00:02:57,893 --> 00:03:01,553
+hem vragen, hey, kunnen we je helpen het platform te gebruiken, wat er gebeurt,
+
+55
+00:03:01,553 --> 00:03:04,440
+in plaats van hem gewoon een e-mail te sturen waarin hij of zij lastig valt.
+
+56
+00:03:04,440 --> 00:03:08,540
+Leidt dat tot meer activiteit en een langere levensduur, of niet?
+
+57
+00:03:08,540 --> 00:03:13,198
+Dat zijn het soort dingen die we misschien willen testen en waarop we ons testen willen concentreren.
+
+58
+00:03:13,198 --> 00:03:17,640
+En viraal, we kijken echt naar deze
+
+59
+00:03:17,640 --> 00:03:20,740
+klantreis, en ons promotiewerk zal wat vaster zijn.
+
+60
+00:03:20,740 --> 00:03:24,300
+Want wat we proberen te doen, is de klantreis waarschijnlijk
+
+61
+00:03:24,300 --> 00:03:29,810
+online te organiseren, zodat de klanten experimenten doen die hun
+
+62
+00:03:29,810 --> 00:03:34,450
+neiging vergroten om het platform organisch te delen en erover te praten en de inkomsten te verhogen.
+
+63
+00:03:34,450 --> 00:03:38,810
+We zullen dus misschien meer vaste kosten hebben, aangezien we
+
+64
+00:03:38,810 --> 00:03:42,490
+in feite een infrastructuurbedrijf zijn en we een relatief vaste klantreis hebben om
+
+65
+00:03:42,490 --> 00:03:46,030
+dit te versterken, althans in het geval van Enable Quizzes.
+
+66
+00:03:46,030 --> 00:03:50,356
+Als je over kosten nadenkt, zou ik ook willen overwegen, en
+
+67
+00:03:50,356 --> 00:03:55,196
+een plek waar de kosten uit de hand lopen, vooral bij volwassen bedrijven, is
+
+68
+00:03:55,196 --> 00:03:59,621
+als we iets nieuws bouwen en we niet weten of het innovatief is.
+
+69
+00:03:59,621 --> 00:04:02,070
+We weten dus per definitie niet of het gaat werken.
+
+70
+00:04:02,070 --> 00:04:07,230
+Denken we over kosten op een manier die de onzekerheid eromheen minimaliseert?
+
+71
+00:04:07,230 --> 00:04:12,290
+Als we bijvoorbeeld een pratend fietskompas gaan bouwen, dan
+
+72
+00:04:12,290 --> 00:04:16,940
+is het soort, ik noem het schaalvriendelijke legacy-beeld van hoe we dit zouden doen, we schrijven een lang plan,
+
+73
+00:04:16,940 --> 00:04:21,880
+we wijzen er budget aan toe, we brengen de kosten zo laag mogelijk naar beneden.
+
+74
+00:04:21,880 --> 00:04:26,890
+We verpakken het en maken ons zorgen over een enorm schaalbare distributie.
+
+75
+00:04:26,890 --> 00:04:28,810
+Misschien houden we focusgroepen.
+
+76
+00:04:28,810 --> 00:04:32,190
+En dan hopen we dat het succesvol is.
+
+77
+00:04:32,190 --> 00:04:36,740
+Maar elk nieuw product, vooral in de huidige hypercompetitieve, snel evoluerende omgeving,
+
+78
+00:04:36,740 --> 00:04:40,360
+heeft individueel slechts een matige kans op succes.
+
+79
+00:04:40,360 --> 00:04:44,400
+De innovatievriendelijkere aanpak is dat we eropuit gaan en
+
+80
+00:04:44,400 --> 00:04:47,970
+persona's en probleemscenario's observeren, en daar gaan we gewoon van uit.
+
+81
+00:04:47,970 --> 00:04:49,396
+We leren over die dingen.
+
+82
+00:04:49,396 --> 00:04:51,738
+We zoeken uit wat er echt op hun A-lijst staat en
+
+83
+00:04:51,738 --> 00:04:55,050
+of we een belangrijk probleem zien met een zwak alternatief.
+
+84
+00:04:55,050 --> 00:04:56,093
+In dat geval
+
+85
+00:04:56,093 --> 00:05:00,930
+gebruiken we een productproxy om te testen of de klant echt betrokken is.
+
+86
+00:05:00,930 --> 00:05:06,080
+Met het pratende fietskompas geven we misschien een telefoon waar we
+
+87
+00:05:06,080 --> 00:05:10,065
+naar gebeld hebben en zetten we locatietracking aan, aan een fietser.
+
+88
+00:05:10,065 --> 00:05:14,190
+En we kunnen ze volgen en we geven ze mondelinge begeleiding wanneer ze die nodig hebben,
+
+89
+00:05:14,190 --> 00:05:15,130
+terwijl ze op reis zijn.
+
+90
+00:05:15,130 --> 00:05:17,940
+En we zien of ze dat leuk vinden of niet, ze geven er om.
+
+91
+00:05:17,940 --> 00:05:21,761
+Erg onpraktisch, helemaal niet schaalbaar, op geen enkele manier, maar
+
+92
+00:05:21,761 --> 00:05:23,472
+zeer innovatievriendelijk.
+
+93
+00:05:23,472 --> 00:05:27,017
+omdat het ons helpt om niet veel geld te verspillen aan het mogelijk doen van al deze
+
+94
+00:05:27,017 --> 00:05:29,690
+dingen en het kopen van iets dat niet verkoopt.
+
+95
+00:05:30,940 --> 00:05:35,730
+En dan, in een innovatievriendelijke omgeving, zijn we
+
+96
+00:05:35,730 --> 00:05:39,850
+onze ontwikkeling van dit ding iteratief aan het opschalen op basis van het bewijs dat we van de klant zien.
+
+97
+00:05:39,850 --> 00:05:43,740
+Dit is dus een beetje een soort macroscopische aanpak die
+
+98
+00:05:43,740 --> 00:05:45,350
+u ook zal helpen de kosten te minimaliseren.
+
+99
+00:05:45,350 --> 00:05:48,180
+En daar zou ik zeker over nadenken als
+
+100
+00:05:48,180 --> 00:05:52,950
+uw bedrijfsmodelinnovatieproject te maken heeft met eropuit gaan en
+
+101
+00:05:52,950 --> 00:05:56,850
+iets nieuws doen en het bedrijf op die manier heroverwegen.
+
+102
+00:05:56,850 --> 00:06:00,177
+Dat zijn dus enkele ideeën over kosten, waar je op moet focussen, waar je op moet letten,
+
+103
+00:06:00,177 --> 00:06:01,493
+vragen die je jezelf moet stellen.

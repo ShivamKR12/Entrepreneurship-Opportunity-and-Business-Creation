@@ -1,0 +1,1403 @@
+1
+00:00:00,460 --> 00:00:04,980
+En esta lección vas a aprender el quién, qué, dónde, cuándo y
+
+2
+00:00:04,980 --> 00:00:06,710
+la forma de la forma de trabajar.
+
+3
+00:00:07,950 --> 00:00:09,380
+¿Porque es esto importante?
+
+4
+00:00:09,380 --> 00:00:13,490
+Esto es importante porque queremos entender cómo trabajan las personas y
+
+5
+00:00:13,490 --> 00:00:18,570
+el contexto en el que trabajan, de manera que podemos diseñar experiencias significativas
+
+6
+00:00:18,570 --> 00:00:20,920
+que son accesibles para el mayor número de personas.
+
+7
+00:00:20,920 --> 00:00:25,100
+Así que hay un par de cosas a entender acerca de la comprensión de la gente.
+
+8
+00:00:25,100 --> 00:00:29,260
+Una de ellas es que pueden trabajar de forma individual o pueden trabajar en grupos.
+
+9
+00:00:29,260 --> 00:00:32,710
+Y luego una segunda es que a menudo hacen secuencias de acciones.
+
+10
+00:00:32,710 --> 00:00:36,910
+Por lo que se pueden cepillarse los dientes y sonriendo al mismo tiempo.
+
+11
+00:00:36,910 --> 00:00:40,050
+Ellos pueden estar hablando por teléfono y escribir al mismo tiempo.
+
+12
+00:00:40,050 --> 00:00:42,650
+Todas las experiencias de diseño implican dos cosas.
+
+13
+00:00:42,650 --> 00:00:47,380
+El primero es la gente y el segundo es secuencias de eventos.
+
+14
+00:00:47,380 --> 00:00:52,080
+Déjeme darle un estudio de caso para ilustrar cómo las experiencias diseñadas involucran a personas
+
+15
+00:00:52,080 --> 00:00:53,220
+y secuencias.
+
+16
+00:00:53,220 --> 00:00:55,690
+Considere el siguiente caso.
+
+17
+00:00:55,690 --> 00:00:58,150
+Esto se basó en un proyecto en el que estaba trabajando.
+
+18
+00:00:58,150 --> 00:01:02,470
+Estamos tratando de rediseñar la experiencia de reabastecimiento de combustible en la bomba de gasolina.
+
+19
+00:01:03,550 --> 00:01:08,640
+Es una experiencia que hacemos muy a menudo y que probablemente no creo que mucho del tema.
+
+20
+00:01:08,640 --> 00:01:10,870
+Y de hecho, probablemente no hacen disfrutar mucho.
+
+21
+00:01:10,870 --> 00:01:13,990
+Es precisamente por eso que estamos tratando de rediseñar la experiencia.
+
+22
+00:01:13,990 --> 00:01:16,520
+Para entender cómo la gente de la bomba de gas,
+
+23
+00:01:16,520 --> 00:01:19,320
+seguimos una técnica llamada el paseo a lo largo.
+
+24
+00:01:19,320 --> 00:01:23,830
+Me senté en la parte trasera del coche de Nick aquí, la cámara en mis manos y
+
+25
+00:01:23,830 --> 00:01:28,780
+observado todas las actividades que hizo a la bomba de gas en la gasolinera.
+
+26
+00:01:28,780 --> 00:01:32,960
+Pero no era sólo yo y Nick, justo a mi lado estaba su hija de tres meses que se
+
+27
+00:01:32,960 --> 00:01:35,560
+estaba un poco molesto y no estaba seguro si estaba lista para
+
+28
+00:01:35,560 --> 00:01:36,080
+esta misión.
+
+29
+00:01:37,670 --> 00:01:42,420
+Así llegamos a la estación de servicio y hay Nick estaba bombeando gas.
+
+30
+00:01:42,420 --> 00:01:44,880
+Pero él no podía bombear gas y pensar en nada.
+
+31
+00:01:44,880 --> 00:01:48,768
+Al mismo tiempo, él estaba tratando de entretener a su hija que estaba cada vez más y
+
+32
+00:01:48,768 --> 00:01:49,396
+más exigente.
+
+33
+00:01:49,396 --> 00:01:53,369
+Este es un gran ejemplo de pensar acerca de cómo las personas suelen estar comprometidos con
+
+34
+00:01:53,369 --> 00:01:56,610
+uno al otro mientras se interactúa con una experiencia.
+
+35
+00:01:56,610 --> 00:01:57,830
+Así, en el caso de Nick,
+
+36
+00:01:57,830 --> 00:02:01,690
+No sólo era bombeando sólo él también estaba tratando de entretener a su hija.
+
+37
+00:02:01,690 --> 00:02:03,620
+Mientras que entretiene a su hija,
+
+38
+00:02:03,620 --> 00:02:07,190
+Nick tuvo que pasar por una secuencia de eventos, mientras que el bombeo de gas.
+
+39
+00:02:07,190 --> 00:02:13,180
+La primera vez que tuvimos que apagar el coche, que tenía que pagar en el sistema.
+
+40
+00:02:13,180 --> 00:02:15,803
+Tenía que averiguar qué es lo que quiere utilizar una tarjeta de crédito o
+
+41
+00:02:15,803 --> 00:02:18,796
+pagar en el interior como la pequeña nota adhesiva en allí se indica.
+
+42
+00:02:18,796 --> 00:02:21,820
+Tendría que entrar si quería pagar con dinero en efectivo.
+
+43
+00:02:21,820 --> 00:02:27,130
+A continuación, tuvo que escribir su código postal en la pantalla y
+
+44
+00:02:27,130 --> 00:02:29,370
+entonces él fue capaz de iniciar el bombeo de gas.
+
+45
+00:02:29,370 --> 00:02:34,550
+Oh, pero espera en primer lugar, dejó caer la tapa al recipiente de gasolina.
+
+46
+00:02:34,550 --> 00:02:36,710
+¿No hemos hecho un millón de veces?
+
+47
+00:02:36,710 --> 00:02:38,760
+Pero se diseñó para esa experiencia?
+
+48
+00:02:38,760 --> 00:02:39,880
+No.
+
+49
+00:02:39,880 --> 00:02:44,710
+Así que después recoge la tapa, se pone de nuevo hacia arriba y porque sabe que va a
+
+50
+00:02:44,710 --> 00:02:48,550
+estar recogiendo a su hija en breve, se pone un poco de desinfectante para las manos en las manos.
+
+51
+00:02:48,550 --> 00:02:50,670
+Una vez más, observe la secuencia de acontecimientos.
+
+52
+00:02:50,670 --> 00:02:57,200
+Así bombeo de gas no es tan simple como pagar y poner la bomba de gas en el coche para
+
+53
+00:02:57,200 --> 00:03:01,310
+Nick, hay toda una serie de otros eventos que suceden simultáneamente.
+
+54
+00:03:01,310 --> 00:03:06,480
+Es fundamental para nosotros entender todas estas partes y piezas para entender y
+
+55
+00:03:06,480 --> 00:03:10,179
+Realmente pensamos detenidamente cómo podríamos hacer esta experiencia más fácil para Nick?
+
+56
+00:03:12,190 --> 00:03:15,630
+Aquí está con su hija, que, finalmente, al final se hizo con ella.
+
+57
+00:03:15,630 --> 00:03:19,350
+Ahora, Nick pensó que iba a seguir y hacer compras y
+
+58
+00:03:19,350 --> 00:03:22,240
+hacer la limpieza en seco, pero su hija había tenido suficiente.
+
+59
+00:03:22,240 --> 00:03:23,730
+Así que era el final de esa misión.
+
+60
+00:03:23,730 --> 00:03:26,070
+Fue un total de diez minutos de su tiempo y
+
+61
+00:03:26,070 --> 00:03:27,820
+que era el trabajo que se hacían el sábado.
+
+62
+00:03:28,970 --> 00:03:29,470
+Se alejó.
+
+63
+00:03:31,110 --> 00:03:33,040
+Entonces, ¿qué podemos aprender de esto?
+
+64
+00:03:33,040 --> 00:03:36,140
+De mirar esto y pasando a lo largo de este paseo,
+
+65
+00:03:36,140 --> 00:03:40,960
+podemos aprender que no es suficiente con pensar en lo que significa para bombear gas.
+
+66
+00:03:40,960 --> 00:03:43,630
+A menudo hay que seguir los pasos de la gente y
+
+67
+00:03:43,630 --> 00:03:47,010
+ver todos los diferentes procesos y pasos que atraviesan y
+
+68
+00:03:47,010 --> 00:03:51,290
+los retos a los que se enfrentan en hacer lo que parece ser una tarea muy sencilla.
+
+69
+00:03:52,370 --> 00:03:54,390
+Pensamos que el repostaje de gas fue fácil.
+
+70
+00:03:54,390 --> 00:03:56,350
+No tanto para Nick.
+
+71
+00:03:56,350 --> 00:03:59,250
+Entonces, ¿por qué hacemos diseño de la investigación?
+
+72
+00:03:59,250 --> 00:04:00,580
+Bueno, vamos a pensar de esta manera.
+
+73
+00:04:01,710 --> 00:04:03,330
+Aquí es una calle en mi ciudad.
+
+74
+00:04:03,330 --> 00:04:04,690
+Hay dos bancos en esta ciudad.
+
+75
+00:04:06,180 --> 00:04:09,210
+Ambos tienen mi dinero y mantendrán de forma segura.
+
+76
+00:04:09,210 --> 00:04:12,460
+Pero cuando voy a un banco, se acuerdan de mi nombre y
+
+77
+00:04:12,460 --> 00:04:15,290
+saben lo mucho que me gusta tomar a cabo sobre una base semanal.
+
+78
+00:04:15,290 --> 00:04:18,930
+Ya sea si voy a la otra orilla, que no saben lo que soy.
+
+79
+00:04:18,930 --> 00:04:22,600
+Un banco me ofrece una experiencia significativa en tanto que la otra,
+
+80
+00:04:22,600 --> 00:04:25,400
+Soy sólo otro número.
+
+81
+00:04:25,400 --> 00:04:28,550
+Técnicamente ambos proporcionan la misma experiencia, pero
+
+82
+00:04:28,550 --> 00:04:30,430
+Yo prefiero uno sobre el otro.
+
+83
+00:04:30,430 --> 00:04:33,370
+Una segunda razón por la que hacemos el diseño de la investigación se debe a que queremos hacer
+
+84
+00:04:33,370 --> 00:04:35,440
+las experiencias más accesible para todos.
+
+85
+00:04:36,550 --> 00:04:37,660
+Uno de estos bancos
+
+86
+00:04:38,800 --> 00:04:43,340
+hay una puerta automática que se abre cuando voy con mi silla de paseo.
+
+87
+00:04:43,340 --> 00:04:46,640
+Así que no tengo que mantener la puerta y navegar en.
+
+88
+00:04:46,640 --> 00:04:49,938
+El otro banco, que siempre tiene que encontrar a alguien para ayudar o
+
+89
+00:04:49,938 --> 00:04:52,824
+torpemente abrir la puerta y tratar de mover mi camino.
+
+90
+00:04:52,824 --> 00:04:59,450
+Bueno, un banco ha hecho más fácil para que tenga acceso a sus servicios que el otro.
+
+91
+00:04:59,450 --> 00:05:03,030
+Por lo que las dos razones para hacer la investigación del diseño, se trata de crear más significativo
+
+92
+00:05:03,030 --> 00:05:07,260
+experiencias y el segundo es para hacerlos más accesibles a más personas.
+
+93
+00:05:07,260 --> 00:05:09,891
+Una vez que ha decidido que quiere hacer la investigación del diseño,
+
+94
+00:05:09,891 --> 00:05:12,409
+La primera cosa importante es que llegar a un plan.
+
+95
+00:05:12,409 --> 00:05:15,594
+Ahora, yo no sé ustedes, pero me gusta simplemente correr por ahí y
+
+96
+00:05:15,594 --> 00:05:18,166
+ver lo que está pasando, pero me parece si me da por ahí y
+
+97
+00:05:18,166 --> 00:05:21,310
+No estoy preparado con una lista de preguntas que a menudo pierden mucho.
+
+98
+00:05:22,610 --> 00:05:26,740
+Así que me siento de nuevo y anoto todas las preguntas que posiblemente tenga.
+
+99
+00:05:26,740 --> 00:05:30,605
+Ahora, a menudo cuando comienzo a un proyecto, tengo una buena cantidad de información, sino
+
+100
+00:05:30,605 --> 00:05:33,360
+hay muchas preguntas que no conozco.
+
+101
+00:05:33,360 --> 00:05:36,260
+Así que primero vas a querer generar una lista de preguntas.
+
+102
+00:05:36,260 --> 00:05:40,209
+Recuerde cómo comenzamos esta lección con un quién, qué, dónde, cuándo y cómo?
+
+103
+00:05:40,209 --> 00:05:42,070
+Vas a quieres empezar con esas preguntas.
+
+104
+00:05:43,600 --> 00:05:46,520
+No se preocupe en este momento acerca de ser repetitivo con sus preguntas,
+
+105
+00:05:46,520 --> 00:05:48,030
+podemos eliminar aquellos más tarde.
+
+106
+00:05:48,030 --> 00:05:50,883
+Llegar a todos ellos en un papel.
+
+107
+00:05:50,883 --> 00:05:54,398
+La primera pregunta que vas a querer empezar es el quién.
+
+108
+00:05:54,398 --> 00:05:56,900
+¿Quiénes son las personas involucradas?
+
+109
+00:05:56,900 --> 00:05:59,580
+Hay un número de personas que participan en un mismo sistema,
+
+110
+00:05:59,580 --> 00:06:05,360
+como hemos aprendido a partir de ese primer estudio de caso de Nick repostar su coche con gasolina.
+
+111
+00:06:05,360 --> 00:06:07,940
+Cuando pensamos en las personas involucradas, queremos pensar
+
+112
+00:06:07,940 --> 00:06:12,310
+tanto las personas que están directamente involucradas, así como indirectamente involucrados.
+
+113
+00:06:12,310 --> 00:06:16,090
+Consideremos un caso de estudio cuando estaba trabajando en la industria del juguete.
+
+114
+00:06:16,090 --> 00:06:19,660
+Yo estaba trabajando en un juguete para los niños de edad cinco a diez años.
+
+115
+00:06:19,660 --> 00:06:22,899
+Así que empezamos antes de comenzar nuestra investigación,
+
+116
+00:06:22,899 --> 00:06:26,840
+Empezamos a pensar que son todas las personas involucradas en este?
+
+117
+00:06:26,840 --> 00:06:30,380
+Bien en el centro eran niños.
+
+118
+00:06:30,380 --> 00:06:33,160
+Por supuesto, que se conecta a los niños?
+
+119
+00:06:33,160 --> 00:06:34,400
+Están conectados a los padres.
+
+120
+00:06:36,000 --> 00:06:38,150
+Así los niños no les gusta jugar solo.
+
+121
+00:06:38,150 --> 00:06:39,650
+A menudo les gusta jugar con los amigos.
+
+122
+00:06:42,390 --> 00:06:44,816
+¿Quién más se puede faltar?
+
+123
+00:06:44,816 --> 00:06:47,710
+Los niños interactúan con los maestros todos los días.
+
+124
+00:06:47,710 --> 00:06:49,700
+Puede ser que tengan algo que decir acerca de este juguete.
+
+125
+00:06:51,250 --> 00:06:53,550
+Ah, y por supuesto, las personas que venden el juguete.
+
+126
+00:06:53,550 --> 00:06:55,144
+Vamos a llamar a los propietarios de la tienda.
+
+127
+00:06:59,207 --> 00:07:00,920
+Eso es bueno por ahora.
+
+128
+00:07:00,920 --> 00:07:02,760
+Teniendo en cuenta este grupo de personas.
+
+129
+00:07:02,760 --> 00:07:07,410
+La siguiente cosa que quiero pensar es ¿cuál es la relación entre estos?
+
+130
+00:07:07,410 --> 00:07:08,940
+Bien, veamos.
+
+131
+00:07:08,940 --> 00:07:11,528
+Los padres proporcionan a menudo para los niños.
+
+132
+00:07:13,357 --> 00:07:15,632
+Amigos juegan a menudo con los niños.
+
+133
+00:07:17,848 --> 00:07:20,180
+Los dueños de tiendas quieren vender a los niños.
+
+134
+00:07:21,620 --> 00:07:25,260
+Y los maestros quieren, así enseñar a los niños.
+
+135
+00:07:25,260 --> 00:07:28,560
+Ahora que entendemos el sistema igual de que podía involucrar en esto y
+
+136
+00:07:28,560 --> 00:07:30,160
+la relación entre ellos.
+
+137
+00:07:30,160 --> 00:07:32,830
+Podemos empezar a crear un conjunto de preguntas de investigación
+
+138
+00:07:32,830 --> 00:07:34,580
+poner a prueba estas relaciones diferentes y
+
+139
+00:07:34,580 --> 00:07:38,710
+la comprensión de cómo se relacionan con la nueva experiencia que vamos a diseño.
+
+140
+00:07:38,710 --> 00:07:40,850
+A medida que nos estamos preparando nuestras preguntas de investigación o
+
+141
+00:07:40,850 --> 00:07:43,480
+uno quiere que pensar en cada una de esas partes interesadas por lo
+
+142
+00:07:43,480 --> 00:07:47,330
+vamos a pensar, ¿Qué necesitan los niños, deseos y necesidades?
+
+143
+00:07:47,330 --> 00:07:49,570
+¿Cuáles son los padres necesidades, deseos y deseos?
+
+144
+00:07:49,570 --> 00:07:53,230
+Los maestros, los dueños de las tiendas, los fabricantes de juguetes.
+
+145
+00:07:53,230 --> 00:07:55,240
+Vamos quiero pensar a través de cada uno de ellos.
+
+146
+00:07:55,240 --> 00:07:57,880
+Si sólo pensamos en uno de los interesados ​​exclusivamente,
+
+147
+00:07:57,880 --> 00:07:59,941
+podemos perder una oportunidad para el rediseño.
+
+148
+00:07:59,941 --> 00:08:04,940
+Y una oportunidad para crear un significado para la gran mayoría de los grupos de interés.
+
+149
+00:08:04,940 --> 00:08:08,010
+Después de que hemos considerado la relación entre las partes interesadas,
+
+150
+00:08:08,010 --> 00:08:11,940
+entonces quiero pensar en tomar la mirada más profunda a cada actor individual y
+
+151
+00:08:11,940 --> 00:08:15,150
+pensar en lo que son sus necesidades, deseos y deseos?
+
+152
+00:08:15,150 --> 00:08:19,820
+Así que cuando los niños están jugando con juguetes, ¿qué es lo que necesitan y quieren hacer?
+
+153
+00:08:19,820 --> 00:08:21,910
+¿Qué otra cosa podrían estar haciendo?
+
+154
+00:08:21,910 --> 00:08:25,810
+Cuando los padres ven a sus niños jugando con juguetes, ¿qué están necesitando y
+
+155
+00:08:25,810 --> 00:08:27,260
+querer estar haciendo?
+
+156
+00:08:27,260 --> 00:08:30,770
+Los padres tal vez quieran hacer la cena mientras los niños están jugando con juguetes.
+
+157
+00:08:30,770 --> 00:08:34,250
+¿Hay una manera de diseñar un juguete que satisface tanto las necesidades de los padres
+
+158
+00:08:34,250 --> 00:08:35,560
+y las necesidades de los niños?
+
+159
+00:08:35,560 --> 00:08:38,780
+La siguiente cosa que vamos queremos hacer es pensar en lo que son productos de la competencia?
+
+160
+00:08:38,780 --> 00:08:43,730
+productos de la competencia son alternativas que los niños podrían hacer en este caso,
+
+161
+00:08:43,730 --> 00:08:45,590
+si no estaban jugando con el juguete.
+
+162
+00:08:45,590 --> 00:08:50,230
+Podrían estar leyendo un libro, viendo una película, tal vez jugando en el exterior.
+
+163
+00:08:50,230 --> 00:08:52,938
+Bueno, yo quiero pensar en lo que son todas las otras experiencias que se
+
+164
+00:08:52,938 --> 00:08:53,611
+se podría hacer?
+
+165
+00:08:53,611 --> 00:08:58,460
+Una vez más, para entender el contexto en que se produce el juego para estos niños.
+
+166
+00:08:58,460 --> 00:09:01,150
+Con suerte, esto le ha dado algunas ideas sobre cómo generar
+
+167
+00:09:01,150 --> 00:09:02,280
+una larga lista de preguntas?
+
+168
+00:09:02,280 --> 00:09:08,010
+A continuación, lo que se que quiero hacer antes de entrar en el campo de la investigación es laico
+
+169
+00:09:08,010 --> 00:09:12,740
+claramente lo que todos sus supuestos son sobre el grupo que va a observar.
+
+170
+00:09:13,880 --> 00:09:15,800
+¿Por qué queremos para diseñar supuestos?
+
+171
+00:09:15,800 --> 00:09:19,150
+Queremos hacer esto porque si no está claro consigo mismo acerca de lo que su
+
+172
+00:09:19,150 --> 00:09:23,900
+supuestos son, puede dejar de ver algo que es bastante obvio.
+
+173
+00:09:23,900 --> 00:09:25,500
+Te voy a dar un caso de estudio.
+
+174
+00:09:25,500 --> 00:09:28,300
+Esta era una historia que viene de cuando estaba trabajando
+
+175
+00:09:28,300 --> 00:09:32,370
+rediseñar la interfaz de una aplicación de compra de billetes de tren.
+
+176
+00:09:33,920 --> 00:09:37,560
+Y mi suposición era conseguir en el tren que necesita para comprar un boleto.
+
+177
+00:09:38,710 --> 00:09:41,150
+Parece una suposición razonable para mí.
+
+178
+00:09:41,150 --> 00:09:46,390
+Bueno, yo estaba tratando de comprar el billete, pero como yo estaba tratando
+
+179
+00:09:46,390 --> 00:09:51,240
+comprar el billete, sin éxito, que le importa, el tren estaba viniendo abajo de la pista.
+
+180
+00:09:51,240 --> 00:09:54,830
+Bueno, yo no tengo mucho tiempo, quería subir al tren y por lo que dijo,
+
+181
+00:09:54,830 --> 00:09:57,690
+así que vamos a ver lo que pasa si no compro un boleto.
+
+182
+00:09:57,690 --> 00:10:03,260
+Así que subirse al tren y me paseo de 40 minutos en coche hasta la ciudad.
+
+183
+00:10:03,260 --> 00:10:06,284
+Y ya que estoy en el tren que estoy pensando, mirando a su alrededor,
+
+184
+00:10:06,284 --> 00:10:10,325
+viendo un montón de señales que dicen si usted no tiene un boleto le impondrá una multa.
+
+185
+00:10:10,325 --> 00:10:12,690
+No tenía un boleto y nadie me estaba multando.
+
+186
+00:10:12,690 --> 00:10:14,130
+Así que fui hasta el conductor y
+
+187
+00:10:14,130 --> 00:10:17,560
+Le pregunté al director Sir, ¿qué ocurre si no tengo un billete?
+
+188
+00:10:17,560 --> 00:10:21,239
+Y él me dijo con una cara muy seria, le impondrá una multa severa.
+
+189
+00:10:22,900 --> 00:10:27,170
+Le di las gracias por responder a mi pregunta y fue y tomó un asiento trasero hacia abajo.
+
+190
+00:10:27,170 --> 00:10:28,210
+Ahora, esto era interesante para mí.
+
+191
+00:10:28,210 --> 00:10:33,360
+Nunca me preguntó si yo tenía un billete que no lo hice, pero no me multado severamente.
+
+192
+00:10:33,360 --> 00:10:36,280
+Tan claramente una suposición de que tuve y muchos otros tienen,
+
+193
+00:10:36,280 --> 00:10:39,150
+es que se necesita un billete para viajar este tren.
+
+194
+00:10:39,150 --> 00:10:42,860
+Bueno, yo no era capaz de trabajar la máquina en el tiempo, así que monté el tren de todos modos.
+
+195
+00:10:44,850 --> 00:10:48,590
+Eso es algo que no podría haber aprendido en realidad no hayan salido.
+
+196
+00:10:48,590 --> 00:10:51,670
+Yo siempre he asumido que se necesitaba un billete para viajar en el tren.
+
+197
+00:10:51,670 --> 00:10:56,240
+Ahora que usted ha fijado sus preguntas de investigación, es el momento de escoger el método de investigación
+
+198
+00:10:56,240 --> 00:11:00,030
+que se ajuste mejor a la pregunta que hay que responder.
+
+199
+00:11:00,030 --> 00:11:02,510
+Esta es una parte muy emocionante para mí.
+
+200
+00:11:02,510 --> 00:11:05,480
+Hay cientos de métodos de investigación que se podía elegir.
+
+201
+00:11:05,480 --> 00:11:08,084
+Hoy en esta lección, sólo voy a la cubierta tres.
+
+202
+00:11:08,084 --> 00:11:10,996
+Voy a empezar con el que me gusta hacer en el inicio de
+
+203
+00:11:10,996 --> 00:11:12,710
+cada proyecto de investigación.
+
+204
+00:11:12,710 --> 00:11:14,540
+Se llama Safari.
+
+205
+00:11:14,540 --> 00:11:17,430
+La razón se llama Safari es que está destinado a
+
+206
+00:11:17,430 --> 00:11:20,770
+sugieren que se va a un lugar exótico que nunca has estado antes.
+
+207
+00:11:21,790 --> 00:11:24,830
+Bueno, aquí hay un ejemplo de un safari que quiero compartir con ustedes.
+
+208
+00:11:24,830 --> 00:11:26,969
+Tal vez algunos de ustedes han ido en este safari antes.
+
+209
+00:11:28,580 --> 00:11:33,130
+Esta es mi safari para ir a buscar una taza de café a través de la unidad de McDonald.
+
+210
+00:11:33,130 --> 00:11:37,510
+Cuando empecé el safari que quería acercarse a ella como si nunca hubiera sido
+
+211
+00:11:37,510 --> 00:11:40,770
+a un McDonalds antes y nunca pidió un café.
+
+212
+00:11:40,770 --> 00:11:44,430
+Así que lo primero que tenía que hacer es averiguar dónde estaba la tienda.
+
+213
+00:11:44,430 --> 00:11:48,090
+Yo era capaz de identificarlo por estos arcos dorados.
+
+214
+00:11:48,090 --> 00:11:50,390
+Y el letrero que decía Drive-Thru.
+
+215
+00:11:50,390 --> 00:11:54,120
+Saqué mi coche a un lado de la carretera y me acercaba a la entrada.
+
+216
+00:11:55,120 --> 00:11:58,646
+Mientras me acercaba vi un menú en frente de mí.
+
+217
+00:11:58,646 --> 00:12:02,650
+Era muy confuso para una persona que nunca había visto antes.
+
+218
+00:12:02,650 --> 00:12:05,750
+Una vez más, yo estaba tratando de imaginar lo que si nunca había visto esto antes.
+
+219
+00:12:05,750 --> 00:12:08,500
+Así opciones múltiples y todo lo que quería era un simple café.
+
+220
+00:12:09,880 --> 00:12:12,750
+También había una mirada notará en la pantalla para
+
+221
+00:12:12,750 --> 00:12:16,670
+se hizo especialmente difícil de ver cuáles eran mis opciones.
+
+222
+00:12:16,670 --> 00:12:20,680
+A continuación, vi una preparan para pedir señal, creo tira hacia delante y
+
+223
+00:12:20,680 --> 00:12:25,030
+Vi una pequeña caja que dicha orden de confirmación.
+
+224
+00:12:25,030 --> 00:12:29,570
+Un juego de caja muy distorsionada fuera de la caja, creo que dijo ¿cuál es su fin?
+
+225
+00:12:30,870 --> 00:12:34,300
+Adivinar que es lo que ha dicho, he dicho, un café, por favor.
+
+226
+00:12:34,300 --> 00:12:36,270
+Ella me ofreció una pequeña o grande.
+
+227
+00:12:36,270 --> 00:12:37,910
+Me respondió con una gran y
+
+228
+00:12:37,910 --> 00:12:41,890
+entonces creo que ella me dijo que le costaría $ 1,35, pero yo no estaba muy seguro.
+
+229
+00:12:43,120 --> 00:12:45,400
+Así que saqué la vuelta de la esquina, y
+
+230
+00:12:45,400 --> 00:12:48,060
+en este punto que tenía que esperar detrás de un par de coches.
+
+231
+00:12:48,060 --> 00:12:51,200
+Que no había previsto que habría tenido que esperar porque yo no vi los coches por delante de
+
+232
+00:12:51,200 --> 00:12:51,950
+yo antes de la mano.
+
+233
+00:12:52,980 --> 00:12:53,990
+Mientras esperaba,
+
+234
+00:12:53,990 --> 00:12:57,720
+He buscado en mi monedero para encontrar lo que creía que era la cantidad que le debía.
+
+235
+00:12:59,360 --> 00:13:01,623
+Llegué a la señal, que he pagado.
+
+236
+00:13:01,623 --> 00:13:04,697
+Levantar el dinero con las monedas que caen de la mano,
+
+237
+00:13:04,697 --> 00:13:07,480
+a la ventana que se trataba de una comida por encima de mí.
+
+238
+00:13:07,480 --> 00:13:10,620
+La mujer cogió las monedas justo antes de que se cayó de la mano.
+
+239
+00:13:10,620 --> 00:13:15,866
+Y a cambio, ella me dio un café caliente con azúcar y quemaduras
+
+240
+00:13:15,866 --> 00:13:21,222
+leche y un palo mezcla precariamente encaramado en lo alto que me sacó hacia abajo.
+
+241
+00:13:21,222 --> 00:13:25,000
+Como estoy tirando de este hacia abajo, dijo, gracias, animándome a seguir adelante.
+
+242
+00:13:27,110 --> 00:13:30,960
+Con mucho cuidado, puse el café caliente en mi contenedor de bebida,
+
+243
+00:13:30,960 --> 00:13:32,409
+reiniciado mi coche y avanzado.
+
+244
+00:13:33,550 --> 00:13:36,080
+Eso es un safari servicio a McDonald.
+
+245
+00:13:36,080 --> 00:13:39,050
+Una vez más, algo que pensamos que es bastante simple, pero
+
+246
+00:13:39,050 --> 00:13:43,950
+cuando fui a través de cada paso y se rompió hacia abajo era bastante complejo para navegar.
+
+247
+00:13:43,950 --> 00:13:48,580
+Después de que he hecho un safari que me ayuda a entender simplemente la disposición básica de la tierra
+
+248
+00:13:48,580 --> 00:13:52,790
+Entonces menudo transición a una técnica de investigación denominada observaciones.
+
+249
+00:13:52,790 --> 00:13:57,480
+Las observaciones son de mirar a su alrededor y realmente sumergir
+
+250
+00:13:57,480 --> 00:14:00,680
+a sí mismo en un entorno y ver cómo interactúan las diferentes personas.
+
+251
+00:14:02,360 --> 00:14:05,970
+Cuando llegue a una observación si es una observación formal que usted quiere
+
+252
+00:14:05,970 --> 00:14:08,930
+presentarse y explicar a la gente por qué estás ahí.
+
+253
+00:14:08,930 --> 00:14:13,360
+Sea muy claro al explicar que estás allí para ver cómo las personas están participando eres
+
+254
+00:14:13,360 --> 00:14:15,170
+No evaluarlas, pero
+
+255
+00:14:15,170 --> 00:14:17,529
+simplemente la comprensión de cómo hacer la experiencia mejor.
+
+256
+00:14:18,710 --> 00:14:22,220
+Permítanme ilustrar la técnica de observación de una reciente
+
+257
+00:14:22,220 --> 00:14:24,250
+proyecto que hice con un supermercado.
+
+258
+00:14:24,250 --> 00:14:27,260
+Estábamos tratando de hacer que la experiencia de pago más fácil.
+
+259
+00:14:28,470 --> 00:14:31,590
+Aquí estoy sentado al final del pasillo de un supermercado para
+
+260
+00:14:31,590 --> 00:14:34,270
+horas viendo la gente viene a través.
+
+261
+00:14:34,270 --> 00:14:38,230
+Ahora usted puede decir a ti mismo, ¿qué puedes haber visto en horas.
+
+262
+00:14:38,230 --> 00:14:39,950
+cosas fascinantes.
+
+263
+00:14:39,950 --> 00:14:43,520
+He aprendido que ciertas personas se les ofrece ayuda con sus tiendas de comestibles y
+
+264
+00:14:43,520 --> 00:14:45,060
+algunas personas no lo son.
+
+265
+00:14:45,060 --> 00:14:49,860
+Algunas personas les gusta hablar con los comestibles, otros prefieren no hablar con ellos.
+
+266
+00:14:49,860 --> 00:14:53,900
+He aprendido que algunas personas como para empujar varios carros de la compra y
+
+267
+00:14:53,900 --> 00:14:55,670
+otros prefieren no hacerlo.
+
+268
+00:14:55,670 --> 00:15:00,290
+Así múltiples observaciones sin haber estado allí, yo no podría haber observado.
+
+269
+00:15:00,290 --> 00:15:01,220
+Mientras que en la tienda de comestibles,
+
+270
+00:15:01,220 --> 00:15:04,290
+Tenía un cierto conjunto de preguntas que quería estar seguro de preguntar.
+
+271
+00:15:04,290 --> 00:15:08,320
+Yo quería estar seguro de saber, que son todas las partes interesadas?
+
+272
+00:15:08,320 --> 00:15:12,940
+¿Cuál es el idioma que se utiliza entre el proveedor de servicios y
+
+273
+00:15:12,940 --> 00:15:14,190
+la persona que compra su regalo?
+
+274
+00:15:15,190 --> 00:15:18,200
+Cuando llega la interacción realmente tener éxito y va bien?
+
+275
+00:15:18,200 --> 00:15:19,950
+Y cuando no falló?
+
+276
+00:15:19,950 --> 00:15:23,380
+A menudo no, he observado cuando el proveedor de servicios,
+
+277
+00:15:23,380 --> 00:15:27,630
+la persona mostrador de salida, que ofrece más servicios que la persona buscada.
+
+278
+00:15:27,630 --> 00:15:30,950
+Otra pregunta que hice fue ¿cómo posicionar sus cuerpos?
+
+279
+00:15:30,950 --> 00:15:32,441
+¿Cómo se posicionan las manos?
+
+280
+00:15:32,441 --> 00:15:35,660
+[TOS] Hay una gran cantidad de manejar cuando se va de compras.
+
+281
+00:15:35,660 --> 00:15:38,388
+Quería entender cómo se las arreglan las tiendas de comestibles,
+
+282
+00:15:38,388 --> 00:15:40,849
+el carrito de la compra mientras se trabaja con el teclado.
+
+283
+00:15:43,978 --> 00:15:48,752
+También durante la observación tuve la precaución de hacer algo que yo llamo 360
+
+284
+00:15:48,752 --> 00:15:50,290
+observaciones grado.
+
+285
+00:15:50,290 --> 00:15:54,380
+Así, mientras que la foto inicial he mostrado fue tomado de la caja registradora,
+
+286
+00:15:54,380 --> 00:15:58,209
+Me aseguré de mover todo alrededor de la tienda, para obtener fotos desde todos los ángulos diferentes.
+
+287
+00:15:59,630 --> 00:16:04,890
+Cuando estás haciendo una observación que quiere estar seguro de que hacer lo que yo llamo de 360 ​​grados
+
+288
+00:16:04,890 --> 00:16:07,560
+observaciones, que se toma de fotos y
+
+289
+00:16:07,560 --> 00:16:10,440
+hacer observaciones desde todos los ángulos posibles.
+
+290
+00:16:10,440 --> 00:16:12,500
+No tenga miedo de pedir
+
+291
+00:16:12,500 --> 00:16:17,100
+permiso para ir en la parte de atrás para ver cómo se almacenan los estantes o
+
+292
+00:16:17,100 --> 00:16:22,720
+ir donde los comestibles entran en el supermercado.
+
+293
+00:16:22,720 --> 00:16:26,930
+Es importante ver todas las partes del sistema, para entender cómo interactúan.
+
+294
+00:16:28,150 --> 00:16:31,790
+La siguiente cosa que usted quiere estar seguro de que hacer cuando estás haciendo observaciones se debe buscar
+
+295
+00:16:31,790 --> 00:16:33,210
+soluciones alternativas.
+
+296
+00:16:33,210 --> 00:16:35,040
+Me encanta soluciones.
+
+297
+00:16:35,040 --> 00:16:39,600
+arounds de trabajo para mí son formas inteligentes que el promedio de las personas
+
+298
+00:16:39,600 --> 00:16:44,340
+utilizar a lo largo llegado algunas de las fallas que nosotros como diseñadores hacen en los productos.
+
+299
+00:16:45,350 --> 00:16:49,090
+En el extremo izquierdo aquí, verá una chica que no tiene una banda de goma de pelo y
+
+300
+00:16:49,090 --> 00:16:52,370
+en lugar de una banda de goma del pelo se metió un lápiz en su pelo para mantenerlo y
+
+301
+00:16:52,370 --> 00:16:52,920
+de la cara.
+
+302
+00:16:53,930 --> 00:16:58,630
+La siguiente imagen es de una mujer he observado en la iglesia el domingo pasado.
+
+303
+00:16:58,630 --> 00:17:00,108
+Así que no tienen un lugar para poner su chaqueta.
+
+304
+00:17:00,108 --> 00:17:03,927
+Era un día caluroso, y así se lo puso sobre el respaldo de su silla de ruedas.
+
+305
+00:17:03,927 --> 00:17:06,868
+A fin de mantener su abrigo y no arrugando
+
+306
+00:17:06,868 --> 00:17:10,226
+el regazo de que no se caliente demasiado de la chaqueta.
+
+307
+00:17:10,226 --> 00:17:13,156
+Este no fue el diseño previsto del diseño de la silla de ruedas, pero aún
+
+308
+00:17:13,156 --> 00:17:15,290
+funcionó muy bien para ella.
+
+309
+00:17:15,290 --> 00:17:17,780
+El último es muy interesante.
+
+310
+00:17:17,780 --> 00:17:21,290
+Con la proliferación de los teléfonos inteligentes, por lo tanto va digital.
+
+311
+00:17:21,290 --> 00:17:25,470
+Y sin embargo, me parece que la gente lucha a menudo para crear notas rápidas
+
+312
+00:17:25,470 --> 00:17:26,990
+de las cosas que necesitan para recordar.
+
+313
+00:17:26,990 --> 00:17:29,640
+He aquí un caso en el que una persona puso un trozo de cinta adhesiva
+
+314
+00:17:29,640 --> 00:17:31,240
+en el exterior de la caja del teléfono.
+
+315
+00:17:31,240 --> 00:17:33,580
+Y escribió una nota de algo que les gustaría recordar,
+
+316
+00:17:33,580 --> 00:17:36,810
+en lugar de tomarse el tiempo para entrar en forma digital en su teléfono.
+
+317
+00:17:36,810 --> 00:17:40,620
+Asimismo, si bien haciendo observaciones, vas a ver realmente quiere el lenguaje corporal.
+
+318
+00:17:40,620 --> 00:17:44,080
+A veces la gente va a decir una cosa y otra sensación.
+
+319
+00:17:44,080 --> 00:17:47,520
+Así, por ejemplo, cuando hago esto hace yo parece feliz?
+
+320
+00:17:47,520 --> 00:17:49,660
+No, estoy frustrado, estoy enojado.
+
+321
+00:17:49,660 --> 00:17:52,310
+Cuando hago esto, estoy feliz?
+
+322
+00:17:52,310 --> 00:17:53,240
+Sí.
+
+323
+00:17:53,240 --> 00:17:55,230
+hombros encorvados de las personas.
+
+324
+00:17:55,230 --> 00:17:56,940
+A menudo significa que no están contentos.
+
+325
+00:17:56,940 --> 00:18:00,610
+Los brazos cruzados, por lo general de mente cerrada, no de mente abierta.
+
+326
+00:18:00,610 --> 00:18:04,456
+Así, mientras que es posible que vea una persona con los brazos cerrados y decir sí,
+
+327
+00:18:04,456 --> 00:18:09,120
+Quiero escuchar sus ideas, que quiero confiar en sus instintos en leer el lenguaje corporal.
+
+328
+00:18:09,120 --> 00:18:11,260
+Eso es lo que la gente a menudo se sienten.
+
+329
+00:18:11,260 --> 00:18:13,880
+Por último, quiero que estés mirada va a factores desencadenantes de la conducta.
+
+330
+00:18:13,880 --> 00:18:15,190
+Así que esto es decir,
+
+331
+00:18:15,190 --> 00:18:18,810
+¿cuáles son las cosas que Cue gente a hacer cosas un poco diferente.
+
+332
+00:18:18,810 --> 00:18:21,910
+Un desencadenante obvio que todos hemos experimentado es una alarma de incendio.
+
+333
+00:18:21,910 --> 00:18:23,450
+Una alarma de fuego se apaga.
+
+334
+00:18:23,450 --> 00:18:26,090
+La gente a menudo se levantan y salen del edificio.
+
+335
+00:18:26,090 --> 00:18:27,920
+Eso es un disparador muy obvio.
+
+336
+00:18:27,920 --> 00:18:29,990
+Mucho más disparadores son aún más sutil.
+
+337
+00:18:29,990 --> 00:18:33,090
+Cuando alguien entra en la habitación, no la gente se levanta?
+
+338
+00:18:33,090 --> 00:18:35,580
+No se ponen de pie para todo el mundo que entra en la habitación?
+
+339
+00:18:35,580 --> 00:18:39,090
+¿Cuáles son los factores desencadenantes sutiles que evocan un comportamiento diferente para las personas.
+
+340
+00:18:39,090 --> 00:18:42,090
+Última usted puede preguntar, ¿y si no veo nada?
+
+341
+00:18:42,090 --> 00:18:45,690
+Bueno, te voy a alentar a adoptar una nueva perspectiva.
+
+342
+00:18:45,690 --> 00:18:50,046
+Así que cuando haya terminado de ver este video, esto es lo que me gustaría que hagas,
+
+343
+00:18:50,046 --> 00:18:51,966
+ponerse de rodillas como este.
+
+344
+00:18:51,966 --> 00:18:54,060
+Haz de cuenta que eres un niño de cinco años.
+
+345
+00:18:54,060 --> 00:18:57,050
+Mira el mundo a tu alrededor, ¿qué es lo que se ve de manera diferente?
+
+346
+00:18:57,050 --> 00:18:59,290
+Algunas cosas son más fáciles de alcanzar, justo en frente de usted.
+
+347
+00:18:59,290 --> 00:19:00,520
+Otras cosas son más difíciles.
+
+348
+00:19:00,520 --> 00:19:01,860
+Usted ve el mundo de una forma totalmente nueva.
+
+349
+00:19:03,810 --> 00:19:07,050
+Así que si alguna vez se siente como usted no está viendo algo interesante,
+
+350
+00:19:07,050 --> 00:19:08,500
+Te garantizo que verá algo.
+
+351
+00:19:07,050 --> 00:19:08,500
+Te garantizo que verá algo.

@@ -1,0 +1,303 @@
+1
+00:00:07,960 --> 00:00:12,520
+Bu videoyu izledikten sonra, kibir metriklerinin sınırlamalarını belirleyebilecek, eyleme geçirilebilir metriklerin
+
+2
+00:00:12,520 --> 00:00:14,721
+değerini açıklayabilecek ve eyleme geçirilebilir metri
+
+3
+00:00:14,721 --> 00:00:18,240
+klerin örneklerini listeleyebileceksiniz. Kibir
+
+4
+00:00:18,240 --> 00:00:20,910
+metriklerine dikkat edin.
+
+5
+00:00:20,910 --> 00:00:24,660
+Kibir metrikleri harika hissetmek için iyidir, ancak harekete geçmek için kötüdür.
+
+6
+00:00:24,660 --> 00:00:28,000
+Örneğin, bir web sitesine yapılan “tıklamalar” metriğini düşünün.
+
+7
+00:00:28,000 --> 00:00:31,730
+“Bu harika, web sitemize 10.000 hit aldık!” diyebilirsiniz.
+
+8
+00:00:31,730 --> 00:00:34,120
+Ama... vuruş ne anlama geliyor?
+
+9
+00:00:34,120 --> 00:00:36,060
+Bir hit neyi temsil eder?
+
+10
+00:00:36,060 --> 00:00:38,890
+Bir kişi gergin bir şekilde 10.000 kez tıkladı mı?
+
+11
+00:00:38,890 --> 00:00:42,230
+10.000 kişi bir kez tıklayıp gitti mi?
+
+12
+00:00:42,230 --> 00:00:43,640
+Bilmiyorsun.
+
+13
+00:00:43,640 --> 00:00:47,080
+Bundan sonra hangi eylemi yapmanız gerektiğini bilmiyorsunuz çünkü
+
+14
+00:00:47,080 --> 00:00:51,929
+ilk etapta ziyaretçileri web sitenize hangi eylemin yönlendirdiğini bilmiyorsunuz ve bundan sonra hangi eylemi
+
+15
+00:00:51,929 --> 00:00:54,010
+yapacağınızı bilmiyorsunuz.
+
+16
+00:00:54,010 --> 00:00:57,300
+Tek başına tıklama sayısı eyleme geçirilebilir bir metrik değildir.
+
+17
+00:00:57,300 --> 00:01:01,420
+Etkinliği gösterir, ancak bunun iyi aktivite mi yoksa kötü aktivite mi olduğunu bilmiyorsunuz.
+
+18
+00:01:01,420 --> 00:01:05,830
+Çoğu durumda, çok yararlı bir metrik değildir.
+
+19
+00:01:05,830 --> 00:01:10,230
+Bunun yerine, eyleme geçirilebilir metrikler kullanmak istersiniz. Şunu
+
+20
+00:01:10,230 --> 00:01:14,530
+düşünün: web sitenize yeni bir özellik eklediğinizi ve
+
+21
+00:01:14,530 --> 00:01:20,180
+bunu başlangıçta B grubundaki müşterilerin %50'sinin yeni özelliği gördüğü
+
+22
+00:01:20,180 --> 00:01:22,920
+ve diğer %50'sinin A grubundaki diğer %50'sinin görmediği A/B split testini kullanarak tanıttığınızı hayal edin.
+
+23
+00:01:22,920 --> 00:01:28,170
+Birkaç gün sonra, her müşteri grubundan kazandığınız geliri karşılaştırırsınız ve
+
+24
+00:01:28,170 --> 00:01:33,380
+B grubunun müşteri başına %20 daha yüksek gelire sahip olduğunu fark edersiniz.
+
+25
+00:01:33,380 --> 00:01:35,500
+Verebileceğiniz tüm kararları düşünün.
+
+26
+00:01:35,500 --> 00:01:39,939
+Açıkçası, hepsinden geliri
+
+27
+00:01:39,939 --> 00:01:42,189
+artırmaya başlamak için bu özelliği müşterilerinizin% 100'üne sunmak isteyeceksiniz.
+
+28
+00:01:42,189 --> 00:01:45,549
+Bunun gibi daha fazla özellik denemeye devam edebilirsiniz.
+
+29
+00:01:45,549 --> 00:01:48,000
+Şimdi bir sebebin ve sonucun var.
+
+30
+00:01:48,000 --> 00:01:53,730
+Ne yaptığınızı biliyorsunuz ve aşağı yukarı aynı istenen sonucu elde etmek için harekete geçebilirsiniz.
+
+31
+00:01:53,730 --> 00:01:57,799
+Ayrıca muhtemelen
+
+32
+00:01:57,799 --> 00:01:59,009
+müşterileriniz için özellikle değerli olan bir şey keşfettiğinizi fark edin.
+
+33
+00:01:59,009 --> 00:02:04,340
+Bu, eyleme geçirilebilir metriklerin gücüdür; bu nedenle, metriklerinizin eyleme geçirilebilir olduğundan emin olun.
+
+34
+00:02:04,340 --> 00:02:07,189
+İşte eyleme geçirilebilir metriklerin bazı örnekleri.
+
+35
+00:02:07,189 --> 00:02:11,170
+Bunlar The Lean Startup'ın yazarı Eric Ries'den geliyor.
+
+36
+00:02:11,170 --> 00:02:13,010
+Yeni özellikler için pazara sunma süresini azaltın.
+
+37
+00:02:13,010 --> 00:02:16,980
+Müşterilerinizi olabildiğince
+
+38
+00:02:16,980 --> 00:02:19,560
+çabuk memnun etmek için yeni özellikler kullanabilmek çok önemlidir.
+
+39
+00:02:19,560 --> 00:02:21,750
+Ürünün genel kullanılabilirliğini artırın.
+
+40
+00:02:25,300 --> 00:02:27,840
+Müşterilerinizin kullanması için ürün mevcut değilse, hangi yeni özellikleri sunduğunuz önemli değildir. Bir
+
+41
+00:02:27,840 --> 00:02:30,440
+yazılım sürümünün dağıtılması için gereken süreyi azaltın.
+
+42
+00:02:30,440 --> 00:02:34,866
+Bu, ilk metriğin bir parçasıdır, ancak sürüm gönderilmeye hazır olduğunda dağıtıma odak
+
+43
+00:02:34,866 --> 00:02:35,866
+lanır.
+
+44
+00:02:36,173 --> 00:02:40,640
+Üretim öncesi testlerde tespit edilen kusurların yüzdesini artırın.
+
+45
+00:02:40,640 --> 00:02:44,630
+Kusurları mümkün olduğunca erken tespit etmek çok önemlidir.
+
+46
+00:02:44,630 --> 00:02:49,340
+Buna bakmanın bir başka yolu da üretim düzeyindeki kusurların azaltılmasıdır.
+
+47
+00:02:49,340 --> 00:02:52,120
+Donanım altyapısını daha verimli kullanın.
+
+48
+00:02:52,120 --> 00:02:54,390
+Bu, satılan malların maliyetini doğrudan etkiler.
+
+49
+00:02:54,390 --> 00:02:59,200
+Maliyetleri düşürürseniz, daha fazla kar anlamına gelir, bu nedenle halihazırda sahip olduğunuz kaynakları verimli kullanmak,
+
+50
+00:02:59,200 --> 00:03:02,690
+ölçebileceğiniz ve üzerinde hareket edebileceğiniz bir şeydir.
+
+51
+00:03:02,690 --> 00:03:06,690
+Ürün yöneticisine hızlı bir şekilde performans ve kullanıcı geri bildirimi sağlamak.
+
+52
+00:03:06,690 --> 00:03:11,416
+Önemli olduğunda bilgiye sahip olmak, bilinçli kararlar vermek için önemlidir.
+
+53
+00:03:12,546 --> 00:03:18,530
+Nicole Forsgren, 2017 yılındaki “Araçlar Bozuk DevOps'larınızı Düzeltmeyecek” başlıklı konuşmasında, eyleme geçirilebilir ilk
+
+54
+00:03:18,530 --> 00:03:22,470
+dört metrik olarak gördüğü şeyi belirledi.
+
+55
+00:03:22,470 --> 00:03:24,660
+Birincisi ortalama teslim süresidir.
+
+56
+00:03:24,660 --> 00:03:28,300
+Bir fikrin üretime geçmesi ne kadar sürer?
+
+57
+00:03:28,300 --> 00:03:32,290
+Paydaşınız yeni özelliği istediği andan itibaren, bu özelliğin
+
+58
+00:03:32,290 --> 00:03:34,710
+ellerine geçmesi ne kadar sürer?
+
+59
+00:03:34,710 --> 00:03:36,500
+İkincisi serbest bırakma sıklığıdır.
+
+60
+00:03:36,500 --> 00:03:38,420
+Bir şeyleri ne kadar çabuk serbest bırakabilirsiniz?
+
+61
+00:03:38,420 --> 00:03:41,500
+Umarım, ihtiyaç duyduğunuz kadar çabuk ve daha erken olmaz.
+
+62
+00:03:41,500 --> 00:03:46,640
+Bir rakip tarafından rahatsız edilmek ve yanıt vermeniz uzun zaman almasını istemezsiniz.
+
+63
+00:03:46,640 --> 00:03:49,070
+Üçüncüsü değişim başarısızlık oranıdır.
+
+64
+00:03:49,070 --> 00:03:52,120
+Bir şeyleri dışarı attığınızda, ne sıklıkla başarısız olurlar?
+
+65
+00:03:52,120 --> 00:03:56,900
+Daha hızlı yayınlayabilmenize rağmen, değişikliklerin dağıtıld
+
+66
+00:03:56,900 --> 00:03:58,240
+ıklarında başarısız olmadığından emin olmak istersiniz.
+
+67
+00:03:58,240 --> 00:04:02,570
+Sistemi istikrarsızlaştırırsa hız anlamsızdır.
+
+68
+00:04:02,570 --> 00:04:04,870
+Dördüncüsü, iyileşme zamanı.
+
+69
+00:04:04,870 --> 00:04:08,460
+Bir şeyin başarısızlıktan kurtulamadığı zaman ne kadar sürer? Ortalama başarısız@@
+
+70
+00:04:08,460 --> 00:04:13,330
+lık süresi ile ilgilenmek yerine, başarısızlığa karşı dirençli olmak
+
+71
+00:04:13,330 --> 00:04:16,250
+ve gerçekleştiğinde hızla iyileşmek istersiniz.
+
+72
+00:04:16,250 --> 00:04:20,910
+Bu videoda, kibir metriklerinin ilk bakışta çekici olabileceğini ancak
+
+73
+00:04:20,910 --> 00:04:23,323
+sınırlı eyleme geçirilebilir içgörüler sunduğunu öğrendiniz.
+
+74
+00:04:23,323 --> 00:04:28,800
+Eyleme dönüştürülebilir metrikler, sürecinizi ölçmek ve hedeflere doğru çalışmak için anlamlı yollar sağlar.
+
+75
+00:04:28,800 --> 00:04:34,889
+DevOps eyleme geçirilebilir metrikleri arasında ortalama teslim süresi, yayın sıklığı, değişiklik hata oranı
+
+76
+00:04:34,889 --> 00:04:36,868
+ve ortalama kurtarma süresi bulunur.

@@ -1,0 +1,583 @@
+1
+00:00:00,500 --> 00:00:05,000
+Välkommen, och tack för att du registrerat dig på "The Business Model Canvas", ett redskap för
+
+2
+00:00:05,000 --> 00:00:07,490
+entreprenörer och innovatörer.
+
+3
+00:00:07,490 --> 00:00:09,300
+Återigen, detta är Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Vi möttes i introduktionsvideon.
+
+5
+00:00:11,870 --> 00:00:15,120
+Jag hade nöjet och privilegiet att vara er ledande instruktör.
+
+6
+00:00:16,280 --> 00:00:19,670
+Som vi diskuterade, detta program är ett Coursera-
+
+7
+00:00:19,670 --> 00:00:21,900
+projektbaserat undervisande kurs.
+
+8
+00:00:21,900 --> 00:00:26,850
+Så vad det betyder är vi tillsammans kommer både att lära och göra.
+
+9
+00:00:26,850 --> 00:00:27,580
+Så låt oss börja jobba.
+
+10
+00:00:30,700 --> 00:00:34,320
+Startpunkten på vilken bra diskussion som helst när det gäller affärsmodellens utveckling är att
+
+11
+00:00:34,320 --> 00:00:37,389
+ha en delad förståelse för vad en affärsmodell är. 
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder och Yves Pigneur, författare av den bästsäljande boken
+
+13
+00:00:42,880 --> 00:00:47,800
+"The Business Model Generation", definierar affärsmodellen som logiken
+
+14
+00:00:47,800 --> 00:00:52,450
+i hur en organisation skapar, levererar och tar till vara på värde.
+
+15
+00:00:52,450 --> 00:00:54,920
+Låt mig upprepa det.
+
+16
+00:00:54,920 --> 00:00:59,810
+En affärsmodell är logiken i hur en organisation skapar,
+
+17
+00:00:59,810 --> 00:01:01,550
+levererar och tar till vara på värde.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex och Co tror på att en affärsmodell bäst kan beskrivas genom nio
+
+19
+00:01:08,750 --> 00:01:11,660
+grundläggande byggstenar som visar
+
+20
+00:01:11,660 --> 00:01:15,940
+logiken i hur ett företag tänker vinna kunder och tjäna pengar.
+
+21
+00:01:15,940 --> 00:01:19,520
+Så det är därför som de uppfann "business model canvas".
+
+22
+00:01:20,550 --> 00:01:26,230
+I den här modulen kommer vi att börja med en översikt av programmet och projektslutprodukterna.
+
+23
+00:01:26,230 --> 00:01:29,810
+Sedan kommer vi att tala kort och gott om de nio byggstenarna, och
+
+24
+00:01:29,810 --> 00:01:32,870
+vi avslutar med en förklaring av dina utsatta uppgifter.
+
+25
+00:01:35,170 --> 00:01:37,760
+Så låt oss börja med slutet i åtanke.
+
+26
+00:01:37,760 --> 00:01:40,510
+Låt oss tala om projektets slutprodukter.
+
+27
+00:01:40,510 --> 00:01:45,230
+När det här programmet är slut, kommer du att ha kunskapen och färdigheterna till att slutföra en
+
+28
+00:01:45,230 --> 00:01:50,260
+ensidig "business model canvas", vilket är ett krav på denna kurs på Coursera.
+
+29
+00:01:51,280 --> 00:01:57,660
+Och dessutom, en tio minuter lång videopresentation som förklarar din nya affärsmodell.
+
+30
+00:01:57,660 --> 00:02:01,680
+Det andra projektet är valfritt, men rekommenderas.
+
+31
+00:02:01,680 --> 00:02:04,940
+Och vi kommer att tala om dessa projekt mer under kursens gång.
+
+32
+00:02:08,720 --> 00:02:13,700
+Härnäst, tar vi en titt på processen vi kommer att använda för att göra slutprodukterna färdiga.
+
+33
+00:02:15,170 --> 00:02:18,110
+Innan vi ens börjar på steg 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+så kommer vi att identifiera utmaningen vi vill lösa eller adressera.
+
+35
+00:02:23,070 --> 00:02:27,880
+Med den utmaningen i åtanke, kommer steg 1 bli att välja en idé
+
+36
+00:02:27,880 --> 00:02:31,460
+som har de bästa chanserna att adressera utmaningen eller lösa problemet.
+
+37
+00:02:31,460 --> 00:02:35,550
+Men syftet med detta program är att använda vår erfarenhet och
+
+38
+00:02:35,550 --> 00:02:37,110
+intuition som bas för valet av idé.
+
+39
+00:02:38,250 --> 00:02:41,340
+Och snälla, kom ihåg att det kommer att vara hundratals eller
+
+40
+00:02:41,340 --> 00:02:44,510
+tusentals människor som också går denna kurs.
+
+41
+00:02:44,510 --> 00:02:46,990
+Om du vill hålla din idé konfidentiell,
+
+42
+00:02:46,990 --> 00:02:51,970
+så bör du välja en idé att öva på under kursen.
+
+43
+00:02:51,970 --> 00:02:52,870
+Vi överlåter det valet åt dig.
+
+44
+00:02:54,608 --> 00:02:57,746
+I steg 2, kommer vi att tillsammans bygga modellen,
+
+45
+00:02:57,746 --> 00:03:03,630
+i användande av "business model canvas" och dess nio byggstenar som vår guide.
+
+46
+00:03:03,630 --> 00:03:09,100
+Som tidigare nämnt, är detta ditt primära uppdrag.
+
+47
+00:03:09,100 --> 00:03:13,590
+Till sist, i steg 3, kommer vi att använda business model canvas för att
+
+48
+00:03:13,590 --> 00:03:18,180
+berätta historien om varför vår idé är viktig.
+
+49
+00:03:18,180 --> 00:03:20,790
+Hur id´een kommer att genomföras.
+
+50
+00:03:20,790 --> 00:03:26,750
+Och vilka resurser vi behöver för att transformera vår nya idé till en lönsam affär.
+
+51
+00:03:29,350 --> 00:03:31,930
+Ok, låt oss kortfattat gå igenom de nio byggstenarna.
+
+52
+00:03:36,050 --> 00:03:41,200
+Experter på affärsmodeller rekommenderar att vi börjar med segmentet kunder.
+
+53
+00:03:41,200 --> 00:03:45,220
+Så, tillsammans, kommer vi att identifiera och lista kundsegmenten.
+
+54
+00:03:45,220 --> 00:03:48,710
+Vanligtvis sträcker de sig mellan fem och sju segment.
+
+55
+00:03:48,710 --> 00:03:50,750
+Dock, för denna kurs syfte,
+
+56
+00:03:50,750 --> 00:03:53,930
+rekommenderar jag att du väljer endast ett kundsegment.
+
+57
+00:03:53,930 --> 00:03:56,450
+Som vi kommer att anväda till projektet business model canvas.
+
+58
+00:03:58,160 --> 00:04:01,720
+Byggsten nummer 2, värdeerbjudanden.
+
+59
+00:04:01,720 --> 00:04:05,220
+Det är bäst att komplettera denna byggsten härnäst.
+
+60
+00:04:05,220 --> 00:04:09,180
+Vi behöver avgöra till vilket värde vi kan skapa för att leverera
+
+61
+00:04:09,180 --> 00:04:12,590
+som kommer att vara viktigast för de kundsegment vi väljer.
+
+62
+00:04:14,360 --> 00:04:15,670
+Områden.
+
+63
+00:04:15,670 --> 00:04:18,560
+Vi behöver bestämma oss för hur vi vill kommunicera, och
+
+64
+00:04:18,560 --> 00:04:21,469
+leverera värdeförslagen till segmentet kunder.
+
+65
+00:04:24,050 --> 00:04:27,980
+Byggsten nummer 4, relationer till kunderna.
+
+66
+00:04:27,980 --> 00:04:29,750
+Dessa är viktiga.
+
+67
+00:04:29,750 --> 00:04:33,480
+Hur kan vi bäst skapa äkta relationer med kunderna och
+
+68
+00:04:33,480 --> 00:04:37,020
+strategiska kolleger som leder till djupa förtroenden och djup lojalitet.
+
+69
+00:04:39,200 --> 00:04:41,270
+Strömmar av intäkter.
+
+70
+00:04:41,270 --> 00:04:45,560
+Detta är vad som menas med att uppskatta värdet som vi skapr och levererar.
+
+71
+00:04:45,560 --> 00:04:48,460
+Hur tjänar vi en rimlig summa pengar för våra ansträngningar?
+
+72
+00:04:50,040 --> 00:04:52,830
+Byggsten nummer 6, viktiga resurser.
+
+73
+00:04:53,830 --> 00:04:57,010
+Den här byggstenen fokuserar på de tillgångar vi kommer att behöva
+
+74
+00:04:57,010 --> 00:04:59,880
+för att leverera värdet av propositionerna.
+
+75
+00:04:59,880 --> 00:05:03,300
+Viktiga resurser delas vanligtvis in i fyra kategorier,
+
+76
+00:05:03,300 --> 00:05:07,099
+fysisk, mänskliga, intellektuella och ekonomiska resurser.
+
+77
+00:05:09,810 --> 00:05:12,200
+Härnäst kommer viktiga aktiviteter.
+
+78
+00:05:12,200 --> 00:05:17,680
+Detta är de viktigaste åtgärder som ett företag tar för att bli framgångsrika.
+
+79
+00:05:17,680 --> 00:05:21,900
+Dessa aktiviteter inkluderar vanligen verksamhet, produktion, försäljning och
+
+80
+00:05:21,900 --> 00:05:24,340
+marknadsföring, och ekonomisk administration.
+
+81
+00:05:28,480 --> 00:05:30,240
+Viktiga partnerskap.
+
+82
+00:05:30,240 --> 00:05:33,030
+Denna byggsten är mycket viktig.
+
+83
+00:05:33,030 --> 00:05:38,270
+Partnerskap har på många sätt blivit en hörnsten i de flesta affärsmodeller.
+
+84
+00:05:38,270 --> 00:05:42,059
+Partnerskap inkluderar vanligen strategiska allianser mellan icke konkurrenskraftiga
+
+85
+00:05:43,090 --> 00:05:48,420
+samarbeten, eller nuförtiden medskapandet av värde med dina kunder.
+
+86
+00:05:51,010 --> 00:05:54,900
+Och sist men inte minst strukturen på kostnader.
+
+87
+00:05:54,900 --> 00:05:59,190
+Vi behöver identifiera alla omkostnader som kommer att involveras med skapande och
+
+88
+00:05:59,190 --> 00:06:03,880
+levererande av kundernas värdes proposition, som vi utlovar i vår affärsmodell.
+
+89
+00:06:06,793 --> 00:06:11,641
+Ok, låt oss nu tala om de uppgifter som du behöver utföra som
+
+90
+00:06:11,641 --> 00:06:12,921
+del av modul 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Först, under området diskussioner, blir du ombedd att besvara frågan,
+
+92
+00:06:17,710 --> 00:06:22,575
+vad är det viktigaste jag lärde mig av att titta på den animerade videon
+
+93
+00:06:22,575 --> 00:06:25,100
+"from Business Idea to Business Model"?
+
+94
+00:06:26,140 --> 00:06:30,410
+Återigen, den videon heter "From Business Idea to Business Model".
+
+95
+00:06:30,410 --> 00:06:36,850
+Denna video, precis som i de andra i en serie av sex, var producerat av företaget
+
+96
+00:06:36,850 --> 00:06:41,800
+och gjordes tillgängliga för oss genom generositeten hos "The Copemen Foundation".
+
+97
+00:06:41,800 --> 00:06:44,650
+Du kanske redan har genomfört uppgiften.
+
+98
+00:06:44,650 --> 00:06:48,120
+Om inte, gå tillbaka ett steg och titta på den videon och
+
+99
+00:06:48,120 --> 00:06:49,500
+svara på frågan: vad lärde jag mig. 
+
+100
+00:06:50,870 --> 00:06:57,110
+Härnäst är ditt uppdrag att brottas med vad jag kallar för applicerande uppgifter.
+
+101
+00:06:57,110 --> 00:07:00,810
+Uppgift nummer 1 är att identifiera din utmaning.
+
+102
+00:07:00,810 --> 00:07:03,260
+Vilken utmaning eller problem vill du ta dig an?
+
+103
+00:07:04,390 --> 00:07:08,840
+Och det är viktigt att komma ihåg att efterforskning berättar för oss
+
+104
+00:07:08,840 --> 00:07:11,460
+att världens mest framgångsrika entreprenörer och
+
+105
+00:07:11,460 --> 00:07:16,870
+innovatörer, vanligtvis väljer en utmaning som de känner djup passion för.
+
+106
+00:07:16,870 --> 00:07:19,710
+Så du borde fundera över det här stadiet, kanske till och med
+
+107
+00:07:19,710 --> 00:07:24,180
+trycka på pausknappen och tänka ut i några minuter vad det är du verkligen tror på?
+
+108
+00:07:24,180 --> 00:07:26,280
+Vilka utmaningar känner du verkligen för?
+
+109
+00:07:29,010 --> 00:07:31,310
+När du är klar med den uppgiften,
+
+110
+00:07:31,310 --> 00:07:35,260
+är uppdrag nummer 2 att skriva en förklaring av vad utmaningen är.
+
+111
+00:07:36,710 --> 00:07:42,130
+Du har ansvaret att skriva en kortfattad mening som beskriver din utmaning.
+
+112
+00:07:42,130 --> 00:07:45,210
+som kommer att guida dig när du konstruerar affärsmodell-tavlan.
+
+113
+00:07:46,540 --> 00:07:49,269
+Som jag rekommenderat tidigare så är syftet med denna kurs.
+
+114
+00:07:50,410 --> 00:07:53,930
+Jag skulle rekommendera att du fraserar utmaningens förklaring som en fråga,
+
+115
+00:07:53,930 --> 00:07:54,950
+till exempel hur kan vi?
+
+116
+00:07:54,950 --> 00:07:58,420
+Och jag kommer att ge dig ett exempel i nästa bild.
+
+117
+00:08:00,490 --> 00:08:04,420
+Och sedan i uppgift nummer 3 ska du identifiera din idé eller
+
+118
+00:08:04,420 --> 00:08:05,500
+din prototyps lösning.
+
+119
+00:08:05,500 --> 00:08:09,900
+För att följa syftet med denna kurs, var god använd din erfarenhet och
+
+120
+00:08:09,900 --> 00:08:12,619
+intuition till att välja en preliminär idé eller en lösning.
+
+121
+00:08:13,830 --> 00:08:17,970
+Men, som de flesta entreprenörer vet, i verkligheten kommer du förmodligen spendera
+
+122
+00:08:17,970 --> 00:08:22,750
+mycket tid på att göra fördjupningsarbeten innan du hittar din idé.
+
+123
+00:08:22,750 --> 00:08:24,220
+Men för att följa syftet med denna kurs,
+
+124
+00:08:24,220 --> 00:08:26,630
+väljer du den idé du tror kommer att fungera bäst.
+
+125
+00:08:33,360 --> 00:08:37,855
+Eftersom du måste slutföra ett projekt som en del av denna Coursera kurs,
+
+126
+00:08:37,855 --> 00:08:41,340
+så tänkte jag att det skulle bara vara rättvist att jag slutförde ett projekt också.
+
+127
+00:08:42,980 --> 00:08:46,190
+Som jag nämnde i introduktionsvideon,
+
+128
+00:08:46,190 --> 00:08:51,210
+så har Kennedy State Universitet där jag arbetar 34000 studenter och
+
+129
+00:08:51,210 --> 00:08:54,470
+vi är ett av de snabbast växande universiteten i USA.
+
+130
+00:08:56,350 --> 00:08:58,520
+Vad känner vi passionerat för?
+
+131
+00:08:58,520 --> 00:09:04,120
+Vår passion är att ge studenter praktisk arbetsfärdig kunskap och 
+
+132
+00:09:04,120 --> 00:09:04,930
+färdigheter.
+
+133
+00:09:06,790 --> 00:09:07,720
+Vad är vår utmaning?
+
+134
+00:09:08,980 --> 00:09:13,729
+Med så många studenter och ett begränsat antal yrkesvägledare på campus,
+
+135
+00:09:15,020 --> 00:09:20,190
+hur kan vi effektivt hjälpa 34000 studenter att
+
+136
+00:09:20,190 --> 00:09:23,220
+varje år finna det jobb och den karriär de drömmer om?
+
+137
+00:09:26,420 --> 00:09:28,410
+Vad är vår huvudsakliga idé?
+
+138
+00:09:29,800 --> 00:09:34,990
+Det finns ett team hos oss som vill utveckla ett Karriär Beredskap Program som levererar
+
+139
+00:09:34,990 --> 00:09:40,190
+efterforskade validerade karriärplanerings -kunskaper och färdigheter, under användning av en innovativ
+
+140
+00:09:40,190 --> 00:09:46,070
+gamification plattform som också inkluderar tillgång till karriär-coacher.
+
+141
+00:09:46,070 --> 00:09:47,400
+Det är vår huvudsakliga idé.
+
+142
+00:09:49,960 --> 00:09:52,560
+Ok, nu är det din tur.
+
+143
+00:09:52,560 --> 00:09:56,550
+I nästa sektion kallad "peer review"(recension av kollegor), är din uppgift att
+
+144
+00:09:56,550 --> 00:10:00,850
+skriva ett uttalande om din utmaning, och kom ihåg att som del av detta program,
+
+145
+00:10:00,850 --> 00:10:03,440
+kommer ditt uttalande om utmaningen att vara tillgänglig för peer review.
+
+146
+00:10:04,570 --> 00:10:09,235
+Så lycka till, och vi återses igen i början av modul 2.

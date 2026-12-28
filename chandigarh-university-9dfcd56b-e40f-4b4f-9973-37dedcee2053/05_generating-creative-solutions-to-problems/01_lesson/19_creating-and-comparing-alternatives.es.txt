@@ -1,0 +1,110 @@
+En este vídeo me gustaría hablar sobre el
+poder de crear y comparar alternativas. Para ello, voy a compartir unas
+investigaciones que Steven Dow hizo como estudiante de post-doctorado
+conmigo en la universidad de Stanford. Cuando estás diseñado,
+¿tiene más sentido ir por la calidad e intentar crear el mejor diseño posible? ¿O tiene más sentido ir primero por la
+cantidad para intentar aprender y entender? Bayles y Orland cuentan una historia
+sobre un maestro de arte que divide la clase a la mitad; le dice
+a una mitad de la clase, "Ustedes serán calificados exclusivamente
+por la calidad de la mejor cosa que creen". Le dice luego a la otra
+mitad de la clase, "Ustedes serán calificados por
+la cantidad de cosas que creen; no importa lo bueno que sea;
+lo único que importa es cuánto hagan". Lo que este profesor descubrió fue que
+mientras el grupo de cantidad produjo montañas de trabajo y
+aprendió de sus errores, el grupo de calidad se sentó
+a buscar teorías y al final del día no tenía más que demostrar por su
+esfuerzo que vastas teorías y barro seco. La intuición es que la producción rápida
+de muchas alternativas tiene mucho valor. Para explorar esto, Steven y yo pedimos la
+creación de dispositivos de caída de huevos. Tal vez hiciste algo similar en el colegio. Si no lo has hecho, es muy divertido,
+y te sugiero intentarlo. Un dispositivo de caída de huevo es un artefacto que protege al huevo
+de una caída. Aquí tiramos uno desde la ventana de mi oficina en el tercer piso
+y, como puedes ver, el huevo sobrevive. Dejamos que las personas crearan sus propios
+diseños y crearon muchos diferentes. Tuvieron buenas y malas ideas, soluciones
+creativas y otras sin mucha imaginación. Algo muy interesante es que,
+comúnmente, la gente suele escoger una idea al principio y apegarse
+a ella aunque sea perjudicial. Aquí hay un par de participantes
+hablando de esa experiencia: >> No, no sé; por alguna razón esta
+es... esta parece ser la única idea, porque tiene que haber una plataforma
+y un buen colchón, si es posible, con los materiales. Yo... no veo
+ninguna otra manera. >> Yo no soy muy bueno para
+pensar con originalidad, así que solo tuve una idea e iba
+a tratar de hacerla funcionar. >> Como que me quedé con la idea del
+paracaídas desde el principio. Así que... >> Este es el mejor diseño. >> Lo que vimos es un ejemplo de lo que
+Karl Duncker llama "fijación funcional". En varios experimentos que dirigió en los
+40, le dio a la gente tareas como esta: "Une la vela a la pared de tal forma que
+nada de la cera gotee en la mesa". El diez o veinte por ciento de la gente
+descubrió cómo hacerlo. Toma un momento y mira si puedes
+descubrir cómo hacerlo. La solución--como algunos descubrieron
+y apuesto a que muchos otros no-- es tomar la caja que guarda las tachuelas
+y usarla como el contenedor para la vela. Eso va a evitar que la cera
+gotee en la mesa. Lo interesante de esto es que, como las
+tachuelas están en la caja, no vemos la caja. Si le das a la gente la misma tarea pero
+las tachuelas están fuera de la caja, de repente la caja obviamente
+se transforma en un recurso, y casi todos resuelven
+correctamente ese problema. Así que Stephen y yo intentamos
+averiguar si podíamos aumentar el proceso de diseño de la gente
+para que exploraran más alternativas. Una de las cosas que hicimos fue forzar
+a la gente a crear múltiples alternativas en paralelo. A esto le llamamos
+'prototipos en paralelo'. En este estudio en particular la gente
+tenía que diseñar anuncios gráficos para la web. Pusimos a la gente
+en una de dos condiciones: en la condición en serie había que crear
+seis prototipos de forma iterativa de principio a fin; en la condición en paralelo
+había que crear 3 alternativas, recibir críticas, crear dos más, recibir más críticas,
+y, por último, crear el prototipo final. Debo aclarar que el tiempo disponible
+era exactamente el mismo para las dos condiciones y que en ambas la gente recibió
+exactamente la misma cantidad de comentarios. La única diferencia es cuándo
+y cómo lo consiguieron. De nuevo, la gente crea todo tipo de cosas:
+ideas creativas e ideas de calidad inferior, bien y mal ejecutadas, y, en general,
+podemos medirlas usando análisis web: el porcentaje de clics que la gente
+hizo en estos anuncios. En los últimos años, hemos ejecutado
+millones de anuncios en la red. Y lo que vemos, en general, es que los
+participantes que diseñaron en paralelo --quienes fueron forzados a crear múltiples
+alternativas en paralelo--tuvieron un porcentaje de clics más alto. Estos anuncios
+tuvieron más clics que los anuncios que los de la condición en serie. Y no solo
+eso, la gente que hizo clic en esos anuncios pasó mucho tiempo
+visitando el sitio web. Esto nos indica que estamos llegando
+a la gente correcta con esos anuncios. También usamos expertos, tanto profesionales
+de la publicidad como clientes del sitio web para evaluar la calidad de los
+anuncios; los expertos también evaluaron mejor los anuncios creados en paralelo.
+Después evaluamos la diversidad de los anuncios a través de muchos usuarios en
+línea. Y vimos que los anuncios en paralelo también son más diversos. ¿Por qué un
+enfoque paralelo da mejores resultados? Creo que una de las cosas importantes
+es que crear alternativas en paralelo permite separar tu ego
+de la cosa que estás creando. Si solo tengo una idea y tú la criticas, voy
+a pensar que me estás criticando a mí. Mientras que si tengo varias ideas diferentes
+y recibo críticas de cada una de ellas, puedo ver que la crítica es sobre las ideas
+y no un referéndum de mi persona. Además, al crear múltiples alternativas,
+la gente automáticamente se inspira a comparar lo que ha creado e intentar
+transferir lo aprendido en un diseño a otros. Y vemos esta transferencia en
+una amplia variedad de dominios. Por ejemplo, en la investigación de Dedre
+Gentner sobre negociación empresarial, los participantes leyeron
+casos de escuelas de negocios: algunos leyeron los casos uno a la vez
+y pensaron en cada uno individualmente; otros leyeron dos casos
+a la vez y los compararon. Lo que descubrió fue que hacer
+que la gente comparara dos casos para poder contrastarlos y
+encontrar las similitudes producía tres veces más sabiduría de esos casos y les permitía
+transferirla a otras negociaciones. Lo que vimos es que posiblemente
+hay algunos grandes beneficios de crear múltiples alternativas, especialmente
+para los equipos de diseño y no solo para el trabajo individual. El siguiente
+experimento que hicimos fue sobre compartir múltiples alternativas. Era la misma
+idea básica pero con un condición más. La gente tenía que crear
+y compartir múltiples diseños. O crear múltiples alternativas
+y compartir la mejor. O crear y compartir solo una. Los participantes crearon
+muchos diseños diferentes. Lo que puedes ver es que
+la condición de alternativas múltiples drásticamente supera
+a las otras dos condiciones. Ser capaces de crear y compartir varios
+diseños tiene beneficios especialmente significativos para los equipos.
+Y hay varias razones para esto. Me gustaría puntualizar una en particular:
+la mayor compenetración del grupo. Le preguntamos a la gente qué opinaba
+de su compañero de equipo, tanto antes como después del trabajo. En la condición de
+compartir solo un diseño, la gente tenía peor opinión de su compañero. Esta opción
+puede crear enemistad y hostilidad entre compañeros de equipo. Por otra parte,
+crear y compartir múltiples diseños hizo que la gente se sintiera mejor sobre sus
+compañeros. Un beneficio importante de compartir múltiples diseños con usuarios
+y con diseñadores es que las alternativas crean un vocabulario para hablar sobre
+el espacio de posibilidades. Como Tohidi y sus colegas han demostrado, esto podría
+ser especialmente valioso para los usuarios porque los usuarios no conocen el espacio
+de diseños posibles. Tener múltiples alternativas crea este vocabulario. Espero
+que la clase de hoy te haya dado las herramientas conceptuales de por qué es
+valioso crear muchas alternativas diferentes. Y espero que esto sea realmente útil
+para ti en tus proyectos de diseño. Nos vemos la próxima vez.

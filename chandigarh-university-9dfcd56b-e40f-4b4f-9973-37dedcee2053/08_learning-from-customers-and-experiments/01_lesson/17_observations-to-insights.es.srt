@@ -1,0 +1,411 @@
+1
+00:00:00,000 --> 00:00:08,599
+[MÚSICA]
+
+2
+00:00:08,599 --> 00:00:12,027
+En este vídeo, vamos a centrarnos en el papel de las observaciones y
+
+3
+00:00:12,027 --> 00:00:14,340
+la traducción de las mismas en insights.
+
+4
+00:00:14,340 --> 00:00:18,910
+Pues bien, abordemos primero cuál es la diferencia entre una observación y un insight.
+
+5
+00:00:18,910 --> 00:00:22,360
+Una vez que haya llevado a cabo su investigación de campo en contexto, necesitará reunir
+
+6
+00:00:22,360 --> 00:00:26,590
+las distintas observaciones de lo que vio y oyó y darle sentido a todo ello.
+
+7
+00:00:26,590 --> 00:00:28,710
+Una observación es simplemente eso.
+
+8
+00:00:28,710 --> 00:00:30,530
+Lo que vio y oyó.
+
+9
+00:00:30,530 --> 00:00:33,940
+En otras palabras, la observación es un hecho.
+
+10
+00:00:33,940 --> 00:00:38,590
+Así, por ejemplo, los clientes de comida rápida tiran toda su basura en el mismo
+
+11
+00:00:38,590 --> 00:00:42,330
+cubo a pesar de la presencia de un cubo de reciclaje.
+
+12
+00:00:42,330 --> 00:00:43,940
+Eso es una observación.
+
+13
+00:00:43,940 --> 00:00:46,780
+Los insights son, por otro lado, el porqué emocional.
+
+14
+00:00:46,780 --> 00:00:49,980
+Cubren la observación de significado.
+
+15
+00:00:49,980 --> 00:00:54,070
+Un ejemplo de insight sería, la falta de claridad sobre qué hacer
+
+16
+00:00:54,070 --> 00:00:58,630
+con los distintos tipos de basura hace que el cliente de comida rápida se sienta desamparado, y
+
+17
+00:00:58,630 --> 00:01:00,920
+cómo participar en los programas de reciclaje.
+
+18
+00:01:01,980 --> 00:01:06,350
+Es importante tener en cuenta que las observaciones sólo son tan valiosas
+
+19
+00:01:06,350 --> 00:01:09,310
+como los insights que se puedan extraer de ellas.
+
+20
+00:01:09,310 --> 00:01:13,250
+El innovador del diseño debe tomar esas observaciones y enmarcarlas en una narrativa que sea a la vez práctica e inspiradora.
+
+21
+00:01:13,250 --> 00:01:17,020
+¿Cómo podemos lograrlo?
+
+22
+00:01:17,020 --> 00:01:19,390
+Le recomendamos que organice sus observaciones en cubos temáticos.
+
+23
+00:01:19,390 --> 00:01:23,500
+¿Cuáles son los patrones que observa?
+
+24
+00:01:23,500 --> 00:01:25,057
+¿Existen temas coherentes que surjan de los usuarios?
+
+25
+00:01:25,057 --> 00:01:28,020
+Aquí tiene siete de los temas más comunes y útiles que puede utilizar.
+
+26
+00:01:29,150 --> 00:01:32,910
+No hay un orden o preferencia en particular.
+
+27
+00:01:32,910 --> 00:01:35,490
+Modos de comportamiento.
+
+28
+00:01:35,490 --> 00:01:37,170
+Son las formas de ver o hacer dentro de una experiencia.
+
+29
+00:01:37,170 --> 00:01:40,540
+Por ejemplo, cuando se conduce un coche se puede estar en un modo apresurado,
+
+30
+00:01:40,540 --> 00:01:45,210
+un modo relajado o un modo multitarea.
+
+31
+00:01:45,210 --> 00:01:47,557
+Las estrategias son formas de resolver un problema.
+
+32
+00:01:48,700 --> 00:01:51,950
+Por ejemplo, coger el desayuno para comerlo en el coche y ahorrar tiempo.
+
+33
+00:01:51,950 --> 00:01:55,660
+Las actividades son lo que la gente hace para alcanzar un objetivo deseado.
+
+34
+00:01:56,790 --> 00:02:00,290
+Por ejemplo, para tener la cena en la mesa,
+
+35
+00:02:00,290 --> 00:02:02,870
+las actividades pueden incluir hacer la lista de la compra.
+
+36
+00:02:02,870 --> 00:02:05,658
+Comprar, preparar la comida,
+
+37
+00:02:05,658 --> 00:02:09,130
+poner la mesa, negociar los horarios familiares, y la lista continúa.
+
+38
+00:02:09,130 --> 00:02:13,970
+Los valores indican lo que la gente quiere de una experiencia.
+
+39
+00:02:15,040 --> 00:02:19,530
+Por ejemplo, volvamos a la cena.
+
+40
+00:02:19,530 --> 00:02:22,080
+Estos valores pueden incluir la salud, la unión, la alegría.
+
+41
+00:02:22,080 --> 00:02:26,020
+Las etapas de la vida son puntos de inflexión importantes en la vida de una persona, como el matrimonio,
+
+42
+00:02:27,050 --> 00:02:31,296
+un bebé, un ascenso.
+
+43
+00:02:31,296 --> 00:02:34,660
+Los puntos de dolor son problemas o frustraciones que experimentan las personas.
+
+44
+00:02:34,660 --> 00:02:39,530
+Por ejemplo, la falta de un toque personal en una experiencia de servicio podría ser,
+
+45
+00:02:39,530 --> 00:02:44,210
+facturar el equipaje, esperar en una cola interminable y empleados desinformados.
+
+46
+00:02:45,220 --> 00:02:50,400
+Los pasos del proceso son las acciones discretas que realizan las personas para lograr un objetivo.
+
+47
+00:02:51,880 --> 00:02:56,740
+Por ejemplo, buscar opciones, añadir cosas a la cesta de la compra en línea,
+
+48
+00:02:56,740 --> 00:03:01,790
+realizar el pedido, introducir la información de pago y realizar el seguimiento del paquete.
+
+49
+00:03:01,790 --> 00:03:06,720
+A continuación, veamos un par de ejemplos,
+
+50
+00:03:06,720 --> 00:03:08,590
+y deconstruyamos cómo pasamos de la observación a la comprensión
+
+51
+00:03:08,590 --> 00:03:12,980
+utilizando un tema concreto para ayudar a enmarcar nuestras conclusiones.
+
+52
+00:03:12,980 --> 00:03:16,660
+Ejemplo uno, teníamos un proyecto de equipo para desarrollar nuevos productos
+
+53
+00:03:16,660 --> 00:03:21,920
+para ayudar a las personas enfermas de resfriado común.
+
+54
+00:03:21,920 --> 00:03:24,740
+El tema que utilizamos fueron los pasos del proceso, o
+
+55
+00:03:24,740 --> 00:03:27,090
+los pasos que sigue la gente para lograr un objetivo.
+
+56
+00:03:27,090 --> 00:03:29,790
+Y pensamos en la experiencia de principio a fin de un resfriado común.
+
+57
+00:03:30,970 --> 00:03:34,800
+Lo que observamos es que tener un resfriado consta de muchas etapas, incluido el diagnóstico,
+
+58
+00:03:34,800 --> 00:03:40,830
+la negación, si realmente está enfermo, y
+
+59
+00:03:40,830 --> 00:03:43,410
+la adopción de medidas para aliviar los síntomas y así poder ignorar el resfriado.
+
+60
+00:03:43,410 --> 00:03:47,860
+Combinando esto con otras observaciones que tuvimos de individuos en distintos momentos
+
+61
+00:03:47,860 --> 00:03:52,670
+durante la experiencia de un resfriado nos llevó al desarrollo de la siguiente idea.
+
+62
+00:03:52,670 --> 00:03:57,310
+La experiencia de la gente con un resfriado consta de cuatro pasos discretos que
+
+63
+00:03:57,310 --> 00:04:01,670
+tienen cada uno sus propias necesidades y comportamientos.
+
+64
+00:04:01,670 --> 00:04:04,840
+Ejemplo dos, el reto de
+
+65
+00:04:04,840 --> 00:04:07,410
+este proyecto era el desarrollo de nuevos productos de limpieza para la limpieza del hogar.
+
+66
+00:04:07,410 --> 00:04:11,630
+El tema que utilizamos fueron las estrategias, o
+
+67
+00:04:11,630 --> 00:04:14,840
+las diferentes formas que utiliza la gente para resolver un problema.
+
+68
+00:04:14,840 --> 00:04:17,170
+Y pensamos en la experiencia y los retos de la limpieza del hogar.
+
+69
+00:04:18,640 --> 00:04:22,400
+Lo que observamos.
+
+70
+00:04:22,400 --> 00:04:24,320
+Durante el transcurso del día la gente utilizaba cosas como trapos de cocina y
+
+71
+00:04:24,320 --> 00:04:28,130
+toallas de papel para ocuparse de los pequeños desaguisados a medida que se producían.
+
+72
+00:04:28,130 --> 00:04:32,210
+Los productos de limpieza se utilizaban más para eventos planificados, lo que nos llevó a la conclusión.
+
+73
+00:04:32,210 --> 00:04:38,150
+La gente carece de herramientas de productos para apoyar la limpieza oportunista o
+
+74
+00:04:38,150 --> 00:04:42,560
+no planificada, que se produce con mucha más frecuencia que la limpieza planificada.
+
+75
+00:04:42,560 --> 00:04:47,650
+Utilizando la estructura de los temas, los innovadores del diseño pueden desarrollar constructivamente
+
+76
+00:04:47,650 --> 00:04:52,050
+insights de una forma enraizada en verdades observacionales.
+
+77
+00:04:52,050 --> 00:04:56,190
+A las que el equipo siempre puede volver y referirse si es necesario.
+
+78
+00:04:56,190 --> 00:04:59,190
+Tenga en cuenta que aún no se nos han ocurrido soluciones.
+
+79
+00:05:00,590 --> 00:05:03,720
+Los insights simplemente eliminan una rica área de oportunidad
+
+80
+00:05:03,720 --> 00:05:07,540
+que se convierte en el trampolín para la ideación.
+
+81
+00:05:07,540 --> 00:05:10,430
+Escribir insights de calidad puede ser todo un reto, y
+
+82
+00:05:10,430 --> 00:05:12,910
+Martha Cotton va a hablar de las características de un buen insight.
+
+83
+00:05:12,910 --> 00:05:17,760
+</p> <p>Así que ahora vamos a considerar qué es exactamente lo que hace que un insight sea bueno.
+
+84
+00:05:17,760 --> 00:05:21,360
+Sabiendo que parte de su trabajo es curar las observaciones y
+
+85
+00:05:21,360 --> 00:05:24,760
+sintetizar los hechos en narrativas convincentes e
+
+86
+00:05:24,760 --> 00:05:26,980
+intuitivas, debe tener en cuenta que esas narrativas son su insight.
+
+87
+00:05:26,980 --> 00:05:31,480
+Y deben ser convincentes en varios niveles diferentes.
+
+88
+00:05:31,480 --> 00:05:34,890
+Un marco para
+
+89
+00:05:34,890 --> 00:05:35,740
+el desarrollo de su perspicacia narrativa sería el sencillo acrónimo IRA.
+
+90
+00:05:35,740 --> 00:05:40,170
+Es realmente muy práctico.
+
+91
+00:05:40,170 --> 00:05:41,740
+I, significa interesante.
+
+92
+00:05:41,740 --> 00:05:43,800
+¿Llama la atención y reúne al equipo?
+
+93
+00:05:43,800 --> 00:05:45,790
+R, significa relevante.
+
+94
+00:05:47,050 --> 00:05:48,590
+¿Conecta con el usuario?
+
+95
+00:05:48,590 --> 00:05:50,680
+Y A, significa procesable.
+
+96
+00:05:50,680 --> 00:05:52,660
+¿Es generativo, con respecto al desarrollo de soluciones?
+
+97
+00:05:52,660 --> 00:05:56,310
+Recuerde, un insight sólido es una herramienta.
+
+98
+00:05:56,310 --> 00:05:59,650
+Ilumina una nueva visión sobre un fenómeno previamente no descubierto o
+
+99
+00:05:59,650 --> 00:06:03,057
+insuficientemente comprendido, y apunta a una clara oportunidad.
+
+100
+00:06:07,617 --> 00:06:11,020
+Ahora que ya sabe cómo traducir sus observaciones e insights.
+
+101
+00:06:11,020 --> 00:06:12,108
+En el siguiente vídeo,
+
+102
+00:06:12,108 --> 00:06:15,919
+discutiremos cómo generar ideas convincentes a partir de esos insights.
+
+103
+00:06:15,919 --> 00:06:22,339
+[MÚSICA]

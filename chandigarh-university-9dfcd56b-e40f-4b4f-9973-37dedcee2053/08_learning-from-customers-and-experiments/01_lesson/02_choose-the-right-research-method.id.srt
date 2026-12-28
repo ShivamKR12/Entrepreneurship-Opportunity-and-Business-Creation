@@ -1,0 +1,535 @@
+1
+00:00:00,470 --> 00:00:03,390
+Hai, lagi. Sekarang setelah Anda tahu
+
+2
+00:00:03,390 --> 00:00:05,445
+apa yang terlibat dalam penelitian pengguna,
+
+3
+00:00:05,445 --> 00:00:08,055
+mari kita bicara tentang metode penelitian pengguna.
+
+4
+00:00:08,055 --> 00:00:12,145
+Istilah metode mengacu pada bagaimana Anda menyelesaikan penelitian.
+
+5
+00:00:12,145 --> 00:00:14,580
+Ada banyak cara berbeda
+
+6
+00:00:14,580 --> 00:00:16,680
+untuk mendapatkan jawaban yang kami butuhkan dari pengguna,
+
+7
+00:00:16,680 --> 00:00:18,840
+dan Anda akan memutuskan metode penelitian mana yang akan
+
+8
+00:00:18,840 --> 00:00:21,855
+digunakan berdasarkan pertanyaan yang perlu Anda jawab.
+
+9
+00:00:21,855 --> 00:00:24,600
+Setiap metode memiliki sisi positif dan negatif,
+
+10
+00:00:24,600 --> 00:00:26,000
+yang akan kita bahas dalam video lain.
+
+11
+00:00:27,000 --> 00:00:29,190
+Sebelum kita terjun ke setiap metode penelitian,
+
+12
+00:00:29,190 --> 00:00:30,825
+mari kita bahas dasar-dasarnya.
+
+13
+00:00:30,825 --> 00:00:34,385
+Ada dua cara kami mengkategorikan metode penelitian.
+
+14
+00:00:34,385 --> 00:00:38,255
+Cara pertama didasarkan pada siapa yang melakukan penelitian.
+
+15
+00:00:38,255 --> 00:00:42,065
+Cara kedua didasarkan pada jenis data yang dikumpulkan.
+
+16
+00:00:42,065 --> 00:00:45,890
+Jadi pertama-tama, mari kita pikirkan siapa yang melakukan penelitian.
+
+17
+00:00:45,890 --> 00:00:49,810
+Penelitian utama adalah penelitian yang Anda lakukan sendiri.
+
+18
+00:00:49,810 --> 00:00:52,715
+Misalnya, Anda dapat mewawancarai pengguna,
+
+19
+00:00:52,715 --> 00:00:54,650
+survei pengguna, atau melakukan
+
+20
+00:00:54,650 --> 00:00:57,740
+studi kegunaan untuk mendengar dari pengguna secara langsung.
+
+21
+00:00:57,740 --> 00:01:00,590
+Penelitian sekunder adalah penelitian yang menggunakan
+
+22
+00:01:00,590 --> 00:01:03,745
+informasi yang telah disatukan orang lain.
+
+23
+00:01:03,745 --> 00:01:06,290
+Penelitian sekunder dapat berupa informasi
+
+24
+00:01:06,290 --> 00:01:08,885
+dari buku, artikel, atau jurnal.
+
+25
+00:01:08,885 --> 00:01:11,210
+Anda mungkin pernah melakukan penelitian sekunder
+
+26
+00:01:11,210 --> 00:01:13,205
+sebelumnya dan bahkan tidak menyadarinya.
+
+27
+00:01:13,205 --> 00:01:15,500
+Tahukah Anda mencari statistik
+
+28
+00:01:15,500 --> 00:01:18,320
+tim olahraga dianggap sebagai riset sekunder?
+
+29
+00:01:18,320 --> 00:01:20,825
+Sebagian besar waktu, riset sekunder
+
+30
+00:01:20,825 --> 00:01:22,535
+dilakukan pada awal
+
+31
+00:01:22,535 --> 00:01:24,545
+siklus pengembangan produk,
+
+32
+00:01:24,545 --> 00:01:26,960
+sebelum proses memunculkan ide terjadi.
+
+33
+00:01:26,960 --> 00:01:29,420
+Penelitian sekunder sering dilakukan oleh
+
+34
+00:01:29,420 --> 00:01:31,895
+lead produk, bukan desainer UX.
+
+35
+00:01:31,895 --> 00:01:33,800
+Tetapi wawasan yang mereka bagikan dapat membantu
+
+36
+00:01:33,800 --> 00:01:35,510
+Anda membuat alasan yang lebih kuat untuk
+
+37
+00:01:35,510 --> 00:01:39,725
+pilihan desain Anda dan mendapatkan lebih banyak empati untuk pengguna Anda.
+
+38
+00:01:39,725 --> 00:01:42,545
+Cara lain untuk mengkategorikan metode penelitian
+
+39
+00:01:42,545 --> 00:01:45,455
+adalah dengan memikirkan jenis data yang dikumpulkan.
+
+40
+00:01:45,455 --> 00:01:47,210
+Data dapat dikumpulkan melalui
+
+41
+00:01:47,210 --> 00:01:50,065
+penelitian kualitatif atau kuantitatif.
+
+42
+00:01:50,065 --> 00:01:52,340
+Penelitian kuantitatif berfokus pada
+
+43
+00:01:52,340 --> 00:01:55,445
+data yang dapat dikumpulkan dengan menghitung atau mengukur.
+
+44
+00:01:55,445 --> 00:01:58,700
+Penelitian kuantitatif sering didasarkan pada survei
+
+45
+00:01:58,700 --> 00:02:01,990
+kelompok besar orang menggunakan jawaban numerik.
+
+46
+00:02:01,990 --> 00:02:05,195
+Jenis penelitian ini sering menjawab pertanyaan seperti:
+
+47
+00:02:05,195 --> 00:02:07,685
+Berapa banyak? Berapa banyak?
+
+48
+00:02:07,685 --> 00:02:09,770
+Jika Anda ingin tahu bagaimana sebagian besar
+
+49
+00:02:09,770 --> 00:02:11,915
+pengguna mengalami suatu produk,
+
+50
+00:02:11,915 --> 00:02:13,760
+Anda harus menggunakan riset kuantitatif.
+
+51
+00:02:14,760 --> 00:02:17,090
+Di sisi lain, riset ku
+
+52
+00:02:17,090 --> 00:02:19,360
+alitatif berfokus pada pengamatan.
+
+53
+00:02:19,360 --> 00:02:22,880
+Penelitian kualitatif sering didasarkan pada wawancara,
+
+54
+00:02:22,880 --> 00:02:24,770
+di mana kami fokus pada jumlah
+
+55
+00:02:24,770 --> 00:02:28,430
+pengguna yang lebih kecil dan memahami kebutuhan mereka secara lebih rinci.
+
+56
+00:02:28,430 --> 00:02:32,140
+Jenis penelitian ini menjawab pertanyaan seperti: Mengapa?
+
+57
+00:02:32,140 --> 00:02:34,095
+Atau, bagaimana ini bisa terjadi?
+
+58
+00:02:34,095 --> 00:02:36,590
+Jika Anda ingin tahu mengapa pengguna memiliki
+
+59
+00:02:36,590 --> 00:02:40,130
+pengalaman buruk dengan produk Anda dan bagaimana memperbaikinya,
+
+60
+00:02:40,130 --> 00:02:42,340
+Anda harus menggunakan riset kualitatif.
+
+61
+00:02:42,340 --> 00:02:44,944
+Berikut cara cepat untuk mengingat perbedaannya.
+
+62
+00:02:44,944 --> 00:02:47,350
+Penelitian kuantitatif memberi Anda “apa”
+
+63
+00:02:47,350 --> 00:02:50,545
+dan riset kualitatif memberi Anda “mengapa.”
+
+64
+00:02:50,545 --> 00:02:52,490
+Sekarang setelah Anda mengetahui dasar-dasar
+
+65
+00:02:52,490 --> 00:02:54,335
+bagaimana kami mengkategorikan penelitian,
+
+66
+00:02:54,335 --> 00:02:57,350
+inilah saatnya untuk menyelami beberapa metode penelitian umum.
+
+67
+00:02:57,350 --> 00:02:59,260
+Mari kita mulai dengan wawancara.
+
+68
+00:02:59,260 --> 00:03:02,030
+Wawancara adalah metode penelitian yang digunakan untuk
+
+69
+00:03:02,030 --> 00:03:05,494
+mengumpulkan informasi mendalam tentang pendapat,
+
+70
+00:03:05,494 --> 00:03:08,610
+pikiran, pengalaman, dan perasaan orang.
+
+71
+00:03:08,610 --> 00:03:10,850
+Wawancara biasanya dilakukan secara
+
+72
+00:03:10,850 --> 00:03:13,055
+langsung dan mencakup serangkaian
+
+73
+00:03:13,055 --> 00:03:15,440
+pertanyaan terbuka di mana peneliti
+
+74
+00:03:15,440 --> 00:03:18,040
+bertanya kepada pengguna tentang pengalaman mereka.
+
+75
+00:03:18,040 --> 00:03:20,150
+Gunakan wawancara ketika pertanyaan Anda
+
+76
+00:03:20,150 --> 00:03:22,420
+membutuhkan tanggapan terperinci.
+
+77
+00:03:22,420 --> 00:03:24,470
+Misalnya, dapatkah Anda
+
+78
+00:03:24,470 --> 00:03:26,825
+melihat perbedaan antara kedua pertanyaan ini?
+
+79
+00:03:26,825 --> 00:03:28,894
+Bagaimana Anda menilai pengalaman Anda
+
+80
+00:03:28,894 --> 00:03:31,310
+menggunakan aplikasi pada skala 1-10?
+
+81
+00:03:31,310 --> 00:03:35,140
+Versus, bagaimana pengalaman Anda menggunakan aplikasi?
+
+82
+00:03:35,140 --> 00:03:37,730
+Pertanyaan kedua terbuka dan
+
+83
+00:03:37,730 --> 00:03:40,520
+memungkinkan pengguna untuk berbagi lebih banyak tentang pengalaman mereka.
+
+84
+00:03:41,520 --> 00:03:43,185
+Selanjutnya, survei.
+
+85
+00:03:43,185 --> 00:03:46,490
+Survei adalah kegiatan di mana banyak orang dit
+
+86
+00:03:46,490 --> 00:03:48,440
+anyai pertanyaan yang sama untuk
+
+87
+00:03:48,440 --> 00:03:51,685
+memahami apa yang kebanyakan orang pikirkan tentang suatu produk.
+
+88
+00:03:51,685 --> 00:03:53,690
+Survei memungkinkan kita mendengar dari
+
+89
+00:03:53,690 --> 00:03:57,125
+jumlah pengguna yang lebih besar daripada yang kita bisa selama wawancara.
+
+90
+00:03:57,125 --> 00:03:59,020
+Survei mencakup campuran
+
+91
+00:03:59,020 --> 00:04:01,900
+pertanyaan kuantitatif dan kualitatif.
+
+92
+00:04:01,900 --> 00:04:04,570
+Survei paling berguna setelah Anda memiliki
+
+93
+00:04:04,570 --> 00:04:07,030
+beberapa pemahaman awal tentang masalah pengguna
+
+94
+00:04:07,030 --> 00:04:09,070
+dan ingin memperkokoh
+
+95
+00:04:09,070 --> 00:04:12,305
+itu dengan mensurvei jumlah orang yang lebih besar.
+
+96
+00:04:12,305 --> 00:04:15,880
+Akhirnya, mari kita bicara tentang studi kegunaan.
+
+97
+00:04:15,880 --> 00:04:18,850
+Studi Ketergunaan adalah teknik yang membantu
+
+98
+00:04:18,850 --> 00:04:22,015
+kami mengevaluasi suatu produk dengan mengujinya pada pengguna.
+
+99
+00:04:22,015 --> 00:04:25,210
+Tujuan dari studi kegunaan adalah untuk
+
+100
+00:04:25,210 --> 00:04:26,350
+mengidentifikasi titik sakit yang di
+
+101
+00:04:26,350 --> 00:04:29,320
+alami pengguna dengan prototipe yang berbeda
+
+102
+00:04:29,320 --> 00:04:30,865
+, sehingga masalah dapat
+
+103
+00:04:30,865 --> 00:04:33,115
+diperbaiki sebelum peluncuran produk akhir.
+
+104
+00:04:33,115 --> 00:04:35,140
+Selama studi kegunaan
+
+105
+00:04:35,140 --> 00:04:37,600
+, Anda mendapatkan kesempatan untuk melihat bagaimana
+
+106
+00:04:37,600 --> 00:04:40,090
+pengguna akhir Anda berinteraksi dengan produk atau fitur baru Anda
+
+107
+00:04:40,090 --> 00:04:41,660
+, dan setelah itu Anda dapat me
+
+108
+00:04:41,660 --> 00:04:44,630
+wawancarai pengguna untuk mempelajari lebih lanjut tentang pengalaman mereka.
+
+109
+00:04:44,630 --> 00:04:46,940
+Data studi kegunaan
+
+110
+00:04:46,940 --> 00:04:49,760
+kemudian digunakan untuk meningkatkan UX desain.
+
+111
+00:04:49,760 --> 00:04:52,490
+Jika produk telah diluncurkan, studi
+
+112
+00:04:52,490 --> 00:04:55,580
+kegunaan pasca-peluncuran mungkin mencakup data
+
+113
+00:04:55,580 --> 00:04:59,000
+seperti metrik keberhasilan dan indikator kinerja kunci,
+
+114
+00:04:59,000 --> 00:05:01,640
+yang umumnya dikenal sebagai KPI.
+
+115
+00:05:01,640 --> 00:05:03,590
+Indikator kinerja utama adalah
+
+116
+00:05:03,590 --> 00:05:06,595
+ukuran penting kemajuan menuju tujuan akhir.
+
+117
+00:05:06,595 --> 00:05:08,600
+KPI untuk
+
+118
+00:05:08,600 --> 00:05:11,210
+peluncuran aplikasi atau produk baru mungkin mencakup hal-hal seperti
+
+119
+00:05:11,210 --> 00:05:12,890
+berapa banyak waktu yang dihabiskan pengguna untuk
+
+120
+00:05:12,890 --> 00:05:14,540
+suatu tugas atau jumlah
+
+121
+00:05:14,540 --> 00:05:16,610
+klik yang mereka gunakan untuk melakukan pembelian.
+
+122
+00:05:16,610 --> 00:05:18,110
+Anda akan belajar bagaimana melakukan
+
+123
+00:05:18,110 --> 00:05:19,620
+studi kegunaan Anda sendiri segera.
+
+124
+00:05:20,620 --> 00:05:22,820
+Sekarang setelah Anda mengetahui semua metode penelitian,
+
+125
+00:05:22,820 --> 00:05:25,750
+Anda mungkin bertanya-tanya bagaimana Anda bisa memilihnya.
+
+126
+00:05:25,750 --> 00:05:29,030
+Hal utama yang perlu diingat adalah bahwa metode penelitian yang kita
+
+127
+00:05:29,030 --> 00:05:30,800
+pilih ditentukan oleh
+
+128
+00:05:30,800 --> 00:05:33,065
+pertanyaan yang kita coba jawab.
+
+129
+00:05:33,065 --> 00:05:36,110
+Saat Anda mulai mengerjakan proyek tertentu,
+
+130
+00:05:36,110 --> 00:05:37,460
+Anda akan dapat menentukan
+
+131
+00:05:37,460 --> 00:05:40,285
+pertanyaan yang akan membawa Anda ke metode terbaik.
+
+132
+00:05:40,285 --> 00:05:43,220
+Selanjutnya, kita akan memeriksa kelebihan dan
+
+133
+00:05:43,220 --> 00:05:46,070
+kekurangan dari metode yang baru saja kami perkenalkan:
+
+134
+00:05:46,070 --> 00:05:49,950
+wawancara, survei, dan studi kegunaan.

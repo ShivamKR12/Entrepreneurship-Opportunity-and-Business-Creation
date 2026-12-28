@@ -1,0 +1,431 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MUSIQUE]
+
+2
+00:00:06,116 --> 00:00:08,113
+Bonjour, je suis Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+Dans les prochaines vidéos, ma collègue Martha Cotton et
+
+4
+00:00:10,778 --> 00:00:14,980
+moi allons nous concentrer sur la manière dont nous utilisons la recherche en design pour découvrir des informations.
+
+5
+00:00:14,980 --> 00:00:19,590
+Et comment ces connaissances nous amènent à mieux explorer un plus large éventail d'idées.
+
+6
+00:00:19,590 --> 00:00:23,440
+Nous verrons comment visualiser les idées afin que les autres puissent les comprendre et
+
+7
+00:00:23,440 --> 00:00:27,250
+interagir avec elles et vous donner les moyens de donner vie à vos idées.
+
+8
+00:00:27,250 --> 00:00:30,960
+Examinons donc la recherche en design et la façon dont nous la réalisons.
+
+9
+00:00:30,960 --> 00:00:34,320
+Vous avez déjà appris l'importance d'entrer dans le contexte et de
+
+10
+00:00:34,320 --> 00:00:36,510
+faire des recherches sur le design sur le terrain.
+
+11
+00:00:36,510 --> 00:00:39,720
+Plutôt que devant votre ordinateur pour comprendre de vraies personnes dans
+
+12
+00:00:39,720 --> 00:00:41,900
+le contexte de leur vie quotidienne.
+
+13
+00:00:41,900 --> 00:00:46,630
+Vous vous demandez peut-être si l'étude de design est différente de l'étude de marché ?
+
+14
+00:00:46,630 --> 00:00:50,560
+La recherche en design s'appuie sur des échantillons de petite taille qui contextualisent l'
+
+15
+00:00:50,560 --> 00:00:54,530
+expérience humaine, mettant souvent en lumière des besoins non exprimés.
+
+16
+00:00:54,530 --> 00:00:57,160
+C'est qualitatif, pas quantitatif.
+
+17
+00:00:57,160 --> 00:01:02,070
+Les études de marché, quant à elles, s'appuient souvent sur des mégadonnées visant à isoler les
+
+18
+00:01:02,070 --> 00:01:06,880
+comportements, à les valider et/ou à les prouver par des moyens statistiques.
+
+19
+00:01:06,880 --> 00:01:09,580
+En raison des pressions croissantes exercées sur l'industrie pour qu'elle innove, la
+
+20
+00:01:09,580 --> 00:01:14,160
+recherche sur le design a pris de l'ampleur en tant que moyen de découvrir des informations
+
+21
+00:01:14,160 --> 00:01:18,570
+plus riches qui mènent à des produits, des services et des systèmes plus pertinents.
+
+22
+00:01:18,570 --> 00:01:22,140
+Veuillez comprendre que nous ne prétendons pas que les études de design sont meilleures
+
+23
+00:01:22,140 --> 00:01:23,480
+que les études de marché.
+
+24
+00:01:23,480 --> 00:01:25,710
+Ils ont tous deux des objectifs différents.
+
+25
+00:01:25,710 --> 00:01:29,450
+Et, en fin de compte, travaillez ensemble pour éclairer la prise de décisions.
+
+26
+00:01:29,450 --> 00:01:34,380
+Dans les vidéos précédentes, vous avez été exposé à l'idée de faire de la recherche une source d'inspiration.
+
+27
+00:01:34,380 --> 00:01:37,790
+Un point de départ pour découvrir des opportunités.
+
+28
+00:01:37,790 --> 00:01:42,300
+Il est important de se rappeler que l'objectif de la recherche en design est la compréhension.
+
+29
+00:01:42,300 --> 00:01:46,570
+C'est un processus d'apprentissage, pas de preuve ou de justification. Les
+
+30
+00:01:46,570 --> 00:01:50,430
+innovateurs en matière de design sont déterminés à comprendre l'expérience humaine réelle et sont
+
+31
+00:01:50,430 --> 00:01:53,910
+prêts à en apprendre davantage sur les gens et leur vie.
+
+32
+00:01:53,910 --> 00:01:56,460
+L'apprentissage et l'innovation vont de pair. En vous
+
+33
+00:01:56,460 --> 00:02:00,530
+inscrivant à ce cours, vous adoptez cette caractéristique de leadership.
+
+34
+00:02:00,530 --> 00:02:02,830
+L'
+
+35
+00:02:02,830 --> 00:02:07,680
+observation immersive et les entretiens structurés sont des exemples de deux des techniques que nous utilisons pour la recherche en design.
+
+36
+00:02:07,680 --> 00:02:12,420
+L'observation immersive, qui est une recherche menée dans un contexte où des produits ou
+
+37
+00:02:12,420 --> 00:02:14,440
+des services sont réellement expérimentés,
+
+38
+00:02:14,440 --> 00:02:19,430
+peut être utilisée à la fois pour identifier des opportunités et explorer des idées.
+
+39
+00:02:19,430 --> 00:02:25,370
+Le contexte offre de riches indices bien au-delà de ce que l'on peut voir dans un cadre plus anonyme.
+
+40
+00:02:25,370 --> 00:02:28,380
+Les entretiens structurés sont des conversations guidées qui
+
+41
+00:02:28,380 --> 00:02:32,260
+nous aident à mieux comprendre un utilisateur et ses besoins.
+
+42
+00:02:32,260 --> 00:02:35,400
+Pour ce faire, nous devons mettre l'utilisateur à l'aise.
+
+43
+00:02:35,400 --> 00:02:39,020
+Lui donner les moyens de raconter ses histoires.
+
+44
+00:02:39,020 --> 00:02:43,630
+C'est grâce à ces méthodes que les besoins non satisfaits et non exprimés sont révélés.
+
+45
+00:02:43,630 --> 00:02:46,530
+Donner à l'innovateur en matière de conception une perspective empathique
+
+46
+00:02:46,530 --> 00:02:49,030
+qui éclaire le processus de prise de décision
+
+47
+00:02:49,030 --> 00:02:52,960
+tout en aidant à éclairer l'état futur de ce qui pourrait être possible.
+
+48
+00:02:52,960 --> 00:02:55,860
+La recherche en design nous apprend à ne jamais partir
+
+49
+00:02:55,860 --> 00:03:00,890
+du principe que nous connaissons déjà les expériences des gens avant de les voir par nous-mêmes.
+
+50
+00:03:00,890 --> 00:03:05,050
+Faire de la recherche en design, c'est s'ouvrir à l'apprentissage et
+
+51
+00:03:05,050 --> 00:03:06,450
+à la surprise.
+
+52
+00:03:06,450 --> 00:03:10,510
+Même s'ils fonctionnent, vous faites quelque chose d'aussi banal et
+
+53
+00:03:10,510 --> 00:03:13,770
+ordinaire que d'étudier la façon dont les gens achètent de la nourriture.
+
+54
+00:03:13,770 --> 00:03:18,980
+Vous vous demandez peut-être quels sont les résultats de la recherche en design ?
+
+55
+00:03:18,980 --> 00:03:21,620
+À quoi ressemble la recherche sur le design de capture ?
+
+56
+00:03:21,620 --> 00:03:26,550
+Voici un exemple de ce qu'une équipe de conception saisit en effectuant des recherches de conception.
+
+57
+00:03:26,550 --> 00:03:29,640
+Le projet explorait l'expérience du consommateur en matière de commande et de
+
+58
+00:03:29,640 --> 00:03:32,090
+retrait dans un restaurant à service rapide.
+
+59
+00:03:32,090 --> 00:03:35,590
+Grâce à des observations immersives et à des entretiens structurés,
+
+60
+00:03:35,590 --> 00:03:38,600
+l'équipe a découvert divers problèmes, à la fois explicites et
+
+61
+00:03:38,600 --> 00:03:42,290
+non articulés, qui ont révélé de nombreuses opportunités d'innovation.
+
+62
+00:03:43,550 --> 00:03:47,110
+Voyons maintenant comment vous vous prépareriez à la recherche en design.
+
+63
+00:03:47,110 --> 00:03:50,580
+La recherche en design ne se limite pas à passer du temps et à se poser des questions.
+
+64
+00:03:50,580 --> 00:03:55,870
+Il doit être soigneusement planifié, développé et rigoureusement exécuté.
+
+65
+00:03:55,870 --> 00:03:59,069
+La première chose à laquelle vous devez penser, ce sont vos objectifs de recherche.
+
+66
+00:04:00,110 --> 00:04:03,700
+Que souhaitez-vous apprendre et d'où souhaitez-vous l'apprendre ?
+
+67
+00:04:03,700 --> 00:04:06,540
+Vos objectifs de recherche sont mieux définis lorsqu'ils commencent par des
+
+68
+00:04:06,540 --> 00:04:08,570
+verbes tels que comprendre.
+
+69
+00:04:08,570 --> 00:04:12,160
+Examinons donc le défi que représente le développement de nouvelles opportunités de produits pour les
+
+70
+00:04:12,160 --> 00:04:14,940
+familles lors d'un petit déjeuner mouvementé.
+
+71
+00:04:14,940 --> 00:04:17,570
+Un bon objectif de recherche en matière de conception pourrait être
+
+72
+00:04:17,570 --> 00:04:20,577
+de comprendre les habitudes de petit-déjeuner des familles occupées.
+
+73
+00:04:20,577 --> 00:04:25,020
+À l'inverse, un objectif de recherche sur la conception
+
+74
+00:04:25,020 --> 00:04:27,060
+n'est pas très bon : pourquoi les familles consomment-elles moins de céréales ?
+
+75
+00:04:27,060 --> 00:04:31,020
+Le premier objectif vous permet d'observer une gamme d'interactions, d'
+
+76
+00:04:31,020 --> 00:04:35,160
+activités et d'environnements familiaux, tandis que le second définit un problème qui n'est
+
+77
+00:04:35,160 --> 00:04:38,130
+peut-être pas le problème le plus significatif à résoudre.
+
+78
+00:04:38,130 --> 00:04:39,710
+Une fois que vous avez défini vos objectifs,
+
+79
+00:04:39,710 --> 00:04:43,350
+vous devez déterminer où vous allez effectuer des recherches de conception.
+
+80
+00:04:43,350 --> 00:04:46,930
+N'oubliez pas qu'il est important de comprendre que la recherche en design doit être réalisée
+
+81
+00:04:46,930 --> 00:04:48,500
+en dehors du bureau.
+
+82
+00:04:48,500 --> 00:04:52,820
+Les observations associées à des entretiens approfondis sont fondamentales pour
+
+83
+00:04:52,820 --> 00:04:56,150
+une compréhension significative des personnes et des environnements.
+
+84
+00:04:56,150 --> 00:04:58,500
+Événements, comportements et interactions.
+
+85
+00:04:58,500 --> 00:05:01,630
+Donc, si votre défi consiste à créer de nouvelles opportunités de produits pour
+
+86
+00:05:01,630 --> 00:05:05,560
+les familles lors d'un petit déjeuner mouvementé, vous pouvez envisager de mener
+
+87
+00:05:05,560 --> 00:05:09,440
+vos recherches auprès de la famille chez elle pendant le petit déjeuner.
+
+88
+00:05:09,440 --> 00:05:13,580
+Si cette famille mange dans la voiture, vous l'accompagnerez dans la voiture.
+
+89
+00:05:13,580 --> 00:05:18,830
+Cette immersion personnelle, aussi inconfortable que cela puisse paraître au début, est importante
+
+90
+00:05:18,830 --> 00:05:22,830
+pour l'innovateur en matière de design afin de créer une perspective empathique à partir de laquelle concevoir.
+
+91
+00:05:22,830 --> 00:05:26,500
+Pour être clair, l'empathie est l'action de comprendre et
+
+92
+00:05:26,500 --> 00:05:30,860
+la capacité de partager les sentiments de quelqu'un d'autre à travers une expérience. Les
+
+93
+00:05:30,860 --> 00:05:34,970
+innovateurs en matière de design sont non seulement mieux informés grâce à une expérience vécue et
+
+94
+00:05:34,970 --> 00:05:38,980
+au développement d'une perspective empathique, mais ils sont également inspirés.
+
+95
+00:05:38,980 --> 00:05:39,960
+Pour approfondir ce point,
+
+96
+00:05:39,960 --> 00:05:43,990
+je recommande de vous concentrer sur les utilisateurs extrêmes afin de comprendre
+
+97
+00:05:43,990 --> 00:05:48,100
+des modes de comportement uniques, qui pourraient non seulement inspirer de nouvelles possibilités, mais
+
+98
+00:05:48,100 --> 00:05:53,190
+aussi démystifier les mythes ou les vérités communément admises sur le domaine dans lequel vous concevez.
+
+99
+00:05:53,190 --> 00:05:57,150
+Il est également important de garder à l'esprit que pour ce type de recherche,
+
+100
+00:05:57,150 --> 00:06:01,510
+vos participants sont des experts et vous devez les traiter comme tels.
+
+101
+00:06:01,510 --> 00:06:04,940
+Vous êtes l'apprenant et un invité dans leur monde.
+
+102
+00:06:04,940 --> 00:06:07,790
+Votre rôle est d'être ouvert d'esprit, patient et
+
+103
+00:06:07,790 --> 00:06:11,924
+respectueux de la façon dont les utilisateurs vivent leur vie et de ne jamais porter de jugement.
+
+104
+00:06:13,160 --> 00:06:16,040
+Une fois que vous aurez consolidé vos objections et votre guide, vous
+
+105
+00:06:16,040 --> 00:06:20,810
+devrez réfléchir aux méthodes de recherche en design que vous souhaiterez utiliser sur le terrain.
+
+106
+00:06:20,810 --> 00:06:23,454
+Dans la prochaine vidéo, nous allons explorer les outils et les
+
+107
+00:06:23,454 --> 00:06:27,151
+techniques nécessaires pour mener des recherches de conception efficaces.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MUSIQUE]

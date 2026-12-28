@@ -1,0 +1,315 @@
+1
+00:00:01,680 --> 00:00:05,370
+Kami telah melihat bagaimana kinerja MVP Vehicle yang berbeda dalam hal kedalaman pengamatan
+
+2
+00:00:05,370 --> 00:00:07,150
+dan
+
+3
+00:00:07,150 --> 00:00:10,960
+jumlah kesimpulan yang dapat mereka berikan kepada Anda tentang hipotesis permintaan Anda.
+
+4
+00:00:10,960 --> 00:00:16,180
+Cara lain yang baik untuk melihatnya adalah apakah kita mendapatkan apakah kita mencari tahu mengapa
+
+5
+00:00:16,180 --> 00:00:18,560
+dalam hal ini kita membutuhkan bukti kualitatif dan kemudian untuk
+
+6
+00:00:18,560 --> 00:00:21,290
+misalnya, MVP concierge adalah yang paling cocok.
+
+7
+00:00:25,720 --> 00:00:30,660
+Atau apakah kita benar-benar hanya ingin melihat perilaku apa yang ditunjukkan oleh pengguna
+
+8
+00:00:30,660 --> 00:00:33,020
+dalam hal ini kita lebih mengejar apa,
+
+9
+00:00:34,770 --> 00:00:39,592
+terutama jika kita secara khusus tahu apa yang ingin kita cari.
+
+10
+00:00:39,592 --> 00:00:43,970
+Ketika siswa keluar, para penasihat keluar dan saya dan mereka telah membuat seorang pewawancara.
+
+11
+00:00:43,970 --> 00:00:45,150
+Mereka akan bekerja dengan penuh harap terlebih dahulu pada kepribadian mereka, masalah mereka, atau hipotesis yang harus dilakukan.
+
+12
+00:00:45,150 --> 00:00:46,790
+Mereka mewawancarai subjek dan
+
+13
+00:00:46,790 --> 00:00:50,160
+kebanyakan orang tidak dapat menahan godaan untuk bertanya kepada subjek.
+
+14
+00:00:50,160 --> 00:00:51,667
+Hei, apakah Anda ingin membeli barang yang sedang saya coba buat ini?
+
+15
+00:00:51,667 --> 00:00:53,774
+Dan tidak ada yang salah dengan hal itu, tetapi
+
+16
+00:00:53,774 --> 00:00:57,267
+kenyataannya adalah pengguna tidak pandai memprediksi perilaku mereka di masa depan, dan
+
+17
+00:00:57,267 --> 00:00:59,660
+mereka juga akan memberi tahu Anda apa yang ingin Anda dengar.
+
+18
+00:00:59,660 --> 00:01:03,790
+Ada sebuah cerita hebat tentang Walkman Kuning di mana
+
+19
+00:01:03,790 --> 00:01:07,060
+Sony mengadakan sebuah kelompok fokus di mana terdapat Walkman Kuning dan Hitam.
+
+20
+00:01:07,060 --> 00:01:09,150
+Mereka berpikir untuk membuat Walkman Kuning yang baru atau
+
+21
+00:01:09,150 --> 00:01:11,040
+berpikir tentang bagaimana mereka akan memasarkannya dan
+
+22
+00:01:11,040 --> 00:01:13,660
+mereka bertanya pada subjek mana yang lebih Anda sukai, kuning atau hitam?
+
+23
+00:01:13,660 --> 00:01:16,510
+Semua orang menjawab, yang kuning terlihat bagus.
+
+24
+00:01:16,510 --> 00:01:18,150
+Dan kemudian dalam perjalanannya,
+
+25
+00:01:18,150 --> 00:01:20,180
+Saya seharusnya membayar mereka untuk ikut dalam kelompok fokus ini.
+
+26
+00:01:20,180 --> 00:01:21,030
+Mereka berkata, hei, kamu tahu tidak?
+
+27
+00:01:21,030 --> 00:01:23,260
+Kamu bisa memiliki Walkman, kamu bisa memiliki yang berwarna kuning atau hitam.
+
+28
+00:01:28,560 --> 00:01:32,520
+Semua orang mengambil yang hitam dan temuannya adalah bahwa pengguna akan memberi tahu Anda apa yang ingin Anda dengar, terutama jika situasi pendapatan mereka canggung,
+
+29
+00:01:32,520 --> 00:01:35,060
+yang hampir selalu terjadi saat Anda melakukan jenis penelitian ini dan
+
+30
+00:01:35,060 --> 00:01:37,400
+bahwa kita benar-benar membutuhkan alat dari Lean Startup.
+
+31
+00:01:37,400 --> 00:01:42,400
+Kami membutuhkan semacam bukti yang merupakan pertukaran nilai untuk benar-benar membuat
+
+32
+00:01:42,400 --> 00:01:47,290
+kesimpulan yang dapat ditindaklanjuti yang berguna tentang hipotesis permintaan atau nilai kami.
+
+33
+00:01:47,290 --> 00:01:48,670
+Bagaimana kita benar-benar melakukan itu?
+
+34
+00:01:48,670 --> 00:01:51,570
+Kita akan melangkah melalui templat eksperimen di sini.
+
+35
+00:01:51,570 --> 00:01:54,890
+Dan ini benar-benar hanya semacam daftar periksa umum untuk
+
+36
+00:01:54,890 --> 00:01:58,230
+memikirkan bagaimana Anda akan menjalankan salah satu dari eksperimen ini.
+
+37
+00:01:59,730 --> 00:02:01,842
+Pertama dan terutama Anda ingin mengidentifikasi hipotesis apa yang akan diuji.
+
+38
+00:02:01,842 --> 00:02:06,917
+Dan kami telah melihat apa yang mungkin terjadi dari
+
+39
+00:02:06,917 --> 00:02:11,854
+contoh HVAC terburu-buru contoh kuis yang diaktifkan
+
+40
+00:02:11,854 --> 00:02:17,340
+contoh, tetapi hal-hal ini dalam bentuk
+
+41
+00:02:17,340 --> 00:02:22,294
+jika kita melakukan X maka pelanggan y akan melakukan hal Z.
+
+42
+00:02:22,294 --> 00:02:25,340
+Jadi kami ingin ini tidak selalu harus dalam bentuk format.
+
+43
+00:02:25,340 --> 00:02:29,330
+Tetapi Anda ingin memastikan bahwa apa pun ide Anda tentang sebab dan akibat dan
+
+44
+00:02:29,330 --> 00:02:32,880
+untuk siapa Anda akan melakukan hal tersebut sudah jelas dan
+
+45
+00:02:32,880 --> 00:02:34,360
+menggambarkannya di sini dalam hipotesis.
+
+46
+00:02:34,360 --> 00:02:37,950
+Jika tidak, akan sangat mudah untuk kehilangan hutan melalui pepohonan saat Anda
+
+47
+00:02:37,950 --> 00:02:40,850
+membahas detailnya di sini mode kegagalan yang lain.
+
+48
+00:02:40,850 --> 00:02:45,990
+Saya melihat banyak sekali apakah Anda menyaring dengan jelas subjek yang Anda inginkan dalam tes ini?
+
+49
+00:02:45,990 --> 00:02:51,236
+Hasil Anda cenderung sangat tidak konsisten karena sangat penting
+
+50
+00:02:51,236 --> 00:02:56,762
+jika Anda menjalankan tes untuk kakek-nenek versus siswa sekolah menengah atau
+
+51
+00:02:56,762 --> 00:03:02,780
+seseorang yang duduk di rumah setiap malam versus pergi keluar untuk makan malam setiap malam.
+
+52
+00:03:02,780 --> 00:03:07,365
+Dan ada ruang di sini untuk membuat beberapa catatan umum tentang bagaimana tes akan
+
+53
+00:03:07,365 --> 00:03:12,033
+bekerja dan kemudian Anda ingin memastikan bahwa Anda memiliki beberapa metrik penting yang diidentifikasi.
+
+54
+00:03:12,033 --> 00:03:16,196
+Dan ini adalah pengamatan apa pun yang akan Anda masukkan ke dalam hal ini
+
+55
+00:03:16,196 --> 00:03:19,655
+untuk membuat keputusan tentang apakah itu positif atau negatif dan
+
+56
+00:03:19,655 --> 00:03:21,910
+itulah hal berikutnya di sini.
+
+57
+00:03:23,410 --> 00:03:26,130
+Apa ambang batas untuk benar versus gagal?
+
+58
+00:03:26,130 --> 00:03:31,000
+Jadi misalnya, katakanlah Anda baru saja menjalankan tes AdWords sederhana dan
+
+59
+00:03:31,000 --> 00:03:34,410
+Anda ada baiknya untuk membuat garis di pasir dan pembandingnya di luar sana yang dapat Anda
+
+60
+00:03:34,410 --> 00:03:39,070
+temukan tentang apa yang merupakan kegagalan versus kesuksesan sebelumnya.
+
+61
+00:03:39,070 --> 00:03:41,830
+Bahkan jika Anda tidak yakin dengan temuan praktisnya,
+
+62
+00:03:41,830 --> 00:03:45,410
+adalah jika Anda tidak memiliki metrik semacam garis di pasir.
+
+63
+00:03:45,410 --> 00:03:48,380
+Anda akan sangat sulit membiasakan diri untuk mengambil keputusan dengan cara ini.
+
+64
+00:03:48,380 --> 00:03:51,130
+Anda selalu dapat mengevaluasinya kembali, tetapi ada baiknya memiliki ambang batas yang dapat digunakan.
+
+65
+00:03:51,130 --> 00:03:55,450
+Jadi misalnya, kita bisa mengatakan, untuk kampanye ini,
+
+66
+00:03:55,450 --> 00:03:58,425
+kami ingin melihat setidaknya lima persen rasio klik-tayang ke situs kami.
+
+67
+00:03:58,425 --> 00:04:03,096
+Jika tidak, kami akan mengulang dan melakukan sesuatu yang lain.
+
+68
+00:04:03,096 --> 00:04:05,460
+Apa yang akan Anda lakukan jika hasilnya benar versus salah?
+
+69
+00:04:05,460 --> 00:04:07,486
+Sangat penting untuk mengetahui hal ini sehingga
+
+70
+00:04:07,486 --> 00:04:11,920
+kita dapat bergerak ke hilir dalam Pipeline produk kita dan memikirkan apa yang akan terjadi selanjutnya dan
+
+71
+00:04:11,920 --> 00:04:16,477
+jika kita tidak mengetahui kemampuan untuk ditindaklanjuti dari hasil ini, maka akan sangat sulit
+
+72
+00:04:16,477 --> 00:04:20,278
+untuk memungkinkan Agile Analytics melakukan iterasi yang disengaja dalam kemampuan kita untuk
+
+73
+00:04:20,278 --> 00:04:23,929
+membuat keputusan yang baik dan berpikir ke depan ke tempat yang ingin kita tuju.
+
+74
+00:04:25,529 --> 00:04:27,930
+Dan terakhir, ada beberapa catatan tentang berapa lama waktu yang dibutuhkan?
+
+75
+00:04:29,705 --> 00:04:34,500
+Berapa lama waktu yang dibutuhkan untuk menjalankannya?
+
+76
+00:04:34,500 --> 00:04:37,970
+Dan ini adalah hal yang baik untuk dimiliki baik untuk perencanaan dan juga untuk membuat sketsa
+
+77
+00:04:37,970 --> 00:04:41,270
+beberapa di antaranya dan memikirkan yang mana yang ingin Anda jalankan.
+
+78
+00:04:41,270 --> 00:04:45,190
+Oke di video berikutnya, kita akan membahas contoh spesifik tentang hal ini sehingga Anda dapat mulai memikirkan bagaimana Anda dapat menerapkan pendekatan ini untuk
+
+79
+00:04:45,190 --> 00:04:47,040
+menguji hipotesis permintaan Anda.

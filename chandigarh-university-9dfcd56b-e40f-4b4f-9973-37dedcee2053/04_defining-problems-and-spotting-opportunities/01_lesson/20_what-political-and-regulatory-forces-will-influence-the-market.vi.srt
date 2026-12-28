@@ -1,0 +1,527 @@
+1
+00:00:01,020 --> 00:00:05,258
+Khi chúng ta nhìn vào các lực lượng chính trị và quản lý, chúng ta sẽ thấy rằng chúng có thể là
+
+2
+00:00:05,258 --> 00:00:08,851
+một trở ngại hoặc chúng có thể tạo ra cơ hội cho chúng ta với tư cách là doanh nhân.
+
+3
+00:00:08,851 --> 00:00:12,552
+Vì vậy, chúng ta sẽ xem xét hai lực lượng này trong bối cảnh
+
+4
+00:00:12,552 --> 00:00:16,373
+thay đổi kinh tế vĩ mô và suy nghĩ về cách chúng ta có thể sử dụng chúng để tạo
+
+5
+00:00:16,373 --> 00:00:18,360
+ra, khởi động và phát triển các dự án mới của chúng ta.
+
+6
+00:00:20,210 --> 00:00:24,105
+Khi chúng ta nhìn vào chính trị và quy định, điều đó sẽ kết thúc cuộc thảo luận
+
+7
+00:00:24,105 --> 00:00:27,669
+của chúng ta về yếu tố thay đổi kinh tế vĩ mô của Canvas Phân tích Cơ hội.
+
+8
+00:00:29,420 --> 00:00:33,498
+Vì vậy, để định nghĩa các thuật ngữ này, những gì chúng ta đang nói ở đây là những yếu tố
+
+9
+00:00:33,498 --> 00:00:38,099
+liên quan đến cách chính phủ, và đó có thể là địa phương, tiểu bang, liên bang, hoặc
+
+10
+00:00:38,099 --> 00:00:42,800
+thậm chí một số thước đo của luật pháp quốc tế, có thể ảnh hưởng đến nền kinh tế hoặc ngành công nghiệp.
+
+11
+00:00:43,890 --> 00:00:48,420
+Ví dụ về những điều này bao gồm, chính sách thuế và chính sách tài khóa,
+
+12
+00:00:48,420 --> 00:00:52,126
+các luật khác nhau liên quan đến luật kinh doanh và luật lao động và luật môi trường.
+
+13
+00:00:52,126 --> 00:00:56,515
+Đó là một trong những thứ như thuế quan thương mại, và sự ổn định hoặc
+
+14
+00:00:56,515 --> 00:00:57,449
+bất ổn chính trị.
+
+15
+00:00:57,449 --> 00:01:00,710
+Một ví dụ về các luật này là huy động vốn từ cộng đồng.
+
+16
+00:01:00,710 --> 00:01:03,914
+Và đây là điều thu hút rất nhiều sự chú ý ở Mỹ và châu Âu và
+
+17
+00:01:03,914 --> 00:01:04,758
+các khu vực khác.
+
+18
+00:01:04,758 --> 00:01:08,840
+Bây giờ bạn có thể quen thuộc với các thuật ngữ như huy động vốn từ cộng đồng đôi khi được
+
+19
+00:01:08,840 --> 00:01:12,175
+giải thích và áp dụng cho Kickstarter và Indiegogo và
+
+20
+00:01:12,175 --> 00:01:15,589
+các nền tảng khác không thực sự đầu tư về bản chất.
+
+21
+00:01:16,660 --> 00:01:18,670
+Điều xảy ra với Kickstarter, nếu bạn không quen thuộc,
+
+22
+00:01:18,670 --> 00:01:22,090
+là bạn có thể tiếp tục và mua trước một sản phẩm.
+
+23
+00:01:22,090 --> 00:01:25,830
+Các công ty tham gia vào quá trình bán hàng trước, có nghĩa là họ sẽ bán một sản phẩm.
+
+24
+00:01:25,830 --> 00:01:30,070
+Và họ có thể mất ba tháng hoặc sáu tháng để giao sản phẩm đó.
+
+25
+00:01:30,070 --> 00:01:34,146
+Họ có thể cung cấp cho bạn, với tư cách là người mua, một chút giảm giá như một động lực
+
+26
+00:01:34,146 --> 00:01:38,420
+để bạn kiên nhẫn với việc giao hàng đó và họ có thể cần khoản tiền mà bạn đã
+
+27
+00:01:38,420 --> 00:01:41,761
+đóng góp để họ xây dựng một sản phẩm và cung cấp nó.
+
+28
+00:01:41,761 --> 00:01:44,784
+Những gì chúng ta đang nói về với crowdfunding có một chút khác biệt.
+
+29
+00:01:44,784 --> 00:01:47,780
+Chúng ta đang nói về đầu tư trong bối cảnh này.
+
+30
+00:01:47,780 --> 00:01:52,160
+Và ý của chúng tôi là đầu tư khác với việc mua một sản phẩm hoặc
+
+31
+00:01:52,160 --> 00:01:56,520
+đóng góp cho một sản phẩm và nhận một món quà cảm ơn như áo thun hoặc cốc.
+
+32
+00:01:56,520 --> 00:01:59,675
+Ý của chúng tôi là đầu tư là bạn đã nhận được vốn chủ
+
+33
+00:01:59,675 --> 00:02:03,050
+sở hữu, cổ phiếu, quyền sở hữu trong công ty đó, nếu bạn định bỏ tiền vào.
+
+34
+00:02:04,300 --> 00:02:08,940
+Yếu tố làm cho điều đó khác biệt một chút là ở hầu hết các quốc gia, điều đó là
+
+35
+00:02:08,940 --> 00:02:12,990
+bất hợp pháp, truy cập trực tuyến và cố gắng huy động tiền từ các nhà đầu tư cá nhân.
+
+36
+00:02:12,990 --> 00:02:17,570
+Trừ khi, bạn có sự kiểm tra thích hợp và trừ khi bạn có chứng nhận thích hợp
+
+37
+00:02:17,570 --> 00:02:21,301
+từ các tổ chức, tổ chức liên bang, trong hầu hết các trường hợp,
+
+38
+00:02:21,301 --> 00:02:25,750
+như SEC ở Hoa Kỳ và các điểm tương đồng của nó ở các nơi khác trên thế giới.
+
+39
+00:02:26,820 --> 00:02:30,100
+Những gì chúng ta đang diễn ra trong không gian này là có những suy nghĩ về,
+
+40
+00:02:30,100 --> 00:02:34,860
+làm thế nào để bạn phát triển nó và mở rộng nó và vượt ra ngoài các nhà đầu tư được công nhận?
+
+41
+00:02:34,860 --> 00:02:38,160
+Nhà đầu tư được công nhận là một cá nhân có giá trị ròng
+
+42
+00:02:38,160 --> 00:02:43,240
+hơn 1 triệu đô la, ngoài vốn chủ sở hữu của họ tại nơi cư trú chính của họ.
+
+43
+00:02:43,240 --> 00:02:47,668
+Hoặc ai đó có thu nhập hàng năm vượt quá 200.000 đô la trong
+
+44
+00:02:47,668 --> 00:02:51,871
+hai năm liên tiếp và đó là những điều khoản ở Hoa Kỳ.
+
+45
+00:02:51,871 --> 00:02:57,680
+Những gì chúng ta đang thấy với Đạo luật Việc làm năm 2012 là suy nghĩ của họ về việc thay đổi các luật đó.
+
+46
+00:02:58,770 --> 00:03:01,430
+Có những luật đã bắt đầu có hiệu lực,
+
+47
+00:03:01,430 --> 00:03:06,240
+chẳng hạn như số lượng cá nhân có thể tham gia tài trợ cho một công ty khởi nghiệp,
+
+48
+00:03:06,240 --> 00:03:08,678
+tăng từ 500 đô la lên 2000 đô la.
+
+49
+00:03:08,678 --> 00:03:11,810
+Nhưng phần lớn hơn của điều đó là dỡ bỏ lệnh cấm mời gọi chung gắn liền với
+
+50
+00:03:11,810 --> 00:03:13,720
+các nhà đầu tư được công nhận.
+
+51
+00:03:13,720 --> 00:03:19,010
+Và điều đó có nghĩa là nếu điều này trôi qua, bạn và tôi với tư cách cá nhân,
+
+52
+00:03:19,010 --> 00:03:23,230
+ngay cả khi chúng tôi không có tài sản ròng cao, ngay cả khi chúng tôi có thu nhập thấp hơn và thậm chí nếu chúng tôi không phải là
+
+53
+00:03:23,230 --> 00:03:30,020
+triệu phú, có thể truy cập trực tuyến vào một trang web như Kickstarter và đầu tư vào các công ty khởi nghiệp.
+
+54
+00:03:30,020 --> 00:03:33,735
+Và chúng ta có thể mua một tỷ lệ nhỏ của công ty khởi nghiệp đó.
+
+55
+00:03:33,735 --> 00:03:39,710
+Có thể đó là nửa phần trăm, có thể là một phần mười của 1%, với vài 100 đô la.
+
+56
+00:03:41,490 --> 00:03:46,720
+Những gì chúng ta thấy ở đây là nó cho phép huy động vốn từ cộng đồng vốn chủ sở hữu hình thành.
+
+57
+00:03:46,720 --> 00:03:50,674
+Và nó được coi là một yếu tố thay đổi cuộc chơi trên thị trường nếu nó chiếm được.
+
+58
+00:03:50,674 --> 00:03:55,145
+Bây giờ, những gì chúng ta hiện thấy trên thị trường là các công ty như CircleUp và
+
+59
+00:03:55,145 --> 00:03:59,472
+những công ty khác mang đến cơ hội cho nhà đầu tư được công nhận, cho
+
+60
+00:03:59,472 --> 00:04:04,130
+cá nhân có giá trị ròng cao hơn, để đầu tư vào các doanh nhân.
+
+61
+00:04:04,130 --> 00:04:07,833
+Và vì vậy, đối với nền tảng này, với tư cách là một nhà đầu tư, tôi có thể tiếp tục và
+
+62
+00:04:07,833 --> 00:04:11,548
+tôi có thể xác định các công ty đang tìm cách huy động tiền.
+
+63
+00:04:11,548 --> 00:04:14,776
+Và tôi có thể tìm hiểu một chút về công ty và công nghệ của họ,
+
+64
+00:04:14,776 --> 00:04:17,890
+thành công của họ và tham vọng của họ là gì.
+
+65
+00:04:17,890 --> 00:04:22,010
+Và tôi có thể chọn liên hệ và đăng ký làm nhà đầu tư và
+
+66
+00:04:22,010 --> 00:04:24,290
+xác nhận rằng tôi được công nhận.
+
+67
+00:04:25,300 --> 00:04:30,580
+Là một doanh nhân, tôi có thể sử dụng CircleUp để giới thiệu cơ hội của mình và
+
+68
+00:04:30,580 --> 00:04:35,870
+xây dựng hồ sơ cho công ty của tôi và đưa ra một số chỉ dẫn về cách chúng tôi đang làm, những
+
+69
+00:04:35,870 --> 00:04:39,072
+gì chúng tôi muốn làm và chúng tôi cần tiền để làm gì.
+
+70
+00:04:39,072 --> 00:04:43,280
+Và vì vậy, với CircleUp, đó là một nền tảng kết nối các nhà đầu tư
+
+71
+00:04:43,280 --> 00:04:47,420
+được công nhận, có giá trị ròng cao, với các doanh nhân này.
+
+72
+00:04:47,420 --> 00:04:49,480
+Vì vậy, nếu dự luật
+
+73
+00:04:49,480 --> 00:04:54,740
+được hình thành, và nếu chúng ta thành công trong việc có thể sửa đổi định nghĩa của một nhà đầu tư và cho
+
+74
+00:04:54,740 --> 00:05:00,590
+phép các cá nhân có giá trị ròng nhỏ hơn tham gia, nó
+
+75
+00:05:00,590 --> 00:05:06,050
+sẽ tự nhiên phát triển nguồn vốn có sẵn cho các doanh nhân này.
+
+76
+00:05:08,020 --> 00:05:10,970
+Khi chúng ta nhìn vào khái niệm này về huy động vốn từ cộng đồng vốn chủ sở hữu và
+
+77
+00:05:10,970 --> 00:05:16,510
+có thể giảm trở ngại cho các nhà đầu tư và làm cho các
+
+78
+00:05:16,510 --> 00:05:20,420
+cá nhân có giá trị ròng thấp hơn dễ tiếp cận hơn để tham gia vào các công ty tài trợ,
+
+79
+00:05:20,420 --> 00:05:25,550
+có một số mức độ hoài nghi, hoài nghi và lo ngại về không gian.
+
+80
+00:05:26,590 --> 00:05:27,910
+Yếu tố chính là, điều
+
+81
+00:05:27,910 --> 00:05:31,090
+gì có thể ngăn các doanh nhân quyên góp tiền một cách gian lận?
+
+82
+00:05:32,330 --> 00:05:36,500
+Điều gì có thể ngăn ai đó tiếp tục và đưa ra những tuyên bố sai lệch và thu tiền
+
+83
+00:05:36,500 --> 00:05:42,400
+từ những cá nhân không có mong muốn hoặc kỳ vọng thực sự sử dụng số tiền đó như dự định?
+
+84
+00:05:42,400 --> 00:05:45,440
+Vì vậy, đối với những cá nhân phản đối điều này,
+
+85
+00:05:45,440 --> 00:05:48,560
+có những lo ngại về bảo vệ người tiêu dùng và
+
+86
+00:05:48,560 --> 00:05:54,260
+bảo vệ các cá nhân sẽ được sử dụng để tài trợ cho một số dự án này.
+
+87
+00:05:54,260 --> 00:05:56,241
+Bây giờ những gì đang diễn ra ở châu Âu và
+
+88
+00:05:56,241 --> 00:05:59,567
+các khu vực khác, là có nhiều kỳ thi hoặc
+
+89
+00:05:59,567 --> 00:06:04,322
+chứng chỉ hoặc chứng chỉ khác nhau nằm ngoài giá trị của một cá nhân.
+
+90
+00:06:04,322 --> 00:06:07,807
+Nhưng điều đó cung cấp một số thước đo ánh sáng hoặc sự hiểu biết hoặc
+
+91
+00:06:07,807 --> 00:06:10,504
+giáo dục về rủi ro mà họ đang chấp nhận.
+
+92
+00:06:10,504 --> 00:06:15,400
+Và đối với những cá nhân vượt qua các chứng chỉ này hoặc có những chứng chỉ này,
+
+93
+00:06:15,400 --> 00:06:20,296
+họ có thể đầu tư vào các công ty khởi nghiệp ngay cả khi họ không đáp ứng các tiêu chí
+
+94
+00:06:20,296 --> 00:06:22,490
+giá trị ròng mà chúng tôi có ở Mỹ.
+
+95
+00:06:22,490 --> 00:06:25,980
+Vì vậy, khi điều này xảy ra, một, chúng ta sẽ xem nếu nó xảy ra.
+
+96
+00:06:25,980 --> 00:06:30,030
+Nếu điều đó xảy ra, tôi hy vọng họ sẽ là một thước đo chứng nhận hoặc
+
+97
+00:06:30,030 --> 00:06:34,970
+kiểm tra các nhà đầu tư để làm cho họ nhận thức đầy đủ rằng
+
+98
+00:06:34,970 --> 00:06:37,760
+đầu tư vào một công ty khởi nghiệp là một đề xuất rủi ro.
+
+99
+00:06:37,760 --> 00:06:41,120
+Rủi ro hơn thị trường chứng khoán, rủi ro hơn hầu hết các loại đầu tư khác
+
+100
+00:06:41,120 --> 00:06:44,700
+mà họ có thể đã thực hiện và họ muốn được thông báo đầy đủ về những gì họ đang làm.
+
+101
+00:06:47,210 --> 00:06:49,800
+Một khía cạnh khác của các
+
+102
+00:06:49,800 --> 00:06:53,206
+yếu tố chính trị và quy định là xem chính phủ như một khách hàng.
+
+103
+00:06:53,206 --> 00:06:57,450
+Vì vậy, nếu ở khu vực Washington DC, nơi chúng tôi đặt trụ sở, đây là một điều rất phổ biến.
+
+104
+00:06:57,450 --> 00:07:02,280
+Những gì chúng ta thấy đối với chính phủ là họ mua hàng hóa và dịch vụ, và
+
+105
+00:07:02,280 --> 00:07:06,230
+họ đang tìm cách thúc đẩy cơ hội cho các cá nhân bao gồm
+
+106
+00:07:06,230 --> 00:07:09,729
+các công ty nhỏ để cung cấp hàng hóa và dịch vụ trả tiền cho chính phủ.
+
+107
+00:07:11,110 --> 00:07:15,170
+Những gì chúng ta thấy trong thể loại này là nó thường xảy ra trong chăm sóc sức khỏe và
+
+108
+00:07:15,170 --> 00:07:19,785
+giáo dục, và cơ sở hạ tầng, cầu và đường xá và những thứ có tính chất đó.
+
+109
+00:07:19,785 --> 00:07:23,871
+Và chúng ta thấy rằng có nhiều cơ quan liên bang khác nhau sẽ đăng những
+
+110
+00:07:23,871 --> 00:07:28,301
+cơ hội này ở Mỹ, và tôi hy vọng ở các khu vực khác trên thế giới, sẽ cho
+
+111
+00:07:28,301 --> 00:07:33,320
+phép các doanh nhân chia sẻ việc trở thành nhà cung cấp dịch vụ cho chính phủ.
+
+112
+00:07:33,320 --> 00:07:37,140
+Những gì chúng ta thấy ở đây từ Bộ Giáo dục là một loạt các cơ hội
+
+113
+00:07:37,940 --> 00:07:41,680
+tài trợ và cơ hội tài trợ, nhiều cơ hội trong số đó có thể đã dành tài trợ sang một bên.
+
+114
+00:07:41,680 --> 00:07:46,742
+Có nghĩa là tài trợ dự trữ cho các doanh nghiệp nhỏ, cho các doanh nghiệp do phụ nữ làm chủ,
+
+115
+00:07:46,742 --> 00:07:52,506
+cho các doanh nghiệp thiểu số và các hạng mục đặc biệt khác, mang lại cơ hội rộng rãi.
+
+116
+00:07:52,506 --> 00:07:56,705
+Đặc biệt là để các doanh nhân và các công ty nhỏ đóng vai trò trong
+
+117
+00:07:56,705 --> 00:08:01,080
+việc cung cấp hàng hóa và dịch vụ cho chính phủ theo nhiều cách khác nhau.
+
+118
+00:08:01,080 --> 00:08:03,430
+Điều này, một lần nữa, từ Bộ Giáo dục, nhưng
+
+119
+00:08:03,430 --> 00:08:06,000
+chúng tôi thấy những điều tương tự từ các bộ khác
+
+120
+00:08:06,000 --> 00:08:10,500
+nhau và các thực thể khác mà chúng tôi có ở cấp liên bang, trong Hoa Kỳ.
+
+121
+00:08:12,810 --> 00:08:15,410
+Vì vậy, tóm lại, chúng tôi muốn hiểu các
+
+122
+00:08:15,410 --> 00:08:18,800
+yếu tố chính trị và quy định từ một vài quan điểm khác nhau.
+
+123
+00:08:18,800 --> 00:08:22,210
+Một, chúng tôi muốn biết luật pháp ảnh hưởng như thế nào đến các doanh nghiệp mà chúng tôi đang tham gia hoặc
+
+124
+00:08:22,210 --> 00:08:23,440
+chúng tôi có thể tham gia.
+
+125
+00:08:23,440 --> 00:08:26,130
+Chúng tôi cũng muốn nghĩ về chính phủ như một khách hàng, và những
+
+126
+00:08:26,130 --> 00:08:27,420
+cơ hội có thể xuất hiện.
+
+127
+00:08:28,670 --> 00:08:32,370
+Chúng tôi cũng muốn xây dựng nhận thức về những thay đổi và
+
+128
+00:08:32,370 --> 00:08:33,270
+lực lượng chính trị và quy định này.
+
+129
+00:08:33,270 --> 00:08:37,090
+Điều này làm là nó cho phép chúng ta chuẩn bị và dự đoán, và
+
+130
+00:08:37,090 --> 00:08:40,430
+định vị bản thân thành công, hoặc sửa đổi hoặc suy
+
+131
+00:08:40,430 --> 00:08:43,980
+nghĩ khác về những gì chúng ta đang làm, thay vì trở thành nạn nhân của
+
+132
+00:08:43,980 --> 00:08:47,110
+một cái gì đó mà chúng ta có thể đọc trên báo hoặc chúng ta có thể học được sau khi thực tế.

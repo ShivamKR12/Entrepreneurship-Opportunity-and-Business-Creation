@@ -1,0 +1,1075 @@
+1
+00:00:00,266 --> 00:00:05,200
+[MÚSICA]
+
+2
+00:00:11,446 --> 00:00:16,787
+Uma vez que as metas tenham sido definidas e as medidas quantitativas de sucesso
+
+3
+00:00:16,787 --> 00:00:21,576
+tenham sido definidas e articuladas
+
+4
+00:00:21,576 --> 00:00:26,917
+como declarações objetivas, bem como para garantir que nossas partes interessadas tenham uma compreensão
+
+5
+00:00:26,917 --> 00:00:32,466
+das capacidades das soluções que podemos estar buscando implementar.
+
+6
+00:00:32,466 --> 00:00:37,900
+É importante agora que nos concentremos nos problemas e nas oportunidades,
+
+7
+00:00:37,900 --> 00:00:43,334
+aquelas questões que são as lacunas entre as metas e os objetivos que
+
+8
+00:00:43,334 --> 00:00:49,050
+desejamos realizar a partir do nosso estado atual e da nossa situação atual.
+
+9
+00:00:49,050 --> 00:00:55,553
+Essas declarações de problemas e oportunidades são componentes essenciais dos requisitos.
+
+10
+00:00:55,553 --> 00:00:58,648
+Articular claramente os problemas ou
+
+11
+00:00:58,648 --> 00:01:03,291
+oportunidades é essencial para garantir o seguinte:
+
+12
+00:01:03,291 --> 00:01:09,587
+que o delta definido entre a meta e o estado atual seja compreendido.
+
+13
+00:01:09,587 --> 00:01:13,553
+Definir, planejar e executar a iniciativa,
+
+14
+00:01:13,553 --> 00:01:18,494
+entendendo exatamente o que estamos tentando abordar.
+
+15
+00:01:18,494 --> 00:01:23,522
+É importante garantir que haja clareza sobre a seleção e a
+
+16
+00:01:23,522 --> 00:01:28,473
+implicação das abordagens, opções e decisões que foram tomadas para
+
+17
+00:01:28,473 --> 00:01:29,706
+essa iniciativa.
+
+18
+00:01:29,706 --> 00:01:35,921
+E é fundamental que entendamos como o cumprimento das metas e
+
+19
+00:01:35,921 --> 00:01:40,038
+objetivos é realizado por essa iniciativa.
+
+20
+00:01:40,038 --> 00:01:44,598
+Conforme se lê, todos os membros de uma equipe de projeto devem ser capazes de
+
+21
+00:01:44,598 --> 00:01:50,090
+entender claramente como cada iniciativa em que trabalhamos está abordando as principais questões.
+
+22
+00:01:50,090 --> 00:01:55,280
+Isso pode incluir responder quais problemas estamos resolvendo
+
+23
+00:01:55,280 --> 00:02:01,934
+e quais problemas nossos clientes têm que essa oportunidade pode resolver?
+
+24
+00:02:01,934 --> 00:02:06,606
+Para ajudar a padronizar nossa capacidade de articular
+
+25
+00:02:06,606 --> 00:02:10,769
+um problema ou uma declaração de oportunidade.
+
+26
+00:02:10,769 --> 00:02:15,543
+Introduzimos a ideia de uma sintaxe para cada um deles,
+
+27
+00:02:15,543 --> 00:02:22,488
+que ajudará a garantir padrões de como as informações que coletamos e
+
+28
+00:02:22,488 --> 00:02:27,478
+ilícitas podem ser estruturadas de forma que as
+
+29
+00:02:27,478 --> 00:02:31,085
+declarações de problemas e oportunidades possam ser claras.
+
+30
+00:02:31,085 --> 00:02:38,382
+Pode ser entendido e pode ser usado por todas as partes interessadas que precisam aproveitá-las.
+
+31
+00:02:38,382 --> 00:02:41,081
+Como uma declaração de problema.
+
+32
+00:02:41,081 --> 00:02:43,895
+As declarações de problemas começam descrevendo
+
+33
+00:02:43,895 --> 00:02:48,300
+a natureza e a extensão do problema que estamos procurando resolver no estado atual.
+
+34
+00:02:48,300 --> 00:02:51,723
+As declarações de problemas também devem identificar os fatores ou
+
+35
+00:02:51,723 --> 00:02:56,690
+variáveis que estão contribuindo para o problema que podemos estar enfrentando atualmente.
+
+36
+00:02:56,690 --> 00:03:04,101
+Quando capturamos essas informações, podemos enquadrá-las usando a seguinte sintaxe. A
+
+37
+00:03:04,101 --> 00:03:05,836
+sintaxe pode ser a seguinte.
+
+38
+00:03:05,836 --> 00:03:11,934
+Atualmente, o problema de algo afeta alguém,
+
+39
+00:03:11,934 --> 00:03:16,633
+cujo impacto ocorre no quê, onde e
+
+40
+00:03:16,633 --> 00:03:24,398
+quando as declarações de oportunidade não se concentram simplesmente no estado atual.
+
+41
+00:03:24,398 --> 00:03:29,488
+Mas eles reconhecem onde temos uma oportunidade de avançar ou
+
+42
+00:03:29,488 --> 00:03:34,938
+progredir além de nossas capacidades atuais ou processos existentes.
+
+43
+00:03:34,938 --> 00:03:40,235
+As declarações de oportunidade têm como objetivo articular as oportunidades que
+
+44
+00:03:40,235 --> 00:03:45,279
+podem nos permitir ampliar nossas capacidades, ampliar nossa oferta de serviços ou
+
+45
+00:03:45,279 --> 00:03:49,433
+gerar valor além do que podemos fazer atualmente.
+
+46
+00:03:49,433 --> 00:03:53,250
+A sintaxe de uma declaração de oportunidade pode ser a seguinte.
+
+47
+00:03:53,250 --> 00:03:57,876
+A oportunidade é fazer algo que permita que alguém
+
+48
+00:03:57,876 --> 00:04:02,779
+alcance algo novamente, além do uso de recursos,
+
+49
+00:04:02,779 --> 00:04:07,773
+serviços ou da percepção de valor como a melhor prática a
+
+50
+00:04:07,773 --> 00:04:13,064
+ser considerada ao preencher uma declaração de problema ou oportunidade.
+
+51
+00:04:13,064 --> 00:04:17,586
+Queremos garantir que as seguintes melhores práticas sejam seguidas.
+
+52
+00:04:17,586 --> 00:04:22,614
+As declarações devem ser apoiadas por evidências e dados.
+
+53
+00:04:22,614 --> 00:04:28,716
+Dados e medidas qualitativos e quantitativos podem ser usados.
+
+54
+00:04:28,716 --> 00:04:35,971
+Queremos garantir que esses dados e evidências estejam atualizados e relevantes.
+
+55
+00:04:35,971 --> 00:04:40,378
+A única coisa que não queremos fazer é recomendar
+
+56
+00:04:40,378 --> 00:04:45,240
+uma solução ou forma de solução específica.
+
+57
+00:04:45,240 --> 00:04:50,728
+Não queremos indicar que o problema é que não adotamos
+
+58
+00:04:50,728 --> 00:04:55,824
+a seguinte abordagem de solução ou não implementamos
+
+59
+00:04:55,824 --> 00:05:00,737
+a seguinte função ou recurso específico de uma solução.
+
+60
+00:05:00,737 --> 00:05:05,029
+Lembre-se de que, quando analisamos nosso estado atual,
+
+61
+00:05:05,029 --> 00:05:10,628
+estamos tentando avaliar quais são os problemas que existem atualmente,
+
+62
+00:05:10,628 --> 00:05:15,683
+com base em processos que podem ter sido projetados anos antes.
+
+63
+00:05:15,683 --> 00:05:20,817
+Em muitos casos, em vários setores, incluindo saúde
+
+64
+00:05:20,817 --> 00:05:25,150
+, educação, bancos, seguros e governo.
+
+65
+00:05:25,150 --> 00:05:30,210
+Muitos dos processos que você pode estar explorando hoje
+
+66
+00:05:30,210 --> 00:05:36,767
+provavelmente estão em vigor há anos, em alguns casos, uma década ou mais.
+
+67
+00:05:36,767 --> 00:05:42,579
+Portanto, nosso objetivo ao explicar o problema é identificar
+
+68
+00:05:42,579 --> 00:05:48,984
+quais são os problemas com o processo, tal como ele existe no estado atual.
+
+69
+00:05:48,984 --> 00:05:55,446
+Possivelmente, se um processo foi criado há cinco anos, sete anos atrás, 10 anos atrás,
+
+70
+00:05:55,446 --> 00:06:01,180
+havia uma boa chance de que o processo na época em que foi implementado pudesse
+
+71
+00:06:01,180 --> 00:06:06,003
+ter sido criado para suportar um certo número de ciclos, ou
+
+72
+00:06:06,003 --> 00:06:08,916
+um certo número de transações, ou
+
+73
+00:06:08,916 --> 00:06:13,501
+mesmo como um número presumido de clientes ou clientes ou usuários.
+
+74
+00:06:13,501 --> 00:06:18,561
+E, ao longo de um período de tempo, pode
+
+75
+00:06:18,561 --> 00:06:23,621
+ser simplesmente que esse processo tenha sido usado em excesso ou
+
+76
+00:06:23,621 --> 00:06:28,911
+que o número de ciclos simplesmente exceda a
+
+77
+00:06:28,911 --> 00:06:33,860
+capacidade desse processo de continuar sendo executado com sucesso.
+
+78
+00:06:33,860 --> 00:06:38,251
+Portanto, não queremos recomendar a inclusão de uma solução ou de
+
+79
+00:06:38,251 --> 00:06:40,408
+uma forma específica de solução.
+
+80
+00:06:40,408 --> 00:06:44,430
+Nesse sentido, também queremos evitar o raciocínio ou a
+
+81
+00:06:44,430 --> 00:06:49,370
+argumentação circulares, ou a implicação de uma solução.
+
+82
+00:06:49,370 --> 00:06:53,858
+Não queremos dizer que o problema é que a
+
+83
+00:06:53,858 --> 00:06:58,244
+automação de processos robóticos não foi implementada.
+
+84
+00:06:58,244 --> 00:07:03,075
+Pensamos nos processos que poderíamos estar analisando hoje. Se eles
+
+85
+00:07:03,075 --> 00:07:07,821
+tivessem sido implementados há 10 anos, havia uma boa chance de que poucas
+
+86
+00:07:07,821 --> 00:07:11,297
+pessoas estivessem cientes dessa tecnologia.
+
+87
+00:07:11,297 --> 00:07:14,788
+Portanto, o processo existe e
+
+88
+00:07:14,788 --> 00:07:19,480
+passou a existir para apoiar as metas,
+
+89
+00:07:19,480 --> 00:07:24,282
+os objetivos e a abordagem de problemas e
+
+90
+00:07:24,282 --> 00:07:27,794
+oportunidades naquele momento.
+
+91
+00:07:27,794 --> 00:07:32,754
+Portanto, não queremos afirmar que o problema é que não temos uma solução de RPA
+
+92
+00:07:32,754 --> 00:07:34,260
+implementada.
+
+93
+00:07:34,260 --> 00:07:39,647
+Precisamos deixar claro o que exatamente dentro da forma como o processo atual
+
+94
+00:07:39,647 --> 00:07:46,557
+opera uma solução de RPA pode resolver os problemas subjacentes que estão sendo enfrentados.
+
+95
+00:07:48,327 --> 00:07:51,560
+Agora que você recebeu a sintaxe de
+
+96
+00:07:51,560 --> 00:07:56,495
+como criar uma declaração de problema e oportunidade, é importante
+
+97
+00:07:56,495 --> 00:08:01,752
+que avaliemos as etapas reais que devemos seguir na elaboração.
+
+98
+00:08:01,752 --> 00:08:08,380
+As melhores práticas das declarações de sintaxe podem ser definidas nas etapas abaixo.
+
+99
+00:08:08,380 --> 00:08:13,379
+Número um, para garantir que entendamos
+
+100
+00:08:13,379 --> 00:08:15,836
+para quem estamos tentando resolver o problema.
+
+101
+00:08:15,836 --> 00:08:21,385
+Sempre queremos começar conduzindo a identificação das partes interessadas e, em
+
+102
+00:08:21,385 --> 00:08:24,494
+seguida, a análise dessas partes interessadas.
+
+103
+00:08:24,494 --> 00:08:28,441
+Entenda quem eles são, o que estão fazendo
+
+104
+00:08:28,441 --> 00:08:32,496
+, por que fazem isso, quando fazem e como fazem.
+
+105
+00:08:32,496 --> 00:08:37,500
+É fundamental definir claramente o que está acontecendo e sobre
+
+106
+00:08:37,500 --> 00:08:40,328
+quem os problemas identificados ou sobre
+
+107
+00:08:40,328 --> 00:08:45,780
+quem as oportunidades potenciais têm maior impacto.
+
+108
+00:08:45,780 --> 00:08:50,759
+Em segundo lugar, queremos analisar completamente o
+
+109
+00:08:50,759 --> 00:08:55,382
+estado atual que essas partes interessadas vivenciam.
+
+110
+00:08:55,382 --> 00:09:01,037
+Fazemos isso avaliando muitos dos tipos de entradas que podemos ter capturado,
+
+111
+00:09:01,037 --> 00:09:05,130
+coletado ou analisado por meio de nosso processo de descoberta.
+
+112
+00:09:05,130 --> 00:09:09,731
+Como é que alguém interage ou executa o processo?
+
+113
+00:09:09,731 --> 00:09:14,730
+Como alguém interage com os sistemas ou as interfaces?
+
+114
+00:09:14,730 --> 00:09:18,715
+Como alguém garante que as regras e
+
+115
+00:09:18,715 --> 00:09:24,362
+os padrões sejam seguidos e quais informações críticas
+
+116
+00:09:24,362 --> 00:09:29,464
+as partes interessadas precisam do processo atual.
+
+117
+00:09:29,464 --> 00:09:33,214
+Quando temos clareza sobre esse estado atual
+
+118
+00:09:33,214 --> 00:09:38,840
+, reformulamos essa parte desse processo para determinar exatamente
+
+119
+00:09:38,840 --> 00:09:44,269
+onde estão esses problemas e/ou oportunidades.
+
+120
+00:09:44,269 --> 00:09:50,486
+Há uma boa chance de que todo o processo em si não seja o problema.
+
+121
+00:09:50,486 --> 00:09:55,475
+Muitas vezes, vemos que podem
+
+122
+00:09:55,475 --> 00:10:00,572
+existir problemas incrementais em uma parte específica do processo que, por
+
+123
+00:10:00,572 --> 00:10:05,237
+si só, podem resultar em impactos significativos a
+
+124
+00:10:05,237 --> 00:10:09,809
+jusante de onde esse problema pode surgir.
+
+125
+00:10:09,809 --> 00:10:17,046
+Portanto, nosso trabalho é identificar onde esses pontos específicos de dor podem existir.
+
+126
+00:10:17,046 --> 00:10:18,611
+E a partir daí, faça e
+
+127
+00:10:18,611 --> 00:10:23,952
+execute a análise da causa raiz para identificar quais são todos os
+
+128
+00:10:23,952 --> 00:10:29,495
+fatores potenciais que estão contribuindo para os problemas que estão sendo enfrentados.
+
+129
+00:10:31,365 --> 00:10:33,891
+Depois de fazer essa análise da causa raiz,
+
+130
+00:10:33,891 --> 00:10:37,722
+queremos validar esses problemas e oportunidades.
+
+131
+00:10:37,722 --> 00:10:42,427
+Queremos ser capazes de socializar isso com nossas partes interessadas.
+
+132
+00:10:42,427 --> 00:10:47,459
+Precisamos ser capazes de validar essas informações com nossos
+
+133
+00:10:47,459 --> 00:10:53,194
+especialistas no assunto e com aqueles que possam entender os processos de forma mais completa e completa.
+
+134
+00:10:53,194 --> 00:10:59,483
+Os sistemas e interfaces de usuário, os padrões, regras e regulamentos e
+
+135
+00:10:59,483 --> 00:11:05,982
+quem entende a importância das informações que estamos tentando gerenciar.
+
+136
+00:11:05,982 --> 00:11:11,245
+Depois que esses problemas e oportunidades
+
+137
+00:11:11,245 --> 00:11:17,214
+forem validados, podemos criar rascunhos de declarações e, mais uma vez, socializá-los e
+
+138
+00:11:17,214 --> 00:11:20,668
+refiná-los até obtermos a aprovação.
+
+139
+00:11:20,668 --> 00:11:23,059
+São essas
+
+140
+00:11:23,059 --> 00:11:27,486
+declarações aprovadas de problemas e oportunidades que são tão importantes para nós, porque
+
+141
+00:11:27,486 --> 00:11:32,279
+tudo o mais que essa iniciativa trabalhará para resolver.
+
+142
+00:11:32,279 --> 00:11:39,676
+E o endereço deverá apontar para essas declarações de problemas e oportunidades.
+
+143
+00:11:39,676 --> 00:11:45,172
+Então, como eu disse, esses são provavelmente um dos tipos mais importantes
+
+144
+00:11:45,172 --> 00:11:52,236
+de requisitos que precisamos definir porque tudo o mais que fazemos é criado.
+
+145
+00:11:52,236 --> 00:11:56,560
+E tudo o mais que produzimos do ponto de
+
+146
+00:11:56,560 --> 00:12:01,918
+vista de requisitos e especificações está nos ajudando a perceber os problemas e
+
+147
+00:12:01,918 --> 00:12:05,961
+oportunidades que estamos demorando para elaborar agora.
+
+148
+00:12:05,961 --> 00:12:10,318
+Portanto, a clareza na compreensão do que estamos tentando resolver é
+
+149
+00:12:10,318 --> 00:12:15,365
+fundamental para definir nosso sucesso no avanço dessa iniciativa.
+
+150
+00:12:18,392 --> 00:12:23,166
+Há várias técnicas críticas que podemos aplicar para
+
+151
+00:12:23,166 --> 00:12:28,127
+garantir que entendamos totalmente a análise da causa raiz que
+
+152
+00:12:28,127 --> 00:12:34,047
+está contribuindo para os problemas e oportunidades que podemos estar enfrentando.
+
+153
+00:12:34,047 --> 00:12:37,983
+Conforme li, a análise da causa raiz é usada para identificar e
+
+154
+00:12:37,983 --> 00:12:43,272
+avaliar as causas subjacentes dos problemas que precisamos resolver.
+
+155
+00:12:43,272 --> 00:12:47,805
+A análise da causa raiz fornece e define técnicas que ajudarão o
+
+156
+00:12:47,805 --> 00:12:51,248
+analista de negócios a definir nossas declarações de problemas e oportunidades.
+
+157
+00:12:51,248 --> 00:12:57,286
+E a análise da causa raiz é realmente usada para os seguintes tipos de perspectivas e
+
+158
+00:12:57,286 --> 00:13:01,762
+aproveita as técnicas que levaremos tempo para explorar.
+
+159
+00:13:01,762 --> 00:13:06,131
+Podemos conduzir a análise da causa raiz de forma reativa ou proativa.
+
+160
+00:13:06,131 --> 00:13:10,725
+Análise reativa significa identificar as causas-raiz de um
+
+161
+00:13:10,725 --> 00:13:14,456
+problema que ocorre, no qual podemos estar buscando uma ação corretiva. A
+
+162
+00:13:14,456 --> 00:13:18,446
+análise proativa geralmente significa identificar
+
+163
+00:13:18,446 --> 00:13:22,626
+possíveis áreas problemáticas para ações preventivas.
+
+164
+00:13:22,626 --> 00:13:27,362
+Muitas vezes, elas são articuladas como oportunidades.
+
+165
+00:13:27,362 --> 00:13:31,622
+As técnicas críticas que queremos explorar nos próximos slides
+
+166
+00:13:31,622 --> 00:13:34,548
+incluirão o foco na sobreposição de perguntas.
+
+167
+00:13:34,548 --> 00:13:39,518
+Compreender como estruturar criticamente as perguntas de perguntar a quem, o
+
+168
+00:13:39,518 --> 00:13:41,811
+quê, por que, onde, quando, como e, em
+
+169
+00:13:41,811 --> 00:13:47,026
+seguida, entender como se aprofundar ao fazer essas perguntas preliminares.
+
+170
+00:13:47,026 --> 00:13:50,834
+Análise do estado atual e ao conduzir a análise do estado atual.
+
+171
+00:13:50,834 --> 00:13:54,369
+Isso não significa apenas mapear as atividades e
+
+172
+00:13:54,369 --> 00:13:58,841
+tarefas em um formato que seja compreensível por todas as partes interessadas.
+
+173
+00:13:58,841 --> 00:14:03,307
+Mas isso também significa dedicar um tempo para realizar uma análise de atividades que
+
+174
+00:14:03,307 --> 00:14:08,159
+conduza a uma compreensão mais profunda de cada uma das atividades críticas
+
+175
+00:14:08,159 --> 00:14:12,099
+envolvidas em nosso estado atual, como elas funcionam?
+
+176
+00:14:12,099 --> 00:14:12,964
+Quem os apoia?
+
+177
+00:14:12,964 --> 00:14:13,956
+Quais são as entradas?
+
+178
+00:14:13,956 --> 00:14:15,442
+Quais são as saídas?
+
+179
+00:14:15,442 --> 00:14:19,713
+Quais são os elementos que ajudarão a orientar a estrutura e
+
+180
+00:14:19,713 --> 00:14:23,912
+quais são os ativos que ajudam a apoiar essas atividades?
+
+181
+00:14:23,912 --> 00:14:28,561
+Também podemos realizar análises para entender o tempo do ciclo, ou seja,
+
+182
+00:14:28,561 --> 00:14:32,722
+entender quanto tempo todo o ciclo do processo pode levar.
+
+183
+00:14:32,722 --> 00:14:37,363
+Além de definir claramente quanto tempo cada
+
+184
+00:14:37,363 --> 00:14:40,529
+atividade crítica desse processo pode levar.
+
+185
+00:14:40,529 --> 00:14:43,686
+Também queremos explicar a análise de
+
+186
+00:14:43,686 --> 00:14:48,285
+valor e a análise de valor nos ajudará a entender e colocar medidas e
+
+187
+00:14:48,285 --> 00:14:53,983
+valores associados a cada uma das tarefas críticas que possamos estar explorando. A
+
+188
+00:14:53,983 --> 00:14:58,647
+análise SWOT, como aprendemos na descoberta, é outra
+
+189
+00:14:58,647 --> 00:15:03,072
+técnica fantástica que também podemos refinar e aplicar.
+
+190
+00:15:03,072 --> 00:15:08,041
+À medida que entendemos a causa raiz dos problemas, procuramos
+
+191
+00:15:08,041 --> 00:15:12,664
+abordar em nossas declarações de problemas e oportunidades.
+
+192
+00:15:12,664 --> 00:15:17,114
+Técnicas específicas de análise da causa raiz podem incluir cinco diagramas e diagramas em forma de
+
+193
+00:15:17,114 --> 00:15:18,788
+espinha de peixe.
+
+194
+00:15:18,788 --> 00:15:24,245
+E até seis chapéus pensantes, que é outra técnica que nos permite, como
+
+195
+00:15:24,245 --> 00:15:30,060
+facilitadores, pedir que nossas partes interessadas tenham perspectivas diferentes ou
+
+196
+00:15:30,060 --> 00:15:34,191
+analisem a situação de várias perspectivas.
+
+197
+00:15:34,191 --> 00:15:38,580
+Os seis chapéus pensantes representam as seis
+
+198
+00:15:38,580 --> 00:15:43,713
+perspectivas diferentes nas quais se pode avaliar uma situação com base.
+
+199
+00:15:45,294 --> 00:15:49,350
+Geralmente, queremos garantir que estamos implementando as melhores
+
+200
+00:15:49,350 --> 00:15:53,664
+práticas ao introduzir uma técnica de análise de causa raiz.
+
+201
+00:15:53,664 --> 00:15:57,853
+Geralmente, a técnica de análise da causa raiz consiste nas seguintes
+
+202
+00:15:57,853 --> 00:15:59,170
+atividades críticas.
+
+203
+00:16:00,290 --> 00:16:03,394
+Precisamos definir uma definição de declaração do problema,
+
+204
+00:16:03,394 --> 00:16:05,857
+descrevendo os problemas a serem abordados.
+
+205
+00:16:05,857 --> 00:16:11,334
+Precisamos garantir a execução da coleta de dados sobre a natureza,
+
+206
+00:16:11,334 --> 00:16:15,029
+magnitude, localização e tempo do efeito.
+
+207
+00:16:15,029 --> 00:16:22,101
+Precisamos identificar a causa, investigar os padrões de efeito e, em
+
+208
+00:16:22,101 --> 00:16:30,400
+seguida, adotar a identificação de ações na definição de possíveis medidas corretivas.
+
+209
+00:16:30,400 --> 00:16:33,919
+Algumas das técnicas sobre as quais falaremos rapidamente e
+
+210
+00:16:33,919 --> 00:16:38,749
+que também são referenciadas no capítulo 10 do BABOK, onde nos concentramos nas técnicas,
+
+211
+00:16:38,749 --> 00:16:41,730
+incluirão algumas das seguintes.
+
+212
+00:16:47,530 --> 00:16:50,880
+O diagrama de espinha de peixe é conhecido como Ishikawa ou diagrama de causa e efeito.
+
+213
+00:16:50,880 --> 00:16:55,844
+E isso é usado para identificar e organizar as possíveis causas de um problema.
+
+214
+00:16:55,844 --> 00:16:59,796
+Isso ajuda a focar na causa do problema e
+
+215
+00:16:59,796 --> 00:17:05,648
+servir como um mapa que mostra as possíveis relações de causa e efeito.
+
+216
+00:17:05,648 --> 00:17:08,225
+Para criar um diagrama de causa e efeito,
+
+217
+00:17:08,225 --> 00:17:13,553
+é recomendável seguir as etapas descritas neste slide.
+
+218
+00:17:13,553 --> 00:17:17,803
+As etapas também são definidas no BABOK, capítulo 10.
+
+219
+00:17:20,840 --> 00:17:25,751
+Outra técnica que é extremamente importante na condução da análise da
+
+220
+00:17:25,751 --> 00:17:30,330
+causa raiz inclui a análise dos cinco porquês.
+
+221
+00:17:30,330 --> 00:17:35,145
+As técnicas dos cinco porquês representam ou são uma abordagem que nos permite
+
+222
+00:17:35,145 --> 00:17:39,308
+fazer uma série de perguntas que usamos para explorar a natureza e
+
+223
+00:17:39,308 --> 00:17:41,936
+as causas de um problema subjacente.
+
+224
+00:17:41,936 --> 00:17:44,866
+Perguntas são feitas repetidamente para chegar
+
+225
+00:17:44,866 --> 00:17:48,755
+à causa raiz do problema que estamos procurando resolver. A
+
+226
+00:17:48,755 --> 00:17:54,538
+técnica dos cinco porquês é provavelmente uma das técnicas e
+
+227
+00:17:54,538 --> 00:17:57,692
+ferramentas de facilitação mais simples que temos para entender os problemas.
+
+228
+00:17:57,692 --> 00:18:03,472
+Especificamente quando temos a oportunidade de interagir com partes interessadas específicas
+
+229
+00:18:03,472 --> 00:18:08,660
+por meio de entrevistas, reuniões ou workshops de facilitação.
+
+230
+00:18:08,660 --> 00:18:13,181
+É chamada de técnica dos cinco porquês porque muitas vezes são
+
+231
+00:18:13,181 --> 00:18:18,119
+necessários muitos para realmente alcançar a causa raiz de um problema.
+
+232
+00:18:18,119 --> 00:18:23,123
+Certifique-se de seguir as etapas descritas neste slide ao
+
+233
+00:18:23,123 --> 00:18:28,030
+praticar e executar a análise dos cinco porquês.
+
+234
+00:18:28,030 --> 00:18:33,014
+Comece com o problema, pergunte por que alguém, uma parte interessada ou
+
+235
+00:18:33,014 --> 00:18:38,796
+alguma pessoa pode acreditar que isso é um problema e capture suas informações.
+
+236
+00:18:38,796 --> 00:18:46,140
+Em seguida, pergunte repetidamente e continue a capturar ideias abaixo da primeira ideia.
+
+237
+00:18:46,140 --> 00:18:52,029
+Você deseja continuar esse processo até que a verdadeira causa raiz
+
+238
+00:18:52,029 --> 00:18:58,988
+do problema se torne mais evidente para todos os envolvidos.
+
+239
+00:18:58,988 --> 00:19:04,492
+Uma técnica crítica que já introduzimos por meio do
+
+240
+00:19:04,492 --> 00:19:10,008
+processo de descoberta é a de entender e analisar o processo do estado atual.
+
+241
+00:19:10,008 --> 00:19:15,803
+Conforme se lê, a análise do estado atual avalia um processo quanto à
+
+242
+00:19:15,803 --> 00:19:19,259
+sua eficiência e eficácia,
+
+243
+00:19:19,259 --> 00:19:25,068
+bem como sua capacidade de identificar oportunidades de mudança.
+
+244
+00:19:25,068 --> 00:19:29,980
+Tendemos a aproveitar a análise de processos do estado atual na tentativa
+
+245
+00:19:29,980 --> 00:19:34,996
+de definir métodos críticos de melhoria de processos.
+
+246
+00:19:34,996 --> 00:19:39,986
+Isso pode incluir a definição do mapeamento do fluxo de valor, a
+
+247
+00:19:39,986 --> 00:19:44,080
+realização de análise e controle estatísticos,
+
+248
+00:19:44,080 --> 00:19:47,873
+para simular processos na identificação de como e
+
+249
+00:19:47,873 --> 00:19:51,687
+o que ocorre por meio do processo e da situação.
+
+250
+00:19:51,687 --> 00:19:56,994
+No benchmarking, no trabalho para definir claramente quais melhores práticas
+
+251
+00:19:56,994 --> 00:20:01,838
+podem existir com concorrentes ou em uma indústria ou setor.
+
+252
+00:20:01,838 --> 00:20:06,406
+E no estabelecimento de estruturas padrão de processo.
+
+253
+00:20:08,761 --> 00:20:14,568
+Geralmente, quando conduzimos a análise do processo do estado atual,
+
+254
+00:20:14,568 --> 00:20:21,248
+queremos garantir que reservamos um tempo para avaliar o que pode estar ocorrendo,
+
+255
+00:20:21,248 --> 00:20:28,169
+como está ocorrendo e quem está envolvido no processo do estado atual.
+
+256
+00:20:28,169 --> 00:20:32,759
+Nós tendemos a usar a análise do estado atual para obter o seguinte.
+
+257
+00:20:32,759 --> 00:20:37,328
+Para ajudar na identificação de lacunas no processo e identificar áreas para
+
+258
+00:20:37,328 --> 00:20:38,991
+melhorias específicas.
+
+259
+00:20:38,991 --> 00:20:43,995
+Identificar as causas profundas das lacunas e áreas de melhoria.
+
+260
+00:20:43,995 --> 00:20:48,561
+Identificar por que as coisas podem estar acontecendo como estão e
+
+261
+00:20:48,561 --> 00:20:54,760
+por que, por meio de um processo, podemos perceber que existem defeitos.
+
+262
+00:20:54,760 --> 00:20:59,692
+Que há espera, que está ocorrendo, ou que podemos ter
+
+263
+00:20:59,692 --> 00:21:05,060
+indivíduos ou partes interessadas, ou indivíduos envolvidos no processo,
+
+264
+00:21:05,060 --> 00:21:10,337
+que podem não estar utilizando totalmente suas habilidades, que podem estar subutilizados
+
+265
+00:21:10,337 --> 00:21:16,160
+ou que podem simplesmente não estar realizando tarefas que deveriam estar realizando.
+
+266
+00:21:16,160 --> 00:21:20,083
+Também queremos avaliar o estado atual do processo para gerar e
+
+267
+00:21:20,083 --> 00:21:22,960
+avaliar opções e soluções alternativas.
+
+268
+00:21:22,960 --> 00:21:27,454
+Queremos avaliar e ver diferentes pontos de vista sobre
+
+269
+00:21:27,454 --> 00:21:32,351
+como e onde esse processo poderia ser potencialmente melhorado.

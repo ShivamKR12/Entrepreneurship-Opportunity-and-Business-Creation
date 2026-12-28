@@ -1,0 +1,616 @@
+1
+00:00:00,500 --> 00:00:05,000
+Bem-vindo e obrigado por registrar-se para o Business Model Canvas, uma ferramenta para
+
+2
+00:00:05,000 --> 00:00:07,490
+empreendedores e inovadores.
+
+3
+00:00:07,490 --> 00:00:09,300
+Novamente, este é o Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Nos conhecemos no vídeo introdutório.
+
+5
+00:00:11,870 --> 00:00:15,120
+Tive o prazer e o privilégio de ser um instrutor.
+
+6
+00:00:16,280 --> 00:00:19,670
+Como vimos, este programa é um corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Projeto com base em curso de aprendizagem.
+
+8
+00:00:21,900 --> 00:00:26,850
+O que isso significa é que juntos, nós estaremos ambos aprendizagem e fazendo.
+
+9
+00:00:26,850 --> 00:00:27,580
+Então, vamos começar.
+
+10
+00:00:30,700 --> 00:00:34,320
+O ponto de partida de qualquer discussão boa no desenvolvimento do modelo de negócios é
+
+11
+00:00:34,320 --> 00:00:37,389
+ter uma compreensão comum de que um modelo de negócio é.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder e Yves Pigneur, autores do best-seller livro
+
+13
+00:00:42,880 --> 00:00:47,800
+o Business Model Generation definir um modelo de negócio como a lógica
+
+14
+00:00:47,800 --> 00:00:52,450
+de como uma organização cria, entrega e captura valor.
+
+15
+00:00:52,450 --> 00:00:54,920
+Deixe-me repetir isso.
+
+16
+00:00:54,920 --> 00:00:59,810
+Um modelo de negócios é a lógica
+que uma organização segue para criar,
+
+17
+00:00:59,810 --> 00:01:01,550
+entregar, e capturar valor.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex e Yves acreditam que um
+modelo de negócios é bem descrito
+através de nove
+
+19
+00:01:08,750 --> 00:01:11,660
+blocos de construção básicos, que mostram
+
+20
+00:01:11,660 --> 00:01:15,940
+a lógica de como uma empresa
+pretende ganhar clientes e ter lucros.
+
+21
+00:01:15,940 --> 00:01:19,520
+Por isso eles inventaram o
+Business Model Canvas
+
+22
+00:01:20,550 --> 00:01:26,230
+Nesse módulo, nós começaremos
+com uma visão geral do programa,
+ e as entregas do projeto.
+
+23
+00:01:26,230 --> 00:01:29,810
+Em seguida, falaremos um pouco sobre
+os nove blocos de construção básicos, e
+
+24
+00:01:29,810 --> 00:01:32,870
+terminaremos com uma explicação
+dos trabalhos deste curso.
+
+25
+00:01:35,170 --> 00:01:37,760
+Vamos começar com o fim em mente.
+
+26
+00:01:37,760 --> 00:01:40,510
+Vamos conversar sobre
+os entregáveis deste projeto.
+
+27
+00:01:40,510 --> 00:01:45,230
+Ao final do programa, você terá
+ o conhecimento e as habilidades
+para completar uma
+
+28
+00:01:45,230 --> 00:01:50,260
+página de um Business Model Canvas;
+o que é um requisito deste
+Curso do Coursera.
+
+29
+00:01:51,280 --> 00:01:57,660
+E também, uma apresentação de
+dez minutos que explicará seu novo
+modelo de negócio.
+
+30
+00:01:57,660 --> 00:02:01,680
+O segundo entregável deste projeto
+é opcional, mas é altamente
+recomendável.
+
+31
+00:02:01,680 --> 00:02:04,940
+E, ao longo do curso,
+nós falaremos mais destes entregáveis
+
+32
+00:02:08,720 --> 00:02:13,700
+Em seguida, vamos olhar para o processo que vamos usar para obter os resultados do projeto.
+
+33
+00:02:15,170 --> 00:02:18,110
+Antes mesmo de começar a etapa 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+Nós precisaremos identificar o desafio
+que queremos resolver ou abordar.
+
+35
+00:02:23,070 --> 00:02:27,880
+Com esse desafio em mente,
+a etapa 1 será selecionar a ideia
+
+36
+00:02:27,880 --> 00:02:31,460
+que proporcione melhores chances de identificar o desafio ou resolver o problema
+
+37
+00:02:31,460 --> 00:02:35,550
+Mas o objetivo desse programa será utilizar nossa experiência e
+
+38
+00:02:35,550 --> 00:02:37,110
+intuição para selecionar a ideia.
+
+39
+00:02:38,250 --> 00:02:41,340
+Por favor lembre-se que haverá centenas ou
+
+40
+00:02:41,340 --> 00:02:44,510
+milhares de pessoas participando desse programa
+
+41
+00:02:44,510 --> 00:02:46,990
+se você deseja manter a confidencialidade de sua ideia
+
+42
+00:02:46,990 --> 00:02:51,970
+você pode escolher uma ideia fictícia durante o curso.
+
+43
+00:02:51,970 --> 00:02:52,870
+Deixaremos essa decisão sob sua responsabilidade.
+
+44
+00:02:54,608 --> 00:02:57,746
+No passo 2, construiremos juntos o modelo
+
+45
+00:02:57,746 --> 00:03:03,630
+utilizando o modelo Canvas de negócios e seus nove blocos como nosso guia.
+
+46
+00:03:03,630 --> 00:03:09,100
+Conforme mencionado anteriormente, essa é sua entrega primária do projeto.
+
+47
+00:03:09,100 --> 00:03:13,590
+Finalmente, na etapa 3, utilizaremos o modelo Canvas de negócios para
+
+48
+00:03:13,590 --> 00:03:18,180
+contar a estória do porquê nossa ideia é importante.
+
+49
+00:03:18,180 --> 00:03:20,790
+Como a ideia será implementada.
+
+50
+00:03:20,790 --> 00:03:26,750
+E quais recursos precisaremos para transformar nossa nova ideia em um negócio lucrativo.
+
+51
+00:03:29,350 --> 00:03:31,930
+Ok, vamos resumir brevemente os nove blocos de construção.
+
+52
+00:03:36,050 --> 00:03:41,200
+Especialistas em modelos de negócios recomendam começar com segmentos de clientes.
+
+53
+00:03:41,200 --> 00:03:45,220
+Então, juntos, identificaremos e levantaremos os segmentos de clientes.
+
+54
+00:03:45,220 --> 00:03:48,710
+Normalmente, eles variam entre cinco e sete segmentos.
+
+55
+00:03:48,710 --> 00:03:50,750
+Entretanto, para o propósito deste programa,
+
+56
+00:03:50,750 --> 00:03:53,930
+Eu recomendo que você comece escolhendo apenas um segmento de clientes.
+
+57
+00:03:53,930 --> 00:03:56,450
+Que usaremos para o nosso canvas de modelo de negócio.
+
+58
+00:03:58,160 --> 00:04:01,720
+Bloco de construção número 2, propostas de valor.
+
+59
+00:04:01,720 --> 00:04:05,220
+É melhor completar este bloco de construção depois.
+
+60
+00:04:05,220 --> 00:04:09,180
+Vamos precisar determinar qual o valor que podemos criar para entregar
+
+61
+00:04:09,180 --> 00:04:12,590
+Isso será mais importante para o segmento de clientes que nós escolhemos.
+
+62
+00:04:14,360 --> 00:04:15,670
+Canais.
+
+63
+00:04:15,670 --> 00:04:18,560
+Nós vamos precisar determinar como nos comunicamos, e
+
+64
+00:04:18,560 --> 00:04:21,469
+entregamos as propostas de valor para o segmento de clientes.
+
+65
+00:04:24,050 --> 00:04:27,980
+Bloco de construção número 4, Relacionamento com o Cliente.
+
+66
+00:04:27,980 --> 00:04:29,750
+Estas são críticas.
+
+67
+00:04:29,750 --> 00:04:33,480
+Como melhor podemos construir relacionamentos autênticos com clientes e
+
+68
+00:04:33,480 --> 00:04:37,020
+parceiros estratégicos que levam a confiança e lealdade profundas.
+
+69
+00:04:39,200 --> 00:04:41,270
+Fontes de Receitas.
+
+70
+00:04:41,270 --> 00:04:45,560
+Isto é o que se entende por capturar o valor que podemos criar e entregar.
+
+71
+00:04:45,560 --> 00:04:48,460
+Como fazer uma quantidade razoável de dinheiro para os nossos esforços?
+
+72
+00:04:50,040 --> 00:04:52,830
+Bloco de construção número 6, Recursos Chave.
+
+73
+00:04:53,830 --> 00:04:57,010
+Este bloco de construção incide sobre os ativos que precisamos
+
+74
+00:04:57,010 --> 00:04:59,880
+a fim de criar e
+apresentar as propostas de valor.
+
+75
+00:04:59,880 --> 00:05:03,300
+Os segmentos de clientes geralmente caem em três categorias.
+
+76
+00:05:03,300 --> 00:05:07,099
+recursos físicos, humanos, intelectuais e financeiros.
+
+77
+00:05:09,810 --> 00:05:12,200
+Em seguida temas as Atividades-chave.
+
+78
+00:05:12,200 --> 00:05:17,680
+Estas são as ações mais importantes que a empresa necessita para operar com êxito.
+
+79
+00:05:17,680 --> 00:05:21,900
+As atividades incluem tipicamente operações, produção, vendas e
+
+80
+00:05:21,900 --> 00:05:24,340
+marketing e administração de finanças.
+
+81
+00:05:28,480 --> 00:05:30,240
+Parcerias-chave.
+
+82
+00:05:30,240 --> 00:05:33,030
+Este bloco é muito importante.
+
+83
+00:05:33,030 --> 00:05:38,270
+Parcerias em muitos aspectos, tornaram-se a pedra angular da maioria dos modelos de negócios.
+
+84
+00:05:38,270 --> 00:05:42,059
+As parcerias incluem tipicamente alianças estratégicas entre não competitivas,
+
+85
+00:05:43,090 --> 00:05:48,420
+joint ventures, ou mais recentemente a co-criação de valor com seus clientes.
+
+86
+00:05:51,010 --> 00:05:54,900
+E por último, mas certamente não menos importante, a Estrutura de Custos.
+
+87
+00:05:54,900 --> 00:05:59,190
+Vamos precisar identificar todos os custos que estarão envolvidos com a criação e
+
+88
+00:05:59,190 --> 00:06:03,880
+entrega da proposta de valor para o cliente, que prometemos em nosso modelo de negócio.
+
+89
+00:06:06,793 --> 00:06:11,641
+Ok, agora vamos falar sobre as atribuições, você precisará concluir como
+
+90
+00:06:11,641 --> 00:06:12,921
+parte do módulo 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Primeiro, na área de discussão, você será solicitado a responder à pergunta,
+
+92
+00:06:17,710 --> 00:06:22,575
+Qual a coisa mais importante que eu aprendi enquanto assistia o vídeo animado intitulado
+
+93
+00:06:22,575 --> 00:06:25,100
+Da Ideia de Negócio ao Modelo de Negócio?
+
+94
+00:06:26,140 --> 00:06:30,410
+Novamente, esse vídeo é chamado Da Ideia de Negócio ao Modelo de Negócio
+
+95
+00:06:30,410 --> 00:06:36,850
+Neste vídeo, como os outros da série de seis foi produzido pela empresa
+
+96
+00:06:36,850 --> 00:06:41,800
+e disponibilizados para nós através da Fundação Copemen.
+
+97
+00:06:41,800 --> 00:06:44,650
+Você já deve ter completado esta tarefa.
+
+98
+00:06:44,650 --> 00:06:48,120
+Se não,, dê um passo atrás, assista esse vídeo e
+
+99
+00:06:48,120 --> 00:06:49,500
+Responda a pergunta "o que eu aprendi".
+
+100
+00:06:50,870 --> 00:06:57,110
+Em seguida, seu trabalho é abordar o que eu chamo de atribuições de aplicação.
+
+101
+00:06:57,110 --> 00:07:00,810
+Tarefa número 1 é para identificar o seu desafio.
+
+102
+00:07:00,810 --> 00:07:03,260
+Qual desafio ou problema você quer abordar?
+
+103
+00:07:04,390 --> 00:07:08,840
+E é importante lembrar que a pesquisa nos diz
+
+104
+00:07:08,840 --> 00:07:11,460
+que os empreendedores mais bem sucedidos do mundo e
+
+105
+00:07:11,460 --> 00:07:16,870
+inovadores, normalmente escolhem um desafio que eles têm uma paixão profunda a respeito deste
+
+106
+00:07:16,870 --> 00:07:19,710
+Então você pode querer pensar sobre isso, nesta fase, talvez até mesmo
+
+107
+00:07:19,710 --> 00:07:24,180
+Aperte o botão de pausa e por alguns minutos, pensar: Em que você verdadeiramente acredita?
+
+108
+00:07:24,180 --> 00:07:26,280
+Qual desafio pelo qual você está realmente apaixonado(a)?
+
+109
+00:07:29,010 --> 00:07:31,310
+Assim que estiver pronto com essa atribuição.
+
+110
+00:07:31,310 --> 00:07:35,260
+Tarefa número 2 é para escrever a declaração de desafio.
+
+111
+00:07:36,710 --> 00:07:42,130
+Sua responsabilidade é escrever uma declaração de desafio numa frase sucinta
+
+112
+00:07:42,130 --> 00:07:45,210
+Isso irá guiá-lo enquanto você constrói o canvas do modelo de negócios.
+
+113
+00:07:46,540 --> 00:07:49,269
+Como eu recomendei antes, para a finalidade deste curso.
+
+114
+00:07:50,410 --> 00:07:53,930
+Eu recomendaria que escreva a declaração de desafio como uma pergunta,
+
+115
+00:07:53,930 --> 00:07:54,950
+como, "Como podemos?"
+
+116
+00:07:54,950 --> 00:07:58,420
+E eu vou te dar um exemplo no próximo slide.
+
+117
+00:08:00,490 --> 00:08:04,420
+E então a atribuição número 3 é para identificar sua ideia ou
+
+118
+00:08:04,420 --> 00:08:05,500
+sua solução de protótipo.
+
+119
+00:08:05,500 --> 00:08:09,900
+Para fins deste curso, agora por favor, use a sua experiência e
+
+120
+00:08:09,900 --> 00:08:12,619
+intuição para selecionar uma solução ou uma ideia preliminar.
+
+121
+00:08:13,830 --> 00:08:17,970
+No entanto, como a maioria dos empreendedores sabem, no mundo real, normalmente você gastaria
+
+122
+00:08:17,970 --> 00:08:22,750
+muito tempo fazendo trabalho de profunda descoberta antes de escolher sua ideia.
+
+123
+00:08:22,750 --> 00:08:24,220
+Mas, com a finalidade deste curso,
+
+124
+00:08:24,220 --> 00:08:26,630
+Você só vai escolher uma ideia que você acha que vai funcionar melhor.
+
+125
+00:08:33,360 --> 00:08:37,855
+Sabendo que você é obrigado a concluir um projeto como parte deste curso,
+
+126
+00:08:37,855 --> 00:08:41,340
+Achei que seria justo eu completar um projeto também.
+
+127
+00:08:42,980 --> 00:08:46,190
+Como mencionei no vídeo introdutório,
+
+128
+00:08:46,190 --> 00:08:51,210
+Kennesaw State University, onde eu trabalho tem 34.000 alunos e
+
+129
+00:08:51,210 --> 00:08:54,470
+Somos uma das universidades mais crescentes nos Estados Unidos.
+
+130
+00:08:56,350 --> 00:08:58,520
+Pelo que estamos apaixonados?
+
+131
+00:08:58,520 --> 00:09:04,120
+Nós somos apaixonados por fornecer estudantes com conhecimento prático e
+
+132
+00:09:04,120 --> 00:09:04,930
+competências.
+
+133
+00:09:06,790 --> 00:09:07,720
+Qual é o nosso desafio?
+
+134
+00:09:08,980 --> 00:09:13,729
+Com tantos alunos e um número limitado 
+de orientadores de planejamento do campus,
+
+135
+00:09:15,020 --> 00:09:20,190
+Como podemos efetivamente ajudar
+34.000 alunos cada e
+
+136
+00:09:20,190 --> 00:09:23,220
+todos os anos, encontrar um emprego e 
+carreiras de seus sonhos?
+
+137
+00:09:26,420 --> 00:09:28,410
+O que é a nossa ideia preliminar?
+
+138
+00:09:29,800 --> 00:09:34,990
+Nós temos uma equipe que 
+quer desenvolver um programa de 
+preparação para carreira que proporciona
+
+139
+00:09:34,990 --> 00:09:40,190
+uma carreira de investigação validada, planejamento,
+ conhecimento e habilidades usando uma inovadora
+
+140
+00:09:40,190 --> 00:09:46,070
+plataforma de Gamificação que também inclui 
+o acesso aos treinadores de carreira.
+
+141
+00:09:46,070 --> 00:09:47,400
+Essa é nossa ideia preliminar.
+
+142
+00:09:49,960 --> 00:09:52,560
+Ok, agora é sua vez.
+
+143
+00:09:52,560 --> 00:09:56,550
+Na próxima seção chamada 
+revisão por pares, sua tarefa é
+
+144
+00:09:56,550 --> 00:10:00,850
+Escreva sua declaração de desafio 
+e lembre-se, como parte deste programa,
+
+145
+00:10:00,850 --> 00:10:03,440
+sua declaração de desafio estar
+á disponível para análise pelos pares.
+
+146
+00:10:04,570 --> 00:10:09,235
+Então, boa sorte, e nós vamos estar 
+juntos novamente no início do módulo 2.

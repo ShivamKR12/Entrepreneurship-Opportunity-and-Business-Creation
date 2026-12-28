@@ -1,0 +1,369 @@
+1
+00:00:06,500 --> 00:00:10,380
+Neste vídeo, você irá
+aprender a usar
+
+2
+00:00:10,380 --> 00:00:12,840
+uma matriz de decisão para escolher
+
+3
+00:00:12,840 --> 00:00:16,740
+a ideia mais promissora
+para o seu projeto do curso.
+
+4
+00:00:16,740 --> 00:00:19,560
+Para esta sessão,
+você precisará de uma cópia de
+
+5
+00:00:19,560 --> 00:00:23,340
+uma matriz de decisão que você possa
+trabalhar em tempo real.
+
+6
+00:00:23,340 --> 00:00:24,840
+Então, aqui está o primeiro passo.
+
+7
+00:00:24,840 --> 00:00:28,350
+Listar todas as opções
+que você pensar,
+
+8
+00:00:28,350 --> 00:00:32,130
+como as placas de rodovias na
+primeira coluna da tabela.
+
+9
+00:00:32,130 --> 00:00:35,520
+Em seguida, liste os
+fatores que você precisa
+
+10
+00:00:35,520 --> 00:00:38,385
+considerar como os títulos das colunas
+
+11
+00:00:38,385 --> 00:00:41,640
+em cima da sua tabela.
+
+12
+00:00:41,640 --> 00:00:45,709
+Esses fatores podem ser
+os princípios de design do blockchain,
+
+13
+00:00:45,709 --> 00:00:49,115
+como integridade ou o trustless.
+
+14
+00:00:49,115 --> 00:00:51,620
+Outros fatores poderiam
+ser poder
+
+15
+00:00:51,620 --> 00:00:54,990
+distribuído, incentivos
+alinhados, segurança,
+
+16
+00:00:54,990 --> 00:00:57,860
+privacidade de indivíduos,
+preservação
+
+17
+00:00:57,860 --> 00:01:01,220
+dos direitos de propriedade
+ou inclusividade.
+
+18
+00:01:01,220 --> 00:01:04,220
+Ou eles podem ser
+fatores técnicos mais típicos,
+
+19
+00:01:04,220 --> 00:01:09,810
+como escalabilidade, latência,
+energia consumida, tamanho,
+
+20
+00:01:09,810 --> 00:01:12,105
+tamanho da base instalada,
+
+21
+00:01:12,105 --> 00:01:16,889
+taxas de transação, interoperabilidade,
+protocolos de código aberto,
+
+22
+00:01:16,889 --> 00:01:22,590
+rede privada versus
+permissionada e assim por diante.
+
+23
+00:01:22,590 --> 00:01:26,535
+Ok, bom. Agora, aqui está o passo dois.
+
+24
+00:01:26,535 --> 00:01:30,545
+Trabalhe seu caminho
+para cada coluna da sua tabela.
+
+25
+00:01:30,545 --> 00:01:33,710
+Dê a cada opção
+uma pontuação de zero a
+
+26
+00:01:33,710 --> 00:01:37,085
+cinco para cada fator
+na sua decisão.
+
+27
+00:01:37,085 --> 00:01:41,150
+Digamos que zero é ruim
+e cinco é excelente.
+
+28
+00:01:41,150 --> 00:01:45,035
+Você não precisa dar uma
+pontuação diferente para cada opção.
+
+29
+00:01:45,035 --> 00:01:47,605
+Não estamos elencando
+as opções aqui,
+
+30
+00:01:47,605 --> 00:01:50,285
+estamos apenas marcando-as.
+
+31
+00:01:50,285 --> 00:01:52,790
+Portanto, se todas as suas opções forem,
+
+32
+00:01:52,790 --> 00:01:55,580
+digamos, boas em um fator específico,
+
+33
+00:01:55,580 --> 00:02:00,125
+então não há problema em dar a eles
+uma pontuação de, digamos, três.
+
+34
+00:02:00,125 --> 00:02:02,170
+Agora vamos para o passo três.
+
+35
+00:02:02,170 --> 00:02:03,770
+Aqui, você vai desenvolver
+
+36
+00:02:03,770 --> 00:02:05,990
+a importância relativa de
+
+37
+00:02:05,990 --> 00:02:08,855
+todos os fatores em sua decisão.
+
+38
+00:02:08,855 --> 00:02:11,330
+Como alguns fatores
+importam mais que
+
+39
+00:02:11,330 --> 00:02:14,285
+outros para o seu público-alvo.
+
+40
+00:02:14,285 --> 00:02:16,410
+Marque-os como números,
+
+41
+00:02:16,410 --> 00:02:18,415
+de zero a cinco,
+
+42
+00:02:18,415 --> 00:02:21,050
+onde zero significa
+que o fator não é
+
+43
+00:02:21,050 --> 00:02:23,810
+importante na sua decisão final,
+
+44
+00:02:23,810 --> 00:02:28,340
+e cinco significa que é de
+importância crucial, um "deve ter".
+
+45
+00:02:28,340 --> 00:02:31,895
+Você pode obter fatores
+do mesmo peso.
+
+46
+00:02:31,895 --> 00:02:34,610
+Novamente, isso não é
+um exercício de classificação.
+
+47
+00:02:34,610 --> 00:02:37,880
+Por exemplo, os
+fatores de segurança e
+
+48
+00:02:37,880 --> 00:02:40,130
+privacidade de dados pessoais podem
+
+49
+00:02:40,130 --> 00:02:42,745
+ambos serem essenciais para
+seu mercado alvo,
+
+50
+00:02:42,745 --> 00:02:44,840
+mas a transparência da atividade
+
+51
+00:02:44,840 --> 00:02:48,515
+através da rede pode não ser.
+
+52
+00:02:48,515 --> 00:02:52,610
+Ok, agora para o passo quatro, aqui,
+
+53
+00:02:52,610 --> 00:02:56,720
+multiplique cada um
+dos pontos do passo
+
+54
+00:02:56,720 --> 00:03:01,340
+dois pelos valores
+calculados na etapa três,
+
+55
+00:03:01,340 --> 00:03:06,160
+para o produto, a importância
+relativa dos fatores.
+
+56
+00:03:06,160 --> 00:03:08,995
+Isso fornece pontuações ponderadas
+
+57
+00:03:08,995 --> 00:03:12,400
+para cada opinião por cada fator.
+
+58
+00:03:12,400 --> 00:03:14,185
+Vou dizer isso de novo,
+
+59
+00:03:14,185 --> 00:03:18,010
+multiplique a pontuação
+para cada opção por
+
+60
+00:03:18,010 --> 00:03:23,000
+pontuação para cada fator de
+decisão dentro de cada caixa.
+
+61
+00:03:23,000 --> 00:03:26,040
+Terminamos com o passo cinco.
+
+62
+00:03:26,040 --> 00:03:28,660
+Adicione as pontuações ponderadas
+
+63
+00:03:28,660 --> 00:03:32,350
+através das linhas para
+cada uma das suas opções.
+
+64
+00:03:32,350 --> 00:03:36,070
+A opção com
+a pontuação mais alta será
+
+65
+00:03:36,070 --> 00:03:40,210
+provavelmente, sua melhor opção.
+
+66
+00:03:40,210 --> 00:03:42,040
+Mas aqui está uma dica profissional,
+
+67
+00:03:42,040 --> 00:03:43,720
+talvez seu estômago esteja lhe dizendo
+
+68
+00:03:43,720 --> 00:03:47,075
+que a opção de pontuação máxima não é
+realmente a melhor pontuação,
+
+69
+00:03:47,075 --> 00:03:51,080
+e tudo bem, porque
+este foi um processo para
+
+70
+00:03:51,080 --> 00:03:55,580
+ajudá-lo a definir o que é
+importante e o que não é.
+
+71
+00:03:55,580 --> 00:03:59,840
+Pense nas pontuações que você
+colocou em cada linha,
+
+72
+00:03:59,840 --> 00:04:02,810
+pense nas ponderações
+você deu a cada coluna.
+
+73
+00:04:02,810 --> 00:04:05,750
+Seu estômago pode estar lhe dizendo
+que alguns fatores são realmente mais
+
+74
+00:04:05,750 --> 00:04:08,920
+importantes para você do que
+você pensou no começo.
+
+75
+00:04:08,920 --> 00:04:11,510
+Além disso, pergunte a si mesmo
+se uma opção com
+
+76
+00:04:11,510 --> 00:04:16,025
+uma pontuação baixa em um fator
+realmente pertence à sua lista.
+
+77
+00:04:16,025 --> 00:04:18,590
+Portanto, para resumir,
+a matriz de decisão,
+
+78
+00:04:18,590 --> 00:04:21,860
+ajuda a decidir entre
+várias opções onde
+
+79
+00:04:21,860 --> 00:04:25,880
+você precisa pesar
+vários fatores diferentes.
+
+80
+00:04:25,880 --> 00:04:31,050
+Alguma pergunta? Vamos para
+o fórum de discussão, nós podemos conversar.

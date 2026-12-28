@@ -1,0 +1,451 @@
+1
+00:00:00,230 --> 00:00:03,480
+Bem-vindo de volta. Anteriormente, você
+
+2
+00:00:03,480 --> 00:00:06,015
+conferiu um exemplo de sessão de crítica de design.
+
+3
+00:00:06,015 --> 00:00:09,120
+Em seguida, discutimos algumas estratégias sobre como receber
+
+4
+00:00:09,120 --> 00:00:10,800
+feedback e usá-lo para gerar
+
+5
+00:00:10,800 --> 00:00:13,005
+itens de ação para melhorar seus designs.
+
+6
+00:00:13,005 --> 00:00:15,540
+Neste vídeo, usarei o feedback da
+
+7
+00:00:15,540 --> 00:00:18,645
+crítica de design para fazer algumas atualizações em minhas maquetes.
+
+8
+00:00:18,645 --> 00:00:20,460
+Como lembrete, aqui estão
+
+9
+00:00:20,460 --> 00:00:23,115
+os cinco itens sobre os quais decidi agir:
+
+10
+00:00:23,115 --> 00:00:24,810
+Crie mais telas para
+
+11
+00:00:24,810 --> 00:00:27,300
+a parte de seleção de cães do fluxo do usuário.
+
+12
+00:00:27,300 --> 00:00:31,155
+Verifique se os botões têm as mesmas alturas e larguras.
+
+13
+00:00:31,155 --> 00:00:34,155
+Revise o posicionamento dos botões.
+
+14
+00:00:34,155 --> 00:00:39,190
+Repita os designs dos ícones na parte superior da tela.
+
+15
+00:00:39,190 --> 00:00:40,670
+E verifique se o contraste de cores
+
+16
+00:00:40,670 --> 00:00:42,530
+atende aos padrões de acessibilidade.
+
+17
+00:00:42,530 --> 00:00:44,950
+Vamos começar com o primeiro item de ação,
+
+18
+00:00:44,950 --> 00:00:46,700
+que é criar mais telas para
+
+19
+00:00:46,700 --> 00:00:48,770
+a parte de seleção de cães do fluxo do usuário.
+
+20
+00:00:48,770 --> 00:00:50,780
+Como você deve se lembrar, Salvador
+
+21
+00:00:50,780 --> 00:00:52,939
+perguntou o que a experiência do usuário implicaria,
+
+22
+00:00:52,939 --> 00:00:55,220
+se o usuário tivesse apenas um cachorro.
+
+23
+00:00:55,220 --> 00:00:59,060
+Para resolver isso, repeti meus designs imediatamente.
+
+24
+00:00:59,060 --> 00:01:02,480
+Eu criei versões alternativas de algumas telas
+
+25
+00:01:02,480 --> 00:01:05,315
+que mostram o fluxo do usuário para donos de cães solteiros.
+
+26
+00:01:05,315 --> 00:01:06,875
+Deixe-me te mostrar um deles.
+
+27
+00:01:06,875 --> 00:01:09,275
+Antes, na tela de agendamento de consultas,
+
+28
+00:01:09,275 --> 00:01:11,075
+havia três nomes de cachorros listados
+
+29
+00:01:11,075 --> 00:01:13,475
+e o usuário tinha que selecionar pelo menos um.
+
+30
+00:01:13,475 --> 00:01:15,995
+Agora, minhas novas telas adicionais,
+
+31
+00:01:15,995 --> 00:01:17,540
+como esta, mostram
+
+32
+00:01:17,540 --> 00:01:20,315
+apenas um nome de cachorro e ele é selecionado automaticamente.
+
+33
+00:01:20,315 --> 00:01:22,275
+Isso economizará o tempo do usuário.
+
+34
+00:01:22,275 --> 00:01:24,995
+Agora, para o segundo item de ação:
+
+35
+00:01:24,995 --> 00:01:28,295
+verifique se os botões têm a mesma altura e largura.
+
+36
+00:01:28,295 --> 00:01:30,770
+Fiz uma verificação detalhada de cada botão do
+
+37
+00:01:30,770 --> 00:01:33,560
+cronograma do fluxo do usuário de passeadores de cães na Figma.
+
+38
+00:01:33,560 --> 00:01:35,210
+Quase todos os botões tinham
+
+39
+00:01:35,210 --> 00:01:37,295
+as mesmas alturas e larguras, exceto um.
+
+40
+00:01:37,295 --> 00:01:38,995
+Então eu fiz um ajuste rápido.
+
+41
+00:01:38,995 --> 00:01:40,610
+O terceiro item de ação foi
+
+42
+00:01:40,610 --> 00:01:42,545
+revisar o posicionamento dos botões.
+
+43
+00:01:42,545 --> 00:01:45,245
+A boa notícia é que todos os meus botões relacionados,
+
+44
+00:01:45,245 --> 00:01:47,300
+como o botão “Avançar”, já estavam
+
+45
+00:01:47,300 --> 00:01:50,135
+nos mesmos eixos x e y da grade.
+
+46
+00:01:50,135 --> 00:01:53,380
+Você pode estar se perguntando como eu verifico isso.
+
+47
+00:01:53,380 --> 00:01:55,755
+Para verificar o posicionamento no Figma,
+
+48
+00:01:55,755 --> 00:01:58,370
+posso clicar em um botão como o botão “Avançar”
+
+49
+00:01:58,370 --> 00:02:00,080
+e verificar o painel do lado direito para
+
+50
+00:02:00,080 --> 00:02:02,245
+ver onde ele está posicionado na tela.
+
+51
+00:02:02,245 --> 00:02:04,100
+O botão “Avançar” deve ter
+
+52
+00:02:04,100 --> 00:02:07,000
+um valor x de 16 e um valor y de 8
+
+53
+00:02:07,000 --> 00:02:08,285
+para indicar que o botão
+
+54
+00:02:08,285 --> 00:02:11,105
+está no mesmo lugar nas telas.
+
+55
+00:02:11,105 --> 00:02:13,790
+O quarto item de ação foi repetir
+
+56
+00:02:13,790 --> 00:02:16,595
+os três designs de ícones na parte superior da tela.
+
+57
+00:02:16,595 --> 00:02:18,400
+Shabi sugeriu que eu revisasse
+
+58
+00:02:18,400 --> 00:02:20,825
+esses ícones porque pareciam um pouco ocupados.
+
+59
+00:02:20,825 --> 00:02:23,210
+Fiz algumas rodadas de iteração nessa parte do
+
+60
+00:02:23,210 --> 00:02:26,360
+meu mockup para descobrir como lidar com esse feedback.
+
+61
+00:02:26,360 --> 00:02:28,520
+Lembre-se de que alguns dos comentários que você pode
+
+62
+00:02:28,520 --> 00:02:31,475
+receber podem levar algum tempo para serem implementados em seus projetos,
+
+63
+00:02:31,475 --> 00:02:33,470
+mas isso é apenas parte do processo.
+
+64
+00:02:33,470 --> 00:02:35,570
+Na versão anterior do meu design,
+
+65
+00:02:35,570 --> 00:02:37,010
+os três ícones
+
+66
+00:02:37,010 --> 00:02:38,690
+na parte superior da tela estavam cercados
+
+67
+00:02:38,690 --> 00:02:40,190
+por um círculo e tinham
+
+68
+00:02:40,190 --> 00:02:42,150
+rótulos de texto abaixo deles.
+
+69
+00:02:42,150 --> 00:02:44,540
+Agora, o ícone fica sozinho, sem
+
+70
+00:02:44,540 --> 00:02:47,405
+círculos e sem rótulos de texto que o acompanham.
+
+71
+00:02:47,405 --> 00:02:49,325
+Essa nova iteração do meu design
+
+72
+00:02:49,325 --> 00:02:51,745
+parece mais limpa e menos ocupada.
+
+73
+00:02:51,745 --> 00:02:54,590
+Finalmente, o quinto item de ação
+
+74
+00:02:54,590 --> 00:02:56,600
+foi verificar o tom de laranja
+
+75
+00:02:56,600 --> 00:02:58,370
+usado em todo o meu design para ver se
+
+76
+00:02:58,370 --> 00:03:01,495
+o contraste da cor atende aos padrões de acessibilidade.
+
+77
+00:03:01,495 --> 00:03:05,675
+O WebAIM, que significa Web Accessibility in Mind,
+
+78
+00:03:05,675 --> 00:03:07,580
+permite verificar o contraste
+
+79
+00:03:07,580 --> 00:03:09,800
+entre duas cores e compará-las com as
+
+80
+00:03:09,800 --> 00:03:10,970
+WCAG,
+
+81
+00:03:10,970 --> 00:03:14,465
+ou os padrões das Diretrizes de Acessibilidade de Conteúdo da Web.
+
+82
+00:03:14,465 --> 00:03:17,690
+Depois de verificar o contraste de cores no WebAIM,
+
+83
+00:03:17,690 --> 00:03:19,310
+decidi usar um tom mais escuro de
+
+84
+00:03:19,310 --> 00:03:21,680
+laranja na paleta de cores do meu aplicativo.
+
+85
+00:03:21,680 --> 00:03:24,815
+Esse tom mais escuro ultrapassa a
+
+86
+00:03:24,815 --> 00:03:27,775
+acessibilidade AAA, por isso é uma opção mais inclusiva para usuários de aplicativos.
+
+87
+00:03:27,775 --> 00:03:30,680
+O valor hexadecimal sugerido para a laranja atualizada
+
+88
+00:03:30,680 --> 00:03:34,610
+é D53E0B.
+
+89
+00:03:34,610 --> 00:03:36,200
+Vou fazer essa alteração
+
+90
+00:03:36,200 --> 00:03:38,540
+nos botões em todas as telas da minha mockup.
+
+91
+00:03:38,540 --> 00:03:41,900
+Por exemplo, você pode ver a mudança na cor de
+
+92
+00:03:41,900 --> 00:03:43,400
+um tom mais claro de laranja para
+
+93
+00:03:43,400 --> 00:03:45,725
+um tom mais escuro nos botões aqui.
+
+94
+00:03:45,725 --> 00:03:47,600
+Também vou mudar a cor para
+
+95
+00:03:47,600 --> 00:03:50,050
+esse tom mais escuro de laranja na minha folha de adesivos,
+
+96
+00:03:50,050 --> 00:03:52,365
+para economizar tempo no futuro.
+
+97
+00:03:52,365 --> 00:03:54,395
+Vou atualizar a cor dos botões, dos
+
+98
+00:03:54,395 --> 00:03:57,230
+ícones, das estrelas da avaliação e do texto.
+
+99
+00:03:57,230 --> 00:03:59,270
+Aqui está uma dica profissional. Você não precisa
+
+100
+00:03:59,270 --> 00:04:01,474
+alterar a cor de cada botão individualmente.
+
+101
+00:04:01,474 --> 00:04:03,590
+Se você segurar e arrastar o cursor para
+
+102
+00:04:03,590 --> 00:04:06,305
+selecionar todos os botões e ícones na folha de
+
+103
+00:04:06,305 --> 00:04:09,410
+adesivos, basta alterar a cor no painel do lado direito.
+
+104
+00:04:09,410 --> 00:04:12,000
+Procure o cabeçalho chamado “Cores de seleção”
+
+105
+00:04:12,000 --> 00:04:13,760
+e edite a cor do seu estilo.
+
+106
+00:04:13,760 --> 00:04:15,620
+Ok, analisamos
+
+107
+00:04:15,620 --> 00:04:16,940
+os cinco itens de ação do
+
+108
+00:04:16,940 --> 00:04:18,880
+feedback da sessão de crítica de design.
+
+109
+00:04:18,880 --> 00:04:21,860
+E com isso, você aprendeu como receber feedback de
+
+110
+00:04:21,860 --> 00:04:23,930
+uma sessão de crítica de design e usá-lo para
+
+111
+00:04:23,930 --> 00:04:26,545
+fazer mudanças práticas em seus designs na Figma.
+
+112
+00:04:26,545 --> 00:04:28,490
+Agora é sua vez de repetir
+
+113
+00:04:28,490 --> 00:04:31,170
+suas próprias maquetes com base no feedback.

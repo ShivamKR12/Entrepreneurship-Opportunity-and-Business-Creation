@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+A primeira etapa dos processos de resolução de problemas é identificar o problema com a maior
+
+2
+00:00:04,990 --> 00:00:06,574
+precisão possível.
+
+3
+00:00:06,574 --> 00:00:09,941
+Ao responder às perguntas sobre quem, quando, onde e quais,
+
+4
+00:00:09,941 --> 00:00:12,940
+você entenderá melhor a situação.
+
+5
+00:00:12,940 --> 00:00:15,969
+Isso está alinhado com o princípio ágil de começar,
+
+6
+00:00:15,969 --> 00:00:18,942
+com clareza sobre o problema antes de você tentar resolvê-lo.
+
+7
+00:00:18,942 --> 00:00:22,080
+Em seguida, você terá que considerar a situação atual e
+
+8
+00:00:22,080 --> 00:00:25,800
+avaliar como ela difere de uma situação mais desejável.
+
+9
+00:00:25,800 --> 00:00:29,761
+Para começar, você precisará criar uma descrição concisa do problema.

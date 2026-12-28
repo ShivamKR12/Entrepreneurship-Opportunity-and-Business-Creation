@@ -1,0 +1,943 @@
+1
+00:00:07,380 --> 00:00:09,960
+Bem vindos, senhoras e senhores, eu sou Ed Hesse.
+
+2
+00:00:09,960 --> 00:00:13,450
+Sou colega de Jeanne Liedtka, professora Liedtka e você
+
+3
+00:00:13,450 --> 00:00:17,340
+acabou de passar um tempo maravilhoso com ela no design thinking.
+
+4
+00:00:17,340 --> 00:00:20,150
+E como resultado do seu curso de design thinking, você
+
+5
+00:00:20,150 --> 00:00:24,600
+aprendeu várias maneiras de criar novas ideias de negócios.
+
+6
+00:00:24,600 --> 00:00:28,850
+e eu tenho 15 minutos para explicar basicamente a você
+
+7
+00:00:28,850 --> 00:00:32,530
+um conceito de, o que você faz com essas ideias.
+
+8
+00:00:32,530 --> 00:00:34,260
+E se você olhar nosso primeiro slide,
+
+9
+00:00:34,260 --> 00:00:38,300
+verá que ele se chama Learning Launches, o que vem a seguir?
+
+10
+00:00:38,300 --> 00:00:40,060
+E todas aquelas lâmpadas.
+
+11
+00:00:40,060 --> 00:00:43,790
+Essas lâmpadas, isso não é uma discussão sobre engenharia elétrica.
+
+12
+00:00:43,790 --> 00:00:47,710
+Cada uma dessas lâmpadas é uma ideia.
+
+13
+00:00:47,710 --> 00:00:48,740
+Então, o que você faz?
+
+14
+00:00:48,740 --> 00:00:54,670
+Bem, se você está no mundo dos negócios, sua reação imediata é: “Tive uma ideia”.
+
+15
+00:00:54,670 --> 00:00:56,830
+Tive uma ideia, preciso de um plano de negócios.
+
+16
+00:00:58,080 --> 00:01:01,250
+Essa é a sua abordagem tradicional e, francamente, um
+
+17
+00:01:01,250 --> 00:01:04,660
+plano de negócios não é a coisa certa a fazer.
+
+18
+00:01:04,660 --> 00:01:05,610
+Por quê?
+
+19
+00:01:05,610 --> 00:01:07,880
+Quando você elabora um plano de negócios, trabalha muito
+
+20
+00:01:07,880 --> 00:01:10,620
+inventando finanças, criando suposições
+
+21
+00:01:10,620 --> 00:01:13,460
+e muitas ideias são novas para você.
+
+22
+00:01:13,460 --> 00:01:18,780
+E você não sabe o que está lá fora. Você está indo para o desconhecido.
+
+23
+00:01:18,780 --> 00:01:23,890
+Quando você entra no não, no desconhecido, como você faz projeções financeiras?
+
+24
+00:01:23,890 --> 00:01:25,820
+Oh, você me diz.
+
+25
+00:01:25,820 --> 00:01:30,110
+Você inventa suposições, bem, em que se baseiam as suposições?
+
+26
+00:01:30,110 --> 00:01:32,304
+Você está dizendo, meu melhor julgamento.
+
+27
+00:01:32,304 --> 00:01:36,970
+Poppycock, são suposições, são suposições.
+
+28
+00:01:36,970 --> 00:01:38,700
+Então você faz suposições,
+
+29
+00:01:38,700 --> 00:01:42,470
+cria suposições, cria projeções financeiras.
+
+30
+00:01:42,470 --> 00:01:44,350
+E o que acontece quando as projeções financeiras
+
+31
+00:01:44,350 --> 00:01:47,610
+não atingem a taxa de retorno da sua empresa?
+
+32
+00:01:47,610 --> 00:01:49,170
+Seja um retorno sobre o investimento,
+
+33
+00:01:49,170 --> 00:01:53,130
+retorno sobre ativos, irr, todas aquelas fórmulas que têm um r
+
+34
+00:01:53,130 --> 00:01:57,010
+são retorno, e se não gerarem essa taxa de retorno?
+
+35
+00:01:57,010 --> 00:01:58,580
+O que você faz?
+
+36
+00:01:58,580 --> 00:02:04,180
+Oh, minha segunda palavra favorita no mundo dos negócios, você as ajusta.
+
+37
+00:02:04,180 --> 00:02:06,240
+Você ajusta suas suposições.
+
+38
+00:02:06,240 --> 00:02:10,020
+E você continua os ajustando até o que? Até você atingir a taxa.
+
+39
+00:02:10,020 --> 00:02:14,360
+Acho que esse processo é uma perda de tempo, é uma completa idiotice,
+
+40
+00:02:14,360 --> 00:02:15,960
+há uma maneira melhor.
+
+41
+00:02:15,960 --> 00:02:17,230
+Agora, aqueles que não estão no
+
+42
+00:02:17,230 --> 00:02:20,360
+mundo dos negócios, qual acham que é a melhor maneira?
+
+43
+00:02:20,360 --> 00:02:25,330
+Oh, vamos ver, jogue uma moeda. Não, essa também não é uma boa maneira.
+
+44
+00:02:27,720 --> 00:02:29,980
+Você tem que ir fazer um experimento.
+
+45
+00:02:29,980 --> 00:02:34,330
+Quantos de vocês já participaram de uma aula de ciências em que fizeram experimentos?
+
+46
+00:02:34,330 --> 00:02:37,140
+Qual é o propósito de um experimento?
+
+47
+00:02:37,140 --> 00:02:41,160
+Para testar uma hipótese. O que é uma hipótese?
+
+48
+00:02:41,160 --> 00:02:44,810
+É uma afirmação. É uma ideia em uma forma específica.
+
+49
+00:02:46,260 --> 00:02:51,180
+E a chave aqui é fazer experimentos que sejam rápidos e baratos.
+
+50
+00:02:51,180 --> 00:02:53,830
+Porque você quer fazer muitos experimentos.
+
+51
+00:02:53,830 --> 00:02:57,920
+Se demorassem muito, você nunca teria uma boa ideia.
+
+52
+00:02:57,920 --> 00:03:00,770
+Você nunca chegaria a um novo produto que chegaria ao mercado.
+
+53
+00:03:00,770 --> 00:03:04,710
+Se fosse muito caro porque você fez muitos experimentos longos,
+
+54
+00:03:04,710 --> 00:03:08,770
+ficaria sem dinheiro antes de encontrar uma nova fonte de receita.
+
+55
+00:03:10,990 --> 00:03:14,090
+Então, neste lançamento de aprendizado, e eu gosto dessa imagem, no
+
+56
+00:03:14,090 --> 00:03:18,050
+lançamento do aprendizado, você está se lançando no desconhecido.
+
+57
+00:03:18,050 --> 00:03:21,790
+E há um processo sobre como fazer isso.
+
+58
+00:03:21,790 --> 00:03:25,880
+E esse processo envolve descobrir quais
+
+59
+00:03:25,880 --> 00:03:31,660
+são minhas principais suposições de execução e defensibilidade do cliente.
+
+60
+00:03:31,660 --> 00:03:36,320
+Porque a maioria dos lançamentos de aprendizado envolve descobrir qual
+
+61
+00:03:36,320 --> 00:03:44,530
+necessidade do cliente é tão urgente que alguém comprará sua resposta para essa necessidade.
+
+62
+00:03:44,530 --> 00:03:47,020
+E a maioria dos lançamentos de aprendizado envolve sair
+
+63
+00:03:47,020 --> 00:03:50,770
+e conversar com os clientes, muito, muito rapidamente.
+
+64
+00:03:50,770 --> 00:03:54,530
+E vou um pouco rápido até chegar ao processo de mostrar a vocês.
+
+65
+00:03:55,560 --> 00:03:59,050
+Tudo bem, qual é o processo de lançamento do aprendizado?
+
+66
+00:03:59,050 --> 00:04:01,250
+A primeira coisa que você precisa é de uma hipótese.
+
+67
+00:04:02,310 --> 00:04:06,226
+Você não precisa ser um cientista. É fácil criar uma hipótese.
+
+68
+00:04:06,226 --> 00:04:16,226
+Você tem uma ideia, então a ideia tem que se relacionar com um grupo específico de clientes.
+
+69
+00:04:18,060 --> 00:04:20,710
+Seja uma pessoa ou um grupo de pessoas, você
+
+70
+00:04:20,710 --> 00:04:26,020
+espera que muitos clientes tenham esse problema específico.
+
+71
+00:04:26,020 --> 00:04:27,590
+Então você tem um
+
+72
+00:04:27,590 --> 00:04:31,110
+grupo específico de clientes e vê aquela carranca?
+
+73
+00:04:31,110 --> 00:04:35,620
+Eles têm uma dor, uma dor do cliente que você vai tentar resolver.
+
+74
+00:04:35,620 --> 00:04:41,860
+Eles têm aquela necessidade específica que está causando a dor, e você tem uma ideia
+
+75
+00:04:41,860 --> 00:04:47,200
+que atende a essa necessidade ou resolve essa necessidade melhor do que a concorrência.
+
+76
+00:04:47,200 --> 00:04:50,489
+Isso é o que você pensa. Então, a hipótese é que
+
+77
+00:04:52,540 --> 00:04:59,340
+Jims e Janes têm uma necessidade específica, eles querem ser capazes de fazer isso.
+
+78
+00:04:59,340 --> 00:05:02,960
+Minha ideia atende a essa necessidade melhor do que as
+
+79
+00:05:02,960 --> 00:05:06,810
+alternativas atuais, porque, qualquer que seja o preenchimento do espaço em branco.
+
+80
+00:05:08,040 --> 00:05:13,670
+Isso permite que você comece a desempacotar, descascar uma cebola.
+
+81
+00:05:13,670 --> 00:05:15,430
+O que eu chamo de descascar a alcachofra e chegar
+
+82
+00:05:15,430 --> 00:05:18,000
+ao cerne dessa necessidade ardente.
+
+83
+00:05:20,510 --> 00:05:26,170
+O que deve ser verdade para que sua ideia seja boa?
+
+84
+00:05:26,170 --> 00:05:30,730
+Porque veja, o lançamento de um aprendizado experimental é uma busca pela verdade.
+
+85
+00:05:31,750 --> 00:05:35,120
+O objetivo de um lançamento de aprendizado não é provar que você é inteligente.
+
+86
+00:05:35,120 --> 00:05:39,030
+O objetivo de um lançamento de aprendizado não é provar que você tem uma boa ideia.
+
+87
+00:05:39,030 --> 00:05:42,000
+O objetivo de um lançamento de aprendizado é obter
+
+88
+00:05:42,000 --> 00:05:46,705
+a verdade e, em seguida, a verdade confirma ou
+
+89
+00:05:46,705 --> 00:05:50,579
+desconfirma suas suposições.
+
+90
+00:05:51,960 --> 00:05:57,170
+Ver a verdade é muito importante porque, na maioria dos casos, a verdade economiza dinheiro.
+
+91
+00:05:57,170 --> 00:06:03,940
+Economiza seu tempo, pois na maioria dos casos, você pode adaptar ou alterar sua ideia.
+
+92
+00:06:03,940 --> 00:06:06,460
+Para que você possa resolver a verdade,
+
+93
+00:06:08,630 --> 00:06:14,940
+então o que deve ser verdade, e eu chamo isso, deve ser verdade, ou há suposições.
+
+94
+00:06:14,940 --> 00:06:20,800
+O que deve ser verdade para eu ter essa necessidade urgente de resolver esse problema.
+
+95
+00:06:22,660 --> 00:06:28,110
+Então, eu tenho que ir buscar dados. Dados, estou procurando dados, não estou
+
+96
+00:06:28,110 --> 00:06:34,530
+procurando opiniões, não estou procurando a suposição infundada de alguém.
+
+97
+00:06:34,530 --> 00:06:36,900
+E o problema é que você tem uma ideia.
+
+98
+00:06:36,900 --> 00:06:39,350
+E você sabe quem acha que é uma ótima ideia, você.
+
+99
+00:06:41,280 --> 00:06:45,620
+Você é um problema, você é um risco a ser gerenciado.
+
+100
+00:06:46,690 --> 00:06:50,506
+Porque você tem o que chamamos de viés de confirmação.
+
+101
+00:06:50,506 --> 00:06:58,540
+Você, subconscientemente, procurará dados que confirmem sua ideia.
+
+102
+00:06:59,690 --> 00:07:02,350
+E falaremos sobre como você resolve esse problema em um minuto.
+
+103
+00:07:05,620 --> 00:07:08,600
+Há um, um motivo em tudo, na maioria de vocês lá fora.
+
+104
+00:07:08,600 --> 00:07:13,060
+Quando eu estava crescendo, havia um programa de TV, um detetive chamado Dragnet.
+
+105
+00:07:13,060 --> 00:07:16,260
+Sargent Friday era o detetive principal, e ele
+
+106
+00:07:16,260 --> 00:07:19,240
+saía e investigava, procurando os fatos.
+
+107
+00:07:19,240 --> 00:07:24,580
+E ele diria, apenas os fatos, senhor, apenas os fatos, senhora.
+
+108
+00:07:24,580 --> 00:07:27,490
+Apenas me dê os fatos. É isso que você está procurando. A
+
+109
+00:07:27,490 --> 00:07:31,050
+Corning Glass, uma empresa muito, muito inovadora,
+
+110
+00:07:31,050 --> 00:07:34,500
+chama essa busca de busca pela grande mentira.
+
+111
+00:07:34,500 --> 00:07:36,850
+O que há lá fora que poderia nos surpreender?
+
+112
+00:07:36,850 --> 00:07:39,890
+Queremos descobrir esse fato refutador.
+
+113
+00:07:41,160 --> 00:07:47,330
+Fatos confirmativos são fatos que basicamente lhe dão alguma confiança.
+
+114
+00:07:47,330 --> 00:07:49,201
+Que vale a pena continuar com a ideia. Fatos que
+
+115
+00:07:49,201 --> 00:07:54,702
+não confirmam são fatos que dizem que a ideia não é tão boa.
+
+116
+00:07:54,702 --> 00:07:56,177
+Agora, como você
+
+117
+00:07:56,177 --> 00:07:59,470
+procura esses fatos confirmadores? Como você acha?
+
+118
+00:07:59,470 --> 00:08:01,990
+Espere um segundo.
+
+119
+00:08:03,660 --> 00:08:07,990
+Sim, eu ouço você pensar, eu ouço seu cérebro funcionando.
+
+120
+00:08:07,990 --> 00:08:12,780
+Você pensa em, ok, por que a ideia, sob
+
+121
+00:08:12,780 --> 00:08:16,600
+quais circunstâncias a ideia será uma má ideia?
+
+122
+00:08:16,600 --> 00:08:22,190
+Em que circunstâncias a ideia, o produto, o serviço não serão vendidos?
+
+123
+00:08:22,190 --> 00:08:27,540
+Por que alguém não comprará? E você faz uma lista disso, de
+
+124
+00:08:27,540 --> 00:08:33,849
+fatos refutadores e sai, sim, você faz, e faz perguntas ao ilícito.
+
+125
+00:08:34,910 --> 00:08:41,110
+Se esses fatos desconfirmadores estão por aí, ok?
+
+126
+00:08:41,110 --> 00:08:44,830
+Você os procura em uma conversa ou observando.
+
+127
+00:08:44,830 --> 00:08:47,050
+E você, e você aprende com o professor Litka.
+
+128
+00:08:47,050 --> 00:08:50,870
+Essa observação é uma forma fundamental de aprender.
+
+129
+00:08:52,090 --> 00:08:55,700
+Vá se colocar no lugar do seu cliente em potencial, ok?
+
+130
+00:08:57,050 --> 00:09:03,390
+Agora, outra coisa importante é que todos somos muito tendenciosos, ok?
+
+131
+00:09:04,460 --> 00:09:10,340
+Pessoas com diferentes especialidades funcionais, marketing, vendas, operações,
+
+132
+00:09:11,760 --> 00:09:16,719
+engenharia, trazem diferentes conhecimentos para o processo.
+
+133
+00:09:17,820 --> 00:09:22,450
+Se você e eu, qualquer um de vocês, Bob, você está aí, Jane, você está aí.
+
+134
+00:09:22,450 --> 00:09:25,450
+Se nós três formamos uma equipe e saímos,
+
+135
+00:09:25,450 --> 00:09:31,160
+vemos e observamos algo, você verá algo diferente de mim.
+
+136
+00:09:31,160 --> 00:09:36,840
+Porque meus processos cognitivos me impedirão de ver
+
+137
+00:09:36,840 --> 00:09:41,850
+coisas nas quais não acredito ou sei, e os seus farão o mesmo com você.
+
+138
+00:09:41,850 --> 00:09:44,050
+E a razão pela qual eu quero uma
+
+139
+00:09:44,050 --> 00:09:48,250
+equipe pequena e diversificada é que minha cegueira cognitiva é diferente da sua.
+
+140
+00:09:48,250 --> 00:09:50,510
+Então, todos veremos coisas diferentes e,
+
+141
+00:09:50,510 --> 00:09:52,680
+portanto, temos que compartilhar e colaborar.
+
+142
+00:09:53,920 --> 00:09:57,730
+E minha pessoa favorita na equipe é cética.
+
+143
+00:09:57,730 --> 00:09:59,910
+Por que um cético é tão importante?
+
+144
+00:09:59,910 --> 00:10:02,760
+O cético é como nos protegemos, nos protegemos do
+
+145
+00:10:02,760 --> 00:10:07,370
+viés de confirmação, e o que eu disse que é o
+
+146
+00:10:07,370 --> 00:10:13,540
+viés de confirmação? Tenho uma necessidade subconsciente de
+
+147
+00:10:13,540 --> 00:10:19,210
+encontrar evidências de que minha ideia foi boa porque foi minha ideia.
+
+148
+00:10:19,210 --> 00:10:22,320
+Essa é a natureza humana, você não pode mudá-la.
+
+149
+00:10:22,320 --> 00:10:25,270
+Portanto, você pode muito bem descobrir como mitigá-lo.
+
+150
+00:10:28,020 --> 00:10:30,090
+Falamos sobre o viés de confirmação.
+
+151
+00:10:31,260 --> 00:10:35,140
+De quantos dados eu preciso e qual é a qualidade dos dados?
+
+152
+00:10:35,140 --> 00:10:39,620
+Bem, antes de sair, é melhor conversar com sua equipe.
+
+153
+00:10:40,740 --> 00:10:45,260
+Com quantos clientes, potenciais clientes, precisamos conversar?
+
+154
+00:10:45,260 --> 00:10:47,840
+Eu trabalhei em lançamentos de aprendizado com grandes empresas.
+
+155
+00:10:47,840 --> 00:10:50,390
+Basicamente, eles consideram o lançamento de aprendizado
+
+156
+00:10:50,390 --> 00:10:53,220
+um sucesso quando conseguem que uma pessoa
+
+157
+00:10:53,220 --> 00:10:56,150
+diga o que queria ouvir. Me surpreendeu.
+
+158
+00:10:56,150 --> 00:11:00,150
+E como você pode imaginar, eu os mandei de volta para o campo.
+
+159
+00:11:00,150 --> 00:11:01,090
+Eu aprendi minha lição.
+
+160
+00:11:01,090 --> 00:11:05,770
+Isso foi há anos. Você define um número mínimo, uma porcentagem
+
+161
+00:11:05,770 --> 00:11:12,300
+das pessoas com quem conversa, porque precisa de uma amostra de dados grande o suficiente
+
+162
+00:11:12,300 --> 00:11:18,360
+e precisa da qualidade correta dos dados. Se você perguntar a alguém, Bob, você acha que
+
+163
+00:11:18,360 --> 00:11:22,280
+Jane tem esse problema? Esses dados não são bons.
+
+164
+00:11:22,280 --> 00:11:28,220
+O que você deve fazer? Jane, qual é o seu principal problema?
+
+165
+00:11:28,220 --> 00:11:30,190
+Você não pergunta a Jane se ela tem esse problema.
+
+166
+00:11:30,190 --> 00:11:31,293
+Qual é o seu principal problema?
+
+167
+00:11:31,293 --> 00:11:33,600
+Você tem algum problema com seu computador? Você tem algum problema com sua
+
+168
+00:11:35,620 --> 00:11:37,860
+torradeira? Você tem algum problema com seu carro?
+
+169
+00:11:38,950 --> 00:11:42,360
+E você inicia uma conversa. Pensamento em grupo.
+
+170
+00:11:42,360 --> 00:11:45,770
+É por isso que você tem equipes diversas. Então, você não tem pensamento de grupo.
+
+171
+00:11:48,910 --> 00:11:50,790
+Se as suposições que você apresenta e
+
+172
+00:11:50,790 --> 00:11:53,820
+faz seu aprendizado são lançadas e você coleta fatos.
+
+173
+00:11:53,820 --> 00:11:57,230
+Se é mais provável que sejam verdadeiros, observe que eu disse isso, é mais provável que
+
+174
+00:11:57,230 --> 00:12:00,020
+você não tenha dados suficientes para saber se são verdadeiros ou não.
+
+175
+00:12:00,020 --> 00:12:02,830
+Na verdade, você nunca saberá se isso é verdade.
+
+176
+00:12:02,830 --> 00:12:07,080
+Se for mais, observe que eu não disse muito, é mais provável que
+
+177
+00:12:07,080 --> 00:12:10,840
+seja verdade, você passa para a segunda fase de um lançamento de aprendizado.
+
+178
+00:12:10,840 --> 00:12:15,540
+Se é provável que não sejam verdadeiros, você tem duas opções, ok?
+
+179
+00:12:15,540 --> 00:12:18,270
+Você chega até aquela bifurcação na estrada e a pega. Um
+
+180
+00:12:18,270 --> 00:12:20,240
+acadêmico muito famoso disse isso, Yogi Berra.
+
+181
+00:12:20,240 --> 00:12:25,730
+Tudo bem, estou fazendo uma piada, ele é um, foi apanhador do New York Yankees.
+
+182
+00:12:25,730 --> 00:12:31,260
+Você gira, o que significa que você muda sua ideia, você a corrige e continua.
+
+183
+00:12:31,260 --> 00:12:36,450
+Ou você coloca a ideia em uma lata de lixo, embora não seja uma lata de lixo real, é uma farsa
+
+184
+00:12:36,450 --> 00:12:42,260
+porque você a coloca na prateleira, porque anos depois ela pode ser valiosa.
+
+185
+00:12:42,260 --> 00:12:47,830
+A Corning descobriu isso com o vidro que eles fabricaram, chamado vidro Gorilla.
+
+186
+00:12:47,830 --> 00:12:50,120
+Foi inventado anos atrás.
+
+187
+00:12:50,120 --> 00:12:54,850
+Ele se tornou grande quando a Apple quis. Esteve na prateleira por anos.
+
+188
+00:12:57,245 --> 00:13:02,190
+Não é uma bela foto? Sim, Kyle, meu cinegrafista, se vê
+
+189
+00:13:02,190 --> 00:13:06,670
+naquela praia agora. Nem todas as ideias são boas.
+
+190
+00:13:08,530 --> 00:13:13,180
+Um lançamento de aprendizado não é um fracasso, desde que você aprenda alguma coisa, ok.
+
+191
+00:13:13,180 --> 00:13:16,740
+As ideias são como areia na praia: abundantes.
+
+192
+00:13:16,740 --> 00:13:19,420
+Não se case com uma ideia.
+
+193
+00:13:19,420 --> 00:13:22,270
+Você não é a ideia. Sempre
+
+194
+00:13:22,270 --> 00:13:23,170
+haverá mais ideias.
+
+195
+00:13:24,660 --> 00:13:27,140
+São necessárias muitas ideias para produzir algumas
+
+196
+00:13:27,140 --> 00:13:30,670
+boas iniciativas de crescimento que resultem em um grande motor de agulhas.
+
+197
+00:13:30,670 --> 00:13:34,020
+Eu aprendi a palavra “cortador de agulhas” com um CEO com quem trabalhei.
+
+198
+00:13:34,020 --> 00:13:35,780
+Ele não parava de me dizer: Ed, eu preciso de agulhas
+
+199
+00:13:35,780 --> 00:13:38,810
+, e ele movia o braço desse jeito.
+
+200
+00:13:38,810 --> 00:13:42,690
+Motores de agulhas, isso é um motor de agulhas, a inovação
+
+201
+00:13:42,690 --> 00:13:47,900
+é um jogo de probabilidade, as melhores práticas usam processos de
+
+202
+00:13:47,900 --> 00:13:52,280
+aprendizado empreendedor à medida que avança. Torne o fracasso barato e, pessoalmente, barato.
+
+203
+00:13:53,440 --> 00:13:55,460
+Se um lançamento de aprendizado não funcionar, desde que
+
+204
+00:13:55,460 --> 00:13:58,500
+você esteja aprendendo, não é um fracasso, não é um erro.
+
+205
+00:13:58,500 --> 00:14:01,090
+Isso não deve prejudicar sua carreira e você não deve se sentir mal.
+
+206
+00:14:01,090 --> 00:14:03,480
+Você aprendeu alguma coisa, continue.
+
+207
+00:14:03,480 --> 00:14:06,100
+Crie equipes pequenas e diversificadas para fazer os experimentos.
+
+208
+00:14:06,100 --> 00:14:07,980
+Mitigue o viés de confirmação.
+
+209
+00:14:07,980 --> 00:14:10,750
+Preocupe-se com a quantidade e a qualidade dos dados.
+
+210
+00:14:10,750 --> 00:14:14,220
+Adoro essa palavra, fret. Permissão para falar livremente.
+
+211
+00:14:14,220 --> 00:14:20,210
+Todos os membros da equipe podem se manifestar. Melhores práticas de inovação,
+
+212
+00:14:20,210 --> 00:14:26,360
+pergunte constantemente, o que eu sei, o que eu não sei?
+
+213
+00:14:27,930 --> 00:14:30,500
+O que precisamos saber e como podemos aprender?
+
+214
+00:14:30,500 --> 00:14:34,920
+E à medida que você passa por sua vida profissional ou em qualquer organização.
+
+215
+00:14:34,920 --> 00:14:40,050
+Ao passar pela vida em geral, a
+
+216
+00:14:40,050 --> 00:14:42,500
+pergunta mais importante que você pode se perguntar é: o que eu não sei?
+
+217
+00:14:44,610 --> 00:14:46,200
+Porque então você pode descobrir o que
+
+218
+00:14:46,200 --> 00:14:48,140
+precisa aprender para atingir seu objetivo.
+
+219
+00:14:49,730 --> 00:14:52,520
+Aqui está o processo, coloque sua ideia
+
+220
+00:14:52,520 --> 00:14:56,170
+em hipótese, descubra suas principais suposições.
+
+221
+00:14:56,170 --> 00:14:58,510
+Cliente, execução.
+
+222
+00:14:58,510 --> 00:15:05,800
+Esse é o cliente. Execução, defensibilidade e eu não
+
+223
+00:15:05,800 --> 00:15:09,620
+falei sobre escalabilidade porque sempre faço isso com o, no final do teste.
+
+224
+00:15:09,620 --> 00:15:14,170
+Priorize suas principais suposições. Projete o teste, como falamos.
+
+225
+00:15:14,170 --> 00:15:18,120
+Faça o teste, confirmando os dados de que você continua desenvolvendo.
+
+226
+00:15:18,120 --> 00:15:21,680
+Desconfirmando, você gira ou coloca na prateleira.
+
+227
+00:15:22,770 --> 00:15:27,850
+Cada suposição chave que você descobre, quem é a pessoa responsável, quem está na equipe.
+
+228
+00:15:27,850 --> 00:15:31,370
+Como você vai descobrir esse fato, exista ou não?
+
+229
+00:15:31,370 --> 00:15:34,060
+Quanto tempo vai demorar e quanto vai custar?
+
+230
+00:15:34,060 --> 00:15:34,690
+A maioria dos
+
+231
+00:15:34,690 --> 00:15:37,340
+lançamentos de aprendizado pode ser rápida e barata.
+
+232
+00:15:38,390 --> 00:15:42,620
+Resumindo, senhoras e senhores, nos 15 minutos que me
+
+233
+00:15:42,620 --> 00:15:46,910
+foram dados é uma introdução ao que eu faço com essa ideia?
+
+234
+00:15:46,910 --> 00:15:52,640
+Eu testo, eu testo. Vá fazer muitos testes, a vida é um teste.
+
+235
+00:15:52,640 --> 00:15:57,230
+Eu, a inovação vem de testes. Vá fazer o teste e aprender.
+
+236
+00:15:57,230 --> 00:15:58,120
+Muito obrigado.

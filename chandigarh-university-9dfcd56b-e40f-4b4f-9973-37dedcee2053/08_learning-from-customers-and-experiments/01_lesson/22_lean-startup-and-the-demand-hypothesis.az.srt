@@ -1,0 +1,603 @@
+1
+00:00:00,000 --> 00:00:02,475
+Tələb fərziyyəsi nədir?
+
+2
+00:00:02,475 --> 00:00:09,180
+Hipotez əsaslı inkişafla bir boru kəmərinin istismarının bu daha böyük mənzərəsinə harada uyğun gəlir?
+
+3
+00:00:09,180 --> 00:00:10,650
+Bu işi yerinə yetirmək boru kəmərinizin
+
+4
+00:00:10,650 --> 00:00:12,255
+sağlamlığını və nəticələrinizi necə yaxşılaşdırır?
+
+5
+00:00:12,255 --> 00:00:14,970
+Buna nəzər salaq. İndi, yeni çıxırsınızsa, ixtisaslaşırs
+
+6
+00:00:14,970 --> 00:00:16,050
+ınızsa, fər
+
+7
+00:00:16,050 --> 00:00:18,870
+ziyyəyə əsaslanan inkişaf kursun
+
+8
+00:00:18,870 --> 00:00:22,440
+dan çıxırsınız, bu bir az nəzərdən keçiriləcək, amma sonra bəzi gözəl yeni nümunələrə və təcrübənin daha dərin izahına daxil olacağıq
+
+9
+00:00:22,440 --> 00:00:25,455
+.
+
+10
+00:00:25,455 --> 00:00:28,710
+Məhsul boru kəmərimiz var.
+
+11
+00:00:28,710 --> 00:00:30,330
+Biz bu davam
+
+12
+00:00:30,330 --> 00:00:32,960
+lı dizayn sahəsindəyik və soruşuruq ki, istifadə
+
+13
+00:00:32,960 --> 00:00:36,830
+çi üçün dəyərli olan buraxdığımız xüsusiyyətlərin hissəsini, hədəfimizdəki və
+
+14
+00:00:36,830 --> 00:00:40,880
+ya yuxarı olan dəniz səviyyəsini, niyyətimizi necə təkmilləşdirə bilərik?
+
+15
+00:00:40,880 --> 00:00:42,950
+Çox vaxt
+
+16
+00:00:42,950 --> 00:00:44,060
+bütün bu boru kəmərindən keç
+
+17
+00:00:44,060 --> 00:00:47,030
+ib çox şey tikmək və buraxmaq əvəzinə, tul
+
+18
+00:00:47,030 --> 00:00:49,280
+lantıları minimuma endirmək üçün bunu necə qısa bağlaya biləcəyimizi anlamağa çalışırıq. Tələb
+
+19
+00:00:49,280 --> 00:00:53,480
+fərziyyəsini sınaqdan keçirməklə axtardığımız şey bu
+
+20
+00:00:53,480 --> 00:00:59,360
+dur və bunun ətrafındakı işlər Eric Ries'in Lean Startup adlı kitabından irə
+
+21
+00:00:59,360 --> 00:01:01,220
+li gəlir və indi bir çox digər təcrübəçilər də
+
+22
+00:01:01,220 --> 00:01:03,425
+yenilik etmək, startaplar etmək tərzimizi dəyişdirdi.
+
+23
+00:01:03,425 --> 00:01:05,290
+Burada bir az daha ətraflı məlumat verirəm.
+
+24
+00:01:05,290 --> 00:01:07,580
+Fikir budur ki, bundan əvvəl də
+
+25
+00:01:07,580 --> 00:01:09,950
+doğru bir
+
+26
+00:01:09,950 --> 00:01:11,490
+problem fərziyyəsini sınadıq və təyin etdik. Tex@@
+
+27
+00:01:11,490 --> 00:01:13,670
+nik
+
+28
+00:01:13,670 --> 00:01:16,040
+Trent kimi bir tarama sualı ilə yoxlaya biləcəyimiz çox spesifik bir istifadəçimiz var
+
+29
+00:01:16,040 --> 00:01:19,820
+və görüləcək bir işimiz var fərziyyəmiz,
+
+30
+00:01:19,820 --> 00:01:22,445
+Trent A siyahı
+
+31
+00:01:22,445 --> 00:01:28,490
+sında olanların görünüşü və onun üçün vacib olan görüləcək işləri ilə mövcud alternativlər
+
+32
+00:01:28,490 --> 00:01:30,275
+arasındakı
+
+33
+00:01:30,275 --> 00:01:32,240
+gərginlik haradadır, bu da keyfiyyətli müsahibələrlə müəyyən edə biləcəyimiz bir şeydir,
+
+34
+00:01:32,240 --> 00:01:33,980
+lakin burada aparıcı olmayan suallar verdik
+
+35
+00:01:33,980 --> 00:01:36,175
+və eşitdiyimizi görürük.
+
+36
+00:01:36,175 --> 00:01:39,470
+Burada tələbat testi ideyasına keçdik.
+
+37
+00:01:39,470 --> 00:01:41,000
+Soruşuruq ki, istifadəçi tərəfindən
+
+38
+00:01:41,000 --> 00:01:48,560
+hərəkətə keçəcəyimiz bu işi yerinə yetirməkdə mövcud alternativlərdən kifayət qədər yaxşı bir təklifimiz varmı?
+
+39
+00:01:48,560 --> 00:01:49,910
+Və Lean Startup-ın əla tərəfi,
+
+40
+00:01:49,910 --> 00:01:51,260
+çünki o,
+
+41
+00:01:51,260 --> 00:01:54,725
+bütün böyük bir məhsulun keçmədən və qurmadan bunu etməyin bəzi yollarını bizə verir.
+
+42
+00:01:54,725 --> 00:01:56,945
+İndi faydalı olduğunu düşündüyüm buna bax
+
+43
+00:01:56,945 --> 00:01:58,420
+mağın bir yolu
+
+44
+00:01:58,420 --> 00:02:00,855
+BJ Fogg's Curve ilə bağlıdır.
+
+45
+00:02:00,855 --> 00:02:04,080
+BJ Fogg Stanford Biznes Məktəbin
+
+46
+00:02:04,080 --> 00:02:06,140
+in müəllimdir və
+
+47
+00:02:06,140 --> 00:02:08,540
+əsasən
+
+48
+00:02:08,540 --> 00:02:13,010
+motivasiya və ya həqiqətən tələb və qabiliyyət kimi tərtib etmək arasında bir əlaqə olduğunu söyləyən bu əyri var
+
+49
+00:02:13,010 --> 00:02:14,720
+ki, bu da istifadənin əksini təşkil edir.
+
+50
+00:02:14,720 --> 00:02:16,475
+Bacarıq bir şey nə qədər asandır
+
+51
+00:02:16,475 --> 00:02:19,670
+, əyri üzərində istifadə etmək nə qədər çətindir?
+
+52
+00:02:19,670 --> 00:02:20,975
+Burada bir nöqtəni təsəvvür edin.
+
+53
+00:02:20,975 --> 00:02:23,360
+Bu, xərçəngin müalicəsidir, on
+
+54
+00:02:23,360 --> 00:02:24,500
+unla məşğul olmaq çox çətindir,
+
+55
+00:02:24,500 --> 00:02:26,515
+amma onu almaq üçün çox motivasiyasınız
+
+56
+00:02:26,515 --> 00:02:28,170
+və bu, saqqız çubuğudur və bunun
+
+57
+00:02:28,170 --> 00:02:30,275
+bizə söylədiyi şey budur ki,
+
+58
+00:02:30,275 --> 00:02:33,080
+bu iki şeyin bir-biri ilə əlaqəlidir, amma fərqlidir. Bun@@
+
+59
+00:02:33,080 --> 00:02:44,150
+un faydalı olan şey, təbiətdə və analitik sahə analitiklərimizi görəndə
+
+60
+00:02:44,150 --> 00:02:45,950
+istifadəçilərin bir şey etdiyini və ya etmədiyini qəbul edərkən məsələni qarışdırmamaq üçün bunları necə ayıracağımızı düşünməkdir.
+
+61
+00:02:45,950 --> 00:02:47,630
+Tələb və ya
+
+62
+00:02:47,630 --> 00:02:49,890
+motivasiya və qabiliyyətin birləşməsi olacaq.
+
+63
+00:02:49,890 --> 00:02:51,635
+Ancaq praktikada deyəcəyəm ki,
+
+64
+00:02:51,635 --> 00:02:54,485
+komandalar burada sınaqdan keçir və burada sınaqdan keçir,
+
+65
+00:02:54,485 --> 00:02:56,450
+bu praktik nəticələrdir.
+
+66
+00:02:56,450 --> 00:02:59,195
+Bu şəkildə tələb sınağı ilə,
+
+67
+00:02:59,195 --> 00:03:00,620
+əsasən deyirik
+
+68
+00:03:00,620 --> 00:03:02,525
+ki, yaxşı, bizim
+
+69
+00:03:02,525 --> 00:03:07,380
+vəziyyətim
+
+70
+00:03:07,380 --> 00:03:13,610
+izdə bu təsdiqlənmiş problem fərziyyəsi olan bir fikrimiz var və sadə bir tələbat hipotezimiz var ki, bu tətbiqi Tex
+
+71
+00:03:13,610 --> 00:03:16,175
+nik Trent-ə təklif etsək, deyək, sonra o, on
+
+72
+00:03:16,175 --> 00:03:18,840
+dan istifadə edəcək və hissələrinin çoxunu sifariş etmək üçün istifadə edəcək.
+
+73
+00:03:18,840 --> 00:03:22,415
+Bu
+
+74
+00:03:22,415 --> 00:03:32,180
+o qədər sadədir, amma bu niyyəti o sınaqdan keçirilə bilən forumda bildirmək sizi bu təcrübəyə doğru uzun bir yol aparacaq və sonra bu maraqlı hissədir, eşitdiyiniz MVP minimum canlı məhsuldur
+
+75
+00:03:32,180 --> 00:03:33,770
+və fikirdir ki, 1.0 deyil
+
+76
+00:03:33,770 --> 00:03:36,185
+, tələbi sınamaq üçün bir vasitədir.
+
+77
+00:03:36,185 --> 00:03:38,560
+Bu böyük bir fərqdir. [Eşidilməz] bir şeydir.
+
+78
+00:03:38,560 --> 00:03:40,910
+1.0 və MVP, əks olduqları bir şəkildə eyni şey deyil
+
+79
+00:03:40,910 --> 00:03:43,310
+, çünki bir MVP ilə bütün fikir budur ki, bir dəstə proqram qurmadan
+
+80
+00:03:43,310 --> 00:03:45,830
+tələbi necə sınamaq və təsdiqləmək və ya etibar
+
+81
+00:03:45,830 --> 00:03:48,470
+sız etmək olar.
+
+82
+00:03:48,470 --> 00:03:50,570
+Bu, həqiqətən, bununla
+
+83
+00:03:50,570 --> 00:03:52,735
+izlədiyimiz təcrübə, yaxşı təcrübədir.
+
+84
+00:03:52,735 --> 00:03:55,880
+Budur bu MVP-lərin bir neçə arxetipi.
+
+85
+00:03:55,880 --> 00:03:58,130
+Bu, bütün MVP növləri deyil
+
+86
+00:03:58,130 --> 00:03:59,675
+və oxşar səslənən bir
+
+87
+00:03:59,675 --> 00:04:01,625
+şey üçün digər terminlərdən istifadə etsəniz, yaxşıdır.
+
+88
+00:04:01,625 --> 00:04:02,990
+Sözlər səhv alətlərdir,
+
+89
+00:04:02,990 --> 00:04:05,700
+amma bunları etməyə dəyər.
+
+90
+00:04:05,700 --> 00:04:08,145
+Duman testləri sizin klassika MVP-dir.
+
+91
+00:04:08,145 --> 00:04:13,095
+Kaliforniyanın tətbiqetməsində avtomobil yuma aparmağı düşünürsək, həmin ərazidə avtomobil yuma axtarışları aparan
+
+92
+00:04:13,095 --> 00:04:16,100
+istifadəçil
+
+93
+00:04:16,100 --> 00:04:19,260
+ər üçün reklamlar yayımlaya bilərik və insanların avtomobil yuyucumuzu tıkladıb-vurub olmad
+
+94
+00:04:19,260 --> 00:04:21,185
+ığını görə bilərik və bu,
+
+95
+00:04:21,185 --> 00:04:23,520
+alternativ axtardıqlarını yoxlamağımıza imkan verir.
+
+96
+00:04:23,520 --> 00:04:25,910
+Bu, bizə növbəti addıma getmək üçün olduqca yaxşı
+
+97
+00:04:25,910 --> 00:04:27,235
+tətbiq edilə bilən dəlillər verir.
+
+98
+00:04:27,235 --> 00:04:30,050
+Deyərdim ki, orada nəticə dəyəri olduqca yüksəkdir.
+
+99
+00:04:30,050 --> 00:04:31,490
+Müşahidə dərin
+
+100
+00:04:31,490 --> 00:04:32,935
+liyi isə olduqca aşağıdır.
+
+101
+00:04:32,935 --> 00:04:34,210
+Niyə kimsə buna kliklədi?
+
+102
+00:04:34,210 --> 00:04:35,530
+Niyə kimsə buna vurmadı?
+
+103
+00:04:35,530 --> 00:04:36,730
+Həqiqətən çox şey bilmirəm.
+
+104
+00:04:36,730 --> 00:04:39,040
+Bu istifadəçi haqqında çox az şey bilirik.
+
+105
+00:04:39,040 --> 00:04:40,390
+İnternetdə kimsə var.
+
+106
+00:04:40,390 --> 00:04:41,935
+Həqiqətən çox şey bilmirik.
+
+107
+00:04:41,935 --> 00:04:45,780
+Bu növbəti model bizə daha çox müşahidə verir.
+
+108
+00:04:45,780 --> 00:04:47,840
+İstifadəçi təcrübəsini yarada biləcəyimiz yer budur.
+
+109
+00:04:47,840 --> 00:04:49,340
+HVAC in a Hurry -də
+
+110
+00:04:49,340 --> 00:04:50,915
+bu, texniki işçiləri cib
+
+111
+00:04:50,915 --> 00:04:53,600
+telefonu ilə
+
+112
+00:04:53,600 --> 00:04:58,020
+izləmək və sadəcə “Hey, sifariş edilmiş bir hissəyə ehtiyacınız varsa, sadəcə yoldan çıxıb sizin üçün idarə edəcəyəm” demək kimi bir şey olardı.
+
+113
+00:04:58,020 --> 00:04:59,720
+Cavab verin, sifarişi yerinə yetir
+
+114
+00:04:59,720 --> 00:05:01,955
+in və biz sadəcə bu təcrübənin necə olduğunu görürük.
+
+115
+00:05:01,955 --> 00:05:03,245
+Bunu nə vaxt etməyimizə ehtiyac duyurlar? O
+
+116
+00:05:03,245 --> 00:05:04,970
+zaman başqa nə edirlər?
+
+117
+00:05:04,970 --> 00:05:06,870
+Bu prosesdə başqa hansı suallar ortaya çıxır?
+
+118
+00:05:06,870 --> 00:05:08,630
+Bu, işə
+
+119
+00:05:08,630 --> 00:05:11,255
+getmədən və əşyalar
+
+120
+00:05:11,255 --> 00:05:15,905
+qurmadan əvvəl müştəri təcrübəsi haqqında öyrənməyin bir yoludur, çox yaxşı bir fikirdir və bizə müşahidə üçün əla dərinlik verir.
+
+121
+00:05:15,905 --> 00:05:17,990
+Bununla birlikdə, etibarlı nəticə olduqca aşağıdır.
+
+122
+00:05:17,990 --> 00:05:19,430
+Bu, həqiqətən, tələbat
+
+123
+00:05:19,430 --> 00:05:21,575
+la bağlı çox yaxşılaşmışdır, çünki burada biz bu insanla birdəyik. On@@
+
+124
+00:05:21,575 --> 00:05:22,790
+lardan soruşsaq, Hey,
+
+125
+00:05:22,790 --> 00:05:24,335
+bunu sizin üçün etməyimizi istərdin
+
+126
+00:05:24,335 --> 00:05:27,710
+izmi, yəqin ki, bəli deyəcəklər, bilinməyənlərin yaranmazlığından qaçmaq üçün yalan müsbə
+
+127
+00:05:27,710 --> 00:05:29,980
+t alırıq.
+
+128
+00:05:29,980 --> 00:05:33,260
+Nəhayət, Wizard of Oz,
+
+129
+00:05:33,260 --> 00:05:35,750
+real bir şeyə bənzəyən bir interfeys qurduğumuz bir nümunədir,
+
+130
+00:05:35,750 --> 00:05:37,835
+lakin sonra arxasındakı qarşılıqlı əlaqəni saxtalaşdırırıq.
+
+131
+00:05:37,835 --> 00:05:40,070
+Forma nümunəsi, əgər dedikdə, Hey,
+
+132
+00:05:40,070 --> 00:05:42,050
+texniklər bir
+
+133
+00:05:42,050 --> 00:05:44,345
+bota yazmaq üçün Mətn əsaslı interfeysə çalışacağıq,
+
+134
+00:05:44,345 --> 00:05:45,665
+amma həqiqətən real bir insandır.
+
+135
+00:05:45,665 --> 00:05:48,270
+Bu sehrbazdır və onlar geri mesaj göndərirlər.
+
+136
+00:05:48,270 --> 00:05:50,330
+Texniklər
+
+137
+00:05:50,330 --> 00:05:52,520
+bu hissə nə qədərdir və nə vaxt
+
+138
+00:05:52,520 --> 00:05:54,800
+əldə edə bilərik və mətn botu kimi suallar verə bilərlər, həqi
+
+139
+00:05:54,800 --> 00:05:56,630
+qi insan onlara məktub yazacaq.
+
+140
+00:05:56,630 --> 00:05:59,270
+Bu, konsyerjdə istifadəçiyə
+
+141
+00:05:59,270 --> 00:06:02,600
+real məhsula bənzəyən bir şey təqdim etdiyimizi nümayiş etdirmək kimidir.
+
+142
+00:06:02,600 --> 00:06:04,580
+Ancaq əslində iş
+
+143
+00:06:04,580 --> 00:06:08,870
+i görən pərdə arx
+
+144
+00:06:08,870 --> 00:06:13,720
+asında bir sehrbaz kimi işləmir və bu, çölə çıxıb əslində əşyalar qurmadan əvvəl tələbatı sınamaq və ya heç olmasa müştəri səyahətini başa düşməyin başqa bir yaxşı yoludur.
+
+145
+00:06:13,720 --> 00:06:17,180
+Tələb testi dedikdə nəzərdə tutduğumuzun əsasları bunlardır.
+
+146
+00:06:17,180 --> 00:06:19,190
+Ehtiyacımız olduqda fərziyyəyə əsas
+
+147
+00:06:19,190 --> 00:06:20,510
+lanan inkişafın daha böyük mənzərəsinə necə uyğundur və ə
+
+148
+00:06:20,510 --> 00:06:22,040
+slində
+
+149
+00:06:22,040 --> 00:06:24,050
+hansı yaxşı təcrübəyə bənzəyir.
+
+150
+00:06:24,050 --> 00:06:25,250
+İndi bunu necə açmağın və
+
+151
+00:06:25,250 --> 00:06:30,270
+bu təcrübələrdən bəzilərini həqiqətən həyata keçirəcəyimizə dair bəzi xüsusi nümunələrə nəzər salacağıq.

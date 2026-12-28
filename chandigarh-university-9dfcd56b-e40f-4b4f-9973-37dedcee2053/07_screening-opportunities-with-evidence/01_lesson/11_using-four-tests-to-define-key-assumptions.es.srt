@@ -1,0 +1,455 @@
+1
+00:00:00,000 --> 00:00:03,900
+El primer paso en este camino es
+
+2
+00:00:03,900 --> 00:00:05,640
+identificar y articular
+
+3
+00:00:05,640 --> 00:00:08,355
+los supuestos que subyacen a su concepto.
+
+4
+00:00:08,355 --> 00:00:10,860
+Al hacerlo, las pruebas de suposiciones
+
+5
+00:00:10,860 --> 00:00:12,585
+se centran en identificar lo
+
+6
+00:00:12,585 --> 00:00:16,770
+que llamamos los elementos decisivos de los conceptos.
+
+7
+00:00:16,770 --> 00:00:18,110
+No es fácil.
+
+8
+00:00:18,110 --> 00:00:21,435
+Implica analizar con frialdad
+
+9
+00:00:21,435 --> 00:00:23,700
+las principales vulnerabilidades.
+
+10
+00:00:23,700 --> 00:00:25,740
+Por supuesto, como innovadores,
+
+11
+00:00:25,740 --> 00:00:28,590
+no queremos centrarnos en las malas noticias, pero
+
+12
+00:00:28,590 --> 00:00:32,235
+cuanto antes descubran el defecto fatal en un nuevo concepto,
+
+13
+00:00:32,235 --> 00:00:34,530
+antes podrán solucionarlo con
+
+14
+00:00:34,530 --> 00:00:36,920
+su ingenio o pasar
+
+15
+00:00:36,920 --> 00:00:39,335
+a un concepto más prometedor.
+
+16
+00:00:39,335 --> 00:00:41,810
+Comencemos por analizar los
+
+17
+00:00:41,810 --> 00:00:43,700
+supuestos básicos de los que depende el
+
+18
+00:00:43,700 --> 00:00:46,985
+éxito del concepto que propongáis.
+
+19
+00:00:46,985 --> 00:00:50,510
+Para ello, incluimos una plantilla en su libro de campo.
+
+20
+00:00:50,510 --> 00:00:52,405
+Vamos a echarle un vistazo a eso ahora.
+
+21
+00:00:52,405 --> 00:00:53,990
+En la columna de la izquierda,
+
+22
+00:00:53,990 --> 00:00:57,770
+verás que hemos identificado cuatro pruebas clave que
+
+23
+00:00:57,770 --> 00:00:59,390
+cualquier nuevo concepto viable
+
+24
+00:00:59,390 --> 00:01:02,425
+debe superar para tener éxito.
+
+25
+00:01:02,425 --> 00:01:06,860
+La primera y más importante, por supuesto, es la prueba de usuario.
+
+26
+00:01:06,860 --> 00:01:09,880
+La llamamos prueba de valores.
+
+27
+00:01:09,880 --> 00:01:12,500
+Estas son las suposiciones que has hecho sobre por qué
+
+28
+00:01:12,500 --> 00:01:15,275
+los usuarios querrán esta nueva idea.
+
+29
+00:01:15,275 --> 00:01:18,785
+También hay una serie de suposiciones sobre por qué los socios
+
+30
+00:01:18,785 --> 00:01:20,405
+cuya ayuda necesitamos
+
+31
+00:01:20,405 --> 00:01:22,990
+también encontrarán valor en tu nuevo concepto.
+
+32
+00:01:22,990 --> 00:01:25,010
+Nos parece que la mayoría de las ideas,
+
+33
+00:01:25,010 --> 00:01:26,610
+cuando son nuevas, no superan
+
+34
+00:01:26,610 --> 00:01:30,170
+la prueba de valor, y por eso es tan importante
+
+35
+00:01:30,170 --> 00:01:32,270
+que consideres detenidamente
+
+36
+00:01:32,270 --> 00:01:34,310
+las suposiciones que haces sobre
+
+37
+00:01:34,310 --> 00:01:36,035
+por qué los usuarios querrán
+
+38
+00:01:36,035 --> 00:01:39,325
+cualquier cosa maravillosa que hayas creado.
+
+39
+00:01:39,325 --> 00:01:43,950
+Evidentemente, también tenemos que pensar en la ejecución.
+
+40
+00:01:44,180 --> 00:01:46,730
+Para poder ofrecer realmente
+
+41
+00:01:46,730 --> 00:01:49,430
+el producto a los usuarios que esperamos estén interesados,
+
+42
+00:01:49,430 --> 00:01:51,350
+su organización tendrá que
+
+43
+00:01:51,350 --> 00:01:53,230
+ser capaz de producirlo, lo
+
+44
+00:01:53,230 --> 00:01:55,280
+que significa que tiene que poder
+
+45
+00:01:55,280 --> 00:01:57,380
+producirlo dentro del conjunto de capacidades
+
+46
+00:01:57,380 --> 00:02:01,640
+que ya ha creado como organización, o tendrá
+
+47
+00:02:01,640 --> 00:02:04,340
+que pensar detenidamente
+
+48
+00:02:06,290 --> 00:02:08,990
+en quiénes son los socios que le ayudarán a completar el conjunto de capacidades que le falta.
+
+49
+00:02:08,990 --> 00:02:11,875
+Luego viene la prueba de escala.
+
+50
+00:02:11,875 --> 00:02:14,690
+Uno de nuestros grandes mensajes aquí ha
+
+51
+00:02:14,690 --> 00:02:16,810
+sido que
+
+52
+00:02:16,810 --> 00:02:18,800
+lo grande no es bonito y que tiene mucho sentido empezar de a
+
+53
+00:02:18,800 --> 00:02:22,115
+poco cuando buscamos nuevas ideas de negocio.
+
+54
+00:02:22,115 --> 00:02:24,259
+Pero el hecho de que empecemos de a
+
+55
+00:02:24,259 --> 00:02:27,160
+poco no significa que queramos seguir siéndolo.
+
+56
+00:02:27,160 --> 00:02:30,215
+La mayoría de ustedes trabaja en grandes organizaciones y,
+
+57
+00:02:30,215 --> 00:02:33,620
+para que una idea sea realmente interesante,
+
+58
+00:02:33,620 --> 00:02:35,720
+tiene que poder crecer y ser
+
+59
+00:02:35,720 --> 00:02:38,675
+lo suficientemente grande como para interesar a la organización.
+
+60
+00:02:38,675 --> 00:02:41,240
+Ahora bien, no nos vamos a preocupar
+
+61
+00:02:41,240 --> 00:02:44,060
+demasiado por realizar pruebas a escala en este momento.
+
+62
+00:02:44,060 --> 00:02:46,425
+Pero queremos empezar ya
+
+63
+00:02:46,425 --> 00:02:49,235
+el proceso de pensar si
+
+64
+00:02:49,235 --> 00:02:54,220
+esta idea es escalable y, si no, qué hay en el camino.
+
+65
+00:02:54,220 --> 00:02:56,600
+Finalmente, la prueba final que
+
+66
+00:02:56,600 --> 00:02:59,690
+tenemos se llama prueba de sostenibilidad.
+
+67
+00:02:59,690 --> 00:03:02,420
+Esta prueba resulta especialmente obvia si se
+
+68
+00:03:02,420 --> 00:03:04,490
+trata de un proyecto de crecimiento empresarial en el
+
+69
+00:03:04,490 --> 00:03:06,860
+que está bastante claro que hay una serie de competidores
+
+70
+00:03:06,860 --> 00:03:10,240
+y que necesitamos proteger nuestra ventaja frente a ellos. Las
+
+71
+00:03:10,240 --> 00:03:12,740
+ideas que son fáciles de
+
+72
+00:03:12,740 --> 00:03:14,870
+copiar para los competidores o que son un
+
+73
+00:03:14,870 --> 00:03:17,570
+obstáculo para los competidores simplemente no son tan
+
+74
+00:03:17,570 --> 00:03:21,605
+atractivas como las ideas más defendibles.
+
+75
+00:03:21,605 --> 00:03:23,600
+Pero incluso si trabajas en
+
+76
+00:03:23,600 --> 00:03:26,255
+el sector social o realizas un proyecto interno,
+
+77
+00:03:26,255 --> 00:03:28,520
+te aconsejo que dediques un tiempo a
+
+78
+00:03:28,520 --> 00:03:30,920
+pensar en la prueba de sostenibilidad.
+
+79
+00:03:30,920 --> 00:03:33,500
+Porque estás compitiendo contra
+
+80
+00:03:33,500 --> 00:03:37,280
+el otro coste de oportunidad asociado al tiempo de las personas.
+
+81
+00:03:37,280 --> 00:03:39,365
+Si estás introduciendo un nuevo proceso,
+
+82
+00:03:39,365 --> 00:03:42,170
+estás pidiendo a las personas que dejen de
+
+83
+00:03:44,450 --> 00:03:46,400
+hacer lo que están haciendo, que dejen de buscar otras alternativas y se comprometan a cambiar
+
+84
+00:03:46,400 --> 00:03:49,660
+sus comportamientos para continuar con tu nuevo proceso.
+
+85
+00:03:49,660 --> 00:03:53,950
+La prueba de sostenibilidad te ayuda a analizarlo detenidamente.
+
+86
+00:03:53,950 --> 00:03:56,840
+También insiste en que piense detenidamente en
+
+87
+00:03:56,840 --> 00:03:59,000
+la sostenibilidad de su financiación,
+
+88
+00:03:59,000 --> 00:04:01,655
+independientemente de su procedencia.
+
+89
+00:04:01,655 --> 00:04:04,850
+Una vez que hayas identificado las suposiciones clave
+
+90
+00:04:04,850 --> 00:04:06,995
+que estás planteando en cada una de estas categorías,
+
+91
+00:04:06,995 --> 00:04:08,180
+puedes pensar
+
+92
+00:04:08,180 --> 00:04:12,100
+qué enfoque de las pruebas tiene más sentido.
+
+93
+00:04:12,100 --> 00:04:14,420
+Lo más probable
+
+94
+00:04:14,420 --> 00:04:16,160
+es que la prueba de valor requiera algunas conversaciones con
+
+95
+00:04:16,160 --> 00:04:18,170
+los usuarios y, finalmente, incluso
+
+96
+00:04:18,170 --> 00:04:21,340
+algunos experimentos reales en el mundo real.
+
+97
+00:04:21,340 --> 00:04:23,810
+Por otro lado, es posible que
+
+98
+00:04:23,810 --> 00:04:25,850
+ya dispongas de muchos datos fiables internos
+
+99
+00:04:25,850 --> 00:04:28,010
+que te indiquen que estás seguro de que las suposiciones en las que se basa
+
+100
+00:04:28,010 --> 00:04:30,910
+tu prueba de ejecución son ciertas.
+
+101
+00:04:30,910 --> 00:04:33,515
+Sin embargo, si confiamos en los socios,
+
+102
+00:04:33,515 --> 00:04:35,300
+como parte de las pruebas de ejecución
+
+103
+00:04:35,300 --> 00:04:37,280
+necesitemos dedicar un poco de tiempo a
+
+104
+00:04:37,280 --> 00:04:39,770
+conversar con ellos sobre
+
+105
+00:04:39,770 --> 00:04:43,485
+si esta nueva idea realmente les aporta valor.
+
+106
+00:04:43,485 --> 00:04:46,670
+Eso es todo, vamos a prestar atención a
+
+107
+00:04:46,670 --> 00:04:50,630
+las cuatro pruebas clave que debe superar cualquier concepto nuevo.
+
+108
+00:04:50,630 --> 00:04:54,305
+Vamos a exponer de la manera más explícita posible
+
+109
+00:04:54,305 --> 00:04:58,915
+nuestras suposiciones sobre por qué nuestro concepto pasa esas pruebas.
+
+110
+00:04:58,915 --> 00:05:02,089
+Luego vamos a pensar
+
+111
+00:05:02,089 --> 00:05:03,965
+en el mejor experimento que podemos realizar para lograrlo.
+
+112
+00:05:03,965 --> 00:05:08,435
+Piensa, es valioso, factible, escalable y sostenible.
+
+113
+00:05:08,435 --> 00:05:11,630
+Estas son las cuestiones fundamentales que intervienen a la hora de identificar
+
+114
+00:05:11,630 --> 00:05:15,690
+y probar el atractivo de cualquier concepto nuevo.

@@ -1,0 +1,300 @@
+1
+00:00:01,140 --> 00:00:02,440
+Hi again.
+
+2
+00:00:02,440 --> 00:00:06,880
+Earlier, we explained why it's important
+to explore multiple ideas before
+
+3
+00:00:06,880 --> 00:00:08,840
+settling on one solution.
+
+4
+00:00:08,840 --> 00:00:12,940
+Using insights from competitive
+audits is one way to ideate.
+
+5
+00:00:12,940 --> 00:00:18,006
+Now, let's explore another way to approach
+the ideation process, known as
+
+6
+00:00:18,006 --> 00:00:19,550
+the "How Might We?" exercise.
+
+7
+00:00:19,550 --> 00:00:24,453
+How Might We is a design thinking
+activity used to translate problems into
+
+8
+00:00:24,453 --> 00:00:28,840
+opportunities for design.
+Let's break that down.
+
+9
+00:00:28,840 --> 00:00:31,689
+The word "how" encourages
+us to explore a bunch of
+
+10
+00:00:31,689 --> 00:00:37,240
+ideas instead of moving forward with
+only one idea for the solution.
+
+11
+00:00:37,240 --> 00:00:41,040
+The word "how" suggests that
+we don't have an answer yet.
+
+12
+00:00:41,040 --> 00:00:45,764
+The word "might" emphasizes that
+our ideas are possible solutions,
+
+13
+00:00:45,764 --> 00:00:48,140
+not the only solution.
+
+14
+00:00:48,140 --> 00:00:51,796
+Finally, the word "we" suggests
+a collaborative effort.
+
+15
+00:00:51,796 --> 00:00:54,651
+Coming up with ideas
+requires teamwork.
+
+16
+00:00:55,740 --> 00:00:58,240
+Think back to our example from earlier.
+
+17
+00:00:58,240 --> 00:01:03,030
+Olivia is a parent who needs a way to ride
+her bike with her 2-year-old Luca because
+
+18
+00:01:03,030 --> 00:01:05,040
+he can't ride his own bike.
+
+19
+00:01:05,040 --> 00:01:09,040
+We came up with a lot of potential
+solutions to Olivia's need.
+
+20
+00:01:09,040 --> 00:01:14,440
+Let's try coming up with some more
+ideas using the How Might We exercise.
+
+21
+00:01:14,440 --> 00:01:20,240
+For example, How might we design a seat
+for a child to ride a bike with an adult?
+
+22
+00:01:20,240 --> 00:01:22,940
+Well, that's a fairly broad question.
+
+23
+00:01:22,940 --> 00:01:23,770
+What about:
+
+24
+00:01:23,770 --> 00:01:29,567
+How might we design a safe, forward-facing
+seat that attaches to adult's bicycle, so
+
+25
+00:01:29,567 --> 00:01:35,340
+that a child can choose to ride or sleep
+while an adult rides on a mountain trail?
+
+26
+00:01:35,340 --> 00:01:37,740
+Okay, that's too specific.
+
+27
+00:01:37,740 --> 00:01:39,240
+Try this instead.
+
+28
+00:01:39,240 --> 00:01:42,572
+How might we design a safe and
+comfortable seat for
+
+29
+00:01:42,572 --> 00:01:45,740
+a child to ride a bike with an adult?
+
+30
+00:01:45,740 --> 00:01:49,346
+The phrasing of that last question
+is what we're looking for
+
+31
+00:01:49,346 --> 00:01:51,740
+during a how might we exercise.
+
+32
+00:01:51,740 --> 00:01:55,602
+The question should be specific in
+describing the needs of the user, but
+
+33
+00:01:55,602 --> 00:01:59,030
+still have room for
+innovation in the final product.
+
+34
+00:01:59,030 --> 00:02:02,650
+This means the question is broad
+enough to leave space for solutions
+
+35
+00:02:02,650 --> 00:02:04,090
+that might not be evident yet.
+
+36
+00:02:05,090 --> 00:02:09,560
+As we know, during the ideation phase,
+we want to come up with a lot of ideas.
+
+37
+00:02:09,560 --> 00:02:11,233
+So for this exercise,
+
+38
+00:02:11,233 --> 00:02:14,897
+we want to come up with a lot of How
+Might We questions, not just one.
+
+39
+00:02:15,897 --> 00:02:19,883
+Coming up with How Might We
+questions can be tricky.
+
+40
+00:02:19,883 --> 00:02:24,824
+To help, the Design School at Stanford
+University outlines a bunch of ways
+
+41
+00:02:24,824 --> 00:02:27,020
+to create How Might We phrases.
+
+42
+00:02:27,020 --> 00:02:30,440
+Some of them include: amp up the good.
+
+43
+00:02:30,440 --> 00:02:34,932
+For example, How might we create
+a traveling experience for a parent and
+
+44
+00:02:34,932 --> 00:02:37,510
+child to enjoy together?
+
+45
+00:02:37,510 --> 00:02:39,340
+Explore the opposite.
+
+46
+00:02:39,340 --> 00:02:43,216
+How might we design a bike for a
+2-year-old to ride with an adult, instead
+
+47
+00:02:43,216 --> 00:02:48,120
+of our original framing of an adult who
+wants to ride a bike with a 2-year-old?
+
+48
+00:02:48,120 --> 00:02:50,040
+Change a status quo.
+
+49
+00:02:50,040 --> 00:02:55,028
+How might we improve public transportation
+options in Olivia's hometown so
+
+50
+00:02:55,028 --> 00:03:00,640
+that she has options other than biking?
+And break the point of view into pieces.
+
+51
+00:03:00,640 --> 00:03:03,350
+How might we make a 2-year-old
+comfortable on a bike?
+
+52
+00:03:03,350 --> 00:03:07,540
+How might we easily travel
+from point A to point B?
+
+53
+00:03:07,540 --> 00:03:12,000
+There are more ways to reframe the problem
+covered in the course readings, too.
+
+54
+00:03:12,000 --> 00:03:14,000
+Asking "How might we?" questions
+
+55
+00:03:14,000 --> 00:03:17,750
+is just one way to ideate and
+approach a design problem.
+
+56
+00:03:17,750 --> 00:03:20,786
+It might be incredibly helpful
+to you and your team,
+
+57
+00:03:20,786 --> 00:03:24,440
+or you might find another
+exercise that works better.
+
+58
+00:03:24,440 --> 00:03:29,419
+Either way, reframing the user's need as a
+question can help you think of your users
+
+59
+00:03:29,419 --> 00:03:31,040
+and their needs in a new way.
+
+60
+00:03:32,040 --> 00:03:34,990
+Next, we'll talk about
+another ideation process:
+
+61
+00:03:34,990 --> 00:03:36,140
+Sketching.
+
+62
+00:03:36,140 --> 00:03:38,600
+Sketching is just what it sounds like:
+
+63
+00:03:38,600 --> 00:03:42,362
+Drawing your potential solutions
+to the design problem. Coming up,
+
+64
+00:03:42,362 --> 00:03:46,870
+we'll go over a popular and useful way
+to sketch that's called Crazy Eights.
+
+65
+00:03:46,870 --> 00:03:47,761
+Get excited!

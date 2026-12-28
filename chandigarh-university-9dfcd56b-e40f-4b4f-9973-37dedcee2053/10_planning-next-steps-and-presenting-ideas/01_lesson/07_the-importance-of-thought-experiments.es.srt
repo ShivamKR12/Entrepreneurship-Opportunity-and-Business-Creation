@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,207
+En el pensamiento guiado por hipótesis,
+
+2
+00:00:04,207 --> 00:00:08,871
+hay dos tipos de experimentos.
+
+3
+00:00:08,871 --> 00:00:13,978
+Los experimentos de campo, que nos permiten generar nuevos datos que no existían
+
+4
+00:00:13,978 --> 00:00:19,019
+antes y los experimentos de pensamiento, en los que utilizamos datos que ya existen.
+
+5
+00:00:19,019 --> 00:00:23,997
+En este vídeo, quiero hablar sobre la realización de experimentos de pensamiento.
+
+6
+00:00:23,997 --> 00:00:26,233
+Para las personas ajenas a la ciencia,
+
+7
+00:00:26,233 --> 00:00:32,352
+el concepto de utilizar experimentos de pensamiento para tomar decisiones puede parecer bastante extraño.
+
+8
+00:00:32,352 --> 00:00:36,896
+Pero es una habilidad fundamental que necesitará utilizar para tomar
+
+9
+00:00:36,896 --> 00:00:40,381
+decisiones en condiciones de incertidumbre.
+
+10
+00:00:40,381 --> 00:00:45,099
+Por ejemplo, sabemos que es el modo de pensamiento preferido que utilizan los
+
+11
+00:00:45,099 --> 00:00:48,764
+consultores de estrategia en su trabajo diario.
+
+12
+00:00:48,764 --> 00:00:52,808
+En entornos de cambios significativos continuos,
+
+13
+00:00:52,808 --> 00:00:56,666
+responder a la pregunta equivocada es un gran problema.
+
+14
+00:00:56,666 --> 00:01:01,417
+Y a menudo no sabemos cuáles son las mejores soluciones alternativas cuando
+
+15
+00:01:01,417 --> 00:01:02,774
+iniciamos el proceso.
+
+16
+00:01:02,774 --> 00:01:07,626
+Por eso, los enfoques tradicionales de la toma de decisiones
+
+17
+00:01:07,626 --> 00:01:11,701
+, en los que primero definimos cuidadosamente el problema,
+
+18
+00:01:11,701 --> 00:01:16,554
+planteamos una amplia gama de soluciones alternativas y
+
+19
+00:01:16,554 --> 00:01:22,586
+luego seleccionamos la supuestamente óptima, no funcionan muy bien.
+
+20
+00:01:22,586 --> 00:01:27,460
+En estas circunstancias, un enfoque basado en hipótesis funciona mucho
+
+21
+00:01:27,460 --> 00:01:32,256
+mejor porque resuelve el problema de forma iterativa.
+
+22
+00:01:32,256 --> 00:01:36,942
+Es decir, seleccionamos una única
+
+23
+00:01:36,942 --> 00:01:41,412
+solución hipotética prometedora al principio del proceso y luego salimos y
+
+24
+00:01:41,412 --> 00:01:45,790
+obtenemos datos para ver si nuestros datos la confirman o la rechazan.
+
+25
+00:01:45,790 --> 00:01:50,749
+Esto es, por supuesto, sólo una descripción del método científico que la mayoría de
+
+26
+00:01:50,749 --> 00:01:53,122
+aprendimos en la escuela primaria.
+
+27
+00:01:53,122 --> 00:01:57,432
+Un método que se centra primero en la generación creativa de
+
+28
+00:01:57,432 --> 00:02:02,553
+hipótesis alternativas y luego en su posterior validación o
+
+29
+00:02:02,553 --> 00:02:05,180
+refutación mediante el uso de datos.
+
+30
+00:02:05,180 --> 00:02:10,133
+Los experimentos de pensamiento requieren que consideremos muy cuidadosamente nuestra
+
+31
+00:02:10,133 --> 00:02:13,786
+definición de la pregunta a la que queremos responder.
+
+32
+00:02:13,786 --> 00:02:17,988
+Luego, construir una serie de respuestas potenciales específicas, comprobables y
+
+33
+00:02:17,988 --> 00:02:22,102
+accionables a esa pregunta.
+
+34
+00:02:22,102 --> 00:02:27,286
+Y, por último, poner a prueba esa serie recopilando datos para determinar
+
+35
+00:02:27,286 --> 00:02:31,630
+cuál de las respuestas explica mejor la situación en cuestión.
+
+36
+00:02:31,630 --> 00:02:36,944
+Es un proceso de iteración y aprendizaje en el que tanto la definición
+
+37
+00:02:36,944 --> 00:02:42,090
+del problema como la solución no están claramente compartimentadas.
+
+38
+00:02:42,090 --> 00:02:47,857
+Más bien, el proceso de prueba crea oportunidades para remodelar y afinar
+
+39
+00:02:47,857 --> 00:02:53,463
+la definición del problema, así como para refinar nuestras hipótesis a medida que avanzamos.

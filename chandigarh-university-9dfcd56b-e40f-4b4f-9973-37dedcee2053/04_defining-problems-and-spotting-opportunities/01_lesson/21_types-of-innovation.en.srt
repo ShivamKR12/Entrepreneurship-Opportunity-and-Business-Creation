@@ -1,0 +1,328 @@
+1
+00:00:04,620 --> 00:00:07,610
+So in the last video, we talked about 
+different stages of R & D. 
+
+2
+00:00:08,640 --> 00:00:11,940
+And in this video, we're going to learn 
+more about innovations and how we can 
+
+3
+00:00:11,940 --> 00:00:15,290
+distinguish different types of 
+innovations. 
+
+4
+00:00:15,290 --> 00:00:17,170
+And what do we mean by types of 
+innovations? 
+
+5
+00:00:17,170 --> 00:00:21,730
+It's basically just two other ways of 
+distinguishing between different 
+
+6
+00:00:21,730 --> 00:00:24,750
+innovations. 
+So the first and I guess most obvious 
+
+7
+00:00:24,750 --> 00:00:30,916
+innovation type distinction would be 
+between product and process innovations. 
+
+8
+00:00:30,916 --> 00:00:35,020
+A product innovation as the name suggests 
+is about the improvement of an existing 
+
+9
+00:00:35,020 --> 00:00:37,730
+product, or the development of an entirely 
+new product. 
+
+10
+00:00:39,320 --> 00:00:43,080
+It leads to, in economic terms, an 
+increase in the willingness to pay of 
+
+11
+00:00:43,080 --> 00:00:49,670
+existing or potential buyers. 
+A process innovation is about finding new 
+
+12
+00:00:49,670 --> 00:00:55,330
+ways of producing an existing product. 
+This typically leads to a reduction in 
+
+13
+00:00:55,330 --> 00:00:59,460
+production costs, right, either through 
+direction production of one particular 
+
+14
+00:00:59,460 --> 00:01:05,053
+product or through the reduction of waste 
+or insufficient quality for products. 
+
+15
+00:01:06,250 --> 00:01:11,050
+Now, let's have a look at 
+a concrete example, namely car 
+
+16
+00:01:11,050 --> 00:01:14,960
+tires. 
+So, with car tires a product innovation 
+
+17
+00:01:14,960 --> 00:01:19,190
+would be simply a new mixture of rubber 
+that keeps this car stable at high 
+
+18
+00:01:19,190 --> 00:01:21,940
+speeds. 
+Of course this leads to an increase in 
+
+19
+00:01:21,940 --> 00:01:23,840
+the willingness to pay of existing 
+consumers. 
+
+20
+00:01:23,840 --> 00:01:28,510
+You can demand a higher price. 
+And possibly also increase your profits 
+
+21
+00:01:28,510 --> 00:01:33,910
+or increase your market share. 
+A process innovation would be about 
+
+22
+00:01:33,910 --> 00:01:38,345
+finding a new way of curing the tire 
+which decreases the production costs by 
+
+23
+00:01:38,345 --> 00:01:44,420
+25%. So recall, this is exactly the same 
+product, it's the same tire, but it's 
+
+24
+00:01:44,420 --> 00:01:48,730
+done, it's produced at a lower price. 
+Alright? So that is going to lead to an 
+
+25
+00:01:48,730 --> 00:01:53,280
+decrease in the overall price charge, 
+possibly also to an increase in profits, 
+
+26
+00:01:53,280 --> 00:01:57,880
+and to an increase in market share. 
+So product and process innovation is one 
+
+27
+00:01:57,880 --> 00:02:02,830
+important distinction. 
+Another distinction which is perhaps a 
+
+28
+00:02:02,830 --> 00:02:06,280
+bit more tricky, is about drastic versus 
+incremental innovations. 
+
+29
+00:02:07,620 --> 00:02:12,320
+A drastic innovation is when an 
+innovator, whoever comes up with a 
+
+30
+00:02:12,320 --> 00:02:17,150
+drastic innovation, can behave as a 
+monopolist in the market. 
+
+31
+00:02:17,150 --> 00:02:20,360
+So despite the fact that there are 
+substitute products, these substitute 
+
+32
+00:02:20,360 --> 00:02:26,650
+products are so much worse or so 
+much less efficient that in the end the 
+
+33
+00:02:26,650 --> 00:02:32,460
+innovator can behave as a monopolist. 
+In the incremental innovation again it's 
+
+34
+00:02:32,460 --> 00:02:37,440
+an innovation, but the innovator will 
+increase his profits but not necessarily 
+
+35
+00:02:37,440 --> 00:02:42,960
+as an unthreatened unaffected monopoly. 
+So he'll still have to take the behavior 
+
+36
+00:02:42,960 --> 00:02:46,820
+of other firms, of other non-innovating 
+firms, into account. 
+
+37
+00:02:49,600 --> 00:02:53,690
+So again, let's take an example. 
+Here, the example of the electric car. 
+
+38
+00:02:53,690 --> 00:02:57,400
+Simply developing the electric car would 
+be a drastic innovation. 
+
+39
+00:02:57,400 --> 00:03:00,406
+Why? 
+Because if electric cars take off, this 
+
+40
+00:03:00,406 --> 00:03:04,619
+could potentially replace the entire 
+market for fuel-powered cars, 
+
+41
+00:03:04,619 --> 00:03:06,326
+petrol-powered cars. 
+Right? 
+
+42
+00:03:06,326 --> 00:03:13,804
+So potentially this has huge 
+implications for the market for cars. 
+
+43
+00:03:13,804 --> 00:03:19,620
+Incremental innovation here would be the 
+improvement of a battery unit that 
+
+44
+00:03:19,620 --> 00:03:24,410
+increases the range of the electric car. 
+So again we would expect higher profits 
+
+45
+00:03:24,410 --> 00:03:28,090
+from that, we would expect higher market 
+shares from that, but not necessarily 
+
+46
+00:03:28,090 --> 00:03:32,930
+complete replacement of the existing 
+product with a new innovation 
+
+47
+00:03:32,930 --> 00:03:37,890
+with the new battery unit. 
+Okay so again drastic versus incremental 
+
+48
+00:03:37,890 --> 00:03:41,930
+innovations are important if we think 
+about what they mean for the dynamics of 
+
+49
+00:03:41,930 --> 00:03:46,160
+the market. 
+In drastic innovations we expected a completely new 
+
+50
+00:03:46,160 --> 00:03:50,800
+shape of the market, structure of the 
+market, incremental innovations will lead 
+
+51
+00:03:50,800 --> 00:03:56,665
+to slight shifts. 
+So in these last two videos we set the 
+
+52
+00:03:56,665 --> 00:04:01,320
+fundamentals, the fundamental principles 
+and definitions for all that follows in 
+
+53
+00:04:01,320 --> 00:04:05,080
+the next couple of videos. 
+We first learned that there are 3 stages of 
+
+54
+00:04:05,080 --> 00:04:08,560
+R & D. 
+Specifically, basic research and applied 
+
+55
+00:04:08,560 --> 00:04:13,252
+research and product development. 
+Basic research is difficult to protect 
+
+56
+00:04:13,252 --> 00:04:17,640
+through patents, and it's mainly, 
+therefore, undertaken by universities, 
+
+57
+00:04:17,640 --> 00:04:20,050
+public laboratories and networks of 
+firms. 
+
+58
+00:04:21,400 --> 00:04:25,540
+The outcomes of applied research and 
+product development are more concrete, 
+
+59
+00:04:25,540 --> 00:04:28,960
+and therefore also easier to protect 
+through intellectual property like 
+
+60
+00:04:28,960 --> 00:04:33,790
+patents, copyrights, or trademarks. 
+Later on, we discussed the difference 
+
+61
+00:04:33,790 --> 00:04:38,600
+between product and process innovations. 
+And what distinguishes a drastic from an 
+
+62
+00:04:38,600 --> 00:04:42,170
+incremental innovation. 
+So with all these distinctions and 
+
+63
+00:04:42,170 --> 00:04:46,590
+concepts in mind, let's now proceed to 
+more exciting aspects of research and 
+
+64
+00:04:46,590 --> 00:04:49,420
+development. 
+In particular, the competitive strategy 
+
+65
+00:04:49,420 --> 00:04:52,800
+aspects of it. 
+So for now please stay on, and I'll see 
+
+66
+00:04:52,800 --> 00:04:54,510
+you back in the next video. 

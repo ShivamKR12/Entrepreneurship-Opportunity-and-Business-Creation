@@ -1,0 +1,1087 @@
+1
+00:00:07,380 --> 00:00:09,960
+Xin chào các bạn.
+Tôi là Ed Hesse,
+
+2
+00:00:09,960 --> 00:00:13,450
+đồng nghiệp của giáo sư Jeanne Liedtka
+
+3
+00:00:13,450 --> 00:00:17,340
+và bạn đã dành những thời gian tuyệt vời cùng cô ấy
+trong bài học về tư duy thiết kế
+
+4
+00:00:17,340 --> 00:00:20,150
+Sau khi học xong về tư duy thiết kế,
+
+5
+00:00:20,150 --> 00:00:24,600
+bạn đã học được rất nhiều cách
+để nảy ra các ý tưởng kinh doanh mới.
+
+6
+00:00:24,600 --> 00:00:28,850
+Và tôi có thời lượng 15 phút
+để giải thích khái quát cho các bạn
+
+7
+00:00:28,850 --> 00:00:32,530
+bạn cần làm gì với những ý tưởng đó.
+
+8
+00:00:32,530 --> 00:00:34,260
+Và nếu như bạn đã nhìn slide đầu tiên
+
+9
+00:00:34,260 --> 00:00:38,300
+bạn có thể thấy nó được gọi là
+"Thử nghiệm thăm dò, tiếp theo là gì?"
+
+10
+00:00:38,300 --> 00:00:40,060
+Và bạn sẽ thấy
+cả những cái bóng đèn nữa.
+
+11
+00:00:40,060 --> 00:00:43,790
+Những bóng đèn này
+không nhằm thảo luận về kỹ thuật điện.
+
+12
+00:00:43,790 --> 00:00:47,710
+Mỗi bóng đèn này đều là một ý tưởng.
+
+13
+00:00:47,710 --> 00:00:48,740
+Vậy bạn sẽ làm gì?
+
+14
+00:00:48,740 --> 00:00:54,670
+Nếu bạn đang trong giới kinh doanh,
+phản ứng ngay lập tức của bạn là Tôi có ý này.
+
+15
+00:00:54,670 --> 00:00:56,830
+Tôi có một ý tưởng,
+tôi cần một kế hoạch kinh doanh.
+
+16
+00:00:58,080 --> 00:01:01,250
+Đây là cách tiếp cận theo kiểu truyền thống
+và nói thật thì,
+
+17
+00:01:01,250 --> 00:01:04,660
+một kế hoạch kinh doanh
+không phải một điều đúng đắn để thực hiện.
+
+18
+00:01:04,660 --> 00:01:05,610
+Tại sao?
+
+19
+00:01:05,610 --> 00:01:07,880
+Khi bạn tiến hành một kế hoạch kinh doanh,
+bạn phải thực hiện rất nhiều thứ,
+
+20
+00:01:07,880 --> 00:01:10,620
+lên kế hoạch tài chính, đưa ra các giả định,
+
+21
+00:01:10,620 --> 00:01:13,460
+và có rất nhiều ý tưởng là mới mẻ đối với bạn.
+
+22
+00:01:13,460 --> 00:01:18,780
+Bạn không biết ngoài kia có những gì.
+Bạn đang chạm vào những thứ chưa biết.
+
+23
+00:01:18,780 --> 00:01:23,890
+Khi bạn chạm vào những thứ chưa biết,
+bạn sẽ dự đoán tài chính như thế nào?
+
+24
+00:01:23,890 --> 00:01:25,820
+Bạn có thể nói rằng
+
+25
+00:01:25,820 --> 00:01:30,110
+bạn đưa ra các giả định,
+vậy các giả định đó dựa vào đâu?
+
+26
+00:01:30,110 --> 00:01:32,304
+Bạn lại nói rằng,
+dựa vào sự đánh giá tốt nhất của tôi.
+
+27
+00:01:32,304 --> 00:01:36,970
+Tào lao, chúng toàn là dự đoán cả.
+
+28
+00:01:36,970 --> 00:01:38,700
+Bạn đang dự đoán,
+
+29
+00:01:38,700 --> 00:01:42,470
+để đưa ra các giả định,
+để thiết kế dự đoán tài chính
+
+30
+00:01:42,470 --> 00:01:44,350
+Và điều gì sẽ xảy ra nếu các dự đoán tài chính
+
+31
+00:01:44,350 --> 00:01:47,610
+không đáp ứng được tỷ suất hoàn vốn của việc kinh doanh.
+
+32
+00:01:47,610 --> 00:01:49,170
+Kể cả đó là tỷ suất hoàn vốn đầu tư ROI
+
+33
+00:01:49,170 --> 00:01:53,130
+tỷ số lợi nhuận trên tài sản ROA, tỷ suất sinh lợi nội bộ IRR,
+tất cả những công thức có liên quan tới lợi nhuận
+
+34
+00:01:53,130 --> 00:01:57,010
+nếu nó không đáp ứng được doanh thu thì sao?
+
+35
+00:01:57,010 --> 00:01:58,580
+Bạn làm gì?
+
+36
+00:01:58,580 --> 00:02:04,180
+Từ yêu thích thứ hai trong kinh doanh của tôi,
+là cải tiến.
+
+37
+00:02:04,180 --> 00:02:06,240
+Bạn cải tiến các giả định.
+
+38
+00:02:06,240 --> 00:02:10,020
+Bạn sẽ tiếp tục cải tiến chúng đến khi nào?
+Đến khi bạn đạt được doanh thu.
+
+39
+00:02:10,020 --> 00:02:14,360
+Tôi nghĩ rằng, quá trình đó rất phí thời gian,
+nó là một sự ngu ngốc.
+
+40
+00:02:14,360 --> 00:02:15,960
+Có một cách tốt hơn.
+
+41
+00:02:15,960 --> 00:02:17,230
+Bây giờ,
+những bạn nào không làm kinh doanh,
+
+42
+00:02:17,230 --> 00:02:20,360
+các bạn nghĩ cách tốt hơn đó là gì?
+
+43
+00:02:20,360 --> 00:02:25,330
+Hãy xem nào, tung đồng xu?
+Không, đó cũng không phải một cách làm tốt.
+
+44
+00:02:27,720 --> 00:02:29,980
+Bạn cần phải thử nghiệm.
+
+45
+00:02:29,980 --> 00:02:34,330
+Có bao nhiêu bạn ở đây đã từng làm thử nghiệm trong
+một lớp học khoa học.
+
+46
+00:02:34,330 --> 00:02:37,140
+Mục đích của thử nghiệm là gì?
+
+47
+00:02:37,140 --> 00:02:41,160
+Để kiểm tra một giả thuyết.
+Vậy giả thuyết là gì?
+
+48
+00:02:41,160 --> 00:02:44,810
+Nó là sự khẳng định, một ý tưởng được trình bày dưới dạng nhất định.
+
+49
+00:02:46,260 --> 00:02:51,180
+Điều mấu chốt ở đây,
+là tiến hành những thử nghiệm vừa nhanh vừa rẻ.
+
+50
+00:02:51,180 --> 00:02:53,830
+Bởi bạn muốn thực hiện rất nhiều thử nghiệm.
+
+51
+00:02:53,830 --> 00:02:57,920
+Nếu chúng tốn thời gian,
+bạn sẽ chẳng đạt được ý tưởng tốt.
+
+52
+00:02:57,920 --> 00:03:00,770
+Bạn sẽ chẳng bao giờ đạt được một sản phẩm mới
+mà sẽ được ra mắt trên thị trường.
+
+53
+00:03:00,770 --> 00:03:04,710
+Nếu nó tốn rất nhiều tiền,
+bởi bạn phải làm rất nhiều thử nghiệm dài,
+
+54
+00:03:04,710 --> 00:03:08,770
+bạn sẽ dùng hết số tiền bạn có
+trước khi tìm được nguồn doanh thu mới.
+
+55
+00:03:10,990 --> 00:03:14,090
+Vậy thử nghiệm thăm dò, và tôi khá thích bức ảnh này,
+
+56
+00:03:14,090 --> 00:03:18,050
+với thử nghiệm thăm dò, bạn sẽ thăm dò những gì chưa biết.
+
+57
+00:03:18,050 --> 00:03:21,790
+Và có một quy trình là cách để thực hiện việc đó.
+
+58
+00:03:21,790 --> 00:03:25,880
+Quy trình đó liên quan đến việc đưa ra
+
+59
+00:03:25,880 --> 00:03:31,660
+những gì là khách hàng chính và những giả định về
+cách thực hiện và cách phòng thủ.
+
+60
+00:03:31,660 --> 00:03:36,320
+Bởi hầu hết các thử nghiệm thăm dò đều liên quan tới việc chỉ ra được
+
+61
+00:03:36,320 --> 00:03:44,530
+nhu cầu nào của khách hàng là cấp thiết nhất
+khiến họ phải mua sản phẩm của bạn để phục vụ nhu cầu đó.
+
+62
+00:03:44,530 --> 00:03:47,020
+Và hầu hết các thử nghiệm thăm dò đều liên quan đến việc
+
+63
+00:03:47,020 --> 00:03:50,770
+ra ngoài và trò chuyện nhanh với khách hàng của bạn.
+
+64
+00:03:50,770 --> 00:03:54,530
+Và tôi sẽ lướt qua rất nhanh đến phần quy trình
+mà tôi muốn giới thiệu với các bạn.
+
+65
+00:03:55,560 --> 00:03:59,050
+Được rồi, vậy quy trình thử nghiệm thăm dò là gì?
+
+66
+00:03:59,050 --> 00:04:01,250
+Điều đầu tiên bạn cần là một giả thiết.
+
+67
+00:04:02,310 --> 00:04:06,226
+Bạn không cần phải là một nhà khoa học.
+Tạo ra một giả thuyết là không khó.
+
+68
+00:04:06,226 --> 00:04:16,226
+Bạn có một ý tưởng, ý tưởng đó
+phải liên quan đến một nhóm khách hàng cụ thể.
+
+69
+00:04:18,060 --> 00:04:20,710
+Đó có thể là một người, hoặc một nhóm người,
+
+70
+00:04:20,710 --> 00:04:26,020
+và bạn mong rằng có nhiều khách hàng
+cũng có vấn đề cụ thể này.
+
+71
+00:04:26,020 --> 00:04:27,590
+Vậy, bạn có một nhóm khách hàng cụ thể,
+
+72
+00:04:27,590 --> 00:04:31,110
+bạn thấy biểu tượng nhăn mặt đó không?
+
+73
+00:04:31,110 --> 00:04:35,620
+Họ có một vấn đề, một vấn đề của khách hàng
+mà bạn đang cố gắng giải quyết.
+
+74
+00:04:35,620 --> 00:04:41,860
+Họ có một nhu cầu cụ thể và nhu cầu đó gây ra vấn đề,
+và bạn nghĩ ra một ý tưởng
+
+75
+00:04:41,860 --> 00:04:47,200
+đáp ứng được nhu cầu hoặc giải quyết nhu cầu đó
+tốt hơn so với đối thủ cạnh tranh của bạn.
+
+76
+00:04:47,200 --> 00:04:50,489
+Đó là những gì mà bạn nghĩ. Vậy, giả thuyết đặt ra là,
+
+77
+00:04:52,540 --> 00:04:59,340
+Jim và Jane có một nhu cầu cụ thể,
+họ muốn có khả năng làm được điều này.
+
+78
+00:04:59,340 --> 00:05:02,960
+Ý tưởng của tôi đáp ứng được nhu cầu đó tốt hơn
+
+79
+00:05:02,960 --> 00:05:06,810
+so với các lựa chọn hiện tại, bởi một lí do nào đó.
+
+80
+00:05:08,040 --> 00:05:13,670
+Điều này cho phép bạn,
+giống như khi bắt đầu bóc một củ hành
+
+81
+00:05:13,670 --> 00:05:15,430
+hay bóc một cây a-ti-sô,
+
+82
+00:05:15,430 --> 00:05:18,000
+và chạm đến cốt lõi của nhu cầu cấp thiết đó.
+
+83
+00:05:20,510 --> 00:05:26,170
+Điều gì cần phải đạt được
+để ý tưởng của bạn là một ý tưởng tốt?
+
+84
+00:05:26,170 --> 00:05:30,730
+Bởi bạn biết đấy, thử nghiệm thăm dò
+là tìm kiếm sự thật.
+
+85
+00:05:31,750 --> 00:05:35,120
+Mục đích của thử nghiệm thăm dò không phải
+để chứng tỏ rằng bạn thông minh.
+
+86
+00:05:35,120 --> 00:05:39,030
+Mục đích của thử nghiệm thăm dò không phải
+để chứng tỏ rằng bạn có ý tưởng hay.
+
+87
+00:05:39,030 --> 00:05:42,000
+Mục đích của thử nghiệm thăm dò là
+
+88
+00:05:42,000 --> 00:05:46,705
+tìm kiếm sự thật và sự thật sẽ công nhận
+
+89
+00:05:46,705 --> 00:05:50,579
+hay phủ quyết giả thuyết của bạn.
+
+90
+00:05:51,960 --> 00:05:57,170
+Có thể thấy, sự thật là khá quan trọng
+bởi trong rất nhiều trường hợp, nó giúp bạn tiết kiệm tiền,
+
+91
+00:05:57,170 --> 00:06:03,940
+tiết kiệm thời gian, bởi trong hầu hết trường hợp,
+bạn có thể thích ứng và sửa đổi ý tưởng của bạn
+
+92
+00:06:03,940 --> 00:06:06,460
+để có thể giải quyết sự thật.
+
+93
+00:06:08,630 --> 00:06:14,940
+Vậy điều gì cần phải đúng hoặc có những giả định này.
+
+94
+00:06:14,940 --> 00:06:20,800
+Điều cần phải đúng, đối với tôi,
+là phải có nhu cầu cấp thiết để giải quyết vấn đề này.
+
+95
+00:06:22,660 --> 00:06:28,110
+Sau đó, tôi sẽ cần thu thập số liệu.
+Tôi xin nhắc lại.
+
+96
+00:06:28,110 --> 00:06:34,530
+Số liệu, chứ không phải ý kiến
+Tôi không tìm kiếm những dự đoán không có cơ sở.
+
+97
+00:06:34,530 --> 00:06:36,900
+Vấn đề đó là, bạn có một ý tưởng.
+
+98
+00:06:36,900 --> 00:06:39,350
+Và bạn biết ai là người nghĩ rằng đó là một ý tưởng đó thật tuyệt vời không.
+Chính là bạn.
+
+99
+00:06:41,280 --> 00:06:45,620
+Bạn chính là vấn đề,
+bạn là một nguy cơ cần phải được quản lý
+
+100
+00:06:46,690 --> 00:06:50,506
+Bởi, bạn sở hữu một điều mà chúng tôi gọi là
+thiên khiến trong xác nhận.
+
+101
+00:06:50,506 --> 00:06:58,540
+Bạn sẽ có tiềm thức tìm kiếm những dữ liệu
+mà khẳng định được ý tưởng của bạn.
+
+102
+00:06:59,690 --> 00:07:02,350
+Và chúng ta sẽ thảo luận về cách
+để xử lý vấn đề này ngay bây giờ đây.
+
+103
+00:07:05,620 --> 00:07:08,600
+Trong hầu hết chúng ta, ai cũng có một động cơ.
+
+104
+00:07:08,600 --> 00:07:13,060
+Quay trở lại thời điểm khi tôi còn nhỏ,
+có một chương trình TV có tên Thám tử Dragnet.
+
+105
+00:07:13,060 --> 00:07:16,260
+Trung sĩ Friday là thám tử chính,
+
+106
+00:07:16,260 --> 00:07:19,240
+anh ta sẽ ra ngoài và điều tra, tìm kiếm sự thật.
+
+107
+00:07:19,240 --> 00:07:24,580
+Và anh ta luôn nói:
+"Thưa quý ngài, thưa quý cô, hãy chỉ nói sự thật thôi.
+
+108
+00:07:24,580 --> 00:07:27,490
+Hãy cho tôi biết những sự thật."
+Đó chính là những gì bạn đang tìm kiếm.
+
+109
+00:07:27,490 --> 00:07:31,050
+Corning Glass, một doanh nghiệp cực kỳ tân tiến,
+
+110
+00:07:31,050 --> 00:07:34,500
+gọi việc tìm kiếm này là "Tìm kiếm lời nói dối lớn"
+
+111
+00:07:34,500 --> 00:07:36,850
+Vậy có điều gì ngoài kia
+có thể khiến chúng ta bất ngờ?
+
+112
+00:07:36,850 --> 00:07:39,890
+Chúng ta muốn tìm thấy
+những sự thật phủ định.
+
+113
+00:07:41,160 --> 00:07:47,330
+Những sự thật xác nhận là những sự thật mà
+về cơ bản cho bạn một sự tự tin.
+
+114
+00:07:47,330 --> 00:07:49,201
+Đây là một ý tưởng xứng đáng để tiếp tục.
+
+115
+00:07:49,201 --> 00:07:54,702
+Sự thật phủ định là sự thật cho rằng
+ý tưởng của bạn chưa đủ tốt.
+
+116
+00:07:54,702 --> 00:07:56,177
+Bây giờ, bạn làm thể nào để tìm kiếm
+
+117
+00:07:56,177 --> 00:07:59,470
+những sự thật xác nhận này?
+Bạn nghĩ như thế nào?
+
+118
+00:07:59,470 --> 00:08:01,990
+Hãy dành ra vài giây suy nghĩ.
+
+119
+00:08:03,660 --> 00:08:07,990
+Ồ, tôi có thể đọc được suy nghĩ của bạn.
+Tôi có thể nghe được âm thanh bộ não của bạn đang hoạt động
+
+120
+00:08:07,990 --> 00:08:12,780
+Bạn đang nghĩ rằng,
+
+121
+00:08:12,780 --> 00:08:16,600
+trong hoàn cảnh nào
+thì những ý tưởng đó không phải ý tưởng tốt?
+
+122
+00:08:16,600 --> 00:08:22,190
+Trong trường hợp nào
+thì ý tưởng đó, sản phẩm đó, dịch vụ đó, không bán được.
+
+123
+00:08:22,190 --> 00:08:27,540
+Tại sao có người không mua nó?
+Và sau đó bạn liệt kê một danh sách dài
+
+124
+00:08:27,540 --> 00:08:33,849
+những sự thật phủ định và bạn ra ngoài,
+và đưa ra những câu hỏi không được phép hỏi.
+
+125
+00:08:34,910 --> 00:08:41,110
+Liệu những sự thật phủ định
+có ở ngoài đó không, được chứ?
+
+126
+00:08:41,110 --> 00:08:44,830
+Bạn tìm kiếm những thông tin này
+thông qua các cuộc hội thoại hoặc bằng cách quan sát.
+
+127
+00:08:44,830 --> 00:08:47,050
+Và bạn đã được học hỏi từ Giáo sư Litka rằng
+
+128
+00:08:47,050 --> 00:08:50,870
+quan sát chính là một cách học hỏi mấu chốt.
+
+129
+00:08:52,090 --> 00:08:55,700
+Hãy đặt mình vào vị trí
+của người khách hàng tiềm năng của bạn, được chứ?
+
+130
+00:08:57,050 --> 00:09:03,390
+Một điều quan trọng khác
+đó là chúng ta đều rất thiên vị.
+
+131
+00:09:04,460 --> 00:09:10,340
+Mọi người có những chuyên môn nghiệp vụ khác nhau,
+tiếp thị, bán hàng, vận hành,
+
+132
+00:09:11,760 --> 00:09:16,719
+kỹ thuật, họ mang đến
+những kiến thức khác nhau vào quy trình.
+
+133
+00:09:17,820 --> 00:09:22,450
+Nếu tôi và bạn, hay bất kỳ ai trong chúng ta,
+Bob và Jane,
+
+134
+00:09:22,450 --> 00:09:25,450
+nếu ba chúng ta hợp thành một nhóm,
+và chúng ta ra ngoài,
+
+135
+00:09:25,450 --> 00:09:31,160
+chúng ta nhìn nhận và quan sát một thứ gì đó,
+bạn sẽ thấy những điều khác biệt hơn so với tôi.
+
+136
+00:09:31,160 --> 00:09:36,840
+Bởi quá trình nhận thức của tôi
+sẽ ngăn cản tôi
+
+137
+00:09:36,840 --> 00:09:41,850
+nhìn nhận những thứ mà tôi không tin hay không biết
+và quá trình nhận thức của bạn cũng vậy.
+
+138
+00:09:41,850 --> 00:09:44,050
+Và lí do tôi muốn có một nhóm nhỏ và đa dạng
+
+139
+00:09:44,050 --> 00:09:48,250
+đó là những khiếm khuyết trong nhận thức của tôi
+sẽ khác biệt so với bạn.
+
+140
+00:09:48,250 --> 00:09:50,510
+Vì vậy, chúng ta đều nhìn thấy những thứ khác nhau,
+
+141
+00:09:50,510 --> 00:09:52,680
+và từ đó, chúng ta phải chia sẻ và hợp tác.
+
+142
+00:09:53,920 --> 00:09:57,730
+Một nhân vật yêu thích của tôi trong một nhóm
+đó là người luôn hoài nghi
+
+143
+00:09:57,730 --> 00:09:59,910
+Tại sao người này lại quan trọng?
+
+144
+00:09:59,910 --> 00:10:02,760
+Hoài nghi là cách chúng ta tự bảo vệ bản thân
+
+145
+00:10:02,760 --> 00:10:07,370
+khỏi sự thiên vị xác nhận,
+và tôi đã nói gì về thiên vị xác nhận?
+
+146
+00:10:07,370 --> 00:10:13,540
+Tôi luôn có một nhu cầu tiềm thức
+
+147
+00:10:13,540 --> 00:10:19,210
+để tìm kiếm những minh chứng rằng ý tưởng của tôi rất hay
+bởi vì nó là ý tưởng của tôi mà.
+
+148
+00:10:19,210 --> 00:10:22,320
+Đó là bản chất con người,
+bạn không thể thay đổi nó.
+
+149
+00:10:22,320 --> 00:10:25,270
+Vì vậy, bạn có thể tìm cách hạn chế nó.
+
+150
+00:10:28,020 --> 00:10:30,090
+Chúng ta đã thảo luận về thiên vị xác nhận,
+
+151
+00:10:31,260 --> 00:10:35,140
+Tôi cần bao nhiêu dữ liệu,
+và chất lượng của dữ liệu như thế nào?
+
+152
+00:10:35,140 --> 00:10:39,620
+Trước khi ra ngoài,
+tốt nhất là bạn nên trò chuyện với nhóm của mình.
+
+153
+00:10:40,740 --> 00:10:45,260
+Chúng ta cần phải trò chuyện
+với bao nhiêu khách hàng tiềm năng?
+
+154
+00:10:45,260 --> 00:10:47,840
+Tôi đã từng làm việc ở giai đoạn thử nghiệm thăm dò
+với những công ty lớn.
+
+155
+00:10:47,840 --> 00:10:50,390
+Cơ bản thì, họ coi thử nghiệm thăm dò là thành công
+
+156
+00:10:50,390 --> 00:10:53,220
+khi có một người nào đó nói ra điều mà họ muốn nghe.
+
+157
+00:10:53,220 --> 00:10:56,150
+Tôi rất bất ngờ.
+
+158
+00:10:56,150 --> 00:11:00,150
+Và như bạn có thể tưởng tượng,
+tôi đã đưa họ trở lại thực tế.
+
+159
+00:11:00,150 --> 00:11:01,090
+Tôi đã rút ra bài học cho bản thân.
+
+160
+00:11:01,090 --> 00:11:05,770
+Điều này xảy ra nhiều năm trước.
+Bạn đặt ra một con số tối thiểu,
+
+161
+00:11:05,770 --> 00:11:12,300
+một tỷ lệ phần trăm những người bạn cần trò chuyện,
+bởi bạn cần một mẫu dữ liệu đủ lớn
+
+162
+00:11:12,300 --> 00:11:18,360
+và bạn cần chất lượng dữ liệu phù hợp.
+Nếu bạn hỏi ai đó, này Bob, bạn có nghĩ rằng
+
+163
+00:11:18,360 --> 00:11:22,280
+Jane đang gặp vấn đề này không?
+Đó không phải là một nguồn dữ liệu tốt.
+
+164
+00:11:22,280 --> 00:11:28,220
+Vậy bạn nên làm gì?
+Jane, bạn đang gặp vấn đề mấu chốt nào?
+
+165
+00:11:28,220 --> 00:11:30,190
+Bạn sẽ không hỏi liệu Jane có vấn đề này không.
+
+166
+00:11:30,190 --> 00:11:31,293
+Vấn đề mấu chốt của bạn là gì?
+
+167
+00:11:31,293 --> 00:11:33,600
+Bạn có gặp vấn đề gì với máy tính của bạn không?
+Bạn có gặp vấn đề với máy nướng bánh mì không?
+
+168
+00:11:35,620 --> 00:11:37,860
+Xe của bạn có vấn đề gì không?
+
+169
+00:11:38,950 --> 00:11:42,360
+Và bạn sẽ bắt đầu một cuộc hội thoại tư duy nhóm.
+
+170
+00:11:42,360 --> 00:11:45,770
+Đó chính là lí do tại sao bạn sở hữu một nhóm đa dạng.
+Bằng cách này, bạn sẽ không có tư duy nhóm.
+
+171
+00:11:48,910 --> 00:11:50,790
+Nếu những giả định khi bạn ra ngoài
+
+172
+00:11:50,790 --> 00:11:53,820
+và thực hiện thử nghiệm thăm dò
+và bạn thu thập các thông tin thực tế.
+
+173
+00:11:53,820 --> 00:11:57,230
+Nếu các thông tin đó có vẻ đúng,
+chú ý là nó có vẻ đúng nhé,
+
+174
+00:11:57,230 --> 00:12:00,020
+bởi bạn chưa có đủ dữ liệu để khẳng định
+những điều này là đúng hay không
+
+175
+00:12:00,020 --> 00:12:02,830
+Trên thực tế, bạn sẽ không bao giờ biết được
+liệu nó có đúng hay không.
+
+176
+00:12:02,830 --> 00:12:07,080
+Nếu nó có khả năng cao là chính xác,
+
+177
+00:12:07,080 --> 00:12:10,840
+bạn hãy chuyển sang giai đoạn thứ hai
+của thử nghiệm thăm dò.
+
+178
+00:12:10,840 --> 00:12:15,540
+Nếu khả năng nó không chính xác,
+bạn sẽ có hai lựa chọn, được chứ?
+
+179
+00:12:15,540 --> 00:12:18,270
+Bạn sẽ đối mặt với những ngã rẽ trên con đường,
+và bạn phải lựa chọn.
+
+180
+00:12:18,270 --> 00:12:20,240
+Một học giả rất nổi tiếng, Yogi Berra, nói rằng,
+
+181
+00:12:20,240 --> 00:12:25,730
+Tôi đùa đấy, thực ra anh ấy là một cầu thủ bắt bóng
+của đội New York Yankess.
+
+182
+00:12:25,730 --> 00:12:31,260
+Bạn đổi hướng nghĩa là bạn thay đổi ý tưởng,
+thích ứng nó và tiếp tục như vậy.
+
+183
+00:12:31,260 --> 00:12:36,450
+Hoặc bạn sẽ tạm gác ý tưởng đó lại,
+cất nó vào "thùng rác", trong khi nó có không hẳn là một thùng rác.
+
+184
+00:12:36,450 --> 00:12:42,260
+Bạn cất nó trên giá bởi ý tưởng đó có thể trở nên đáng giá
+vào những năm sau đó.
+
+185
+00:12:42,260 --> 00:12:47,830
+Corning tìm ra rằng với kính Gorilla,
+một loại kính mà họ làm ra,
+
+186
+00:12:47,830 --> 00:12:50,120
+nó được phát minh ra từ rất lâu rồi.
+
+187
+00:12:50,120 --> 00:12:54,850
+Nó được sản xuất rộng rãi khi Apple muốn sử dụng nó.
+Nó đã được cất trên giá trong nhiều năm trời.
+
+188
+00:12:57,245 --> 00:13:02,190
+Bức ảnh này thật đẹp đúng không?
+Đúng vậy đó, Kyle, thợ chụp ảnh của tôi
+
+189
+00:13:02,190 --> 00:13:06,670
+đang tưởng tượng anh ấy đang ở bãi biển lúc này.
+Mọi ý tưởng đều không xuất sắc.
+
+190
+00:13:08,530 --> 00:13:13,180
+Thử nghiệm thăm dò không phải một thất bại
+chỉ khi bạn học hỏi được điều gì đó.
+
+191
+00:13:13,180 --> 00:13:16,740
+Ý tưởng cũng giống như những hạt cát:
+nhiều bao la.
+
+192
+00:13:16,740 --> 00:13:19,420
+Đừng cống hiến hết cho một ý tưởng.
+
+193
+00:13:19,420 --> 00:13:22,270
+Bản thân bạn không phải là ý tưởng.
+
+194
+00:13:22,270 --> 00:13:23,170
+Sẽ luôn có nhiều ý tưởng hơn.
+
+195
+00:13:24,660 --> 00:13:27,140
+Cần sử dụng rất nhiều ý tưởng
+để có thể tạo ra
+
+196
+00:13:27,140 --> 00:13:30,670
+một vài sáng kiến tăng trưởng tốt
+đem lại một bước tiến lớn trong doanh thu.
+
+197
+00:13:30,670 --> 00:13:34,020
+Tôi học được cụm từ "bước tiến -needle mover"
+từ một vị CEO mà tôi đã làm việc cùng.
+
+198
+00:13:34,020 --> 00:13:35,780
+Anh ấy luôn nói với rằng:
+Ed ơi, tôi cần có những bước tiến
+
+199
+00:13:35,780 --> 00:13:38,810
+và anh ấy vung tay như thế này.
+
+200
+00:13:38,810 --> 00:13:42,690
+Những bước tiến, đây chính là một bước tiến.
+
+201
+00:13:42,690 --> 00:13:47,900
+Đổi mới là một trò chơi xác suất, những thực tiễn tốt nhất
+sử dụng những kiến thức kinh doanh bạn học được
+
+202
+00:13:47,900 --> 00:13:52,280
+khi bạn thực hiện quy trình.
+Hãy thực hiện những thất bại rẻ và ít tổn hại tới cá nhân
+
+203
+00:13:53,440 --> 00:13:55,460
+Nếu thử nghiệm thăm dò không hiệu quả,
+
+204
+00:13:55,460 --> 00:13:58,500
+chỉ cần bạn học hỏi được gì đó,
+thì đó không phải là một thất bại, cũng không phải là một sai lầm.
+
+205
+00:13:58,500 --> 00:14:01,090
+Sự nghiệp của bạn không nên bị ảnh hưởng,
+và bạn không nên cảm thấy tồi tệ.
+
+206
+00:14:01,090 --> 00:14:03,480
+Bạn đã học được một điều gì đó,
+hãy cứ tiếp tục bước đi.
+
+207
+00:14:03,480 --> 00:14:06,100
+Hãy tạo ra các nhóm nhỏ đa dạng
+để thực hiện các thử nghiệm.
+
+208
+00:14:06,100 --> 00:14:07,980
+Giảm thiểu thiên vị xác nhận.
+
+209
+00:14:07,980 --> 00:14:10,750
+Để tâm đến số lượng và chất lượng của dữ liệu.
+
+210
+00:14:10,750 --> 00:14:14,220
+Tôi rất thích từ này, để tâm.
+Quyền được nói tự do.
+
+211
+00:14:14,220 --> 00:14:20,210
+Mọi thành viên trong nhóm đều được lên tiếng.
+Những thực tiễn đổi mới tốt nhất,
+
+212
+00:14:20,210 --> 00:14:26,360
+là liên tục tự hỏi,
+Tôi biết gì, Tôi không biết gì.
+
+213
+00:14:27,930 --> 00:14:30,500
+Chúng ta cần biết những gì
+Và làm thế nào để học hỏi những điều đó.
+
+214
+00:14:30,500 --> 00:14:34,920
+Và khi bạn trải qua đời sống của bạn
+ở bất kỳ doanh nghiệp nào,
+
+215
+00:14:34,920 --> 00:14:40,050
+hay cuộc sống của bạn nói chung,
+câu hỏi quan trọng nhất
+
+216
+00:14:40,050 --> 00:14:42,500
+mà bạn có thể tự hỏi bản thân đó là,
+Tôi không biết những gì.
+
+217
+00:14:44,610 --> 00:14:46,200
+Bởi sau đó, bạn có thể tự tìm hiểu xem
+
+218
+00:14:46,200 --> 00:14:48,140
+bạn cần học những gì
+để hoàn thành mục tiêu của mình.
+
+219
+00:14:49,730 --> 00:14:52,520
+Đây chính là quy trình mà tôi nhắc đến,
+biến những ý tưởng thành giả thuyết,
+
+220
+00:14:52,520 --> 00:14:56,170
+tìm ra những giả định mấu chốt.
+
+221
+00:14:56,170 --> 00:14:58,510
+Khách hàng, thực hiện.
+
+222
+00:14:58,510 --> 00:15:05,800
+Đây là khách hàng.
+Sự thực hiện, khả năng phòng thủ,
+
+223
+00:15:05,800 --> 00:15:09,620
+và tôi chưa nói đến khả năng mở rộng
+bởi tôi luôn làm điều này ở cuối bài kiểm tra.
+
+224
+00:15:09,620 --> 00:15:14,170
+Xếp thứ tự ưu tiên những giả định mấu chốt.
+Thiết kế bài kiểm tra, như chúng ta thảo luận.
+
+225
+00:15:14,170 --> 00:15:18,120
+Thực hiện kiểm nghiệm, xác nhận các dữ liệu,
+mà bạn tiếp tục phát triển.
+
+226
+00:15:18,120 --> 00:15:21,680
+Phủ định ý kiến,
+bạn thay đổi nó hoặc tạm gác nó lại.
+
+227
+00:15:22,770 --> 00:15:27,850
+Mỗi một giả định mấu chốt mà bạn tìm ra,
+ai là người chịu trách nhiệm, ai ở trong nhóm.
+
+228
+00:15:27,850 --> 00:15:31,370
+Bạn sẽ làm thế nào để tìm ra những thực tế
+xem nó tồn tại hay chưa.
+
+229
+00:15:31,370 --> 00:15:34,060
+Bạn sẽ tốn bao nhiêu thời gian
+và cái giá phải trả là gì?
+
+230
+00:15:34,060 --> 00:15:34,690
+Hầu hết các thử nghiệm thăm dò
+
+231
+00:15:34,690 --> 00:15:37,340
+đều có thể diễn ra nhanh và rẻ.
+
+232
+00:15:38,390 --> 00:15:42,620
+Nói tóm lại, thưa các bạn.
+Trong 15 phút vừa qua,
+
+233
+00:15:42,620 --> 00:15:46,910
+tôi đã giới thiệu với các bạn
+tôi làm gì với một ý tưởng.
+
+234
+00:15:46,910 --> 00:15:52,640
+Tôi thử nghiệm ý tưởng đó.
+Hãy cứ thử nghiệm đi, đời là một cuộc thử nghiệm.
+
+235
+00:15:52,640 --> 00:15:57,230
+Những phát kiến được ra đời từ thử nghiệm.
+Hãy thử nghiệm và học hỏi.
+
+236
+00:15:57,230 --> 00:15:58,120
+Cảm ơn bạn. Cảm ơn các bạn rất nhiều

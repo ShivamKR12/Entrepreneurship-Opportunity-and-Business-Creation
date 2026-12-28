@@ -1,0 +1,487 @@
+1
+00:00:00,680 --> 00:00:03,675
+Välkommen till Modul 2.
+
+2
+00:00:03,675 --> 00:00:09,420
+Innan vi börjar, låt oss göra en tillbakablick på vad vi åstadkommit i Modul 1.
+
+3
+00:00:09,420 --> 00:00:12,920
+Först av allt, valde vi en innovativ utmaning,
+
+4
+00:00:12,920 --> 00:00:15,060
+en som vi bryr oss mycket om,
+
+5
+00:00:15,060 --> 00:00:18,010
+där vi kunde ha möjlighet att skapa en ny produkt eller
+
+6
+00:00:18,010 --> 00:00:22,195
+service som kunde dra många kunder eller supportrar.
+
+7
+00:00:22,195 --> 00:00:24,310
+Sen skrev vi en
+
+8
+00:00:24,310 --> 00:00:29,960
+en sida lång utmaningsbeskrivning som tydligt beskriver utmaningen framför oss.
+
+9
+00:00:29,960 --> 00:00:34,780
+Efter det så valde vi en preliminär idé eller lösning baserat på
+
+10
+00:00:34,780 --> 00:00:40,445
+vår erfarenhet och intuition som kommer att vägleda oss medan vi bygger affärsmodell.
+
+11
+00:00:40,445 --> 00:00:43,240
+vilket är projektets slutprodukt som vi behöver
+
+12
+00:00:43,240 --> 00:00:46,450
+färdiggjord som en del av denna Coursea kursen.
+
+13
+00:00:46,450 --> 00:00:49,330
+Vi tittade också på en animerad video,
+
+14
+00:00:49,330 --> 00:00:51,760
+Från Affärsidé till Affärsmodell.
+
+15
+00:00:51,760 --> 00:00:55,350
+Den beskrev berättelsen om Beth och Carl, och
+
+16
+00:00:55,350 --> 00:01:00,700
+deras idé om en ny resebyrå som hjälper baby boomers.
+
+17
+00:01:00,700 --> 00:01:06,085
+Vi lärde oss att, trots allt, så är en affärsmodell inte alltid lätt.
+
+18
+00:01:06,085 --> 00:01:09,105
+Allt vi kommer att behöva är vår kreativitet,
+
+19
+00:01:09,105 --> 00:01:13,360
+öppenhet för arbete, och en passion för vår idé.
+
+20
+00:01:13,360 --> 00:01:18,230
+Så, med den första modulen i åtanke,
+
+21
+00:01:18,230 --> 00:01:23,230
+låt oss ta oss an byggsten nummer ett, segmeten med kunder.
+
+22
+00:01:27,530 --> 00:01:29,955
+På den grundläggande nivån,
+
+23
+00:01:29,955 --> 00:01:33,360
+Kundsegmenten representerar olika grupper med människor,
+
+24
+00:01:33,360 --> 00:01:36,415
+eller företag, eller organisationer,
+
+25
+00:01:36,415 --> 00:01:39,280
+som du vill nå och hjälpa.
+
+26
+00:01:39,280 --> 00:01:42,579
+Det är viktigt att komma ihåg att det är lönsamma
+
+27
+00:01:42,579 --> 00:01:46,270
+kunder som utgör hjärtat av varje affärsmodell.
+
+28
+00:01:46,270 --> 00:01:48,970
+Som många entrepenörer redan vet,
+
+29
+00:01:48,970 --> 00:01:52,080
+alla kunder är inte bra kunder.
+
+30
+00:01:52,080 --> 00:01:54,860
+Det bästa sättet att få nöjda kunder
+
+31
+00:01:54,860 --> 00:01:58,270
+är att dela in dem i väl avgränsade grupper baserat på
+
+32
+00:01:58,270 --> 00:02:02,485
+gemensamma behov, problem eller beteenden.
+
+33
+00:02:02,485 --> 00:02:07,510
+Framgångsrika entreprenörer och innovatörer, gör medvetna val om vilka
+
+34
+00:02:07,510 --> 00:02:12,665
+kundsegment de fokuserar på och vilka de ignorerar.
+
+35
+00:02:12,665 --> 00:02:19,085
+Som Jim Collins, världsberömd expert och författare inom ledarskap säger,
+
+36
+00:02:19,085 --> 00:02:22,945
+"Vad framgångsrika ledare har gemensamt är förmågan att börja
+
+37
+00:02:22,945 --> 00:02:28,210
+varje dag med att skriva sin att göra-lista och minst lika viktigt,
+
+38
+00:02:28,210 --> 00:02:30,660
+skriva sin inte göra-lista.
+
+39
+00:02:30,660 --> 00:02:33,820
+Det är skälet till den starka rekommendationen att endast
+
+40
+00:02:33,820 --> 00:02:40,820
+välja ett kundsegment som målgrupp för en ny verksamhet eller en ny innovation.
+
+41
+00:02:43,460 --> 00:02:48,130
+Kundsegmenten återfinns oftast i tre olik kategorier.
+
+42
+00:02:48,130 --> 00:02:51,995
+Den första är den som kallas massmarknaden.
+
+43
+00:02:51,995 --> 00:02:57,830
+Här fokuserar vi på en stor grupp med liknande behov.
+
+44
+00:02:57,830 --> 00:03:01,010
+Nästa är nischmarknader.
+
+45
+00:03:01,010 --> 00:03:04,040
+Ibland är det bättre att rikta in sig på behoven hos
+
+46
+00:03:04,040 --> 00:03:08,415
+en väldigt specifik grupp med specifika behov.
+
+47
+00:03:08,415 --> 00:03:11,725
+Den sista är delmarknader.
+
+48
+00:03:11,725 --> 00:03:15,635
+De hamnar någonstans emellan mass- och nischad marknad.
+
+49
+00:03:15,635 --> 00:03:21,000
+Det är här vi skiljer på grupper med något olika behov.
+
+50
+00:03:22,310 --> 00:03:25,670
+Som jag nämnde i modul ett,
+
+51
+00:03:25,670 --> 00:03:30,350
+Jag tänkte att om du skulle vara tvungen att göra ett projekt, så är det bara rättvist om jag gör det med.
+
+52
+00:03:30,350 --> 00:03:34,400
+På Kennesaw State University, där jag arbetar,
+
+53
+00:03:34,400 --> 00:03:39,170
+vi är passionerade när det kommer till att ge studenter praktisk och arbetsredo kunskap.
+
+54
+00:03:39,170 --> 00:03:45,500
+Vad är vår utmaning?
+
+55
+00:03:45,500 --> 00:03:51,745
+Med så många studenter och ett begränsat antal yrkesvägledare tillgängliga,
+
+56
+00:03:51,745 --> 00:03:56,020
+hur kan vi effektivt hjälpa 34,000
+
+57
+00:03:56,020 --> 00:04:02,450
+studenter varje år att finna sina drömmars jobb och karriärer?
+
+58
+00:04:02,450 --> 00:04:04,710
+Vad är vår idé?
+
+59
+00:04:04,710 --> 00:04:09,925
+Det finns en grupp hos oss som försöker vara innovatörer och entreprenörer.
+
+60
+00:04:09,925 --> 00:04:14,455
+Förresten, du är en entreprenör när du försöker vara
+
+61
+00:04:14,455 --> 00:04:20,605
+en entreprenör i en organisation som ägs av någon annan.
+
+62
+00:04:20,605 --> 00:04:23,040
+Kiran Pinshaw III
+
+63
+00:04:23,040 --> 00:04:29,125
+som uppfann ordet entreprenör beskriver entreprenörer som drömmare som genomför.
+
+64
+00:04:29,125 --> 00:04:35,935
+Så, med ett team av innovatörer och entreprenörer inuti ett väldigt stort universitet,
+
+65
+00:04:35,935 --> 00:04:41,635
+vill vi utveckla ett yrkesförberedande, mobilt-lärande program som levererar
+
+66
+00:04:41,635 --> 00:04:44,590
+forsknings validerad karriär planerings-kunskap och
+
+67
+00:04:44,590 --> 00:04:50,310
+färdigheter; genom att använda en innovativ, internetbaserad spelifierings plattform.
+
+68
+00:04:53,580 --> 00:04:57,540
+Okej, med denna idé i åtanke,
+
+69
+00:04:57,540 --> 00:04:59,860
+vem kommer att bli vårt segment av kunder?
+
+70
+00:04:59,860 --> 00:05:05,130
+Vi har preliminärt identifierat sju kundsegment.
+
+71
+00:05:05,130 --> 00:05:11,365
+Den första är högstadie- och gymnasium-elever.
+
+72
+00:05:11,365 --> 00:05:14,310
+Tanken är att vi kanske behöver
+
+73
+00:05:14,310 --> 00:05:17,520
+påbörja karriärplanering vid högstadienivå.
+
+74
+00:05:17,520 --> 00:05:21,645
+Tanken är att om karriärplaneringen är påbörjad vid den här tiden,
+
+75
+00:05:21,645 --> 00:05:27,705
+kommer unga människor att ha bättre odds när de ska välja rätt högskola, och inriktning
+
+76
+00:05:27,705 --> 00:05:30,315
+Kundsegment nummer två,
+
+77
+00:05:30,315 --> 00:05:35,430
+gymnasiestudenter är ett annat möjligt kundsegment,
+
+78
+00:05:35,430 --> 00:05:39,390
+så väl som högskoleelever och högskolestudenter.
+
+79
+00:05:39,390 --> 00:05:47,400
+Det kan var så att det är vid det här stadiet som en ung person är mest öppen för karriärplaneringsråd.
+
+80
+00:05:47,400 --> 00:05:49,405
+Kundsegment nummer fyra,
+
+81
+00:05:49,405 --> 00:05:51,750
+föräldrarna till gymnasieelever.
+
+82
+00:05:51,750 --> 00:05:55,425
+Vi tänker att det kanske är föräldrarna till eleverna,
+
+83
+00:05:55,425 --> 00:05:57,450
+snarare än eleverna själva,
+
+84
+00:05:57,450 --> 00:05:59,430
+som kan vara ett mer lönsamt,
+
+85
+00:05:59,430 --> 00:06:02,265
+mer motiverat kundsegment.
+
+86
+00:06:02,265 --> 00:06:07,810
+Därför skulle föräldrar av högskoleelever kunna vara kundsegment nummer fem.
+
+87
+00:06:09,320 --> 00:06:13,650
+Ett annat viktigt kundsegment, nummer sex, är att
+
+88
+00:06:13,650 --> 00:06:17,400
+förse karriärplaneringsservice till våra krigsveteraner som
+
+89
+00:06:17,400 --> 00:06:20,955
+återvänder till det offentliga livet efter flera år av militärt arbete
+
+90
+00:06:20,955 --> 00:06:26,020
+och kan behöva hjälp att hitta ett andra jobb eller karriären av deras drömmar.
+
+91
+00:06:27,240 --> 00:06:31,735
+Till sist, kundsegment nummer sju kan vara
+
+92
+00:06:31,735 --> 00:06:36,860
+andra universitet och högskolor som kämpar med samma utmaning som vi gör.
+
+93
+00:06:37,230 --> 00:06:41,620
+Okej, det är mycket frestande att välja.
+
+94
+00:06:41,620 --> 00:06:44,715
+Låt oss försöka nå och betjäna alla kundsegmenten.
+
+95
+00:06:44,715 --> 00:06:49,130
+Alla segmenten är viktiga och de behöver hjälp med karriärplanering.
+
+96
+00:06:49,130 --> 00:06:51,140
+Emellertid, som vi lärt oss,
+
+97
+00:06:51,140 --> 00:06:55,315
+är det bäst att börja med att välja ett enda kundsegment.
+
+98
+00:06:55,315 --> 00:06:58,840
+Om vi skulle vara framgångsrika, och endast då,
+
+99
+00:06:58,840 --> 00:07:03,910
+så skulle vi expandera företaget och försöka nå ut till de andra segmenten.
+
+100
+00:07:05,060 --> 00:07:08,715
+Okej, till mitt Företagsmodells Projekt,
+
+101
+00:07:08,715 --> 00:07:14,410
+har jag bestämt mig för att använda kundsegment nummer fem,
+
+102
+00:07:14,410 --> 00:07:17,105
+föräldrarna av högskolestudenterna.
+
+103
+00:07:17,105 --> 00:07:20,040
+Jag tror att de skulle vara mest intresserade av att
+
+104
+00:07:20,040 --> 00:07:23,675
+köpa "Det Karriärs Förberedande Programmet".
+
+105
+00:07:23,675 --> 00:07:28,920
+Vad de i detta segmentet har gemensamt är en djup kärlek till sina barn,
+
+106
+00:07:28,920 --> 00:07:33,270
+en stark önskan att hjälpa dem hitta en tillfredsställande karriär och
+
+107
+00:07:33,270 --> 00:07:35,730
+ett genuint intresse i att få en bra avkastning på
+
+108
+00:07:35,730 --> 00:07:39,610
+deras investering i deras barns utbildning.
+
+109
+00:07:39,950 --> 00:07:42,475
+Med tanke på dessa faktorer,
+
+110
+00:07:42,475 --> 00:07:46,170
+kan detta kundsegment vara det mest motiverade att betala
+
+111
+00:07:46,170 --> 00:07:51,280
+en resonabel summa för ett högkvalitativt karriärförberedande program.
+
+112
+00:07:54,250 --> 00:07:57,970
+Låt oss nu prata om dina uppgifter i modul 2.
+
+113
+00:07:57,970 --> 00:08:03,020
+Först, se till att du är med i diskussionen och besvarar frågan,
+
+114
+00:08:03,020 --> 00:08:09,025
+vad är det viktigaste jag har lärt mig medan jag tittade på den animerade videon betitlad,
+
+115
+00:08:09,025 --> 00:08:12,320
+Visualiserar du din företags-modell?
+
+116
+00:08:13,430 --> 00:08:17,460
+För det andra, det finns två applicerade uppgifter
+
+117
+00:08:17,460 --> 00:08:20,270
+Återigen, med dessa i åtanke,
+
+118
+00:08:20,270 --> 00:08:23,660
+så är det din tur att identifiera kundsegmenten som kan
+
+119
+00:08:23,660 --> 00:08:27,110
+vara mest intresserade av din idé och
+
+120
+00:08:27,110 --> 00:08:29,930
+sedan göra det viktiga valet av att välja
+
+121
+00:08:29,930 --> 00:08:34,985
+kundsegmentet som du tycker är viktigast.
+
+122
+00:08:34,985 --> 00:08:40,890
+Lycka till, och vi kommer att ses igen i början av Modul 3.

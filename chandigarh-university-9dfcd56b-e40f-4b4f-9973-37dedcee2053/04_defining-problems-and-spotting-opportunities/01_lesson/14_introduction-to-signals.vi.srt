@@ -1,0 +1,567 @@
+1
+00:00:07,070 --> 00:00:09,855
+Chào mừng trở lại. Tuần này,
+
+2
+00:00:09,855 --> 00:00:11,475
+bạn sẽ học cách làm việc với
+
+3
+00:00:11,475 --> 00:00:13,035
+khối xây dựng cơ bản của
+
+4
+00:00:13,035 --> 00:00:16,035
+tất cả tương lai của suy nghĩ, tín hiệu.
+
+5
+00:00:16,035 --> 00:00:19,950
+Tín hiệu là những người theo chủ nghĩa tương lai như lời nói đối với nhà văn,
+
+6
+00:00:19,950 --> 00:00:21,720
+hoặc sơn là đối với họa sĩ,
+
+7
+00:00:21,720 --> 00:00:23,385
+hoặc thức ăn là đối với đầu bếp,
+
+8
+00:00:23,385 --> 00:00:26,130
+hoặc mã máy tính là đối với các lập trình viên.
+
+9
+00:00:26,130 --> 00:00:30,280
+Tín hiệu là phương tiện cơ bản mà các tính năng hoạt động.
+
+10
+00:00:30,280 --> 00:00:32,040
+Tín hiệu là những gì chúng ta xây
+
+11
+00:00:32,040 --> 00:00:34,699
+dựng những thứ mới từ đó, và cá nhân
+
+12
+00:00:34,699 --> 00:00:36,575
+tôi thích nghĩ về tín hiệu như
+
+13
+00:00:36,575 --> 00:00:40,240
+một công cụ giúp chúng ta nhìn thấy trong bóng tối.
+
+14
+00:00:40,240 --> 00:00:41,825
+Để tôi chỉ cho bạn những gì tôi muốn nói.
+
+15
+00:00:41,825 --> 00:00:43,790
+Nhà văn vĩ đại người Anh
+
+16
+00:00:43,790 --> 00:00:45,440
+Virginia Woolf đã từng viết,
+
+17
+00:00:45,440 --> 00:00:47,030
+“Tương lai là tối tăm,
+
+18
+00:00:47,030 --> 00:00:49,220
+đó là điều tốt nhất tương lai có thể trở thành,
+
+19
+00:00:49,220 --> 00:00:51,140
+tôi nghĩ,” Cô không có ý cô ấy là bóng tối không phải là chán nản
+
+20
+00:00:51,140 --> 00:00:53,500
+hay đầy những điều khủng khiếp,
+
+21
+00:00:53,500 --> 00:00:56,175
+cô ấy muốn nói đến bóng tối như trong điều không thể nhìn thấy, không thể biết được, và tôi
+
+22
+00:00:56,175 --> 00:00:59,340
+đồng ý.
+
+23
+00:00:59,340 --> 00:01:01,925
+Một tương lai đen tối không thể nhìn thấy là
+
+24
+00:01:01,925 --> 00:01:03,680
+một món quà tuyệt vời bởi vì nếu chúng ta
+
+25
+00:01:03,680 --> 00:01:06,230
+không thể nhìn thấy chính xác tương lai sẽ như thế nào,
+
+26
+00:01:06,230 --> 00:01:08,165
+thì chúng ta vẫn có thể thay đổi nó, định
+
+27
+00:01:08,165 --> 00:01:11,135
+hình nó, biến nó thành bất cứ điều gì chúng ta có thể tưởng tượng.
+
+28
+00:01:11,135 --> 00:01:14,014
+Nhưng nếu chúng ta muốn định hình tương lai,
+
+29
+00:01:14,014 --> 00:01:17,165
+chúng ta phải có khả năng làm điều gì đó,
+
+30
+00:01:17,165 --> 00:01:20,905
+chúng ta không thể chỉ vẫy tay một cách mù quáng trong bóng tối.
+
+31
+00:01:20,905 --> 00:01:24,550
+Đối với những người theo chủ nghĩa vị lai, thứ mà chúng ta nắm lấy,
+
+32
+00:01:24,550 --> 00:01:26,900
+thứ mà chúng ta cố gắng định hình và tạo
+
+33
+00:01:26,900 --> 00:01:29,480
+khuôn gần giống như một loại đất sét mô hình,
+
+34
+00:01:29,480 --> 00:01:31,430
+đó là một tín hiệu.
+
+35
+00:01:31,430 --> 00:01:33,725
+Vì vậy, hãy để tôi cung cấp cho bạn một ví dụ về một tín hiệu,
+
+36
+00:01:33,725 --> 00:01:35,975
+và sau đó chúng ta sẽ xem xét một số định nghĩa.
+
+37
+00:01:35,975 --> 00:01:38,870
+Tôi đã ở một công viên địa phương vào ngày hôm trước và tôi thấy biển
+
+38
+00:01:38,870 --> 00:01:41,705
+báo này, KHÔNG CÓ VÙNG DRONE.
+
+39
+00:01:41,705 --> 00:01:43,880
+Đó là lần đầu tiên tôi nhìn thấy một dấu hiệu như thế này.
+
+40
+00:01:43,880 --> 00:01:45,290
+Nó thu hút sự chú ý của tôi,
+
+41
+00:01:45,290 --> 00:01:48,015
+Nó khiến tôi nói, điều đó mới mẻ,
+
+42
+00:01:48,015 --> 00:01:49,760
+điều đó thật kỳ lạ, và nó khiến
+
+43
+00:01:49,760 --> 00:01:51,620
+tôi tự hỏi điều gì đằng sau tấm biển, điều
+
+44
+00:01:51,620 --> 00:01:53,315
+gì đằng sau quy tắc này.
+
+45
+00:01:53,315 --> 00:01:55,105
+Vì vậy, tôi bắt đầu suy nghĩ về nó.
+
+46
+00:01:55,105 --> 00:01:57,480
+Đây có phải là vấn đề tiếng ồn?
+
+47
+00:01:57,480 --> 00:01:59,150
+Hoặc có thể
+
+48
+00:02:05,240 --> 00:02:06,980
+là điều gì đó về việc muốn đi đến công viên và nhìn lên và nhìn thấy bầu trời xanh và tôi bắt đầu tưởng tượng tương lai sẽ như thế nào nếu anh chàng này có đầy những máy bay không người lái,
+
+49
+00:02:06,980 --> 00:02:09,350
+liên tục vo ve trong hậu cảnh
+
+50
+00:02:09,350 --> 00:02:11,750
+và che khuất tầm nhìn của chúng tôi về những đám mây.
+
+51
+00:02:11,750 --> 00:02:14,810
+Sau đó, tôi tự hỏi có lẽ đó là một vấn đề an toàn. Gần
+
+52
+00:02:14,810 --> 00:02:19,250
+đây đã có những vụ tấn công bằng máy bay không người lái.
+
+53
+00:02:19,250 --> 00:02:21,980
+Ví dụ, Tổng thống Venezuela đã bị tấn công
+
+54
+00:02:21,980 --> 00:02:25,550
+trong một bài phát biểu công khai tại một cuộc diễu hành quân sự bởi một máy bay không người lái.
+
+55
+00:02:25,550 --> 00:02:27,910
+Sau đó, tôi bắt đầu tự hỏi,
+
+56
+00:02:44,210 --> 00:02:46,160
+làm thế nào họ sẽ thực thi quy tắc này vì máy bay không người lái là những vật thể ở khoảng cách xa và gần đây khi có một sân bay ở London bị đóng cửa vì có báo cáo về máy bay không người lái được trích dẫn có thể can thiệp vào máy bay, không ai có thể tìm ra ai đang lái máy bay không người lái là chúng đến từ đâu.
+
+57
+00:02:46,160 --> 00:02:49,070
+Vậy chính xác thì chúng ta sẽ thực thi một quy tắc như thế này như thế nào,
+
+58
+00:02:49,070 --> 00:02:51,740
+và đánh phạt chúng, hoặc phạt họ.
+
+59
+00:02:51,740 --> 00:02:55,760
+Tôi cũng bắt đầu tự hỏi về việc cảnh sát sử dụng máy bay không người lái thì sao,
+
+60
+00:02:55,760 --> 00:02:57,980
+bởi vì điều đó ngày càng phổ biến.
+
+61
+00:02:57,980 --> 00:02:59,900
+Bắt đầu thấy rất nhiều câu chuyện tin tức
+
+62
+00:02:59,900 --> 00:03:01,670
+về cảnh sát đặt máy ảnh lên máy
+
+63
+00:03:01,670 --> 00:03:05,510
+bay không người lái và đưa chúng đến hiện trường vụ án
+
+64
+00:03:05,510 --> 00:03:09,060
+được báo cáo, để chụp ảnh trước khi cảnh sát thực sự có thể đến đó,
+
+65
+00:03:09,060 --> 00:03:12,870
+và KHÔNG CÓ KHU VỰC DRONE nào được mở cho máy bay không người lái của cảnh sát,
+
+66
+00:03:12,870 --> 00:03:14,715
+nhưng không phải tất cả mọi người khác.
+
+67
+00:03:14,715 --> 00:03:16,940
+Điều mà tất cả những Ý tưởng và
+
+68
+00:03:16,940 --> 00:03:19,820
+câu hỏi này bắt đầu hình thành
+
+69
+00:03:19,820 --> 00:03:22,205
+là nhận thức rằng chúng ta đang bước vào
+
+70
+00:03:22,205 --> 00:03:25,010
+một thời kỳ thực sự lộn xộn và chưa được biết đến.
+
+71
+00:03:25,010 --> 00:03:27,860
+Một thế giới, nơi có rất nhiều máy bay không người lái và chúng tôi
+
+72
+00:03:27,860 --> 00:03:31,145
+vẫn đang tìm ra chúng tôi muốn thế giới đó trông như thế nào.
+
+73
+00:03:31,145 --> 00:03:33,860
+Chúng tôi vẫn đang tìm ra mối quan tâm về quyền riêng tư,
+
+74
+00:03:33,860 --> 00:03:35,915
+chúng tôi đang tìm ra các mối quan tâm về an toàn,
+
+75
+00:03:35,915 --> 00:03:38,630
+chất lượng cuộc sống và các mối quan tâm về sức khỏe tâm thần,
+
+76
+00:03:38,630 --> 00:03:40,160
+và đó là điều khiến
+
+77
+00:03:40,160 --> 00:03:43,760
+dấu hiệu này trở thành tín hiệu cho tôi về tương lai.
+
+78
+00:03:43,760 --> 00:03:46,010
+Nó có thể bị dừng lại và nhận thức được
+
+79
+00:03:46,010 --> 00:03:48,230
+một sự thay đổi đang diễn ra và nó
+
+80
+00:03:48,230 --> 00:03:49,610
+giúp tôi suy nghĩ về
+
+81
+00:03:49,610 --> 00:03:53,075
+thực tế của sự thay đổi đó có thể là gì.
+
+82
+00:03:53,075 --> 00:03:55,010
+Bây giờ bạn có một ví dụ về
+
+83
+00:03:55,010 --> 00:03:57,760
+tín hiệu, hãy nói về các định nghĩa.
+
+84
+00:03:57,760 --> 00:04:00,665
+Định nghĩa đầu tiên về tín hiệu đến từ
+
+85
+00:04:00,665 --> 00:04:02,030
+Giám đốc điều hành của chúng tôi ở đây tại
+
+86
+00:04:02,030 --> 00:04:03,740
+viện Marina Gorbis.
+
+87
+00:04:03,740 --> 00:04:05,810
+Cô ấy nói, “Một tín hiệu là
+
+88
+00:04:05,810 --> 00:04:09,340
+một ví dụ cụ thể về tương lai trong hiện tại.”
+
+89
+00:04:09,340 --> 00:04:13,325
+Điều này chỉ ra một khía cạnh thực sự quan trọng của tín hiệu.
+
+90
+00:04:13,325 --> 00:04:15,875
+Chúng có thật và cụ thể.
+
+91
+00:04:15,875 --> 00:04:18,650
+Chúng đã tồn tại, bạn có thể đi xem chúng,
+
+92
+00:04:18,650 --> 00:04:19,910
+bạn có thể trải nghiệm chúng,
+
+93
+00:04:19,910 --> 00:04:21,245
+bạn có thể nói chuyện với họ.
+
+94
+00:04:21,245 --> 00:04:23,754
+Đây là những điều đã xảy ra,
+
+95
+00:04:23,754 --> 00:04:27,145
+chúng tồn tại bây giờ, chúng là có thật.
+
+96
+00:04:27,145 --> 00:04:30,590
+Định nghĩa thứ hai mà chúng ta sử dụng rất nhiều để nói về
+
+97
+00:04:30,590 --> 00:04:31,970
+các tín hiệu đến từ
+
+98
+00:04:31,970 --> 00:04:34,429
+nhà văn khoa học viễn tưởng William Gibson,
+
+99
+00:04:34,429 --> 00:04:38,555
+ông nổi tiếng nói, “Tương lai đã ở đây.
+
+100
+00:04:38,555 --> 00:04:41,205
+Nó chỉ là không được phân phối đều.”
+
+101
+00:04:41,205 --> 00:04:44,570
+Điều này cũng chỉ ra một khía cạnh quan trọng khác của tín hiệu.
+
+102
+00:04:44,570 --> 00:04:48,410
+Chúng thú vị vì chúng chỉ ra
+
+103
+00:04:48,410 --> 00:04:52,340
+một tương lai nơi chúng có thể trở nên phân tán nhiều hơn,
+
+104
+00:04:52,340 --> 00:04:55,420
+chúng có thể phổ biến hơn và phổ biến hơn.
+
+105
+00:04:55,420 --> 00:04:58,010
+Điều làm cho các tín hiệu trở nên thú vị là,
+
+106
+00:04:58,010 --> 00:05:00,245
+chúng giống như phần nổi của tảng băng trôi.
+
+107
+00:05:00,245 --> 00:05:02,330
+Khi chúng ta bắt đầu tưởng tượng
+
+108
+00:05:02,330 --> 00:05:04,880
+tương lai có thể diễn ra như thế nào và thế giới có thể như thế nào,
+
+109
+00:05:04,880 --> 00:05:07,340
+các tín hiệu giống như một mẹo nhỏ của
+
+110
+00:05:07,340 --> 00:05:10,430
+những người thử nghiệm những điều mới và chúng có thể
+
+111
+00:05:10,430 --> 00:05:12,680
+giúp chúng ta tưởng tượng thế giới sẽ
+
+112
+00:05:12,680 --> 00:05:16,390
+như thế nào nếu chúng được phân phối đều.
+
+113
+00:05:16,390 --> 00:05:19,010
+Định nghĩa cuối cùng đến với tôi.
+
+114
+00:05:19,010 --> 00:05:22,280
+Tôi muốn nói rằng tín hiệu là manh mối cho thấy mọi
+
+115
+00:05:22,280 --> 00:05:26,250
+thứ có thể sớm trở nên khác biệt, và khác biệt, làm thế nào?
+
+116
+00:05:26,250 --> 00:05:29,900
+Đó là phần thực sự thú vị và hấp dẫn của tín hiệu.
+
+117
+00:05:29,900 --> 00:05:34,085
+Họ dừng lại và nói ha hoặc aha,
+
+118
+00:05:34,085 --> 00:05:37,710
+bởi vì họ đang cho chúng ta thấy một số thay đổi, một
+
+119
+00:05:37,710 --> 00:05:40,515
+số thay đổi, một số gián đoạn.
+
+120
+00:05:40,515 --> 00:05:43,640
+Đó là khía cạnh yêu thích của tôi về các tín hiệu
+
+121
+00:05:43,640 --> 00:05:46,250
+để chơi với, cố gắng tìm ra bản chất của sự thay đổi là
+
+122
+00:05:46,250 --> 00:05:47,510
+gì, thay đổi hướng đó là
+
+123
+00:05:47,510 --> 00:05:49,110
+gì, nguyên nhân của sự thay đổi là gì,
+
+124
+00:05:49,110 --> 00:05:51,680
+và bằng cách nhìn vào hướng thay đổi đó,
+
+125
+00:05:51,680 --> 00:05:55,220
+chúng ta có được một bức tranh rõ ràng hơn nhiều về nơi tất cả chúng ta đang đi.
+
+126
+00:05:55,220 --> 00:05:57,590
+Bây giờ, tín hiệu thường là
+
+127
+00:05:57,590 --> 00:06:01,250
+một công nghệ mới hoặc một bước đột phá khoa học mới,
+
+128
+00:06:01,250 --> 00:06:02,675
+nhưng chúng không nhất thiết phải như vậy.
+
+129
+00:06:02,675 --> 00:06:06,735
+Các tín hiệu cũng có thể là mô hình kinh doanh mới,
+
+130
+00:06:06,735 --> 00:06:08,804
+nó có thể là một dự án của chính phủ,
+
+131
+00:06:08,804 --> 00:06:11,565
+nó có thể là một sự thay đổi về nhân khẩu học,
+
+132
+00:06:11,565 --> 00:06:14,330
+thậm chí nó có thể chỉ là một số hành vi kỳ lạ
+
+133
+00:06:14,330 --> 00:06:15,680
+mà mọi người đang làm mà
+
+134
+00:06:15,680 --> 00:06:17,740
+chúng ta chưa bao giờ thấy họ làm trước đây.
+
+135
+00:06:17,740 --> 00:06:20,700
+Thông thường, tín hiệu là luật mới,
+
+136
+00:06:20,700 --> 00:06:22,640
+chính sách hoặc quy định,
+
+137
+00:06:22,640 --> 00:06:24,200
+và trong
+
+138
+00:06:24,200 --> 00:06:25,865
+video tiếp theo, chúng ta sẽ xem xét
+
+139
+00:06:25,865 --> 00:06:27,740
+tất cả các loại tín hiệu khác nhau này.
+
+140
+00:06:27,740 --> 00:06:30,590
+Sau đó, chúng ta sẽ nói về phần thực sự thú vị,
+
+141
+00:06:30,590 --> 00:06:32,000
+đó là bạn sẽ làm gì với
+
+142
+00:06:32,000 --> 00:06:34,840
+tín hiệu này, một khi bạn bắt được một tín hiệu.

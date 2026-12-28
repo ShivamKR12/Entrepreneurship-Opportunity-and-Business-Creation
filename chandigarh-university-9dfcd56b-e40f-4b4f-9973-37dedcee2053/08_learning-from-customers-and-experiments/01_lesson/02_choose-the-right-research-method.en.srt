@@ -1,0 +1,627 @@
+1
+00:00:00,470 --> 00:00:03,390
+Hi, again. Now that you know
+
+2
+00:00:03,390 --> 00:00:05,445
+what's involved in user research,
+
+3
+00:00:05,445 --> 00:00:08,055
+let's talk about user
+research methods.
+
+4
+00:00:08,055 --> 00:00:12,145
+The term methods refers to how
+you get the research done.
+
+5
+00:00:12,145 --> 00:00:14,580
+There are many different ways
+
+6
+00:00:14,580 --> 00:00:16,680
+to get the answers
+we need from users,
+
+7
+00:00:16,680 --> 00:00:18,840
+and you'll decide which
+research method to
+
+8
+00:00:18,840 --> 00:00:21,855
+use based on the questions
+you need answered.
+
+9
+00:00:21,855 --> 00:00:24,600
+Each method has
+positives and negatives,
+
+10
+00:00:24,600 --> 00:00:26,000
+which we'll cover
+in another video.
+
+11
+00:00:27,000 --> 00:00:29,190
+Before we jump into
+each research method,
+
+12
+00:00:29,190 --> 00:00:30,825
+let's cover the basics.
+
+13
+00:00:30,825 --> 00:00:34,385
+There are two ways we
+categorize research methods.
+
+14
+00:00:34,385 --> 00:00:38,255
+The first way is based on
+who conducts the research.
+
+15
+00:00:38,255 --> 00:00:42,065
+The second way is based on
+the type of data collected.
+
+16
+00:00:42,065 --> 00:00:45,890
+So first, let's think about
+who conducts the research.
+
+17
+00:00:45,890 --> 00:00:49,810
+Primary research is research
+you conduct yourself.
+
+18
+00:00:49,810 --> 00:00:52,715
+For example, you might
+interview users,
+
+19
+00:00:52,715 --> 00:00:54,650
+survey users, or conduct
+
+20
+00:00:54,650 --> 00:00:57,740
+a usability study to hear
+from users directly.
+
+21
+00:00:57,740 --> 00:01:00,590
+Secondary research is
+research that uses
+
+22
+00:01:00,590 --> 00:01:03,745
+information someone
+else has put together.
+
+23
+00:01:03,745 --> 00:01:06,290
+Secondary research
+can be information
+
+24
+00:01:06,290 --> 00:01:08,885
+from books, articles,
+or journals.
+
+25
+00:01:08,885 --> 00:01:11,210
+You've probably done
+secondary research
+
+26
+00:01:11,210 --> 00:01:13,205
+before and not even realized it.
+
+27
+00:01:13,205 --> 00:01:15,500
+Did you know looking
+up the statistics of
+
+28
+00:01:15,500 --> 00:01:18,320
+a sports team counts
+as secondary research?
+
+29
+00:01:18,320 --> 00:01:20,825
+Most of the time,
+secondary research
+
+30
+00:01:20,825 --> 00:01:22,535
+is done at the very beginning
+
+31
+00:01:22,535 --> 00:01:24,545
+of the product
+development lifecycle,
+
+32
+00:01:24,545 --> 00:01:26,960
+before any ideation happens.
+
+33
+00:01:26,960 --> 00:01:29,420
+Secondary research
+is often done by
+
+34
+00:01:29,420 --> 00:01:31,895
+product leads, not UX designers.
+
+35
+00:01:31,895 --> 00:01:33,800
+But the insights
+they share can help
+
+36
+00:01:33,800 --> 00:01:35,510
+you make a stronger case for
+
+37
+00:01:35,510 --> 00:01:39,725
+your design choices and gain
+more empathy for your users.
+
+38
+00:01:39,725 --> 00:01:42,545
+Another way to categorize
+research methods
+
+39
+00:01:42,545 --> 00:01:45,455
+is to think about the
+type of data collected.
+
+40
+00:01:45,455 --> 00:01:47,210
+Data can be collected through
+
+41
+00:01:47,210 --> 00:01:50,065
+qualitative or
+quantitative research.
+
+42
+00:01:50,065 --> 00:01:52,340
+Quantitative research focuses on
+
+43
+00:01:52,340 --> 00:01:55,445
+data that can be gathered
+by counting or measuring.
+
+44
+00:01:55,445 --> 00:01:58,700
+Quantitative research is
+often based on surveys of
+
+45
+00:01:58,700 --> 00:02:01,990
+large groups of people
+using numerical answers.
+
+46
+00:02:01,990 --> 00:02:05,195
+This type of research often
+answers questions like:
+
+47
+00:02:05,195 --> 00:02:07,685
+How many? How much?
+
+48
+00:02:07,685 --> 00:02:09,770
+If you want to know
+how the majority of
+
+49
+00:02:09,770 --> 00:02:11,915
+users are experiencing a product,
+
+50
+00:02:11,915 --> 00:02:13,760
+you should use
+quantitative research.
+
+51
+00:02:14,760 --> 00:02:17,090
+On the other hand,
+qualitative research
+
+52
+00:02:17,090 --> 00:02:19,360
+focuses on observations.
+
+53
+00:02:19,360 --> 00:02:22,880
+Qualitative research is
+often based on interviews,
+
+54
+00:02:22,880 --> 00:02:24,770
+where we focus on a
+smaller number of
+
+55
+00:02:24,770 --> 00:02:28,430
+users and understand their
+needs in greater detail.
+
+56
+00:02:28,430 --> 00:02:32,140
+This type of research
+answers questions like: Why?
+
+57
+00:02:32,140 --> 00:02:34,095
+Or, how did this happen?
+
+58
+00:02:34,095 --> 00:02:36,590
+If you want to know
+why users are having
+
+59
+00:02:36,590 --> 00:02:40,130
+a bad experience with your
+product and how to improve it,
+
+60
+00:02:40,130 --> 00:02:42,340
+you should use
+qualitative research.
+
+61
+00:02:42,340 --> 00:02:44,944
+Here's a quick way to
+remember the difference.
+
+62
+00:02:44,944 --> 00:02:47,350
+Quantitative research
+gives you the "what"
+
+63
+00:02:47,350 --> 00:02:50,545
+and qualitative research
+gives you the "why."
+
+64
+00:02:50,545 --> 00:02:52,490
+Now that you know the basics of
+
+65
+00:02:52,490 --> 00:02:54,335
+how we categorize research,
+
+66
+00:02:54,335 --> 00:02:57,350
+it's time to dive into some
+common research methods.
+
+67
+00:02:57,350 --> 00:02:59,260
+Let's start with interviews.
+
+68
+00:02:59,260 --> 00:03:02,030
+Interviews are research
+method used to
+
+69
+00:03:02,030 --> 00:03:05,494
+collect in-depth information
+on people's opinions,
+
+70
+00:03:05,494 --> 00:03:08,610
+thoughts, experiences,
+and feelings.
+
+71
+00:03:08,610 --> 00:03:10,850
+Interviews are
+usually conducted in
+
+72
+00:03:10,850 --> 00:03:13,055
+person and include a series of
+
+73
+00:03:13,055 --> 00:03:15,440
+open-ended questions
+where the researcher
+
+74
+00:03:15,440 --> 00:03:18,040
+asks the user about
+their experience.
+
+75
+00:03:18,040 --> 00:03:20,150
+Use interviews when
+your questions
+
+76
+00:03:20,150 --> 00:03:22,420
+require a detailed response.
+
+77
+00:03:22,420 --> 00:03:24,470
+For example, can you spot
+
+78
+00:03:24,470 --> 00:03:26,825
+the difference between
+these two questions?
+
+79
+00:03:26,825 --> 00:03:28,894
+How would you rate
+your experience
+
+80
+00:03:28,894 --> 00:03:31,310
+using the app on a scale of 1-10?
+
+81
+00:03:31,310 --> 00:03:35,140
+Versus, how was your
+experience using the app?
+
+82
+00:03:35,140 --> 00:03:37,730
+The second question
+is open-ended and
+
+83
+00:03:37,730 --> 00:03:40,520
+allows the user to share
+more about their experience.
+
+84
+00:03:41,520 --> 00:03:43,185
+Next up, surveys.
+
+85
+00:03:43,185 --> 00:03:46,490
+Surveys are an activity
+where many people are asked
+
+86
+00:03:46,490 --> 00:03:48,440
+the same questions in order to
+
+87
+00:03:48,440 --> 00:03:51,685
+understand what most people
+think about a product.
+
+88
+00:03:51,685 --> 00:03:53,690
+Surveys allow us to hear from
+
+89
+00:03:53,690 --> 00:03:57,125
+a larger number of users than
+we can during interviews.
+
+90
+00:03:57,125 --> 00:03:59,020
+Surveys include a mix of
+
+91
+00:03:59,020 --> 00:04:01,900
+quantitative and
+qualitative questions.
+
+92
+00:04:01,900 --> 00:04:04,570
+Surveys are most
+useful after you have
+
+93
+00:04:04,570 --> 00:04:07,030
+some initial understanding
+of the users'
+
+94
+00:04:07,030 --> 00:04:09,070
+pain points and want to solidify
+
+95
+00:04:09,070 --> 00:04:12,305
+that by surveying a
+larger number of people.
+
+96
+00:04:12,305 --> 00:04:15,880
+Finally, let's talk
+about usability studies.
+
+97
+00:04:15,880 --> 00:04:18,850
+Usability studies are a
+technique that help us
+
+98
+00:04:18,850 --> 00:04:22,015
+evaluate a product by
+testing it on users.
+
+99
+00:04:22,015 --> 00:04:25,210
+The goal of a usability
+study is to identify
+
+100
+00:04:25,210 --> 00:04:26,350
+pain points that
+
+101
+00:04:26,350 --> 00:04:29,320
+the user experiences with
+different prototypes,
+
+102
+00:04:29,320 --> 00:04:30,865
+so the issues can be fixed
+
+103
+00:04:30,865 --> 00:04:33,115
+before the final
+product launches.
+
+104
+00:04:33,115 --> 00:04:35,140
+During a usability study,
+
+105
+00:04:35,140 --> 00:04:37,600
+you get a chance to
+see how your end users
+
+106
+00:04:37,600 --> 00:04:40,090
+interact with your new
+product or feature,
+
+107
+00:04:40,090 --> 00:04:41,660
+and afterward you can interview
+
+108
+00:04:41,660 --> 00:04:44,630
+the users to learn more
+about their experience.
+
+109
+00:04:44,630 --> 00:04:46,940
+The usability study data is then
+
+110
+00:04:46,940 --> 00:04:49,760
+used to improve the
+UX of the design.
+
+111
+00:04:49,760 --> 00:04:52,490
+If the product has
+already launched,
+
+112
+00:04:52,490 --> 00:04:55,580
+a post-launch usability
+study might include data
+
+113
+00:04:55,580 --> 00:04:59,000
+like success metrics and
+key performance indicators,
+
+114
+00:04:59,000 --> 00:05:01,640
+which are commonly known as KPIs.
+
+115
+00:05:01,640 --> 00:05:03,590
+Key performance indicators are
+
+116
+00:05:03,590 --> 00:05:06,595
+critical measures of
+progress toward an end goal.
+
+117
+00:05:06,595 --> 00:05:08,600
+The KPIs for an app or
+
+118
+00:05:08,600 --> 00:05:11,210
+new product launch might
+include things like
+
+119
+00:05:11,210 --> 00:05:12,890
+how much time the user spent on
+
+120
+00:05:12,890 --> 00:05:14,540
+a task or the number of
+
+121
+00:05:14,540 --> 00:05:16,610
+clicks they used to
+make a purchase.
+
+122
+00:05:16,610 --> 00:05:18,110
+You'll learn how to conduct
+
+123
+00:05:18,110 --> 00:05:19,620
+your own usability study soon.
+
+124
+00:05:20,620 --> 00:05:22,820
+Now that you know all
+the research methods,
+
+125
+00:05:22,820 --> 00:05:25,750
+you might be wondering how
+you can possibly pick one.
+
+126
+00:05:25,750 --> 00:05:29,030
+The key thing to remember is
+that the research method we
+
+127
+00:05:29,030 --> 00:05:30,800
+choose is decided by
+
+128
+00:05:30,800 --> 00:05:33,065
+the question we are
+trying to answer.
+
+129
+00:05:33,065 --> 00:05:36,110
+As you start working
+on a specific project,
+
+130
+00:05:36,110 --> 00:05:37,460
+you'll be able to define
+
+131
+00:05:37,460 --> 00:05:40,285
+the questions that will lead
+you to the best method.
+
+132
+00:05:40,285 --> 00:05:43,220
+Next up, we'll check
+out the advantages and
+
+133
+00:05:43,220 --> 00:05:46,070
+disadvantages of the
+methods we just introduced:
+
+134
+00:05:46,070 --> 00:05:49,950
+interviews, surveys,
+and usability studies.

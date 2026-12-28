@@ -1,0 +1,65 @@
+1
+00:00:00,000 --> 00:00:02,400
+Writing a problem
+statement helps you to put
+
+2
+00:00:02,400 --> 00:00:04,740
+together the key
+facts of the problem,
+
+3
+00:00:04,740 --> 00:00:06,074
+and provide a concise,
+
+4
+00:00:06,074 --> 00:00:08,175
+accurate description
+of the problem.
+
+5
+00:00:08,175 --> 00:00:09,780
+To write a problem statement,
+
+6
+00:00:09,780 --> 00:00:12,840
+you should include key
+information about the who,
+
+7
+00:00:12,840 --> 00:00:15,705
+when, where, and what
+of the situation,
+
+8
+00:00:15,705 --> 00:00:18,420
+and omit the situation's causes,
+
+9
+00:00:18,420 --> 00:00:20,235
+such as why and how,
+
+10
+00:00:20,235 --> 00:00:22,980
+and not predict solutions
+as it is too early in
+
+11
+00:00:22,980 --> 00:00:26,130
+the process to begin identifying
+potential solutions.
+
+12
+00:00:26,130 --> 00:00:28,260
+This Agile technique
+helps you to
+
+13
+00:00:28,260 --> 00:00:30,975
+clearly articulate what
+you want to achieve.
+
+14
+00:00:30,975 --> 00:00:34,120
+Let's look at some
+problem statements.

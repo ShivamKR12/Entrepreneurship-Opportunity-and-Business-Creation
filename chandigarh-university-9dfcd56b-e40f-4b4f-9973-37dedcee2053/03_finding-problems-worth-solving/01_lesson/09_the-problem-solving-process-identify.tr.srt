@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+Sorun çözme süreçlerinin ilk adımı sorunu mümkün olduğunca
+
+2
+00:00:04,990 --> 00:00:06,574
+doğru bir şekilde tanımlamaktır.
+
+3
+00:00:06,574 --> 00:00:09,941
+Kim, ne zaman, nerede ve ne sorularını yanıtlayarak
+
+4
+00:00:09,941 --> 00:00:12,940
+durumu daha iyi anlayabilirsiniz.
+
+5
+00:00:12,940 --> 00:00:15,969
+Bu, sorunu çözmeye çalışmadan önce soruna açıklık getirerek
+
+6
+00:00:15,969 --> 00:00:18,942
+başlamak şeklindeki çevik ilkeyle uyumludur.
+
+7
+00:00:18,942 --> 00:00:22,080
+Daha sonra mevcut durumu göz önünde bulundurmanız ve
+
+8
+00:00:22,080 --> 00:00:25,800
+daha arzu edilir bir durumdan nasıl farklı olduğunu değerlendirmeniz gerekecektir.
+
+9
+00:00:25,800 --> 00:00:29,761
+Başlamak için, sorunun kısa ve öz bir tanımını yapmanız gerekecektir.

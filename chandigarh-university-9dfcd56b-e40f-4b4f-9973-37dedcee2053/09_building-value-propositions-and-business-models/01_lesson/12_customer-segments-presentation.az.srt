@@ -1,0 +1,291 @@
+1
+00:00:01,199 --> 00:00:07,649
+İkinci modula xoş gəlmisiniz. Başlamazdan əvvəl, birinci
+
+2
+00:00:07,649 --> 00:00:13,499
+modulda əldə etdiklərimizi tez bir zamanda nəzərdən keçirək. Hər şeydən əvvəl,
+
+3
+00:00:13,499 --> 00:00:25,199
+çox sayda müştəri və ya tərəfdarı cəlb edə biləcək yeni məhsul və ya xidmət yarada biləcəyimiz bir innovasiya problemi seçdik. Sonra qarşıdakı problemi aydın şəkildə təsvir edən
+
+4
+00:00:25,199 --> 00:00:31,619
+davamlı bir səhifəlik bir bəyanat yazdıq. Bundan sonra təcrübəmizə və
+
+5
+00:00:31,619 --> 00:00:37,649
+intuisiyamıza əsaslanaraq ilkin bir fikir və ya həll seçdik. Bu
+
+6
+00:00:37,649 --> 00:00:42,719
+,
+
+7
+00:00:42,719 --> 00:00:48,809
+bu Coursera proqramının bir hissəsi olaraq tamamlamalı olduğumuz layihənin çatdırılması olan bir iş modeli kətan qurarkən bizə rəhbərlik edəcək. Biz həmçinin iş ideyas
+
+8
+00:00:48,929 --> 00:00:54,929
+ından biznes modelinə qədər cizgi videoya baxırıq. Bu, Beth və Karlın hekayəsini və
+
+9
+00:00:54,929 --> 00:01:01,739
+körpə bumerlərinə xidmət göstərən yeni bir turizm agentliyi üçün ideyalarını təsvir edir, biz öyrəndik ki,
+
+10
+00:01:01,739 --> 00:01:06,299
+biznes modeli qurmaq parkda gəzinti olmasa da, bizə lazım olan tək şey yaradıcılığımız
+
+11
+00:01:06,299 --> 00:01:14,189
+, işləmək istəyimiz və ideyamıza olan ehtirasımızdır. Beləliklə,
+
+12
+00:01:14,669 --> 00:01:19,799
+birinci modulda öyrəndiklərimizi nəzərə alaraq, bir nömrəli tikinti blokun
+
+13
+00:01:19,799 --> 00:01:21,839
+una, müştəri seqmentlərinə dalaq. Ə@@
+
+14
+00:01:28,050 --> 00:01:33,330
+sas səviyyədə müştəri seqmentləri
+
+15
+00:01:33,330 --> 00:01:40,950
+çatmağı və xidmət etməyi hədəflədiyiniz müxtəlif insan qruplarını və ya müəssisələri və ya təşkilatları təmsil edir, hər hansı bir
+
+16
+00:01:40,980 --> 00:01:46,380
+iş modelinin ürəyini təşkil edən gəlirli müştərilər olduğunu xatırlamaq vacibdir. Bir
+
+17
+00:01:46,380 --> 00:01:52,710
+çox sahibkarın artıq bildiyi kimi, bütün müştərilər yaxşı müştərilər deyil. Müştəriləri
+
+18
+00:01:52,710 --> 00:01:59,040
+ən yaxşı şəkildə məmnun etmək üçün onları ümumi ehtiyaclara,
+
+19
+00:01:59,460 --> 00:02:06,210
+problemlərə və ya davranışlara əsasən fərqli seqmentlərə qruplaşdırmaq yaxşıdır. Uğurlu sahibkarlar və yenilikçilər hansı müştə
+
+20
+00:02:06,210 --> 00:02:13,440
+ri seqmentlərinə xidmət göstərəcəyi və hansı seqmentlərə məhəl qoymadığı barədə şüurlu Düny
+
+21
+00:02:13,440 --> 00:02:18,570
+anın məşhur mütəxəssisi və liderlik mövzusunda müəllifi Jim Collinsin dedi
+
+22
+00:02:19,170 --> 00:02:31,680
+yi kimi, böyük liderlərin ortaq cəhətləri hər günə görüləcəklər siyahısını yazmaqla başlamaq qabiliyyətidir. Və eyni dərəcədə əhəmiyyətlisi, nə etməməli olduğunuz siyahısını yazmaq.
+
+23
+00:02:31,680 --> 00:02:37,380
+B
+
+24
+00:02:37,380 --> 00:02:45,960
+una görə yeni
+
+25
+00:02:45,960 --> 00:02:53,430
+işimiz və ya yeni yeniliklərimiz üçün başlanğıc nöqtəsi olaraq yalnız bir müştəri seqmentini seçmək çox tövsiyə olunur. Müştəri seqmentləri ümumiyyətlə üç kateqoriyaya bölünür. Birincisi kütləvi bazar adlanan şeydir. Burada geniş oxşar ehtiyac
+
+26
+00:02:53,430 --> 00:03:01,860
+ları olan böyük bir qrupa diqqət yetiririk. Sonra, niş bazarlarıdır. Bəzən çox spesi
+
+27
+00:03:01,860 --> 00:03:08,940
+fik ehtiyacları olan çox spesifik bir qrupun ehtiyaclarını ödəmək daha yaxşıdır.
+
+28
+00:03:08,940 --> 00:03:14,970
+Sonra sonuncu seqmentləşdirilmiş bazarlardır. Bu, kütləvi və niş bazarları arasında bir yerə düşür.
+
+29
+00:03:15,540 --> 00:03:23,700
+Çox az fərqli ehtiyacları olan qrupları ayırd etdiyimiz yer budur. Birinci
+
+30
+00:03:23,700 --> 00:03:28,980
+modulda qeyd etdiyim kimi, işlədiyim
+
+31
+00:03:28,980 --> 00:03:35,070
+Kennesaw Dövlət Universitetində görməli olduğum bir layihəni başa çatdırmalısan, ədalətli olduğunu düşündüm, biz
+
+32
+00:03:35,070 --> 00:03:46,320
+tələbələrə praktik işə hazır biliklərlə təmin etmək həvəsliyik. Bizim problemimiz nədir? Bu qədər tələbə
+
+33
+00:03:46,320 --> 00:03:52,260
+və işçi heyətində məhdud sayda karyera planlaşdırma məsləhətçisi varmı? Hər il
+
+34
+00:03:52,260 --> 00:04:00,390
+34.000 tələbəyə xəyallarının iş və karyeralarını tapmaqda necə effektiv şəkildə kömək edə bil
+
+35
+00:04:00,390 --> 00:04:07,500
+ərik? Bizim fikrimiz nədir? Yenilikçi və sahibkar olmağa çalışan bir qrup
+
+36
+00:04:07,530 --> 00:04:14,370
+umuz var. Yeri gəlmişkən, baş
+
+37
+00:04:14,400 --> 00:04:21,990
+qasına məxsus bir təşkilatın içərisində sahibkar olmağa çalışdığınız zaman sahibkarsınız. Ona bir çimdik göstərin,
+
+38
+00:04:21,990 --> 00:04:27,870
+intrapreneur sözünü icad edən üçüncü şəxs sahibkarları
+
+39
+00:04:29,520 --> 00:04:36,330
+çox böyük bir universitetdə yenilikçi və sahibkarlardan ibarət bir qrup olaraq bunu edən xəyalpərəstlər kimi təsvir edir. Yenilik
+
+40
+00:04:36,330 --> 00:04:48,900
+çi onlayn gamifikasiya platformasından istifadə edərək tədqiqat təsdiqlənmiş karyera planlaşdırma bilik və bacarıqlarını təqdim edən karyera hazırlığı mobil öyrənmə proqramı inkişaf etdirmək istəyirik.
+
+41
+00:04:54,120 --> 00:05:01,740
+Tamam, bu fikri nəzərə alaraq, müştəri
+
+42
+00:05:01,740 --> 00:05:09,870
+seqmentlərimiz kim olacaq Biz müvəqqəti olaraq yeddi müştəri seqmentini müəyyən etdik. Birincisi orta məktəb yeniyetmələri və yaşlılarıdır
+
+43
+00:05:09,870 --> 00:05:15,780
+. Fikir budur ki, bəlkə karyera planlaşdırma prosesinə orta məktəb səviyyəsində baş
+
+44
+00:05:15,780 --> 00:05:21,720
+lamalıyıq.
+
+45
+00:05:21,720 --> 00:05:33,990
+Düşüncə budur ki, karyera planlaşdırılması bu anda aparılırsa, gənclərin düzgün kollec və düzgün ixtisası seçmək ehtimalı daha yaxşı olacaqlar. ikinci nömrəli müştəri seqmenti, kollec birinci və ikinci kurs tələbələri, elə
+
+46
+00:05:33,990 --> 00:05:41,610
+cə də kollec gəncləri və yaşlıları başqa bir mümkün müştəri seqmentidir.
+
+47
+00:05:41,610 --> 00:05:49,620
+Bəlkə də bu mərhələdə bir g
+
+48
+00:05:49,620 --> 00:05:54,930
+ənc karyera planlaşdırma məsləhətlərinə ən çox açıqdır. orta mə
+
+49
+00:05:54,990 --> 00:06:00,570
+ktəb tələbələrinin dörd nömrəli müştəri seqmenti, düşüncə budur ki, bəlkə şagirdlərin
+
+50
+00:06:00,570 --> 00:06:05,940
+özləri əvəzinə tələbələrin valideynləri daha sərfəli, daha motivasiyalı müştəri seqmenti ola bilər. Buna görə kollec tələbələrinin valideynləri beş nömrəli müştəri seqmenti ol
+
+51
+00:06:05,940 --> 00:06:14,340
+acaqlar. Altı nömrə
+
+52
+00:06:14,340 --> 00:06:19,260
+li başqa bir vacib müştəri seqmenti, hərbi xidmətdən sonra ictimai həyata qayı
+
+53
+00:06:19,260 --> 00:06:24,630
+dan və xəyallarının ikinci işini və ya karyerasını tapmaqda köməyə ehtiyacı ola biləcək hərbi veteranlarımıza karyera planlaşdırma xidmətləri göstərməkdir.
+
+54
+00:06:27,570 --> 00:06:33,120
+Yeddi nömrəli son müştəri seqmenti, bizim ilə eyni problem
+
+55
+00:06:33,120 --> 00:06:40,800
+lə mübarizə aparan digər kollec və universitetlər ola bilər. Tamam, qərar vermək çox cazibədardır, gə
+
+56
+00:06:41,220 --> 00:06:45,960
+lin bu müştəri seqmentlərinin hamısına çatmağa və xidmət etməyə çalışaq. Hamısı vacibdir və hamıs
+
+57
+00:06:46,080 --> 00:06:51,450
+ının karyera planlaşdırılmasında köməyə ehtiyacı var. Ancaq öyrəndiyimiz kimi, yalnız bir müştəri seq
+
+58
+00:06:51,450 --> 00:06:58,740
+menti seçməklə başlamaq yaxşıdır. Və əgər uğur qazansaq və yalnız bundan sonra iş
+
+59
+00:06:58,740 --> 00:07:06,450
+i genişləndirməyi və digər seqmentlərə çatmağı düşünəcəyik. Tamam.
+
+60
+00:07:06,450 --> 00:07:14,340
+Biznes modeli kətan layihəm üçün
+
+61
+00:07:14,340 --> 00:07:18,840
+kollec yaşlı tələbələrin
+
+62
+00:07:18,870 --> 00:07:24,570
+valideynləri olan beş nömrəli müştəri seqmentini seçməyə qərar verdim, düşünürəm ki, onlar karyera hazırlığı mobil öyrənmə proqramını satın almaqda ən çox maraqlanacaqlar. Bu müştəri se
+
+63
+00:07:24,570 --> 00:07:30,570
+qmentinin ortaq cəhətləri uşaqlarına dərin sevgi, onlara qənaətbəxş bir
+
+64
+00:07:30,570 --> 00:07:36,240
+karyera tapmalarına kömək etmək istəyi və
+
+65
+00:07:36,240 --> 00:07:42,900
+uşaqlarının kollec təhsilinə sərmayələrindən yaxşı gəlir əldə etməyə böyük maraq var. Bu amillərə görə, bu müştəri seq
+
+66
+00:07:42,900 --> 00:07:48,660
+menti çox yüksək keyfiyyətli Karyera
+
+67
+00:07:48,660 --> 00:07:59,160
+Planlaşdırma Proqramı üçün ədalətli qiymət ödəmək üçün ən çox motivasiya ola bilər. Sonra, modul iki tapşırığınız barədə danışaq. Əvvəlcə müzak
+
+68
+00:07:59,160 --> 00:08:03,720
+irədə iştirak etdiyinizə və suala cavab verdiyinizə əmin olun.
+
+69
+00:08:03,720 --> 00:08:18,030
+Biznes modelinizi vizuallaşdırmaq adlı cizgi videoya baxarkən Walt tərəfindən öyrəndiyim ən vacib şey nədir. İkincisi, iki tətbiq tapşırığı var. İn
+
+70
+00:08:18,030 --> 00:08:23,700
+di fikrinizi nəzərə alaraq, ideyanızla
+
+71
+00:08:23,730 --> 00:08:29,670
+ən çox maraqlana biləcək müştəri seqmentlərini müəyyən etmək növbənizdir. Və sonra ən vacib hesab etdiyiniz bir müştəri
+
+72
+00:08:29,670 --> 00:08:36,840
+seqmentini seçmək üçün vacib qərarı verin. Uğurlar, üçüncü
+
+73
+00:08:36,840 --> 00:08:39,480
+modulun əvvəlində yenidən bir araya gələcəyik

@@ -1,0 +1,559 @@
+1
+00:00:00,500 --> 00:00:05,000
+Hoşgeldiniz, ve The Business Model Canvas"a kaydolduğunuz için teşekkür ederiz,
+
+2
+00:00:05,000 --> 00:00:07,490
+girişimciler ve yenilikçiler için bir araç.
+
+3
+00:00:07,490 --> 00:00:09,300
+Tekrar, bu Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Tanıtım videosunda tanıştık.
+
+5
+00:00:11,870 --> 00:00:15,120
+Baş eğitmen olmanın zevkini ve ayrıcalığını yaşadım.
+
+6
+00:00:16,280 --> 00:00:19,670
+Tartıştığımız gibi, bu program bir korsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Proje tabanlı öğrenme kursu.
+
+8
+00:00:21,900 --> 00:00:26,850
+Yani bunun anlamı birlikte, hem öğreniyor hem de yapıyor olacağız.
+
+9
+00:00:26,850 --> 00:00:27,580
+O zaman işe başlayalım.
+
+10
+00:00:30,700 --> 00:00:34,320
+İş modeli geliştirme üzerine herhangi bir iyi tartışmanın başlangıç noktası,
+
+11
+00:00:34,320 --> 00:00:37,389
+bir iş modelinin ne olduğu konusunda ortak bir anlayışa sahip olmaktır.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder ve Yves Pigneur, en çok satan kitabın yazarları
+
+13
+00:00:42,880 --> 00:00:47,800
+İş Modeli Üretimi, bir iş modelini bir kuruluşun
+
+14
+00:00:47,800 --> 00:00:52,450
+nasıl değer yarattığının, sunduğunun ve yakaladığının mantığı olarak tanımlar.
+
+15
+00:00:52,450 --> 00:00:54,920
+Tekrar edeyim.
+
+16
+00:00:54,920 --> 00:00:59,810
+Bir iş modeli, bir kuruluşun nasıl değer yarattığının,
+
+17
+00:00:59,810 --> 00:01:01,550
+sunduğunun ve yakaladığının mantığıdır.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex ve e, bir iş modelinin en iyi şekilde,
+
+19
+00:01:11,660 --> 00:01:15,940
+bir şirketin müşterileri nasıl kazanmayı ve para kazanmayı planladığının mantığını gösteren dokuz temel yapı taşı aracılığıyla tanımlanabileceğine inanıyor.
+
+20
+00:01:15,940 --> 00:01:19,520
+İşte bu yüzden iş modeli tuvalini icat ettiler.
+
+21
+00:01:20,550 --> 00:01:26,230
+Bu modülde, bir programa genel bakış ve proje çıktıları ile başlayacağız.
+
+22
+00:01:26,230 --> 00:01:29,810
+Sonra dokuz yapı taşı hakkında kısaca
+
+23
+00:01:29,810 --> 00:01:32,870
+konuşacağız ve başvuru ödevlerinizin bir açıklamasıyla bitireceğiz.
+
+24
+00:01:35,170 --> 00:01:37,760
+Öyleyse akılda sonla başlayalım.
+
+25
+00:01:37,760 --> 00:01:40,510
+Proje çıktıları hakkında konuşalım. Bu programın
+
+26
+00:01:40,510 --> 00:01:45,230
+sonunda,
+
+27
+00:01:45,230 --> 00:01:50,260
+bu Coursera programının bir gereği olan tek sayfalık bir iş modeli tuvalini tamamlamak için bilgi ve becerilere sahip olacaksınız.
+
+28
+00:01:51,280 --> 00:01:57,660
+Ayrıca, yeni iş modelinizi açıklayan on dakikalık bir video sunumu.
+
+29
+00:01:57,660 --> 00:02:01,680
+Bu ikinci proje teslim edilebilir isteğe bağlıdır, ancak şiddetle tavsiye edilir.
+
+30
+00:02:01,680 --> 00:02:04,940
+Ve program boyunca bu çıktılar hakkında daha fazla konuşacağız.
+
+31
+00:02:08,720 --> 00:02:13,700
+Ardından, proje çıktılarını yapmak için kullanacağımız sürece bakalım.
+
+32
+00:02:15,170 --> 00:02:18,110
+Daha 1. adıma başlamadan önce,
+
+33
+00:02:18,110 --> 00:02:21,750
+çözmek veya ele almak istediğimiz zorluğu belirlememiz gerekecek.
+
+34
+00:02:23,070 --> 00:02:27,880
+Bu zorluk göz önünde bulundurularak, 1. adım,
+
+35
+00:02:27,880 --> 00:02:31,460
+zorluğu ele almak veya sorunu çözmek için en iyi şansa sahip fikri seçmek olacaktır.
+
+36
+00:02:31,460 --> 00:02:35,550
+Ancak bu programın amacı,
+
+37
+00:02:35,550 --> 00:02:37,110
+fikri seçmek için deneyimimizi ve sezgilerimizi kullanacaktır.
+
+38
+00:02:38,250 --> 00:02:41,340
+Ve lütfen unutmayın,
+
+39
+00:02:41,340 --> 00:02:44,510
+bu programa yüzlerce veya binlerce insan da gidecek.
+
+40
+00:02:44,510 --> 00:02:46,990
+Fikrinizi gizli tutmak
+
+41
+00:02:46,990 --> 00:02:51,970
+istiyorsanız, kurs sırasında kullanmak üzere bir uygulama fikri seçmek isteyebilirsiniz.
+
+42
+00:02:51,970 --> 00:02:52,870
+Bu kararı size bırakacağız.
+
+43
+00:02:54,608 --> 00:02:57,746
+2. adımda,
+
+44
+00:02:57,746 --> 00:03:03,630
+iş modeli tuvalini ve dokuz yapı taşını rehberimiz olarak kullanarak modeli birlikte oluşturacağız.
+
+45
+00:03:03,630 --> 00:03:09,100
+Daha önce de belirtildiği gibi, bu sizin birincil projenizdir.
+
+46
+00:03:09,100 --> 00:03:13,590
+Son olarak, 3. adımda,
+
+47
+00:03:13,590 --> 00:03:18,180
+fikrimizin neden önemli olduğunun hikayesini anlatmak için iş modeli tuvalini kullanacağız.
+
+48
+00:03:18,180 --> 00:03:20,790
+Fikir nasıl uygulanacak.
+
+49
+00:03:20,790 --> 00:03:26,750
+Ve yeni fikrimizi karlı bir işe dönüştürmek için hangi kaynaklara ihtiyacımız olacak?
+
+50
+00:03:29,350 --> 00:03:31,930
+Tamam, kısaca dokuz yapı taşını vurgulayalım.
+
+51
+00:03:36,050 --> 00:03:41,200
+İş modeli uzmanları, müşteri segmentleriyle başlamaMIZI tavsiye ediyor.
+
+52
+00:03:41,200 --> 00:03:45,220
+Böylece birlikte müşteri segmentlerini belirleyip kaldıracağız.
+
+53
+00:03:45,220 --> 00:03:48,710
+Tipik olarak, beş ila yedi segment arasında değişirler.
+
+54
+00:03:48,710 --> 00:03:50,750
+Ancak, bu programın amacı için,
+
+55
+00:03:50,750 --> 00:03:53,930
+sadece bir müşteri segmenti seçmenizi tavsiye ederim.
+
+56
+00:03:53,930 --> 00:03:56,450
+Bunu iş modeli tuval projesi için kullanacağız.
+
+57
+00:03:58,160 --> 00:04:01,720
+Yapı taşı numarası 2, değer önerileri.
+
+58
+00:04:01,720 --> 00:04:05,220
+Bundan sonra bu yapı taşını tamamlamak en iyisidir.
+
+59
+00:04:05,220 --> 00:04:09,180
+Seçtiğimiz
+
+60
+00:04:09,180 --> 00:04:12,590
+müşteri segmenti için en önemli olanı sunmak için hangi değeri yaratabileceğimizi belirlememiz gerekecek.
+
+61
+00:04:14,360 --> 00:04:15,670
+Kanallar.
+
+62
+00:04:15,670 --> 00:04:18,560
+Nasıl iletişim kuracağımızı belirlememiz ve
+
+63
+00:04:18,560 --> 00:04:21,469
+değer önerilerini müşteri segmentine sunmamız gerekecek.
+
+64
+00:04:24,050 --> 00:04:27,980
+Yapı taşı numarası 4, müşteri ilişkileri.
+
+65
+00:04:27,980 --> 00:04:29,750
+Bunlar kritik.
+
+66
+00:04:29,750 --> 00:04:33,480
+Müşteriler ve
+
+67
+00:04:33,480 --> 00:04:37,020
+stratejik ortaklarla derin güven ve derin sadakat sağlayan otantik ilişkileri en iyi nasıl kurabiliriz?.
+
+68
+00:04:39,200 --> 00:04:41,270
+Gelir akışları.
+
+69
+00:04:41,270 --> 00:04:45,560
+Yarattığımız ve sunduğumuz değeri yakalayarak kastedilen budur.
+
+70
+00:04:45,560 --> 00:04:48,460
+Çabalarımız için makul miktarda parayı nasıl kazanırız?
+
+71
+00:04:50,040 --> 00:04:52,830
+6 numaralı yapı taşı, Temel Kaynaklar.
+
+72
+00:04:53,830 --> 00:04:57,010
+Bu yapı taşı,
+
+73
+00:04:57,010 --> 00:04:59,880
+değer önerilerini sunmak için ihtiyaç duyacağımız varlıklara odaklanır.
+
+74
+00:04:59,880 --> 00:05:03,300
+Temel kaynaklar genellikle
+
+75
+00:05:03,300 --> 00:05:07,099
+fiziksel, insan, entelektüel ve finansal kaynaklar olmak üzere dört kategoriye ayrılır.
+
+76
+00:05:09,810 --> 00:05:12,200
+Sırada kilit faaliyetler var.
+
+77
+00:05:12,200 --> 00:05:17,680
+Bunlar, şirketin başarılı bir şekilde faaliyet göstermesi için gerçekleştirdiği en önemli eylemlerdir.
+
+78
+00:05:17,680 --> 00:05:21,900
+Faaliyetler tipik olarak operasyonları içerir, üretim, satış ve
+
+79
+00:05:21,900 --> 00:05:24,340
+pazarlama, ve finans yönetimi.
+
+80
+00:05:28,480 --> 00:05:30,240
+Anahtar ortaklıklar.
+
+81
+00:05:30,240 --> 00:05:33,030
+Bu yapı taşı çok önemlidir.
+
+82
+00:05:33,030 --> 00:05:38,270
+Ortaklıklar birçok yönden çoğu iş modelinin temel taşı haline gelmiştir.
+
+83
+00:05:38,270 --> 00:05:42,059
+Ortaklıklar genellikle rekabetçi olmayanlar arasındaki stratejik ittifakları içerir,
+
+84
+00:05:43,090 --> 00:05:48,420
+ortak girişimler, veya son zamanlarda müşterilerinizle birlikte değer yaratma.
+
+85
+00:05:51,010 --> 00:05:54,900
+Ve son ama kesinlikle en az değil maliyet yapısı.
+
+86
+00:05:59,190 --> 00:06:03,880
+İş modelimizde söz verdiğimiz müşteri değer teklifini oluşturma ve sunma ile ilgili tüm maliyetleri belirlememiz gerekecek.
+
+87
+00:06:06,793 --> 00:06:11,641
+Tamam, şimdi
+
+88
+00:06:11,641 --> 00:06:12,921
+modül 1'in bir parçası olarak tamamlamanız gereken ödevler hakkında konuşalım.
+
+89
+00:06:12,921 --> 00:06:17,710
+İlk olarak, tartışma alanında, Business
+
+90
+00:06:22,575 --> 00:06:25,100
+Idea'dan Business Modeline animasyon videosunu izlerken öğrendiğim en önemli şey nedir sorusuna cevap vermeniz istenecektir.
+
+91
+00:06:26,140 --> 00:06:30,410
+Yine, bu videonun adı İş Fikrinden İş Modeline.
+
+92
+00:06:30,410 --> 00:06:36,850
+Bu videoda, altı serinin diğerleri gibi şirket tarafından üretildi
+
+93
+00:06:36,850 --> 00:06:41,800
+ve Copemen vakfı aracılığıyla bize sunuldu.
+
+94
+00:06:41,800 --> 00:06:44,650
+Bu görevi zaten tamamlamış olabilirsiniz.
+
+95
+00:06:44,650 --> 00:06:48,120
+Değilse bir adım geri gidin ve o videoyu izleyin ve
+
+96
+00:06:48,120 --> 00:06:49,500
+soruya cevap verin ne öğrendim.
+
+97
+00:06:50,870 --> 00:06:57,110
+Sıradaki işiniz, başvuru ödevleri dediğim şeyin üstesinden gelmek.
+
+98
+00:06:57,110 --> 00:07:00,810
+1 numaralı ödev, meydan okumanızı belirlemektir.
+
+99
+00:07:00,810 --> 00:07:03,260
+Hangi zorluk veya sorunu ele almak istiyorsunuz?
+
+100
+00:07:04,390 --> 00:07:08,840
+Ve araştırmanın bize
+
+101
+00:07:08,840 --> 00:07:11,460
+dünyanın en başarılı girişimcilerinin ve
+
+102
+00:07:11,460 --> 00:07:16,870
+yenilikçilerinin genellikle derin bir tutkuya sahip oldukları bir meydan okumayı seçtiklerini söylediğini hatırlamak önemlidir.
+
+103
+00:07:16,870 --> 00:07:19,710
+Yani bu aşamada bunu düşünmek isteyebilirsiniz, belki
+
+104
+00:07:19,710 --> 00:07:24,180
+duraklat düğmesine basıp birkaç dakika gerçekten neye inandığınızı düşünün?
+
+105
+00:07:24,180 --> 00:07:26,280
+Gerçekten hangi zorluğa tutkuyla bağlısın?
+
+106
+00:07:29,010 --> 00:07:31,310
+Bu görevi bitirdikten sonra.
+
+107
+00:07:31,310 --> 00:07:35,260
+2 numaralı ödev, meydan okuma ifadesini yazmaktır.
+
+108
+00:07:36,710 --> 00:07:42,130
+Sorumluluğunuz, iş modeli tuvalini
+
+109
+00:07:42,130 --> 00:07:45,210
+oluştururken size rehberlik edecek kısa ve öz bir cümlelik meydan okuma ifadesi yazmaktır..
+
+110
+00:07:46,540 --> 00:07:49,269
+Bu kursun amacı için daha önce tavsiye ettiğim gibi.
+
+111
+00:07:50,410 --> 00:07:53,930
+Meydan okuma ifadesini bir soru olarak ifade etmenizi tavsiye ederim
+
+112
+00:07:53,930 --> 00:07:54,950
+, nasıl yapabiliriz?
+
+113
+00:07:54,950 --> 00:07:58,420
+Ve bir sonraki slaytta size bir örnek vereceğim.
+
+114
+00:08:00,490 --> 00:08:04,420
+Ve sonra 3 numaralı ödev, fikrinizi veya
+
+115
+00:08:04,420 --> 00:08:05,500
+prototip çözümünüzü tanımlamaktır.
+
+116
+00:08:05,500 --> 00:08:09,900
+Bu kursun amacı doğrultusunda, şimdi
+
+117
+00:08:09,900 --> 00:08:12,619
+bir ön fikir veya çözüm seçmek için lütfen deneyiminizi ve sezginizi kullanın.
+
+118
+00:08:13,830 --> 00:08:17,970
+Bununla birlikte, çoğu girişimcinin bildiği gibi, gerçek dünyada, genellikle
+
+119
+00:08:17,970 --> 00:08:22,750
+fikrinizi seçmeden önce derin keşif çalışmaları yapmak için çok zaman harcarsınız.
+
+120
+00:08:22,750 --> 00:08:24,220
+Ancak bu kursun amacı için,
+
+121
+00:08:24,220 --> 00:08:26,630
+sadece en iyi sonucu vereceğini düşündüğünüz bir fikir seçeceksiniz.
+
+122
+00:08:33,360 --> 00:08:37,855
+Bu kurs kursunun bir parçası olarak bir projeyi tamamlamanız gerektiğinden,
+
+123
+00:08:37,855 --> 00:08:41,340
+bir projeyi de tamamlamanın adil olacağını düşündüm.
+
+124
+00:08:42,980 --> 00:08:46,190
+Tanıtım videosunda belirttiğim gibi,
+
+125
+00:08:46,190 --> 00:08:51,210
+çalıştığım Kennesaw Eyalet Üniversitesi'nin 34.000 öğrencisi var ve Amerika Birleşik
+
+126
+00:08:51,210 --> 00:08:54,470
+Devletleri'nde en hızlı büyüyen üniversitelerden biriyiz.
+
+127
+00:08:56,350 --> 00:08:58,520
+Ne hakkında tutkuluyuz?
+
+128
+00:09:04,120 --> 00:09:04,930
+Öğrencilere pratik iş için hazır bilgi ve beceriler sağlama konusunda tutkuluyuz.
+
+129
+00:09:06,790 --> 00:09:07,720
+Bizim meydan okumamız nedir?
+
+130
+00:09:08,980 --> 00:09:13,729
+Kampüste çok sayıda öğrenci ve sınırlı sayıda kariyer planlama danışmanı varken,
+
+131
+00:09:20,190 --> 00:09:23,220
+her yıl 34.000 öğrenciye hayallerindeki bir iş ve kariyer bulmalarına nasıl yardımcı olabiliriz?
+
+132
+00:09:26,420 --> 00:09:28,410
+Ön fikrimiz nedir?
+
+133
+00:09:29,800 --> 00:09:34,990
+Kariyer koçlarına
+
+134
+00:09:40,190 --> 00:09:46,070
+erişimi de içeren yenilikçi bir oyunlaştırma platformu kullanarak araştırma onaylı kariyer planlama bilgi ve becerileri sunan bir Kariyer Hazırlık programı geliştirmek isteyen bir ekibimiz var..
+
+135
+00:09:46,070 --> 00:09:47,400
+Bu bizim ön fikrimiz.
+
+136
+00:09:49,960 --> 00:09:52,560
+Tamam, şimdi sıra senin.
+
+137
+00:09:52,560 --> 00:09:56,550
+Akran değerlendirmesi adı verilen bir sonraki bölümde, ödeviniz
+
+138
+00:09:56,550 --> 00:10:00,850
+meydan okuma beyanınızı yazmaktır, ve hatırla, bu programın bir parçası olarak,
+
+139
+00:10:00,850 --> 00:10:03,440
+meydan okuma beyanınız akran değerlendirmesi için hazır olacak.
+
+140
+00:10:04,570 --> 00:10:09,235
+Çok iyi şanslar ve modül 2'nin başında tekrar bir araya geleceğiz.

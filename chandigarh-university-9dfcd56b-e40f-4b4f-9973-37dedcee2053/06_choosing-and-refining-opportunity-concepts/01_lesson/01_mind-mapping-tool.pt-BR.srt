@@ -1,0 +1,759 @@
+1
+00:00:02,170 --> 00:00:06,120
+Temos outro vídeo sobre a técnica de Mapas Mentais, preparado
+
+2
+00:00:06,120 --> 00:00:10,300
+para vocês pela professora Marian Moore, aqui de Darton.
+
+3
+00:00:10,300 --> 00:00:11,910
+Vamos assisti-lo agora.
+
+4
+00:00:19,340 --> 00:00:21,290
+Olá. Eu sou Marian Moore.
+
+5
+00:00:21,290 --> 00:00:23,902
+Sou professora de marketing aqui em Darton
+
+6
+00:00:23,902 --> 00:00:24,080
+E...[inaudível]
+
+7
+00:00:24,080 --> 00:00:26,490
+Hoje vou falar a vocês sobre
+
+8
+00:00:26,490 --> 00:00:29,620
+uma das ferramentas de design chamada Mapa Mental.
+
+9
+00:00:29,620 --> 00:00:33,264
+Mapa Mental é uma das mais poderosas ferramentas no arsenal de um design thinker.
+
+10
+00:00:33,264 --> 00:00:34,480
+É utilizada para buscar padrões, para buscar insights,
+
+11
+00:00:35,700 --> 00:00:39,970
+que levem a soluções mais criativas para seu desafio de design.
+
+12
+00:00:39,970 --> 00:00:42,400
+Na primeira fase do processo de design thinking,
+
+13
+00:00:42,400 --> 00:00:44,420
+olhamos para a realidade atual.
+
+14
+00:00:44,420 --> 00:00:45,940
+Para O QUE É.
+
+15
+00:00:45,940 --> 00:00:49,080
+Ao fazer isso, reunimos uma grande quantidade de dados.
+
+16
+00:00:49,080 --> 00:00:52,490
+Antes de passar à próxima fase, E SE, precisamos destilar todos esses dados
+
+17
+00:00:52,490 --> 00:00:56,890
+em informações e insights que possam ser facilmente comunicados.
+
+18
+00:00:57,910 --> 00:00:59,910
+É exatamente isso que o Mapa Mental faz bem.
+
+19
+00:01:01,570 --> 00:01:03,110
+Em Darton, usamos mapas mentais com
+
+20
+00:01:03,110 --> 00:01:07,535
+executivos, estudantes, metalúrgicos, educadores, comerciantes,
+
+21
+00:01:07,535 --> 00:01:10,960
+instituições sem fins lucrativos, órgãos do governo, empresas de
+
+22
+00:01:10,960 --> 00:01:13,440
+bens de consumo, e todos confirmarão o seu poder.
+
+23
+00:01:15,000 --> 00:01:16,200
+Aqui está a definição formal.
+
+24
+00:01:17,230 --> 00:01:20,980
+Fazer um mapa mental é buscar por padrões e insights em uma grande quantidade
+
+25
+00:01:20,980 --> 00:01:22,460
+de dados coletados durante sua
+
+26
+00:01:22,460 --> 00:01:25,650
+exploração da realidade atua.
+
+27
+00:01:25,650 --> 00:01:30,090
+A meta é estabelecer critérios para fase E SE de geração de ideias.
+
+28
+00:01:30,090 --> 00:01:31,440
+Que vem em seguida.
+
+29
+00:01:31,440 --> 00:01:35,520
+Essa fase é central para o processo de Design Thinking.
+
+30
+00:01:35,520 --> 00:01:38,460
+O Mapa Mental fornece um atalho de O QUE É para E SE.
+
+31
+00:01:39,490 --> 00:01:40,070
+O Mapa Mental é uma alternativa
+
+32
+00:01:40,070 --> 00:01:43,590
+atraente para aquele relatório gigantesco que poderíamos ter
+
+33
+00:01:43,590 --> 00:01:47,259
+escrito para resumir e comunicar, por texto, tabelas e planilhas.
+
+34
+00:01:48,280 --> 00:01:49,410
+Tudo o que sua equipe descobriu.
+
+35
+00:01:51,050 --> 00:01:54,320
+E temos que ter esperança de que alguém vá ler o relatório gigantesco que geramos.
+
+36
+00:01:55,450 --> 00:01:58,080
+O Mapa Mental é mais intuitivo. É mais criativo.
+
+37
+00:01:58,080 --> 00:01:59,940
+É mais visual, e é mais atraente.
+
+38
+00:02:02,230 --> 00:02:04,730
+David Kelley, o fundador da IDEO, disse: "Quando eu quero fazer
+
+39
+00:02:04,730 --> 00:02:07,340
+algo analítico, faço uma lista.
+
+40
+00:02:07,340 --> 00:02:11,590
+Quando estou tentando fazer algo criativo, faço um mapa mental."
+
+41
+00:02:11,590 --> 00:02:13,280
+Depois dessa definição, sejamos claros com o que
+
+42
+00:02:13,280 --> 00:02:15,905
+não está envolvido em Mapas Mentais e no processo de Design Thinking.
+
+43
+00:02:17,820 --> 00:02:19,730
+Você provavelmente conhece um mapa mental.
+
+44
+00:02:19,730 --> 00:02:22,000
+Provavelmente você conhece um que se parece com algo assim.
+
+45
+00:02:23,430 --> 00:02:24,800
+Esse é um que eu desenhei para mostrar
+
+46
+00:02:24,800 --> 00:02:27,584
+a meus colegas da universidade como os conceitos de um programa
+
+47
+00:02:27,584 --> 00:02:31,390
+de educação executiva se relacionam.
+
+48
+00:02:31,390 --> 00:02:34,030
+Mostra que conceitos são mais importantes.
+
+49
+00:02:34,030 --> 00:02:36,870
+Que conceitos estão conectados a que outros conceitos.
+
+50
+00:02:36,870 --> 00:02:37,680
+É muito visual.
+
+51
+00:02:38,750 --> 00:02:41,610
+Veja, entretanto, que é uma representação da minha mente,
+
+52
+00:02:41,610 --> 00:02:43,770
+o processo de sua criação só envolveu a mim mesma.
+
+53
+00:02:46,440 --> 00:02:49,130
+No Design Thinking usamos o processo de Mapa Mental
+
+54
+00:02:49,130 --> 00:02:52,210
+para registrar e representar as mentes de nossos clientes.
+
+55
+00:02:52,210 --> 00:02:55,390
+Mentes, M-E-N-T-E-S de nossos clientes.
+
+56
+00:02:55,390 --> 00:02:57,570
+Envolvemos nossos colegas para desenvolver uma mente comum
+
+57
+00:02:57,570 --> 00:03:01,090
+entre eles sobre a realidade atual de um desafio de design.
+
+58
+00:03:02,810 --> 00:03:05,350
+Por meio do mapa mental, extraímos significado de dados
+
+59
+00:03:05,350 --> 00:03:08,340
+de uma maneira que permite que padrões e insights surjam.
+
+60
+00:03:08,340 --> 00:03:12,270
+Padrões e insights que poderíamos ter perdido, se procurássemos
+
+61
+00:03:12,270 --> 00:03:14,590
+entre todos os dados, para gerar o relatório que mencionei.
+
+62
+00:03:16,030 --> 00:03:19,420
+O resultado final será semelhante ao mapa mental do slide anterior.
+
+63
+00:03:19,420 --> 00:03:22,000
+Mas o processo de Design Thinking de gerar o mapa
+
+64
+00:03:22,000 --> 00:03:25,739
+deliberadamente envolve muitos stakeholders.
+
+65
+00:03:28,470 --> 00:03:32,880
+Agora vamos ver o processo criativo intuitivo do Mapa Mental.
+
+66
+00:03:32,880 --> 00:03:34,960
+Lembe-se, entretanto, que não estamos buscando uma resposta
+
+67
+00:03:34,960 --> 00:03:38,270
+para nosso desafio de design neste momento, nem mesmo possíveis respostas.
+
+68
+00:03:38,270 --> 00:03:39,460
+Ainda estamos em O QUE É.
+
+69
+00:03:40,550 --> 00:03:45,370
+A transição de O QUE É para E SE é um critério de design, não design.
+
+70
+00:03:47,210 --> 00:03:49,870
+Em seu livro A Magia do Design Thinking, Jeanne Liedtka e Tim Ogilvie
+
+71
+00:03:49,870 --> 00:03:53,490
+apresentaram o processo de mapas mentais passo a passo.
+
+72
+00:03:53,490 --> 00:03:58,220
+Eles usaram a metáfora de uma venda de garagem ou uma galeria de arte para os primeiros passos.
+
+73
+00:03:58,220 --> 00:03:59,670
+A ideia é que você tem um monte de coisas,
+
+74
+00:03:59,670 --> 00:04:02,310
+e você quer apresentá-las para outras pessoas.
+
+75
+00:04:02,310 --> 00:04:05,680
+E uma venda de garagem ou uma galeria de arte são uma ótima maneira de fazer isso.
+
+76
+00:04:05,680 --> 00:04:06,450
+Confie neles.
+
+77
+00:04:06,450 --> 00:04:07,770
+Funciona.
+
+78
+00:04:07,770 --> 00:04:11,130
+Vou apresentar os passos rapidamente, e então vamos ver alguns deles em mais detalhes.
+
+79
+00:04:12,510 --> 00:04:14,510
+O primeiro passo é decidir fazer a venda de garagem.
+
+80
+00:04:15,570 --> 00:04:18,600
+Então você convida alguns compradores ou frequentadores de galerias para ir ao evento
+
+81
+00:04:18,600 --> 00:04:19,770
+ou ver a galeria.
+
+82
+00:04:19,770 --> 00:04:21,610
+Você oferece visitas à venda de garagem ou à galeria,
+
+83
+00:04:21,610 --> 00:04:24,040
+deixando que seus convidados passeiem em seu próprio ritmo,
+
+84
+00:04:24,040 --> 00:04:26,020
+vendo o que lhes atrai.
+
+85
+00:04:26,020 --> 00:04:27,930
+Seus convidados podem se reunir em grupos, para discutir
+
+86
+00:04:27,930 --> 00:04:29,830
+o que lhes atraiu e para agrupar itens semelhantes.
+
+87
+00:04:31,160 --> 00:04:34,760
+Então o grupo identifica insights para traduzi-los em critérios de design.
+
+88
+00:04:37,440 --> 00:04:40,660
+Então tenho vários itens para sua venda de garagem ou sua galeria.
+
+89
+00:04:40,660 --> 00:04:43,040
+Você tem informações que seu grupo coletou de todos os tipos de fontes
+
+90
+00:04:43,040 --> 00:04:46,350
+para trazer à tona a realidade atual.
+
+91
+00:04:46,350 --> 00:04:48,365
+Você pode ter alguns diários de clientes,
+
+92
+00:04:48,365 --> 00:04:51,240
+você pode ter alguns resultados de entrevistas etnográficas.
+
+93
+00:04:52,470 --> 00:04:54,760
+Você pode ter alguns dados quantitativos formais. Na verdade,
+
+94
+00:04:54,760 --> 00:04:59,010
+provavelmente você terá muitos dados quantitativos formais, tabelas, gráficos, etc.
+
+95
+00:04:59,010 --> 00:05:02,510
+Você pode até ter algumas respostas realmente criativas que seus clientes geraram
+
+96
+00:05:02,510 --> 00:05:03,900
+usando técnicas projetivas.
+
+97
+00:05:06,070 --> 00:05:08,650
+Encontre um local, uma sala de reuniões, um corredor,
+
+98
+00:05:08,650 --> 00:05:12,340
+copa, qualquer lugar que permita às pessoas andarem confortavelmente.
+
+99
+00:05:13,470 --> 00:05:17,630
+Faça grandes cartazes, amplie as imagens, espalhe as coisas, 
+
+100
+00:05:17,630 --> 00:05:20,050
+de modo que as pessoas possam ver tudo, ao andar pela galeria.
+
+101
+00:05:21,690 --> 00:05:22,980
+Você pode ou não querer organizar os itens,
+
+102
+00:05:22,980 --> 00:05:25,600
+ao montar a galeria. Na verdade esse é um
+
+103
+00:05:25,600 --> 00:05:27,720
+ótimo exercício para você e sua equipe, conforme
+
+104
+00:05:27,720 --> 00:05:29,859
+organizam o grande volume de dados que vocês têm.
+
+105
+00:05:32,740 --> 00:05:36,130
+Então você reúne um grupo de compradores ou frequentadores de galeria.
+
+106
+00:05:36,130 --> 00:05:38,700
+Devem ser pessoas que são stakeholders, pessoas interessadas
+
+107
+00:05:38,700 --> 00:05:42,390
+no desafio ou problema de design que você está trabalhando para resolver.
+
+108
+00:05:43,620 --> 00:05:46,920
+Diga a eles que você precisa da intuição deles por um dia ou até mesmo uma única tarde.
+
+109
+00:05:48,200 --> 00:05:49,780
+Você precisa ter pelo menos dez pessoas, mas você pode ter
+
+110
+00:05:49,780 --> 00:05:52,000
+até 50, dependendo do espaço que você tiver.
+
+111
+00:05:53,250 --> 00:05:55,010
+Por falar nisso, Mapas Mentais são uma grande maneira
+
+112
+00:05:55,010 --> 00:05:58,330
+de alinhar a organização em torno de um entendimento comum 
+
+113
+00:05:58,330 --> 00:05:59,990
+da realidade atual.
+
+114
+00:05:59,990 --> 00:06:02,778
+Isso pode ser de grande ajuda conforme você avança no processo de design.
+
+115
+00:06:02,778 --> 00:06:09,330
+Dê a cada visitante da galeria uma prancheta, uma
+
+116
+00:06:09,330 --> 00:06:12,140
+caneta grossa, e um bloco de post-its médios.
+
+117
+00:06:12,140 --> 00:06:13,600
+Peça a eles que passeiem pela galeria sozinhos,
+
+118
+00:06:13,600 --> 00:06:16,450
+falando ou não uns com os outros.
+
+119
+00:06:16,450 --> 00:06:18,140
+Peça a eles para escolherem o que é bom.
+
+120
+00:06:19,540 --> 00:06:23,440
+Isto é, peça a eles para anotarem em post-its separados
+
+121
+00:06:23,440 --> 00:06:25,410
+qualquer item que eles achem que pode trazer novas ideias.
+
+122
+00:06:26,820 --> 00:06:29,220
+Assegure-se de ter relembrado a eles o desafio
+
+123
+00:06:29,220 --> 00:06:31,590
+de design, para que o tenham em mente enquanto olham.
+
+124
+00:06:32,990 --> 00:06:36,730
+Peça a eles para anotarem o que se encaixa, assim como o que não se encaixa.
+
+125
+00:06:36,730 --> 00:06:39,350
+Às vezes as melhores coisas são as que parecem ser um estranho no ninho.
+
+126
+00:06:41,150 --> 00:06:42,810
+Dedique pelo menos 30 minutos a esta fase.
+
+127
+00:06:44,570 --> 00:06:46,560
+Depois que os participantes tiverem visto a galeria,
+
+128
+00:06:46,560 --> 00:06:48,960
+Peça a eles para voltarem à sala do workshop,
+
+129
+00:06:48,960 --> 00:06:52,060
+Sentando-se em mesas com 5 a 6 participantes cada.
+
+130
+00:06:53,510 --> 00:06:56,630
+Antes que eles comecem a compartilhar os achados, lhes dê uns dez minutos
+
+131
+00:06:56,630 --> 00:06:58,190
+para revisarem seus próprios post-its e os agrupá-los
+
+132
+00:06:58,190 --> 00:07:00,290
+em grupos do mesmo tema em sua prancheta.
+
+133
+00:07:01,800 --> 00:07:03,480
+Então o compartilhamento começa.
+
+134
+00:07:03,480 --> 00:07:05,740
+Peça a um membro do grupo começas com o tema
+
+135
+00:07:05,740 --> 00:07:08,990
+apresentando seus post-its relativos a esse tema.
+
+136
+00:07:08,990 --> 00:07:11,690
+Coloque-os em um grande painel, uma parede,
+
+137
+00:07:11,690 --> 00:07:15,050
+ou qualquer coisa que permita a todo o grupo vê-las.
+
+138
+00:07:15,050 --> 00:07:19,750
+Então outro membro do grupo acrescenta seus post-its relacionados a essa mesma coisa.
+
+139
+00:07:19,750 --> 00:07:22,390
+O próximo membro do grupo faz o mesmo.
+
+140
+00:07:22,390 --> 00:07:25,080
+Então um outro membro do grupo sugere um outro tema, e 
+
+141
+00:07:25,080 --> 00:07:28,270
+assim por diante, até que todos os post-its estejam no quadro.
+
+142
+00:07:28,270 --> 00:07:30,250
+Sim. Até os estranhos no ninho vão para o quadro.
+
+143
+00:07:30,250 --> 00:07:33,250
+Cole-os nas beiradas. Eles podem se integrar ao resto mais tarde.
+
+144
+00:07:33,250 --> 00:07:37,090
+E eles podem servir como inspiração de alguma maneira que você não previu.
+
+145
+00:07:37,090 --> 00:07:38,439
+Não ignore os estranhos no ninho.
+
+146
+00:07:40,810 --> 00:07:42,780
+Agora vem a grande recompensa.
+
+147
+00:07:42,780 --> 00:07:46,160
+Identificar os insights revelados por cada cluster.
+
+148
+00:07:47,230 --> 00:07:49,650
+Esta também é uma das partes mais difíceis do processo.
+
+149
+00:07:51,170 --> 00:07:55,750
+Seus participantes têm que se mover de um tema que foi provavelmente uma
+
+150
+00:07:55,750 --> 00:08:01,180
+etiqueta, por exemplo culpa ou falta de tempo, que é fácil de pensar,
+
+151
+00:08:01,180 --> 00:08:03,080
+para uma frase de insight.
+
+152
+00:08:03,080 --> 00:08:05,080
+Uma frase de insight é mais do que apenas uma palavra.
+
+153
+00:08:07,030 --> 00:08:09,160
+Seu participantes fizeram observações.
+
+154
+00:08:09,160 --> 00:08:11,760
+Agora eles precisam transformar essas observações em insights.
+
+155
+00:08:11,760 --> 00:08:15,240
+Eles precisam descobrir o que está implícito nas observações.
+
+156
+00:08:17,150 --> 00:08:20,170
+Uma boa maneira de começar é perguntar, E DAÍ?
+
+157
+00:08:20,170 --> 00:08:21,839
+Você pode precisar perguntar E DAÍ várias vezes.
+
+158
+00:08:22,870 --> 00:08:25,830
+Continue até que frases de insight significativas surjam.
+
+159
+00:08:28,190 --> 00:08:33,070
+Por exemplo, culpa se torna "as pessoas evitam pensar sobre sua saúde,
+
+160
+00:08:33,070 --> 00:08:35,910
+porque isso as faz desconfortáveis ao perceber que estão no comando".
+
+161
+00:08:37,010 --> 00:08:39,410
+Falta de tempo se torna "as pessoas não veem como encaixar
+
+162
+00:08:39,410 --> 00:08:41,599
+uma rotina de exercícios em suas vidas diárias.
+
+163
+00:08:42,860 --> 00:08:45,090
+Escreva as frases de insight em post-its grandes e
+
+164
+00:08:45,090 --> 00:08:48,520
+os coloque acima dos grupos apropriados de post-its.
+
+165
+00:08:48,520 --> 00:08:51,580
+Então peça aos participantes para anotarem as conexões entre os
+
+166
+00:08:51,580 --> 00:08:54,629
+clusters, para uma representação ainda melhor de O QUE É.
+
+167
+00:08:57,750 --> 00:09:00,160
+Neste ponto, o mapa mental está tecnicamente pronto.
+
+168
+00:09:01,710 --> 00:09:05,310
+O processo de mapa mental do Design Thinking, entretanto, não está completo.
+
+169
+00:09:06,760 --> 00:09:09,590
+O centro entre O QUE É e E SE
+
+170
+00:09:09,590 --> 00:09:12,670
+é a geração de uma declaração de critérios de design.
+
+171
+00:09:14,290 --> 00:09:16,710
+O tópico de critérios de design, um importante auxílio à gestão de projetos,
+
+172
+00:09:16,710 --> 00:09:19,790
+será abordado em maior profundidade em outro local.
+
+173
+00:09:19,790 --> 00:09:22,840
+Mas por enquanto, saiba que os critérios de design são
+
+174
+00:09:22,840 --> 00:09:26,600
+as condições que sua solução de design precisa satisfazer
+
+175
+00:09:26,600 --> 00:09:28,570
+para resolver o problema de seu cliente.
+
+176
+00:09:30,630 --> 00:09:32,800
+São condições baseadas nos insights que você
+
+177
+00:09:32,800 --> 00:09:35,260
+descobriu por meio de sua compreensão profunda de O QUE É.
+
+178
+00:09:36,750 --> 00:09:40,370
+Por exemplo, sua solução para o problema do exercício
+
+179
+00:09:40,370 --> 00:09:42,920
+terá de ser uma que o usuário possa facilmente encaixar em seu dia.
+
+180
+00:09:45,540 --> 00:09:50,724
+Uma maneira importante de gerar critérios de design é se perguntar,
+
+181
+00:09:50,724 --> 00:09:56,019
+se tudo fosse possível, que critérios nosso novo projeto atenderia?
+
+182
+00:09:58,330 --> 00:10:00,810
+Quando você tiver seus critérios de design em mãos, você estará pronto
+
+183
+00:10:00,810 --> 00:10:04,470
+para passar ao pensamento de possíveis soluções para seu desafio de design.
+
+184
+00:10:06,820 --> 00:10:09,150
+Os critérios de design são a base de E SE?
+
+185
+00:10:11,180 --> 00:10:15,040
+Sua equipe chegará a um acordo sobre como decidir se uma solução é boa,
+
+186
+00:10:15,040 --> 00:10:20,090
+mas você não terá uma solução em mente. E SE, você focará nas possibilidades.
+
+187
+00:10:20,090 --> 00:10:25,009
+Espero que você consiga ver quão importante é o mapa mental para o processo de Design Thinking.
+
+188
+00:10:25,009 --> 00:10:29,039
+E como ele pode liberar criatividade e intuição, que serão muito úteis
+
+189
+00:10:29,039 --> 00:10:38,540
+ao longo de todo o processo. E o Mapa Mental
+
+190
+00:10:38,540 --> 00:10:47,049
+pode ser muito divertido.

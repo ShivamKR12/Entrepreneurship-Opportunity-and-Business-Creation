@@ -1,0 +1,70 @@
+We've looked at how different MVP Vehicles
+perform in terms of the depth of observation and the amount of inference they're able to
+give you about your demand hypothesis. Another good way of looking at that is
+are we getting are we after the why in which case we need qualitative
+evidence and then for example, the concierge MVP is a good fit. Or do we really want to just
+see what behaviors the the user demonstrates in which case
+we're more after the what, especially if we specifically
+know what we want to look for. As students go out advisees go out and I
+and and they've created an interview guy. They're going to work hopefully first
+on their persona their problem or job to be done hypothesis. They interview subjects and most people can't resist the temptation
+of just asking the subject. Hey, do you want to buy this
+thing I'm trying to make? And that there's nothing
+wrong with that but the reality is users are not good at
+predicting their future behavior, and they're also going to tell
+you what you want to hear. There's this great story about
+the Yellow Walkman where Sony held a focus group there
+were Yellow and Black Walkmans. They were thinking about making
+this new Yellow Walkman or thinking about how they're
+going to market it and they asked the subjects which one would
+you prefer the yellow or the black? Everyone said, the yellow looks great. And then on the way out in addition, I supposed to paying them
+to be in this focus group. They said hey, you know what? You can have a Walkman you can
+have a yellow one or black one. Everybody took the black one and the
+finding from that is that users will tell you what you want to hear particularly
+if their income awkward situation, which they almost always are when
+you're doing this type of research and that we really need
+the tools of Lean Startup. We need some kind of evidence which is
+an exchange of value to really make any kind of useful actionable conclusions
+about our demand or value hypothesis. How do we actually do that? We're going to step through
+an experiment template here. And this is really just
+a general kind of checklist for thinking through how you're going
+to run one of these experiments. First and foremost you want to
+identify what hypothesis this test. And we've looked at what
+these might be from the the HVAC in a hurry
+examples the enabled quiz examples, but
+these things are in the form of if we do X then y
+customer will do Z thing. So we want to this isn't
+always have to be the format. But you do want to make sure that whatever
+is your idea about cause and effect and who you're going to do this for
+that those are clear and delineate it up here in the hypothesis. Otherwise, it's easy to kind of lose
+the forest through the trees as you're going through the details
+here another failure mode. I see a lot of is if you clearly screen
+for the subject you want in these tests? Your results are likely to be very
+inconsistent because it matters a lot if you're running a test for
+a grandparent versus a middle schooler or a person that sits at home every night
+versus goes out to dinner every night. And there's a space here for making some
+general notes about how the test going to work and then you want to make sure that
+you have some pivotal metrics identified. And this is whatever observation you're
+going to instrument into this thing to make a decision about whether
+it's a positive or negative and that's the that's the next thing here. What's the threshold for
+a true versus a fall? So for example, let's say you're just
+running a simple AdWords test and you it's good to put a line in the sand
+and their comparables out there that you can find about what constitutes
+a failure versus a success in advance. Even if you're not positive
+the practical finding, is that if you don't have a line
+in the sand kind of metric. You'll you it's very hard to get in
+the habit of making decisions this way. You can always re-evaluate them, but
+it's good to have a working threshold. So for example, we might say well,
+for this campaign, we want to see at least a five percent
+click-through rate to our site. Otherwise, it's a fail we're going
+to iterate and do something else. What are you going to do if
+the results are true versus false? It's really important to know this so that we can move downstream in our product
+Pipeline and think about what's next and if we don't know the actionability of this
+result, then it's going to be really hard for it to enable Agile Analytics
+purposeful iteration in our ability to make good decisions and think forward
+to the place we want to get to. And then finally there's some notes about
+how much money time will this take? How long will it take to run? And these are good things to have both for
+planning and also for maybe sketching out a few of these and thinking about
+which one you want to actually run. Okay in the next video, we're going to
+go through a specific example of this so you can start to think about how
+you might apply this approach to testing your demand hypothesis.

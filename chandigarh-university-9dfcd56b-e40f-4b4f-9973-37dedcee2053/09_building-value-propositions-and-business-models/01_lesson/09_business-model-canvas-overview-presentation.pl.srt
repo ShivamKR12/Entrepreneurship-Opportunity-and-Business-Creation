@@ -1,0 +1,579 @@
+1
+00:00:00,500 --> 00:00:05,000
+Witamy, i dziękuję za rejestrację w The Business Model Canvas, narzędzie dla
+
+2
+00:00:05,000 --> 00:00:07,490
+przedsiębiorców i innowatorów.
+
+3
+00:00:07,490 --> 00:00:09,300
+Znowu, to jest Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Spotkaliśmy się w filmie wprowadzającym.
+
+5
+00:00:11,870 --> 00:00:15,120
+Miałem przyjemność i zaszczyt być głównym instruktorem.
+
+6
+00:00:16,280 --> 00:00:19,670
+Jak omówiliśmy, ten program to corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Kurs edukacyjny oparty na projektach.
+
+8
+00:00:21,900 --> 00:00:26,850
+Więc oznacza to, że razem będziemy się uczyć i robić.
+
+9
+00:00:26,850 --> 00:00:27,580
+Więc zabierajmy się do pracy.
+
+10
+00:00:30,700 --> 00:00:34,320
+Punktem wyjścia każdej dobrej dyskusji na temat rozwoju modelu biznesowego jest
+
+11
+00:00:34,320 --> 00:00:37,389
+wspólne zrozumienie tego, czym jest model biznesowy.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder i Yves Pigneur, autorzy bestsellerowej książki
+
+13
+00:00:42,880 --> 00:00:47,800
+Business Model Generation definiują model biznesowy jako uzasadnienie
+
+14
+00:00:47,800 --> 00:00:52,450
+tego, jak organizacja tworzy, dostarcza i przechwytuje wartość.
+
+15
+00:00:52,450 --> 00:00:54,920
+Powtórzę to.
+
+16
+00:00:54,920 --> 00:00:59,810
+Model biznesowy jest uzasadnieniem tego, jak organizacja tworzy,
+
+17
+00:00:59,810 --> 00:01:01,550
+dostarcza i przechwytuje wartość.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex i e uważają, że model biznesowy można najlepiej opisać za pomocą dziewięciu
+
+19
+00:01:08,750 --> 00:01:11,660
+podstawowych elementów składowych, które pokazują
+
+20
+00:01:11,660 --> 00:01:15,940
+logikę tego, jak firma zamierza zdobywać klientów i zarabiać pieniądze.
+
+21
+00:01:15,940 --> 00:01:19,520
+Dlatego wymyślili płótno modelu biznesowego.
+
+22
+00:01:20,550 --> 00:01:26,230
+W tym module zaczniemy od przeglądu programu i rezultatów projektu.
+
+23
+00:01:26,230 --> 00:01:29,810
+Następnie porozmawiamy krótko o dziewięciu elementach konstrukcyjnych, a
+
+24
+00:01:29,810 --> 00:01:32,870
+zakończymy wyjaśnieniem przydziałów aplikacji.
+
+25
+00:01:35,170 --> 00:01:37,760
+Zacznijmy więc z myślą o końcu.
+
+26
+00:01:37,760 --> 00:01:40,510
+Porozmawiajmy o rezultatach projektu.
+
+27
+00:01:40,510 --> 00:01:45,230
+Pod koniec tego programu będziesz miał wiedzę i umiejętności, aby ukończyć
+
+28
+00:01:45,230 --> 00:01:50,260
+jednostronicowe płótno modelu biznesowego, które jest wymogiem tego programu Coursera.
+
+29
+00:01:51,280 --> 00:01:57,660
+A także dziesięciominutowa prezentacja wideo, która wyjaśnia Twój nowy model biznesowy.
+
+30
+00:01:57,660 --> 00:02:01,680
+Ten drugi projekt jest opcjonalny, ale wysoce zalecany.
+
+31
+00:02:01,680 --> 00:02:04,940
+I będziemy rozmawiać o tych rezultatach więcej w całym programie.
+
+32
+00:02:08,720 --> 00:02:13,700
+Następnie przyjrzyjmy się procesowi, którego użyjemy do wykonania rezultatów projektu.
+
+33
+00:02:15,170 --> 00:02:18,110
+Zanim jeszcze
+
+34
+00:02:18,110 --> 00:02:21,750
+zaczniemy krok 1, musimy zidentyfikować wyzwanie, które chcemy rozwiązać lub rozwiązać. Mając
+
+35
+00:02:23,070 --> 00:02:27,880
+to na uwadze, krokiem 1 będzie wybranie pomysłu
+
+36
+00:02:27,880 --> 00:02:31,460
+, który ma największe szanse na sprostanie wyzwaniu lub rozwiązanie problemu.
+
+37
+00:02:31,460 --> 00:02:35,550
+Ale celem tego programu będzie wykorzystanie naszego doświadczenia i
+
+38
+00:02:35,550 --> 00:02:37,110
+intuicji, aby wybrać pomysł.
+
+39
+00:02:38,250 --> 00:02:41,340
+I proszę pamiętać, że setki lub
+
+40
+00:02:41,340 --> 00:02:44,510
+tysiące ludzi również pójdą do tego programu.
+
+41
+00:02:44,510 --> 00:02:46,990
+Jeśli chcesz zachować poufność swojego pomysłu,
+
+42
+00:02:46,990 --> 00:02:51,970
+możesz wybrać pomysł na praktykę do wykorzystania podczas kursu.
+
+43
+00:02:51,970 --> 00:02:52,870
+Zostawimy tę decyzję tobie.
+
+44
+00:02:54,608 --> 00:02:57,746
+W kroku 2 wspólnie zbudujemy model,
+
+45
+00:02:57,746 --> 00:03:03,630
+używając płótna modelu biznesowego i jego dziewięciu elementów konstrukcyjnych jako naszego przewodnika.
+
+46
+00:03:03,630 --> 00:03:09,100
+Jak wspomniano wcześniej, jest to Twój główny projekt.
+
+47
+00:03:09,100 --> 00:03:13,590
+Wreszcie, w kroku 3, użyjemy płótna modelu biznesowego, aby
+
+48
+00:03:13,590 --> 00:03:18,180
+opowiedzieć historię, dlaczego nasz pomysł jest ważny.
+
+49
+00:03:18,180 --> 00:03:20,790
+Jak pomysł zostanie zrealizowany.
+
+50
+00:03:20,790 --> 00:03:26,750
+I jakich zasobów będziemy potrzebować, aby przekształcić nasz nowy pomysł w dochodowy biznes.
+
+51
+00:03:29,350 --> 00:03:31,930
+Okej, pokrótce podkreślmy dziewięć bloków konstrukcyjnych.
+
+52
+00:03:36,050 --> 00:03:41,200
+Eksperci od modeli biznesowych zalecają, abyśmy zaczęli od segmentów klientów.
+
+53
+00:03:41,200 --> 00:03:45,220
+Więc razem zidentyfikujemy i podniesiemy segmenty klientów.
+
+54
+00:03:45,220 --> 00:03:48,710
+Zazwyczaj wahają się od pięciu do siedmiu segmentów.
+
+55
+00:03:48,710 --> 00:03:50,750
+Jednak dla celów tego programu
+
+56
+00:03:50,750 --> 00:03:53,930
+zalecam wybranie tylko jednego segmentu klientów.
+
+57
+00:03:53,930 --> 00:03:56,450
+Którego użyjemy do projektu Canvas modelu biznesowego.
+
+58
+00:03:58,160 --> 00:04:01,720
+Blok konstrukcyjny numer 2, propozycje wartości.
+
+59
+00:04:01,720 --> 00:04:05,220
+Najlepiej ukończyć ten blok konstrukcyjny w następnej kolejności.
+
+60
+00:04:05,220 --> 00:04:09,180
+Musimy określić, jaką wartość możemy stworzyć, aby dostarczyć
+
+61
+00:04:09,180 --> 00:04:12,590
+, która będzie najważniejsza dla wybranego przez nas segmentu klientów.
+
+62
+00:04:14,360 --> 00:04:15,670
+Kanały.
+
+63
+00:04:15,670 --> 00:04:18,560
+Będziemy musieli określić, w jaki sposób będziemy się komunikować i
+
+64
+00:04:18,560 --> 00:04:21,469
+dostarczać propozycje wartości do segmentu klientów.
+
+65
+00:04:24,050 --> 00:04:27,980
+Blok konstrukcyjny numer 4, relacje z klientami.
+
+66
+00:04:27,980 --> 00:04:29,750
+Te są krytyczne.
+
+67
+00:04:29,750 --> 00:04:33,480
+Jak najlepiej budować autentyczne relacje z klientami i
+
+68
+00:04:33,480 --> 00:04:37,020
+partnerami strategicznymi, które prowadzą do głębokiego zaufania i głębokiej lojalności.
+
+69
+00:04:39,200 --> 00:04:41,270
+Strumienie przychodów.
+
+70
+00:04:41,270 --> 00:04:45,560
+To właśnie oznacza uchwycenie wartości, którą tworzymy i dostarczamy.
+
+71
+00:04:45,560 --> 00:04:48,460
+Jak zarabiamy rozsądną sumę pieniędzy na nasze wysiłki?
+
+72
+00:04:50,040 --> 00:04:52,830
+Numer bloku konstrukcyjnego 6, Kluczowe zasoby.
+
+73
+00:04:53,830 --> 00:04:57,010
+Ten element składowy koncentruje się na aktywach, których będziemy potrzebować
+
+74
+00:04:57,010 --> 00:04:59,880
+, aby dostarczyć propozycje wartości.
+
+75
+00:04:59,880 --> 00:05:03,300
+Kluczowe zasoby zazwyczaj dzielą się na cztery kategorie:
+
+76
+00:05:03,300 --> 00:05:07,099
+zasoby fizyczne, ludzkie, intelektualne i finansowe.
+
+77
+00:05:09,810 --> 00:05:12,200
+Dalej są kluczowe działania.
+
+78
+00:05:12,200 --> 00:05:17,680
+Są to najważniejsze działania, jakie firma podejmuje, aby skutecznie działać.
+
+79
+00:05:17,680 --> 00:05:21,900
+Działania zazwyczaj obejmują operacje, produkcję, sprzedaż i
+
+80
+00:05:21,900 --> 00:05:24,340
+marketing oraz administrację finansową.
+
+81
+00:05:28,480 --> 00:05:30,240
+Kluczowe partnerstwa.
+
+82
+00:05:30,240 --> 00:05:33,030
+Ten blok konstrukcyjny jest bardzo ważny.
+
+83
+00:05:33,030 --> 00:05:38,270
+Partnerstwa na wiele sposobów stały się kamieniem węgielnym większości modeli biznesowych.
+
+84
+00:05:38,270 --> 00:05:42,059
+Partnerstwa zazwyczaj obejmują strategiczne sojusze między niekonkurencyjnymi,
+
+85
+00:05:43,090 --> 00:05:48,420
+wspólne przedsięwzięcia lub ostatnio współtworzenie wartości z klientami.
+
+86
+00:05:51,010 --> 00:05:54,900
+I ostatnia, ale nie na pewno nie mniej ważna struktura kosztów.
+
+87
+00:05:54,900 --> 00:05:59,190
+Będziemy musieli zidentyfikować wszystkie koszty, które będą związane z tworzeniem i
+
+88
+00:05:59,190 --> 00:06:03,880
+dostarczaniem propozycji wartości dla klienta, które obiecujemy w naszym modelu biznesowym.
+
+89
+00:06:06,793 --> 00:06:11,641
+Ok, teraz porozmawiajmy o zadaniach, które będziesz musiał wykonać w
+
+90
+00:06:11,641 --> 00:06:12,921
+ramach modułu 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Po pierwsze, w obszarze dyskusji zostaniesz poproszony o odpowiedź na pytanie,
+
+92
+00:06:17,710 --> 00:06:22,575
+czego nauczyłem się podczas oglądania animowanego wideo
+
+93
+00:06:22,575 --> 00:06:25,100
+od pomysłu na biznes do modelu biznesowego?
+
+94
+00:06:26,140 --> 00:06:30,410
+Ponownie, ten film nazywa się Od pomysłu biznesowego do modelu biznesowego.
+
+95
+00:06:30,410 --> 00:06:36,850
+W tym filmie, podobnie jak inne z serii sześciu, został wyprodukowany przez firmę
+
+96
+00:06:36,850 --> 00:06:41,800
+i udostępniony nam za pośrednictwem fundacji Copemen.
+
+97
+00:06:41,800 --> 00:06:44,650
+Być może już ukończyłeś to zadanie.
+
+98
+00:06:44,650 --> 00:06:48,120
+Jeśli nie, cofnij się o krok, obejrzyj ten film i
+
+99
+00:06:48,120 --> 00:06:49,500
+odpowiedz na pytanie, czego się nauczyłem.
+
+100
+00:06:50,870 --> 00:06:57,110
+Następnie Twoim zadaniem jest zajęcie się tym, co nazywam zadaniami aplikacji.
+
+101
+00:06:57,110 --> 00:07:00,810
+Zadanie numer 1 ma na celu zidentyfikowanie twojego wyzwania.
+
+102
+00:07:00,810 --> 00:07:03,260
+Jakim wyzwaniem lub problemem chcesz się zająć?
+
+103
+00:07:04,390 --> 00:07:08,840
+Ważne jest, aby pamiętać, że badania mówią nam
+
+104
+00:07:08,840 --> 00:07:11,460
+, że przedsiębiorcy i
+
+105
+00:07:11,460 --> 00:07:16,870
+innowatorzy odnoszący największe sukcesy na świecie zazwyczaj wybierają wyzwanie, do którego mają głęboką pasję.
+
+106
+00:07:16,870 --> 00:07:19,710
+Więc możesz pomyśleć o tym na tym etapie, może nawet
+
+107
+00:07:19,710 --> 00:07:24,180
+nacisnąć przycisk pauzy i zastanowić się przez kilka minut, w co naprawdę wierzysz?
+
+108
+00:07:24,180 --> 00:07:26,280
+Jakie wyzwanie naprawdę Cię pasjonuje?
+
+109
+00:07:29,010 --> 00:07:31,310
+Kiedy skończysz z tym zadaniem.
+
+110
+00:07:31,310 --> 00:07:35,260
+Zadanie numer 2 polega na napisaniu oświadczenia o wyzwaniu.
+
+111
+00:07:36,710 --> 00:07:42,130
+Twoim obowiązkiem jest napisanie zwięzłego jednozdaniowego oświadczenia o wyzwaniu
+
+112
+00:07:42,130 --> 00:07:45,210
+, które poprowadzi Cię podczas konstruowania płótna modelu biznesowego.
+
+113
+00:07:46,540 --> 00:07:49,269
+Jak wcześniej zalecałem dla celów tego kursu.
+
+114
+00:07:50,410 --> 00:07:53,930
+Poleciłbym, aby sformułować oświadczenie o wyzwaniu
+
+115
+00:07:53,930 --> 00:07:54,950
+jako pytanie, na przykład jak możemy?
+
+116
+00:07:54,950 --> 00:07:58,420
+I podam wam przykład na następnym slajdzie.
+
+117
+00:08:00,490 --> 00:08:04,420
+A następnie zadanie numer 3 ma na celu zidentyfikowanie twojego pomysłu lub rozwiązania
+
+118
+00:08:04,420 --> 00:08:05,500
+prototypowego.
+
+119
+00:08:05,500 --> 00:08:09,900
+Na potrzeby tego kursu, teraz skorzystaj ze swojego doświadczenia i
+
+120
+00:08:09,900 --> 00:08:12,619
+intuicji, aby wybrać wstępny pomysł lub rozwiązanie.
+
+121
+00:08:13,830 --> 00:08:17,970
+Jednak, jak większość przedsiębiorców wie, w prawdziwym świecie zazwyczaj spędzasz
+
+122
+00:08:17,970 --> 00:08:22,750
+dużo czasu na głębokiej pracy odkrywczej, zanim wybierzesz swój pomysł.
+
+123
+00:08:22,750 --> 00:08:24,220
+Ale na potrzeby tego kursu
+
+124
+00:08:24,220 --> 00:08:26,630
+po prostu wybierzesz pomysł, który Twoim zdaniem będzie działał najlepiej.
+
+125
+00:08:33,360 --> 00:08:37,855
+Ponieważ musisz ukończyć projekt w ramach tego kursu coursera,
+
+126
+00:08:37,855 --> 00:08:41,340
+pomyślałem, że byłoby sprawiedliwe, gdybym również ukończył projekt.
+
+127
+00:08:42,980 --> 00:08:46,190
+Jak wspomniałem w filmie wprowadzającym,
+
+128
+00:08:46,190 --> 00:08:51,210
+Kennesaw State University, w którym pracuję, ma 34 000 studentów i
+
+129
+00:08:51,210 --> 00:08:54,470
+jesteśmy jednym z najszybciej rozwijających się uniwersytetów w Stanach Zjednoczonych.
+
+130
+00:08:56,350 --> 00:08:58,520
+Czym się pasjonujemy?
+
+131
+00:09:04,120 --> 00:09:04,930
+Jesteśmy pasjonatami dostarczania studentom praktycznej wiedzy i umiejętności gotowych do pracy.
+
+132
+00:09:06,790 --> 00:09:07,720
+Jakie jest nasze wyzwanie?
+
+133
+00:09:08,980 --> 00:09:13,729
+Przy tak wielu studentach i ograniczonej liczbie doradców planowania kariery w kampusie,
+
+134
+00:09:15,020 --> 00:09:20,190
+jak możemy skutecznie pomóc 34 000 studentom
+
+135
+00:09:20,190 --> 00:09:23,220
+każdego roku w znalezieniu pracy i kariery swoich marzeń?
+
+136
+00:09:26,420 --> 00:09:28,410
+Jaki jest nasz wstępny pomysł?
+
+137
+00:09:29,800 --> 00:09:34,990
+Jest nasz zespół, który chce opracować program gotowości do kariery, który dostarcza
+
+138
+00:09:34,990 --> 00:09:40,190
+potwierdzoną badaniami wiedzę i umiejętności planowania kariery za pomocą innowacyjnej
+
+139
+00:09:40,190 --> 00:09:46,070
+platformy grywalizacji, która obejmuje również dostęp do trenerów kariery.
+
+140
+00:09:46,070 --> 00:09:47,400
+To jest nasz wstępny pomysł.
+
+141
+00:09:49,960 --> 00:09:52,560
+Dobra, teraz twoja kolej.
+
+142
+00:09:52,560 --> 00:09:56,550
+W następnej sekcji zwanej recenzją, Twoim zadaniem jest
+
+143
+00:09:56,550 --> 00:10:00,850
+napisanie oświadczenia o wyzwaniu i pamiętaj, że w ramach tego programu
+
+144
+00:10:00,850 --> 00:10:03,440
+Twoje oświadczenie o wyzwaniu będzie dostępne do wzajemnej oceny.
+
+145
+00:10:04,570 --> 00:10:09,235
+Powodzenia, a spotkamy się ponownie na początku modułu 2.

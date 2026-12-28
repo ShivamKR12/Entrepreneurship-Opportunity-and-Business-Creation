@@ -1,0 +1,99 @@
+Welcome back. You
+just watched part of a design critique
+session. What did you think? I hope you're able to
+learn how UX designers like me present work
+and receive feedback. You also got a chance to
+observe how reviewers provide feedback in this
+critique session format. In this video, we'll discuss what happens after a design
+critique session. If you are the
+presenter, like I was, it's time to process all of
+the feedback from reviewers. The goal is to decide which suggestions to
+incorporate or not, and work on generating
+action items. Start by reviewing
+the notes that you or a notetaker took during
+the critique session. As you review the notes, it's also helpful to
+take some time to really think about the
+feedback you received. Ask yourself, how can I synthesize the feedback from
+the design critique session? Then, what feedback
+do I want to take action on to improve my designs
+or the user experience? So let's evaluate the
+feedback I received and identify some actions I might want to take
+to improve my work. As we go along, I might also
+think of some follow-up questions for the reviewers to clarify the feedback
+they provided. I'm going to pull up the
+designs I presented to Shabi and Salvador
+on the schedule a dog walker user flow. I'm also going to
+review my notes to remind myself of the
+feedback they provided. One thing to keep in mind, since there were
+only two reviewers in this critique session, there's less synthesis
+that I need to do. Remember when you synthesized
+participant feedback from the usability study in
+an earlier course with Jason? In the same way, if you have multiple reviewers in a large
+design critique session, you will probably
+need to synthesize that feedback and
+identify themes. In this case, since I
+only have two reviewers, I'll get started with
+the first note I took. Oh yes, I remember this one. Shabi recommended changing
+the wording of the question the user is asked when choosing
+which dog will be walked. This feedback from
+Shabi wasn't supported by any specific
+design principles. Shabi also didn't explain how changing
+this question would impact the user experience or the functionality of the app. With this in mind, I'm
+going to interpret this piece of feedback as a suggestion that's nice to have, but not something I must fix. So for this piece of feedback, I'm going to say there's
+no action needed. Now, let's move on to the next piece of
+feedback in my notes. This one's from Salvador, about the same part
+of the design. Salvador shared a useful
+perspective about users who have dogs with different
+walking schedules or need to go for a walk alone. To figure out if I should
+implement the suggestion, I'll need to talk to
+the product manager and my teammate in operations. Their insights about whether
+or not this option is practical will help guide any
+iterations of the design. Keep in mind, this happens a lot during critique sessions. You might get feedback that impacts more than
+just the design. So the action item here is to email the product manager
+I work with in order to set up a meeting and determine
+if this is a change we want to implement.
+On to the next one. Salvador asked what
+the experience would entail if the user
+has only one dog. Salvador's question is
+useful because it's user-centered and aimed at creating options for
+a possible solution. We expect the app to support
+users with one or more dogs, so I probably need to
+create more screens to understand the user flow
+for single dog owners. I'll take an action item
+to create more screens for the dog selection
+part of the user flow. Let's go on to the next point I recorded during the
+critique session. Salvador asked about
+the different sizes of the call-to-action buttons. I'll use this as an
+opportunity to check the size specifications
+of my mockups in Figma. In this case, there are two
+actions I need to take. First, I want to check all of my mockups to make sure the buttons are the
+same height and width. Second, I will review
+the placement of the buttons across all of
+the screens I've created. Onto the next piece of feedback. Shabi had two comments. To address this feedback, I'll need to spend some time iterating on the icon design and the accompanying
+text labels that are shown across the
+top of the screen. This is also a place where
+I have a follow-up question for Shabi to clarify the
+feedback she provided. I want to ask if she meant
+simplifying the colors of the icons or the text labels
+beneath the icons or both. The next piece of
+feedback I wrote down was from Shabi, too. It was about the
+shade of orange I used in the call-
+to-action buttons. She asked whether or not
+the color is accessible. This is really
+important feedback. I need to make sure
+that my designs work for all users with
+various abilities. Based on this feedback, I need to check if
+the color contrast passes accessibility standards. If the orange on the white
+background is not accessible, I will need to change the
+color of the buttons and icons that I used throughout
+the booking flow. For example, I might need to change to a darker
+shade of orange. All right, those are all of the notes I captured from
+the design critique session. These are just a few examples
+of the many types of interactions that
+can happen between reviewers and the designer
+who was presenting. Over time, you'll gain more and more confidence with the process of receiving
+or giving feedback. You'll also develop more
+strategies about how to take useful feedback and generate action items to keep
+improving your design. Coming up, we'll cover some of the steps
+involved in integrating these action items into your mockups in Figma.
+Meet you there.

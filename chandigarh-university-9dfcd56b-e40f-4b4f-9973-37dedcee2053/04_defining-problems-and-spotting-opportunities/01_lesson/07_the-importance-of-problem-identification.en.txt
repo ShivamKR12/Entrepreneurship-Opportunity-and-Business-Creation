@@ -1,0 +1,105 @@
+The success of a project often depends on the ability to
+pinpoint the right problem. Albert Einstein remarked, given one hour to
+save the world, I would spend 59 minutes
+defining the problem. To solve a problem in a
+fast-paced business scenario, how would you use the hour? A common first reaction to a problem is to jump
+to conclusions and attempt to fix the symptoms rather than focusing
+on the root cause. When you have a
+blister on your foot, do you stick a band-aid on it or change your shoes for
+more comfortable ones? The shoes are the problem
+you need to address. The blister is just a symptom. Swapping to different shoes
+results in no more blisters. Let's look at two examples of misidentifying a
+business problem and consider how a misdiagnosis can lead to a cascade of issues, including wasted resources,
+misplaced efforts, and ultimately the
+failure of a project. First, consider a scenario where a large pharmaceutical company struggles with a decline
+in employee productivity, resulting in a drug
+approval process taking longer and
+longer to complete. A first reaction
+might be to assume that automating the process by creating an online submission of drug documentation will speed
+up the processing time. However, a skilled business
+analyst could uncover that the root issue lies not in the productivity of individuals
+or the process itself, but in the quality
+of documentation and the excessive checks required to collect the necessary
+information. The solution could
+involve creating a standardized template for
+drug documentation to ensure consistency and completeness
+and conducting workshops to train employees on how to accurately fill
+out these templates. Without the intervention of the business analyst,
+in this case, the organization might invest time and money on
+automation updates. That incorrect focus does not address the real
+issue and diverts resources that could
+be used to improve documentation and reduce
+excessive checks. For the second example, let's consider an actual
+project from 1971. In collaboration with the
+Norwegian government, the World Bank embarked on a project to improve the
+lives of the Turkana people, a semi-nomadic tribe living
+around Lake Turkana in Kenya. The idea of the project was
+for the Turkana fishermen to catch lake fish called
+Nile perch and tilapia. They would then sell the
+frozen fish in Kenya cities and also export their catch
+to other African countries. The frozen fish
+scheme was developed by Norwegian
+consultants who learned that local fishermen
+caught these fish in Ferguson's Gulf and
+nearby Lake Turkana Cove. An investment of $22 million constructed a large
+fish processing plant. The expected results of the project was that
+jobs created through fishing and fish
+processing would increase incomes and
+reduce local poverty. Seems like a great initiative? No. The project was
+a colossal failure. The fish processing plant closed down shortly
+after the completion, rendering the substantial
+investment worthless. The project focused on
+fixing local poverty, a symptom, not the core problem. The Turkana were a
+semi-nomadic people. They fed primarily
+on milk and meat of their cattle and
+seldom on fish. Fishing was considered
+a derogatory vocation. While some local
+fishermen caught fish in Ferguson's Gulf, these were only
+the Turkana locals who didn't own any cattle. A further unforeseen issue was that the fish freezing plant required more electricity than was available in the
+whole Turkana district, and due to the high
+refrigeration costs, nobody could afford to
+buy the frozen fish. The implementation
+of the project also had other even more
+severe repercussions. The well meaning
+consultants brought many of the Turkana
+people to the lakeshore, gave them boats, and
+taught them how to fish. With the failure of the project, those people were left
+without the means to support themselves and had to turn
+to food aid to survive. The project not only wasted
+a substantial sum of money, but it made the situation worse. Had a thorough problem
+analysis been conducted, engaging all the
+concerned parties, the project would never have
+been considered viable. Digging deeper into
+the situation and investigating the
+feasibility of the solution would have indicated
+that the fishing was seasonal and unsustainable
+in the long term, the refrigeration plant
+was uneconomical to run, and the idea of getting
+a semi-nomadic tribe to take up fishing was not
+a practical possibility. The team could have avoided squandering millions
+on a solution conflicting with
+the cultural and economic dynamics of
+the Turkana people. These two examples illustrate the potential consequences
+of misidentifying problems. Whether you are dealing
+with the intricacies of declining productivity or learning from historical
+failures like Turkana project, the
+message is clear. Accurate problem identification
+and engagement of all concerned parties early in the project are key
+responsibilities of the business analyst. Embarking on a project without a proper problem definition is like going on a
+journey without a map. You may reach a destination and discover that you are
+in the wrong place. The mistakes made with the frozen fish project are
+too numerous to mention. If the analysts explored in more depth how Turkana people
+lived and their perception of fishing as their way
+of life and challenged the assumptions
+of the World Bank that poverty was
+the core problem, the project would have had
+a very different outcome. In conclusion, engaging with all relevant parties,
+asking probing questions, and challenging
+assumptions allow the business analysts to gain insights from different
+perspectives, uncover hidden challenges, and understand the
+intricate dynamics of the business environment. This thorough analysis ensures
+that preconceived notions or limited viewpoints do not
+skew identified problems. It also serves as a
+bedrock for proposing solutions that are not
+just superficial fixes, but the right solutions that
+address the right problems.

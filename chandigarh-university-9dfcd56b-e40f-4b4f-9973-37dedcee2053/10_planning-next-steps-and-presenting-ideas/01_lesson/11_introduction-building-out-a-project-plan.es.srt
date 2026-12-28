@@ -1,0 +1,231 @@
+1
+00:00:00,320 --> 00:00:03,465
+Bienvenido de nuevo. Hasta ahora,
+
+2
+00:00:03,465 --> 00:00:05,400
+deberías haber completado una carta de proyecto
+
+3
+00:00:05,400 --> 00:00:07,590
+para el lanzamiento de Sauce and Spoon en tabletas.
+
+4
+00:00:07,590 --> 00:00:09,330
+La carta del proyecto le ayuda a
+
+5
+00:00:09,330 --> 00:00:11,490
+organizar la información vital del proyecto,
+
+6
+00:00:11,490 --> 00:00:14,399
+crear un framework para el trabajo que debe realizarse
+
+7
+00:00:14,399 --> 00:00:17,460
+y comunicar esos detalles a las personas necesarias.
+
+8
+00:00:17,460 --> 00:00:20,639
+Una vez que se haya creado y confirmado la carta del proyecto, la
+
+9
+00:00:20,639 --> 00:00:23,640
+utilizarás para iniciar la etapa de planificación del proyecto.
+
+10
+00:00:23,640 --> 00:00:25,545
+En las próximas actividades,
+
+11
+00:00:25,545 --> 00:00:27,990
+pasaremos de la fase de inicio del
+
+12
+00:00:27,990 --> 00:00:30,825
+ciclo de vida del proyecto a la fase de planificación.
+
+13
+00:00:30,825 --> 00:00:32,730
+Aquí, pondrás tus conocimientos y
+
+14
+00:00:32,730 --> 00:00:34,650
+habilidades a trabajar en un plan de proyecto,
+
+15
+00:00:34,650 --> 00:00:36,240
+que es el artefacto central que
+
+16
+00:00:36,240 --> 00:00:39,105
+construye un gerente de proyecto durante la fase de planificación.
+
+17
+00:00:39,105 --> 00:00:42,320
+La mayoría de los proyectos capturan los requisitos de este artefacto.
+
+18
+00:00:42,320 --> 00:00:44,990
+El plan de proyecto que construyas para Sauce and Spoon será
+
+19
+00:00:44,990 --> 00:00:47,734
+una parte fundamental de tu cartera de gestión de proyectos.
+
+20
+00:00:47,734 --> 00:00:49,820
+Demostrará tu capacidad para dividir
+
+21
+00:00:49,820 --> 00:00:53,750
+un proyecto grande en un conjunto de tareas más pequeñas y alcanzables.
+
+22
+00:00:53,750 --> 00:00:55,415
+Antes de empezar,
+
+23
+00:00:55,415 --> 00:00:57,580
+revisemos el escenario del proyecto.
+
+24
+00:00:57,580 --> 00:00:59,420
+Sauce and Spoon es una
+
+25
+00:00:59,420 --> 00:01:02,330
+cadena de restaurantes pequeña pero en crecimiento con cinco ubicaciones.
+
+26
+00:01:02,330 --> 00:01:03,890
+Contrataron a Peta como su
+
+27
+00:01:03,890 --> 00:01:05,960
+primer director de proyectos interno para lanzar
+
+28
+00:01:05,960 --> 00:01:08,660
+el proyecto piloto de menús para tabletas de sobremesa
+
+29
+00:01:08,660 --> 00:01:10,400
+en dos de sus ubicaciones.
+
+30
+00:01:10,400 --> 00:01:12,800
+A lo largo del curso, observarás a Peta mientras
+
+31
+00:01:12,800 --> 00:01:14,930
+trabaja para completar este proyecto dentro del alcance,
+
+32
+00:01:14,930 --> 00:01:16,820
+a tiempo y dentro del presupuesto.
+
+33
+00:01:16,820 --> 00:01:19,100
+Creará documentos de gestión de proyectos
+
+34
+00:01:19,100 --> 00:01:20,390
+en función del escenario,
+
+35
+00:01:20,390 --> 00:01:23,180
+tal como lo haría si fuera el director del proyecto.
+
+36
+00:01:23,180 --> 00:01:25,445
+A medida que vaya leyendo estos materiales,
+
+37
+00:01:25,445 --> 00:01:27,200
+es posible que desee tomar notas sobre
+
+38
+00:01:27,200 --> 00:01:28,730
+los detalles del proyecto para
+
+39
+00:01:28,730 --> 00:01:30,515
+completar algunas de las actividades.
+
+40
+00:01:30,515 --> 00:01:32,885
+Los documentos de gestión de proyectos que crees
+
+41
+00:01:32,885 --> 00:01:34,550
+te ayudarán a practicar tus habilidades
+
+42
+00:01:34,550 --> 00:01:37,010
+aplicándolas a un escenario del mundo real.
+
+43
+00:01:37,010 --> 00:01:39,260
+Estos documentos también le proporcionarán
+
+44
+00:01:39,260 --> 00:01:42,830
+un portafolio con el que hablar durante una futura entrevista de trabajo.
+
+45
+00:01:42,830 --> 00:01:45,049
+En el siguiente grupo de actividades,
+
+46
+00:01:45,049 --> 00:01:46,790
+analizará las conversaciones, los
+
+47
+00:01:46,790 --> 00:01:48,260
+correos electrónicos y otras formas de
+
+48
+00:01:48,260 --> 00:01:50,900
+documentación para elaborar un plan de proyecto.
+
+49
+00:01:50,900 --> 00:01:52,415
+A medida que avances,
+
+50
+00:01:52,415 --> 00:01:53,780
+identificarás las tareas y los
+
+51
+00:01:53,780 --> 00:01:56,765
+hitos del lanzamiento de Sauce and Spoon para tabletas.
+
+52
+00:01:56,765 --> 00:01:58,400
+También demostrarás
+
+53
+00:01:58,400 --> 00:02:00,470
+técnicas de comunicación eficaces,
+
+54
+00:02:00,470 --> 00:02:03,680
+como hacer las preguntas correctas y practicar la empatía,
+
+55
+00:02:03,680 --> 00:02:05,390
+lo que te ayudará a hacer
+
+56
+00:02:05,390 --> 00:02:07,340
+estimaciones precisas del tiempo para cada tarea.
+
+57
+00:02:07,340 --> 00:02:08,930
+¿Estás listo para empezar?
+
+58
+00:02:08,930 --> 00:02:11,400
+Nos vemos en el siguiente vídeo.

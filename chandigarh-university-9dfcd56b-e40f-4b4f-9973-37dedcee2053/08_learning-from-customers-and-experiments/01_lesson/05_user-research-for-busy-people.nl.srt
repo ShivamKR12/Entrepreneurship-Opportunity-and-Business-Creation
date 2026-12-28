@@ -1,0 +1,503 @@
+1
+00:00:00,740 --> 00:00:04,627
+We hebben het gehad over het belang van goede gebruikersverhalen,
+
+2
+00:00:04,627 --> 00:00:09,560
+zowel als het bieden van een kwalitatief ankerpunt voor je werk met een flexibel team.
+
+3
+00:00:09,560 --> 00:00:14,134
+En als een soort signaal om het uit te roepen, als je echt niet genoeg weet om
+
+4
+00:00:14,134 --> 00:00:18,134
+iets te gaan bouwen en je gewoon wat
+
+5
+00:00:18,134 --> 00:00:21,789
+tijd moet besteden aan het ontdekken van je gebruikers.
+
+6
+00:00:21,789 --> 00:00:24,141
+En we hebben specifiek gesproken over hoe
+
+7
+00:00:24,141 --> 00:00:28,220
+elk gebruikersverhaal moet teruggaan naar een persoonlijkheid en een taak die moet worden uitgevoerd.
+
+8
+00:00:28,220 --> 00:00:32,775
+Iedereen zou deze
+
+9
+00:00:34,492 --> 00:00:38,610
+toetsbare beloning moeten krijgen waarvan we weten dat deze belangrijk is voor de klant vanwege onze propositie en vanwege onze relatie met een van hun uit te voeren taken.
+
+10
+00:00:38,610 --> 00:00:39,915
+Dus geen probleem, toch?
+
+11
+00:00:39,915 --> 00:00:40,731
+Je gaat er gewoon vandoor en doet dat.
+
+12
+00:00:40,731 --> 00:00:43,941
+Nou, de meesten van ons vinden dat het
+
+13
+00:00:43,941 --> 00:00:48,640
+altijd moeilijk is om tijd te vinden om onderzoek te doen, zelfs als we een eenmanszaak zijn of bij een bedrijf met 100.000 mensen werken.
+
+14
+00:00:48,640 --> 00:00:53,131
+U zult bijvoorbeeld van uw belanghebbenden dit soort dingen horen.
+
+15
+00:00:53,131 --> 00:00:55,930
+Nou, dat zou geweldig zijn, maar we hebben nu gewoon geen tijd.
+
+16
+00:00:55,930 --> 00:01:00,714
+Ik denk dat we al wat clipart hebben en wat persona's hebben gemaakt.
+
+17
+00:01:00,714 --> 00:01:02,338
+We moeten dit gewoon voor elkaar krijgen.
+
+18
+00:01:02,338 --> 00:01:05,372
+We willen er geen wetenschappelijk project van maken.
+
+19
+00:01:05,372 --> 00:01:08,936
+En daar zitten volkomen legitieme gevoelens achter.
+
+20
+00:01:08,936 --> 00:01:13,666
+Ze hadden waarschijnlijk slechte ervaringen met onderzoek dat economisch niet erg
+
+21
+00:01:13,666 --> 00:01:18,059
+relevant was, dat niet goed werd gedaan, dat misschien van tevoren groot onderzoek was.
+
+22
+00:01:18,059 --> 00:01:22,182
+En ze zijn een beetje schuw voor wapens, dat is wat je waarschijnlijk zult vinden.
+
+23
+00:01:22,182 --> 00:01:26,087
+Toch zijn de statistieken niet in ons voordeel, als we denken dat veel van
+
+24
+00:01:26,087 --> 00:01:30,090
+de verspilling gebeurt omdat we niet genoeg weten over de gebruiker. Ervan
+
+25
+00:01:30,090 --> 00:01:34,610
+uitgaande dat we het eens zijn met dit idee dat we net genoeg
+
+26
+00:01:34,610 --> 00:01:38,855
+werk moeten doen om ervoor te zorgen dat we weten dat iets belangrijk is voor de gebruiker voordat we
+
+27
+00:01:38,855 --> 00:01:42,500
+geometrisch meer tijd en geld besteden aan het bouwen ervan in software.
+
+28
+00:01:42,500 --> 00:01:47,478
+Nou, laten we het wat meer hebben over deze onderzoeksmethoden
+
+29
+00:01:47,478 --> 00:01:49,659
+binnen continuous design.
+
+30
+00:01:49,659 --> 00:01:54,542
+We hebben gesproken, er zijn drie belangrijke, eigenlijk waar we het
+
+31
+00:01:54,542 --> 00:01:58,529
+tot nu toe over hebben gehad en waar we ons in deze specifieke cursus op concentreren, is de
+
+32
+00:01:58,529 --> 00:02:02,856
+vraag hoe we uitgaan en onderwerpinterviews doen waarbij we een onderwerp hebben,
+
+33
+00:02:02,856 --> 00:02:06,340
+we screenen en we doen deze onderwerpinterviews.
+
+34
+00:02:06,340 --> 00:02:07,880
+We vroegen hen bijvoorbeeld:
+
+35
+00:02:07,880 --> 00:02:12,010
+wat zijn de drie moeilijkste dingen bij het voltooien van deze HVAC-reparaties?
+
+36
+00:02:12,010 --> 00:02:13,970
+We zeggen niets anders, we vertellen het ze niet.
+
+37
+00:02:13,970 --> 00:02:16,679
+We zouden ze niet per se vertellen dat we aan software werken en
+
+38
+00:02:16,679 --> 00:02:19,191
+we zien wat we horen, dat is het instrument waarover je leert.
+
+39
+00:02:19,191 --> 00:02:22,911
+Dat is het instrument dat we hiervoor gebruiken en daar maak je niet veel om.
+
+40
+00:02:22,911 --> 00:02:24,631
+Je kunt er een middag over doen, je kunt er een dag over doen.
+
+41
+00:02:24,631 --> 00:02:27,024
+Het hoeft geen sprint van een week te zijn.
+
+42
+00:02:27,024 --> 00:02:29,501
+En je moet dit echter als een hypothese behandelen.
+
+43
+00:02:29,501 --> 00:02:33,230
+Het is niet zo dat je een personage maakt en het is alsof je een cementbasis legt.
+
+44
+00:02:33,230 --> 00:02:36,667
+Het is een troef die antwoord geeft op vragen die je toen had.
+
+45
+00:02:36,667 --> 00:02:41,019
+En het is volkomen normaal en volkomen voorspelbaar dat je in
+
+46
+00:02:41,019 --> 00:02:44,091
+een situatie terechtkomt waarin dat onderzoek en de personages die je hebt
+
+47
+00:02:44,091 --> 00:02:48,451
+gemaakt geen antwoord geven op de vragen die je op dit moment hebt en dat is prima.
+
+48
+00:02:48,451 --> 00:02:50,680
+Het is gewoon een signaal dat je ze moet gaan opfrissen.
+
+49
+00:02:50,680 --> 00:02:54,186
+Ga die antwoorden halen waarvan je nu weet dat je ze nodig hebt.
+
+50
+00:02:54,186 --> 00:02:58,072
+Hier zullen we even kort samenvatten met de vraaghypothese die we zeggen:
+
+51
+00:02:58,072 --> 00:03:00,540
+hebben we bewijs dat de persona dit wil?
+
+52
+00:03:00,540 --> 00:03:03,980
+Hoe gebruiken we MVP's en de tools van lean startup om dat te doen?
+
+53
+00:03:03,980 --> 00:03:06,567
+Dat is iets waar we in
+
+54
+00:03:06,567 --> 00:03:10,598
+de volgende cursus over de specialisatie hypothesegedreven ontwikkeling en
+
+55
+00:03:10,598 --> 00:03:12,778
+de cursus daarna, agile analytics, nog veel meer tijd aan zullen besteden.
+
+56
+00:03:12,778 --> 00:03:16,636
+Maar wat we in wezen doen, is experimenten maken waarbij
+
+57
+00:03:16,636 --> 00:03:18,318
+de gebruiker een keuze krijgt en
+
+58
+00:03:18,318 --> 00:03:22,396
+ze de keuze maken dat ze geïnteresseerd zijn in die propositie.
+
+59
+00:03:22,396 --> 00:03:25,182
+Ik zal je daar zo meteen een voorbeeld en een tegenvoorbeeld van laten zien.
+
+60
+00:03:25,182 --> 00:03:29,803
+En tot slot hebben we deze bruikbaarheidshypothese waarbij we
+
+61
+00:03:29,803 --> 00:03:34,370
+bruikbaarheidstests voor één proefpersoon uitvoeren, we ons geen zorgen maken over het juiste probleem.
+
+62
+00:03:34,370 --> 00:03:35,890
+We maken ons geen zorgen over de vraag.
+
+63
+00:03:35,890 --> 00:03:39,211
+We zijn specifiek gericht op het beantwoorden van de vraag of
+
+64
+00:03:39,211 --> 00:03:40,973
+de gebruiker deze software kan gebruiken.
+
+65
+00:03:40,973 --> 00:03:44,753
+Al deze dingen tijdens de specialisatie leer je
+
+66
+00:03:44,753 --> 00:03:48,473
+in een middag hoe je dat moet doen en je kunt genoeg oefenen waarbij je
+
+67
+00:03:48,473 --> 00:03:51,806
+net genoeg onderzoek kunt doen om de vragen die je hebt te beantwoorden.
+
+68
+00:03:51,806 --> 00:03:54,767
+En ik hoop dat je je op je gemak
+
+69
+00:03:54,767 --> 00:03:59,479
+voelt met die gewoonte en dat je je op je gemak voelt met het idee
+
+70
+00:03:59,479 --> 00:04:03,810
+dat goed ontwerponderzoek en goede klantontdekking niet iets zijn dat elke mogelijke vraag kan beantwoorden.
+
+71
+00:04:03,810 --> 00:04:07,608
+Het is iets dat net genoeg onderzoek is om de vragen te beantwoorden die op
+
+72
+00:04:07,608 --> 00:04:08,140
+dit moment belangrijk voor je zijn.
+
+73
+00:04:08,140 --> 00:04:11,040
+Meer is te veel, minder is te weinig.
+
+74
+00:04:11,040 --> 00:04:15,483
+Dit is een heel interessant verhaal, Phillips had een focusgroep, geloof ik,
+
+75
+00:04:15,483 --> 00:04:19,591
+waar ze jonge mensen hadden en je kijkt naar hun nieuwe boombox-ontwerpen.
+
+76
+00:04:19,591 --> 00:04:23,217
+En ze hadden een nieuwe gele die ze wilden maken met de vraag, hé,
+
+77
+00:04:23,217 --> 00:04:25,340
+vinden jullie deze gele leuk?
+
+78
+00:04:25,340 --> 00:04:28,285
+En ze zeiden natuurlijk allemaal ja, dat klinkt geweldig.
+
+79
+00:04:28,285 --> 00:04:31,289
+Ik heb nu 30 dollar om hieraan mee te doen en
+
+80
+00:04:31,289 --> 00:04:35,306
+ik ga naar huis om te kijken naar wat jonge mensen tegenwoordig op tv kijken.
+
+81
+00:04:35,306 --> 00:04:38,974
+Wat ze echter ontdekten was dat ze hen ook een boombox aanboden, ze konden
+
+82
+00:04:38,974 --> 00:04:42,951
+er zelfs een meenemen op weg naar buiten, best interessant en weet je wat er is gebeurd?
+
+83
+00:04:44,340 --> 00:04:45,890
+Ze hebben allemaal de zwarte boombox meegenomen.
+
+84
+00:04:45,890 --> 00:04:47,215
+Dus waarom is dat?
+
+85
+00:04:47,215 --> 00:04:50,131
+Was het dat ze, waarom hebben ze gelogen tegen deze moderator?
+
+86
+00:04:50,131 --> 00:04:55,723
+Welnu, dit is de reden waarom als we naar deze verschillende onderzoeksmethoden kijken,
+
+87
+00:04:55,723 --> 00:05:00,250
+er een verschil is tussen wat we hier doen en wat we hier doen.
+
+88
+00:05:00,250 --> 00:05:04,040
+Als we gewoon de proefpersoon zouden gaan interviewen en de proefpersoon zouden kunnen vragen,
+
+89
+00:05:04,040 --> 00:05:07,830
+nu we uw problemen begrijpen, zou u er dan een willen kopen en
+
+90
+00:05:07,830 --> 00:05:09,054
+een betrouwbaar antwoord krijgen.
+
+91
+00:05:09,054 --> 00:05:12,230
+Dat zou echt veel beter zijn, maar dat kunnen we niet doen.
+
+92
+00:05:12,230 --> 00:05:17,780
+En dus laat dit soort gele boombox-verhaal ons zien waarom we die dingen moeten doen.
+
+93
+00:05:17,780 --> 00:05:22,717
+En dus zou ik uw vraaghypothese onderscheiden van het materiaal
+
+94
+00:05:22,717 --> 00:05:26,073
+waarover u nu leert met onderwerpinterviews.
+
+95
+00:05:26,073 --> 00:05:27,932
+Later zal de cursus hierop gericht zijn.
+
+96
+00:05:27,932 --> 00:05:32,223
+Maar één manier is dat we deze vraaghypothesen altijd zo willen formuleren:
+
+97
+00:05:32,223 --> 00:05:36,271
+als we iets voor de persona doen, dan zullen ze op een bepaalde manier reageren.
+
+98
+00:05:36,271 --> 00:05:39,570
+En in plaats van het ze gewoon te vragen, zou je dit als hypothetisch willen zien?
+
+99
+00:05:39,570 --> 00:05:42,001
+We moeten ze een echte keuze bieden en
+
+100
+00:05:42,001 --> 00:05:44,564
+dat kan betekenen dat we een Google AdWords moeten opzetten en
+
+101
+00:05:44,564 --> 00:05:48,131
+kijken of iemand op het internet erop klikt of niet.
+
+102
+00:05:48,131 --> 00:05:50,813
+Het zou in een zakelijke context kunnen betekenen dat je zegt: „Hé, nou,
+
+103
+00:05:50,813 --> 00:05:54,180
+als je denkt dat dit echt belangrijk is, wat denk je dan van het vooruitbetalen
+
+104
+00:05:54,180 --> 00:05:55,810
+van een aantal licenties of zoiets?
+
+105
+00:05:55,810 --> 00:05:59,762
+Maar aan het einde van de cursus zullen we daar meer over leren in hun bronnen, maar
+
+106
+00:05:59,762 --> 00:06:04,025
+het is anders dan het werk dat we hier doen, waarbij we over onderwerpen praten die ook
+
+107
+00:06:04,025 --> 00:06:05,654
+anders zijn dan het werk dat we doen.
+
+108
+00:06:05,654 --> 00:06:07,191
+We doen bruikbaarheidstests,
+
+109
+00:06:07,191 --> 00:06:10,340
+waarover je later in de specialisatie ook meer zult leren.
+
+110
+00:06:10,340 --> 00:06:14,483
+De clou is dus: leer hoe u uw onderzoek kunt concentreren en beantwoord de vragen die u
+
+111
+00:06:14,483 --> 00:06:17,905
+heeft, en erken dat, alleen omdat u eerder onderzoek hebt gedaan,
+
+112
+00:06:17,905 --> 00:06:21,807
+dat niet betekent dat het antwoord zal geven op alle vragen die u ooit zult hebben en
+
+113
+00:06:21,807 --> 00:06:22,728
+dat is normaal.
+
+114
+00:06:22,728 --> 00:06:24,510
+En probeer daar tijd voor vrij te maken.
+
+115
+00:06:24,510 --> 00:06:27,483
+Het hoeft niet per se veel tijd te kosten, vooral niet
+
+116
+00:06:27,483 --> 00:06:29,538
+als je hier meer oefening voor krijgt.
+
+117
+00:06:29,538 --> 00:06:32,057
+En een paar cursusbronnen, als je daar zin in hebt,
+
+118
+00:06:32,057 --> 00:06:34,476
+ik wil hier nu meer over weten en dat is prima.
+
+119
+00:06:34,476 --> 00:06:39,192
+Ten eerste kun je hier een link zien naar een lezing genaamd Just Enough Research van een vrouw
+
+120
+00:06:39,192 --> 00:06:40,430
+genaamd Erika Hall.
+
+121
+00:06:40,430 --> 00:06:43,600
+Het is een uitstekend gesprek, voornamelijk over dit onderwerp.
+
+122
+00:06:43,600 --> 00:06:47,315
+En dan is de tweede link naar het handboek voor klantontdekking dat ik heb
+
+123
+00:06:47,315 --> 00:06:48,041
+gepubliceerd.
+
+124
+00:06:48,041 --> 00:06:51,600
+Dat heeft een soort cheat cheat, een set kookboeken over hoe je deze drie
+
+125
+00:06:51,600 --> 00:06:55,442
+verschillende soorten vragen kunt doen, afhankelijk van waar je je bevindt in dat continue
+
+126
+00:06:55,442 --> 00:06:57,861
+ontwerpproces en welke vragen je op dit moment hebt.

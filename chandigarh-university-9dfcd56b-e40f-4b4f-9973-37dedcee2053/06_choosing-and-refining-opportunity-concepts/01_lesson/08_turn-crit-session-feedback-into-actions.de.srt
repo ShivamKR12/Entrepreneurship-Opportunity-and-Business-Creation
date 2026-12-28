@@ -1,0 +1,563 @@
+1
+00:00:00,410 --> 00:00:03,960
+Willkommen zurück. Sie haben gerade einen Teil
+
+2
+00:00:03,960 --> 00:00:07,120
+einer Designkritiksitzung gesehen. Was hast du gedacht?
+
+3
+00:00:07,120 --> 00:00:09,675
+Ich hoffe, ihr erfahrt, wie UX-Designer
+
+4
+00:00:09,675 --> 00:00:12,660
+wie ich Arbeiten präsentieren und Feedback erhalten.
+
+5
+00:00:12,660 --> 00:00:15,240
+Sie hatten auch die Möglichkeit, zu beobachten, wie Rezensenten
+
+6
+00:00:15,240 --> 00:00:18,315
+in diesem Format der Kritiksitzung Feedback geben.
+
+7
+00:00:18,315 --> 00:00:20,850
+In diesem Video besprechen wir, was
+
+8
+00:00:20,850 --> 00:00:23,325
+nach einer Designkritiksitzung passiert.
+
+9
+00:00:23,325 --> 00:00:25,770
+Wenn Sie wie ich der Vortragender sind,
+
+10
+00:00:25,770 --> 00:00:29,505
+ist es an der Zeit, das gesamte Feedback der Rezensenten zu Prozess.
+
+11
+00:00:29,505 --> 00:00:31,005
+Ziel ist es, zu entscheiden
+
+12
+00:00:31,005 --> 00:00:33,510
+, welche Vorschläge berücksichtigt werden sollen oder nicht,
+
+13
+00:00:33,510 --> 00:00:36,015
+und an der Generierung von Aktionspunkten zu arbeiten.
+
+14
+00:00:36,015 --> 00:00:38,490
+Beginne damit, die Notizen zu überprüfen, die du oder
+
+15
+00:00:38,490 --> 00:00:41,475
+ein Mitredner während der Kritiksitzung gemacht hast.
+
+16
+00:00:41,475 --> 00:00:43,280
+Wenn Sie die Notizen durchgehen,
+
+17
+00:00:43,280 --> 00:00:45,200
+ist es auch hilfreich, sich etwas Zeit zu nehmen, um
+
+18
+00:00:45,200 --> 00:00:47,360
+wirklich über das Feedback nachzudenken, das Sie erhalten haben.
+
+19
+00:00:47,360 --> 00:00:49,550
+Fragen Sie sich, wie kann ich
+
+20
+00:00:49,550 --> 00:00:52,615
+das Feedback aus der Designkritiksitzung zusammenfassen?
+
+21
+00:00:55,370 --> 00:00:58,640
+Auf welches Feedback möchte ich dann reagieren, um meine Designs oder das a) please paraphrase b) if paraphrasing is not possible: Nutzererfahrung c) for Cloud Marketing also: User Experience zu verbessern?
+
+22
+00:00:58,640 --> 00:01:01,805
+Lassen Sie uns also das Feedback, das ich erhalten habe, auswerten
+
+23
+00:01:01,805 --> 00:01:03,440
+und einige Maßnahmen identifizieren, die ich
+
+24
+00:01:03,440 --> 00:01:05,635
+möglicherweise ergreifen möchte, um meine Arbeit zu verbessern. Im
+
+25
+00:01:05,635 --> 00:01:09,110
+Laufe der Zeit denke ich vielleicht auch an einige
+
+26
+00:01:09,110 --> 00:01:10,490
+Folgefragen für die Rezensenten, um das von
+
+27
+00:01:10,490 --> 00:01:12,440
+ihnen gegebene Feedback zu klären.
+
+28
+00:01:12,440 --> 00:01:14,570
+Ich werde die Designs, die ich
+
+29
+00:01:14,570 --> 00:01:16,670
+Sabi und Salvador vorgestellt habe, auf dem Zeitplan
+
+30
+00:01:16,670 --> 00:01:18,595
+eines Dogwalker-Benutzerflusses Aufrufabfolge von Webseiten.
+
+31
+00:01:18,595 --> 00:01:20,990
+Ich werde auch meine Notizen überprüfen, um
+
+32
+00:01:20,990 --> 00:01:23,480
+mich an das Feedback zu erinnern, das sie gegeben haben.
+
+33
+00:01:23,480 --> 00:01:25,700
+Eine Sache, die ich beachten sollte:
+
+34
+00:01:25,700 --> 00:01:27,815
+Da
+
+35
+00:01:27,815 --> 00:01:29,075
+in dieser Kritiksitzung nur zwei Rezensenten
+
+36
+00:01:29,075 --> 00:01:31,730
+anwesend waren, muss ich weniger zusammenfassen.
+
+37
+00:01:31,730 --> 00:01:34,685
+Erinnerst du dich, als du
+
+38
+00:01:34,685 --> 00:01:37,895
+in einem früheren Kurs mit Jason das Feedback der Teilnehmer aus der Usability-Test synthetisiert hast?
+
+39
+00:01:37,895 --> 00:01:39,950
+Genauso gilt: Wenn
+
+40
+00:01:39,950 --> 00:01:42,845
+mehrere Rezensenten an einer großen Designkritiksitzung teilnehmen,
+
+41
+00:01:42,845 --> 00:01:44,570
+müssen Sie
+
+42
+00:01:44,570 --> 00:01:47,045
+dieses Feedback wahrscheinlich zusammenfassen und Themen identifizieren.
+
+43
+00:01:47,045 --> 00:01:50,330
+Da ich in diesem Fall nur zwei Rezensenten
+
+44
+00:01:50,330 --> 00:01:52,990
+habe, beginne ich mit der ersten Notiz, die ich gemacht habe.
+
+45
+00:01:52,990 --> 00:01:56,220
+Oh ja, ich erinnere mich an diesen.
+
+46
+00:01:56,220 --> 00:01:59,225
+Shabi empfahl, den Wortlaut der Frage zu ändern, die
+
+47
+00:01:59,225 --> 00:02:02,555
+dem Nutzer gestellt wird, wenn er auswählt, mit welchem Hund Gassi geführt werden soll.
+
+48
+00:02:02,555 --> 00:02:05,090
+Dieses Feedback von Shabi wurde
+
+49
+00:02:05,090 --> 00:02:07,285
+durch keine spezifischen Designprinzipien gestützt.
+
+50
+00:02:07,285 --> 00:02:08,810
+Shabi
+
+51
+00:02:08,810 --> 00:02:10,700
+erklärte auch nicht, wie sich eine Änderung dieser Frage auf die a) please paraphrase b) if paraphrasing is not
+
+52
+00:02:10,700 --> 00:02:12,395
+possible: Nutzererfahrung c) for Cloud Marketing also: User Experience
+
+53
+00:02:12,395 --> 00:02:14,495
+oder die Funktionalität der App auswirken würde.
+
+54
+00:02:14,495 --> 00:02:17,360
+Vor diesem Hintergrund werde ich
+
+55
+00:02:17,360 --> 00:02:18,710
+dieses Feedback als
+
+56
+00:02:18,710 --> 00:02:20,525
+einen Vorschlag interpretieren, der zwar nett ist,
+
+57
+00:02:20,525 --> 00:02:22,580
+aber nicht als etwas, das ich korrigieren muss.
+
+58
+00:02:22,580 --> 00:02:24,305
+Für dieses Feedback
+
+59
+00:02:24,305 --> 00:02:26,840
+sage ich also, dass keine Maßnahmen erforderlich sind.
+
+60
+00:02:26,840 --> 00:02:28,910
+Gehen wir nun
+
+61
+00:02:28,910 --> 00:02:31,040
+zum nächsten Feedback in meinen Notizen über.
+
+62
+00:02:31,040 --> 00:02:32,615
+Dieser ist aus Salvador,
+
+63
+00:02:32,615 --> 00:02:34,835
+ungefähr der gleiche Teil des Designs.
+
+64
+00:02:34,835 --> 00:02:38,330
+Salvador teilte eine nützliche Sicht auf Nutzer
+
+65
+00:02:38,330 --> 00:02:40,235
+mit Hunden mit unterschiedlichen Gehzeiten
+
+66
+00:02:40,235 --> 00:02:42,350
+oder die alleine spazieren gehen müssen.
+
+67
+00:02:42,350 --> 00:02:45,260
+Um herauszufinden, ob ich den Vorschlag umsetzen sollte,
+
+68
+00:02:45,260 --> 00:02:47,000
+muss ich mit dem Produktmanager
+
+69
+00:02:47,000 --> 00:02:48,785
+und meinem Teamkollegen im Betrieb sprechen.
+
+70
+00:02:48,785 --> 00:02:51,230
+Ihre Erkenntnisse darüber, ob diese Option
+
+71
+00:02:51,230 --> 00:02:55,045
+praktisch ist oder nicht, helfen bei allen Iterationen des Entwurfs.
+
+72
+00:02:55,045 --> 00:02:56,930
+Denken Sie daran, dass dies
+
+73
+00:02:56,930 --> 00:02:58,655
+häufig in Kritiksitzungen passiert.
+
+74
+00:02:58,655 --> 00:02:59,960
+Möglicherweise erhalten Sie Feedback, das
+
+75
+00:02:59,960 --> 00:03:01,955
+sich nicht nur auf das Design auswirkt.
+
+76
+00:03:01,955 --> 00:03:04,235
+Die Aktion hier besteht also darin,
+
+77
+00:03:04,235 --> 00:03:06,800
+dem Produktmanager, mit dem ich
+
+78
+00:03:06,800 --> 00:03:09,230
+zusammenarbeite, eine E-Mail zu senden, um ein Meeting zu vereinbaren und festzustellen, ob es sich um eine Änderung handelt, die wir
+
+79
+00:03:09,230 --> 00:03:12,395
+implementieren möchten. Weiter zum nächsten.
+
+80
+00:03:12,395 --> 00:03:14,810
+Salvador fragte, was die Erfahrung
+
+81
+00:03:14,810 --> 00:03:17,620
+bedeuten würde, wenn der Nutzer nur einen Hund hätte.
+
+82
+00:03:17,620 --> 00:03:20,330
+Salvadors Frage ist nützlich, weil sie
+
+83
+00:03:20,330 --> 00:03:21,890
+nutzerzentriert ist und darauf abzielt,
+
+84
+00:03:21,890 --> 00:03:24,500
+Optionen für eine mögliche Lösung zu schaffen.
+
+85
+00:03:24,500 --> 00:03:28,595
+Wir erwarten, dass die App Benutzer mit einem oder mehreren Hunden unterstützt,
+
+86
+00:03:28,595 --> 00:03:30,890
+daher muss ich wahrscheinlich mehr Bildschirme erstellen, um
+
+87
+00:03:30,890 --> 00:03:34,025
+den Aufrufabfolge von Webseiten für einzelne Hundebesitzer zu verstehen.
+
+88
+00:03:34,025 --> 00:03:36,680
+Ich ergreife eine Aktion, um weitere Bildschirme
+
+89
+00:03:36,680 --> 00:03:39,690
+für den Teil der Hundeauswahl im Aufrufabfolge von Webseiten zu erstellen.
+
+90
+00:03:39,940 --> 00:03:42,350
+Fahren wir mit dem nächsten Punkt fort, den ich
+
+91
+00:03:42,350 --> 00:03:44,620
+während der Kritiksitzung aufgenommen habe.
+
+92
+00:03:44,620 --> 00:03:47,285
+Salvador erkundigte sich nach den verschiedenen Größen
+
+93
+00:03:47,285 --> 00:03:49,300
+der Call-to-Action-Buttons.
+
+94
+00:03:49,300 --> 00:03:51,890
+Ich werde dies als Gelegenheit nutzen, um
+
+95
+00:03:51,890 --> 00:03:55,010
+die Größenangaben meiner Modelle in Figma zu überprüfen.
+
+96
+00:03:55,010 --> 00:03:58,295
+In diesem Fall muss ich zwei Maßnahmen ergreifen.
+
+97
+00:03:58,295 --> 00:04:00,620
+Zuerst möchte ich alle
+
+98
+00:04:00,620 --> 00:04:01,670
+meine Mockups überprüfen, um sicherzustellen, dass
+
+99
+00:04:01,670 --> 00:04:03,880
+die Schaltflächen die gleiche Höhe und Breite haben.
+
+100
+00:04:03,880 --> 00:04:06,500
+Zweitens werde ich die Platzierung
+
+101
+00:04:06,500 --> 00:04:09,770
+der Schaltflächen auf allen von mir erstellten Bildschirmen überprüfen.
+
+102
+00:04:09,770 --> 00:04:12,635
+Weiter zum nächsten Feedback.
+
+103
+00:04:12,635 --> 00:04:15,275
+Sabi hatte zwei Kommentare.
+
+104
+00:04:15,275 --> 00:04:17,360
+Um
+
+105
+00:04:18,635 --> 00:04:20,270
+auf dieses Feedback einzugehen, muss ich einige Zeit damit verbringen, das Icon-Design und
+
+106
+00:04:20,270 --> 00:04:21,740
+die zugehörigen Textbeschriftungen, die
+
+107
+00:04:21,740 --> 00:04:24,065
+oben auf dem Bildschirm angezeigt werden, zu wiederholen.
+
+108
+00:04:24,065 --> 00:04:26,780
+Dies ist auch ein Ort, an dem ich eine weitere Frage an
+
+109
+00:04:26,780 --> 00:04:29,480
+Sabi habe, um das von ihr gegebene Feedback zu klären.
+
+110
+00:04:29,480 --> 00:04:32,150
+Ich möchte fragen, ob sie meinte, die Farben der
+
+111
+00:04:32,150 --> 00:04:36,445
+Symbole oder die Textbeschriftungen unter den Symbolen oder beides zu vereinfachen.
+
+112
+00:04:36,445 --> 00:04:38,360
+Das nächste Feedback, das ich
+
+113
+00:04:38,360 --> 00:04:40,160
+aufgeschrieben habe, war auch von Sabi.
+
+114
+00:04:40,160 --> 00:04:42,050
+Es war ungefähr der Orangeton, den ich für
+
+115
+00:04:42,050 --> 00:04:44,095
+die Call-to-Action-Buttons verwendet habe.
+
+116
+00:04:44,095 --> 00:04:47,075
+Sie fragte, ob die Farbe zugänglich ist oder nicht.
+
+117
+00:04:47,075 --> 00:04:49,325
+Das ist wirklich wichtiges Feedback.
+
+118
+00:04:49,325 --> 00:04:51,470
+Ich muss sicherstellen, dass meine Designs
+
+119
+00:04:51,470 --> 00:04:53,555
+für alle Benutzer mit unterschiedlichen Fähigkeiten funktionieren.
+
+120
+00:04:53,555 --> 00:04:54,980
+Basierend auf diesem Feedback
+
+121
+00:04:54,980 --> 00:04:56,840
+muss ich überprüfen, ob der Farbkontrast den
+
+122
+00:04:56,840 --> 00:04:58,909
+Barrierefreiheitsstandards entspricht.
+
+123
+00:04:58,909 --> 00:05:02,225
+Wenn das Orange auf dem weißen Hintergrund nicht zugänglich ist,
+
+124
+00:05:02,225 --> 00:05:04,400
+muss ich die Farbe der Schaltflächen und
+
+125
+00:05:04,400 --> 00:05:07,475
+Symbole ändern, die ich während des gesamten Buchungsvorgangs verwendet habe.
+
+126
+00:05:07,475 --> 00:05:09,590
+Zum Beispiel muss ich möglicherweise
+
+127
+00:05:09,590 --> 00:05:11,855
+zu einem dunkleren Orangeton wechseln. In
+
+128
+00:05:11,855 --> 00:05:13,820
+Ordnung, das sind alle
+
+129
+00:05:13,820 --> 00:05:16,375
+Notizen, die ich von der Designkritiksitzung aufgenommen habe.
+
+130
+00:05:16,375 --> 00:05:19,190
+Dies sind nur einige Beispiele für die vielen Arten von
+
+131
+00:05:19,190 --> 00:05:21,050
+Interaktionen, die zwischen
+
+132
+00:05:21,050 --> 00:05:23,455
+Rezensenten und dem Designer, der den Vortrag gehalten hat, auftreten können.
+
+133
+00:05:25,040 --> 00:05:26,360
+Mit der Zeit gewinnen Sie immer mehr Selbstvertrauen in
+
+134
+00:05:26,360 --> 00:05:28,940
+den Prozess des Empfangens oder Gebens von Feedback.
+
+135
+00:05:28,940 --> 00:05:31,790
+Sie werden auch weitere Strategien entwickeln, um
+
+136
+00:05:31,790 --> 00:05:33,590
+nützliches Feedback entgegenzunehmen und
+
+137
+00:05:33,590 --> 00:05:35,990
+Maßnahmen zu generieren, um Ihr Design weiter zu verbessern.
+
+138
+00:05:35,990 --> 00:05:37,820
+In Kürze werden wir
+
+139
+00:05:37,820 --> 00:05:39,500
+einige der Schritte behandeln, die zur Integration
+
+140
+00:05:39,500 --> 00:05:40,640
+dieser Aktionselemente in
+
+141
+00:05:40,640 --> 00:05:43,680
+Ihre Mockups in Figma erforderlich sind. Wir treffen uns dort.

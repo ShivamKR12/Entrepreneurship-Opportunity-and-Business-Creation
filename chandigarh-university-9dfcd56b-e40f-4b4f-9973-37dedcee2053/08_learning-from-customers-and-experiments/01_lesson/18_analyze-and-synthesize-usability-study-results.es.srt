@@ -1,0 +1,139 @@
+1
+00:00:01,250 --> 00:00:02,420
+Bienvenido de nuevo.
+
+2
+00:00:02,420 --> 00:00:06,130
+Estamos recorriendo los pasos de un estudio de investigación sobre UX.
+
+3
+00:00:06,130 --> 00:00:11,260
+Hasta ahora, hemos cubierto los dos primeros pasos: planificar el estudio y llevar a cabo la investigación.
+
+4
+00:00:11,260 --> 00:00:15,000
+Ahora, es el momento de pasar al tercer paso de un estudio de investigación sobre UX:
+
+5
+00:00:15,000 --> 00:00:20,190
+analizar y sintetizar los datos que recopiló durante su estudio de usabilidad.
+
+6
+00:00:20,190 --> 00:00:21,910
+Empecemos nuestra revisión.
+
+7
+00:00:21,910 --> 00:00:24,860
+Ahora que ha planificado cuidadosamente su estudio de investigación sobre UX y
+
+8
+00:00:24,860 --> 00:00:28,945
+ha llevado a cabo la investigación con los participantes, está listo para convertir sus observaciones
+
+9
+00:00:28,945 --> 00:00:31,830
+de la investigación en estadísticas procesables.
+
+10
+00:00:31,830 --> 00:00:35,749
+Recuerde, un insight es una observación que le ayuda a comprender al usuario o
+
+11
+00:00:35,749 --> 00:00:37,630
+sus necesidades desde una nueva perspectiva.
+
+12
+00:00:38,670 --> 00:00:41,750
+Los insights ayudan a explicar qué significan los datos y qué hacer con ellos.
+
+13
+00:00:42,940 --> 00:00:43,960
+En sólo cuatro pasos,
+
+14
+00:00:43,960 --> 00:00:48,400
+podemos convertir las observaciones de nuestra investigación en insights procesables.
+
+15
+00:00:48,400 --> 00:00:53,200
+En primer lugar, reunimos todos los datos de nuestro estudio de usabilidad en un solo lugar.
+
+16
+00:00:53,200 --> 00:00:55,231
+Esto incluye todas las notas y garabatos que usted y
+
+17
+00:00:55,231 --> 00:00:57,170
+los demás observadores tomaron durante el estudio.
+
+18
+00:00:58,580 --> 00:01:03,660
+En segundo lugar, organizamos los datos. Cómo los organice depende de usted.
+
+19
+00:01:03,660 --> 00:01:07,740
+Dos métodos que exploramos fueron el diagrama de afinidad y la toma de notas en hojas de cálculo.
+
+20
+00:01:08,750 --> 00:01:12,200
+Sea cual sea el método que elija, sea coherente a lo largo de todo el estudio.
+
+21
+00:01:12,200 --> 00:01:14,300
+En tercer lugar, encontramos temas en los datos.
+
+22
+00:01:15,310 --> 00:01:18,517
+Uno de los objetivos clave de la investigación de usuarios es identificar temas o
+
+23
+00:01:18,517 --> 00:01:21,960
+patrones comunes a todos los participantes.
+
+24
+00:01:21,960 --> 00:01:23,418
+Una vez reconocidos los temas,
+
+25
+00:01:23,418 --> 00:01:26,280
+es más fácil convertir los comentarios en algo procesable.
+
+26
+00:01:27,370 --> 00:01:31,200
+Y por último, creamos una lista de percepciones basadas en los temas.
+
+27
+00:01:31,200 --> 00:01:33,158
+Las percepciones sólidas se basan en datos reales y
+
+28
+00:01:33,158 --> 00:01:36,870
+responden a las preguntas de investigación que se plantearon en su plan.
+
+29
+00:01:36,870 --> 00:01:40,550
+Las percepciones deben ser fáciles de entender y aumentar la empatía con la experiencia del usuario.
+
+30
+00:01:41,650 --> 00:01:43,876
+Y las mejores percepciones inspiran la acción directa y
+
+31
+00:01:43,876 --> 00:01:45,790
+ayudan al equipo de diseño a mejorar el producto.
+
+32
+00:01:47,000 --> 00:01:49,634
+Ahora que tiene una Lista de percepciones de su estudio de usabilidad,
+
+33
+00:01:49,634 --> 00:01:52,570
+está preparado para introducir mejoras en su diseño.
+
+34
+00:01:52,570 --> 00:01:54,500
+Eso es lo que trataremos en el siguiente vídeo:
+
+35
+00:01:54,500 --> 00:01:57,150
+Iteración de sus diseños de alta fidelidad. Nos vemos allí.

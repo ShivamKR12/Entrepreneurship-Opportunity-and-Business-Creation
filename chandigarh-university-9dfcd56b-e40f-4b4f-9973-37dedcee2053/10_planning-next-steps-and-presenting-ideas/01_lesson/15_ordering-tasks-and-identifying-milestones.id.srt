@@ -1,0 +1,463 @@
+1
+00:00:00,000 --> 00:00:03,270
+Selamat datang kembali. Sejauh ini Anda telah
+
+2
+00:00:03,270 --> 00:00:06,240
+mengidentifikasi dan menambahkan tugas ke rencana proyek Anda.
+
+3
+00:00:06,240 --> 00:00:07,950
+Anda telah mengumpulkan informasi dari
+
+4
+00:00:07,950 --> 00:00:09,765
+dokumentasi proyek yang relevan,
+
+5
+00:00:09,765 --> 00:00:12,945
+penelitian online, dan orang lain di tim proyek.
+
+6
+00:00:12,945 --> 00:00:15,450
+Dalam video ini, saya akan membahas cara menyusun
+
+7
+00:00:15,450 --> 00:00:17,010
+daftar tugas Anda dan membagikan
+
+8
+00:00:17,010 --> 00:00:19,845
+beberapa teknik untuk mengidentifikasi tonggak sejarah.
+
+9
+00:00:19,845 --> 00:00:21,510
+Mungkin Anda sudah mengidentifikasi
+
+10
+00:00:21,510 --> 00:00:23,400
+beberapa tonggak sejarah sendiri.
+
+11
+00:00:23,400 --> 00:00:26,160
+Teknik-teknik ini akan sangat membantu untuk diingat ketika
+
+12
+00:00:26,160 --> 00:00:29,070
+Anda mengerjakan aktivitas setelah video ini.
+
+13
+00:00:29,070 --> 00:00:32,055
+Mari kita mulai dengan memesan daftar tugas Anda.
+
+14
+00:00:32,055 --> 00:00:35,939
+Sekarang, Anda harus memiliki daftar panjang tugas proyek.
+
+15
+00:00:35,939 --> 00:00:37,485
+Untuk menyelesaikan daftar, tinjau
+
+16
+00:00:37,485 --> 00:00:39,430
+apa yang Anda miliki sejauh ini.
+
+17
+00:00:39,430 --> 00:00:42,080
+Periksa tugas yang lebih besar yang tersisa yang
+
+18
+00:00:42,080 --> 00:00:44,840
+masih dapat dipecah menjadi subtugas yang lebih kecil,
+
+19
+00:00:44,840 --> 00:00:47,275
+dan tambahkan tugas tersebut ke daftar Anda.
+
+20
+00:00:47,275 --> 00:00:48,770
+Ketika Anda berpikir Anda telah menc
+
+21
+00:00:48,770 --> 00:00:52,025
+antumkan semua tugas proyek yang diperlukan dalam rencana proyek Anda,
+
+22
+00:00:52,025 --> 00:00:53,780
+langkah selanjutnya adalah mengatur
+
+23
+00:00:53,780 --> 00:00:56,675
+tugas dalam urutan yang perlu diselesaikan.
+
+24
+00:00:56,675 --> 00:00:59,510
+Menentukan urutan tugas yang tepat akan membantu
+
+25
+00:00:59,510 --> 00:01:02,420
+Anda menetapkan tanggal mulai dan akhir untuk setiap tugas.
+
+26
+00:01:02,420 --> 00:01:05,060
+Saat menentukan prioritas, pertama-tama
+
+27
+00:01:05,060 --> 00:01:07,625
+pertimbangkan urutan dasar operasi.
+
+28
+00:01:07,625 --> 00:01:11,825
+Dengan kata lain, apa urutan tugas alami?
+
+29
+00:01:11,825 --> 00:01:15,050
+Apakah ada ketergantungan atau prasyarat?
+
+30
+00:01:15,050 --> 00:01:17,900
+Misalnya, Anda tidak dapat melatih staf tentang cara
+
+31
+00:01:17,900 --> 00:01:21,200
+menggunakan tablet sebelum diinstal dan diuji.
+
+32
+00:01:21,200 --> 00:01:23,405
+Untuk membantu mengurutkan tugas,
+
+33
+00:01:23,405 --> 00:01:25,910
+Anda dapat melakukan percakapan dengan tim Anda untuk mengungkap
+
+34
+00:01:25,910 --> 00:01:28,685
+dependensi atau prasyarat dari
+
+35
+00:01:28,685 --> 00:01:30,710
+setiap orang yang memiliki tugas.
+
+36
+00:01:30,710 --> 00:01:32,720
+Anda mungkin bertanya kepada setiap orang apa yang
+
+37
+00:01:32,720 --> 00:01:35,195
+perlu terjadi sebelum mereka dapat memulai pekerjaan mereka.
+
+38
+00:01:35,195 --> 00:01:37,310
+Demikian pula, Anda dapat
+
+39
+00:01:37,310 --> 00:01:38,840
+mencari informasi di internet dengan
+
+40
+00:01:38,840 --> 00:01:43,075
+istilah seperti “prasyarat untuk meluncurkan hardware baru.”
+
+41
+00:01:43,075 --> 00:01:45,560
+Setelah Anda memikirkan urutannya,
+
+42
+00:01:45,560 --> 00:01:48,890
+sesuaikan tugas dalam rencana proyek Anda untuk mencerminkan hal ini.
+
+43
+00:01:48,890 --> 00:01:51,560
+Untuk melakukan ini, cukup atur ulang
+
+44
+00:01:51,560 --> 00:01:55,175
+baris spreadsheet untuk mengatur urutan tugas Anda.
+
+45
+00:01:55,175 --> 00:01:57,440
+Misalnya, tugas men
+
+46
+00:01:57,440 --> 00:01:59,840
+eliti berbagai model tablet menu
+
+47
+00:01:59,840 --> 00:02:02,240
+perlu terjadi sebelum tugas menandatangani
+
+48
+00:02:02,240 --> 00:02:04,900
+kontrak dengan pemasok tablet menu.
+
+49
+00:02:04,900 --> 00:02:06,600
+Masuk akal, kan?
+
+50
+00:02:06,600 --> 00:02:09,170
+Anda mungkin tidak ingin menandatangani kontrak dengan
+
+51
+00:02:09,170 --> 00:02:10,820
+pemasok sebelum Anda
+
+52
+00:02:10,820 --> 00:02:12,860
+meneliti setiap opsi yang mungkin.
+
+53
+00:02:12,860 --> 00:02:14,690
+Setelah tugas Anda selesai,
+
+54
+00:02:14,690 --> 00:02:17,135
+Anda akan mulai mengidentifikasi tonggak sejarah.
+
+55
+00:02:17,135 --> 00:02:19,640
+Ingatlah bahwa tonggak adalah poin penting
+
+56
+00:02:19,640 --> 00:02:22,685
+dalam jadwal proyek yang menunjukkan kemajuan.
+
+57
+00:02:22,685 --> 00:02:25,640
+Tonggak sejarah biasanya menandakan
+
+58
+00:02:25,640 --> 00:02:28,565
+penyelesaian kiriman atau fase proyek.
+
+59
+00:02:28,565 --> 00:02:32,074
+Untuk menentukan tonggak dalam daftar tugas Anda,
+
+60
+00:02:32,074 --> 00:02:34,820
+identifikasi poin dalam rencana proyek di mana Anda
+
+61
+00:02:34,820 --> 00:02:37,935
+dan tim Anda dapat mengevaluasi pekerjaan yang diselesaikan sejauh ini.
+
+62
+00:02:37,935 --> 00:02:39,910
+Misalnya, jika ada
+
+63
+00:02:39,910 --> 00:02:43,270
+beberapa tugas
+
+64
+00:02:43,270 --> 00:02:44,620
+yang terkait dengan instalasi menu tablet, tonggak mungkin
+
+65
+00:02:44,620 --> 00:02:46,330
+merupakan uji coba internal pertama dari
+
+66
+00:02:46,330 --> 00:02:48,565
+kemampuan pemesanan tablet.
+
+67
+00:02:48,565 --> 00:02:50,920
+Jenis pencapaian ini mungkin
+
+68
+00:02:50,920 --> 00:02:53,815
+sama dengan beberapa hasil yang Anda cantumkan sebelumnya.
+
+69
+00:02:53,815 --> 00:02:57,040
+Cara lain untuk menentukan tonggak adalah dengan mengidentifikasi
+
+70
+00:02:57,040 --> 00:02:58,960
+tugas-tugas penting yang menjadi
+
+71
+00:02:58,960 --> 00:03:00,895
+minat pemangku kepentingan Anda.
+
+72
+00:03:00,895 --> 00:03:03,370
+Untuk melakukan ini, tinjau catatan Anda dari
+
+73
+00:03:03,370 --> 00:03:05,560
+percakapan sebelumnya dengan pemangku kepentingan
+
+74
+00:03:05,560 --> 00:03:08,335
+, dan identifikasi tugas-tugas
+
+75
+00:03:08,335 --> 00:03:09,775
+yang tampaknya ingin diketahui
+
+76
+00:03:09,775 --> 00:03:12,085
+lebih lanjut oleh pemangku kepentingan atau ingin ditinjau setelah selesai.
+
+77
+00:03:12,085 --> 00:03:14,470
+Jika pemangku kepentingan Anda memiliki minat tinggi pada
+
+78
+00:03:14,470 --> 00:03:16,720
+tugas atau titik tertentu dalam proyek, beri
+
+79
+00:03:16,720 --> 00:03:19,029
+label tugas itu sebagai tonggak sejarah.
+
+80
+00:03:19,029 --> 00:03:21,160
+Misalnya, salah satu pem
+
+81
+00:03:21,160 --> 00:03:23,360
+angku kepentingan Sauce and Spoon mungkin
+
+82
+00:03:23,360 --> 00:03:25,190
+tertarik untuk mengetahui kapan pemasok tablet
+
+83
+00:03:25,190 --> 00:03:28,705
+telah dipilih karena keputusan itu akan berdampak pada anggaran.
+
+84
+00:03:28,705 --> 00:03:30,695
+Saat Anda meninjau daftar Anda,
+
+85
+00:03:30,695 --> 00:03:33,020
+Anda juga harus mengidentifikasi tugas-tugas
+
+86
+00:03:33,020 --> 00:03:34,460
+yang membawa risiko tinggi atau
+
+87
+00:03:34,460 --> 00:03:37,145
+menandakan penyelesaian fase atau tugas utama.
+
+88
+00:03:37,145 --> 00:03:40,400
+Tugas-tugas ini sering dianggap sebagai tonggak sejarah
+
+89
+00:03:40,400 --> 00:03:41,810
+karena memiliki dampak besar
+
+90
+00:03:41,810 --> 00:03:43,820
+pada kemajuan proyek secara keseluruhan.
+
+91
+00:03:43,820 --> 00:03:47,270
+Misalnya, uji coba pertama yang berhasil dari
+
+92
+00:03:47,270 --> 00:03:49,505
+kemampuan pemesanan tablet menu dapat
+
+93
+00:03:49,505 --> 00:03:51,715
+dianggap sebagai tonggak sejarah.
+
+94
+00:03:51,715 --> 00:03:53,490
+Pekerjaan yang luar biasa.
+
+95
+00:03:53,490 --> 00:03:56,150
+Mari kita tinjau. Setelah Anda mencantumkan
+
+96
+00:03:56,150 --> 00:03:58,790
+semua tugas yang diperlukan dalam rencana proyek Anda,
+
+97
+00:03:58,790 --> 00:04:00,800
+Anda harus mengatur ulang tugas sesuai
+
+98
+00:04:00,800 --> 00:04:03,515
+urutan di mana tim Anda perlu menyelesaikannya.
+
+99
+00:04:03,515 --> 00:04:06,590
+Penting juga untuk mempertimbangkan urutan
+
+100
+00:04:06,590 --> 00:04:08,120
+tugas alami, serta
+
+101
+00:04:08,120 --> 00:04:11,255
+dependensi atau prasyarat untuk setiap tugas.
+
+102
+00:04:11,255 --> 00:04:13,130
+Setelah tugas Anda selesai,
+
+103
+00:04:13,130 --> 00:04:15,515
+Anda harus mengidentifikasi tonggak sejarah.
+
+104
+00:04:15,515 --> 00:04:19,250
+Saat menentukan tonggak sejarah, penting untuk mengidentifikasi poin-
+
+105
+00:04:19,250 --> 00:04:21,110
+poin dalam rencana proyek di mana Anda dapat
+
+106
+00:04:21,110 --> 00:04:23,595
+mengevaluasi pekerjaan yang diselesaikan sejauh ini,
+
+107
+00:04:23,595 --> 00:04:25,340
+mengidentifikasi tugas-tugas yang menjadi
+
+108
+00:04:25,340 --> 00:04:27,695
+minat pemangku kepentingan tertentu
+
+109
+00:04:27,695 --> 00:04:30,680
+, dan mengidentifikasi tugas-tugas yang membawa
+
+110
+00:04:30,680 --> 00:04:33,970
+risiko tinggi atau menandakan penyelesaian fase atau tugas utama.
+
+111
+00:04:33,970 --> 00:04:37,545
+Oke, siap untuk kembali ke rencana proyek Anda?
+
+112
+00:04:37,545 --> 00:04:39,170
+Pergilah ke aktivitas berikutnya untuk
+
+113
+00:04:39,170 --> 00:04:41,570
+menyusun ulang daftar tugas proyek Anda
+
+114
+00:04:41,570 --> 00:04:44,185
+dan mengidentifikasi tonggak proyek Anda.
+
+115
+00:04:44,185 --> 00:04:47,090
+Kemudian, temui saya di video berikutnya di mana saya akan membawa Anda
+
+116
+00:04:47,090 --> 00:04:50,670
+melalui penambahan perkiraan waktu untuk setiap tugas.

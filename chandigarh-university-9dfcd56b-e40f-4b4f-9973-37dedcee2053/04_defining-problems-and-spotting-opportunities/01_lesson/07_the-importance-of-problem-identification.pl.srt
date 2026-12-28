@@ -1,0 +1,579 @@
+1
+00:00:00,000 --> 00:00:02,220
+Sukces projektu często
+
+2
+00:00:02,220 --> 00:00:05,860
+zależy od umiejętności wskazania właściwego problemu.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein zauważył,
+
+4
+00:00:08,070 --> 00:00:10,160
+że dając godzinę na uratowanie świata, poświę
+
+5
+00:00:10,160 --> 00:00:13,000
+ciłbym 59 minut na określenie problemu.
+
+6
+00:00:13,000 --> 00:00:16,200
+Aby rozwiązać problem w szybkim scenariuszu biznesowym,
+
+7
+00:00:16,200 --> 00:00:18,040
+jak wykorzystałbyś godzinę?
+
+8
+00:00:18,040 --> 00:00:19,460
+Częstą pierwszą reak
+
+9
+00:00:19,460 --> 00:00:21,620
+cją na problem jest wyciąganie wniosków i
+
+10
+00:00:21,620 --> 00:00:23,460
+próba naprawienia objawów, a
+
+11
+00:00:23,460 --> 00:00:26,135
+nie skupianie się na pierwotnej przyczynie.
+
+12
+00:00:26,135 --> 00:00:28,430
+Kiedy masz blister na stopie, czy
+
+13
+00:00:28,430 --> 00:00:30,490
+przyklejasz na niego opaskę, czy
+
+14
+00:00:30,490 --> 00:00:32,750
+zmieniasz buty na wygodniejsze?
+
+15
+00:00:32,750 --> 00:00:35,030
+Buty to problem, którym musisz się zająć.
+
+16
+00:00:35,030 --> 00:00:37,190
+Blister to tylko objaw.
+
+17
+00:00:37,190 --> 00:00:40,925
+Zamiana na różne buty powoduje, że nie powstaje już pęcherzy. Sp@@
+
+18
+00:00:40,925 --> 00:00:43,000
+ójrzmy na dwa przykłady błędnej
+
+19
+00:00:43,000 --> 00:00:45,620
+identyfikacji problemu biznesowego i zastanówmy się,
+
+20
+00:00:45,620 --> 00:00:48,020
+w jaki sposób błędna diagnoza
+
+21
+00:00:48,020 --> 00:00:50,240
+może prowadzić do kaskady problemów,
+
+22
+00:00:50,240 --> 00:00:53,660
+w tym zmarnowanych zasobów, niewłaściwych wysiłków
+
+23
+00:00:53,660 --> 00:00:56,360
+i ostatecznie niepowodzenia projektu.
+
+24
+00:00:56,360 --> 00:00:58,820
+Po pierwsze, rozważ scenariusz, w którym
+
+25
+00:00:58,820 --> 00:01:00,560
+duża firma
+
+26
+00:01:00,560 --> 00:01:03,320
+farmaceutyczna zmaga się ze spad
+
+27
+00:01:03,320 --> 00:01:05,580
+kiem produktywności pracowników, co powoduje, że proces zatwierdz
+
+28
+00:01:05,580 --> 00:01:07,795
+ania leków trwa coraz dłużej.
+
+29
+00:01:07,795 --> 00:01:10,000
+Pierwszą reakcją może być założenie,
+
+30
+00:01:10,000 --> 00:01:12,100
+że automatyzacja procesu poprzez
+
+31
+00:01:12,100 --> 00:01:13,860
+utworzenie online przesyłania
+
+32
+00:01:13,860 --> 00:01:17,035
+dokumentacji leku przyspieszy czas przetwarzania.
+
+33
+00:01:17,035 --> 00:01:21,130
+Jednak wykwalifikowany analityk biznesowy może odkry
+
+34
+00:01:21,130 --> 00:01:23,290
+ć, że głównym problemem nie jest
+
+35
+00:01:23,290 --> 00:01:26,990
+produktywność osób lub sam proces,
+
+36
+00:01:26,990 --> 00:01:29,650
+ale jakość dokumentacji i
+
+37
+00:01:29,650 --> 00:01:31,550
+nadmierna kontrola wymagana do
+
+38
+00:01:31,550 --> 00:01:33,750
+zebrania niezbędnych informacji.
+
+39
+00:01:33,750 --> 00:01:35,830
+Rozwiązanie może obejmować stwor
+
+40
+00:01:35,830 --> 00:01:39,510
+zenie ustandaryzowanego szablonu dokumentacji leków w celu zapewnienia
+
+41
+00:01:39,510 --> 00:01:43,030
+spójności i kompletności oraz przeprowadzenie warsztatów
+
+42
+00:01:43,030 --> 00:01:44,870
+w celu przeszkolenia pracowników w zakresie
+
+43
+00:01:44,870 --> 00:01:46,950
+dokładnego wypełniania tych szablonów.
+
+44
+00:01:46,950 --> 00:01:48,370
+Bez interwencji
+
+45
+00:01:48,370 --> 00:01:50,270
+analityka biznesowego w tym przypadku
+
+46
+00:01:50,270 --> 00:01:52,130
+organizacja może zainwestować
+
+47
+00:01:52,130 --> 00:01:55,030
+czas i pieniądze w aktualizacje automatyzacji.
+
+48
+00:01:55,030 --> 00:01:57,290
+To nieprawidłowe skupienie nie rozwiąz
+
+49
+00:01:57,290 --> 00:01:59,750
+uje rzeczywistego problemu i przekierowuje
+
+50
+00:01:59,750 --> 00:02:01,990
+zasoby, które można wykorzystać do ulepszenia
+
+51
+00:02:01,990 --> 00:02:04,770
+dokumentacji i ograniczenia nadmiernych kontroli.
+
+52
+00:02:04,770 --> 00:02:06,250
+Dla drugiego przykładu
+
+53
+00:02:06,250 --> 00:02:09,800
+rozważmy rzeczywisty projekt z 1971 roku.
+
+54
+00:02:09,800 --> 00:02:12,730
+We współpracy z norweskim rządem
+
+55
+00:02:12,730 --> 00:02:14,610
+Bank Światowy rozpoczął
+
+56
+00:02:14,610 --> 00:02:17,750
+projekt mający na celu poprawę życia ludu Turkana,
+
+57
+00:02:17,750 --> 00:02:22,050
+półkoczowniczego plemienia mieszkającego wokół jeziora Turkana w Kenii.
+
+58
+00:02:22,050 --> 00:02:25,690
+Pomysł projektu polegał na tym, aby rybacy Turkana złowiły
+
+59
+00:02:25,690 --> 00:02:29,545
+ryby jeziorne zwane okoniem nilowym i tilapią.
+
+60
+00:02:29,545 --> 00:02:32,490
+Następnie sprzedawali mrożone ryby w miastach Keni
+
+61
+00:02:32,490 --> 00:02:36,070
+i, a także eksportowali swój połów do innych krajów afrykańskich.
+
+62
+00:02:36,070 --> 00:02:38,560
+Program mrożonych ryb został opracowany
+
+63
+00:02:38,560 --> 00:02:41,140
+przez norweskich konsultantów, którzy dowiedzieli się,
+
+64
+00:02:41,140 --> 00:02:43,780
+że miejscowi rybacy złowili te ryby w Zatoce
+
+65
+00:02:43,780 --> 00:02:47,020
+Fergusona i pobliskim jeziorze Turkana Cove.
+
+66
+00:02:47,020 --> 00:02:49,740
+Inwestycja w wysokości 22 milionów dolarów z
+
+67
+00:02:49,740 --> 00:02:53,040
+budowała duży zakład przetwórstwa ryb.
+
+68
+00:02:53,040 --> 00:02:54,640
+Oczekiwane rezultaty
+
+69
+00:02:54,640 --> 00:02:57,320
+projektu polegały na tym, że miejsca pracy tworzone w wyniku rybo
+
+70
+00:02:57,320 --> 00:02:59,380
+łówstwa i przetwórstwa ryb
+
+71
+00:02:59,380 --> 00:03:02,660
+zwiększą dochody i zmniejszą lokalne ubóstwo.
+
+72
+00:03:02,660 --> 00:03:04,795
+Wydaje się to świetną inicjatywą?
+
+73
+00:03:04,795 --> 00:03:08,240
+Nie. Projekt był kolosalną porażką.
+
+74
+00:03:08,240 --> 00:03:09,780
+Zakład przetwórstwa ryb
+
+75
+00:03:09,780 --> 00:03:12,080
+nego został zamknięty wkrótce po zakończeniu, co czy
+
+76
+00:03:12,080 --> 00:03:15,080
+ni znaczną inwestycję bezwartościową.
+
+77
+00:03:15,080 --> 00:03:18,200
+Projekt skupiał się na rozwiązaniu lokalnego ubóstwa,
+
+78
+00:03:18,200 --> 00:03:20,815
+symptomu, a nie głównego problemu.
+
+79
+00:03:20,815 --> 00:03:23,750
+Turkani byli ludem półkoczowniczym.
+
+80
+00:03:23,750 --> 00:03:26,430
+Żywiły się głównie mlekiem i mię
+
+81
+00:03:26,430 --> 00:03:29,055
+sem bydła, rzadko rybami.
+
+82
+00:03:29,055 --> 00:03:31,970
+Rybołówstwo uważano za obraźliwe powołanie.
+
+83
+00:03:31,970 --> 00:03:34,030
+Podczas gdy niektórzy miejscowi
+
+84
+00:03:34,030 --> 00:03:35,970
+rybacy łowiali ryby w Zatoce Fergusona,
+
+85
+00:03:35,970 --> 00:03:38,010
+byli to tylko miejscowi Turkana,
+
+86
+00:03:38,010 --> 00:03:39,790
+którzy nie posiadali bydła.
+
+87
+00:03:39,790 --> 00:03:41,730
+Kolejną nieprzewidzianą kwestią
+
+88
+00:03:41,730 --> 00:03:43,750
+było to, że zamrażarka ryb
+
+89
+00:03:43,750 --> 00:03:46,010
+wymagała więcej energii elektrycznej niż
+
+90
+00:03:46,010 --> 00:03:48,450
+była dostępna w całej dzielnicy Turkana,
+
+91
+00:03:48,450 --> 00:03:50,930
+a ze względu na wysokie koszty chłodzenia
+
+92
+00:03:50,930 --> 00:03:53,710
+nikt nie mógł sobie pozwolić na zakup mrożonych ryb.
+
+93
+00:03:53,710 --> 00:03:56,050
+Realizacja projektu
+
+94
+00:03:56,050 --> 00:03:59,035
+miała również inne, jeszcze poważniejsze konsekwencje.
+
+95
+00:03:59,035 --> 00:04:01,460
+Dobrze znający konsultanci przywieźli
+
+96
+00:04:01,460 --> 00:04:03,775
+wielu mieszkańców Turkana na wybrzeże jeziora,
+
+97
+00:04:03,775 --> 00:04:06,850
+dali im łodzie i nauczyli łowić ryby.
+
+98
+00:04:08,880 --> 00:04:11,620
+Wraz z niepowodzeniem projektu ludzie ci pozostali bez środków na utrzymanie
+
+99
+00:04:11,620 --> 00:04:14,840
+się i musieli zwrócić się do pomocy żywnościowej, aby przetrwać.
+
+100
+00:04:14,840 --> 00:04:18,140
+Projekt nie tylko zmarnował znaczną sumę pieniędzy,
+
+101
+00:04:18,140 --> 00:04:20,120
+ale pogorszył sytuację.
+
+102
+00:04:20,120 --> 00:04:22,940
+Gdyby przeprowadzono dokładną analizę problemu,
+
+103
+00:04:22,940 --> 00:04:25,040
+angażującą wszystkie zainteresowane strony,
+
+104
+00:04:25,040 --> 00:04:27,820
+projekt nigdy nie zostałby uznany za wykonalny. Zagłę@@
+
+105
+00:04:27,820 --> 00:04:30,240
+bienie
+
+106
+00:04:41,680 --> 00:04:44,720
+się w sytuację i zbadanie wykonalności rozwiązania wskazywałoby, że połowy były sezonowe i niezrównoważone w dłuższej perspektywie, instalacja chłodnicza była nieekonomiczna w prowadzeniu, a pomysł nakłonienia półkoczowniczego plemienia
+
+107
+00:04:44,720 --> 00:04:48,095
+do połowów nie był praktyczną możliwością.
+
+108
+00:04:48,095 --> 00:04:49,920
+Zespół mógł uniknąć marnow
+
+109
+00:04:49,920 --> 00:04:51,740
+ania milionów na rozwiązanie
+
+110
+00:04:51,740 --> 00:04:53,520
+sprzeczne z
+
+111
+00:04:53,520 --> 00:04:55,980
+dynamiką kulturową i gospodarczą ludu Turkana.
+
+112
+00:04:55,980 --> 00:04:57,920
+Te dwa przykłady ilustru
+
+113
+00:04:57,920 --> 00:05:01,420
+ją potencjalne konsekwencje błędnej identyfikacji problemów.
+
+114
+00:05:01,420 --> 00:05:03,520
+Niezależnie od tego, czy masz do czynienia z zawiłościami spadku
+
+115
+00:05:03,520 --> 00:05:05,380
+produktywności, czy
+
+116
+00:05:05,380 --> 00:05:07,280
+uczymy się z historycznych niepowodzeń, takich
+
+117
+00:05:07,280 --> 00:05:10,100
+jak projekt Turkana, przesłanie jest jasne.
+
+118
+00:05:10,100 --> 00:05:13,540
+Dokładna identyfikacja problemu i zaangażowanie
+
+119
+00:05:13,540 --> 00:05:15,680
+wszystkich zainteresowanych stron
+
+120
+00:05:15,680 --> 00:05:17,660
+na początku projektu to kluczowe obowiąz
+
+121
+00:05:17,660 --> 00:05:19,040
+ki analityka biznesowego.
+
+122
+00:05:19,040 --> 00:05:20,960
+Rozpoczęcie projektu
+
+123
+00:05:20,960 --> 00:05:22,620
+bez odpowiedniej definicji problemu
+
+124
+00:05:22,620 --> 00:05:24,930
+jest jak podróż bez mapy.
+
+125
+00:05:24,930 --> 00:05:26,760
+Możesz dotrzeć do celu i
+
+126
+00:05:26,760 --> 00:05:29,160
+odkryć, że jesteś w niewłaściwym miejscu.
+
+127
+00:05:29,160 --> 00:05:30,580
+Błędy popełnione
+
+128
+00:05:30,580 --> 00:05:33,780
+w projekcie mrożonych ryb są zbyt liczne, aby wspomnieć.
+
+129
+00:05:33,780 --> 00:05:35,520
+Gdyby analitycy zbadali do
+
+130
+00:05:35,520 --> 00:05:38,660
+głębniej, jak żyli mieszkańcy Turkana i ich postrzeganie
+
+131
+00:05:38,660 --> 00:05:41,580
+rybołówstwa jako stylu życia i zakwestion
+
+132
+00:05:45,560 --> 00:05:48,525
+owali założenia Banku Światowego, że ubóstwo jest głównym problemem, projekt miałby zupełnie inny wynik. Podsu@@
+
+133
+00:05:48,525 --> 00:05:50,570
+mowując, współpraca ze
+
+134
+00:05:50,570 --> 00:05:53,270
+wszystkimi odpowiednimi stronami, zadawanie pytań sondujących
+
+135
+00:05:53,270 --> 00:05:55,540
+i kwestionowanie założeń pozwalają
+
+136
+00:05:55,540 --> 00:05:57,010
+analitykom biznesowym uzyskać
+
+137
+00:05:57,010 --> 00:05:59,170
+wgląd z różnych perspektyw,
+
+138
+00:05:59,170 --> 00:06:01,350
+odkryć ukryte wyzwania i
+
+139
+00:06:01,350 --> 00:06:03,470
+zrozumieć zawiłą dynamikę otoczenia biznes
+
+140
+00:06:03,470 --> 00:06:04,910
+owego.
+
+141
+00:06:04,910 --> 00:06:08,710
+Ta dokładna analiza zapewnia, że z góry przyjęte pojęcia
+
+142
+00:06:08,710 --> 00:06:12,850
+lub ograniczone punkty widzenia nie przechylają zidentyfikowanych problemów.
+
+143
+00:06:12,850 --> 00:06:15,710
+Służy również jako podstawa do proponowania
+
+144
+00:06:15,710 --> 00:06:18,690
+rozwiązań, które są nie tylko powierzchownymi rozwiązaniami,
+
+145
+00:06:18,690 --> 00:06:22,710
+ale właściwymi rozwiązaniami, które rozwiązują właściwe problemy.

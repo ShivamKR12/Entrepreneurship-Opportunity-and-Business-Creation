@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+A problémamegoldó folyamatok első lépése a probléma lehető leg
+
+2
+00:00:04,990 --> 00:00:06,574
+pontosabb azonosítása.
+
+3
+00:00:06,574 --> 00:00:09,941
+Ha megválaszolja a ki, mikor, hol és milyen kérdéseket,
+
+4
+00:00:09,941 --> 00:00:12,940
+jobban megérti a helyzetet.
+
+5
+00:00:12,940 --> 00:00:15,969
+Ez összhangban van a kezdet agilis elvé
+
+6
+00:00:15,969 --> 00:00:18,942
+vel, egyértelművé téve a problémát, mielőtt megpróbálná megoldani.
+
+7
+00:00:18,942 --> 00:00:22,080
+Ezután figyelembe kell vennie a jelenlegi helyzetet, és ki kell mérnie,
+
+8
+00:00:22,080 --> 00:00:25,800
+hogy ez miben különbözik egy kívánatosabb helyzettől.
+
+9
+00:00:25,800 --> 00:00:29,761
+Először is elő kell dolgoznia a probléma tömör leírását.

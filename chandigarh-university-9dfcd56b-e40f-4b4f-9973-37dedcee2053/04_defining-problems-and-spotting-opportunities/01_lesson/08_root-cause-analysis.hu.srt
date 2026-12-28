@@ -1,0 +1,503 @@
+1
+00:00:00,000 --> 00:00:01,920
+Képzeljen
+
+2
+00:00:01,920 --> 00:00:04,260
+el egy olyan forgatókönyvet, ahol megoldja a szivárgó cső problémáját
+
+3
+00:00:04,260 --> 00:00:06,720
+egy robotpadlómop szállításával, hogy
+
+4
+00:00:06,720 --> 00:00:09,860
+gyorsan, szinte azonnal megszabaduljon a nedves padlótól.
+
+5
+00:00:09,860 --> 00:00:13,220
+A padló száraz, és megoldottnak tartja a problémát.
+
+6
+00:00:13,220 --> 00:00:15,560
+De eljutottál a probléma gyökeréhez?
+
+7
+00:00:15,560 --> 00:00:17,480
+Nem. Soha nem foglalkoztál a
+
+8
+00:00:17,480 --> 00:00:19,300
+szivárgó cső igazi problémájával.
+
+9
+00:00:19,300 --> 00:00:20,940
+Még mindig szivárog a víz.
+
+10
+00:00:20,940 --> 00:00:23,140
+Találkozott már olyan helyzet
+
+11
+00:00:27,340 --> 00:00:30,195
+be, amikor ismétlődő problémával küzd, és úgy érzi, hogy csak a tünetekkel foglalkozik anélkül, hogy valóban eljutna az alapvető problémához?
+
+12
+00:00:30,195 --> 00:00:32,705
+A problémamegoldás stresszes világában
+
+13
+00:00:32,705 --> 00:00:34,960
+könnyű belekerülni a
+
+14
+00:00:34,960 --> 00:00:38,270
+tünetek kezelésében, nem pedig a gyökérproblémák kezelésében.
+
+15
+00:00:38,270 --> 00:00:41,370
+De amikor egy összetett problémát próbálsz megoldani,
+
+16
+00:00:41,370 --> 00:00:44,980
+megértsd, miért áll mögött, ami kulcsfontosságú.
+
+17
+00:00:44,980 --> 00:00:46,560
+Ebben a videóban
+
+18
+00:00:46,560 --> 00:00:49,420
+feltárja a kiváltó okok elemzési folyamatát
+
+19
+00:00:49,420 --> 00:00:52,080
+és az egyik problémaazonosítási technikát,
+
+20
+00:00:52,080 --> 00:00:53,650
+az öt miért.
+
+21
+00:00:53,650 --> 00:00:55,760
+Megtudhatja, hogyan segíthetnek feltárni a
+
+22
+00:00:55,760 --> 00:00:58,280
+probléma mélyebb rétegeit, és túllépni a
+
+23
+00:00:58,280 --> 00:01:00,580
+felületi javításokon, hogy hatékonyabb
+
+24
+00:01:00,580 --> 00:01:03,600
+és tartósabb megoldást nyújtson.
+
+25
+00:01:03,600 --> 00:01:06,060
+Nézzük meg egy valós példát egy kicsi, de
+
+26
+00:01:06,060 --> 00:01:07,880
+virágzó cégről, amely
+
+27
+00:01:07,880 --> 00:01:10,000
+nehéz kihívással nézett szembe.
+
+28
+00:01:10,000 --> 00:01:11,860
+Értékesítésük csökkent.
+
+29
+00:01:11,860 --> 00:01:15,380
+Az értékesítési csapat fáradhatatlanul dolgozott a célok elérésén.
+
+30
+00:01:15,380 --> 00:01:17,700
+Extra bónuszokat,
+
+31
+00:01:17,700 --> 00:01:21,260
+további értékesítési képzést és napi motivációs beszélgetéseket kínáltak nekik.
+
+32
+00:01:21,260 --> 00:01:24,735
+Az értékesítési számok azonban továbbra is visszaestek.
+
+33
+00:01:24,735 --> 00:01:28,730
+A vezetés zavart volt, és pánik kezdett keletkezni.
+
+34
+00:01:28,730 --> 00:01:32,250
+Egy sürgősségi ülésen Jane, a vezérigazgató úgy
+
+35
+00:01:32,250 --> 00:01:34,230
+döntött, hogy ahelyett,
+
+36
+00:01:34,230 --> 00:01:36,430
+hogy meg
+
+37
+00:01:38,090 --> 00:01:41,130
+próbálná kitalálni, mi a probléma, jobb lenne, ha a kiprób
+
+38
+00:01:41,130 --> 00:01:43,970
+ált és megbízható kiváltó okok elemzési technikáját használja az eladások csökkenésének okainak feltárására.
+
+39
+00:01:43,970 --> 00:01:46,330
+Mielőtt ellenőrizné, mit csinál Jane ezután,
+
+40
+00:01:46,330 --> 00:01:48,090
+értsük meg a kiváltó ok
+
+41
+00:01:48,090 --> 00:01:50,565
+elemzésének vagy az RCA lényegét.
+
+42
+00:01:50,565 --> 00:01:54,730
+Az RCA lényegében egy strukturált módszer, amelyet a
+
+43
+00:01:56,030 --> 00:01:59,205
+probléma mögöttes okainak megtalálására használnak, nem csupán a tünetek vizsgálatához.
+
+44
+00:01:59,205 --> 00:02:02,500
+Ez magában foglalja a probléma rétegeinek lehámozását, a
+
+45
+00:02:02,500 --> 00:02:04,640
+hozzájáruló tényezők azonosítását
+
+46
+00:02:04,640 --> 00:02:06,380
+és a kiváltó ok elér
+
+47
+00:02:06,380 --> 00:02:09,365
+ését, amely a probléma létezésének alapvető oka.
+
+48
+00:02:09,365 --> 00:02:11,360
+Térjünk vissza Jane történetéhez.
+
+49
+00:02:11,360 --> 00:02:14,300
+Jane sokszínű csapatot állított össze, hogy betek
+
+50
+00:02:14,300 --> 00:02:17,520
+intést nyújtson az értékesítés, a
+
+51
+00:02:17,520 --> 00:02:21,000
+marketing, az ügyfélszolgálat és a termékfejlesztés munkatársai felhasználásával.
+
+52
+00:02:21,000 --> 00:02:24,405
+Minden tag egyedi perspektívát hozott az asztalra.
+
+53
+00:02:24,405 --> 00:02:26,785
+Táblákkal, ragadós jegyzetekkel
+
+54
+00:02:26,785 --> 00:02:29,010
+és elszántsággal felfegyverkezve elhatározták, hogy feltörjék az ügyet,
+
+55
+00:02:29,010 --> 00:02:32,190
+megkezdték a kiváltó ok elemzési útjukat.
+
+56
+00:02:32,190 --> 00:02:33,790
+A csapat azzal kezdte, hogy egyértelműen
+
+57
+00:02:33,790 --> 00:02:36,510
+meghatározta a problémát; az eladások csökkenése.
+
+58
+00:02:36,510 --> 00:02:38,590
+Mindazonáltal tartózkodtak attól, hogy következtet
+
+59
+00:02:38,590 --> 00:02:40,930
+éseket vonjanak le az okokról.
+
+60
+00:02:40,930 --> 00:02:42,650
+Ehelyett arra összpontosítottak, hogy
+
+61
+00:02:42,650 --> 00:02:44,730
+sok
+
+62
+00:02:44,730 --> 00:02:46,950
+féle forrásból gyűjtsék össze a tényeket és meglátásokat, és
+
+63
+00:02:46,950 --> 00:02:50,160
+elkezdték feltenni a híres öt miért kérdést.
+
+64
+00:02:50,160 --> 00:02:52,065
+Miért csökken az értékesítés? M@@
+
+65
+00:02:52,065 --> 00:02:54,950
+ert az ügyfelek kevesebbet vásárolnak, mint korábban.
+
+66
+00:02:54,950 --> 00:02:57,270
+Miért vásárolnak kevesebbet az ügyfelek?
+
+67
+00:02:57,270 --> 00:03:00,195
+Mert a termék minősége csökkent.
+
+68
+00:03:00,195 --> 00:03:02,020
+Miért
+
+69
+00:03:02,020 --> 00:03:05,220
+csökkent a termék minősége az anyagváltozás miatt?
+
+70
+00:03:05,220 --> 00:03:07,440
+Miért változtak az anyagok?
+
+71
+00:03:07,440 --> 00:03:11,265
+Mert az árak élesen emelkedtek az elmúlt hat hónapban.
+
+72
+00:03:11,265 --> 00:03:14,070
+Miért emelkedtek az anyagárak?
+
+73
+00:03:14,070 --> 00:03:17,740
+Mert meghosszabbítottuk fizetési feltételeinket 90 napra.
+
+74
+00:03:17,740 --> 00:03:19,920
+Többször megkérdezve,
+
+75
+00:03:19,920 --> 00:03:22,840
+hogy a csapat miért fedezett fel egy alapvető kérdést: a
+
+76
+00:03:22,840 --> 00:03:25,420
+gyártási anyagok közelmúltbeli változása
+
+77
+00:03:25,420 --> 00:03:28,200
+hátrányosan befolyásolta a termék minőségét.
+
+78
+00:03:28,200 --> 00:03:30,340
+A csapat tovább vizsgálta a
+
+79
+00:03:30,340 --> 00:03:32,490
+gyártási anyagok változásának hatását.
+
+80
+00:03:32,490 --> 00:03:34,880
+Felfedezték, hogy az új anyagok,
+
+81
+00:03:34,880 --> 00:03:38,400
+bár költséghatékonyak, nem felelnek meg
+
+82
+00:03:38,400 --> 00:03:40,480
+hűséges ügyfeleik által elvárt minőségi előírásoknak.
+
+83
+00:03:40,480 --> 00:03:43,520
+Ez hozzájárult az értékesítés csökkenéséhez.
+
+84
+00:03:43,520 --> 00:03:45,540
+De még tovább vizsgálva, rájö
+
+85
+00:03:45,540 --> 00:03:47,380
+ttek az ok mögö
+
+86
+00:03:47,380 --> 00:03:49,610
+tt. Dominó hatás.
+
+87
+00:03:51,720 --> 00:03:54,280
+A hosszabb fizetési feltételek tárgyalása az anyagárak hirtelen emelkedését okozta,
+
+88
+00:03:54,280 --> 00:03:55,760
+ami a haszonkulcsok
+
+89
+00:03:55,760 --> 00:03:58,520
+fenntartása érdekében a termékanyagok változásához vezetett,
+
+90
+00:03:58,520 --> 00:04:01,040
+ami a termékminőség csökkenéséhez
+
+91
+00:04:01,040 --> 00:04:03,100
+vezetett, ami az értékesítés csökkenéséhez vezetett.
+
+92
+00:04:03,100 --> 00:04:05,600
+A gyökérköltségelemzés az
+
+93
+00:04:05,600 --> 00:04:07,220
+öt miért technikával történő alkalmazása feltár
+
+94
+00:04:07,220 --> 00:04:10,620
+ta a csökkenő értékesítésük valódi okát.
+
+95
+00:04:10,620 --> 00:04:12,800
+Nem a marketing erőfeszítések hiánya
+
+96
+00:04:12,800 --> 00:04:15,085
+vagy a fogyasztói preferenciák hirtelen változása volt, hanem a
+
+97
+00:04:16,620 --> 00:04:19,550
+gyártási folyamat kézzelfogható kérdése volt, amely befolyásolta a termék minőségét.
+
+98
+00:04:19,550 --> 00:04:21,820
+Miután azonosította a
+
+99
+00:04:21,820 --> 00:04:24,060
+probléma kiváltó okát és a hozzájáruló tényezőket,
+
+100
+00:04:24,060 --> 00:04:27,220
+a csapat gyakorlati megoldást is javasolhat.
+
+101
+00:04:27,220 --> 00:04:30,560
+Visszatérés az előző gyártási anyaghoz, és
+
+102
+00:04:30,560 --> 00:04:32,820
+kedvezményeket kaphat rövidebb fizetési feltételekre,
+
+103
+00:04:32,820 --> 00:04:35,100
+vagy alternatív beszállítókat keressen. Ennek
+
+104
+00:04:35,100 --> 00:04:37,980
+eredményeként javulna a termékminőség,
+
+105
+00:04:37,980 --> 00:04:40,060
+növekedne az ügyfelek elégedettsége,
+
+106
+00:04:40,060 --> 00:04:43,410
+és a termékértékesítés ismét emelkedni kezdene.
+
+107
+00:04:43,410 --> 00:04:46,500
+Melyek a legfontosabb kivonások Jane történetéből?
+
+108
+00:04:46,500 --> 00:04:48,620
+Ahelyett, hogy a tünetekre összpontosítana, a
+
+109
+00:04:48,620 --> 00:04:51,160
+kiváltó ok elemzése felhatalmazta
+
+110
+00:04:51,160 --> 00:04:54,570
+a csapatot a probléma kiváltó okának azonosítására és kezelésére.
+
+111
+00:04:54,570 --> 00:04:57,400
+A funkcionális együttműködés lehetővé tette szá
+
+112
+00:04:57,400 --> 00:04:58,800
+mukra, hogy sokféle szempontból megvizsgálják a
+
+113
+00:04:58,800 --> 00:05:00,440
+kérdést,
+
+114
+00:05:00,440 --> 00:05:03,140
+és biztosítsák, hogy semmit sem hagyjanak figyelmen kívül.
+
+115
+00:05:03,140 --> 00:05:05,880
+Ahelyett, hogy feltételezésekre és találgatásokra támaszkod
+
+116
+00:05:05,880 --> 00:05:07,960
+na, a csapat fontos adatokat gyűjtött
+
+117
+00:05:07,960 --> 00:05:10,280
+a gyártási anyagok változásáról,
+
+118
+00:05:10,280 --> 00:05:11,760
+ami kulcsfontosságú volt a
+
+119
+00:05:11,760 --> 00:05:14,370
+probléma kiváltó okának meghatározásában.
+
+120
+00:05:14,370 --> 00:05:17,860
+A csökkenő eladások története megmutatta nekünk a
+
+121
+00:05:17,860 --> 00:05:21,520
+kiváltó okok elemzésének erejét és az öt miért technikát.
+
+122
+00:05:21,520 --> 00:05:24,640
+Saját életünkben, személyesen és szakmailag egyaránt, hogy
+
+123
+00:05:24,640 --> 00:05:26,460
+megértsük, miért mögött álló
+
+124
+00:05:26,460 --> 00:05:28,820
+kihívásaink mögött, kulcsfontosságú lehet
+
+125
+00:05:28,820 --> 00:05:30,480
+a történet végéhez, valamint a
+
+126
+00:05:30,480 --> 00:05:33,900
+hatékony és tartós megoldások feltárásához.

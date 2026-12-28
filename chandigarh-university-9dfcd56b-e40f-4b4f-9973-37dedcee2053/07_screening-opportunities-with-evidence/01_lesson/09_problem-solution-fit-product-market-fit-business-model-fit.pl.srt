@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+Porozmawiamy teraz o Lean Startup, Jak już wspomnieliśmy, metodologie
+
+2
+00:00:10,343 --> 00:00:17,517
+zarządzania firmą, która już zna swój model biznesowy, różnią się od tych, które teraz
+
+3
+00:00:17,517 --> 00:00:26,526
+odkryliśmy, że są lepsze, gdy prowadzimy przedsiębiorczość lub start-up. I metodologia, która zdominowała
+
+4
+00:00:26,559 --> 00:00:35,101
+myślenie przedsiębiorców i jest tą, której używali. bardzo odnoszący sukcesy przedsiębiorcy.
+
+5
+00:00:35,201 --> 00:00:45,145
+To był ten, który nazywa się Lean Startup. Lean Startup to metodologia oparta
+
+6
+00:00:45,245 --> 00:00:52,819
+na wielu koncepcjach, które w latach 80. współpracowaliśmy z Lean Manufacturing, producentami taśm. I
+
+7
+00:00:52,852 --> 00:00:59,859
+była postać, autor książki... która, nawiasem mówiąc, jest w zalecanej lekturze
+
+8
+00:00:59,893 --> 00:01:06,399
+tego kursu, to właśnie ta o Lean Startup, napisana przez Erica Riesa, który prowadzi
+
+9
+00:01:06,733 --> 00:01:12,405
+nas od tego, jak korzystać z tej metodologii, aby móc dostosować metodologię do start-upu,
+
+10
+00:01:12,439 --> 00:01:19,345
+a nie firmy. I to jest próba i błąd. Będziemy więc musieli zrozumieć pojęcie
+
+11
+00:01:19,379 --> 00:01:25,385
+iteracji i obrotu. To idzie z rynkiem, uczy się z niego, koryguje to, w co
+
+12
+00:01:25,552 --> 00:01:34,394
+wierzyłem, wracając. I w bardzo szczupły sposób, będąc w stanie uczyć się i modyfikować
+
+13
+00:01:34,694 --> 00:01:40,233
+początkowe pomysły lub początkowe hipotezy, z którymi wierzyłem, że moja firma od
+
+14
+00:01:40,266 --> 00:01:49,342
+niesie sukces. Lean Startup można konceptualizować jako trzy metodologie
+
+15
+00:01:49,375 --> 00:01:57,317
+w ramach Lean. Jednym z nich jest metodologia dostarczona przez Steve'a Blanka, czyli rozwój
+
+16
+00:01:57,350 --> 00:02:05,592
+klienta lub odkrycie klienta. Mówi nam, że musimy najpierw odkryć klienta
+
+17
+00:02:05,625 --> 00:02:11,264
+i zweryfikować go. W tym miejscu
+
+18
+00:02:11,297 --> 00:02:17,504
+pojawia się proces wyszukiwania przedsiębiorcy, eksperymenty przedsiębiorcy, aby zbudować firmę, która jest egzekucją, mieć firmę, sprzedawać, sprzedaw
+
+19
+00:02:17,537 --> 00:02:24,677
+ać i sprzedawać, aby być na drodze do posiadania firmy. Częścią Lean Startupu jest również wykon
+
+20
+00:02:24,677 --> 00:02:29,549
+ywanie zwinnej inżynierii. Inżynieria zwinna to posiadanie produktu, ale nie posiadanie
+
+21
+00:02:29,582 --> 00:02:35,588
+produktu końcowego, aby móc go sprzedać, ale nauczyć się tworzyć opłacalny minimalny produkt. a dzięki
+
+22
+00:02:35,622 --> 00:02:40,360
+temu opłacalnemu produktowi wprowadź go na rynek i poproś o informację zwrot
+
+23
+00:02:40,527 --> 00:02:47,200
+ną i wróć ponownie, aby wprowadzić modyfikacje, a tym samym proces przechodzenia, iteracji,
+
+24
+00:02:47,267 --> 00:02:55,108
+aby móc naprawdę dokładniej wiedzieć, czego klient szuka w produkcie. I wreszcie,
+
+25
+00:02:55,141 --> 00:03:04,684
+narzędziem, które łączy wszystkie te kilka metodologii, jest
+
+26
+00:03:04,717 --> 00:03:10,723
+płótno modelu biznesowego, o którym mówiliśmy w poprzedniej sekcji Osterwalder.
+
+27
+00:03:10,757 --> 00:03:18,565
+Kiedy używamy Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Satrtup, najpierw chcemy dokonać walidacji, aby znaleźć problem, który ucieleśnia problem z rozwiązaniem. To właśnie nazywamy kanałem rozwiązania problemu, kanałem rozwiązania problemu.
+
+29
+00:03:23,836 --> 00:03:30,643
+I jest problem, który ludzie mają, który ma twój klient, i który jest istot
+
+30
+00:03:30,710 --> 00:03:35,315
+ny i ma znaczenie dla wielu osób. I to jest pierwszy krok. Zanim pomyślimy o technologii, zanim
+
+31
+00:03:35,348 --> 00:03:41,454
+pomyślimy o fizycznym produkcie lub usłudze, najpierw zakochamy się w problem
+
+32
+00:03:41,621 --> 00:03:50,029
+ie. W tym celu musimy opuścić budynek i porozmawiać z wieloma moimi klientami, którzy moim zdaniem
+
+33
+00:03:50,029 --> 00:03:58,271
+mają ten problem lub potrzebę. I mam rozwiązanie, aby rozwiązać ten problem. I tutaj wchodzimy w
+
+34
+00:03:58,338 --> 00:04:00,106
+innowacje. Jest innowacja.
+
+35
+00:04:04,244 --> 00:04:09,249
+coś, co może poprawić sposób, w jaki ten problem jest obecnie rozwiązany. I to jest
+
+36
+00:04:09,249 --> 00:04:14,320
+pierwszy etap procesu lean learning. Aby móc sprawdzić, czy występuje problem
+
+37
+00:04:14,387 --> 00:04:18,925
+i czy mam rozwiązanie, które rozwiązuje ten problem. Po zatwierdzeniu idziemy na
+
+38
+00:04:18,992 --> 00:04:26,666
+rynek, aby sprawdzić, czy jest jakiś produkt w magazynie. Ośmielam się powiedzieć, że... Ale najpierw potwierdzenie
+
+39
+00:04:26,699 --> 00:04:34,307
+problemu. Po drugie, odważę się zbudować produkt lub usługę, aby móc zaprezentować go
+
+40
+00:04:34,340 --> 00:04:39,812
+klientowi i uczyć się z niego. Nazywa się to dopasowaniem rynku produktów.
+
+41
+00:04:39,846 --> 00:04:48,688
+Czy mogę zbudować produkt lub usługę, która naprawdę rozwiąże problem i dostarcza
+
+42
+00:04:48,721 --> 00:04:56,262
+propozycję wartości do tego segmentu klienta? I muszę to zrobić z koncepcją opłacalnego
+
+43
+00:04:56,296 --> 00:05:08,641
+produktu. Buduję coś, co jest krótkie, aby szybciej i taniej dowiedzieć się, czego
+
+44
+00:05:08,775 --> 00:05:16,316
+chce klient. Dzięki tej metodologii rynek produktu pasuje do opłacalnego minimalnego produktu,
+
+45
+00:05:16,349 --> 00:05:23,289
+który nie jest niczym więcej niż prostym produktem, który ma jakąś propozycję wartości i który przedstawiam
+
+46
+00:05:23,289 --> 00:05:29,395
+klientowi, abyśmy stamtąd mogli zacząć go ulepszać i znaleźć produkt lub usługę,
+
+47
+00:05:29,429 --> 00:05:35,702
+której chce. To druga część metodologii. Później, gdy mam produkt,
+
+48
+00:05:35,735 --> 00:05:40,406
+a klienci powiedzą mi, gdzie jest, gdzie chcę go kupić, to kiedy już go mam,
+
+49
+00:05:41,874 --> 00:05:47,647
+mogę zacząć dokonywać ostatecznej walidacji modelu biznesowego. Jeśli istnieje odpowiedni
+
+50
+00:05:47,647 --> 00:05:57,156
+model biznesowy, innymi słowy, jeśli mogę zarobić pieniądze i mogę na czas stworzyć zrównoważony biznes.
+
+51
+00:05:59,192 --> 00:06:05,398
+I nazywamy tę część dopasowaniem modelu biznesowego. I jak to wszystko robimy? Mamy, nie
+
+52
+00:06:05,431 --> 00:06:09,635
+odbywa się to za pomocą wyszukiwań Google, nie dzieje się tak w przypadku wyszukiwań internetowych. Robi się to poza budynkiem.
+
+53
+00:06:09,669 --> 00:06:16,008
+Musz@@
+
+54
+00:06:16,042 --> 00:06:23,950
+ę wyjść na każdym etapie, poza budynek, aby porozmawiać z ludźmi, segmentami klientów,
+
+55
+00:06:24,384 --> 00:06:31,991
+z ludźmi, z ludźmi, zarówno po to, aby potwierdzić mój problem, sprawdzić, czy mam rozwiązanie, sprawdzić,
+
+56
+00:06:32,058 --> 00:06:38,364
+kiedy buduję opłacalny minimalny produkt, czy ma cechy, o które prosi klient, aby z
+
+57
+00:06:38,531 --> 00:06:43,069
+weryfikować, czy istnieje rynk. i wreszcie sprawdzić, czy zamierzam zarabiać na tym pomyśle biznesowym. Więc to są trzy etapy. Pamiętaj, że produkt rynkowy pas
+
+58
+00:06:43,102 --> 00:06:51,077
+uje do rozwiązania problemu i dopasowania modelu biznesowego. Jak mam to zrobić? opuszczenie budynku,
+
+59
+00:06:51,110 --> 00:06:56,582
+przeprowadzanie wywiadów. Musisz także mieć strukturę, aby przeprowadzić te wywiady. Zaplanuj
+
+60
+00:06:56,582 --> 00:07:02,321
+rozmowę kwalifikacyjną, przeprowadź wywiad, a gdy masz dane, wracasz
+
+61
+00:07:02,388 --> 00:07:08,594
+do budynku, zinterpretujesz je i zaczniesz modyfikować początkowe hipotezy, które miałeś. Gdzie
+
+62
+00:07:08,628 --> 00:07:18,438
+je napisałeś? W płótnie modelu biznesowego. Oto podsumowanie tego, jak żyjemy Lean Startups.
+
+63
+00:07:18,671 --> 00:07:24,377
+i odkryliśmy, że dzięki tej metodologii zmniejszamy
+
+64
+00:07:24,377 --> 00:07:25,244
+prawdopodobieństwo niepowodzenia.

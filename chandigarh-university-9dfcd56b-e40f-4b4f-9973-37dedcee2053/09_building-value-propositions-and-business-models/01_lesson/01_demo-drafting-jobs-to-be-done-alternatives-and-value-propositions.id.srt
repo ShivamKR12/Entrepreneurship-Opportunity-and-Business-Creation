@@ -1,0 +1,303 @@
+1
+00:00:00,000 --> 00:00:02,520
+Mari kita lihat bagaimana kita membuat sketsa
+
+2
+00:00:02,520 --> 00:00:04,920
+trio pekerjaan yang harus dilakukan,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternatif, dan proposisi nilai
+
+4
+00:00:07,259 --> 00:00:08,430
+sehingga kita memiliki sudut pandang yang bagus,
+
+5
+00:00:08,430 --> 00:00:10,470
+ketat, fokus pada pelanggan yang tidak relevan,
+
+6
+00:00:10,470 --> 00:00:14,025
+dan dapat diuji tentang apa yang benar-benar penting bagi
+
+7
+00:00:14,025 --> 00:00:15,720
+pengguna kami sehingga kami memastikan bahwa kami
+
+8
+00:00:15,720 --> 00:00:17,730
+mendorong ke depan ke cerita pengguna yang relevan,
+
+9
+00:00:17,730 --> 00:00:19,710
+terfokus, dan dari sana,
+
+10
+00:00:19,710 --> 00:00:23,115
+implementasi perangkat lunak yang baik dan solid yang meminimalkan pemborosan.
+
+11
+00:00:23,115 --> 00:00:24,900
+Saya kembali ke sini di
+
+12
+00:00:24,900 --> 00:00:29,580
+template HDD dan akan melanjutkan ke HVAC dengan segera.
+
+13
+00:00:29,580 --> 00:00:33,735
+Satu pekerjaan yang harus dilakukan yang telah mereka pertimbangkan adalah menemukan
+
+14
+00:00:33,735 --> 00:00:42,130
+dokumentasi HVAC untuk menyelesaikan perbaikan dan servis.
+
+15
+00:00:42,130 --> 00:00:49,160
+Alternatif saat ini adalah mencari dokumen-dokumen ini di
+
+16
+00:00:49,160 --> 00:00:52,895
+situs vendor atau
+
+17
+00:00:52,895 --> 00:00:59,085
+menggunakan sistem dokumen terbatas yang kami miliki sekarang.
+
+18
+00:00:59,085 --> 00:01:02,200
+Proposisi nilai kami, di sini sekali lagi,
+
+19
+00:01:02,200 --> 00:01:04,970
+Saya akan selalu menulis ini sebagai beberapa silogisme yang dapat diuji
+
+20
+00:01:04,970 --> 00:01:06,785
+sehingga dapat dipalsukan
+
+21
+00:01:06,785 --> 00:01:08,030
+dan Anda tahu apa yang Anda cari.
+
+22
+00:01:08,030 --> 00:01:15,995
+Jika kita membangun repo dokumen yang
+
+23
+00:01:15,995 --> 00:01:25,765
+menstandarkan dan mengkonsolidasikan manual ini
+
+24
+00:01:25,765 --> 00:01:28,745
+maka teks yang akan kita gunakan,
+
+25
+00:01:28,745 --> 00:01:34,660
+akan mengurangi waktu mereka di situs.
+
+26
+00:01:34,660 --> 00:01:38,040
+Itu dia. Benar atau salah. Ini spesifik.
+
+27
+00:01:38,040 --> 00:01:40,500
+Kita tahu siapa yang relevan secara hipotetis,
+
+28
+00:01:40,500 --> 00:01:42,905
+dan kita dapat melakukan wawancara subjek jika kita
+
+29
+00:01:42,905 --> 00:01:46,130
+mendapatkan hasil menarik yang menjanjikan untuk yang satu ini,
+
+30
+00:01:46,130 --> 00:01:49,700
+kita dapat melanjutkan ke pengujian MVP.
+
+31
+00:01:49,700 --> 00:01:52,445
+Mari kita ambil yang lain hanya untuk ukuran yang bagus.
+
+32
+00:01:52,445 --> 00:01:59,040
+Saya mendapatkan suku cadang pengganti untuk,
+
+33
+00:02:00,220 --> 00:02:02,630
+ini adalah satu lagi yang mereka jajaki.
+
+34
+00:02:02,630 --> 00:02:05,795
+Mereka dapat menelepon atau mengirim pesan singkat
+
+35
+00:02:05,795 --> 00:02:12,135
+dan bertindak sebagai perantara dengan pelanggan.
+
+36
+00:02:12,135 --> 00:02:14,800
+Ini tidak terlalu bagus.
+
+37
+00:02:15,140 --> 00:02:24,635
+Jika kita membangun aplikasi pemesanan suku cadang swalayan maka
+
+38
+00:02:24,635 --> 00:02:29,630
+teks akan menggunakannya dan
+
+39
+00:02:29,630 --> 00:02:35,575
+akan mengurangi waktu yang tidak dapat ditagih.
+
+40
+00:02:35,575 --> 00:02:38,730
+Di sana lagi, apakah ini benar, atau ini salah?
+
+41
+00:02:38,730 --> 00:02:40,100
+Saya tidak langsung tahu,
+
+42
+00:02:40,100 --> 00:02:43,205
+tapi saya tahu bahwa ini cukup spesifik di mana kita dapat pergi ke
+
+43
+00:02:43,205 --> 00:02:45,410
+dan memvalidasi atau memalsukan
+
+44
+00:02:45,410 --> 00:02:47,865
+hipotesis ini dengan wawancara subjek.
+
+45
+00:02:47,865 --> 00:02:51,185
+Jika menurut kami proposisi tersebut terlihat menjanjikan, MVP.
+
+46
+00:02:51,185 --> 00:02:54,020
+Satu hal taktis kecil lainnya yang mungkin ingin Anda lakukan,
+
+47
+00:02:54,020 --> 00:02:56,810
+Saya menemukan beberapa hal yang berguna kadang-kadang jika Anda masuk ke sini dan Anda
+
+48
+00:02:56,810 --> 00:02:59,870
+pergi ke Sisipkan Penanda,
+
+49
+00:02:59,870 --> 00:03:01,040
+maka apa yang dapat Anda lakukan adalah Anda memiliki
+
+50
+00:03:01,040 --> 00:03:01,910
+tautan kecil yang dapat Anda
+
+51
+00:03:01,910 --> 00:03:03,995
+salin dan tempelkan ke
+
+52
+00:03:03,995 --> 00:03:05,510
+baik di dalam dokumen ini atau
+
+53
+00:03:05,510 --> 00:03:08,090
+tempat lain di mana pun Anda menyusun, misalnya,
+
+54
+00:03:08,090 --> 00:03:09,530
+dengan cerita pengguna Anda atau
+
+55
+00:03:09,530 --> 00:03:10,670
+hanya sebuah catatan di mana Anda ingin
+
+56
+00:03:10,670 --> 00:03:12,035
+referensi ini, misalnya,
+
+57
+00:03:12,035 --> 00:03:15,290
+banyak waktu untuk dapat menggunakan
+
+58
+00:03:15,290 --> 00:03:17,390
+hal ini memiliki elemen hanya
+
+59
+00:03:17,390 --> 00:03:18,620
+menjaganya agar tetap terorganisir
+
+60
+00:03:18,620 --> 00:03:19,880
+dengan cara yang sesuai untuk semua orang.
+
+61
+00:03:21,140 --> 00:03:22,370
+Itu mungkin berarti hal yang berbeda
+
+62
+00:03:22,370 --> 00:03:24,400
+dalam konteks khusus Anda,
+
+63
+00:03:24,400 --> 00:03:26,180
+tetapi ini adalah catatan pembenahan singkat.
+
+64
+00:03:26,180 --> 00:03:27,970
+Secara umum, menurut saya yang penting adalah
+
+65
+00:03:27,970 --> 00:03:29,390
+bahwa ini relevan dengan pelanggan.
+
+66
+00:03:29,390 --> 00:03:31,380
+Ada yang cukup spesifik untuk divalidasi atau dipalsukan dengan
+
+67
+00:03:31,380 --> 00:03:33,080
+pengujian yang telah Anda pelajari
+
+68
+00:03:33,080 --> 00:03:35,630
+dan yang mereka jual.
+
+69
+00:03:35,630 --> 00:03:37,370
+Ini mudah dilakukan.
+
+70
+00:03:37,370 --> 00:03:39,410
+Anda dapat melakukannya di papan tulis.
+
+71
+00:03:39,410 --> 00:03:41,630
+Anda bahkan dapat melakukannya dalam percakapan santai
+
+72
+00:03:41,630 --> 00:03:43,580
+dan tidak perlu mengetiknya langsung pada saat itu.
+
+73
+00:03:43,580 --> 00:03:46,010
+Sebuah alat yang dapat Anda gunakan secara
+
+74
+00:03:46,010 --> 00:03:47,540
+biasa daripada mempermasalahkannya.
+
+75
+00:03:47,540 --> 00:03:49,250
+Itulah yang penting dalam memastikan bahwa kita membangun fondasi yang baik dan
+
+76
+00:03:49,250 --> 00:03:52,860
+kuat untuk memahami pelanggan.

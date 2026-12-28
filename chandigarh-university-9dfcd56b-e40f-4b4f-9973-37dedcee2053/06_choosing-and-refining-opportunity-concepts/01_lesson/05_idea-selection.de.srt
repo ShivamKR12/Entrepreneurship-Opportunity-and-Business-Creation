@@ -1,0 +1,819 @@
+1
+00:00:00,210 --> 00:00:01,420
+Hallo und willkommen zurück.
+
+2
+00:00:01,420 --> 00:00:04,240
+Heute werden wir über die Ideenauswahl sprechen.
+
+3
+00:00:04,240 --> 00:00:09,140
+Wenn Sie also dem Ideenfindungsvideo gefolgt sind, haben Sie zu diesem Zeitpunkt möglicherweise Hunderte von Ideen, die
+
+4
+00:00:09,140 --> 00:00:14,660
+auf Haftnotizen oder Whiteboards oder in Skizzen oder in Dokumenten irgendwo verstreut sind.
+
+5
+00:00:14,660 --> 00:00:20,360
+Wie gehen Sie also all diese Ideen durch und entscheiden tatsächlich, welche Ideen Sie verfolgen möchten?
+
+6
+00:00:20,360 --> 00:00:24,240
+Deshalb werde ich einen möglichen Prozess vorstellen, und
+
+7
+00:00:24,240 --> 00:00:27,970
+dieser Prozess ist wirklich von Vorteil, wenn man
+
+8
+00:00:27,970 --> 00:00:31,140
+ihn mit einem Team von Leuten durchläuft, aber er könnte möglicherweise auch von jemandem alleine durchgeführt werden.
+
+9
+00:00:31,140 --> 00:00:32,670
+Also hier ist der allgemeine Überblick.
+
+10
+00:00:32,670 --> 00:00:35,200
+Also zuerst rufst du an und kombinierst Ideen.
+
+11
+00:00:35,200 --> 00:00:37,100
+Sie werden einige von ihnen gruppieren.
+
+12
+00:00:37,100 --> 00:00:38,280
+Sie werden
+
+13
+00:00:38,280 --> 00:00:42,580
+jede Idee benennen und beschreiben und vielleicht sogar skizzieren, wenn Sie die Gelegenheit haben.
+
+14
+00:00:42,580 --> 00:00:47,550
+Sie bewerten die Ideen entweder anhand Ihrer Implikationen für das Design oder
+
+15
+00:00:47,550 --> 00:00:49,040
+Ihrer Designanforderungen oder
+
+16
+00:00:49,040 --> 00:00:52,680
+Ihrer Personas oder wie Sie Ihre prägenden Daten formuliert haben.
+
+17
+00:00:52,680 --> 00:00:57,000
+Und dann kombinierst du diese Bewertungen, diskutierst und wählst aus.
+
+18
+00:00:58,070 --> 00:01:01,890
+Das Beispiel, das ich hier verwenden werde, ist ein Beispiel, das ich häufig in meiner
+
+19
+00:01:01,890 --> 00:01:07,500
+Klasse verwende, in der wir ein Brainstorming über soziale Schuhe gemacht haben.
+
+20
+00:01:07,500 --> 00:01:10,900
+Die Idee, Technologie in Schuhe oder Schuhe zu stecken und
+
+21
+00:01:10,900 --> 00:01:13,400
+zu sehen, wie das das Leben der Menschen verbessern könnte.
+
+22
+00:01:13,400 --> 00:01:16,940
+Es ist also eine ziemlich dumme Idee, aber sie führt normalerweise zu einer
+
+23
+00:01:16,940 --> 00:01:21,230
+Vielzahl interessanter Ideen und deshalb verwende ich sie.
+
+24
+00:01:21,230 --> 00:01:25,180
+Und wenn ich diesen Prozess zum Aussortieren und Kombinieren von Clustern durchlaufe, strebe
+
+25
+00:01:25,180 --> 00:01:29,770
+ich in Wirklichkeit vielleicht etwa sieben Cluster an.
+
+26
+00:01:29,770 --> 00:01:33,170
+Definitiv nicht mehr als zehn. Ich denke, es ist schwierig, mehr
+
+27
+00:01:33,170 --> 00:01:34,700
+Ideen als das zu artikulieren.
+
+28
+00:01:34,700 --> 00:01:38,130
+Und wahrscheinlich nicht weniger als drei, denn das sind nicht genug Ideen für
+
+29
+00:01:38,130 --> 00:01:39,050
+eine reichhaltige Diskussion.
+
+30
+00:01:39,050 --> 00:01:40,530
+Also irgendwo zwischen drei und
+
+31
+00:01:40,530 --> 00:01:44,830
+zehn vielleicht und sieben ist häufig die Zahl, die wir am Ende haben.
+
+32
+00:01:44,830 --> 00:01:48,530
+Wie wählen und kombinieren Sie, während wir Ihre Ideenauswahl durchgehen?
+
+33
+00:01:48,530 --> 00:01:52,610
+Die erste Sache ist, dass Sie, da Sie während Ihres
+
+34
+00:01:52,610 --> 00:01:55,930
+Brainstorming-Prozesses überhaupt nicht urteilen mussten oder zumindest während des Ideenfindungsprozesses nicht urteilen sollten,
+
+35
+00:01:55,930 --> 00:01:58,895
+tatsächlich zwei Ideen haben, die im Wesentlichen identisch sind.
+
+36
+00:01:58,895 --> 00:02:03,310
+In der Klasse zum Beispiel, als wir das Schuh-Brainstorming mit
+
+37
+00:02:03,310 --> 00:02:07,030
+der Idee gemacht haben, dass sich ein Bildschirm auf einem Schuh befindet,
+
+38
+00:02:07,030 --> 00:02:09,700
+ist die Idee, Informationen auf den Schuh projizieren zu können, ziemlich identisch.
+
+39
+00:02:09,700 --> 00:02:12,340
+Ich meine, es mag unterschiedliche Annahmen zur Technologie geben, aber
+
+40
+00:02:12,340 --> 00:02:13,680
+was sie tut, ist dasselbe.
+
+41
+00:02:13,680 --> 00:02:16,780
+Irgendwie erscheinen Informationen auf deinem Schuh.
+
+42
+00:02:16,780 --> 00:02:21,330
+Tatsächlich können Sie also einfach eine dieser beiden Ideen auswählen und die eine behalten und
+
+43
+00:02:21,330 --> 00:02:23,120
+die andere verwerfen.
+
+44
+00:02:23,120 --> 00:02:26,610
+Sie können alle Ideen entfernen, die nichts mit dem Projektthema zu tun haben.
+
+45
+00:02:26,610 --> 00:02:30,660
+Also noch einmal, weil wir nicht gerade dabei waren, ein Brainstorming
+
+46
+00:02:30,660 --> 00:02:32,210
+zu führen, haben sich die Leute vielleicht kreative Ideen für
+
+47
+00:02:32,210 --> 00:02:37,070
+Schuhe ausgedacht, die nichts mit dieser Idee von Gesellschaft oder Technologie zu tun hatten, vielleicht
+
+48
+00:02:37,070 --> 00:02:41,390
+waren sie einfach coole Schuhe mit Absätzen, die wie das Raumschiff Enterprise aussehen.
+
+49
+00:02:41,390 --> 00:02:43,590
+Nun, das ist cool, aber es hat nichts mit Technologie zu tun und
+
+50
+00:02:43,590 --> 00:02:45,280
+es hat nichts mit sozialen Netzwerken zu tun.
+
+51
+00:02:45,280 --> 00:02:49,480
+All diese Ideen können also von der Liste gestrichen werden und
+
+52
+00:02:49,480 --> 00:02:52,370
+müssen nicht in die Überlegungen aufgenommen werden.
+
+53
+00:02:52,370 --> 00:02:54,530
+Wenn Sie also nur diese beiden Schritte ausführen,
+
+54
+00:02:54,530 --> 00:02:57,540
+kann Ihre Liste häufig um die Hälfte reduziert werden.
+
+55
+00:02:57,540 --> 00:03:00,080
+Wenn Sie also mit Ihren 500 oder
+
+56
+00:03:00,080 --> 00:03:04,130
+100 Ideen angefangen haben, haben Sie zu diesem Zeitpunkt vielleicht nur noch 50 oder 250 übrig.
+
+57
+00:03:05,470 --> 00:03:09,120
+Sie können auch Ideen abstrahieren, die sich in ihrer Funktion sehr ähnlich sind.
+
+58
+00:03:09,120 --> 00:03:13,090
+Also zum Beispiel drei Ideen, die wir in einem Brainstorming entwickelt haben: Schuhe, die
+
+59
+00:03:13,090 --> 00:03:16,330
+vibrieren, wenn dein Freund in der Nähe ist, Schuhe, die aufleuchten, wenn dein Freund in der Nähe ist,
+
+60
+00:03:16,330 --> 00:03:18,029
+und Schuhe, die wärmer werden, wenn du in der Nähe eines Freundes bist.
+
+61
+00:03:19,220 --> 00:03:21,680
+All diese haben also wirklich dieselben Konzepte.
+
+62
+00:03:21,680 --> 00:03:24,940
+Schuhe signalisieren also die Nähe zu Freunden durch sensorisches Feedback.
+
+63
+00:03:26,110 --> 00:03:28,310
+Und so können sie alle irgendwie hinderlich sein und sich zu
+
+64
+00:03:28,310 --> 00:03:30,380
+einer einzigen Idee zusammenfügen.
+
+65
+00:03:32,360 --> 00:03:34,490
+Jetzt ist der nächste Schritt das Clustering.
+
+66
+00:03:34,490 --> 00:03:38,260
+Sie können also etwas wie ein Affinitätsdiagramm, ein Affinitätsmapping oder ein
+
+67
+00:03:38,260 --> 00:03:41,060
+Mindmapping verwenden, um die verbleibenden Ideen zu gruppieren.
+
+68
+00:03:41,060 --> 00:03:43,030
+Und ich bevorzuge es wirklich, basierend auf dem, was die Idee bewirkt, zu clustern.
+
+69
+00:03:44,030 --> 00:03:47,010
+Wenn Sie sich nun daran erinnern möchten, wie Sie Clustern erstellen, ist dies
+
+70
+00:03:47,010 --> 00:03:50,980
+dem Prozess der qualitativen Analyse sehr ähnlich. Schauen Sie sich das
+
+71
+00:03:50,980 --> 00:03:54,100
+Video zur qualitativen Analyse an, um die genauen Schritte dazu zu erfahren.
+
+72
+00:03:54,100 --> 00:03:57,920
+Aber beim Beispiel mit Schuhen könnten Sie am Ende vier Kategorien haben, also
+
+73
+00:03:57,920 --> 00:04:01,560
+sagen wir mal, ein Schuh, der irgendwie Navigationsinformationen liefert.
+
+74
+00:04:01,560 --> 00:04:05,920
+Ein Schuh, der überzeugt, der Sinneserlebnisse an einen Freund sendet.
+
+75
+00:04:05,920 --> 00:04:08,270
+Schuhe, die auf die Nähe eines Freundes reagieren.
+
+76
+00:04:08,270 --> 00:04:10,790
+Das kann also die Vorstellung von
+
+77
+00:04:10,790 --> 00:04:13,580
+Schuhen beinhalten, die die Nähe zu Freunden durch sensorisches Feedback anzeigen, aber es
+
+78
+00:04:13,580 --> 00:04:17,250
+kann auch andere Arten geben, wie diese Schuhe die Nähe zu einem Freund anzeigen.
+
+79
+00:04:19,200 --> 00:04:22,400
+Schuhe, die dabei helfen, bestimmte Fähigkeiten zu vermitteln, sei
+
+80
+00:04:22,400 --> 00:04:24,280
+es Fahren, Tanzen, Laufen oder was auch immer.
+
+81
+00:04:24,280 --> 00:04:27,830
+Und zusätzlich zu den großen Ideenclustern mag
+
+82
+00:04:27,830 --> 00:04:31,750
+ich es auch, einzigartige oder vielversprechende, wie ich es nenne, Waisen zu behalten.
+
+83
+00:04:31,750 --> 00:04:35,510
+Also Ideen, die vielleicht nicht Teil eines Clusters sind, die aber irgendwie interessant
+
+84
+00:04:35,510 --> 00:04:37,420
+und anders und relevant sind.
+
+85
+00:04:37,420 --> 00:04:41,350
+Also vielleicht Schuhe, die in einem sozialen Spiel Feedback geben.
+
+86
+00:04:41,350 --> 00:04:44,550
+Wir hatten vielleicht nur eine Idee, die irgendwie zu diesem Konzept gekommen ist.
+
+87
+00:04:44,550 --> 00:04:48,280
+Aber wenn es interessant genug war, brauchen wir immer noch eines, um es zu behalten.
+
+88
+00:04:48,280 --> 00:04:50,340
+Also das nächste, was Sie tun, wenn Sie in Ihren Clustern ankommen.
+
+89
+00:04:50,340 --> 00:04:54,190
+Und wie gesagt, irgendwo zwischen drei und zehn ist wahrscheinlich die richtige Zahl.
+
+90
+00:04:54,190 --> 00:04:56,840
+Sie möchten Beispiele benennen und beschreiben.
+
+91
+00:04:56,840 --> 00:05:01,680
+Vielleicht lautet der Name dieser Idee zum Beispiel visuelle Nähe zu Freunden.
+
+92
+00:05:01,680 --> 00:05:05,700
+Sie können es sogar skizzieren, also dieser amerikanische Schuh namens
+
+93
+00:05:05,700 --> 00:05:08,950
+Croc, der das Land für eine Weile im Sturm erobert hat, und Kinder
+
+94
+00:05:08,950 --> 00:05:14,120
+schmückten sie häufig mit diesen kleinen Zusatzobjekten, wie Stecknadeln.
+
+95
+00:05:14,120 --> 00:05:17,677
+Vielleicht ist die Idee also, dass jedes Spielzeug auf diesem Croc einen Tausch mit
+
+96
+00:05:17,677 --> 00:05:21,690
+einem Freund darstellt und dann leuchtet, wenn dieser bestimmte Freund in der Nähe ist.
+
+97
+00:05:21,690 --> 00:05:24,680
+Deshalb haben wir dieses Beispiel Visual Friend Proximity genannt.
+
+98
+00:05:24,680 --> 00:05:28,100
+Du hast ein Bild zur Verfügung gestellt, das ist optional, aber es ist sehr nett, wenn du es tust.
+
+99
+00:05:28,100 --> 00:05:30,630
+Und wir haben das irgendwie in einem einzigen Satz beschrieben, damit
+
+100
+00:05:30,630 --> 00:05:32,440
+jemand verstehen kann, was diese Idee ist.
+
+101
+00:05:33,700 --> 00:05:38,155
+Und dann besteht der nächste Schritt darin, diese Idee und andere Ideen, die Sie möglicherweise
+
+102
+00:05:38,155 --> 00:05:43,315
+haben, wirklich zu bewerten, entweder anhand Ihrer Implikationen für das Design oder
+
+103
+00:05:43,315 --> 00:05:47,305
+Ihrer Designanforderungen oder Ihrer Personas oder wie Sie
+
+104
+00:05:47,305 --> 00:05:50,265
+die Ergebnisse Ihrer formativen Studie tatsächlich artikulieren und dann formalisieren.
+
+105
+00:05:50,265 --> 00:05:52,915
+Also zum Beispiel vielleicht in Ihrer prägenden Studie, indem Sie
+
+106
+00:05:52,915 --> 00:05:57,290
+Menschen zu Möglichkeiten für soziale Fotos befragen oder Menschen beobachten.
+
+107
+00:05:57,290 --> 00:05:59,670
+Möglicherweise haben Sie vier Implikationen für das Design festgestellt,
+
+108
+00:05:59,670 --> 00:06:04,630
+z. B. die Förderung körperlicher Aktivität, sodass Sie möglicherweise körperlich aktiv sein müssen.
+
+109
+00:06:05,650 --> 00:06:07,250
+Sie schützen die Privatsphäre des Benutzers.
+
+110
+00:06:07,250 --> 00:06:11,390
+Sie unterstützen die Personalisierung und nutzen sie wie den Drang zum Sammeln.
+
+111
+00:06:11,390 --> 00:06:14,580
+Die Leute wollen sie also häufig alle fangen, egal ob es sich um Pokemon oder Anstecknadeln oder
+
+112
+00:06:14,580 --> 00:06:16,600
+Abzeichen oder was auch immer es ist.
+
+113
+00:06:16,600 --> 00:06:18,830
+Wenn dies also Ihre vier Bewerbungen für
+
+114
+00:06:18,830 --> 00:06:23,430
+Designs sind, können Sie jedes Mitglied Ihres Teams bitten, jede Idee
+
+115
+00:06:23,430 --> 00:06:28,080
+auf einer Skala von eins bis fünf zu lesen, basierend darauf, wie viel sie tatsächlich dienen, auf dieser Idee aufbaut oder
+
+116
+00:06:28,080 --> 00:06:31,790
+diese Idee oder Antwort zu dieser bestimmten Implikation beiträgt.
+
+117
+00:06:31,790 --> 00:06:35,540
+So haben zum Beispiel viele Leute hier vielleicht gedacht, dass dies
+
+118
+00:06:37,600 --> 00:06:42,140
+nicht so gut für den aktiven Gebrauch ist, da diese eingetauschten Pins auf jeden Fall leuchten.
+
+119
+00:06:42,140 --> 00:06:45,210
+Aber es ist sehr gut darin, diese Idee von Sammlerstücken zu nutzen.
+
+120
+00:06:45,210 --> 00:06:48,130
+Und es ist ziemlich gut darin, diese Idee der Personalisierung zu nutzen. Zum Beispiel
+
+121
+00:06:48,130 --> 00:06:51,550
+kannst du die Pins wirklich auswählen und entscheiden, welche Stifte du eintauschen möchtest.
+
+122
+00:06:51,550 --> 00:06:55,160
+Und was den Datenschutz angeht, ist es irgendwie mittendrin, vielleicht möchtest du nicht, dass dein
+
+123
+00:06:55,160 --> 00:06:58,330
+Standort mit deinem Freund geteilt wird, nur weil du eine PIN ausgetauscht hast.
+
+124
+00:06:58,330 --> 00:07:00,240
+Es könnte also die Privatsphäre einiger verletzen, aber
+
+125
+00:07:00,240 --> 00:07:01,540
+vielleicht wären andere damit einverstanden.
+
+126
+00:07:01,540 --> 00:07:03,080
+Im Grunde genommen
+
+127
+00:07:03,080 --> 00:07:07,970
+wird jede dieser Ideen nun gewissermaßen in all diesen Dimensionen betrachtet.
+
+128
+00:07:09,060 --> 00:07:11,310
+Und vielleicht möchten Sie noch einmal formulieren oder
+
+129
+00:07:11,310 --> 00:07:16,740
+verfeinern, ob es sich um Ihre Implikationen oder Ihre Personas handelt, oder
+
+130
+00:07:16,740 --> 00:07:20,625
+sie möglicherweise sogar anhand ihrer relativen Bedeutung einstufen, bevor Sie diesen Prozess durchlaufen,
+
+131
+00:07:20,625 --> 00:07:24,170
+da dies Ihnen wirklich dabei helfen kann, zu quantifizieren, welche Dinge wichtig sind und
+
+132
+00:07:24,170 --> 00:07:28,080
+wie diese spezielle Idee bei all diesen Anforderungen abschneidet.
+
+133
+00:07:30,090 --> 00:07:31,810
+Jetzt ist der nächste Teil irgendwie subjektiv.
+
+134
+00:07:31,810 --> 00:07:34,140
+Der Prozess der Kombination von Bewertungen oder der Diskussion oder
+
+135
+00:07:34,140 --> 00:07:37,460
+Auswahl der vielversprechendsten Ideen liegt ganz bei Ihnen.
+
+136
+00:07:37,460 --> 00:07:41,350
+Sie können diese Bewertungsergebnisse einfach anhand der verschiedenen Kriterien bewerten
+
+137
+00:07:41,350 --> 00:07:43,180
+, vielleicht erhalten Sie dadurch eine gute Antwort.
+
+138
+00:07:44,330 --> 00:07:48,160
+Oder vielleicht schließt du eine weitere Abstimmungsrunde durch die Teammitglieder ein,
+
+139
+00:07:48,160 --> 00:07:51,380
+nachdem du diese Diskussion geführt hast, in der all diese Designanforderungen oder
+
+140
+00:07:51,380 --> 00:07:53,280
+Personas wirklich berücksichtigt werden.
+
+141
+00:07:59,280 --> 00:08:03,710
+Bei der Abstimmung muss es sich also nicht um eine Idee pro Person handeln. Ich halte es für eine der hilfreichsten Möglichkeiten, dies zu tun, darin,
+
+142
+00:08:03,710 --> 00:08:07,000
+jeder Person mehrere Punkte zu geben, die sie auf die Ideen verteilen können.
+
+143
+00:08:07,000 --> 00:08:10,590
+Nehmen wir an, Sie teilen jedem Mitglied Ihres Teams mit, dass es zehn Stimmen hat und
+
+144
+00:08:10,590 --> 00:08:14,430
+sie diese nach Belieben platzieren können. Ihre Ideen sind verfügbar.
+
+145
+00:08:14,430 --> 00:08:19,020
+Wenn zum Beispiel ein bestimmtes Mitglied Ihres Teams wirklich stark ist, aber
+
+146
+00:08:19,020 --> 00:08:21,320
+eine bestimmte Idee hat, ist das der beste Weg.
+
+147
+00:08:21,320 --> 00:08:24,620
+Sie können tatsächlich alle zehn Stimmen für diese bestimmte Idee abgeben.
+
+148
+00:08:24,620 --> 00:08:27,340
+Nun könnte es auch sein, dass
+
+149
+00:08:27,340 --> 00:08:29,890
+es drei Ideen in deiner Art gibt, wenn du zwischen ihnen flüstern könntest.
+
+150
+00:08:29,890 --> 00:08:32,390
+Geben Sie also zum Beispiel nicht jede dieser drei Stimmen ab.
+
+151
+00:08:34,030 --> 00:08:37,500
+Und eine der Möglichkeiten, wie ich das häufig operationalisiere, sind Haftnotizen.
+
+152
+00:08:37,500 --> 00:08:42,320
+Hier ist ein Beispiel dafür, wie ich Studenten hatte, die Ideen festgeheftet wurden
+
+153
+00:08:42,320 --> 00:08:46,280
+und die Schüler abstimmten, indem sie einfach ihre Haftnotizen auf bestimmte Ideen platzierten.
+
+154
+00:08:46,280 --> 00:08:47,090
+Es ist sehr visuell,
+
+155
+00:08:47,090 --> 00:08:50,080
+es ist sehr einfach zu sehen, wie viele Stimmen eine bestimmte Idee erhält, und
+
+156
+00:08:50,080 --> 00:08:53,030
+es hilft den Leuten auch, ihre Entscheidungen darüber zu treffen, wie sie ihre Stimmen abgeben sollen.
+
+157
+00:08:54,880 --> 00:08:59,100
+Hoffentlich kommen Sie durch diesen Prozess tatsächlich zu den Ideen, die
+
+158
+00:08:59,100 --> 00:09:03,600
+am vielversprechendsten erscheinen, oder zumindest zu denen, die Sie jetzt den Stakeholdern
+
+159
+00:09:03,600 --> 00:09:05,990
+, Benutzern oder vielleicht Ihrem Manager mitteilen möchten.
+
+160
+00:09:05,990 --> 00:09:09,670
+Oder wer auch immer herausfindet, was die nächsten Schritte sind,
+
+161
+00:09:09,670 --> 00:09:12,870
+oder Ihnen weiterhin Feedback zu den nächsten Schritten geben kann.
+
+162
+00:09:13,950 --> 00:09:17,520
+In der Regel suchen Designer neben diesen Schritten
+
+163
+00:09:17,520 --> 00:09:20,300
+also nach bestimmten Alternativen.
+
+164
+00:09:20,300 --> 00:09:22,160
+Vielleicht hast du dich für ja entschieden,
+
+165
+00:09:22,160 --> 00:09:25,180
+visuelle Nähe zu Freunden ist die Art und Weise, wie du es mit Schuhen machen möchtest.
+
+166
+00:09:25,180 --> 00:09:28,540
+Aber jetzt müssen Sie tatsächlich herausfinden, wie diese visuelle Nähe
+
+167
+00:09:28,540 --> 00:09:29,110
+bestimmt wird.
+
+168
+00:09:29,110 --> 00:09:32,878
+Sie könnten also tatsächlich einen weiteren Brainstorming- und Verfeinerungsprozess durchlaufen.
+
+169
+00:09:32,878 --> 00:09:37,060
+Die Studie, die ich oft verwende, ist zum Beispiel die Idee des
+
+170
+00:09:37,060 --> 00:09:38,710
+Share-Table-Systems, das Eltern und Kinder verbindet.
+
+171
+00:09:38,710 --> 00:09:41,780
+Nachdem wir uns also entschieden hatten, ein Kameraprojektorsystem zu verwenden, das
+
+172
+00:09:41,780 --> 00:09:43,880
+aus den ersten Brainstorming-Ideen hervorging.
+
+173
+00:09:43,880 --> 00:09:46,850
+Jetzt haben wir einen ganzen Prozess durchlaufen, um herauszufinden, wie das
+
+174
+00:09:46,850 --> 00:09:48,620
+Kameraprojektorsystem aussehen wird.
+
+175
+00:09:48,620 --> 00:09:50,090
+Wird es eine Tischlampe sein?
+
+176
+00:09:50,090 --> 00:09:51,020
+Wird es eine Box sein?
+
+177
+00:09:51,020 --> 00:09:51,990
+Wird es ein Zelt sein?
+
+178
+00:09:51,990 --> 00:09:53,150
+Wird es ein Kabinett sein?
+
+179
+00:09:53,150 --> 00:09:53,860
+Was wird es sein?
+
+180
+00:09:55,600 --> 00:09:58,760
+Skizzieren und Storyboarden ist hier wirklich wertvoll.
+
+181
+00:09:58,760 --> 00:10:01,880
+Es gibt ein Video, das Sie sich über die Kommunikation verschiedener Ideen ansehen können, um
+
+182
+00:10:01,880 --> 00:10:07,315
+zu bleiben. Wir sind wirklich dafür, dass Skizzieren eine gute Möglichkeit ist, Ideen auszudrücken.
+
+183
+00:10:07,315 --> 00:10:08,115
+Kritik und
+
+184
+00:10:08,115 --> 00:10:12,145
+Verfeinerung von Ideen, unabhängig davon, ob Sie dies mit Stakeholdern oder Teilnehmern
+
+185
+00:10:12,145 --> 00:10:15,055
+tun oder ob Sie dies innerhalb Ihres Teams oder vielleicht mit dem Manager tun.
+
+186
+00:10:15,055 --> 00:10:18,735
+Es kann ein wirklich wertvoller Prozess sein, tatsächlich zum Kern dessen vorzudringen, was
+
+187
+00:10:18,735 --> 00:10:22,045
+eine gute Idee ausmacht, oder vielleicht einige der negativen Aspekte einer Idee herauszunehmen.
+
+188
+00:10:23,155 --> 00:10:25,985
+Und schließlich hoffe ich, dass dies idealerweise jeder
+
+189
+00:10:25,985 --> 00:10:29,130
+zu diesem Zeitpunkt tut, bevor er sich für die endgültige Idee entscheidet, die verfolgt werden soll.
+
+190
+00:10:29,130 --> 00:10:30,780
+Ich erhalte tatsächlich Benutzerfeedback.
+
+191
+00:10:30,780 --> 00:10:34,290
+An diesem Punkt werden Ihre Ideen wahrscheinlich als einzelner Absatz oder
+
+192
+00:10:34,290 --> 00:10:37,720
+als einzelne Skizze oder Zeichnung ausgedrückt, und so ist es wirklich einfach, das
+
+193
+00:10:37,720 --> 00:10:39,850
+einigen Benutzern mitzuteilen und zu sagen, dass wir uns Folgendes gedacht haben.
+
+194
+00:10:39,850 --> 00:10:41,650
+Glaubst du, das würde für dich funktionieren?
+
+195
+00:10:41,650 --> 00:10:42,930
+Denn wenn etwas für
+
+196
+00:10:42,930 --> 00:10:45,740
+sie nicht funktioniert, wird etwas wirklich mit der Art und Weise, wie sie ihr Leben leben, in Konflikt geraten.
+
+197
+00:10:45,740 --> 00:10:48,540
+Das solltest du herausfinden, wenn du 15 Minuten damit verbracht hast,
+
+198
+00:10:48,540 --> 00:10:52,010
+etwas zu skizzieren, und nicht, wenn du fünf Jahre damit verbracht hast, eine
+
+199
+00:10:52,010 --> 00:10:54,090
+neue Technologie zu entwickeln.
+
+200
+00:10:54,090 --> 00:10:57,700
+Und ja, je mehr Benutzerfeedback Sie erhalten, desto besser kontrollieren Sie Ihr Risiko.
+
+201
+00:10:57,700 --> 00:11:00,070
+Und das ist etwas, das ich dir auf jeden Fall empfehlen kann.
+
+202
+00:11:00,070 --> 00:11:03,830
+Hoffentlich hat Ihnen dieses Video einen Einblick gegeben, wie Sie von
+
+203
+00:11:03,830 --> 00:11:08,690
+einer Reihe von 500 oder 5.000 oder 100 Ideen oder was auch immer
+
+204
+00:11:08,690 --> 00:11:13,700
+zu einer überschaubareren und konkreteren Reihe von Ideen kommen, die Sie in Ihren Designs verfolgen können.
+
+205
+00:11:13,700 --> 00:11:15,889
+Und ich sehe dich im nächsten Video.

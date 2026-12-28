@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+La première étape des processus de résolution de problèmes consiste à identifier le problème le plus
+
+2
+00:00:04,990 --> 00:00:06,574
+précisément possible.
+
+3
+00:00:06,574 --> 00:00:09,941
+En répondant aux questions qui, quand, où et quoi,
+
+4
+00:00:09,941 --> 00:00:12,940
+vous comprendrez mieux la situation.
+
+5
+00:00:12,940 --> 00:00:15,969
+Ceci est conforme au principe agile qui consiste à commencer
+
+6
+00:00:15,969 --> 00:00:18,942
+par clarifier le problème avant d'essayer de le résoudre.
+
+7
+00:00:18,942 --> 00:00:22,080
+Vous devrez ensuite examiner la situation actuelle et
+
+8
+00:00:22,080 --> 00:00:25,800
+évaluer en quoi elle diffère d'une situation plus souhaitable.
+
+9
+00:00:25,800 --> 00:00:29,761
+Pour commencer, vous devez fournir une description concise du problème.

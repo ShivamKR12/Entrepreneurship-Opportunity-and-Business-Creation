@@ -1,0 +1,431 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MUSIK]
+
+2
+00:00:06,116 --> 00:00:08,113
+Hallo, ich bin Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+In den nächsten Videos
+
+4
+00:00:10,778 --> 00:00:14,980
+werden meine Kollegin Martha Cotton und ich uns darauf konzentrieren, wie wir Designforschung nutzen, um Erkenntnisse zu gewinnen.
+
+5
+00:00:14,980 --> 00:00:19,590
+Und wie uns diese Erkenntnisse dazu bringen, ein breiteres Spektrum an Ideen besser zu erforschen.
+
+6
+00:00:19,590 --> 00:00:23,440
+Wir werden uns damit befassen, wie Sie Ideen visualisieren können, damit andere sie verstehen und
+
+7
+00:00:23,440 --> 00:00:27,250
+mit ihnen interagieren können, und Sie in die Lage versetzen, Ihre Ideen zum Leben zu erwecken.
+
+8
+00:00:27,250 --> 00:00:30,960
+Schauen wir uns also die Designforschung an und wie wir sie machen.
+
+9
+00:00:30,960 --> 00:00:34,320
+Sie haben bereits gelernt, wie wichtig es ist, in den Kontext zu gehen und
+
+10
+00:00:34,320 --> 00:00:36,510
+Designforschung in diesem Bereich zu betreiben.
+
+11
+00:00:36,510 --> 00:00:39,720
+Anstatt vor Ihrem Computer, um echte Menschen
+
+12
+00:00:39,720 --> 00:00:41,900
+im Kontext ihres Alltags zu verstehen.
+
+13
+00:00:41,900 --> 00:00:46,630
+Jetzt fragen Sie sich vielleicht, ob Designerforschung anders ist als Marktforschung?
+
+14
+00:00:46,630 --> 00:00:50,560
+Designforschung stützt sich auf kleine Stichprobengrößen, die die menschliche
+
+15
+00:00:50,560 --> 00:00:54,530
+Erfahrung kontextualisieren und oft unartikulierte Bedürfnisse ans Licht bringen.
+
+16
+00:00:54,530 --> 00:00:57,160
+Es ist qualitativ, nicht quantitativ.
+
+17
+00:00:57,160 --> 00:01:02,070
+Marktforschung hingegen stützt sich häufig auf Big Data, um
+
+18
+00:01:02,070 --> 00:01:06,880
+Verhalten zu isolieren, zu validieren und/oder mit statistischen Mitteln zu belegen.
+
+19
+00:01:06,880 --> 00:01:09,580
+Aufgrund des zunehmenden Innovationsdrucks auf die Industrie
+
+20
+00:01:09,580 --> 00:01:14,160
+hat die Designforschung an Dynamik gewonnen, um umfassendere Erkenntnisse zu gewinnen,
+
+21
+00:01:14,160 --> 00:01:18,570
+die zu aussagekräftigeren Produkten, Dienstleistungen und Systemen führen.
+
+22
+00:01:18,570 --> 00:01:22,140
+Bitte haben Sie Verständnis dafür, dass wir nicht behaupten, dass Designforschung besser ist
+
+23
+00:01:22,140 --> 00:01:23,480
+als Marktforschung.
+
+24
+00:01:23,480 --> 00:01:25,710
+Beide dienen unterschiedlichen Zwecken.
+
+25
+00:01:25,710 --> 00:01:29,450
+Und arbeiten Sie am Ende zusammen, um fundierte Entscheidungen zu treffen.
+
+26
+00:01:29,450 --> 00:01:34,380
+In den vorherigen Videos waren Sie der Idee der Forschung als Inspiration ausgesetzt.
+
+27
+00:01:34,380 --> 00:01:37,790
+Ein Ausgangspunkt für die Entdeckung von Möglichkeiten.
+
+28
+00:01:37,790 --> 00:01:42,300
+Es ist wichtig, sich daran zu erinnern, dass das Ziel der Designforschung das Verständnis ist.
+
+29
+00:01:42,300 --> 00:01:46,570
+Es ist ein Prozess des Lernens, nicht des Beweisens oder Begründens.
+
+30
+00:01:46,570 --> 00:01:50,430
+Designinnovatoren sind bestrebt, echte menschliche Erfahrungen zu verstehen, und sind
+
+31
+00:01:50,430 --> 00:01:53,910
+offen dafür, etwas über Menschen und ihr Leben zu lernen.
+
+32
+00:01:53,910 --> 00:01:56,460
+Lernen und Innovation gehen Hand in Hand. Wenn Sie sich
+
+33
+00:01:56,460 --> 00:02:00,530
+für diesen Kurs anmelden, machen Sie sich dieses Führungsmerkmal zu eigen.
+
+34
+00:02:00,530 --> 00:02:02,830
+Beispiele für zwei der Techniken, die wir für die
+
+35
+00:02:02,830 --> 00:02:07,680
+Designforschung verwenden, sind immersive Beobachtung und strukturierte Interviews.
+
+36
+00:02:07,680 --> 00:02:12,420
+Immersive Beobachtung, also Forschung, die in einem Kontext durchgeführt wird, in dem Produkte oder
+
+37
+00:02:12,420 --> 00:02:14,440
+Dienstleistungen tatsächlich erlebt werden,
+
+38
+00:02:14,440 --> 00:02:19,430
+kann sowohl dazu genutzt werden, Chancen zu identifizieren als auch Ideen zu erforschen. Der
+
+39
+00:02:19,430 --> 00:02:25,370
+Kontext bietet umfangreiche Hinweise, die weit über das hinausgehen, was in einer anonymen Umgebung zu sehen ist.
+
+40
+00:02:25,370 --> 00:02:28,380
+Strukturierte Interviews sind geführte Gespräche, die dazu beitragen, ein
+
+41
+00:02:28,380 --> 00:02:32,260
+besseres Verständnis für einen Benutzer und seine Bedürfnisse zu entwickeln.
+
+42
+00:02:32,260 --> 00:02:35,400
+Dazu müssen wir dafür sorgen, dass sich der Benutzer wohl fühlt.
+
+43
+00:02:35,400 --> 00:02:39,020
+Ermöglichen Sie ihm oder ihr, ihre Geschichten zu erzählen.
+
+44
+00:02:39,020 --> 00:02:43,630
+Durch diese Methoden werden unerfüllte und unartikulierte Bedürfnisse aufgedeckt.
+
+45
+00:02:43,630 --> 00:02:46,530
+Dem Designinnovator eine empathische Perspektive geben
+
+46
+00:02:46,530 --> 00:02:49,030
+, die den Entscheidungsprozess beeinflusst und
+
+47
+00:02:49,030 --> 00:02:52,960
+gleichzeitig dazu beiträgt, einen zukünftigen Stand dessen zu beleuchten, was möglich sein könnte. Die
+
+48
+00:02:52,960 --> 00:02:55,860
+Designforschung lehrt uns, niemals davon auszugehen, dass wir bereits
+
+49
+00:02:55,860 --> 00:03:00,890
+wissen, wie die Erfahrungen der Menschen sind, bevor wir sie selbst sehen.
+
+50
+00:03:00,890 --> 00:03:05,050
+Der Prozess der Designforschung öffnet dir die Möglichkeit, zu lernen und dich
+
+51
+00:03:05,050 --> 00:03:06,450
+überraschen zu lassen.
+
+52
+00:03:06,450 --> 00:03:10,510
+Selbst wenn sie arbeiten, geht es bei dir um etwas scheinbar Alltägliches und
+
+53
+00:03:10,510 --> 00:03:13,770
+Gewöhnliches wie zu untersuchen, wie Menschen Lebensmittel kaufen.
+
+54
+00:03:13,770 --> 00:03:18,980
+Sie fragen sich vielleicht, welche Ergebnisse aus der Designforschung resultieren?
+
+55
+00:03:18,980 --> 00:03:21,620
+Wie sieht die Capture-Design-Forschung aus?
+
+56
+00:03:21,620 --> 00:03:26,550
+Hier ist ein Beispiel dafür, was ein Designteam durch die Durchführung von Designforschungen erfasst.
+
+57
+00:03:26,550 --> 00:03:29,640
+Das Projekt untersuchte das Verbrauchererlebnis
+
+58
+00:03:29,640 --> 00:03:32,090
+bei der Bestellung und Abholung in einem Schnellrestaurant.
+
+59
+00:03:32,090 --> 00:03:35,590
+Durch intensive Beobachtung und strukturierte Interviews entdeckte das Team
+
+60
+00:03:35,590 --> 00:03:38,600
+eine Vielzahl von Problembereichen, die sowohl artikuliert als auch
+
+61
+00:03:38,600 --> 00:03:42,290
+unartikuliert waren und eine Reihe von Innovationsmöglichkeiten aufzeigten.
+
+62
+00:03:43,550 --> 00:03:47,110
+Lassen Sie uns nun darüber sprechen, wie Sie sich auf die Designforschung vorbereiten würden.
+
+63
+00:03:47,110 --> 00:03:50,580
+Designforschung ist mehr als nur rumhängen und Fragen stellen.
+
+64
+00:03:50,580 --> 00:03:55,870
+Es muss sorgfältig geplant, entwickelt und rigoros ausgeführt werden.
+
+65
+00:03:55,870 --> 00:03:59,069
+Das erste, worüber Sie nachdenken müssen, sind Ihre Forschungsziele.
+
+66
+00:04:00,110 --> 00:04:03,700
+Was möchtest du lernen und wo möchtest du es lernen?
+
+67
+00:04:03,700 --> 00:04:06,540
+Ihre Forschungsziele lassen sich am besten formulieren, wenn sie mit
+
+68
+00:04:06,540 --> 00:04:08,570
+Verben wie verstehen beginnen.
+
+69
+00:04:08,570 --> 00:04:12,160
+Lassen Sie uns also die Herausforderung betrachten,
+
+70
+00:04:12,160 --> 00:04:14,940
+während des hektischen Frühstücks neue Produktmöglichkeiten für Familien zu entwickeln.
+
+71
+00:04:14,940 --> 00:04:17,570
+Ein gutes Ziel der Designforschung könnte darin bestehen
+
+72
+00:04:17,570 --> 00:04:20,577
+, die Frühstücksroutinen vielbeschäftigter Familien zu verstehen.
+
+73
+00:04:20,577 --> 00:04:25,020
+Umgekehrt wäre ein nicht so gutes Forschungsziel für Design,
+
+74
+00:04:25,020 --> 00:04:27,060
+warum essen Familien weniger Müsli?
+
+75
+00:04:27,060 --> 00:04:31,020
+Das erste Ziel gibt Ihnen die Möglichkeit, eine Reihe von familiären Interaktionen,
+
+76
+00:04:31,020 --> 00:04:35,160
+Aktivitäten und Umgebungen zu beobachten, während letzteres ein Problem definiert, das möglicherweise das
+
+77
+00:04:35,160 --> 00:04:38,130
+bedeutendste Problem ist, das es zu lösen gilt oder auch nicht.
+
+78
+00:04:38,130 --> 00:04:39,710
+Nachdem Sie Ihre Ziele festgelegt haben,
+
+79
+00:04:39,710 --> 00:04:43,350
+müssen Sie überlegen, wohin Sie gehen, um Designforschung zu betreiben.
+
+80
+00:04:43,350 --> 00:04:46,930
+Denken Sie daran, dass es wichtig ist, sich darüber im Klaren zu sein, dass Designforschung
+
+81
+00:04:46,930 --> 00:04:48,500
+außerhalb des Büros stattfinden muss.
+
+82
+00:04:48,500 --> 00:04:52,820
+Beobachtungen in Verbindung mit eingehenden Interviews sind von grundlegender Bedeutung für
+
+83
+00:04:52,820 --> 00:04:56,150
+ein aussagekräftiges Verständnis von Menschen und Umgebungen.
+
+84
+00:04:56,150 --> 00:04:58,500
+Ereignisse, Verhaltensweisen und Interaktionen.
+
+85
+00:04:58,500 --> 00:05:01,630
+Wenn Ihre Herausforderung also darin besteht,
+
+86
+00:05:01,630 --> 00:05:05,560
+während des hektischen Frühstücks neue Produktmöglichkeiten für Familien zu finden, könnten Sie erwägen,
+
+87
+00:05:05,560 --> 00:05:09,440
+Ihre Recherche während des Frühstücks mit der Familie zu Hause durchzuführen.
+
+88
+00:05:09,440 --> 00:05:13,580
+Wenn diese Familie im Auto isst, würdest du mit ihnen im Auto fahren.
+
+89
+00:05:13,580 --> 00:05:18,830
+Dieses persönliche Eintauchen, so unangenehm sich das auf den ersten Blick auch anfühlen mag, ist
+
+90
+00:05:18,830 --> 00:05:22,830
+für den Designinnovator wichtig, um eine empathische Linse zu entwickeln, aus der er entwerfen kann.
+
+91
+00:05:22,830 --> 00:05:26,500
+Um es klar zu sagen: Empathie ist das Verstehen und
+
+92
+00:05:26,500 --> 00:05:30,860
+die Fähigkeit, die Gefühle eines anderen durch eine Erfahrung zu teilen.
+
+93
+00:05:30,860 --> 00:05:34,970
+Designinnovatoren sind nicht nur durch eine gelebte Erfahrung und die
+
+94
+00:05:34,970 --> 00:05:38,980
+Entwicklung einer empathischen Linse besser informiert, sie lassen sich auch inspirieren. Um
+
+95
+00:05:38,980 --> 00:05:39,960
+dies näher zu erläutern,
+
+96
+00:05:39,960 --> 00:05:43,990
+würde ich empfehlen, sich auf extreme Nutzer zu konzentrieren, um einzigartige
+
+97
+00:05:43,990 --> 00:05:48,100
+Verhaltensweisen zu verstehen, die nicht nur neue Möglichkeiten eröffnen, sondern
+
+98
+00:05:48,100 --> 00:05:53,190
+auch Mythen oder allgemein verbreitete Wahrheiten über den Bereich, in dem Sie entwerfen, entlarven könnten.
+
+99
+00:05:53,190 --> 00:05:57,150
+Es ist auch wichtig zu bedenken, dass
+
+100
+00:05:57,150 --> 00:06:01,510
+Ihre Teilnehmer für diese Art von Forschung Experten sind und Sie sie als solche behandeln müssen.
+
+101
+00:06:01,510 --> 00:06:04,940
+Du bist der Lernende und ein Gast in ihrer Welt.
+
+102
+00:06:04,940 --> 00:06:07,790
+Ihre Aufgabe ist es, aufgeschlossen, geduldig und
+
+103
+00:06:07,790 --> 00:06:11,924
+respektvoll damit umzugehen, wie Benutzer ihr Leben leben, und niemals voreingenommen zu sein.
+
+104
+00:06:13,160 --> 00:06:16,040
+Sobald Sie Ihre Einwände und Ihren Leitfaden geklärt haben,
+
+105
+00:06:16,040 --> 00:06:20,810
+müssen Sie darüber nachdenken, welche Methoden der Designforschung Sie in diesem Bereich anwenden möchten.
+
+106
+00:06:20,810 --> 00:06:23,454
+Im nächsten Video werden wir die Tools und
+
+107
+00:06:23,454 --> 00:06:27,151
+Techniken untersuchen, die für eine effektive Designforschung erforderlich sind.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MUSIK]

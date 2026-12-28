@@ -1,0 +1,234 @@
+1
+00:00:00,110 --> 00:00:02,460
+It's the moment
+we've been waiting
+
+2
+00:00:02,460 --> 00:00:04,815
+for, drumroll, please.
+
+3
+00:00:04,815 --> 00:00:07,455
+We're ready to write
+a problem statement.
+
+4
+00:00:07,455 --> 00:00:10,035
+A problem statement is
+a clear description
+
+5
+00:00:10,035 --> 00:00:12,775
+of the user's needs that
+should be addressed.
+
+6
+00:00:12,775 --> 00:00:15,125
+Problem statements
+align the team
+
+7
+00:00:15,125 --> 00:00:17,405
+on which user
+problem to focus on,
+
+8
+00:00:17,405 --> 00:00:19,540
+giving everyone a clear goal.
+
+9
+00:00:19,540 --> 00:00:23,010
+A strong problem statement
+is human-centered.
+
+10
+00:00:23,010 --> 00:00:24,770
+It should be broad enough to
+
+11
+00:00:24,770 --> 00:00:26,795
+allow for some creative freedom,
+
+12
+00:00:26,795 --> 00:00:29,060
+but narrow enough
+that it can actually
+
+13
+00:00:29,060 --> 00:00:31,430
+be solved by a design solution.
+
+14
+00:00:31,430 --> 00:00:35,255
+Problem statements can be
+written using a simple formula.
+
+15
+00:00:35,255 --> 00:00:38,200
+Start with the name of the user.
+
+16
+00:00:38,200 --> 00:00:42,065
+Add a short description of
+the user's characteristics.
+
+17
+00:00:42,065 --> 00:00:44,795
+Clearly describe the user's need
+
+18
+00:00:44,795 --> 00:00:47,945
+and explain why the
+user has that need.
+
+19
+00:00:47,945 --> 00:00:50,795
+In other words, an
+insight about the user.
+
+20
+00:00:50,795 --> 00:00:54,980
+For example, Amal is
+the name of the user.
+
+21
+00:00:54,980 --> 00:00:58,325
+His user characteristic
+is that he's an athlete.
+
+22
+00:00:58,325 --> 00:01:00,380
+His user need is that he wants
+
+23
+00:01:00,380 --> 00:01:02,660
+to sign up for a workout class,
+
+24
+00:01:02,660 --> 00:01:05,000
+and the insight or why he has
+
+25
+00:01:05,000 --> 00:01:06,170
+the need is that
+
+26
+00:01:06,170 --> 00:01:09,050
+the workout classes are
+filling up quickly.
+
+27
+00:01:09,050 --> 00:01:12,815
+What can we learn from an
+effective problem statement?
+
+28
+00:01:12,815 --> 00:01:16,890
+First, problem statements
+help us establish goals.
+
+29
+00:01:16,890 --> 00:01:18,845
+An effective problem statement
+
+30
+00:01:18,845 --> 00:01:21,350
+tells you what the
+user really needs.
+
+31
+00:01:21,350 --> 00:01:24,695
+Defining the goal clearly
+and concisely gets
+
+32
+00:01:24,695 --> 00:01:26,015
+everyone on the design team
+
+33
+00:01:26,015 --> 00:01:28,570
+onboard and focused
+on the same thing.
+
+34
+00:01:28,570 --> 00:01:30,710
+Second, problem statements
+
+35
+00:01:30,710 --> 00:01:32,960
+help us understand constraints.
+
+36
+00:01:32,960 --> 00:01:34,670
+We want to know what's keeping
+
+37
+00:01:34,670 --> 00:01:37,120
+users from satisfying
+their needs.
+
+38
+00:01:37,120 --> 00:01:41,480
+Third, problem statements
+help us define deliverables.
+
+39
+00:01:41,480 --> 00:01:43,895
+When we finally
+solve the problem,
+
+40
+00:01:43,895 --> 00:01:45,680
+what will we have
+to show for it?
+
+41
+00:01:45,680 --> 00:01:48,925
+It's helpful to know what
+our solution will produce.
+
+42
+00:01:48,925 --> 00:01:51,350
+Finally, problem
+statements help us
+
+43
+00:01:51,350 --> 00:01:53,660
+create benchmarks for success.
+
+44
+00:01:53,660 --> 00:01:56,150
+How will we know
+when we succeed?
+
+45
+00:01:56,150 --> 00:01:59,419
+If your goal is to open
+a door, for example,
+
+46
+00:01:59,419 --> 00:02:01,070
+you'll know you've
+succeeded when you
+
+47
+00:02:01,070 --> 00:02:03,065
+can see what's behind the door.
+
+48
+00:02:03,065 --> 00:02:04,820
+Most design problems will be
+
+49
+00:02:04,820 --> 00:02:06,980
+more complicated
+than opening a door,
+
+50
+00:02:06,980 --> 00:02:08,180
+but the benchmark for
+
+51
+00:02:08,180 --> 00:02:11,520
+success should be just
+as straightforward.

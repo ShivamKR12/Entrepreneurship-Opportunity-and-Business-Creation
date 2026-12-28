@@ -1,0 +1,455 @@
+1
+00:00:01,275 --> 00:00:06,307
+Ushbu videoda muqobillarni yaratish va taqqoslashning kuchi haqida gapirmoqchiman.
+
+2
+00:00:06,307 --> 00:00:08,723
+Va buni amalga oshirish uchun men
+
+3
+00:00:08,723 --> 00:00:13,572
+Stanford University universitetida Steven Downing doktoranturadan keyingi olim sifatida qilgan tadqiqotlarini men bilan baham ko'rmoqchiman. Diz@@
+
+4
+00:00:14,741 --> 00:00:18,340
+ayn qilayotganda, sifatni olish
+
+5
+00:00:18,340 --> 00:00:21,940
+va eng yaxshi dizaynni topishga harakat qilish mantiqiyroq bo'ladimi?
+
+6
+00:00:21,940 --> 00:00:29,131
+Yoki sinash va o'rganish va tushunish uchun yo'l sifatida birinchi navbatda miqdor uchun borish mantiqiyroq emasmi?
+
+7
+00:00:29,131 --> 00:00:34,967
+Bayles va Orland sinfni yarmiga ajratadigan san'at o'qituvchisi haqida hikoya qiladi
+
+8
+00:00:34,967 --> 00:00:37,046
+va u sinfning yarmiga
+
+9
+00:00:37,046 --> 00:00:42,779
+“Siz faqat siz yaratgan eng yaxshi narsaning sifati bo'yicha baholanasiz”, deb aytadi.
+
+10
+00:00:42,779 --> 00:00:44,557
+U sinfning boshqa yarmiga shunday deydi:
+
+11
+00:00:44,557 --> 00:00:48,281
+“Siz qilgan narsalarning miqdori bo'yicha baholanasiz.
+
+12
+00:00:48,281 --> 00:00:52,446
+Bu qanchalik yaxshi ekanligi muhim emas; faqat siz qancha pul ishlab topishingizdir”.
+
+13
+00:00:52,446 --> 00:00:57,799
+Va bu o'qituvchining topgani shundaki, miqdor guruhi bizning ish qoziqlarimizni mashg'ul qilib
+
+14
+00:00:57,799 --> 00:01:02,613
+, ularning xatolaridan o'rganayotganda, sifat guruhi nazariyalash atrofida o'tirishdi va kunning oxirida
+
+15
+00:01:02,613 --> 00:01:07,705
+ularning sa'y-harakatlari uchun ulkan nazariyalar va o'lik loy qoziqlaridan ko'ra ko'proq narsani ko'rsatishlari yo'q edi.
+
+16
+00:01:07,705 --> 00:01:14,096
+Demak, bu bizga tezda ko'plab alternativlarni ishlab chiqarish juda ko'p qiymatga ega ekanligi haqida ba'zi sezgi beradi.
+
+17
+00:01:14,096 --> 00:01:19,095
+Va bu yanada kashf qilish uchun, Steven va men odamlar tuxum tomchi qurilmalar yaratish edi.
+
+18
+00:01:19,095 --> 00:01:21,096
+Siz buni o'rta maktabda bo'lganingizda qilgan bo'lishingiz mumkin.
+
+19
+00:01:21,096 --> 00:01:23,898
+Agar bunday qilmagan bo'lsangiz, bu juda qiziqarli va men uni sinab ko'rishni taklif qilaman.
+
+20
+00:01:23,898 --> 00:01:25,708
+Va siz tuxum tomchi qurilma bilan nima qilishingiz mumkin,
+
+21
+00:01:25,708 --> 00:01:30,286
+siz tuxumni tushishdan himoya qiladigan contraption qurmoqdasiz. M@@
+
+22
+00:01:30,286 --> 00:01:36,432
+ana, biz uchinchi qavatdagi ofis derazasidan bittasini tashladik va mana, tuxum omon qoldi.
+
+23
+00:01:36,432 --> 00:01:42,083
+Va biz ushbu dizayndan farq qiladigan bir qator odamlarni sinovdan o'tkazdik va odamlar har xil narsalarni topishadi.
+
+24
+00:01:42,083 --> 00:01:47,588
+Ular yaxshi g'oyalar, yomon g'oyalar va ijodiy echimlar va haqiqatan ham tasavvur qilmaydigan fikrlar bilan chiqishadi.
+
+25
+00:01:47,588 --> 00:01:50,460
+Va haqiqatan ham qiziq narsa shundaki, umuman
+
+26
+00:01:50,460 --> 00:01:58,479
+olganda, odamlar ko'pincha bitta fikrni erta tanlashadi va ular bunga o'z zarariga yopishib olishadi.
+
+27
+00:01:58,479 --> 00:02:02,582
+Shunday qilib, bu erda bir nechta ishtirokchilar bu tajriba haqida gapirishadi.
+
+28
+00:02:02,582 --> 00:02:07,395
+(Yo'q, bilmayman, negaki bu... bu yagona fikr bo'lib tuyuladi, chunki
+
+29
+00:02:07,395 --> 00:02:12,163
+platforma bo'lishi kerak, keyin iloji bo'lsa, materiallar bilan yostiqlashadi.
+
+30
+00:02:12,163 --> 00:02:14,286
+Men... men boshqa yo'lni ko'rmayapman.
+
+31
+00:02:14,286 --> 00:02:18,331
+>> Men juda yaxshi tashqaridagi mutafakkir emasman,
+
+32
+00:02:18,331 --> 00:02:21,977
+shuning uchun men faqat bitta fikr bor edi va men uni ishlashga harakat qilmoqchi edim.
+
+33
+00:02:21,977 --> 00:02:27,512
+>> Men turdagi butun parashyut g'oyasi bilan ketdi, va men boshidan bor edi nima. Shunday qilib.
+
+34
+00:02:27,512 --> 00:02:33,249
+>> Bu bunday dizayn uchun eng yaxshi yondashuv.)
+
+35
+00:02:34,172 --> 00:02:38,970
+Bu erda ko'rgan narsalar Karl Dunkerning “funktsional fiksatsiya” deb atagan narsaning misolidir.
+
+36
+00:02:38,970 --> 00:02:44,585
+U 1940 yillarda olib borgan bir qator tajribalarda odamlarga shunday vazifalar berdi:
+
+37
+00:02:44,585 --> 00:02:50,103
+“Mumning hech biri stolga tomilmasligi uchun shamni devorga yopishtiring”.
+
+38
+00:02:50,103 --> 00:02:53,352
+Odamlarning o'n, yigirma foizi buni tushunishdi.
+
+39
+00:02:53,352 --> 00:03:03,245
+Bir oz vaqt ajrating va buni aniqlay olasizmi yoki yo'qligini ko'ring.
+
+40
+00:03:03,245 --> 00:03:07,665
+Yechim - ikkingiz olganingizdek, lekin men ko'pchilik bunday qilmagan deb hisoblayman -
+
+41
+00:03:07,665 --> 00:03:13,495
+bu takkalarni ushlab turadigan qutini olib, undan sham uchun idish sifatida ishlatishdir.
+
+42
+00:03:13,495 --> 00:03:16,619
+Bu mumni stolga tomchilashdan himoya qiladi.
+
+43
+00:03:16,619 --> 00:03:24,239
+Va buning qizig'i shundaki, takkalar qutida bo'lgani uchun biz qutini ko'rmaymiz.
+
+44
+00:03:24,239 --> 00:03:29,640
+Agar siz odamlarga
+
+45
+00:03:29,640 --> 00:03:37,074
+aynan bir xil sozlamani bersangiz, u erda takslar qutidan tashqarida bo'lsa, to'satdan quti aniq manba sifatida mavjud bo'ladi va deyarli hamma aynan shu muammoni hal qiladi.
+
+46
+00:03:37,074 --> 00:03:39,463
+Shunday qilib, Stiven va men yo'lga chiq
+
+47
+00:03:39,463 --> 00:03:44,788
+dik va odamlarning dizayn jarayonini yanada ko'proq alternativlarni kashf etish uchun kengaytira olamizmi yoki yo'qligini aniqlashga harakat qildik.
+
+48
+00:03:44,788 --> 00:03:49,533
+Va biz qilgan ishlardan biri shundaki, biz odamlarni parallel ravishda bir nechta alternativalar bilan chiqishga majbur qildik.
+
+49
+00:03:49,533 --> 00:03:52,162
+Biz buni parallel prototiplash deb ataymiz
+
+50
+00:03:52,162 --> 00:03:58,653
+va ushbu maxsus tadqiqotda biz odamlar veb-uchun grafik reklamalarni loyihalashtirganmiz.
+
+51
+00:03:58,653 --> 00:04:01,509
+Shunday qilib, biz odamlarni ikkita shartdan biriga qo'ymoqchimiz:
+
+52
+00:04:01,509 --> 00:04:07,824
+Siz yoki ketma-ket holatda bo'lasiz, bu erda iterativ ravishda boshidan oxirigacha oltita prototipni yaratasiz;
+
+53
+00:04:07,824 --> 00:04:13,635
+yoki parallel holatda, bu erda uchta muqobil yaratasiz, fikr-mu
+
+54
+00:04:13,635 --> 00:04:16,080
+lohazalarni olasiz, yana ikkitasini yaratasiz, fikr-mulohazalarni olasiz va keyin yakuniy qilasiz.
+
+55
+00:04:16,080 --> 00:04:20,834
+Men aniqlik kiritishim kerakki, mavjud bo'lgan vaqt miqdori ikkala sharoitda ham aynan bir xil edi va har ikkala sharoitda
+
+56
+00:04:20,834 --> 00:04:24,506
+ham odamlar aynan bir xil miqdordagi fikr-mulohaza olishdi.
+
+57
+00:04:24,506 --> 00:04:27,631
+Faqatgina farq shundaki, ular uni qachon va qanday qilib olishdi.
+
+58
+00:04:29,354 --> 00:04:33,709
+Va yana, odamlar har xil narsalar bilan chiqishadi:
+
+59
+00:04:33,709 --> 00:04:41,923
+yaxshi bajarilgan va yomon bajarilgan ijodiy g'oyalar va g'oyaviy g'oyalar va umuman olganda, biz veb-analitikadan foydalanib,
+
+60
+00:04:41,923 --> 00:04:46,617
+odamlar ushbu reklamalarni bosgan bosish tezligini o'lchashga qodirmiz.
+
+61
+00:04:46,617 --> 00:04:52,580
+Shunday qilib, so'nggi bir necha yil ichida biz Internetda millionlab reklamalarni namoyish qildik.
+
+62
+00:04:52,580 --> 00:04:57,868
+Va biz ko'rib turgan narsa, umuman olganda, parallel dizayn tibbiyotiga ega bo'lgan ishtirok
+
+63
+00:04:57,868 --> 00:05:02,806
+chilar - parallel ravishda bir nechta muqobil yaratishga majbur bo'lgan - yuqori marta bosish darajasiga ega edi:
+
+64
+00:05:02,806 --> 00:05:07,168
+Ular yaratgan reklamalar seriyali holatdagi reklamalarga qaraganda ko'proq tıklangan.
+
+65
+00:05:07,168 --> 00:05:13,247
+Va nafaqat bu, balki ushbu reklamalarni bosgan va keyinchalik saytga kirgan odamlar ushbu saytda
+
+66
+00:05:13,247 --> 00:05:16,329
+juda ko'p vaqt sarflashdi
+
+67
+00:05:16,329 --> 00:05:21,500
+va bu bizga aytadigan narsa shundaki, biz ushbu reklamalarga to'g'ri odamlarni olmoqdamiz.
+
+68
+00:05:22,039 --> 00:05:27,799
+Shuningdek, biz
+
+69
+00:05:27,799 --> 00:05:34,171
+da mutaxassislar bor edi - reklama mutaxassislari ham, ushbu veb-sayt uchun mijozlar ham reklamalar sifatini baholashdi va mutaxassislar parallel reklamalarning sifatini yuqori deb baholashdi.
+
+70
+00:05:34,171 --> 00:05:38,720
+Va keyin biz reklamalarning xilma-xilligi uchun onlayn olomon tomonidan baholangan reklamalar bor edi.
+
+71
+00:05:38,720 --> 00:05:42,592
+Ko'rib turganimiz esa parallel holatdagi reklamalar ham ko'proq xilma-xildir.
+
+72
+00:05:44,330 --> 00:05:48,625
+Va nima uchun parallel yondashuv yaxshiroq natijalar beradi?
+
+73
+00:05:49,379 --> 00:05:53,754
+O'ylaymanki, parallel ravishda bir nechta muqobil yaratish qiladigan muhim narsal
+
+74
+00:05:53,754 --> 00:05:56,904
+ardan biri, bu sizning egoingizni siz qilgan narsadan ajratib turadi.
+
+75
+00:05:56,904 --> 00:06:02,655
+Agar men faqat bitta fikrim bor va siz uni tanqid qilsangiz, men buni men haq
+
+76
+00:06:02,655 --> 00:06:06,412
+imda mulohaza sifatida
+
+77
+00:06:06,412 --> 00:06:12,150
+qarataman; agar menda bir nechta fikrlar bor va ular haqida tanqid
+
+78
+00:06:12,150 --> 00:06:18,083
+qilsam, bu fikrlar haqidagi fikr-mulohazalari men haqimda referendumni emas, shuningdek, avtomatik ravishda, bir nechta mu
+
+79
+00:06:18,083 --> 00:06:23,213
+qobil yaratish orqali odamlar yaratganlarini taqqoslash va kelajakda bir dizayndan o'rganishlarini o'tkazishga ilhomlanadi.
+
+80
+00:06:24,029 --> 00:06:27,173
+Va biz ushbu transferni turli xil domenlarda ko'ramiz.
+
+81
+00:06:27,173 --> 00:06:30,847
+Misol uchun, Dedre Gentnerning biznes muzokaralari bo'yicha tadqiqotlarida uning
+
+82
+00:06:30,847 --> 00:06:34,524
+ishtirokchilari biznes maktab
+
+83
+00:06:34,524 --> 00:06:40,286
+i holatlarini o'qishgan va u odamlar holatlarni birma-bir o'qib, har biri haqida alohida o'ylashlari
+
+84
+00:06:40,286 --> 00:06:44,555
+yoki odamlar ularni bir vaqtning o'zida ikkitasini o'qib, taqqoslashlari kerak edi.
+
+85
+00:06:44,555 --> 00:06:49,219
+Va u aniqlagan narsa shundaki, odamlarning ikkita holatni taqqoslashi -
+
+86
+00:06:49,219 --> 00:06:53,057
+ularni farqlay olish va o'xshashlik
+
+87
+00:06:53,057 --> 00:06:58,804
+larni ko'rish - bu
+
+88
+00:06:58,804 --> 00:07:04,506
+holatlardan chiqib, yangi muzokara vazifasiga o'tkazish imkoniyatiga ega bo'lgan donolik miqdorining uch barobar oshishiga olib keldi.
+
+89
+00:07:04,506 --> 00:07:10,410
+Shunday qilib, biz bundan chiqadigan narsa shundaki, ehtimol, bir nechta alternativalarni yaratishning katta afzalliklari bor,
+
+90
+00:07:10,410 --> 00:07:13,980
+ayniqsa dizayn jamoalari uchun emas, balki individual dizayn uchun.
+
+91
+00:07:13,980 --> 00:07:18,925
+Shunday qilib, biz olib borgan keyingi tajriba bir nechta alternativalarni almashishga qaradi.
+
+92
+00:07:20,064 --> 00:07:23,846
+Xuddi shu asosiy g'oya - bu safar bizda yangi mijoz bor.
+
+93
+00:07:23,846 --> 00:07:27,048
+Va biz odamlar yo yaratish va bir nechta almashish, bir nechta yaratish va
+
+94
+00:07:27,048 --> 00:07:29,423
+ularning eng yaxshi baham ko'rish
+
+95
+00:07:29,423 --> 00:07:32,319
+yoki faqat bitta yaratish va baham ko'rish uchun boryapmiz.
+
+96
+00:07:32,319 --> 00:07:35,758
+Ishtirokchilar turli xil dizaynlarni ishlab chiqdilar.
+
+97
+00:07:35,758 --> 00:07:37,781
+Va [nima] siz ko'rishingiz mumkin,
+
+98
+00:07:37,781 --> 00:07:42,327
+“bir nechta ulashish” sharti boshqa ikkita shartdan keskin ustun turadi.
+
+99
+00:07:42,327 --> 00:07:48,257
+Shunday qilib, bir nechta dizaynlarni yaratish va almashish imkoniyatiga ega bo'lish jamoalar uchun ayniqsa katta foyda keltiradi.
+
+100
+00:07:48,257 --> 00:07:50,826
+Va buning bir qator sabablari bor.
+
+101
+00:07:50,826 --> 00:07:55,117
+Men, ayniqsa, guruh munosabatlarining oshishiga ishora qilmoqchiman.
+
+102
+00:07:55,117 --> 00:07:59,745
+Biz odamlardan topshiriqdan oldin ham, keyin ham,
+
+103
+00:07:59,745 --> 00:08:06,784
+yaratish va ulashish sharoitida jamoadoshi haqida qanday fikrda ekanliklarini so'raganimizda, odamlar bundan keyin jamoadoshlari haqida yomon his qilishdi -
+
+104
+00:08:06,784 --> 00:08:13,907
+yagona dizayn yondashuvi jamoadoshlari o'rtasida dushmanlik va dushmanlikni keltirib chiqarishi mumkin - holbuki, bir
+
+105
+00:08:13,907 --> 00:08:19,404
+nechta dizaynlarni yaratishda va almashishda odamlar jamoadoshlari haqida yaxshiroq his qilishdi.
+
+106
+00:08:20,465 --> 00:08:25,290
+Foydalanuvchilar bilan ham, dizaynerlar bilan ham bir nechta dizaynlarni almashishning muhim foydasi
+
+107
+00:08:25,290 --> 00:08:30,898
+shundaki, alternativlar mumkin bo'lgan dizaynlarning makoni haqida gapirish uchun so'z boyligini ta'minlaydi.
+
+108
+00:08:30,898 --> 00:08:35,072
+Tohidi va hamkasblari ko'rsatganidek, bu foydalanuvchilar uchun ayniqsa qimmatli bo'lishi mumkin,
+
+109
+00:08:35,072 --> 00:08:38,220
+chunki foydalanuvchilar mumkin bo'lgan dizaynlarning maydoni nima ekanligini bilishmaydi.
+
+110
+00:08:38,220 --> 00:08:42,407
+Shunday qilib, bir nechta alternativlarga ega bo'lish bu lug'atni beradi. U@@
+
+111
+00:08:43,268 --> 00:08:46,559
+mid qilamanki, bugungi ma'ruza sizga
+
+112
+00:08:46,559 --> 00:08:49,490
+turli xil alternativalarni yaratish nima uchun qimmatli ekanligi haqida kontseptual vositalarni taqdim etdi.
+
+113
+00:08:49,490 --> 00:08:53,302
+Va umid qilamanki, bu sizning dizayn loyihalaringiz haqida borayotganda siz uchun haqiqatan ham foydali bo'ladi.
+
+114
+00:08:53,302 --> 00:08:56,640
+Keyingi safar ko'rishaman.

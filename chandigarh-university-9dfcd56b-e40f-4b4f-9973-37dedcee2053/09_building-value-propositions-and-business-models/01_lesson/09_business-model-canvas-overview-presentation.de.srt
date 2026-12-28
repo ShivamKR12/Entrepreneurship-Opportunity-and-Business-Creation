@@ -1,0 +1,583 @@
+1
+00:00:00,500 --> 00:00:05,000
+Herzlich willkommen und vielen Dank, dass Sie sich für The Business Model Canvas angemeldet haben, ein Tool für
+
+2
+00:00:05,000 --> 00:00:07,490
+Unternehmer und Innovatoren.
+
+3
+00:00:07,490 --> 00:00:09,300
+Ich bin Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Wir haben uns im Einführungsvideo kennengelernt.
+
+5
+00:00:11,870 --> 00:00:15,120
+Ich hatte das Vergnügen und das Privileg, als Kursleiter zu fungieren.
+
+6
+00:00:16,280 --> 00:00:19,670
+Wie wir bereits besprochen haben, ist dieses Programm ein Korsett.
+
+7
+00:00:19,670 --> 00:00:21,900
+Projektbasiertes Lernen.
+
+8
+00:00:21,900 --> 00:00:26,850
+Das bedeutet also, dass wir gemeinsam sowohl lernen als auch handeln werden.
+
+9
+00:00:26,850 --> 00:00:27,580
+Machen wir uns also an die Arbeit.
+
+10
+00:00:30,700 --> 00:00:34,320
+Der Ausgangspunkt jeder guten Diskussion über die Entwicklung von Geschäftsmodellen ist
+
+11
+00:00:34,320 --> 00:00:37,389
+ein gemeinsames Verständnis davon, was ein Geschäftsmodell ist.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder und Yves Pigneur, die Autoren des Bestsellers
+
+13
+00:00:42,880 --> 00:00:47,800
+the Business Model Generation, definieren ein Geschäftsmodell als das Grundprinzip
+
+14
+00:00:47,800 --> 00:00:52,450
+wie ein Unternehmen Werte schafft, liefert und einfängt.
+
+15
+00:00:52,450 --> 00:00:54,920
+Lassen Sie mich das wiederholen.
+
+16
+00:00:54,920 --> 00:00:59,810
+Ein Geschäftsmodell ist das Grundprinzip, wie ein Unternehmen Werte schafft,
+
+17
+00:00:59,810 --> 00:01:01,550
+liefert und einfängt.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex und Yves glauben, dass ein Geschäftsmodell am besten durch neun
+
+19
+00:01:08,750 --> 00:01:11,660
+Grundbausteine beschrieben werden kann, die
+
+20
+00:01:11,660 --> 00:01:15,940
+die Logik aufzeigen, wie ein Unternehmen beabsichtigt, Kunden zu gewinnen und Geld zu verdienen.
+
+21
+00:01:15,940 --> 00:01:19,520
+Deshalb haben sie das Business Model Canvas erfunden.
+
+22
+00:01:20,550 --> 00:01:26,230
+In diesem Modul beginnen wir mit einem Programmüberblick und den Projektleistungen.
+
+23
+00:01:26,230 --> 00:01:29,810
+Dann werden wir kurz über die neun Bausteine sprechen und
+
+24
+00:01:29,810 --> 00:01:32,870
+mit einer Erklärung Ihrer Anwendungsaufgaben enden.
+
+25
+00:01:35,170 --> 00:01:37,760
+Lassen Sie uns also mit dem Ziel vor Augen beginnen.
+
+26
+00:01:37,760 --> 00:01:40,510
+Lassen Sie uns über die Projektleistungen sprechen.
+
+27
+00:01:40,510 --> 00:01:45,230
+Am Ende dieses Programms werden Sie über das Wissen und die Fähigkeiten verfügen, um ein
+
+28
+00:01:45,230 --> 00:01:50,260
+einseitiges Geschäftsmodell zu erstellen, das eine Voraussetzung für dieses Coursera-Programm ist.
+
+29
+00:01:51,280 --> 00:01:57,660
+Und eine zehnminütige Videopräsentation, in der Sie Ihr neues Geschäftsmodell erläutern.
+
+30
+00:01:57,660 --> 00:02:01,680
+Diese zweite Projektleistung ist optional, wird aber dringend empfohlen.
+
+31
+00:02:01,680 --> 00:02:04,940
+Wir werden im Laufe des Programms noch mehr über diese Leistungen sprechen.
+
+32
+00:02:08,720 --> 00:02:13,700
+Als Nächstes wollen wir uns den Prozess ansehen, mit dem wir die Projektleistungen erbringen werden.
+
+33
+00:02:15,170 --> 00:02:18,110
+Bevor wir mit Schritt 1 beginnen,
+
+34
+00:02:18,110 --> 00:02:21,750
+müssen wir die Herausforderung identifizieren, die wir lösen oder in Angriff nehmen wollen.
+
+35
+00:02:23,070 --> 00:02:27,880
+Mit dieser Herausforderung im Hinterkopf wird Schritt 1 darin bestehen, die Idee
+
+36
+00:02:27,880 --> 00:02:31,460
+auszuwählen, die die besten Chancen hat, die Herausforderung zu bewältigen oder das Problem zu lösen.
+
+37
+00:02:31,460 --> 00:02:35,550
+Aber der Zweck dieses Programms ist es, unsere Erfahrung und
+
+38
+00:02:35,550 --> 00:02:37,110
+Intuition zu nutzen, um die Idee auszuwählen.
+
+39
+00:02:38,250 --> 00:02:41,340
+Und bitte denken Sie daran, dass Hunderte oder
+
+40
+00:02:41,340 --> 00:02:44,510
+Tausende von Menschen dieses Programm ebenfalls besuchen werden.
+
+41
+00:02:44,510 --> 00:02:46,990
+Wenn Sie Ihre Idee vertraulich behandeln möchten,
+
+42
+00:02:46,990 --> 00:02:51,970
+können Sie eine Übungsidee wählen, die Sie während des Kurses verwenden.
+
+43
+00:02:51,970 --> 00:02:52,870
+Diese Entscheidung überlassen wir Ihnen.
+
+44
+00:02:54,608 --> 00:02:57,746
+In Schritt 2 bauen wir gemeinsam das Modell auf,
+
+45
+00:02:57,746 --> 00:03:03,630
+wobei wir uns an der Business Model Canvas und ihren neun Bausteinen orientieren.
+
+46
+00:03:03,630 --> 00:03:09,100
+Wie bereits erwähnt, ist dies Ihr wichtigstes Projektergebnis.
+
+47
+00:03:09,100 --> 00:03:13,590
+In Schritt 3 schließlich werden wir die Business Model Canvas verwenden, um
+
+48
+00:03:13,590 --> 00:03:18,180
+die Geschichte zu erzählen, warum unsere Idee wichtig ist.
+
+49
+00:03:18,180 --> 00:03:20,790
+Wie die Idee umgesetzt werden soll.
+
+50
+00:03:20,790 --> 00:03:26,750
+Und welche Ressourcen wir benötigen, um unsere neue Idee in ein profitables Unternehmen umzuwandeln.
+
+51
+00:03:29,350 --> 00:03:31,930
+Okay, lassen Sie uns kurz die neun Bausteine beleuchten.
+
+52
+00:03:36,050 --> 00:03:41,200
+Geschäftsmodellexperten empfehlen, mit den Kundensegmenten zu beginnen.
+
+53
+00:03:41,200 --> 00:03:45,220
+Also werden wir gemeinsam die Kundensegmente identifizieren und anheben.
+
+54
+00:03:45,220 --> 00:03:48,710
+Normalerweise gibt es zwischen fünf und sieben Segmente.
+
+55
+00:03:48,710 --> 00:03:50,750
+Für die Zwecke dieses Programms
+
+56
+00:03:50,750 --> 00:03:53,930
+empfehle ich Ihnen jedoch, nur ein Kundensegment auszuwählen.
+
+57
+00:03:53,930 --> 00:03:56,450
+Das werden wir für das Business Model Canvas Projekt verwenden.
+
+58
+00:03:58,160 --> 00:04:01,720
+Baustein Nummer 2, Wertangebote.
+
+59
+00:04:01,720 --> 00:04:05,220
+Am besten füllen Sie diesen Baustein als nächstes aus.
+
+60
+00:04:05,220 --> 00:04:09,180
+Wir müssen festlegen, welchen Wert wir schaffen können, um
+
+61
+00:04:09,180 --> 00:04:12,590
+zu liefern, der für das von uns ausgewählte Kundensegment am wichtigsten ist.
+
+62
+00:04:14,360 --> 00:04:15,670
+Kanäle.
+
+63
+00:04:15,670 --> 00:04:18,560
+Wir müssen festlegen, wie wir die Wertangebote kommunizieren und
+
+64
+00:04:18,560 --> 00:04:21,469
+an das Kundensegment liefern werden.
+
+65
+00:04:24,050 --> 00:04:27,980
+Baustein Nummer 4, Kundenbeziehungen.
+
+66
+00:04:27,980 --> 00:04:29,750
+Diese sind entscheidend.
+
+67
+00:04:29,750 --> 00:04:33,480
+Wie können wir am besten authentische Beziehungen zu Kunden und
+
+68
+00:04:33,480 --> 00:04:37,020
+strategischen Partnern aufbauen, die zu tiefem Vertrauen und tiefer Loyalität führen.
+
+69
+00:04:39,200 --> 00:04:41,270
+Einkommensströme.
+
+70
+00:04:41,270 --> 00:04:45,560
+Das ist gemeint, wenn wir den Wert, den wir schaffen und liefern, erfassen.
+
+71
+00:04:45,560 --> 00:04:48,460
+Wie verdienen wir einen angemessenen Betrag für unsere Bemühungen?
+
+72
+00:04:50,040 --> 00:04:52,830
+Baustein Nummer 6, Schlüsselressourcen.
+
+73
+00:04:53,830 --> 00:04:57,010
+Dieser Baustein konzentriert sich auf die Vermögenswerte, die wir
+
+74
+00:04:57,010 --> 00:04:59,880
+benötigen, um die Wertversprechen zu liefern.
+
+75
+00:04:59,880 --> 00:05:03,300
+Die Schlüsselressourcen lassen sich in der Regel in vier Kategorien einteilen:
+
+76
+00:05:03,300 --> 00:05:07,099
+physische, menschliche, intellektuelle und finanzielle Ressourcen.
+
+77
+00:05:09,810 --> 00:05:12,200
+Als Nächstes folgen die Schlüsselaktivitäten.
+
+78
+00:05:12,200 --> 00:05:17,680
+Das sind die wichtigsten Maßnahmen, die das Unternehmen ergreift, um erfolgreich zu arbeiten.
+
+79
+00:05:17,680 --> 00:05:21,900
+Zu den Aktivitäten gehören in der Regel Betrieb, Produktion, Vertrieb und
+
+80
+00:05:21,900 --> 00:05:24,340
+Marketing sowie die Finanzverwaltung.
+
+81
+00:05:28,480 --> 00:05:30,240
+Schlüsselpartnerschaften.
+
+82
+00:05:30,240 --> 00:05:33,030
+Dieser Baustein ist sehr wichtig.
+
+83
+00:05:33,030 --> 00:05:38,270
+Partnerschaften sind in vielerlei Hinsicht zum Eckpfeiler der meisten Geschäftsmodelle geworden.
+
+84
+00:05:38,270 --> 00:05:42,059
+Partnerschaften umfassen typischerweise strategische Allianzen zwischen Nicht-Wettbewerbern,
+
+85
+00:05:43,090 --> 00:05:48,420
+Joint Ventures oder neuerdings die gemeinsame Wertschöpfung mit Ihren Kunden.
+
+86
+00:05:51,010 --> 00:05:54,900
+Und zu guter Letzt die Kostenstruktur.
+
+87
+00:05:54,900 --> 00:05:59,190
+Wir müssen alle Kosten ermitteln, die mit der Schaffung und
+
+88
+00:05:59,190 --> 00:06:03,880
+Bereitstellung des Kundenwerts, den wir in unserem Geschäftsmodell versprechen, verbunden sind.
+
+89
+00:06:06,793 --> 00:06:11,641
+Okay, lassen Sie uns nun über die Aufgaben sprechen, die Sie als
+
+90
+00:06:11,641 --> 00:06:12,921
+Teil von Modul 1 erledigen müssen.
+
+91
+00:06:12,921 --> 00:06:17,710
+Zunächst werden Sie im Diskussionsbereich gebeten, die Frage zu beantworten:
+
+92
+00:06:17,710 --> 00:06:22,575
+Was ist das Wichtigste, das ich beim Anschauen des animierten Videos
+
+93
+00:06:22,575 --> 00:06:25,100
+from Business Idea to Business Model gelernt habe?
+
+94
+00:06:26,140 --> 00:06:30,410
+Auch dieses Video heißt From Business Idea to Business Model.
+
+95
+00:06:30,410 --> 00:06:36,850
+Dieses Video wurde wie die anderen in der sechsteiligen Serie von dem Unternehmen
+
+96
+00:06:36,850 --> 00:06:41,800
+produziert und uns von der Copemen Foundation zur Verfügung gestellt.
+
+97
+00:06:41,800 --> 00:06:44,650
+Vielleicht haben Sie diese Aufgabe bereits erfüllt.
+
+98
+00:06:44,650 --> 00:06:48,120
+Falls nicht, gehen Sie einen Schritt zurück und sehen Sie sich das Video an und
+
+99
+00:06:48,120 --> 00:06:49,500
+beantworten Sie die Frage What did I learn.
+
+100
+00:06:50,870 --> 00:06:57,110
+Als Nächstes müssen Sie sich mit den so genannten Anwendungsaufgaben befassen.
+
+101
+00:06:57,110 --> 00:07:00,810
+Aufgabe Nummer 1 ist es, Ihre Herausforderung zu identifizieren.
+
+102
+00:07:00,810 --> 00:07:03,260
+Welche Herausforderung oder welches Problem wollen Sie angehen?
+
+103
+00:07:04,390 --> 00:07:08,840
+Und es ist wichtig, sich daran zu erinnern, dass die Forschung
+
+104
+00:07:08,840 --> 00:07:11,460
+zeigt, dass die erfolgreichsten Unternehmer und
+
+105
+00:07:11,460 --> 00:07:16,870
+Innovatoren der Welt in der Regel eine Herausforderung wählen, für die sie eine tiefe Leidenschaft empfinden.
+
+106
+00:07:16,870 --> 00:07:19,710
+Sie sollten also in dieser Phase darüber nachdenken, vielleicht sogar
+
+107
+00:07:19,710 --> 00:07:24,180
+die Pausentaste drücken und ein paar Minuten darüber nachdenken, woran Sie wirklich glauben.
+
+108
+00:07:24,180 --> 00:07:26,280
+Welche Herausforderung liegt Ihnen wirklich am Herzen?
+
+109
+00:07:29,010 --> 00:07:31,310
+Wenn Sie mit dieser Aufgabe fertig sind.
+
+110
+00:07:31,310 --> 00:07:35,260
+Aufgabe Nr. 2 ist das Verfassen der Aufgabenstellung.
+
+111
+00:07:36,710 --> 00:07:42,130
+Ihre Aufgabe ist es, eine prägnante Aufgabenstellung in einem Satz zu verfassen
+
+112
+00:07:42,130 --> 00:07:45,210
+, die Ihnen bei der Erstellung des Business Model Canvas als Leitfaden dient.
+
+113
+00:07:46,540 --> 00:07:49,269
+Wie ich bereits für diesen Kurs empfohlen habe.
+
+114
+00:07:50,410 --> 00:07:53,930
+Ich würde empfehlen, die Aufgabenstellung als Frage zu formulieren,
+
+115
+00:07:53,930 --> 00:07:54,950
+wie z.B. "Wie können wir?
+
+116
+00:07:54,950 --> 00:07:58,420
+Auf der nächsten Folie gebe ich Ihnen ein Beispiel.
+
+117
+00:08:00,490 --> 00:08:04,420
+Und Aufgabe Nr. 3 ist es, Ihre Idee oder
+
+118
+00:08:04,420 --> 00:08:05,500
+Ihren Lösungsprototyp zu identifizieren.
+
+119
+00:08:05,500 --> 00:08:09,900
+Für die Zwecke dieses Kurses nutzen Sie jetzt bitte Ihre Erfahrung und
+
+120
+00:08:09,900 --> 00:08:12,619
+Intuition, um eine vorläufige Idee oder Lösung auszuwählen.
+
+121
+00:08:13,830 --> 00:08:17,970
+Wie die meisten Unternehmer jedoch wissen, verbringen Sie in der realen Welt in der Regel
+
+122
+00:08:17,970 --> 00:08:22,750
+viel Zeit damit, tiefgreifende Entdeckungsarbeit zu leisten, bevor Sie Ihre Idee auswählen.
+
+123
+00:08:22,750 --> 00:08:24,220
+Aber für diesen Kurs
+
+124
+00:08:24,220 --> 00:08:26,630
+wählen Sie einfach eine Idee aus, von der Sie glauben, dass sie am besten funktioniert.
+
+125
+00:08:33,360 --> 00:08:37,855
+Da Sie im Rahmen dieses Coursera-Kurses ein Projekt abschließen müssen,
+
+126
+00:08:37,855 --> 00:08:41,340
+dachte ich, dass es nur fair wäre, wenn auch ich ein Projekt abschließen würde.
+
+127
+00:08:42,980 --> 00:08:46,190
+Wie ich bereits im Einführungsvideo erwähnt habe,
+
+128
+00:08:46,190 --> 00:08:51,210
+hat die Kennesaw State University, an der ich arbeite, 34.000 Studenten und
+
+129
+00:08:51,210 --> 00:08:54,470
+wir sind eine der am schnellsten wachsenden Universitäten in den Vereinigten Staaten.
+
+130
+00:08:56,350 --> 00:08:58,520
+Wofür setzen wir uns ein?
+
+131
+00:08:58,520 --> 00:09:04,120
+Es ist uns ein Anliegen, den Studenten praktisches Wissen und
+
+132
+00:09:04,120 --> 00:09:04,930
+Fähigkeiten für den Arbeitsmarkt zu vermitteln.
+
+133
+00:09:06,790 --> 00:09:07,720
+Was ist unsere Herausforderung?
+
+134
+00:09:08,980 --> 00:09:13,729
+Wie können wir bei so vielen Studenten und einer begrenzten Anzahl von Karriereplanungsberatern auf dem Campus
+
+135
+00:09:15,020 --> 00:09:20,190
+jedes Jahr 34.000 Studenten
+
+136
+00:09:20,190 --> 00:09:23,220
+effektiv dabei helfen, den Job und die Karriere ihrer Träume zu finden?
+
+137
+00:09:26,420 --> 00:09:28,410
+Was ist unsere erste Idee?
+
+138
+00:09:29,800 --> 00:09:34,990
+Es gibt ein Team von uns, das ein Career Readiness Programm entwickeln möchte, das
+
+139
+00:09:34,990 --> 00:09:40,190
+forschungsvalidiertes Wissen und Fähigkeiten zur Karriereplanung mit Hilfe einer innovativen
+
+140
+00:09:40,190 --> 00:09:46,070
+Gamification-Plattform vermittelt, die auch Zugang zu Karrierecoaches bietet.
+
+141
+00:09:46,070 --> 00:09:47,400
+Das ist unsere vorläufige Idee.
+
+142
+00:09:49,960 --> 00:09:52,560
+Okay, jetzt sind Sie dran.
+
+143
+00:09:52,560 --> 00:09:56,550
+Im nächsten Abschnitt, der so genannten Peer Review, haben Sie die Aufgabe,
+
+144
+00:09:56,550 --> 00:10:00,850
+Ihr Challenge Statement zu verfassen. Denken Sie daran, dass Ihre Challenge Statement im Rahmen dieses Programms
+
+145
+00:10:00,850 --> 00:10:03,440
+zur Peer Review zur Verfügung stehen wird.
+
+146
+00:10:04,570 --> 00:10:09,235
+Viel Glück, und wir sehen uns zu Beginn von Modul 2 wieder.

@@ -1,0 +1,303 @@
+1
+00:00:07,960 --> 00:00:12,520
+Dopo aver guardato questo video, sarai in grado di identificare i limiti delle vanity metrics,
+
+2
+00:00:12,520 --> 00:00:14,721
+descrivere il valore delle metriche utilizzabili ed
+
+3
+00:00:14,721 --> 00:00:18,240
+elencare esempi di metriche utilizzabili.
+
+4
+00:00:18,240 --> 00:00:20,910
+Attenzione alle vanity metrics. Le
+
+5
+00:00:20,910 --> 00:00:24,660
+vanity metrics sono utili per sentirsi bene, ma negative per agire.
+
+6
+00:00:24,660 --> 00:00:28,000
+Ad esempio, considera la metrica degli «accessi» a un sito web.
+
+7
+00:00:28,000 --> 00:00:31,730
+Potresti proclamare: «È fantastico, abbiamo ottenuto 10.000 visite al nostro sito Web!»
+
+8
+00:00:31,730 --> 00:00:34,120
+Ma... cosa significa un successo?
+
+9
+00:00:34,120 --> 00:00:36,060
+Cosa rappresenta un successo?
+
+10
+00:00:36,060 --> 00:00:38,890
+Una persona ha cliccato nervosamente 10.000 volte?
+
+11
+00:00:38,890 --> 00:00:42,230
+10.000 persone hanno fatto clic una volta e se ne sono andate?
+
+12
+00:00:42,230 --> 00:00:43,640
+Non lo sai.
+
+13
+00:00:43,640 --> 00:00:47,080
+Non sai quale azione dovresti intraprendere dopo perché non sai quale azione
+
+14
+00:00:47,080 --> 00:00:51,929
+ha spinto i visitatori del tuo sito Web in primo luogo e quindi non sai quale
+
+15
+00:00:51,929 --> 00:00:54,010
+azione intraprendere dopo.
+
+16
+00:00:54,010 --> 00:00:57,300
+Il numero di clic da solo non è una metrica utilizzabile.
+
+17
+00:00:57,300 --> 00:01:01,420
+Indica l'attività, ma non sai se è una buona attività o una cattiva attività.
+
+18
+00:01:01,420 --> 00:01:05,830
+Nella maggior parte dei casi, non è una metrica molto utile.
+
+19
+00:01:05,830 --> 00:01:10,230
+Preferisci invece utilizzare metriche utilizzabili.
+
+20
+00:01:10,230 --> 00:01:14,530
+Considera questo: immagina di aggiungere una nuova funzionalità al tuo sito Web e di introdurla inizialmente
+
+21
+00:01:14,530 --> 00:01:20,180
+utilizzando uno split test A/B in cui il 50% dei clienti del gruppo B vede la nuova funzionalità
+
+22
+00:01:20,180 --> 00:01:22,920
+e l'altro 50% del gruppo A no.
+
+23
+00:01:22,920 --> 00:01:28,170
+Pochi giorni dopo, confronti le entrate guadagnate da ciascun gruppo di clienti,
+
+24
+00:01:28,170 --> 00:01:33,380
+notando che il gruppo B ha un fatturato per cliente superiore del 20%.
+
+25
+00:01:33,380 --> 00:01:35,500
+Pensa a tutte le decisioni che puoi prendere.
+
+26
+00:01:35,500 --> 00:01:39,939
+Ovviamente, ti consigliamo di estendere questa funzionalità al 100% dei tuoi clienti per iniziare ad
+
+27
+00:01:39,939 --> 00:01:42,189
+aumentare le entrate di tutti.
+
+28
+00:01:42,189 --> 00:01:45,549
+Potresti continuare a sperimentare altre funzionalità come questa.
+
+29
+00:01:45,549 --> 00:01:48,000
+Ora hai una causa ed un effetto.
+
+30
+00:01:48,000 --> 00:01:53,730
+Sai cosa hai fatto e puoi agire per ottenere più o meno lo stesso risultato desiderato.
+
+31
+00:01:53,730 --> 00:01:57,799
+Renditi conto che probabilmente hai scoperto anche qualcosa di particolarmente prezioso per
+
+32
+00:01:57,799 --> 00:01:59,009
+i tuoi clienti.
+
+33
+00:01:59,009 --> 00:02:04,340
+Questo è il potere delle metriche utilizzabili; quindi, assicurati che le tue metriche siano utilizzabili.
+
+34
+00:02:04,340 --> 00:02:07,189
+Ecco alcuni esempi di metriche utilizzabili.
+
+35
+00:02:07,189 --> 00:02:11,170
+Questi provengono da Eric Ries, autore di The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Riduci il time to market per le nuove funzionalità.
+
+37
+00:02:13,010 --> 00:02:16,980
+È molto importante poter disporre di nuove funzionalità per soddisfare i clienti il più
+
+38
+00:02:16,980 --> 00:02:19,560
+rapidamente possibile.
+
+39
+00:02:19,560 --> 00:02:21,750
+Aumentare la disponibilità complessiva del prodotto.
+
+40
+00:02:21,750 --> 00:02:25,300
+Non importa quali nuove funzionalità introduci se il prodotto non è disponibile
+
+41
+00:02:25,300 --> 00:02:27,840
+per l'utilizzo da parte dei tuoi clienti.
+
+42
+00:02:27,840 --> 00:02:30,440
+Riduci il tempo necessario per implementare una versione del software.
+
+43
+00:02:34,866 --> 00:02:35,866
+Questo fa parte della prima metrica, ma si concentra sulla distribuzione una volta che la versione è pronta per la spedizione.
+
+44
+00:02:36,173 --> 00:02:40,640
+Aumentare la percentuale di difetti rilevati nei test prima della produzione.
+
+45
+00:02:40,640 --> 00:02:44,630
+È molto importante rilevare i difetti il prima possibile.
+
+46
+00:02:44,630 --> 00:02:49,340
+Un altro modo di considerare questo problema è la riduzione dei difetti a livello di produzione.
+
+47
+00:02:49,340 --> 00:02:52,120
+Fai un uso più efficiente dell'infrastruttura hardware.
+
+48
+00:02:52,120 --> 00:02:54,390
+Ciò influisce direttamente sul costo della merce venduta.
+
+49
+00:02:54,390 --> 00:02:59,200
+Se riduci i costi, significa maggiori profitti, quindi utilizzare in modo efficiente le risorse che già
+
+50
+00:02:59,200 --> 00:03:02,690
+hai è qualcosa che puoi misurare e su cui agire.
+
+51
+00:03:02,690 --> 00:03:06,690
+E fornendo rapidamente prestazioni e feedback degli utenti al product manager.
+
+52
+00:03:06,690 --> 00:03:11,416
+Disporre di informazioni quando è importante è importante per prendere decisioni informate.
+
+53
+00:03:12,546 --> 00:03:18,530
+Nel suo intervento del 2017 intitolato «Tools Won't Fix Your Broken DevOps», Nicole Forsgren
+
+54
+00:03:18,530 --> 00:03:22,470
+ha identificato quelle che considera le quattro principali metriche utilizzabili.
+
+55
+00:03:22,470 --> 00:03:24,660
+Il primo è il tempo medio di consegna.
+
+56
+00:03:24,660 --> 00:03:28,300
+Quanto tempo impiega un'idea per arrivare alla produzione?
+
+57
+00:03:28,300 --> 00:03:32,290
+Dal momento in cui lo stakeholder richiede la nuova funzionalità, quanto tempo impiega quella funzione
+
+58
+00:03:32,290 --> 00:03:34,710
+per arrivare nelle loro mani?
+
+59
+00:03:34,710 --> 00:03:36,500
+La seconda è la frequenza di rilascio.
+
+60
+00:03:36,500 --> 00:03:38,420
+Quanto velocemente puoi rilasciare le cose?
+
+61
+00:03:38,420 --> 00:03:41,500
+Si spera, il più rapidamente possibile e non prima.
+
+62
+00:03:41,500 --> 00:03:46,640
+Non vuoi essere disturbato da un concorrente e impiegare molto tempo per rispondere.
+
+63
+00:03:46,640 --> 00:03:49,070
+Il terzo è il tasso di fallimento delle modifiche.
+
+64
+00:03:49,070 --> 00:03:52,120
+Quando respingi le cose, con che frequenza falliscono?
+
+65
+00:03:52,120 --> 00:03:56,900
+Vuoi assicurarti che, sebbene tu possa rilasciare più rapidamente, le modifiche non
+
+66
+00:03:56,900 --> 00:03:58,240
+falliscano quando vengono distribuite.
+
+67
+00:03:58,240 --> 00:04:02,570
+La velocità non ha senso se destabilizza il sistema.
+
+68
+00:04:02,570 --> 00:04:04,870
+Il quarto, il tempo medio di recupero.
+
+69
+00:04:04,870 --> 00:04:08,460
+Quanto tempo occorre quando qualcosa non riesce a riprendersi dall'errore?
+
+70
+00:04:08,460 --> 00:04:13,330
+Invece di preoccuparti del tempo medio che porta al fallimento, devi essere resiliente al fallimento
+
+71
+00:04:13,330 --> 00:04:16,250
+e riprenderti rapidamente quando succede.
+
+72
+00:04:16,250 --> 00:04:20,910
+In questo video, hai scoperto che le vanity metrics possono essere allettanti a prima vista, ma offrono informazioni utili
+
+73
+00:04:20,910 --> 00:04:23,323
+limitate. Le
+
+74
+00:04:23,323 --> 00:04:28,800
+metriche utilizzabili forniscono modi significativi per misurare il processo e lavorare verso gli obiettivi. Le
+
+75
+00:04:28,800 --> 00:04:34,889
+metriche utilizzabili da DevOps includono il lead time medio, la frequenza di rilascio, il tasso di errore delle modifiche
+
+76
+00:04:34,889 --> 00:04:36,868
+e il tempo medio di ripristino.

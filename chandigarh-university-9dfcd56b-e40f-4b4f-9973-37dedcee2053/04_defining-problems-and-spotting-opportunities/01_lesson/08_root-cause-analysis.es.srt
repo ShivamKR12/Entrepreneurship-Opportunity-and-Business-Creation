@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:01,920
+Imagina un escenario en el que
+
+2
+00:00:01,920 --> 00:00:04,260
+resuelves el problema de una fuga en una tubería
+
+3
+00:00:04,260 --> 00:00:06,720
+con un trapeador robótico para
+
+4
+00:00:06,720 --> 00:00:09,860
+eliminar el suelo mojado rápidamente, casi al instante.
+
+5
+00:00:09,860 --> 00:00:13,220
+El suelo está seco y consideras que el problema está solucionado.
+
+6
+00:00:13,220 --> 00:00:15,560
+¿Pero llegaste a la raíz del problema?
+
+7
+00:00:15,560 --> 00:00:17,480
+No. Nunca abordaste
+
+8
+00:00:17,480 --> 00:00:19,300
+el verdadero problema de la tubería que gotea.
+
+9
+00:00:19,300 --> 00:00:20,940
+Sigue goteando agua.
+
+10
+00:00:20,940 --> 00:00:23,140
+¿Alguna vez te has encontrado en una
+
+11
+00:00:23,140 --> 00:00:25,520
+situación en la que te enfrentas a un problema recurrente y
+
+12
+00:00:25,520 --> 00:00:27,340
+sientes que solo estás abordando
+
+13
+00:00:27,340 --> 00:00:30,195
+los síntomas sin llegar realmente al problema central?
+
+14
+00:00:30,195 --> 00:00:32,705
+En el estresante mundo de la resolución de problemas,
+
+15
+00:00:32,705 --> 00:00:34,960
+es fácil quedarse atrapado en el tratamiento de
+
+16
+00:00:34,960 --> 00:00:38,270
+los síntomas en lugar de abordar los problemas de raíz.
+
+17
+00:00:38,270 --> 00:00:41,370
+Pero cuando se trata de resolver un problema complejo,
+
+18
+00:00:41,370 --> 00:00:44,980
+es crucial entender el por qué detrás del qué.
+
+19
+00:00:44,980 --> 00:00:46,560
+En este vídeo,
+
+20
+00:00:46,560 --> 00:00:49,420
+explorará el proceso de análisis de la causa raíz
+
+21
+00:00:49,420 --> 00:00:52,080
+y una de las técnicas de identificación de problemas,
+
+22
+00:00:52,080 --> 00:00:53,650
+los cinco porqués.
+
+23
+00:00:53,650 --> 00:00:55,760
+Descubrirá cómo pueden ayudarlo a
+
+24
+00:00:55,760 --> 00:00:58,280
+descubrir las capas más profundas de un problema e
+
+25
+00:00:58,280 --> 00:01:00,580
+ir más allá de las soluciones superficiales para
+
+26
+00:01:00,580 --> 00:01:03,600
+ofrecer una solución más eficaz y duradera.
+
+27
+00:01:03,600 --> 00:01:06,060
+Veamos un ejemplo real de
+
+28
+00:01:06,060 --> 00:01:07,880
+una empresa pequeña pero próspera
+
+29
+00:01:07,880 --> 00:01:10,000
+que se enfrentó a un desafío difícil.
+
+30
+00:01:10,000 --> 00:01:11,860
+Sus ventas estaban disminuyendo.
+
+31
+00:01:11,860 --> 00:01:15,380
+El equipo de ventas trabajó sin descanso para cumplir los objetivos.
+
+32
+00:01:15,380 --> 00:01:17,700
+Se les ofrecieron bonificaciones
+
+33
+00:01:17,700 --> 00:01:21,260
+adicionales, capacitación adicional en ventas y charlas motivacionales diarias.
+
+34
+00:01:21,260 --> 00:01:24,735
+Sin embargo, las cifras de ventas siguieron cayendo.
+
+35
+00:01:24,735 --> 00:01:28,730
+La dirección quedó perpleja y comenzó a cundir el pánico.
+
+36
+00:01:28,730 --> 00:01:32,250
+En una reunión de emergencia, Jane, la directora ejecutiva,
+
+37
+00:01:32,250 --> 00:01:34,230
+decidió que, en lugar de
+
+38
+00:01:34,230 --> 00:01:36,430
+intentar adivinar cuál era el problema,
+
+39
+00:01:36,430 --> 00:01:38,090
+sería mejor utilizar
+
+40
+00:01:38,090 --> 00:01:41,130
+la técnica probada y confiable de análisis de la causa raíz
+
+41
+00:01:41,130 --> 00:01:43,970
+para descubrir las razones detrás de la caída de las ventas.
+
+42
+00:01:43,970 --> 00:01:46,330
+Antes de comprobar lo que Jane hace a continuación,
+
+43
+00:01:46,330 --> 00:01:48,090
+comprendamos la esencia del
+
+44
+00:01:48,090 --> 00:01:50,565
+análisis de causa raíz o RCA.
+
+45
+00:01:50,565 --> 00:01:54,730
+En esencia, la RCA es un método estructurado que se utiliza para encontrar
+
+46
+00:01:54,730 --> 00:01:56,030
+las causas subyacentes de
+
+47
+00:01:56,030 --> 00:01:59,205
+un problema en lugar de solo observar los síntomas.
+
+48
+00:01:59,205 --> 00:02:02,500
+Implica eliminar las capas de un problema,
+
+49
+00:02:02,500 --> 00:02:04,640
+identificar los factores que contribuyen
+
+50
+00:02:04,640 --> 00:02:06,380
+y llegar a la causa raíz,
+
+51
+00:02:06,380 --> 00:02:09,365
+la razón fundamental por la que existe el problema.
+
+52
+00:02:09,365 --> 00:02:11,360
+Volvamos a la historia de Jane.
+
+53
+00:02:11,360 --> 00:02:14,300
+Jane reunió a un equipo diverso de personas para
+
+54
+00:02:14,300 --> 00:02:17,520
+proporcionar información utilizando personal de ventas,
+
+55
+00:02:17,520 --> 00:02:21,000
+marketing, servicio al cliente y desarrollo de productos.
+
+56
+00:02:21,000 --> 00:02:24,405
+Cada miembro aportó una perspectiva única.
+
+57
+00:02:24,405 --> 00:02:26,785
+Armados con pizarras blancas, notas adhesivas
+
+58
+00:02:26,785 --> 00:02:29,010
+y la determinación de resolver el caso,
+
+59
+00:02:29,010 --> 00:02:32,190
+emprendieron su viaje de análisis de la causa raíz.
+
+60
+00:02:32,190 --> 00:02:33,790
+El equipo comenzó por
+
+61
+00:02:33,790 --> 00:02:36,510
+definir claramente el problema: la disminución de las ventas.
+
+62
+00:02:36,510 --> 00:02:38,590
+Sin embargo, se abstuvieron de
+
+63
+00:02:38,590 --> 00:02:40,930
+sacar conclusiones precipitadas sobre las causas.
+
+64
+00:02:40,930 --> 00:02:42,650
+En cambio, se centraron en
+
+65
+00:02:42,650 --> 00:02:44,730
+recopilar los hechos y las ideas de
+
+66
+00:02:44,730 --> 00:02:46,950
+muchas fuentes diferentes y comenzaron a
+
+67
+00:02:46,950 --> 00:02:50,160
+hacer las famosas preguntas de los cinco porqués.
+
+68
+00:02:50,160 --> 00:02:52,065
+¿Por qué disminuyen las ventas?
+
+69
+00:02:52,065 --> 00:02:54,950
+Porque los clientes compran menos que antes.
+
+70
+00:02:54,950 --> 00:02:57,270
+¿Por qué los clientes compran menos?
+
+71
+00:02:57,270 --> 00:03:00,195
+Porque la calidad del producto ha disminuido.
+
+72
+00:03:00,195 --> 00:03:02,020
+¿Por qué ha
+
+73
+00:03:02,020 --> 00:03:05,220
+disminuido la calidad del producto debido a un cambio en los materiales?
+
+74
+00:03:05,220 --> 00:03:07,440
+¿Por qué han cambiado los materiales?
+
+75
+00:03:07,440 --> 00:03:11,265
+Porque los precios aumentaron considerablemente en los últimos seis meses.
+
+76
+00:03:11,265 --> 00:03:14,070
+¿Por qué aumentaron los precios de los materiales?
+
+77
+00:03:14,070 --> 00:03:17,740
+Porque ampliamos nuestras condiciones de pago a 90 días. Al
+
+78
+00:03:17,740 --> 00:03:19,920
+preguntar repetidamente por qué
+
+79
+00:03:19,920 --> 00:03:22,840
+el equipo descubrió un problema fundamental:
+
+80
+00:03:22,840 --> 00:03:25,420
+un cambio reciente en los materiales de fabricación
+
+81
+00:03:25,420 --> 00:03:28,200
+ha afectado negativamente a la calidad del producto.
+
+82
+00:03:28,200 --> 00:03:30,340
+El equipo exploró más a fondo el impacto
+
+83
+00:03:30,340 --> 00:03:32,490
+del cambio en los materiales de fabricación.
+
+84
+00:03:32,490 --> 00:03:34,880
+Descubrieron que los nuevos materiales,
+
+85
+00:03:34,880 --> 00:03:38,400
+si bien eran rentables, no cumplían con los estándares de calidad
+
+86
+00:03:38,400 --> 00:03:40,480
+esperados por sus clientes leales.
+
+87
+00:03:40,480 --> 00:03:43,520
+Fue un factor que contribuyó a la disminución de las ventas.
+
+88
+00:03:43,520 --> 00:03:45,540
+Pero al investigar aún más,
+
+89
+00:03:45,540 --> 00:03:47,380
+descubrieron la causa detrás de
+
+90
+00:03:47,380 --> 00:03:49,610
+la causa. Un efecto dominó. La
+
+91
+00:03:49,610 --> 00:03:51,720
+negociación de condiciones de pago más largas
+
+92
+00:03:51,720 --> 00:03:54,280
+provocó un fuerte aumento de los precios de los materiales,
+
+93
+00:03:54,280 --> 00:03:55,760
+lo que provocó un cambio en los
+
+94
+00:03:55,760 --> 00:03:58,520
+materiales de los productos para mantener los márgenes de beneficio,
+
+95
+00:03:58,520 --> 00:04:01,040
+lo que provocó una disminución de la calidad del producto y
+
+96
+00:04:01,040 --> 00:04:03,100
+una disminución de las ventas.
+
+97
+00:04:03,100 --> 00:04:05,600
+La aplicación del análisis del costo raíz mediante
+
+98
+00:04:05,600 --> 00:04:07,220
+la técnica de los cinco porqués
+
+99
+00:04:07,220 --> 00:04:10,620
+descubrió la verdadera razón de la caída de sus ventas.
+
+100
+00:04:10,620 --> 00:04:12,800
+No se trataba de una falta de esfuerzos de marketing
+
+101
+00:04:12,800 --> 00:04:15,085
+o de un cambio repentino en las preferencias de los consumidores, sino de un
+
+102
+00:04:15,085 --> 00:04:16,620
+problema tangible en
+
+103
+00:04:16,620 --> 00:04:19,550
+el proceso de fabricación que afectaba a la calidad del producto.
+
+104
+00:04:19,550 --> 00:04:21,820
+Tras identificar la causa raíz del
+
+105
+00:04:21,820 --> 00:04:24,060
+problema y los factores que contribuyen a ello,
+
+106
+00:04:24,060 --> 00:04:27,220
+el equipo también podría recomendar una solución práctica.
+
+107
+00:04:27,220 --> 00:04:30,560
+Para volver al material de fabricación anterior y obtener
+
+108
+00:04:30,560 --> 00:04:32,820
+descuentos para plazos de pago más cortos
+
+109
+00:04:32,820 --> 00:04:35,100
+o buscar proveedores alternativos.
+
+110
+00:04:35,100 --> 00:04:37,980
+Como resultado, la calidad del producto mejoraría, la
+
+111
+00:04:37,980 --> 00:04:40,060
+satisfacción del cliente aumentaría
+
+112
+00:04:40,060 --> 00:04:43,410
+y las ventas de productos comenzarían a subir una vez más.
+
+113
+00:04:43,410 --> 00:04:46,500
+¿Cuáles son las principales conclusiones de la historia de Jane?
+
+114
+00:04:46,500 --> 00:04:48,620
+En lugar de centrarse en los síntomas, el
+
+115
+00:04:48,620 --> 00:04:51,160
+análisis de la causa raíz permitió
+
+116
+00:04:51,160 --> 00:04:54,570
+al equipo identificar y abordar la causa raíz del problema.
+
+117
+00:04:54,570 --> 00:04:57,400
+La colaboración interfuncional
+
+118
+00:04:57,400 --> 00:04:58,800
+les permitió examinar el tema
+
+119
+00:04:58,800 --> 00:05:00,440
+desde muchas perspectivas diferentes
+
+120
+00:05:00,440 --> 00:05:03,140
+y asegurarse de que no se pasara nada por alto.
+
+121
+00:05:03,140 --> 00:05:05,880
+En lugar de basarse en suposiciones y conjeturas,
+
+122
+00:05:05,880 --> 00:05:07,960
+el equipo recopiló datos importantes
+
+123
+00:05:07,960 --> 00:05:10,280
+sobre el cambio de los materiales de fabricación,
+
+124
+00:05:10,280 --> 00:05:11,760
+lo cual fue crucial para
+
+125
+00:05:11,760 --> 00:05:14,370
+identificar la causa raíz del problema.
+
+126
+00:05:14,370 --> 00:05:17,860
+La historia de la caída de las ventas nos mostró el poder
+
+127
+00:05:17,860 --> 00:05:21,520
+del análisis de la causa raíz y la técnica de los cinco porqués.
+
+128
+00:05:21,520 --> 00:05:24,640
+En nuestras propias vidas, tanto personales como profesionales,
+
+129
+00:05:24,640 --> 00:05:26,460
+entender el porqué de
+
+130
+00:05:26,460 --> 00:05:28,820
+nuestros desafíos puede ser la clave para llegar
+
+131
+00:05:28,820 --> 00:05:30,480
+al fondo de la historia y
+
+132
+00:05:30,480 --> 00:05:33,900
+encontrar soluciones efectivas y duraderas.

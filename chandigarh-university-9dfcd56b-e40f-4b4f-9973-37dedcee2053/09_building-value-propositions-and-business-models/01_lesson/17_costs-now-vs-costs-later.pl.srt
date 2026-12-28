@@ -1,0 +1,411 @@
+1
+00:00:01,170 --> 00:00:05,330
+Zamierzamy omówić ten ostatni element struktury kosztów Canvas.
+
+2
+00:00:05,330 --> 00:00:08,810
+A oto, jak może wyglądać Enable Quiz.
+
+3
+00:00:08,810 --> 00:00:13,471
+Mają ten rozwój oceny tworzenia quizów.
+
+4
+00:00:13,471 --> 00:00:16,969
+I ten rozwój produktu polegający na tworzeniu platformy, której użytkownicy używają do
+
+5
+00:00:16,969 --> 00:00:19,090
+ich uruchamiania, i używają do zarządzania nimi.
+
+6
+00:00:19,090 --> 00:00:22,810
+Oba są tak zwanymi kosztami stałymi.
+
+7
+00:00:22,810 --> 00:00:27,650
+Są więc stosunkowo stałe, co oznacza, że jeśli dodają kolejnego klienta,
+
+8
+00:00:27,650 --> 00:00:29,890
+tak naprawdę nie ponoszą tutaj wielu dodatkowych kosztów.
+
+9
+00:00:31,310 --> 00:00:35,010
+Podczas gdy zmienny koszt to taki, jak promocja,
+
+10
+00:00:35,010 --> 00:00:37,280
+gdzie zwłaszcza jeśli korzystają z płatnych mediów,
+
+11
+00:00:37,280 --> 00:00:40,840
+zwłaszcza jeśli używają mediów płatnych za kliknięcie, jest to bardzo zmienne.
+
+12
+00:00:40,840 --> 00:00:44,270
+Więc wydajemy jeszcze dwa dolary, mamy jeszcze jednego klienta.
+
+13
+00:00:44,270 --> 00:00:46,370
+Wydajemy kolejne 2 dolary, dostajemy jeszcze jednego klienta.
+
+14
+00:00:46,370 --> 00:00:46,950
+Jest zmienna.
+
+15
+00:00:46,950 --> 00:00:49,170
+Podczas gdy rozwój produktu jest, zbudowaliśmy go,
+
+16
+00:00:49,170 --> 00:00:52,200
+teraz spróbujmy sprzedać za jego pośrednictwem jak najwięcej osób.
+
+17
+00:00:52,200 --> 00:00:55,940
+To jedna oczywista podstawowa rzecz do przemyślenia przy kosztach.
+
+18
+00:00:57,420 --> 00:01:00,890
+Te ogólne i administracyjne są zwykle kosztami stałymi.
+
+19
+00:01:00,890 --> 00:01:03,348
+To jest jak księgowość i HR
+
+20
+00:01:03,348 --> 00:01:07,359
+, takie rzeczy są częścią prowadzenia firmy.
+
+21
+00:01:07,359 --> 00:01:09,718
+Chodzi mi o to, że są trochę zmienne w zależności od tego, jak duża jest Twoja firma,
+
+22
+00:01:09,718 --> 00:01:10,870
+ale są stosunkowo stałe.
+
+23
+00:01:12,020 --> 00:01:16,059
+Wsparcie to kolejna rzecz, której tu nie umieściłem.
+
+24
+00:01:16,059 --> 00:01:20,996
+A może konsultacje lub jakikolwiek rodzaj onboardingu, rzeczy, które robią ręcznie.
+
+25
+00:01:20,996 --> 00:01:21,700
+Jak myślisz, czym one są?
+
+26
+00:01:23,090 --> 00:01:26,990
+Powiedziałbym, że zmienne, ponieważ korelują dość bezpośrednio z liczbą
+
+27
+00:01:26,990 --> 00:01:27,900
+klientów, których mają.
+
+28
+00:01:27,900 --> 00:01:29,290
+Więcej klientów, więcej wsparcia,
+
+29
+00:01:29,290 --> 00:01:32,010
+więcej pomocy przy wdrażaniu, mniej klientów i mniej.
+
+30
+00:01:32,010 --> 00:01:36,200
+Więc chcesz pomyśleć o tym i jak te rzeczy odnoszą się do przychodów.
+
+31
+00:01:36,200 --> 00:01:38,500
+To jest naprawdę kluczowe.
+
+32
+00:01:38,500 --> 00:01:40,383
+Dobrym obiektywem, do którego można wrócić,
+
+33
+00:01:40,383 --> 00:01:44,713
+mogą być te trzy rodzaje podstawowych motorów wzrostu.
+
+34
+00:01:44,713 --> 00:01:47,774
+W tym sensie są dobrym sposobem na zastanowienie się, w jaki sposób
+
+35
+00:01:47,774 --> 00:01:50,910
+potrzebujemy, aby nasze przychody były powiązane z naszymi kosztami.
+
+36
+00:01:50,910 --> 00:01:57,430
+Jeśli jest płatny, to naprawdę patrzymy na związek między promocją a
+
+37
+00:01:57,430 --> 00:02:02,470
+zwiększaniem przychodów z subskrypcji, co jest naprawdę ich głównym źródłem przychodów.
+
+38
+00:02:02,470 --> 00:02:05,380
+Postawili hipotezę, że być może mogą otrzymać opłaty za polecenie,
+
+39
+00:02:05,380 --> 00:02:08,040
+jeśli sprzedają inne rzeczy lub reklamy na swojej platformie.
+
+40
+00:02:08,040 --> 00:02:10,600
+Ale nie jest to coś, na czym się teraz koncentrują, ponieważ
+
+41
+00:02:10,600 --> 00:02:13,380
+nie ma to nic wspólnego z ich podstawowym dopasowaniem do rynku produktów.
+
+42
+00:02:13,380 --> 00:02:17,040
+I nie jest nawet jasne, czy ma to związek z ich modelem biznesowym.
+
+43
+00:02:17,040 --> 00:02:18,750
+Płatny silnik to, naprawdę,
+
+44
+00:02:18,750 --> 00:02:21,640
+patrzymy na związek między tymi dwiema rzeczami.
+
+45
+00:02:21,640 --> 00:02:25,370
+Czy nasz koszt pozyskania nowego klienta jest mniejszy niż
+
+46
+00:02:25,370 --> 00:02:28,570
+wartość życiowa tego, ile zarabiamy na tym kliencie?
+
+47
+00:02:30,130 --> 00:02:35,384
+Jeśli silnik jest lepki, tak naprawdę patrzymy na tę wartość żywotności i to,
+
+48
+00:02:35,384 --> 00:02:38,875
+jak koreluje ona ze sposobem, w jaki sobie radzimy.
+
+49
+00:02:38,875 --> 00:02:42,593
+Podobnie jak rzeczy, które zdarzają się w podróży klienta, i
+
+50
+00:02:42,593 --> 00:02:46,144
+że być może będziemy musieli wydać dodatkowe pieniądze na wsparcie,
+
+51
+00:02:46,144 --> 00:02:51,560
+a nawet rodzaj proaktywnego doradztwa i tego typu rzeczy, które są zmienne.
+
+52
+00:02:51,560 --> 00:02:54,294
+I czy to faktycznie działa?
+
+53
+00:02:54,294 --> 00:02:57,893
+Jeśli zadzwonimy do klienta, który widzimy, jest nieaktywny i okażemy mu miłość, i
+
+54
+00:02:57,893 --> 00:03:01,553
+zapytamy go, hej, czy możemy pomóc Ci korzystać z platformy, co się dzieje,
+
+55
+00:03:01,553 --> 00:03:04,440
+zamiast po prostu wysyłać im e-mail z podsłuchem.
+
+56
+00:03:04,440 --> 00:03:08,540
+Czy to prowadzi do większej aktywności i większej wartości życiowej, czy nie?
+
+57
+00:03:08,540 --> 00:03:13,198
+To są rzeczy, które chcielibyśmy przetestować i skupić się na naszych testach.
+
+58
+00:03:13,198 --> 00:03:17,640
+I wirusowe, naprawdę przyglądamy się tej podróży klienta, a
+
+59
+00:03:17,640 --> 00:03:20,740
+nasza praca nad promocją będzie nieco bardziej ustalona.
+
+60
+00:03:20,740 --> 00:03:24,300
+Ponieważ staramy się zorganizować podróż klienta prawdopodobnie
+
+61
+00:03:24,300 --> 00:03:29,810
+online, tak aby klienci przeprowadzali eksperymenty, które zwiększają ich
+
+62
+00:03:29,810 --> 00:03:34,450
+skłonność do organicznego udostępniania i mówienia o platformie oraz generowania przychodów.
+
+63
+00:03:34,450 --> 00:03:38,810
+Więc będziemy mieć może więcej rodzaju stałego kosztu, ponieważ jesteśmy w
+
+64
+00:03:38,810 --> 00:03:42,490
+zasadzie firmą infrastrukturalną i mamy stosunkowo stałą podróż klienta,
+
+65
+00:03:42,490 --> 00:03:46,030
+próbując to wzmocnić, przynajmniej w przypadku Enable Quizzes.
+
+66
+00:03:46,030 --> 00:03:50,356
+Kiedy myślisz o kosztach, inną rzeczą, którą bym rozważał, jest
+
+67
+00:03:50,356 --> 00:03:55,196
+miejsce, w którym koszty wymykają się spod kontroli, zwłaszcza w przypadku dojrzałych firm, jest to,
+
+68
+00:03:55,196 --> 00:03:59,621
+że budujemy coś nowego i nie wiemy, że jest to innowacyjne.
+
+69
+00:03:59,621 --> 00:04:02,070
+Więc z definicji nie wiemy, czy to zadziała.
+
+70
+00:04:02,070 --> 00:04:07,230
+Czy myślimy o kosztach w sposób minimalizujący niepewność wokół nich?
+
+71
+00:04:07,230 --> 00:04:12,290
+Na przykład, jeśli mamy zamiar zbudować gadający kompas rowerowy,
+
+72
+00:04:12,290 --> 00:04:16,940
+nazwałbym to przyjaznym dla skali poglądem na to, jak byśmy to zrobić, piszemy długi plan,
+
+73
+00:04:16,940 --> 00:04:21,880
+przydzielamy mu budżet, obniżamy koszty tak niskie, jak to tylko możliwe.
+
+74
+00:04:21,880 --> 00:04:26,890
+Pakujemy go i martwimy się o masowo skalowalną dystrybucję.
+
+75
+00:04:26,890 --> 00:04:28,810
+Może mamy grupy fokusowe.
+
+76
+00:04:28,810 --> 00:04:32,190
+A potem mamy nadzieję, że się powiedzie.
+
+77
+00:04:32,190 --> 00:04:36,740
+Ale każdy nowy produkt, zwłaszcza w dzisiejszym hiper konkurencyjnym, szybko zmieniającym się środowisku,
+
+78
+00:04:36,740 --> 00:04:40,360
+ma tylko umiarkowane szanse na sukces, indywidualnie.
+
+79
+00:04:40,360 --> 00:04:44,400
+Natomiast bardziej przyjazne innowacjom podejście polega na tym, że
+
+80
+00:04:44,400 --> 00:04:47,970
+wychodzimy i obserwujemy osobowości i scenariusze problemów, i po prostu zaczynamy od tego.
+
+81
+00:04:47,970 --> 00:04:49,396
+Dowiadujemy się o tych rzeczach.
+
+82
+00:04:49,396 --> 00:04:51,738
+Dowiadujemy się, co naprawdę znajduje się na ich liście A i
+
+83
+00:04:51,738 --> 00:04:55,050
+czy widzimy ważny problem, który ma słabą alternatywę.
+
+84
+00:04:55,050 --> 00:04:56,093
+W takim przypadku
+
+85
+00:04:56,093 --> 00:05:00,930
+używamy proxy produktu, aby sprawdzić, czy klient jest naprawdę zaangażowany.
+
+86
+00:05:00,930 --> 00:05:06,080
+Na przykład, z gadającym kompasem rowerowym, może wręczamy telefon,
+
+87
+00:05:06,080 --> 00:05:10,065
+do którego zadzwoniliśmy, i włączamy śledzenie lokalizacji rowerzystom.
+
+88
+00:05:10,065 --> 00:05:14,190
+Możemy ich śledzić i udzielać im ustnych wskazówek, kiedy tego potrzebują,
+
+89
+00:05:14,190 --> 00:05:15,130
+ponieważ wybierają się w podróż.
+
+90
+00:05:15,130 --> 00:05:17,940
+I widzimy, czy im się to podoba, czy nie, zależy im na tym.
+
+91
+00:05:17,940 --> 00:05:21,761
+Szalenie niepraktyczne, w ogóle nie skalowalne, w żaden sposób, ale
+
+92
+00:05:21,761 --> 00:05:23,472
+bardzo przyjazne innowacjom.
+
+93
+00:05:23,472 --> 00:05:27,017
+ponieważ pomaga nam nie marnować dużo pieniędzy na potencjalnie robienie wszystkich tych
+
+94
+00:05:27,017 --> 00:05:29,690
+rzeczy i zdobywanie czegoś, co się nie sprzedaje.
+
+95
+00:05:30,940 --> 00:05:35,730
+A potem w środowisku przyjaznym innowacjom iteracyjnie zwiększamy
+
+96
+00:05:35,730 --> 00:05:39,850
+nasz rozwój tej rzeczy w oparciu o dowody, które widzimy od klienta.
+
+97
+00:05:39,850 --> 00:05:43,740
+Jest to więc trochę rodzaj makroskopowego podejścia, które
+
+98
+00:05:43,740 --> 00:05:45,350
+pomoże również zminimalizować koszty.
+
+99
+00:05:45,350 --> 00:05:48,180
+I z pewnością pomyślałbym o tym, jeśli
+
+100
+00:05:48,180 --> 00:05:52,950
+twój projekt innowacji w modelu biznesowym ma związek z wyjściem na zewnątrz i
+
+101
+00:05:52,950 --> 00:05:56,850
+zrobieniem czegoś nowego i przemyśleniem biznesu w ten sposób.
+
+102
+00:05:56,850 --> 00:06:00,177
+Oto kilka pomysłów na koszty, gdzie się skupić, co wziąć pod uwagę,
+
+103
+00:06:00,177 --> 00:06:01,493
+pytania, które należy sobie zadać.

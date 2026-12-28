@@ -1,0 +1,259 @@
+1
+00:00:01,140 --> 00:00:02,440
+Tekrar merhaba.
+
+2
+00:00:02,440 --> 00:00:06,880
+Daha önce, tek bir çözüme karar vermeden önce birden fazla fikri keşfetmenin neden önemli
+
+3
+00:00:06,880 --> 00:00:08,840
+olduğunu açıkladık.
+
+4
+00:00:08,840 --> 00:00:12,940
+Rekabetçi denetimlerden elde edilen içgörüleri kullanmak, fikir üretmenin bir yoludur.
+
+5
+00:00:12,940 --> 00:00:18,006
+Şimdi,
+
+6
+00:00:18,006 --> 00:00:19,550
+“Nasıl Yapabiliriz?” olarak bilinen fikir oluşturma sürecine yaklaşmanın başka bir yolunu keşfedelim. egzersiz.
+
+7
+00:00:19,550 --> 00:00:24,453
+How Might We, sorunları tasarım
+
+8
+00:00:24,453 --> 00:00:28,840
+fırsatlarına dönüştürmek için kullanılan bir tasarım düşünme etkinliğidir. Hadi bunu parçalayalım.
+
+9
+00:00:28,840 --> 00:00:31,689
+“Nasıl” kelimesi,
+
+10
+00:00:31,689 --> 00:00:37,240
+çözüm için tek bir fikirle ilerlemek yerine bizi bir sürü fikri keşfetmeye teşvik eder.
+
+11
+00:00:37,240 --> 00:00:41,040
+“Nasıl” kelimesi henüz bir cevabımız olmadığını gösteriyor.
+
+12
+00:00:41,040 --> 00:00:45,764
+“Olabilir” kelimesi, fikirlerimizin
+
+13
+00:00:45,764 --> 00:00:48,140
+tek çözüm değil, olası çözümler olduğunu vurgulamaktadır.
+
+14
+00:00:48,140 --> 00:00:51,796
+Son olarak, “biz” kelimesi işbirlikçi bir çabayı önerir.
+
+15
+00:00:51,796 --> 00:00:54,651
+Fikir bulmak ekip çalışması gerektirir.
+
+16
+00:00:55,740 --> 00:00:58,240
+Daha önceki örneğimizi tekrar düşünün.
+
+17
+00:00:58,240 --> 00:01:03,030
+Olivia,
+
+18
+00:01:03,030 --> 00:01:05,040
+kendi bisikletine binemediği için 2 yaşındaki Luca ile bisikletine binmenin bir yoluna ihtiyacı olan bir ebeveyndir.
+
+19
+00:01:05,040 --> 00:01:09,040
+Olivia'nın ihtiyacına birçok potansiyel çözüm bulduk.
+
+20
+00:01:09,040 --> 00:01:14,440
+How Might We egzersizini kullanarak biraz daha fikir bulmaya çalışalım.
+
+21
+00:01:14,440 --> 00:01:20,240
+Örneğin, Bir çocuğun bir yetişkinle bisiklete binmesi için nasıl bir koltuk tasarlayabiliriz?
+
+22
+00:01:20,240 --> 00:01:22,940
+Bu oldukça geniş bir soru.
+
+23
+00:01:22,940 --> 00:01:23,770
+Peki ya: Yetişkin
+
+24
+00:01:23,770 --> 00:01:29,567
+bisikletine takılan güvenli, öne bakan bir koltuk nasıl tasarlayabiliriz,
+
+25
+00:01:29,567 --> 00:01:35,340
+böylece bir yetişkin bir dağ yolunda giderken bir çocuk binmeyi veya uyumayı seçebilir?
+
+26
+00:01:35,340 --> 00:01:37,740
+Tamam, bu çok spesifik. Bunun
+
+27
+00:01:37,740 --> 00:01:39,240
+yerine bunu dene.
+
+28
+00:01:39,240 --> 00:01:42,572
+Bir
+
+29
+00:01:42,572 --> 00:01:45,740
+çocuğun bir yetişkinle bisiklete binmesi için güvenli ve konforlu bir koltuk nasıl tasarlayabiliriz?
+
+30
+00:01:45,740 --> 00:01:49,346
+Bu son sorunun ifadesi,
+
+31
+00:01:49,346 --> 00:01:51,740
+nasıl egzersiz yapabiliriz sırasında aradığımız şeydir.
+
+32
+00:01:51,740 --> 00:01:55,602
+Soru, kullanıcının ihtiyaçlarını tanımlarken spesifik olmalı, ancak
+
+33
+00:01:55,602 --> 00:01:59,030
+yine de nihai üründe yenilik için yer olmalıdır.
+
+34
+00:01:59,030 --> 00:02:02,650
+Bu, sorunun
+
+35
+00:02:02,650 --> 00:02:04,090
+henüz belli olmayabilecek çözümlere yer bırakacak kadar geniş olduğu anlamına gelir.
+
+36
+00:02:05,090 --> 00:02:09,560
+Bildiğimiz gibi, fikir oluşturma aşamasında, birçok fikir üretmek istiyoruz.
+
+37
+00:02:09,560 --> 00:02:11,233
+Yani bu alıştırma için,
+
+38
+00:02:11,233 --> 00:02:14,897
+sadece bir tane değil, birçok Nasıl Olabiliriz sorusu bulmak istiyoruz.
+
+39
+00:02:15,897 --> 00:02:19,883
+How Might We sorularını bulmak zor olabilir.
+
+40
+00:02:19,883 --> 00:02:24,824
+Yardım etmek için, Stanford Üniversitesi'ndeki Tasarım Okulu, How Might W
+
+41
+00:02:24,824 --> 00:02:27,020
+e ifadeleri oluşturmanın bir dizi yolunu özetliyor.
+
+42
+00:02:27,020 --> 00:02:30,440
+Bazıları şunları içerir:: iyiyi yükseltin.
+
+43
+00:02:30,440 --> 00:02:34,932
+Örneğin, Bir ebeveyn ve
+
+44
+00:02:34,932 --> 00:02:37,510
+çocuğun birlikte eğlenmesi için nasıl bir seyahat deneyimi yaratabiliriz?
+
+45
+00:02:37,510 --> 00:02:39,340
+Tersini keşfedin.
+
+46
+00:02:39,340 --> 00:02:43,216
+2 yaşındaki bir çocuğa bisiklete binmek isteyen bir yetişkinin
+
+47
+00:02:43,216 --> 00:02:48,120
+orijinal çerçevesi yerine, 2 yaşındaki bir çocuğa bir yetişkinle binmesi için bir bisikleti nasıl tasarlayabiliriz?
+
+48
+00:02:48,120 --> 00:02:50,040
+Statükoyu değiştirin.
+
+49
+00:02:50,040 --> 00:02:55,028
+Olivia'nın memleketindeki toplu taşıma seçeneklerini nasıl geliştirebiliriz
+
+50
+00:02:55,028 --> 00:03:00,640
+ki bisiklet sürmekten başka seçeneklere sahip olsun? Ve bakış açısını parçalara ayırın. İki yaş@@
+
+51
+00:03:00,640 --> 00:03:03,350
+ındaki çocuğu bisikletle nasıl rahat ettirebiliriz?
+
+52
+00:03:03,350 --> 00:03:07,540
+A noktasından B noktasına nasıl kolayca seyahat edebiliriz?
+
+53
+00:03:07,540 --> 00:03:12,000
+Kurs okumalarında ele alınan sorunu yeniden çerçevelendirmenin daha fazla yolu da vardır.
+
+54
+00:03:12,000 --> 00:03:14,000
+“Nasıl yapabiliriz?” diye sormak sorular,
+
+55
+00:03:14,000 --> 00:03:17,750
+bir tasarım problemini düşünmenin ve yaklaşmanın sadece bir yoludur.
+
+56
+00:03:17,750 --> 00:03:20,786
+Size ve ekibinize inanılmaz derecede yardımcı olabilir
+
+57
+00:03:20,786 --> 00:03:24,440
+veya daha iyi çalışan başka bir egzersiz bulabilirsiniz.
+
+58
+00:03:24,440 --> 00:03:29,419
+Her iki durumda da, kullanıcının ihtiyacını bir soru olarak yeniden çerçevelemek, kullanıcılarınızı
+
+59
+00:03:29,419 --> 00:03:31,040
+ve ihtiyaçlarını yeni bir şekilde düşünmenize yardımcı olabilir.
+
+60
+00:03:32,040 --> 00:03:34,990
+Sonra, başka bir fikir oluşturma sürecinden bahsedeceğiz: E
+
+61
+00:03:34,990 --> 00:03:36,140
+skiz.
+
+62
+00:03:36,140 --> 00:03:38,600
+Eskiz yapmak tam da göründüğü gibidir:
+
+63
+00:03:38,600 --> 00:03:42,362
+Tasarım problemine potansiyel çözümlerinizi çizmek. Gelecekte,
+
+64
+00:03:42,362 --> 00:03:46,870
+Çılgın Sekizler adlı popüler ve kullanışlı bir çizim yolunu gözden geçireceğiz.
+
+65
+00:03:46,870 --> 00:03:47,761
+Heyecanlanın!

@@ -1,0 +1,319 @@
+1
+00:00:06,500 --> 00:00:10,380
+En este vídeo, aprenderá a utilizar
+
+2
+00:00:10,380 --> 00:00:12,840
+una matriz de decisión para elegir
+
+3
+00:00:12,840 --> 00:00:16,740
+la idea más prometedora para el proyecto de su curso.
+
+4
+00:00:16,740 --> 00:00:19,560
+Para esta sesión, necesitará una copia de
+
+5
+00:00:19,560 --> 00:00:23,340
+una matriz de decisión con la que pueda trabajar en tiempo real.
+
+6
+00:00:23,340 --> 00:00:24,840
+Así que éste es el primer paso.
+
+7
+00:00:24,840 --> 00:00:28,350
+Enumere todas las opciones que se le ocurran,
+
+8
+00:00:28,350 --> 00:00:32,130
+como los rótulos de las calles en la primera columna de la tabla.
+
+9
+00:00:32,130 --> 00:00:35,520
+A continuación, enumere los factores que necesita
+
+10
+00:00:35,520 --> 00:00:38,385
+considerar como los títulos de las columnas
+
+11
+00:00:38,385 --> 00:00:41,640
+en la parte superior de su tabla.
+
+12
+00:00:41,640 --> 00:00:45,709
+Estos factores podrían ser principios de diseño de blockchain,
+
+13
+00:00:45,709 --> 00:00:49,115
+como la integridad o la confianza.
+
+14
+00:00:49,115 --> 00:00:51,620
+Otros factores podrían ser el poder distribuido
+
+15
+00:00:51,620 --> 00:00:54,990
+, los incentivos alineados, la seguridad,
+
+16
+00:00:54,990 --> 00:00:57,860
+la privacidad de las personas, la preservación
+
+17
+00:00:57,860 --> 00:01:01,220
+de los derechos de propiedad o la inclusividad.
+
+18
+00:01:01,220 --> 00:01:04,220
+O podrían ser factores técnicos más típicos,
+
+19
+00:01:04,220 --> 00:01:09,810
+como la escalabilidad, la latencia, la energía consumida, el tamaño,
+
+20
+00:01:09,810 --> 00:01:12,105
+el tamaño de la base instalada,
+
+21
+00:01:12,105 --> 00:01:16,889
+las tarifas de transacción, la interoperabilidad, los protocolos de código abierto,
+
+22
+00:01:16,889 --> 00:01:22,590
+las redes privadas frente a las autorizadas, etc.
+
+23
+00:01:22,590 --> 00:01:26,535
+De acuerdo, bien. Ahora vamos con el segundo paso.
+
+24
+00:01:26,535 --> 00:01:30,545
+Vaya bajando por cada columna de su tabla.
+
+25
+00:01:30,545 --> 00:01:33,710
+Dé a cada opción una puntuación de cero a
+
+26
+00:01:33,710 --> 00:01:37,085
+cinco para cada factor de su decisión.
+
+27
+00:01:37,085 --> 00:01:41,150
+Digamos que cero es malo y cinco es excelente.
+
+28
+00:01:41,150 --> 00:01:45,035
+No necesita dar una puntuación diferente a cada opción.
+
+29
+00:01:45,035 --> 00:01:47,605
+No estamos clasificando las opciones aquí,
+
+30
+00:01:47,605 --> 00:01:50,285
+simplemente las estamos puntuando.
+
+31
+00:01:50,285 --> 00:01:52,790
+Así que si todas sus opciones son,
+
+32
+00:01:52,790 --> 00:01:55,580
+digamos buenas en un factor concreto,
+
+33
+00:01:55,580 --> 00:02:00,125
+entonces está bien darles una puntuación de, digamos tres.
+
+34
+00:02:00,125 --> 00:02:02,170
+Ahora pasemos al paso tres.
+
+35
+00:02:02,170 --> 00:02:03,770
+Aquí, va a calcular
+
+36
+00:02:03,770 --> 00:02:05,990
+la importancia relativa de
+
+37
+00:02:05,990 --> 00:02:08,855
+todos los factores de su decisión.
+
+38
+00:02:08,855 --> 00:02:11,330
+Como que algunos factores importan más que otros
+
+39
+00:02:11,330 --> 00:02:14,285
+a su público objetivo.
+
+40
+00:02:14,285 --> 00:02:16,410
+Márquelos como números,
+
+41
+00:02:16,410 --> 00:02:18,415
+de cero a cinco,
+
+42
+00:02:18,415 --> 00:02:21,050
+donde cero significa que el factor no es
+
+43
+00:02:21,050 --> 00:02:23,810
+importante en su decisión final,
+
+44
+00:02:23,810 --> 00:02:28,340
+y cinco significa que es de crucial importancia, imprescindible.
+
+45
+00:02:28,340 --> 00:02:31,895
+Puede dar a los factores el mismo peso.
+
+46
+00:02:31,895 --> 00:02:34,610
+De nuevo, esto no es un ejercicio de clasificación.
+
+47
+00:02:34,610 --> 00:02:37,880
+Por ejemplo, los factores de seguridad y
+
+48
+00:02:37,880 --> 00:02:40,130
+privacidad de los datos personales pueden
+
+49
+00:02:40,130 --> 00:02:42,745
+ser ambos esenciales para su mercado objetivo,
+
+50
+00:02:42,745 --> 00:02:44,840
+pero la transparencia de la actividad
+
+51
+00:02:44,840 --> 00:02:48,515
+en toda la red puede no serlo.
+
+52
+00:02:48,515 --> 00:02:52,610
+Bien, ahora para el paso cuatro, aquí,
+
+53
+00:02:52,610 --> 00:02:56,720
+multiplique cada una de sus puntuaciones del paso
+
+54
+00:02:56,720 --> 00:03:01,340
+dos por los valores calculados en el paso tres,
+
+55
+00:03:01,340 --> 00:03:06,160
+para el producto, la importancia relativa de los factores.
+
+56
+00:03:06,160 --> 00:03:08,995
+Esto le da puntuaciones ponderadas
+
+57
+00:03:08,995 --> 00:03:12,400
+para cada opinión por cada factor.
+
+58
+00:03:12,400 --> 00:03:14,185
+Lo diré de nuevo,
+
+59
+00:03:14,185 --> 00:03:18,010
+multiplique la puntuación de cada opción por
+
+60
+00:03:18,010 --> 00:03:23,000
+la puntuación de cada factor de decisión dentro de cada casilla.
+
+61
+00:03:23,000 --> 00:03:26,040
+Terminamos con el paso cinco.
+
+62
+00:03:26,040 --> 00:03:28,660
+Sume las puntuaciones ponderadas
+
+63
+00:03:28,660 --> 00:03:32,350
+en las filas de cada una de sus opciones.
+
+64
+00:03:32,350 --> 00:03:36,070
+La opción con la puntuación más alta bien puede
+
+65
+00:03:36,070 --> 00:03:40,210
+ser probablemente su mejor opción.
+
+66
+00:03:40,210 --> 00:03:42,040
+Pero aquí tiene un consejo profesional,
+
+67
+00:03:42,040 --> 00:03:43,720
+quizá su instinto le esté diciendo
+
+68
+00:03:43,720 --> 00:03:47,075
+que la opción con la puntuación más alta no es realmente la mejor,
+
+69
+00:03:47,075 --> 00:03:51,080
+y no pasa nada, porque este ha sido un proceso para
+
+70
+00:03:51,080 --> 00:03:55,580
+ayudarle a definir lo que es importante y lo que no.
+
+71
+00:03:55,580 --> 00:03:59,840
+Piense en las puntuaciones que ha dado a través de cada fila,
+
+72
+00:03:59,840 --> 00:04:02,810
+piense en las ponderaciones que ha dado a cada columna.
+
+73
+00:04:02,810 --> 00:04:05,750
+Su instinto puede estar diciéndole que algunos factores son realmente más
+
+74
+00:04:05,750 --> 00:04:08,920
+importantes para usted de lo que pensaba en un principio.
+
+75
+00:04:08,920 --> 00:04:11,510
+Asimismo, pregúntese si una opción con
+
+76
+00:04:11,510 --> 00:04:16,025
+una puntuación baja en un factor pertenece realmente a su lista.
+
+77
+00:04:16,025 --> 00:04:18,590
+En resumen, la matriz de decisión,
+
+78
+00:04:18,590 --> 00:04:21,860
+le ayuda a decidir entre varias opciones en las que
+
+79
+00:04:21,860 --> 00:04:25,880
+necesita sopesar varios factores diferentes.
+
+80
+00:04:25,880 --> 00:04:31,050
+¿Alguna pregunta? Vaya al foro de debate, podemos hablar.

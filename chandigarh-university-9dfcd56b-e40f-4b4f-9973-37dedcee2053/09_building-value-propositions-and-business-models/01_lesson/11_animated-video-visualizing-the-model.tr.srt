@@ -1,0 +1,247 @@
+1
+00:00:00,000 --> 00:00:04,337
+[MÜZİK]
+
+2
+00:00:04,337 --> 00:00:07,040
+Bu iş modeli tuvali.
+
+3
+00:00:07,040 --> 00:00:10,640
+Beth ve Carl"ın güçlü bir iş modeli oluşturmak için ihtiyaç duyacakları şey
+
+4
+00:00:10,640 --> 00:00:12,380
+bu ve sizin için aynısını yapabilir.
+
+5
+00:00:12,380 --> 00:00:14,710
+Hadi dalalım ve nasıl çalıştığını görelim.
+
+6
+00:00:14,710 --> 00:00:18,046
+Herhangi bir iş modelini oluşturan dokuz temel yapı taşı vardır.
+
+7
+00:00:18,046 --> 00:00:20,206
+Dokuz bloğun hepsini birlikte
+
+8
+00:00:20,206 --> 00:00:24,320
+çalıştırdığınızda, herhangi bir iş modelinin çözmesi gereken temel soruları yanıtlamış olacaksınız.
+
+9
+00:00:24,320 --> 00:00:26,630
+Buradan müşteri segmentleri ile başlayacağız.
+
+10
+00:00:26,630 --> 00:00:30,590
+Bunlar, değer yarattığınız tüm kişi veya kuruluşlardır.
+
+11
+00:00:30,590 --> 00:00:33,790
+Her segment için belirli bir değer öneriniz var.
+
+12
+00:00:33,790 --> 00:00:36,580
+Bunlar,
+
+13
+00:00:36,580 --> 00:00:37,270
+müşterileriniz için değer yaratan ürün ve hizmet paketleridir.
+
+14
+00:00:41,880 --> 00:00:42,750
+Temas noktalarının müşterilerle etkileşime girdiği ve değer sağladığı kanallar.
+
+15
+00:00:44,040 --> 00:00:48,000
+Müşteri ilişkileri,
+
+16
+00:00:48,000 --> 00:00:51,880
+müşterilerinizle kurduğunuz ilişki türlerini ve bunları nasıl edindiğinizi ve elde tuttuğunuzu ana hatlarıyla belirtir.
+
+17
+00:00:51,880 --> 00:00:54,995
+İş modelinizin değer yakaladığı fiyatlandırma mekanizmaları
+
+18
+00:00:54,995 --> 00:00:56,797
+gelir akışları altında belgelenir.
+
+19
+00:00:56,797 --> 00:00:57,962
+[MÜZİK]
+
+20
+00:00:57,962 --> 00:01:02,098
+Temel kaynaklar, iş modelinizde hangi varlıkların vazgeçilmez olduğunu gösterir, böylece
+
+21
+00:01:05,800 --> 00:01:07,470
+değer oluşturmak, sunmak ve yakalamak için ihtiyacınız olan altyapıyı tanımlayabilirsiniz.
+
+22
+00:01:07,470 --> 00:01:11,400
+Anahtar faaliyetler, iyi performans gösterebilmeniz için hangi şeyleri yapmanız gerektiğini gösterir.
+
+23
+00:01:13,610 --> 00:01:17,636
+Kilit ortaklar,
+
+24
+00:01:17,636 --> 00:01:22,400
+tüm önemli kaynaklara kendiniz sahip olmayacağınız için iş modelinizden yararlanmanıza kimin yardımcı olabileceğini gösterir, hayır tüm önemli faaliyetleri gerçekleştirmezsiniz.
+
+25
+00:01:22,400 --> 00:01:25,420
+İş modelinizin altyapısını anladıktan sonra,
+
+26
+00:01:25,420 --> 00:01:28,720
+maliyet yapısı hakkında da bir fikriniz olacak.
+
+27
+00:01:28,720 --> 00:01:30,510
+Herhangi bir iş modeli bu şekilde eşlenebilir.
+
+28
+00:01:30,510 --> 00:01:35,470
+Birbirini güçlendirmek ve güçlendirmek için çalışan dokuz yapı taşı.
+
+29
+00:01:35,470 --> 00:01:37,540
+Ancak kendiniz için bir model yapmadan önce,
+
+30
+00:01:37,540 --> 00:01:41,140
+çığır açan bir iş modelinin eylemde nasıl göründüğünü görmenize yardımcı olur.
+
+31
+00:01:41,140 --> 00:01:41,920
+Bunun gibi.
+
+32
+00:01:46,870 --> 00:01:48,010
+Düşük maliyetli havayolları, yıkıcı iş modelleri sayesinde hava yolculuğunda devrim yarattı.
+
+33
+00:01:48,010 --> 00:01:50,340
+Önce değer önerilerine bakalım.
+
+34
+00:01:50,340 --> 00:01:54,550
+Düşük maliyetli bir havayolu şirketi, ana özel segmentlerine ultra ucuz uçuşlar sunar,
+
+35
+00:01:54,550 --> 00:01:58,270
+bütçe gezginleri, fırfırsız bir politika benimseyerek.
+
+36
+00:02:01,832 --> 00:02:06,104
+Bu da ek gelir akışlarına yol açar çünkü müşteriler
+
+37
+00:02:06,104 --> 00:02:07,130
+biletlerini ve yiyecek ve içecek gibi öğeler için ek ücretler öderler., öncelikli biniş ve bagaj.
+
+38
+00:02:07,130 --> 00:02:10,500
+Havayolları, kanal seçimleriyle daha da fazla para tasarrufu sağlıyor,
+
+39
+00:02:10,500 --> 00:02:14,590
+sadece çağrı merkezleri ve İnternet üzerinden satış yapıyor, verimli,
+
+40
+00:02:14,590 --> 00:02:19,690
+her zaman uygun olmasa da müşteri ilişkileri otomatik ve çoğu zaman kişisel olmayan hale geliyor.
+
+41
+00:02:19,690 --> 00:02:23,540
+Tamam, bu tuvalin sağ tarafını kaplıyor, herkesin görebileceği kısım.
+
+42
+00:02:23,540 --> 00:02:26,860
+Tuvalin sol tarafı sahne arkasında olan şey.
+
+43
+00:02:26,860 --> 00:02:30,130
+Anahtar kaynakları seçtikleri gibi,
+
+44
+00:02:30,130 --> 00:02:33,920
+tüm filo için tek bir uçak modeli kullanarak bakım ve eğitim maliyetlerini azaltırlar.
+
+45
+00:02:33,920 --> 00:02:37,480
+Ve sadece inmenin uygun maliyetli olduğu veya
+
+46
+00:02:37,480 --> 00:02:40,090
+inmek için para aldıkları ucuz havaalanlarına uçuyorlar.
+
+47
+00:02:40,090 --> 00:02:42,658
+Karaya çıkan uçakların hızlı dönüşleri vardır, böylece
+
+48
+00:02:42,658 --> 00:02:46,004
+havaya geri dönerek mümkün olduğunca çabuk para kazanırlar.
+
+49
+00:02:46,004 --> 00:02:50,576
+Araç kiralama,
+
+50
+00:02:50,576 --> 00:02:53,100
+otel ve sigorta şirketleri gibi seyahat endüstrisindeki diğer kişilerle önemli ortaklıklar kurarlar.
+
+51
+00:02:53,100 --> 00:02:57,110
+Son olarak, maliyet yapıları altında bakım, eğitim, havaalanı ve
+
+52
+00:02:57,110 --> 00:03:00,090
+çağrı merkezi maliyetleri en düşük seviyelere indirilir.
+
+53
+00:03:00,090 --> 00:03:04,180
+Tüm bu parçalar,
+
+54
+00:03:04,180 --> 00:03:06,400
+geleneksel havayollarının rekabet etmesini neredeyse imkansız hale getirmek için ücretlerini neredeyse imkansız hale getirmek için birlikte çalışıyor.
+
+55
+00:03:06,400 --> 00:03:10,150
+Bu havayollarında iş modelleri dışında üstün bir şey yok.
+
+56
+00:03:13,709 --> 00:03:15,488
+Geleneksel havayolları için erişilemeyen tamamen yeni bir gezgin segmentine ulaşıyorlar.
+
+57
+00:03:15,488 --> 00:03:18,700
+Aslında oldukça heyecan verici, değil mi?
+
+58
+00:03:18,700 --> 00:03:19,760
+Ama bekle!
+
+59
+00:03:19,760 --> 00:03:23,700
+İndirimli havayolları için başarılı olması,
+
+60
+00:03:23,700 --> 00:03:25,150
+fikriniz için işe yarayacağı anlamına gelmez.
+
+61
+00:03:28,510 --> 00:03:30,180
+Neyse ki, iş modeli tuvali birçok modeli entegre etmenize ve bunları hızlı bir şekilde test etmenize olanak tanır.
+
+62
+00:03:30,180 --> 00:03:32,460
+Kendi iş fikrinizle başlayalım.

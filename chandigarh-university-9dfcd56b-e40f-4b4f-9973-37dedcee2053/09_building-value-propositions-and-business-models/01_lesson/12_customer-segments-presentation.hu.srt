@@ -1,0 +1,311 @@
+1
+00:00:01,199 --> 00:00:07,649
+Üdvözöljük a második modulban. Mielőtt elkezdenénk, nézzük át gyorsan, mit értünk el az
+
+2
+00:00:07,649 --> 00:00:13,499
+első modulban. Először is, egy innovációs kihívást választottunk, amely
+
+3
+00:00:13,499 --> 00:00:18,569
+mélyen törődik bennünket, ahol olyan új terméket vagy szolgáltatást tudunk létrehozni, amely renget
+
+4
+00:00:18,569 --> 00:00:25,199
+eg ügyfelet vagy támogatót vonzhat. Ezután írtunk egy tartós, egyoldalas kihívás-nyil
+
+5
+00:00:25,199 --> 00:00:31,619
+atkozatot, amely egyértelműen leírja a felmerült kihívást. Ezt követően
+
+6
+00:00:31,619 --> 00:00:37,649
+tapasztalataink és intuíciónk alapján választottunk ki egy előzetes ötletet vagy megoldást. Ez irányít bennünket
+
+7
+00:00:37,649 --> 00:00:42,719
+egy üzleti modell vászon elkészítésekor, amely az a projekt megvalósítható, amelyet
+
+8
+00:00:42,719 --> 00:00:48,809
+a Coursera program részeként be kell fejeznünk. Az animált videót is megnézzük
+
+9
+00:00:48,929 --> 00:00:54,929
+az üzleti ötlettől az üzleti modellig. Leírja Beth és Carl történetét, valamint
+
+10
+00:00:54,929 --> 00:01:01,739
+egy új utazási iroda ötletét, amely kiszolgálja a baby boomereket, megtudtuk, hogy
+
+11
+00:01:01,739 --> 00:01:06,299
+bár az üzleti modell kiépítése nem egy séta a parkban, csak a
+
+12
+00:01:06,299 --> 00:01:14,189
+kreativitásra, a munkára való hajlandóságra és az ötletünk iránti szenvedélyre lesz szükségünk. Tehát, szem
+
+13
+00:01:14,669 --> 00:01:19,799
+előtt tartva, amit az első modulban tanultunk, merüljünk bele az első számú építőelembe
+
+14
+00:01:19,799 --> 00:01:21,839
+, az ügyfélszegmensekbe. Alap@@
+
+15
+00:01:28,050 --> 00:01:33,330
+szinten az ügyfélszegmensek az emberek,
+
+16
+00:01:33,330 --> 00:01:40,950
+vállalkozások vagy szervezetek különböző csoportjait képviselik, amelyeket elérni és kiszolgálni kíván. Fontos megjegyezni,
+
+17
+00:01:40,980 --> 00:01:46,380
+hogy minden üzleti modell középpontját nyereséges ügyfelek alkotják. Mint
+
+18
+00:01:46,380 --> 00:01:52,710
+sok vállalkozó már tudja, nem minden ügyfél jó ügyfél. Az
+
+19
+00:01:52,710 --> 00:01:59,040
+ügyfelek legjobb kielégítése érdekében a legjobb, ha a közös igények,
+
+20
+00:01:59,460 --> 00:02:06,210
+problémák vagy viselkedés alapján külön szegmensekbe csoportosítjuk őket. A sikeres vállalkozók és innovátorok tudatos
+
+21
+00:02:06,210 --> 00:02:13,440
+döntéseket hoznak arról, hogy mely ügyfélszegmenseket szolgálják ki, és mely szegmenseket figyelmen kívül hagyják. Ahogy Jim
+
+22
+00:02:13,440 --> 00:02:18,570
+Collins, a világ híres szakértő
+
+23
+00:02:19,170 --> 00:02:24,270
+je és szerzője a vezetés témájában azt mondja, a nagy vezetőkben közös az a képesség, hogy minden napot elkezdjék a tennivalók
+
+24
+00:02:24,270 --> 00:02:31,680
+listájának megírásával. És ugyanolyan fontos, hogy írjunk egy listát, mit ne tegyünk.
+
+25
+00:02:31,680 --> 00:02:37,380
+Ezért erősen
+
+26
+00:02:37,380 --> 00:02:45,960
+ajánlott, hogy csak egy ügyfélszegmenst válasszunk kiindulópontként
+
+27
+00:02:45,960 --> 00:02:53,430
+új üzleti tevékenységünk vagy új innovációnk. az ügyfélszegmensek általában három kategóriába sorolhatók. Az első az úgynevezett tömegpiac. Ez az, ahol
+
+28
+00:02:53,430 --> 00:03:01,860
+egy nagy csoportra összpontosítunk, nagyjából hasonló igényekkel. A következő, a réspiacok. Néha
+
+29
+00:03:01,860 --> 00:03:08,940
+jobb egy nagyon specifikus csoport igényeit kielégíteni, nagyon specifikus igényekkel. És vég
+
+30
+00:03:08,940 --> 00:03:14,970
+ül a szegmentált piacok. Ez valahol a tömeges és a réspiacok közé esik.
+
+31
+00:03:15,540 --> 00:03:23,700
+Itt különböztetünk meg a nagyon kissé eltérő igényű csoportokat. Mint az első
+
+32
+00:03:23,700 --> 00:03:28,980
+modulban említettem, tisztességesnek tartottam, ha be
+
+33
+00:03:28,980 --> 00:03:35,070
+kell fejeznie egy olyan projektet, amelyet el kellene végeznem a Kennesaw Áll
+
+34
+00:03:35,070 --> 00:03:46,320
+ami Egyetemen, ahol dolgozom, szenvedélyesen szeretnénk gyakorlati munkára kész ismereteket biztosítani a hallgatóknak. Mi a kihívásunk? Olyan
+
+35
+00:03:46,320 --> 00:03:52,260
+sok hallgatóval, és korlátozott számú karriertervezési tanácsadóval a személyzetben? Hogyan tud
+
+36
+00:03:52,260 --> 00:04:00,390
+unk hatékonyan segíteni évente 34 000 hallgatónak abban, hogy megtalálják
+
+37
+00:04:00,390 --> 00:04:07,500
+álmaik állását és karrierjét? Mi az ötletünk? Van egy csoportunk, akik innovátorok
+
+38
+00:04:07,530 --> 00:04:14,370
+és vállalkozók próbálnak lenni. Egyébként
+
+39
+00:04:14,400 --> 00:04:21,990
+vállalkozó vagy, amikor vállalkozó akarsz lenni egy valaki más tulajdonában lévő szervezetben. Mutasd meg neki, hogy a
+
+40
+00:04:21,990 --> 00:04:27,870
+harmadik, aki feltalálta az intrapreneur szót, az intrapreneur-t álmodozókként ír
+
+41
+00:04:29,520 --> 00:04:36,330
+ja le, akik ezt innovátorokból és vállalkozókból álló csapatként teszik meg egy nagyon nagy egyetemen. Olyan
+
+42
+00:04:36,330 --> 00:04:42,660
+karrierkészségi mobil tanulási programot szeretnénk kifejleszteni, amely egy
+
+43
+00:04:42,750 --> 00:04:48,900
+innovatív online gamification platform segítségével kutatással hitelesített karriertervezési ismereteket és készségeket biztosít.
+
+44
+00:04:54,120 --> 00:05:01,740
+Oké, ezt az ötletet szem előtt tartva, kik lesznek az ügyfélszegmenseink. Előzetesen
+
+45
+00:05:01,740 --> 00:05:09,870
+azonosítottunk hét ügyfélszegmenst. Az első középiskolás juniorok és
+
+46
+00:05:09,870 --> 00:05:15,780
+idősek. A gondolat az, hogy talán középiskolai szinten kell elkezdenünk a karriertervez
+
+47
+00:05:15,780 --> 00:05:21,720
+ési folyamatot. A gondolat az, hogy ha a karriertervezést ebben az időben végzik, akkor a fiatal
+
+48
+00:05:21,720 --> 00:05:28,530
+oknak nagyobb esélyük lesz a megfelelő főiskolát és a megfelelő főiskolát választani. a
+
+49
+00:05:28,530 --> 00:05:33,990
+második ügyfélszegmens, az egyetemi elsőéves és másodéves tanulók egy másik lehetséges ügyfél
+
+50
+00:05:33,990 --> 00:05:41,610
+szegmens, valamint az egyetemi juniorok és az idősek.
+
+51
+00:05:41,610 --> 00:05:49,620
+Talán ebben a szakaszban a
+
+52
+00:05:49,620 --> 00:05:54,930
+fiatal a legnyitottabb a karriertervezési tanácsadásra. A
+
+53
+00:05:54,990 --> 00:06:00,570
+középiskolások negyedik szülői ügyfélszegmens, a gondolat az, hogy talán a diákok szülei
+
+54
+00:06:00,570 --> 00:06:05,940
+lehetnek maguk a diákok helyett jövedelmezőbb, motiváltabb ügyfélszegmens. Ezért a főiskolai hallgatók szülei az ötödik ügyfélszegmens len
+
+55
+00:06:05,940 --> 00:06:14,340
+nének. Egy másik fontos hatodik ügyfélszegmens, hogy karriertervezési
+
+56
+00:06:14,340 --> 00:06:19,260
+szolgáltatásokat nyújtsunk katonai veteránjainknak, akik évek óta tartó
+
+57
+00:06:19,260 --> 00:06:24,630
+katonai szolgálat után visszatérnek a közéletbe, és segítségre szorulhatnak álmaik második állásának vagy karrierjének megtalálásában.
+
+58
+00:06:27,570 --> 00:06:33,120
+És az utolsó hetedik ügyfélszegmens más főiskolák és egyetemek lehetnek, akik
+
+59
+00:06:33,120 --> 00:06:40,800
+ugyanazzal a kihívással küzdenek, mint mi. Oké, nagyon csábító eldönteni,
+
+60
+00:06:41,220 --> 00:06:45,960
+próbáljuk elérni és kiszolgálni ezeket az ügyfélszegmenseket. Mindannyian fontosak,
+
+61
+00:06:46,080 --> 00:06:51,450
+és mindannyiuknak segítségre van szükségük a karriertervezésben. Azonban, ahogy megtanultuk, a legjobb, ha
+
+62
+00:06:51,450 --> 00:06:58,740
+csak egy ügyfélszegmens kiválasztásával kezdjük. És ha sikeresek vagyunk, és csak akkor fon
+
+63
+00:06:58,740 --> 00:07:06,450
+tolgatjuk meg az üzlet bővítését és a többi szegmenst is elérni. Oké. Üz
+
+64
+00:07:06,450 --> 00:07:14,340
+leti modell vászonprojektemhez úgy döntöttem, hogy az ötödik ügyfélszegmenst választom, a fő
+
+65
+00:07:14,340 --> 00:07:18,840
+iskolai korú hallgatók szüleit, úgy gondolom, hogy ők
+
+66
+00:07:18,870 --> 00:07:24,570
+érdekelnének a leginkább a karrierkészség mobil tanulási program megvásárlása. Ebben az ügyfél
+
+67
+00:07:24,570 --> 00:07:30,570
+szegmensben közös a gyermekeik iránti mély szeretet, az erős vágy, hogy segítsünk nekik
+
+68
+00:07:30,570 --> 00:07:36,240
+kielégítő karrier megtalálásában, és az érdeklődés, hogy jó megtérülést érjenek el gyermekeik fő
+
+69
+00:07:36,240 --> 00:07:42,900
+iskolai oktatásába történő befektetéseikből. Ezen tényezők miatt ez az ügyfél
+
+70
+00:07:42,900 --> 00:07:48,660
+szegmens lehet a leginkább motivált arra, hogy tisztességes árat fizessen egy nagyon jó minőségű karrier
+
+71
+00:07:48,660 --> 00:07:59,160
+tervezési programért. Ezután beszéljünk a modul két feladatáról. Először győződ
+
+72
+00:07:59,160 --> 00:08:03,720
+jön meg róla, hogy részt vesz a vitában, és válaszoljon a kérdésre. Mi a
+
+73
+00:08:03,720 --> 00:08:08,550
+legfontosabb dolog, amit Walt megtanultam, miközben megnéztem az
+
+74
+00:08:08,580 --> 00:08:18,030
+üzleti modelljének vizualizálása című animációs videót. Másodszor, két alkalmazási feladat van. Most
+
+75
+00:08:18,030 --> 00:08:23,700
+az ötleted szem előtt tartva rajtad van a sor, hogy azonosítsd azokat az ügyfélszegmenseket, amelyeket
+
+76
+00:08:23,730 --> 00:08:29,670
+az ötleted a legjobban érdekelhet. Ezután hozza meg a fontos döntést, hogy kiválasztja azt
+
+77
+00:08:29,670 --> 00:08:36,840
+az ügyfélszegmenst, amelyet a legfontosabbnak tart. Sok szerencsét, és
+
+78
+00:08:36,840 --> 00:08:39,480
+újra összejövünk a harmadik modul elején

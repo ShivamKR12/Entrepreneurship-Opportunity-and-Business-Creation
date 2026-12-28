@@ -1,0 +1,967 @@
+1
+00:00:07,130 --> 00:00:09,615
+Låt oss prata signaler.
+
+2
+00:00:09,615 --> 00:00:11,280
+Här på Institute For The Future,
+
+3
+00:00:11,280 --> 00:00:14,235
+vi har en databas för insamling av signaler,
+
+4
+00:00:14,235 --> 00:00:16,500
+och vi mailar också ständigt varandra
+
+5
+00:00:16,500 --> 00:00:19,190
+med länkar till signaler och frågar varandra,
+
+6
+00:00:19,190 --> 00:00:20,995
+”Hallå, vad tycker du om det här?
+
+7
+00:00:20,995 --> 00:00:22,805
+Vad tror du att det betyder?”
+
+8
+00:00:22,805 --> 00:00:24,780
+Låt oss ta en titt på några av de signaler som
+
+9
+00:00:24,780 --> 00:00:26,955
+vi alla har pratat om nyligen.
+
+10
+00:00:26,955 --> 00:00:30,590
+Signal nummer ett, Kina skickar
+
+11
+00:00:30,590 --> 00:00:34,280
+tonåringar till en simulerad Mars-koloni.
+
+12
+00:00:34,280 --> 00:00:36,920
+I den kinesiska staden Mangshi
+
+13
+00:00:36,920 --> 00:00:38,690
+är klimatet och landskapet en av
+
+14
+00:00:38,690 --> 00:00:41,750
+de mest Mars-liknande platserna på jorden.
+
+15
+00:00:41,750 --> 00:00:43,865
+Det gör det till den perfekta miljön för
+
+16
+00:00:43,865 --> 00:00:47,570
+en nyöppnad Mars-simuleringsbas som Kina
+
+17
+00:00:47,570 --> 00:00:50,660
+hoppas kommer att locka turister och kanske till och med
+
+18
+00:00:50,660 --> 00:00:54,320
+hjälpa mänskligheten att nå den verkliga planeten Mars.
+
+19
+00:00:54,320 --> 00:00:56,060
+Besökare på basen kommer att ha
+
+20
+00:00:56,060 --> 00:00:58,220
+en chans att fördjupa sig i
+
+21
+00:00:58,220 --> 00:00:59,900
+miljön och försöka lösa
+
+22
+00:00:59,900 --> 00:01:02,795
+problem som de kan möta på den verkliga Mars,
+
+23
+00:01:02,795 --> 00:01:05,150
+som att plantera potatis på Mars för
+
+24
+00:01:05,150 --> 00:01:08,500
+matförsörjning och solenergiproduktion.
+
+25
+00:01:08,500 --> 00:01:10,820
+Om basen kan ge forskare
+
+26
+00:01:10,820 --> 00:01:13,695
+en approximation av Mars för sina experiment,
+
+27
+00:01:13,695 --> 00:01:16,490
+samtidigt som allmänheten och ungdomar i
+
+28
+00:01:16,490 --> 00:01:19,535
+synnerhet blir glada över rymdutforskning,
+
+29
+00:01:19,535 --> 00:01:21,620
+kan det ha en positiv roll att spela för att
+
+30
+00:01:21,620 --> 00:01:24,515
+forma humaniora rymdflygande framtid.
+
+31
+00:01:24,515 --> 00:01:27,115
+Som futurist, denna signal får mig att tänka,
+
+32
+00:01:27,115 --> 00:01:29,000
+flyttar vi från en värld där
+
+33
+00:01:29,000 --> 00:01:31,040
+barn växer upp och förväntar sig att leva på jorden
+
+34
+00:01:31,040 --> 00:01:34,490
+hela livet till att nu ha den första generationen
+
+35
+00:01:34,490 --> 00:01:37,070
+ungdomar som realistiskt kan förvänta sig
+
+36
+00:01:37,070 --> 00:01:40,100
+möjligheten att leva på en annan planet?
+
+37
+00:01:40,100 --> 00:01:41,540
+Det får mig att undra,
+
+38
+00:01:41,540 --> 00:01:43,195
+vad kommer de psykologiska effekterna
+
+39
+00:01:43,195 --> 00:01:44,805
+att ha på den generationen?
+
+40
+00:01:44,805 --> 00:01:49,305
+Signal nummer två, 5G-anslutna smarta kragar
+
+41
+00:01:49,305 --> 00:01:53,900
+låter kor välja när de vill mjölkas av robotar.
+
+42
+00:01:53,900 --> 00:01:56,325
+På traditionella gårdar mjölkas kor
+
+43
+00:01:56,325 --> 00:01:58,625
+när bonden bestämmer sig för att mjölka dem.
+
+44
+00:01:58,625 --> 00:01:59,720
+Men på denna nya gård,
+
+45
+00:01:59,720 --> 00:02:00,980
+i Storbritannien,
+
+46
+00:02:00,980 --> 00:02:02,780
+är korna ansvariga.
+
+47
+00:02:02,780 --> 00:02:05,930
+Här har vi 50 kor som bär en WiFi-ansluten
+
+48
+00:02:05,930 --> 00:02:09,980
+smart krage som kopplas upp till ett robotmjölkningssystem.
+
+49
+00:02:09,980 --> 00:02:11,765
+När en ko vill mjölkas,
+
+50
+00:02:11,765 --> 00:02:13,430
+går den till roboten.
+
+51
+00:02:13,430 --> 00:02:15,170
+Roboten vet vilken ko
+
+52
+00:02:15,170 --> 00:02:17,090
+som är vilken och den kan justera sig för att
+
+53
+00:02:17,090 --> 00:02:18,455
+låsa perfekt på
+
+54
+00:02:18,455 --> 00:02:21,245
+varje enskild kos spenar för mjölkning.
+
+55
+00:02:21,245 --> 00:02:23,510
+Systemet ger kon en godbit att mumsa
+
+56
+00:02:23,510 --> 00:02:26,045
+på och lagom mjölkning
+
+57
+00:02:26,045 --> 00:02:29,360
+räddar korna på denna gård från att uppleva smärta
+
+58
+00:02:29,360 --> 00:02:31,340
+och eventuell infektion som kan
+
+59
+00:02:31,340 --> 00:02:33,335
+följa en försening i mjölkningen.
+
+60
+00:02:33,335 --> 00:02:35,150
+Teknikföretaget, Cisco,
+
+61
+00:02:35,150 --> 00:02:38,060
+leder detta pilotprogram för att utforska hur
+
+62
+00:02:38,060 --> 00:02:40,130
+5G Internet kan förändra
+
+63
+00:02:40,130 --> 00:02:42,715
+framtiden för jordbruk och jordbruk.
+
+64
+00:02:42,715 --> 00:02:45,345
+Som futurist får denna signal mig att tänka,
+
+65
+00:02:45,345 --> 00:02:47,330
+flyttar vi från en värld där
+
+66
+00:02:47,330 --> 00:02:49,940
+människor fattar besluten för alla arter vi
+
+67
+00:02:49,940 --> 00:02:52,115
+odlar på gården och håller som husdjur
+
+68
+00:02:52,115 --> 00:02:54,440
+till en värld där djur bemyndigas
+
+69
+00:02:54,440 --> 00:02:56,330
+av robotar och av Internet för att
+
+70
+00:02:56,330 --> 00:02:59,180
+uttrycka sina egna önskningar och tillgodose sina egna behov?
+
+71
+00:02:59,180 --> 00:03:00,350
+Det får mig att undra,
+
+72
+00:03:00,350 --> 00:03:03,155
+kommer detta att bli en mer human framtid för djur?
+
+73
+00:03:03,155 --> 00:03:04,729
+Eller finns det nackdelar,
+
+74
+00:03:04,729 --> 00:03:06,955
+så ansluta djur till Internet?
+
+75
+00:03:06,955 --> 00:03:09,450
+Vad kommer att överraska oss om den här funktionen?
+
+76
+00:03:09,450 --> 00:03:12,205
+Signal nummer tre, zappar
+
+77
+00:03:12,205 --> 00:03:13,775
+äldre människors hjärnor
+
+78
+00:03:13,775 --> 00:03:16,640
+överladdar deras arbetsminne.
+
+79
+00:03:16,640 --> 00:03:18,575
+Här är lite banbrytande vetenskap.
+
+80
+00:03:18,575 --> 00:03:20,750
+Ny forskning visar att stimulering
+
+81
+00:03:20,750 --> 00:03:23,675
+av hjärnan hos äldre med elektriska strömmar
+
+82
+00:03:23,675 --> 00:03:26,240
+gör att de kan prestera lika bra på
+
+83
+00:03:26,240 --> 00:03:29,530
+ett minnestest som människor i 20-årsåldern.
+
+84
+00:03:29,530 --> 00:03:31,310
+Det hyllas som ett tecken på
+
+85
+00:03:31,310 --> 00:03:33,230
+att forskare kan ha hittat
+
+86
+00:03:33,230 --> 00:03:36,200
+ett icke-invasivt sätt att vända tillbaka
+
+87
+00:03:36,200 --> 00:03:39,290
+tidens händer när det gäller mänskligt minne.
+
+88
+00:03:39,290 --> 00:03:41,120
+Forskningen jämförde personer i
+
+89
+00:03:41,120 --> 00:03:43,610
+70-talet som redan har upplevt
+
+90
+00:03:43,610 --> 00:03:46,580
+betydande minskningar i sina kognitiva förmågor
+
+91
+00:03:46,580 --> 00:03:48,700
+med försökspersoner i 20-talet.
+
+92
+00:03:48,700 --> 00:03:50,585
+När de äldre vuxna fick
+
+93
+00:03:50,585 --> 00:03:53,240
+25 minuters mild stimulering
+
+94
+00:03:53,240 --> 00:03:55,460
+levererad genom hårbottenelektroder och
+
+95
+00:03:55,460 --> 00:03:58,220
+anpassades till deras individuella hjärnkretsar,
+
+96
+00:04:00,020 --> 00:04:02,285
+försvann skillnaden i arbetsminnet mellan de två grupperna.
+
+97
+00:04:02,285 --> 00:04:05,075
+Minnesökningen varade i en hel timme.
+
+98
+00:04:05,075 --> 00:04:07,260
+Den punkt då experimentet slutade,
+
+99
+00:04:07,260 --> 00:04:10,070
+det är möjligt att boostet varar ännu längre.
+
+100
+00:04:10,070 --> 00:04:11,870
+Forskargruppen bakom studien
+
+101
+00:04:11,870 --> 00:04:13,880
+hoppas att upptäckten en dag kommer att leda till
+
+102
+00:04:13,880 --> 00:04:15,920
+en behandling för miljontals människor runt om i
+
+103
+00:04:15,920 --> 00:04:18,450
+världen som lever med kognitiva funktionsnedsättningar,
+
+104
+00:04:18,450 --> 00:04:21,345
+särskilt de med Alzheimers sjukdom.
+
+105
+00:04:21,345 --> 00:04:23,625
+Som futurist får detta mig att tänka,
+
+106
+00:04:23,625 --> 00:04:25,835
+flyttar vi från en värld där vi
+
+107
+00:04:25,835 --> 00:04:29,390
+oundvikligen förlorar kognitiv förmåga när vi åldras till
+
+108
+00:04:29,390 --> 00:04:30,440
+en värld där vi kan
+
+109
+00:04:30,440 --> 00:04:32,900
+uppleva åtminstone några timmar
+
+110
+00:04:32,900 --> 00:04:35,000
+om dagen samma mentala klarhet
+
+111
+00:04:35,000 --> 00:04:37,220
+och förmågor som vi hade i vår ungdom?
+
+112
+00:04:37,220 --> 00:04:40,460
+Det får mig att undra, hur vi kommer att använda denna teknik,
+
+113
+00:04:40,460 --> 00:04:42,755
+inte bara för personer med nedsatt minne,
+
+114
+00:04:42,755 --> 00:04:46,220
+men kanske också för att förbättra elevernas prestationer i
+
+115
+00:04:46,220 --> 00:04:49,775
+skolan eller tentor eller på arbetsplatser?
+
+116
+00:04:49,775 --> 00:04:51,590
+Är det den framtid vi vill ha?
+
+117
+00:04:51,590 --> 00:04:55,190
+Signal nummer fyra, en ny Kaliforniens statliga
+
+118
+00:04:55,190 --> 00:04:59,480
+lag bandar bots från att låtsas vara mänskliga.
+
+119
+00:04:59,480 --> 00:05:03,575
+Pratar du med en riktig person online eller en bot?
+
+120
+00:05:03,575 --> 00:05:06,560
+I Kalifornien har du större chans att veta
+
+121
+00:05:06,560 --> 00:05:10,190
+sanningen eftersom bots kommer att behöva identifiera sig.
+
+122
+00:05:10,190 --> 00:05:12,710
+Tack vare ett nytt lagförslag som just undertecknats i lag.
+
+123
+00:05:12,710 --> 00:05:14,990
+Lagen förbjuder automatiserade konton från
+
+124
+00:05:14,990 --> 00:05:17,450
+att låtsas vara riktiga människor för
+
+125
+00:05:17,450 --> 00:05:20,000
+att stimulera ett köp eller
+
+126
+00:05:20,000 --> 00:05:23,330
+försäljning av varor eller tjänster i en kommersiell transaktion,
+
+127
+00:05:23,330 --> 00:05:26,560
+eller för att påverka en omröstning i ett val.
+
+128
+00:05:26,560 --> 00:05:27,950
+Automatiserade konton kommer fortfarande
+
+129
+00:05:27,950 --> 00:05:29,380
+att kunna interagera med användare,
+
+130
+00:05:29,380 --> 00:05:31,520
+men de måste avslöja att de
+
+131
+00:05:31,520 --> 00:05:33,890
+faktiskt inte är människor.
+
+132
+00:05:33,890 --> 00:05:36,595
+Som futurist får detta mig att tänka,
+
+133
+00:05:36,595 --> 00:05:40,070
+flyttar vi från en värld där vi av mycket goda skäl
+
+134
+00:05:40,070 --> 00:05:42,365
+har mer och mer ångest om
+
+135
+00:05:42,365 --> 00:05:45,725
+något vi möter online är sant eller falskt,
+
+136
+00:05:45,725 --> 00:05:48,380
+till en värld där vi kommer att börja se
+
+137
+00:05:48,380 --> 00:05:52,315
+smarta lagar förbjuda och förhindra vilseledande teknik,
+
+138
+00:05:52,315 --> 00:05:54,200
+så att vi kan ha mer förtroende för att
+
+139
+00:05:54,200 --> 00:05:57,350
+våra online-interaktioner är verkliga och autentiska?
+
+140
+00:05:57,350 --> 00:05:58,820
+Det får mig att undra,
+
+141
+00:05:58,820 --> 00:06:01,220
+vilka andra lagar kommer vi att behöva i framtiden för att
+
+142
+00:06:01,220 --> 00:06:04,805
+hantera de etiska riskerna med bots och AI?
+
+143
+00:06:04,805 --> 00:06:06,790
+Signal nummer fem,
+
+144
+00:06:06,790 --> 00:06:08,780
+strömmande musikförbrukning
+
+145
+00:06:08,780 --> 00:06:11,370
+har enorma miljökostnader,
+
+146
+00:06:11,370 --> 00:06:14,375
+mer än någon annan punkt i musikhistorien.
+
+147
+00:06:14,375 --> 00:06:17,690
+Ny forskning visar att medan kostnaden för att lyssna på
+
+148
+00:06:17,690 --> 00:06:18,980
+musik har sjunkit för
+
+149
+00:06:18,980 --> 00:06:21,350
+konsumenterna under de senaste
+
+150
+00:06:21,350 --> 00:06:24,035
+decennierna, miljöpåverkan har ökat.
+
+151
+00:06:24,035 --> 00:06:25,355
+Enligt studien har
+
+152
+00:06:25,355 --> 00:06:27,560
+den globala övergången till strömmande
+
+153
+00:06:27,560 --> 00:06:30,680
+inspelad musik från internetanslutna enheter
+
+154
+00:06:30,680 --> 00:06:33,919
+resulterat i betydligt högre koldioxidutsläpp
+
+155
+00:06:33,919 --> 00:06:37,055
+än vid någon tidigare punkt i musikhistorien.
+
+156
+00:06:37,055 --> 00:06:39,830
+Det beror på att lagring och bearbetning av musik online
+
+157
+00:06:39,830 --> 00:06:42,860
+använder en enorm mängd resurser och energi,
+
+158
+00:06:42,860 --> 00:06:44,420
+ännu mer än produktionen av
+
+159
+00:06:44,420 --> 00:06:46,370
+plast som tidigare använts för att göra
+
+160
+00:06:46,370 --> 00:06:48,800
+vinylskivor eller tillverkning
+
+161
+00:06:48,800 --> 00:06:50,480
+och distribution av CD-skivor.
+
+162
+00:06:50,480 --> 00:06:52,460
+Idag genererar strömmande musik mer än
+
+163
+00:06:52,460 --> 00:06:54,755
+dubbelt så många växthusgasekvivalenter
+
+164
+00:06:54,755 --> 00:06:56,725
+som CD-skivor gjorde för 20 år sedan.
+
+165
+00:06:56,725 --> 00:06:58,460
+Forskarna har påpekat att även när det
+
+166
+00:06:58,460 --> 00:07:00,110
+verkar som om vi skapar mindre
+
+167
+00:07:00,110 --> 00:07:02,105
+miljöpåverkan genom att byta från
+
+168
+00:07:02,105 --> 00:07:04,160
+verkliga fysiska produkter till digitala,
+
+169
+00:07:04,160 --> 00:07:05,960
+desto svårare att se effekter är
+
+170
+00:07:05,960 --> 00:07:08,165
+viktiga att mäta och minska.
+
+171
+00:07:08,165 --> 00:07:10,540
+Som futurist får denna signal mig att tänka,
+
+172
+00:07:10,540 --> 00:07:13,685
+vilka andra miljöeffekter underskattar vi?
+
+173
+00:07:13,685 --> 00:07:15,710
+Flyttar vi från en värld där vi bara
+
+174
+00:07:15,710 --> 00:07:17,705
+inte vet till en värld där
+
+175
+00:07:17,705 --> 00:07:19,820
+vi kanske kan ha bättre data om
+
+176
+00:07:19,820 --> 00:07:22,190
+svårsedda miljöpåverkan så att vi
+
+177
+00:07:22,190 --> 00:07:24,440
+kan omvandla alla våra industrier inom
+
+178
+00:07:24,440 --> 00:07:26,825
+tillverkning mer effektivt som ett resultat?
+
+179
+00:07:26,825 --> 00:07:28,820
+Signal nummer sex,
+
+180
+00:07:28,820 --> 00:07:31,955
+FN presenterade just en design
+
+181
+00:07:31,955 --> 00:07:34,280
+för en ny flytande stad som
+
+182
+00:07:34,280 --> 00:07:37,725
+tål kategori fem orkaner.
+
+183
+00:07:37,725 --> 00:07:40,520
+Hur kan människor överleva vilket extremt väder och
+
+184
+00:07:40,520 --> 00:07:43,460
+klimatförändringar vi möter under nästa århundrade?
+
+185
+00:07:43,460 --> 00:07:46,340
+FN vill testa sin design för
+
+186
+00:07:46,340 --> 00:07:48,200
+flytande städer som de hoppas kommer att
+
+187
+00:07:48,200 --> 00:07:50,525
+göra mänskligheten mer motståndskraftig.
+
+188
+00:07:50,525 --> 00:07:52,220
+Staden de har designat skulle
+
+189
+00:07:52,220 --> 00:07:53,600
+bestå av en samling
+
+190
+00:07:53,600 --> 00:07:57,125
+sexkantiga plattformar förankrade på havsbotten.
+
+191
+00:07:57,125 --> 00:08:00,785
+Varje plattform rymmer cirka 300 personer.
+
+192
+00:08:00,785 --> 00:08:04,055
+En grupp på sex anslutna plattformar utgör en by.
+
+193
+00:08:04,055 --> 00:08:06,770
+Sex anslutna byar utgör en stad,
+
+194
+00:08:06,770 --> 00:08:10,940
+som skulle stödja totalt cirka 10 000 invånare.
+
+195
+00:08:10,940 --> 00:08:13,010
+Byarna skulle förankras inom
+
+196
+00:08:13,010 --> 00:08:15,385
+en mil från stora kuststäder.
+
+197
+00:08:15,385 --> 00:08:17,660
+Plattformarna kan också bogseras till
+
+198
+00:08:17,660 --> 00:08:20,825
+säkrare platser i händelse av en katastrof.
+
+199
+00:08:20,825 --> 00:08:23,090
+Alla byggnader skulle byggas av
+
+200
+00:08:23,090 --> 00:08:26,735
+hållbara material som trä och bambu.
+
+201
+00:08:29,540 --> 00:08:32,345
+FN: s livsmiljöverkställande direktör sa att
+
+202
+00:08:32,345 --> 00:08:34,505
+byrån planerar att arbeta som Oceanics,
+
+203
+00:08:34,505 --> 00:08:36,680
+Massachusetts Institute of Technology
+
+204
+00:08:36,680 --> 00:08:39,380
+och Explorers Club för att bygga
+
+205
+00:08:39,380 --> 00:08:42,320
+en stadsprototyp dockad vid East River nära FN: s högkvarter i New York i år.
+
+206
+00:08:42,320 --> 00:08:45,075
+Som futurist får denna signal mig att tänka,
+
+207
+00:08:45,075 --> 00:08:48,770
+flyttar vi från en värld där människor anpassar sig till
+
+208
+00:08:48,770 --> 00:08:50,360
+jordens yta och
+
+209
+00:08:50,360 --> 00:08:52,879
+lever varhelst land råkar vara,
+
+210
+00:08:52,879 --> 00:08:56,435
+till en värld där vi ständigt omformar
+
+211
+00:08:56,435 --> 00:08:58,040
+jordens yta och
+
+212
+00:08:58,040 --> 00:09:00,965
+skapar nya länder var vi vill?
+
+213
+00:09:00,965 --> 00:09:02,990
+Det får mig att undra, vem kommer att
+
+214
+00:09:02,990 --> 00:09:05,525
+täcka i dessa nya flytande städer?
+
+215
+00:09:05,525 --> 00:09:09,335
+Finns det en chans att experimentera med nya regeringar?
+
+216
+00:09:09,335 --> 00:09:13,040
+Kan till och med öppna gränser och öppna medborgarskap.
+
+217
+00:09:13,040 --> 00:09:14,990
+Nu får du kläm på det här.
+
+218
+00:09:14,990 --> 00:09:17,610
+Du räknar ut, vad gör en bra signal?
+
+219
+00:09:17,610 --> 00:09:21,755
+Så vad gör du med en signal när du fångar en?
+
+220
+00:09:21,755 --> 00:09:25,220
+Tja, titta, det viktigaste med signaler är
+
+221
+00:09:25,220 --> 00:09:27,200
+att de hjälper till att se till att
+
+222
+00:09:27,200 --> 00:09:29,720
+framtiden inte smyger sig på dig,
+
+223
+00:09:29,720 --> 00:09:31,310
+att du inte går in i
+
+224
+00:09:31,310 --> 00:09:33,980
+framtida chock där du inte ser den
+
+225
+00:09:33,980 --> 00:09:38,500
+komma och du kan inte anpassa förändringen tillräckligt snabbt.
+
+226
+00:09:38,500 --> 00:09:40,970
+Med signaler ser du att det kommer.
+
+227
+00:09:40,970 --> 00:09:42,860
+Du har tid att förbereda,
+
+228
+00:09:42,860 --> 00:09:44,749
+anpassa dig, ändra strategi
+
+229
+00:09:44,749 --> 00:09:46,550
+eller att driva framtiden i
+
+230
+00:09:46,550 --> 00:09:49,685
+en annan riktning om du inte gillar vart den ska.
+
+231
+00:09:49,685 --> 00:09:53,390
+Så om du inte gör något annat än att spåra signaler och
+
+232
+00:09:53,390 --> 00:09:55,655
+ständigt utsätta dig själv
+
+233
+00:09:55,655 --> 00:09:57,335
+för nya förändringssignaler,
+
+234
+00:09:57,335 --> 00:10:01,070
+kommer du att skapa en riktigt otrolig fördel
+
+235
+00:10:01,070 --> 00:10:04,310
+för dig själv, professionellt och personligt.
+
+236
+00:10:04,310 --> 00:10:07,865
+Nästa steg med signaler är att analysera dem,
+
+237
+00:10:07,865 --> 00:10:09,290
+bearbeta ledtrådarna,
+
+238
+00:10:09,290 --> 00:10:10,730
+för att få en tydlig bild
+
+239
+00:10:10,730 --> 00:10:13,475
+av spännande framtida möjligheter.
+
+240
+00:10:13,475 --> 00:10:14,960
+I nästa video
+
+241
+00:10:14,960 --> 00:10:17,510
+kommer jag att lära dig de fyra nyckelfrågorna som vi
+
+242
+00:10:17,510 --> 00:10:21,030
+ställde om varje signal vi stöter på.

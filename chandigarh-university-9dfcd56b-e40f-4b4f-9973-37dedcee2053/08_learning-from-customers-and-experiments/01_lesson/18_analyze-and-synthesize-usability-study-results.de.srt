@@ -1,0 +1,139 @@
+1
+00:00:01,250 --> 00:00:02,420
+Willkommen zurück.
+
+2
+00:00:02,420 --> 00:00:06,130
+Wir machen uns auf den Weg durch die Schritte einer UX-Forschungsstudie.
+
+3
+00:00:06,130 --> 00:00:11,260
+Bisher haben wir die ersten beiden Schritte behandelt: Planung der Studie und Durchführung der Forschung.
+
+4
+00:00:11,260 --> 00:00:15,000
+Jetzt ist es an der Zeit, mit Schritt drei einer UX-Forschungsstudie fortzufahren:
+
+5
+00:00:15,000 --> 00:00:20,190
+Analysieren und synthetisieren Sie die Daten, die Sie während Ihrer Usability-Test gesammelt haben.
+
+6
+00:00:20,190 --> 00:00:21,910
+Lassen Sie uns mit unserer Überprüfung beginnen.
+
+7
+00:00:21,910 --> 00:00:24,860
+Nachdem Sie Ihre UX-Forschungsstudie sorgfältig geplant und
+
+8
+00:00:24,860 --> 00:00:28,945
+die Recherche mit den Teilnehmern durchgeführt haben, sind Sie bereit, Ihre Beobachtungen
+
+9
+00:00:28,945 --> 00:00:31,830
+aus der Forschung in umsetzbare Erkenntnisse umzuwandeln.
+
+10
+00:00:31,830 --> 00:00:35,749
+Denken Sie daran, dass ein Statistik eine Beobachtung ist, die Ihnen hilft, den Nutzer oder
+
+11
+00:00:35,749 --> 00:00:37,630
+seine Bedürfnisse aus einer neuen Perspektive zu verstehen.
+
+12
+00:00:38,670 --> 00:00:41,750
+Erkenntnisse helfen zu erklären, was Daten bedeuten und was mit ihnen zu tun ist.
+
+13
+00:00:42,940 --> 00:00:43,960
+In nur vier Schritten
+
+14
+00:00:43,960 --> 00:00:48,400
+können wir die Beobachtungen unserer Forschung in umsetzbare Erkenntnisse umwandeln.
+
+15
+00:00:48,400 --> 00:00:53,200
+Zunächst sammeln wir alle Daten aus unserer Usability-Test an einem Ort.
+
+16
+00:00:53,200 --> 00:00:55,231
+Dazu gehören alle Notizen und Kritzeleien, die Sie und
+
+17
+00:00:55,231 --> 00:00:57,170
+die anderen Beobachter während der Studie gemacht haben.
+
+18
+00:00:58,580 --> 00:01:03,660
+Zweitens organisieren wir die Daten. Wie du es organisierst, liegt bei dir.
+
+19
+00:01:03,660 --> 00:01:07,740
+Zwei Methoden, die wir untersucht haben, waren das Erstellen von Affinitätsdiagrammen und das Erstellen von Notizen in Tabellenkalkulationen.
+
+20
+00:01:08,750 --> 00:01:12,200
+Welche Methode Sie auch wählen, seien Sie während der gesamten Studie konsistent.
+
+21
+00:01:12,200 --> 00:01:14,300
+Drittens finden wir Themen in den Daten.
+
+22
+00:01:15,310 --> 00:01:18,517
+Eines der Hauptziele der Nutzerforschung besteht darin, Themen oder
+
+23
+00:01:18,517 --> 00:01:21,960
+Muster zu identifizieren, die allen Teilnehmern gemeinsam sind.
+
+24
+00:01:21,960 --> 00:01:23,418
+Sobald Sie die Themen erkannt haben,
+
+25
+00:01:23,418 --> 00:01:26,280
+ist es einfacher, das Feedback in etwas Umsetzbares umzuwandeln.
+
+26
+00:01:27,370 --> 00:01:31,200
+Und schließlich erstellen wir eine Liste mit Erkenntnissen, die auf den Themen basieren.
+
+27
+00:01:31,200 --> 00:01:33,158
+Starke Erkenntnisse basieren auf realen Daten und
+
+28
+00:01:33,158 --> 00:01:36,870
+beantworten die Forschungsfragen, die in Ihrem Plan dargelegt wurden.
+
+29
+00:01:36,870 --> 00:01:40,550
+Erkenntnisse sollten leicht verständlich sein und die Empathie für das a) please paraphrase b) if paraphrasing is not possible: Nutzererfahrung c) for Cloud Marketing also: User Experience erhöhen.
+
+30
+00:01:41,650 --> 00:01:43,876
+Und die besten Erkenntnisse inspirieren zum direkten Handeln und
+
+31
+00:01:43,876 --> 00:01:45,790
+helfen dem Designteam, das Produkt zu verbessern.
+
+32
+00:01:47,000 --> 00:01:49,634
+Jetzt, da Sie eine Liste mit Erkenntnissen aus Ihrer Usability-Test haben,
+
+33
+00:01:49,634 --> 00:01:52,570
+sind Sie bereit, Ihr Design zu verbessern.
+
+34
+00:01:52,570 --> 00:01:54,500
+Das werden wir im nächsten Video behandeln:
+
+35
+00:01:54,500 --> 00:01:57,150
+Iteration Ihrer High-Fidelity-Designs. Wir treffen uns dort.

@@ -1,0 +1,335 @@
+1
+00:00:00,290 --> 00:00:03,420
+Ahora es el momento de
+
+2
+00:00:03,420 --> 00:00:05,565
+exponer las suposiciones específicas que está haciendo
+
+3
+00:00:05,565 --> 00:00:08,040
+acerca de por qué este concepto en particular
+
+4
+00:00:08,040 --> 00:00:10,590
+pasa cada una de esas pruebas.
+
+5
+00:00:10,590 --> 00:00:12,870
+Puede que este sea un buen momento para volver a
+
+6
+00:00:12,870 --> 00:00:15,645
+tu resumen de diseño y a tus criterios de diseño.
+
+7
+00:00:15,645 --> 00:00:17,880
+El resumen de diseño debe recordarte
+
+8
+00:00:17,880 --> 00:00:20,670
+los objetivos organizacionales estratégicos que
+
+9
+00:00:20,670 --> 00:00:22,080
+querías alcanzar al iniciar
+
+10
+00:00:22,080 --> 00:00:24,150
+este viaje de innovación.
+
+11
+00:00:24,150 --> 00:00:27,840
+Los criterios de diseño contienen los elementos esenciales
+
+12
+00:00:27,840 --> 00:00:29,580
+que el concepto debe cumplir para
+
+13
+00:00:29,580 --> 00:00:31,650
+crear valor para los usuarios.
+
+14
+00:00:31,650 --> 00:00:33,570
+Esto se basa en tu trabajo de descubrimiento,
+
+15
+00:00:33,570 --> 00:00:35,475
+recuerda durante lo que es.
+
+16
+00:00:35,475 --> 00:00:38,405
+Debes asegurarte de que tus suposiciones relacionadas con
+
+17
+00:00:38,405 --> 00:00:41,330
+cada prueba individual, las
+
+18
+00:00:44,420 --> 00:00:49,225
+pruebas de valor, ejecución, escalabilidad y defensibilidad, sean lo más explícitas y comprobables posible.
+
+19
+00:00:49,225 --> 00:00:52,130
+Ahora, recuerda que estas suposiciones
+
+20
+00:00:52,130 --> 00:00:55,555
+giran en torno a un conjunto de conjeturas fundamentadas que has hecho.
+
+21
+00:00:55,555 --> 00:00:59,220
+Con la incertidumbre, lo único que podemos hacer es adivinar,
+
+22
+00:00:59,220 --> 00:01:02,690
+así que ya ha adivinado cuáles son sus principales partes interesadas y
+
+23
+00:01:02,690 --> 00:01:04,580
+clientes y por qué cree que
+
+24
+00:01:04,580 --> 00:01:07,435
+este concepto generará un valor superior para ellos.
+
+25
+00:01:07,435 --> 00:01:09,710
+Ya ha hecho algunas conjeturas fundamentadas sobre
+
+26
+00:01:09,710 --> 00:01:11,240
+su organización y sobre
+
+27
+00:01:11,240 --> 00:01:13,310
+cómo va a crear y ofrecer este valor,
+
+28
+00:01:13,310 --> 00:01:15,200
+y sobre qué socios y
+
+29
+00:01:15,200 --> 00:01:18,160
+capacidades necesitará aprovechar.
+
+30
+00:01:18,160 --> 00:01:20,990
+Ha hecho algunas conjeturas más fundamentadas
+
+31
+00:01:20,990 --> 00:01:22,370
+sobre las ventajas de las que
+
+32
+00:01:22,370 --> 00:01:24,110
+disfruta su nuevo concepto frente a
+
+33
+00:01:24,110 --> 00:01:26,930
+las demás alternativas disponibles para los usuarios.
+
+34
+00:01:26,930 --> 00:01:29,390
+¿Qué otras organizaciones podrían verse
+
+35
+00:01:29,390 --> 00:01:32,080
+afectadas y cómo reaccionarán?
+
+36
+00:01:32,080 --> 00:01:35,120
+¿Son capaces de copiar tus ideas rápidamente
+
+37
+00:01:35,120 --> 00:01:38,015
+o de interferir en ellas de otras formas?
+
+38
+00:01:38,015 --> 00:01:40,550
+Llegados a este punto, probablemente hayas creado muchas
+
+39
+00:01:40,550 --> 00:01:43,415
+más suposiciones de las que puedas probar.
+
+40
+00:01:43,415 --> 00:01:46,850
+Ahora es importante destacar las pocas
+
+41
+00:01:46,850 --> 00:01:51,415
+suposiciones que realmente hacen o fracasan detrás de tu idea.
+
+42
+00:01:54,530 --> 00:01:56,425
+En todo esto es de vital importancia tener en cuenta el momento oportuno.
+
+43
+00:01:56,425 --> 00:01:58,580
+En general, las dos pruebas
+
+44
+00:01:58,580 --> 00:02:00,560
+que más importan en las primeras etapas
+
+45
+00:02:00,560 --> 00:02:04,610
+de la innovación son la prueba de valor y la prueba de ejecución. La
+
+46
+00:02:04,610 --> 00:02:07,370
+escalabilidad y la sostenibilidad casi siempre
+
+47
+00:02:07,370 --> 00:02:10,600
+vienen después, a medida que se obtiene más información sobre la nueva oferta.
+
+48
+00:02:10,600 --> 00:02:12,215
+Como dije anteriormente, la
+
+49
+00:02:12,215 --> 00:02:15,295
+mayoría de los conceptos nuevos no superan la prueba de valor,
+
+50
+00:02:15,295 --> 00:02:16,760
+por lo que
+
+51
+00:02:16,760 --> 00:02:19,915
+te sugerimos que concentres tus primeros experimentos.
+
+52
+00:02:19,915 --> 00:02:22,490
+Tras haber reducido tus suposiciones a
+
+53
+00:02:22,490 --> 00:02:24,635
+un número manejable para probarlas,
+
+54
+00:02:24,635 --> 00:02:26,420
+tienes
+
+55
+00:02:26,420 --> 00:02:29,030
+que averiguar qué datos vas a necesitar para probarlos
+
+56
+00:02:29,030 --> 00:02:31,640
+y dónde los encontrarás.
+
+57
+00:02:31,640 --> 00:02:34,250
+Al comenzar, es fundamental que analice
+
+58
+00:02:34,250 --> 00:02:36,560
+detenidamente el aspecto de los datos que
+
+59
+00:02:36,560 --> 00:02:41,665
+confirmarían o refutarían su hipótesis.
+
+60
+00:02:41,665 --> 00:02:45,755
+Ahora, dado lo obsesionados que estamos muchos de nosotros con los datos,
+
+61
+00:02:45,755 --> 00:02:49,490
+uno pensaría que todo esto va a ser pan comido.
+
+62
+00:02:49,490 --> 00:02:51,830
+Bueno, tengo que advertirte.
+
+63
+00:02:51,830 --> 00:02:53,945
+Esta tarea resulta
+
+64
+00:02:53,945 --> 00:02:57,195
+sorprendentemente difícil. ¿Por qué es eso?
+
+65
+00:02:57,195 --> 00:03:00,470
+Bueno, es porque a la mayoría de nosotros nos han enseñado a tomar
+
+66
+00:03:00,470 --> 00:03:04,225
+la información que alguien nos da y trabajar con ella.
+
+67
+00:03:04,225 --> 00:03:06,380
+Pero ahora te pedimos que
+
+68
+00:03:06,380 --> 00:03:08,765
+actúes basándote en hipótesis,
+
+69
+00:03:08,765 --> 00:03:11,645
+lo que significa que estamos haciendo exactamente lo contrario.
+
+70
+00:03:11,645 --> 00:03:14,600
+Primero identificamos la información que necesitamos
+
+71
+00:03:14,600 --> 00:03:17,290
+y, después, averiguamos dónde obtenerla.
+
+72
+00:03:17,290 --> 00:03:20,675
+Esto requiere paciencia y práctica,
+
+73
+00:03:20,675 --> 00:03:24,665
+además de contar con un equipo con diferentes perspectivas.
+
+74
+00:03:24,665 --> 00:03:27,710
+Aquí es donde los escépticos designados de los
+
+75
+00:03:27,710 --> 00:03:30,655
+que hemos hablado resultan realmente útiles.
+
+76
+00:03:30,655 --> 00:03:34,445
+Los escépticos son expertos en buscar errores en la lógica,
+
+77
+00:03:34,445 --> 00:03:36,185
+mientras que, como líderes de la innovación,
+
+78
+00:03:36,185 --> 00:03:39,215
+bueno, tendemos a ser optimistas empedernidos.
+
+79
+00:03:39,215 --> 00:03:40,925
+Pero
+
+80
+00:03:40,925 --> 00:03:46,320
+para encontrar y ejecutar la innovación se necesitan ambas cualidades, el escepticismo y el optimismo,
+
+81
+00:03:46,320 --> 00:03:48,680
+y aquí es donde hay que encontrar la manera de
+
+82
+00:03:48,680 --> 00:03:50,840
+conseguir que esos escépticos y escépticos se incorporen a
+
+83
+00:03:50,840 --> 00:03:54,230
+su equipo para que puedan compartir sus preocupaciones de forma
+
+84
+00:03:54,230 --> 00:03:59,100
+productiva y ayudaros a diseñar mejores experimentos.

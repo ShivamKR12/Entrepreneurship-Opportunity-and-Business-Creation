@@ -1,0 +1,463 @@
+1
+00:00:01,275 --> 00:00:06,307
+Bu videoda, alternatifler yaratmanın ve bunları karşılaştırmanın yararlarından bahsetmek istiyorum.
+
+2
+00:00:06,307 --> 00:00:08,723
+Ve bunu yapabilmek için, sizinle Steven Dow'un benimle
+
+3
+00:00:08,723 --> 00:00:13,572
+Stanford Üniversitesi'nde doktora sonrası çalışmalarında yaptığı araştırmayı paylaşacağım.
+
+4
+00:00:14,741 --> 00:00:18,340
+Siz tasarım yaparken, kaliteye önem vermek ve olabilecek en iyi tasarımı
+
+5
+00:00:18,340 --> 00:00:21,940
+ortaya çıkarmaya çalışmak size daha mantıklı gelmiyor mu?
+
+6
+00:00:21,940 --> 00:00:29,131
+Ya da, anlamak, öğrenmek ve çabalamak için bir yol olarak ilk miktara başvurmak mı size daha mantıklı geliyor?
+
+7
+00:00:29,131 --> 00:00:34,967
+Bayles ve Orland'ın, sanat öğretmenleri hakkında anlattıkları bir hikaye var: Öğretmenleri,
+
+8
+00:00:34,967 --> 00:00:37,046
+sınıfı ikiye bölüyor ve sınıfın bir yarısına şöyle diyor,
+
+9
+00:00:37,046 --> 00:00:42,779
+"Sadece, yaptığınız en iyi şeyin kalitesine göre notlandırılacaksınız."
+
+10
+00:00:42,779 --> 00:00:44,557
+Diğer yarısına ise şunu söylüyor:
+
+11
+00:00:44,557 --> 00:00:48,281
+"Siz, yapacağınız şeyin miktarına göre notlandırılacaksınız.
+
+12
+00:00:48,281 --> 00:00:52,446
+Ne kadar iyi olduğu önemli değil; önemli olan tek şey, ondan kaç tane yaptığınız."
+
+13
+00:00:52,446 --> 00:00:57,799
+Ve bu öğretmenin sonunda öğrendiği şey, miktar grubu bir yığın iş içinde meşgul bir şekilde çırpınırken -
+
+14
+00:00:57,799 --> 00:00:59,842
+ve hatalarından öğrenirken -
+
+15
+00:00:59,842 --> 00:01:02,613
+kalite grubu teori kurmak için saatlerce oturdu, ve günün sonunda,
+
+16
+00:01:02,613 --> 00:01:07,705
+görkemleri teoriler ve kurumuş killere nazaran, ellerinde çabaları için gösterecekleri çok az şey vardı.
+
+17
+00:01:07,705 --> 00:01:14,096
+Bu, bize hızla birçok alternatif üretmenin çok değerli olduğu hakkında bir önsezi vermekte.
+
+18
+00:01:14,096 --> 00:01:19,095
+Ve bunu daha fazla araştırmak için, Steven ve ben, insanlardan yumurta düşürme aleti yaratmalarını istedik.
+
+19
+00:01:19,095 --> 00:01:21,096
+Bunu lisedeyken yapmış olabilirsiniz.
+
+20
+00:01:21,096 --> 00:01:23,898
+Yapmadıysanız, çok zevklidir, ve denemenizi tavsiye ederim
+
+21
+00:01:23,898 --> 00:01:25,708
+Bir yumurta düşürme aracıyla yapabileceğiniz şey,
+
+22
+00:01:25,708 --> 00:01:30,286
+aslında yumurtayı düşmekten kurtaracak değişik bir alet üretiyor olmanız.
+
+23
+00:01:30,286 --> 00:01:36,432
+Şimdi, benim üçüncü kattaki ofisimin penceresinden bir tanesini attık, ve bakın, yumurta kurtuldu.
+
+24
+00:01:36,432 --> 00:01:42,083
+Ve, biz, bu tasarımın varysanlarını birçok insan üzerinde denedik, ve insanlar çok farklı şeyler ortaya attılar.
+
+25
+00:01:42,083 --> 00:01:47,588
+Güzel fikirlerle, ve kötü fikirlerle, ve yaratıcı çözümlerle, ve gerçekten yaratıcı olmayan şeylerle ortaya çıktılar.
+
+26
+00:01:47,588 --> 00:01:50,460
+Burada gerçekten ilgi çeken şeylerden biri
+
+27
+00:01:50,460 --> 00:01:58,479
+toplamda, insanlar genelde ilk başlarda bir fikir seçerler ve bu, onların zararına bile olsa o fikirle devam ederler.
+
+28
+00:01:58,479 --> 00:02:02,582
+Burada, bu deneyimle ilgili konuşan birkaç katılımcımız var.
+
+29
+00:02:02,582 --> 00:02:07,395
+"Hayır, bilmiyorum.. bir sebepten dolayı.. bu tek bir fikir gibi gözüküyor,
+
+30
+00:02:07,395 --> 00:02:12,163
+ve onda da bir platform olmalı ve darbenin hızını kesmeli, eğer mümkünse, metaryallerle.
+
+31
+00:02:12,163 --> 00:02:14,286
+Ben.. ben başka bir yol göremiyorum.
+
+32
+00:02:14,286 --> 00:02:18,331
+>>Ben, kutunun-dışında çok iyi düşünen biri değilim,
+
+33
+00:02:18,331 --> 00:02:21,977
+bu yüzden sadece tek bir fikrim vardı ve deneyip, bu fikrin çalışmasını sağlayacaktım
+
+34
+00:02:21,977 --> 00:02:27,512
+>>Tüm paraşüt fikri bir anda beni sürükledi, ve bu başından beri aklımda olan fikirdi. Bu yüzden,
+
+35
+00:02:27,512 --> 00:02:33,249
+>>Böyle bir tasarım için en iyi yaklaşım budur."
+
+36
+00:02:34,172 --> 00:02:38,970
+Kari Duncker'ın "functional fixation" (işlevsel sabitlik) adını verdiği şeyin bir örneğidir bu.
+
+37
+00:02:38,970 --> 00:02:44,585
+1940'larda yaptığı bir çok deneyde insanlara şu şekilde görevler verdi:
+
+38
+00:02:44,585 --> 00:02:50,103
+"Mumu duvara öyle bir bağlayın ki, masanın üzerine asla mum dökülmesin."
+
+39
+00:02:50,103 --> 00:02:53,352
+İnsanların yüzde on ya da yirmisi bunu çözebildi
+
+40
+00:02:53,352 --> 00:03:03,245
+Birkaç dakika bakın ve çözüp çözemeyeceğinizi deneyin.
+
+41
+00:03:03,245 --> 00:03:07,665
+Çözüm — birkaçınızın bulduğunu biliyorum, fakat eminim çoğu kişi bulamamıştır— ,
+
+42
+00:03:07,665 --> 00:03:13,495
+çivilerin bulunduğu kutuyu alarak, onu mumun altına bir kap yapmaktı.
+
+43
+00:03:13,495 --> 00:03:16,619
+Bu, mumun masaya damlamasını engelleyecekti
+
+44
+00:03:16,619 --> 00:03:24,239
+Bununla ilginç olan şey ise şu; çiviler kutuda olduğu için, biz kutuyu görmüyoruz.
+
+45
+00:03:24,239 --> 00:03:29,640
+Eğer insanlara aynı düzeneği verirseniz, ve bu düzenekte sadece çivileri kutunun dışına çıkarırsanız,
+
+46
+00:03:29,640 --> 00:03:33,851
+kutu bir anda bir kaynak olarak bariz bir şekilde bulunur hale gelir
+
+47
+00:03:33,851 --> 00:03:37,074
+ve neredeyse herkes, aynı problemi çözmüş olur.
+
+48
+00:03:37,074 --> 00:03:39,463
+Ben ve Stephen bir yola çıktık ve insanların daha fazla alternatif 
+
+49
+00:03:39,463 --> 00:03:44,788
+keşfetmesini sağlamak için tasarım sürecini artırıp artıramayacağımızı anlamaya çalıştık.
+
+50
+00:03:44,788 --> 00:03:49,533
+Ve yaptığmız şeylerden biri şuydu; insanların paral olarak birden çok alternatif üretmeleri için zorladık.
+
+51
+00:03:49,533 --> 00:03:52,162
+Buna, paralel prototipleme diyeceğiz
+
+52
+00:03:52,162 --> 00:03:58,653
+ve bu çalışmada, insanlardan internet için grafiksel reklamlar tasarlamalarını istedik.
+
+53
+00:03:58,653 --> 00:04:01,509
+Her katılımcıyı, iki durumdan birine atayacağız:
+
+54
+00:04:01,509 --> 00:04:07,824
+Ya seri durumda olacaksınız, yani burada baştan sona altı adet tekrarlayan prototip hazırlayacaksınız;
+
+55
+00:04:07,824 --> 00:04:13,635
+ya da paralel durumda olacaksınız, burada da üç adet alternatif üreteceksiniz, geri bildirim alacaksınız, iki tane daha alternatif üreteceksiniz, 
+
+56
+00:04:13,635 --> 00:04:16,080
+geri bildirim alacaksanız, ve sonunda en son tasarımınızı yapacaksınız.
+
+57
+00:04:16,080 --> 00:04:20,834
+Her iki durumda da kullanıcılara aynı süreyi verdiğimizi ve her iki durumda da tüm katılımcıların
+
+58
+00:04:20,834 --> 00:04:24,506
+ aynı derecede geri bildirim aldıklarını tekrar belirtmek istiyorum.
+
+59
+00:04:24,506 --> 00:04:27,631
+Tek fark, ne zaman ve nasıl geri bildirim aldıklarıydı.
+
+60
+00:04:29,354 --> 00:04:33,709
+Ve, insanlar birçok farklı şey ortaya attılar: Yaratıcı fikirler ve kötü fikirler,
+
+61
+00:04:33,709 --> 00:04:41,923
+iyi uygulanmış ya da kötü uygulanmış, ve tümünü internet analitiklerini, yani insanların
+
+62
+00:04:41,923 --> 00:04:46,617
+bu reklamlara tıklama oranını kullanarak hepsini ölçebildik.
+
+63
+00:04:46,617 --> 00:04:52,580
+Ve böylece, son birkaç yıl boyunca, internette milyonlarca reklam gösterdik.
+
+64
+00:04:52,580 --> 00:04:57,868
+Ve gördüğümüz şey, toplamda, paralel tasarım ilacını alan —yani birden fazla alternatifi
+
+65
+00:04:57,868 --> 00:05:02,806
+ paralel olarak üretmelerini istediğimiz— katılımcıların daha yüksek tıklama oranı aldığıydı:
+
+66
+00:05:02,806 --> 00:05:07,168
+Onların yarattığı reklamlar, seri durumda olan katılımcıların yarattıklarına nazaran daha çok tıklanmıştı.
+
+67
+00:05:07,168 --> 00:05:13,247
+Ve bunun yanı sıra, bu reklamlara tıklayan kişiler, sonrasında bağlantıdaki siteye giderek 
+
+68
+00:05:13,247 --> 00:05:16,329
+bu sitede diğerlerine nazaran çok daha fazla zaman geçirdiler.
+
+69
+00:05:16,329 --> 00:05:21,500
+Bunun bize söylediği şey şu ki, gerçekten bu reklamlar sayesinde doğru insanların dikkatini çekiyoruz.
+
+70
+00:05:22,039 --> 00:05:27,799
+Aynı zamanda, uzmanların —hem profesyonel reklamcıların hem de sitenin müşterlerilerinin—,
+
+71
+00:05:27,799 --> 00:05:34,171
+reklamların kalitelerini değerlendirmelerini sağladık ve uzmanlar da, paralel reklamların kalitesinin daha yüksek olduğunu gösterdiler.
+
+72
+00:05:34,171 --> 00:05:38,720
+Ve daha sonra, reklamların, reklamların çeşitliliği açısından, internet üzerindeki bir kalabalık tarafından değerlendirilmesini istedik.
+
+73
+00:05:38,720 --> 00:05:42,592
+Ve burada gördüğümüz de, paralel durumda tasarlanmış reklamların daha çeşitli olduğuydu.
+
+74
+00:05:44,330 --> 00:05:48,625
+Peki, neden paralel yaklaşım daha iyi sonuçlar veriyor?
+
+75
+00:05:49,379 --> 00:05:53,754
+Bence, birçok alternatifi paralel olarak yaratmanın sağladığı en önemli şeylerden biri,
+
+76
+00:05:53,754 --> 00:05:56,904
+yaptığınız şeyden sizin egonuzu, yani benliğinizi ayırmasıdır.
+
+77
+00:05:56,904 --> 00:06:02,655
+Eğer benim tek bir fikrim varsa ve siz bunu eleştirirseniz, bunu benim hakkımda bir geri bildirim olarak algılarım;
+
+78
+00:06:02,655 --> 00:06:06,412
+fakat eğer birden çok fikrim varsa ve eğer onlar hakkında eleştiri alırsam,
+
+79
+00:06:06,412 --> 00:06:12,150
+Bunların fikirler hakkında geri bildirimler olduğunu ve benim kişiliğim üzerinde bir referandum yapılmadığını görebilirim.
+
+80
+00:06:12,150 --> 00:06:18,083
+Bunun yanı sıra, birden çok alternatif üreterek, insanlar otomatik olarak yarattıklarını karşılaştırmaya başlıyorlar 
+
+81
+00:06:18,083 --> 00:06:23,213
+ve bir tasarımdan öğrendiklerini, ilerledikçe diğer tasarımlarına aktarmaya çalışıyorlar.
+
+82
+00:06:24,029 --> 00:06:27,173
+Ve biz bu aktarımın, çok farklı alanlar arasında olduğunu gördük.
+
+83
+00:06:27,173 --> 00:06:30,847
+Örneğin, iş müzakereleri üzerine çalışan yapan Dedre Gentner'in araştırmasında,
+
+84
+00:06:30,847 --> 00:06:34,524
+katılımcılar iş okulunda okutulan olayları okudular,
+
+85
+00:06:34,524 --> 00:06:40,286
+ve Gentner, kişilerin ya her seferde bir olay okumalarını ve her biri üzerinde tek tek düşünmelerini istedi,
+
+86
+00:06:40,286 --> 00:06:44,555
+ya da her seferde iki tane okumalarını ve karşılaştırmalarını istedi.
+
+87
+00:06:44,555 --> 00:06:49,219
+Ve sonuçta bulduğu şey, iki olayı karşılaştıran kişilerin —
+
+88
+00:06:49,219 --> 00:06:53,057
+farklılıkları ve benzerlikleri görebildikleri için —,
+
+89
+00:06:53,057 --> 00:06:58,804
+bu olaylardan edindikleri bilgeliğin ve yeni bir müzakereye öğrendiklerini 
+
+90
+00:06:58,804 --> 00:07:04,506
+aktarmalarının miktarının üç kat artış gösterdiğiydi.
+
+91
+00:07:04,506 --> 00:07:10,410
+Bundan öğrendiğimiz şey, birden çok alternatif yaratmanın sadece  bireysel tasarım için değil, 
+
+92
+00:07:10,410 --> 00:07:13,980
+aynı zamanda özellikle tasarım ekipleri için de büyük bir yararı olduğu.
+
+93
+00:07:13,980 --> 00:07:18,925
+Bakacağımız bir sonraki deney, birden çok alternatifi paylaşmak üzerine.
+
+94
+00:07:20,064 --> 00:07:23,846
+Aynı temek fikir var —fakat bu sefer, yeni bir müşterimiz var.
+
+95
+00:07:23,846 --> 00:07:27,048
+Ve insanların ya birden çok yaratıp paylaşmasını,
+
+96
+00:07:27,048 --> 00:07:29,423
+ya birden çok yaratıp içlerinden en iyisini paylaşmasını
+
+97
+00:07:29,423 --> 00:07:32,319
+ya da bir adet yaratıp bunu paylaşmasını istiyoruz.
+
+98
+00:07:32,319 --> 00:07:35,758
+Katılımcılar, birçok farklı tasarım ile ortaya çıktılar.
+
+99
+00:07:35,758 --> 00:07:37,781
+Ve burada görebileceğiniz şey,
+
+100
+00:07:37,781 --> 00:07:42,327
+"birden fazlayı paylaşmak" durumunun, diğer iki durumdan önemli ölçüde daha iyi performans gösterdiği.
+
+101
+00:07:42,327 --> 00:07:48,257
+Birden çok tasarım yaratıp paylaşmanın, özellikle takımlar için çok önemli yararları vardır.
+
+102
+00:07:48,257 --> 00:07:50,826
+Ve bunun birden çok sebebi vardır.
+
+103
+00:07:50,826 --> 00:07:55,117
+Ve bunlardan özellikle birini belirtmek istiyorum, o da takım içindeki uyumluluğu arttırmak.
+
+104
+00:07:55,117 --> 00:07:59,745
+İnsanlara görevden önce ve sonra takım arkadaşları hakkında ne hissettiklerini sorduğumuzda,
+
+105
+00:07:59,745 --> 00:08:06,784
+bir tane ya da birçok yarat-bir tane paylaş durumlarında, insanlar takımarkadaşları hakkında görev sonrası çok kötü duygulara sahip oldular —
+
+106
+00:08:06,784 --> 00:08:13,907
+tek tasarım yaklaşımı, takım arkadaşları arasında husumete ve sert tepkilere yol açtı—
+
+107
+00:08:13,907 --> 00:08:19,404
+fakat, birden fazla tasarım yarattıkları ve paylaştıkları durumda insanlar, görev sonrası takım arkaşları hakkında daha iyi duygulara sahip oldular.
+
+108
+00:08:20,465 --> 00:08:25,290
+Tasarımcılarla ya da kullanıcılarla birden fazla tasarım paylaşmanın önemli yararlarından biri,
+
+109
+00:08:25,290 --> 00:08:30,898
+alternatiflerin, olası tasarım uzayı ile ilgili konuşabilmek için kelime dağarcığı sağlaması
+
+110
+00:08:30,898 --> 00:08:35,072
+Tohidi ve çalışma arkadaşlarının gösterdiği üzere bu, kullanıcılar için çok değerli olabilir
+
+111
+00:08:35,072 --> 00:08:38,220
+çünkü kullanıcılar, olası tasarım uzayının ne olduğunu bilmezler.
+
+112
+00:08:38,220 --> 00:08:42,407
+Bu nedenle, birden çok alternatife sahip olmak, bu kelime dağarcığının oluşmasını sağlar.
+
+113
+00:08:43,268 --> 00:08:46,559
+Umarım bugünkü ders, kavramsal araçların ne için kullanıldığını, 
+
+114
+00:08:46,559 --> 00:08:49,490
+ve birçok farklı alternatif üretmenin neden önemli olduğu hakkında bilgi vermiştir.
+
+115
+00:08:49,490 --> 00:08:53,302
+Ve umarım, bu ders, siz tasarım projelerinizde ilerledikçe sizin için çok yararlı olur.
+
+116
+00:08:53,302 --> 00:08:56,640
+Bir sonraki derste görüşmek üzere.

@@ -1,0 +1,251 @@
+1
+00:00:03,303 --> 00:00:10,310
+Agora falaremos sobre Lean Startup. Como já mencionamos, as metodologias
+
+2
+00:00:10,343 --> 00:00:17,517
+para gerenciar uma empresa que já conhece seu modelo de negócios são diferentes das que
+
+3
+00:00:17,517 --> 00:00:26,526
+descobrimos que são melhores quando fazemos um empreendedorismo ou uma start-up. E uma metodologia que dominou
+
+4
+00:00:26,559 --> 00:00:35,101
+o pensamento dos empreendedores e é a que eles usaram. Empreendedores de muito sucesso.
+
+5
+00:00:35,201 --> 00:00:45,145
+Foi esse chamado Lean Startup. O Lean Startup é uma metodologia
+
+6
+00:00:45,245 --> 00:00:52,819
+baseada em muitos conceitos que, nos anos 80, trabalhamos com Lean Manufacturing, fabricantes de cintos. E
+
+7
+00:00:52,852 --> 00:00:59,859
+havia um personagem, o autor do livro... que, aliás, está na leitura recomendada
+
+8
+00:00:59,893 --> 00:01:06,399
+deste curso, é justamente aquele sobre Lean Startup, escrito por Eric Ries,
+
+9
+00:01:06,733 --> 00:01:12,405
+que nos mostra como usar essa metodologia para poder adaptar a metodologia a uma start-up
+
+10
+00:01:12,439 --> 00:01:19,345
+e não a uma empresa. E isso é tentativa e erro. Então, teremos que entender o conceito
+
+11
+00:01:19,379 --> 00:01:25,385
+de iterações e pivotagem. É acompanhar o mercado, aprender com ele, corrigir o que
+
+12
+00:01:25,552 --> 00:01:34,394
+eu acreditava, voltar atrás. E de uma forma muito enxuta, sendo capaz de aprender e modificar
+
+13
+00:01:34,694 --> 00:01:40,233
+as ideias iniciais ou as hipóteses iniciais com as quais eu acreditava que meu negócio
+
+14
+00:01:40,266 --> 00:01:49,342
+seria bem-sucedido. O Lean Startup pode ser conceituado como três metodologias
+
+15
+00:01:49,375 --> 00:01:57,317
+dentro do Lean. Uma delas é a metodologia fornecida por Steve Blank, que é
+
+16
+00:01:57,350 --> 00:02:05,592
+o desenvolvimento do cliente ou a descoberta do cliente. Ele nos diz que precisamos primeiro descobrir um cliente
+
+17
+00:02:05,625 --> 00:02:11,264
+e validá-lo. É aí que
+
+18
+00:02:11,297 --> 00:02:17,504
+entra o processo de busca do empreendedor, a experimentação do empreendedor, para construir uma empresa que seja a execução, ter uma empresa, vender, vender
+
+19
+00:02:17,537 --> 00:02:24,677
+e vender para estar no caminho de ter uma empresa. Além disso, parte do Lean Startup é
+
+20
+00:02:24,677 --> 00:02:29,549
+fazer engenharia ágil. Engenharia ágil é ter um produto, mas não ter o
+
+21
+00:02:29,582 --> 00:02:35,588
+produto final para poder vendê-lo, mas aprender a fazer um produto mínimo viável. e com
+
+22
+00:02:35,622 --> 00:02:40,360
+esse produto viável, trazê-lo ao mercado, pedir feedback e voltar novamente para
+
+23
+00:02:40,527 --> 00:02:47,200
+fazer modificações e, portanto, um processo de ida e volta, um pivô, uma iteração
+
+24
+00:02:47,267 --> 00:02:55,108
+para poder realmente saber com mais precisão o que um cliente está procurando em um produto. E, finalmente, a
+
+25
+00:02:55,141 --> 00:03:04,684
+ferramenta que reúne todas essas duas metodologias é a
+
+26
+00:03:04,717 --> 00:03:10,723
+tela do modelo de negócios sobre a qual falamos na seção anterior de Osterwalder.
+
+27
+00:03:10,757 --> 00:03:18,565
+Quando usamos o Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Startup, primeiro queremos fazer uma validação, para encontrar um problema que incorpore um problema com uma solução. Isso é o que chamamos de feed de solução do problema, o feed da solução do problema.
+
+29
+00:03:23,836 --> 00:03:30,643
+E há um problema que as pessoas têm, que seu cliente tem, que é relevante e
+
+30
+00:03:30,710 --> 00:03:35,315
+importa para muitas pessoas. E esse é o primeiro passo. Antes de pensar em tecnologia, antes de
+
+31
+00:03:35,348 --> 00:03:41,454
+pensar em um produto ou serviço físico, vamos nos apaixonar
+
+32
+00:03:41,621 --> 00:03:50,029
+primeiro pelo problema. E para isso, temos que sair do prédio e conversar com muitos dos meus clientes que acho
+
+33
+00:03:50,029 --> 00:03:58,271
+que têm esse problema ou necessidade. E eu tenho a solução para resolver esse problema. E aqui entramos na
+
+34
+00:03:58,338 --> 00:04:00,106
+inovação. Existe inovação.
+
+35
+00:04:04,244 --> 00:04:09,249
+algo que pode melhorar a forma como esse problema está sendo resolvido atualmente. E essa é a
+
+36
+00:04:09,249 --> 00:04:14,320
+primeira etapa do processo de aprendizado enxuto. Para poder validar se há um problema
+
+37
+00:04:14,387 --> 00:04:18,925
+e se eu tenho a solução que resolve esse problema. Depois de validado, vamos ao
+
+38
+00:04:18,992 --> 00:04:26,666
+mercado para ver se há um produto em estoque. Eu me atrevo a dizer que... Mas primeiro, validando
+
+39
+00:04:26,699 --> 00:04:34,307
+o problema. Em segundo lugar, ouso criar um produto ou serviço para poder apresentá-lo ao
+
+40
+00:04:34,340 --> 00:04:39,812
+cliente e aprender com ele. E isso é chamado de adequação ao mercado do produto.
+
+41
+00:04:39,846 --> 00:04:48,688
+Posso criar um produto ou serviço que realmente resolva o problema e entregue uma
+
+42
+00:04:48,721 --> 00:04:56,262
+proposta de valor para esse segmento do cliente? E eu tenho que fazer isso com o conceito de um
+
+43
+00:04:56,296 --> 00:05:08,641
+produto viável. Eu construo algo que é um atalho para aprender de forma mais rápida e barata sobre o que um cliente
+
+44
+00:05:08,775 --> 00:05:16,316
+deseja. Portanto, com essa metodologia, o mercado de produtos se encaixa incorporando o produto mínimo viável,
+
+45
+00:05:16,349 --> 00:05:23,289
+que não é mais do que um produto simples que tem alguma proposta de valor e que eu apresento
+
+46
+00:05:23,289 --> 00:05:29,395
+ao cliente para que, a partir daí, possamos começar a melhorá-lo e encontrar o produto ou serviço
+
+47
+00:05:29,429 --> 00:05:35,702
+que ele deseja. Essa é a segunda parte da metodologia. Mais tarde, quando eu tiver o produto
+
+48
+00:05:35,735 --> 00:05:40,406
+e os clientes me disserem onde ele está, onde quero comprá-lo, quando eu já o tiver,
+
+49
+00:05:41,874 --> 00:05:47,647
+posso começar a fazer a validação final do modelo de negócios. Se existe um
+
+50
+00:05:47,647 --> 00:05:57,156
+modelo de negócios adequado, em outras palavras, se eu posso ganhar dinheiro e posso fazer um negócio sustentável a tempo.
+
+51
+00:05:59,192 --> 00:06:05,398
+E chamamos essa parte de ajuste do modelo de negócios. E como fazemos tudo isso? Nós temos, isso não é
+
+52
+00:06:05,431 --> 00:06:09,635
+feito com pesquisas no Google, não é feito com pesquisas na Internet. É feito fora do prédio.
+
+53
+00:06:16,042 --> 00:06:23,950
+Eu tenho que sair em todas as etapas, fora do prédio, para conversar com pessoas, com segmentos de clientes,
+
+54
+00:06:24,384 --> 00:06:31,991
+com humanos, com seres humanos, tanto para validar meu problema, para validar se eu tenho a solução,
+
+55
+00:06:32,058 --> 00:06:38,364
+para validar quando eu construo um produto mínimo viável, se ele tem as características que um cliente
+
+56
+00:06:38,531 --> 00:06:43,069
+está pedindo, para validar se existe um mercado. e, finalmente, para validar se vou ganhar dinheiro com essa ideia de negócio. Então, esses são os três estágios. Lembre-se de que o produto de mercado se encaixa
+
+57
+00:06:43,102 --> 00:06:51,077
+no problema, na solução e no modelo de negócios. Como eu faço isso? saindo do prédio,
+
+58
+00:06:51,110 --> 00:06:56,582
+conduzindo entrevistas. E você também precisa ter uma estrutura para fazer essas entrevistas. Planeje
+
+59
+00:06:56,582 --> 00:07:02,321
+a entrevista, marque a entrevista, conduza a entrevista e, depois de ter os dados, retorne
+
+60
+00:07:02,388 --> 00:07:08,594
+ao prédio, interprete-os e comece a modificar as hipóteses iniciais que tinha. Onde você
+
+61
+00:07:08,628 --> 00:07:18,438
+os escreveu? Na tela do seu modelo de negócios. Então, esse é um resumo de como vivemos as Lean Startups.
+
+62
+00:07:18,671 --> 00:07:24,377
+e o que descobrimos é que, com essa metodologia, diminuímos a
+
+63
+00:07:24,377 --> 00:07:25,244
+probabilidade de falha.

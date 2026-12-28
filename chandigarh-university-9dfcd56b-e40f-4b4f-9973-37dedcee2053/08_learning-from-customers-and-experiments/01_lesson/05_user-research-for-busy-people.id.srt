@@ -1,0 +1,483 @@
+1
+00:00:00,740 --> 00:00:04,627
+Kita telah berbicara tentang pentingnya cerita pengguna yang baik,
+
+2
+00:00:04,627 --> 00:00:09,560
+baik sebagai penyedia titik jangkar yang berkualitas untuk pekerjaan Anda dengan tim yang gesit.
+
+3
+00:00:09,560 --> 00:00:14,134
+dan sebagai semacam sinyal untuk menyebutnya, ketika Anda benar-benar tidak cukup tahu untuk pergi
+
+4
+00:00:14,134 --> 00:00:18,134
+dan membangun sesuatu dan apa yang perlu Anda lakukan hanyalah meluangkan sedikit
+
+5
+00:00:18,134 --> 00:00:21,789
+waktu untuk pergi dan melakukan beberapa penemuan tentang pengguna Anda.
+
+6
+00:00:21,789 --> 00:00:24,141
+Dan kami berbicara tentang secara khusus bagaimana,
+
+7
+00:00:24,141 --> 00:00:28,220
+setiap cerita pengguna harus kembali ke persona dan pekerjaan yang harus dilakukan.
+
+8
+00:00:28,220 --> 00:00:32,775
+Masing-masing harus memiliki reward yang dapat diuji yang kita tahu penting bagi pelanggan
+
+9
+00:00:32,775 --> 00:00:34,492
+karena proposisi kita dan
+
+10
+00:00:34,492 --> 00:00:38,610
+karena hubungan proposisi kita dengan salah satu pekerjaan yang harus diselesaikan.
+
+11
+00:00:38,610 --> 00:00:39,915
+Jadi, tidak masalah, bukan?
+
+12
+00:00:39,915 --> 00:00:40,731
+Anda tinggal pergi dan melakukan hal itu.
+
+13
+00:00:40,731 --> 00:00:43,941
+Nah, kebanyakan dari kita menemukan, bahkan jika kita adalah startup dengan satu orang atau
+
+14
+00:00:43,941 --> 00:00:48,640
+kita bekerja di perusahaan dengan 100.000 orang, selalu sulit untuk menemukan waktu untuk melakukan penelitian.
+
+15
+00:00:48,640 --> 00:00:53,131
+Anda akan mendengar, misalnya, dari para pemangku kepentingan, hal-hal seperti ini.
+
+16
+00:00:53,131 --> 00:00:55,930
+Kami akan senang sekali, tapi kami tidak punya waktu sekarang.
+
+17
+00:00:55,930 --> 00:01:00,714
+Saya rasa kami sudah memiliki beberapa clip art dan membuat beberapa persona.
+
+18
+00:01:00,714 --> 00:01:02,338
+Kami hanya perlu menyelesaikannya.
+
+19
+00:01:02,338 --> 00:01:05,372
+Kami tidak ingin membuat proyek sains.
+
+20
+00:01:05,372 --> 00:01:08,936
+Dan ada sentimen yang sah-sah saja di balik semua itu.
+
+21
+00:01:08,936 --> 00:01:13,666
+Mereka mungkin memiliki pengalaman buruk dengan penelitian yang tidak terlalu
+
+22
+00:01:13,666 --> 00:01:18,059
+relevan secara ekonomi, yang tidak dilakukan dengan baik, yang mungkin merupakan penelitian besar di awal.
+
+23
+00:01:18,059 --> 00:01:22,182
+Dan mereka sedikit pemalu, itulah yang mungkin akan Anda temukan.
+
+24
+00:01:26,087 --> 00:01:30,090
+Namun, statistik tidak mendukung kita, jika kita percaya bahwa banyak
+
+25
+00:01:30,090 --> 00:01:34,610
+pemborosan terjadi karena, kita tidak cukup tahu tentang pengguna.
+
+26
+00:01:34,610 --> 00:01:38,855
+Jadi, dengan asumsi bahwa kita menganut ide bahwa kita harus melakukan pekerjaan yang cukup
+
+27
+00:01:38,855 --> 00:01:42,500
+untuk memastikan bahwa kita mengetahui sesuatu yang penting bagi pengguna sebelum kita menghabiskan lebih banyak waktu dan uang secara geometris, membangunnya dalam perangkat lunak.
+
+28
+00:01:42,500 --> 00:01:47,478
+Nah, mari kita bahas lebih lanjut tentang metode penelitian
+
+29
+00:01:47,478 --> 00:01:49,659
+dalam desain berkelanjutan.
+
+30
+00:01:58,529 --> 00:02:02,856
+Kami telah berbicara, ada tiga hal utama, benar-benar apa yang telah kami bicarakan sejauh ini dan apa yang kami fokuskan dalam kursus khusus ini adalah ini,
+
+31
+00:02:02,856 --> 00:02:06,340
+pertanyaan tentang bagaimana kami pergi keluar dan melakukan wawancara subjek di mana kami memiliki subjek,
+
+32
+00:02:06,340 --> 00:02:07,880
+kami menyaring dan kami melakukan wawancara subjek ini.
+
+33
+00:02:07,880 --> 00:02:12,010
+Kami bertanya kepada mereka, misalnya, apa tiga hal tersulit dalam menyelesaikan perbaikan HVAC ini?
+
+34
+00:02:12,010 --> 00:02:13,970
+Kami tidak mengatakan hal lain, kami tidak memberi tahu mereka.
+
+35
+00:02:13,970 --> 00:02:16,679
+Kami tidak akan mengatakan kepada mereka bahwa kami sedang mengerjakan sebuah perangkat lunak dan
+
+36
+00:02:16,679 --> 00:02:19,191
+kami melihat apa yang kami dengar, itulah instrumen yang Anda pelajari.
+
+37
+00:02:19,191 --> 00:02:22,911
+Itulah instrumen yang kami gunakan untuk ini dan Anda tidak perlu membesar-besarkannya.
+
+38
+00:02:22,911 --> 00:02:24,631
+Anda bisa menghabiskan waktu satu sore, bisa juga satu hari.
+
+39
+00:02:24,631 --> 00:02:27,024
+Tidak harus dalam waktu seminggu.
+
+40
+00:02:27,024 --> 00:02:29,501
+Dan Anda harus memperlakukannya sebagai sebuah hipotesis.
+
+41
+00:02:29,501 --> 00:02:33,230
+Ini tidak seperti Anda membuat persona dan ini seperti meletakkan fondasi semen.
+
+42
+00:02:33,230 --> 00:02:36,667
+Ini adalah aset yang menjawab pertanyaan-pertanyaan yang Anda miliki pada saat itu.
+
+43
+00:02:41,019 --> 00:02:44,091
+Dan sangat normal dan dapat diprediksi bahwa Anda akan mengalami
+
+44
+00:02:44,091 --> 00:02:48,451
+situasi, di mana penelitian dan persona yang Anda buat tidak menjawab pertanyaan yang Anda miliki saat ini dan tidak masalah.
+
+45
+00:02:48,451 --> 00:02:50,680
+Itu hanya sinyal bahwa Anda harus pergi dan memperbaharuinya.
+
+46
+00:02:50,680 --> 00:02:54,186
+Dapatkan jawaban-jawaban yang sekarang Anda ketahui perlu Anda miliki.
+
+47
+00:02:54,186 --> 00:02:58,072
+Di sini, kami hanya akan merangkum dengan cepat dengan hipotesis permintaan yang kami katakan,
+
+48
+00:02:58,072 --> 00:03:00,540
+apakah kami memiliki bukti bahwa persona menginginkan ini?
+
+49
+00:03:00,540 --> 00:03:03,980
+Bagaimana kami menggunakan MVP dan alat dari lean startup untuk melakukannya.
+
+50
+00:03:03,980 --> 00:03:06,567
+Itu adalah sesuatu yang akan kita habiskan lebih banyak waktu di
+
+51
+00:03:06,567 --> 00:03:10,598
+kursus berikutnya dalam spesialisasi pengembangan berbasis hipotesis dan juga
+
+52
+00:03:10,598 --> 00:03:12,778
+kursus setelahnya, agile analytics.
+
+53
+00:03:12,778 --> 00:03:16,636
+Tetapi pada dasarnya apa yang kita lakukan adalah membuat eksperimen di mana
+
+54
+00:03:16,636 --> 00:03:18,318
+pengguna diberi pilihan dan
+
+55
+00:03:18,318 --> 00:03:22,396
+mereka membuat pilihan bahwa mereka tertarik dengan proposisi itu.
+
+56
+00:03:22,396 --> 00:03:25,182
+Saya akan menunjukkan contoh dan contoh tandingannya sebentar lagi.
+
+57
+00:03:25,182 --> 00:03:29,803
+Dan kemudian, terakhir, kami memiliki hipotesis kegunaan di mana kami melakukan tes kegunaan subjek
+
+58
+00:03:29,803 --> 00:03:34,370
+tunggal, kami tidak khawatir tentang masalah yang tepat.
+
+59
+00:03:34,370 --> 00:03:35,890
+Kami tidak khawatir tentang permintaan.
+
+60
+00:03:35,890 --> 00:03:39,211
+Kami secara khusus fokus untuk menjawab pertanyaan,
+
+61
+00:03:39,211 --> 00:03:40,973
+dapatkah pengguna menggunakan perangkat lunak ini.
+
+62
+00:03:40,973 --> 00:03:44,753
+Semua hal ini di seluruh spesialisasi, Anda akan belajar bagaimana melakukan
+
+63
+00:03:44,753 --> 00:03:48,473
+di sore hari dan Anda bisa mendapatkan latihan yang cukup di mana Anda bisa mengambil dan
+
+64
+00:03:48,473 --> 00:03:51,806
+melakukan penelitian yang cukup untuk menjawab pertanyaan-pertanyaan yang Anda dapatkan.
+
+65
+00:03:51,806 --> 00:03:54,767
+Dan berharap Anda akan merasa nyaman dengan kebiasaan itu dan
+
+66
+00:03:54,767 --> 00:03:59,479
+nyaman dengan gagasan bahwa penelitian desain yang baik dan penemuan pelanggan yang baik,
+
+67
+00:03:59,479 --> 00:04:03,810
+bukanlah sesuatu yang tahan terhadap pertanyaan apa pun yang mungkin muncul.
+
+68
+00:04:07,608 --> 00:04:08,140
+Ini adalah sesuatu yang cukup dengan riset untuk menjawab pertanyaan-pertanyaan yang penting bagi Anda saat ini.
+
+69
+00:04:08,140 --> 00:04:11,040
+Lebih banyak terlalu banyak, lebih sedikit terlalu sedikit.
+
+70
+00:04:11,040 --> 00:04:15,483
+Berikut ini adalah cerita yang sangat menarik, Phillips memiliki sebuah kelompok fokus yang saya yakin,
+
+71
+00:04:15,483 --> 00:04:19,591
+di mana mereka memiliki anak-anak muda dan Anda dapat melihat desain boombox mereka yang baru.
+
+72
+00:04:19,591 --> 00:04:23,217
+Dan mereka memiliki desain baru berwarna kuning yang mereka pikirkan untuk dibuat dan bertanya, hei,
+
+73
+00:04:23,217 --> 00:04:25,340
+apakah kalian menyukai yang kuning ini?
+
+74
+00:04:25,340 --> 00:04:28,285
+Dan mereka semua menjawab tentu saja ya, kedengarannya bagus.
+
+75
+00:04:28,285 --> 00:04:31,289
+Saya akan mendapatkan $30 saya sekarang untuk berpartisipasi dalam hal ini dan
+
+76
+00:04:31,289 --> 00:04:35,306
+Saya akan pulang untuk menonton apa pun yang ditonton anak muda di TV saat ini.
+
+77
+00:04:35,306 --> 00:04:38,974
+Apa yang mereka temukan adalah bahwa mereka juga menawari mereka sebuah boombox, mereka dapat
+
+78
+00:04:38,974 --> 00:04:42,951
+mengambilnya saat keluar, agak menarik dan Anda tahu apa yang terjadi?
+
+79
+00:04:44,340 --> 00:04:45,890
+Mereka semua mengambil boombox yang berwarna hitam.
+
+80
+00:04:45,890 --> 00:04:47,215
+Lalu, mengapa demikian?
+
+81
+00:04:47,215 --> 00:04:50,131
+Apakah karena mereka, mengapa mereka berbohong pada moderator ini?
+
+82
+00:04:50,131 --> 00:04:55,723
+Nah, inilah alasan mengapa ketika kita melihat metode penelitian yang berbeda ini,
+
+83
+00:04:55,723 --> 00:05:00,250
+ada perbedaan antara apa yang kita lakukan di sini dan apa yang kita lakukan di sini.
+
+84
+00:05:00,250 --> 00:05:04,040
+Jika kita pergi dan melakukan wawancara subjek dan kita bisa bertanya kepada subjek,
+
+85
+00:05:04,040 --> 00:05:07,830
+sekarang kami memahami masalah Anda, apakah Anda ingin membeli salah satu dari ini dan
+
+86
+00:05:07,830 --> 00:05:09,054
+mendapatkan jawaban yang bisa diandalkan.
+
+87
+00:05:09,054 --> 00:05:12,230
+Itu akan jauh lebih baik, sungguh, tapi kita tidak bisa melakukan itu.
+
+88
+00:05:12,230 --> 00:05:17,780
+Dan kisah boombox kuning ini menunjukkan kepada kita mengapa kita perlu melakukan hal-hal tersebut.
+
+89
+00:05:17,780 --> 00:05:22,717
+Jadi, saya akan berpikir tentang hipotesis permintaan yang berbeda dengan materi
+
+90
+00:05:22,717 --> 00:05:26,073
+yang sedang Anda pelajari sekarang dengan wawancara subjek.
+
+91
+00:05:26,073 --> 00:05:27,932
+Nantinya, kursus ini akan berfokus pada hal ini.
+
+92
+00:05:27,932 --> 00:05:32,223
+Tapi salah satu caranya adalah, kita selalu ingin membingkai hipotesis permintaan ini seperti ini,
+
+93
+00:05:32,223 --> 00:05:36,271
+jika kita melakukan sesuatu untuk persona, maka mereka akan merespons dengan cara tertentu.
+
+94
+00:05:36,271 --> 00:05:39,570
+Dan daripada hanya bertanya kepada mereka, apakah Anda menginginkan ini sebagai hipotesis?
+
+95
+00:05:39,570 --> 00:05:42,001
+Kita harus memberikan mereka pilihan yang nyata dan
+
+96
+00:05:42,001 --> 00:05:44,564
+yang mungkin berarti memasang Google AdWords dan
+
+97
+00:05:44,564 --> 00:05:48,131
+melihat apakah ada orang di luar sana di internet yang meng-klik atau tidak.
+
+98
+00:05:50,813 --> 00:05:54,180
+Ini mungkin berarti dalam konteks perusahaan yang mengatakan, hei, baiklah,
+
+99
+00:05:54,180 --> 00:05:55,810
+jika menurut Anda ini sangat penting, bagaimana menurut Anda tentang membayar di muka untuk
+
+100
+00:05:55,810 --> 00:05:59,762
+banyak lisensi atau semacamnya?
+
+101
+00:05:59,762 --> 00:06:04,025
+Tapi kita akan belajar lebih banyak tentang itu di sumber daya mereka di bagian akhir, tetapi
+
+102
+00:06:04,025 --> 00:06:05,654
+ini berbeda dari pekerjaan yang kita lakukan di sini di mana kita berbicara dengan subjek yang juga berbeda dari pekerjaan yang kita lakukan.
+
+103
+00:06:05,654 --> 00:06:07,191
+Kami melakukan pengujian kegunaan,
+
+104
+00:06:07,191 --> 00:06:10,340
+yang juga akan Anda pelajari nanti di spesialisasi.
+
+105
+00:06:10,340 --> 00:06:14,483
+Jadi intinya adalah, pelajari cara memfokuskan penelitian Anda dan menjawab pertanyaan yang Anda
+
+106
+00:06:14,483 --> 00:06:17,905
+miliki, mengakui bahwa, hanya karena Anda telah melakukan penelitian sebelumnya,
+
+107
+00:06:17,905 --> 00:06:21,807
+bukan berarti itu akan menjawab semua pertanyaan yang akan Anda miliki dan
+
+108
+00:06:21,807 --> 00:06:22,728
+itu normal.
+
+109
+00:06:22,728 --> 00:06:24,510
+Dan cobalah untuk meluangkan waktu untuk melakukannya.
+
+110
+00:06:24,510 --> 00:06:27,483
+Tidak perlu banyak waktu terutama,
+
+111
+00:06:27,483 --> 00:06:29,538
+ketika Anda mendapatkan lebih banyak latihan untuk melakukan hal ini.
+
+112
+00:06:29,538 --> 00:06:32,057
+Dan beberapa sumber daya kursus, jika Anda ingin,
+
+113
+00:06:32,057 --> 00:06:34,476
+Saya ingin tahu lebih banyak tentang hal ini sekarang dan tidak apa-apa.
+
+114
+00:06:34,476 --> 00:06:39,192
+Pertama, Anda dapat melihat tautan di sini ke ceramah yang disebut Just Enough Research oleh seorang wanita
+
+115
+00:06:39,192 --> 00:06:40,430
+bernama Erika Hall.
+
+116
+00:06:40,430 --> 00:06:43,600
+Ini adalah ceramah yang sangat bagus, pada dasarnya tentang topik ini.
+
+117
+00:06:43,600 --> 00:06:47,315
+Dan kemudian tautan kedua adalah ke buku panduan penemuan pelanggan yang saya
+
+118
+00:06:47,315 --> 00:06:48,041
+terbitkan.
+
+119
+00:06:48,041 --> 00:06:51,600
+Yang memiliki semacam contekan contekan, seperangkat buku resep tentang cara melakukan tiga
+
+120
+00:06:51,600 --> 00:06:55,442
+jenis pertanyaan yang berbeda ini, tergantung di mana Anda berada dalam proses desain berkelanjutan
+
+121
+00:06:55,442 --> 00:06:57,861
+dan pertanyaan apa yang Anda miliki saat ini.

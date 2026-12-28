@@ -1,0 +1,319 @@
+1
+00:00:06,500 --> 00:00:10,380
+Dalam video ini, anda akan belajar bagaimana
+
+2
+00:00:10,380 --> 00:00:12,840
+menggunakan matriks keputusan untuk memilih
+
+3
+00:00:12,840 --> 00:00:16,740
+idea yang paling menjanjikan untuk projek kursus anda.
+
+4
+00:00:16,740 --> 00:00:19,560
+Untuk sesi ini, anda memerlukan salinan
+
+5
+00:00:19,560 --> 00:00:23,340
+matriks keputusan yang boleh anda gunakan secara langsung.
+
+6
+00:00:23,340 --> 00:00:24,840
+Jadi sini adalah langkah pertama.
+
+7
+00:00:24,840 --> 00:00:28,350
+Senaraikan semua pilihan yang anda
+
+8
+00:00:28,350 --> 00:00:32,130
+fikirkankan, sebagai label jalan di lajur pertama jadual.
+
+9
+00:00:32,130 --> 00:00:35,520
+Seterusnya, senaraikan faktor-faktor yang perlu
+
+10
+00:00:35,520 --> 00:00:38,385
+anda pertimbangkan sebagai tajuk
+
+11
+00:00:38,385 --> 00:00:41,640
+lajur di bahagian atas jadual anda.
+
+12
+00:00:41,640 --> 00:00:45,709
+Faktor-faktor ini mungkin prinsip reka bentuk blockchain,
+
+13
+00:00:45,709 --> 00:00:49,115
+seperti integriti atau tanpa kepercayaan.
+
+14
+00:00:49,115 --> 00:00:51,620
+Faktor lain mungkin kuasa
+
+15
+00:00:51,620 --> 00:00:54,990
+teragih, insentif selari,
+
+16
+00:00:54,990 --> 00:00:57,860
+keselamatan, privasi individu,
+
+17
+00:00:57,860 --> 00:01:01,220
+pemeliharaan hak milik atau inklusiviti.
+
+18
+00:01:01,220 --> 00:01:04,220
+Atau ia mungkin faktor teknikal yang lebih biasa,
+
+19
+00:01:04,220 --> 00:01:09,810
+seperti kebolehkendalian, latensi, tenaga yang digunakan,
+
+20
+00:01:09,810 --> 00:01:12,105
+saiz, saiz pangkalan yang
+
+21
+00:01:12,105 --> 00:01:16,889
+dipasang, yuran transaksi, kebolehsalinghubungan, protokol
+
+22
+00:01:16,889 --> 00:01:22,590
+sumber terbuka, rangkaian peribadi berbanding rangkaian berizin dan sebagainya.
+
+23
+00:01:22,590 --> 00:01:26,535
+Baiklah, bagus. Sekarang ini adalah langkah kedua.
+
+24
+00:01:26,535 --> 00:01:30,545
+Bekerjalah ke bawah setiap lajur dalam jadual anda.
+
+25
+00:01:30,545 --> 00:01:33,710
+Berikan setiap pilihan skor dari sifar hingga
+
+26
+00:01:33,710 --> 00:01:37,085
+lima untuk setiap faktor dalam keputusan anda.
+
+27
+00:01:37,085 --> 00:01:41,150
+Katakan sifar adalah buruk dan lima adalah cemerlang.
+
+28
+00:01:41,150 --> 00:01:45,035
+Anda tidak perlu memberikan skor yang berbeza untuk setiap pilihan.
+
+29
+00:01:45,035 --> 00:01:47,605
+Kita tidak sedang meng ranking pilihan di
+
+30
+00:01:47,605 --> 00:01:50,285
+sini, kita hanya memberikan skor.
+
+31
+00:01:50,285 --> 00:01:52,790
+Jadi jika semua pilihan anda,
+
+32
+00:01:52,790 --> 00:01:55,580
+katakan baik untuk faktor
+
+33
+00:01:55,580 --> 00:02:00,125
+tertentu, maka tidak mengapa untuk memberikan mereka skor, katakan tiga.
+
+34
+00:02:00,125 --> 00:02:02,170
+Sekarang mari kita berpindah ke langkah ketiga.
+
+35
+00:02:02,170 --> 00:02:03,770
+Di sini, anda akan
+
+36
+00:02:03,770 --> 00:02:05,990
+mengira kepentingan relatif
+
+37
+00:02:05,990 --> 00:02:08,855
+semua faktor dalam keputusan anda.
+
+38
+00:02:08,855 --> 00:02:11,330
+Seperti beberapa faktor lebih penting daripada
+
+39
+00:02:11,330 --> 00:02:14,285
+yang lain untuk penonton sasaran anda.
+
+40
+00:02:14,285 --> 00:02:16,410
+Tandakan ini sebagai
+
+41
+00:02:16,410 --> 00:02:18,415
+nombor, dari sifar hingga
+
+42
+00:02:18,415 --> 00:02:21,050
+lima, di mana sifar bermaksud faktor itu
+
+43
+00:02:21,050 --> 00:02:23,810
+tidak penting dalam keputusan akhir
+
+44
+00:02:23,810 --> 00:02:28,340
+anda, dan lima bermaksud ia sangat penting, mesti ada.
+
+45
+00:02:28,340 --> 00:02:31,895
+Anda boleh memberikan faktor yang sama beratnya.
+
+46
+00:02:31,895 --> 00:02:34,610
+Sekali lagi, ini bukan latihan ranking.
+
+47
+00:02:34,610 --> 00:02:37,880
+Sebagai contoh, faktor keselamatan dan
+
+48
+00:02:37,880 --> 00:02:40,130
+privasi data peribadi
+
+49
+00:02:40,130 --> 00:02:42,745
+mungkin kedua-duanya penting untuk pasaran
+
+50
+00:02:42,745 --> 00:02:44,840
+sasaran anda, tetapi ketelusan
+
+51
+00:02:44,840 --> 00:02:48,515
+aktiviti di seluruh rangkaian mungkin tidak.
+
+52
+00:02:48,515 --> 00:02:52,610
+Baiklah, sekarang untuk langkah keempat,
+
+53
+00:02:52,610 --> 00:02:56,720
+di sini, darabkan setiap skor anda
+
+54
+00:02:56,720 --> 00:03:01,340
+dari langkah kedua dengan nilai yang dikira
+
+55
+00:03:01,340 --> 00:03:06,160
+dalam langkah ketiga, untuk produk, kepentingan relatif faktor-faktor tersebut.
+
+56
+00:03:06,160 --> 00:03:08,995
+Ini memberikan anda skor berbobot
+
+57
+00:03:08,995 --> 00:03:12,400
+untuk setiap pilihan oleh setiap faktor.
+
+58
+00:03:12,400 --> 00:03:14,185
+Saya akan katakan
+
+59
+00:03:14,185 --> 00:03:18,010
+lagi, darabkan skor untuk setiap pilihan
+
+60
+00:03:18,010 --> 00:03:23,000
+dengan skor untuk setiap faktor keputusan dalam setiap kotak.
+
+61
+00:03:23,000 --> 00:03:26,040
+Kita tamat dengan langkah kelima.
+
+62
+00:03:26,040 --> 00:03:28,660
+Tambahkan skor berbobot
+
+63
+00:03:28,660 --> 00:03:32,350
+di sepanjang baris untuk setiap pilihan anda.
+
+64
+00:03:32,350 --> 00:03:36,070
+Pilihan dengan skor tertinggi mungkin
+
+65
+00:03:36,070 --> 00:03:40,210
+adalah pilihan terbaik anda.
+
+66
+00:03:40,210 --> 00:03:42,040
+Tetapi ini adalah tip profesional,
+
+67
+00:03:42,040 --> 00:03:43,720
+mungkin perasaan anda memberitahu anda
+
+68
+00:03:43,720 --> 00:03:47,075
+bahawa pilihan dengan skor tertinggi tidak benar-benar adalah skor terbaik,
+
+69
+00:03:47,075 --> 00:03:51,080
+dan itu tidak mengapa, kerana ini adalah proses untuk membantu
+
+70
+00:03:51,080 --> 00:03:55,580
+anda mendefinisikan apa yang penting dan apa yang tidak.
+
+71
+00:03:55,580 --> 00:03:59,840
+Fikirkan tentang skor yang telah anda berikan di setiap baris,
+
+72
+00:03:59,840 --> 00:04:02,810
+fikirkan tentang pembobotan yang anda berikan pada setiap lajur.
+
+73
+00:04:02,810 --> 00:04:05,750
+Perasaan anda mungkin memberitahu anda bahawa beberapa faktor sebenarnya lebih penting
+
+74
+00:04:05,750 --> 00:04:08,920
+bagi anda daripada yang anda fikirkan pada awalnya.
+
+75
+00:04:08,920 --> 00:04:11,510
+Juga, tanyakan pada diri anda sama ada
+
+76
+00:04:11,510 --> 00:04:16,025
+pilihan dengan skor rendah pada suatu faktor benar-benar layak berada dalam senarai anda.
+
+77
+00:04:16,025 --> 00:04:18,590
+Jadi untuk merangkum, matriks keputusan membantu anda
+
+78
+00:04:18,590 --> 00:04:21,860
+membuat keputusan antara beberapa pilihan di mana
+
+79
+00:04:21,860 --> 00:04:25,880
+anda perlu mempertimbangkan beberapa faktor yang berbeza.
+
+80
+00:04:25,880 --> 00:04:31,050
+Ada soalan? Pergi ke forum perbincangan, kita boleh berbual.

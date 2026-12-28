@@ -1,0 +1,291 @@
+1
+00:00:00,000 --> 00:00:02,520
+Laten we eens kijken hoe we
+
+2
+00:00:02,520 --> 00:00:04,920
+deze trio's van uit te voeren opdrachten,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternatieven en waardeproposities schetsen,
+
+4
+00:00:07,259 --> 00:00:08,430
+zodat we een mooie,
+
+5
+00:00:08,430 --> 00:00:10,470
+hechte, gerichte, irrelevante
+
+6
+00:00:10,470 --> 00:00:14,025
+en toetsbare kijk hebben op wat echt belangrijk is voor
+
+7
+00:00:14,025 --> 00:00:15,720
+onze gebruiker, zodat we ervoor zorgen dat we
+
+8
+00:00:15,720 --> 00:00:17,730
+vooruitgaan naar relevante,
+
+9
+00:00:17,730 --> 00:00:19,710
+gerichte gebruikersverhalen en van daaruit
+
+10
+00:00:19,710 --> 00:00:23,115
+goede, solide software-implementaties die verspilling tot een minimum beperken.
+
+11
+00:00:23,115 --> 00:00:24,900
+Ik ben weer terug op
+
+12
+00:00:24,900 --> 00:00:29,580
+het HDD-sjabloon en ga snel verder voor HVAC.
+
+13
+00:00:29,580 --> 00:00:33,735
+Een klus die ze hadden overwogen, was het vinden van
+
+14
+00:00:33,735 --> 00:00:42,130
+HVAC-documentatie voor de afwerking van reparaties en service.
+
+15
+00:00:42,130 --> 00:00:49,160
+De huidige alternatieven zijn Google voor deze documenten op
+
+16
+00:00:49,160 --> 00:00:52,895
+de sites van de leverancier of het
+
+17
+00:00:52,895 --> 00:00:59,085
+gebruik van een beperkt documentensysteem dat we nu hebben.
+
+18
+00:00:59,085 --> 00:01:02,200
+Onze waardepropositie, ook hier
+
+19
+00:01:02,200 --> 00:01:04,970
+zou ik deze altijd schrijven als een toetsbaar syllogisme,
+
+20
+00:01:04,970 --> 00:01:06,785
+zodat het falsifieerbaar is
+
+21
+00:01:06,785 --> 00:01:08,030
+en je weet wat je zoekt.
+
+22
+00:01:08,030 --> 00:01:15,995
+Als we een documentopslagplaats bouwen waarin
+
+23
+00:01:15,995 --> 00:01:25,765
+deze handleidingen worden gestandaardiseerd en geconsolideerd en
+
+24
+00:01:25,765 --> 00:01:28,745
+vervolgens in teksten waarin we ze zullen gebruiken,
+
+25
+00:01:28,745 --> 00:01:34,660
+wordt de tijd op locatie verkort.
+
+26
+00:01:34,660 --> 00:01:38,040
+Daar zijn we dan. Goed of fout. Het is specifiek.
+
+27
+00:01:38,040 --> 00:01:40,500
+We weten hypothetisch voor wie het relevant is,
+
+28
+00:01:40,500 --> 00:01:42,905
+en we kunnen interviews met proefpersonen houden. Als we hierover
+
+29
+00:01:42,905 --> 00:01:46,130
+veelbelovende interessante resultaten krijgen,
+
+30
+00:01:46,130 --> 00:01:49,700
+kunnen we doorgaan met misschien MVP-testen.
+
+31
+00:01:49,700 --> 00:01:52,445
+Laten we er nog een nemen, gewoon voor een goede maatregel.
+
+32
+00:01:52,445 --> 00:01:59,040
+Ik koop vervangende onderdelen voor a,
+
+33
+00:02:00,220 --> 00:02:02,630
+dit is er nog een die ze hebben onderzocht.
+
+34
+00:02:02,630 --> 00:02:05,795
+Ze kunnen bellen of sms'en
+
+35
+00:02:05,795 --> 00:02:12,135
+en fungeren als tussenpersoon met de klant.
+
+36
+00:02:12,135 --> 00:02:14,800
+Dit is niet zo geweldig.
+
+37
+00:02:15,140 --> 00:02:24,635
+Als we een zelfbedieningsapp voor het bestellen van onderdelen bouwen, zullen
+
+38
+00:02:24,635 --> 00:02:29,630
+de sms'en daar gebruik van maken en zal de
+
+39
+00:02:29,630 --> 00:02:35,575
+niet-factureerbare tijd worden verkort.
+
+40
+00:02:35,575 --> 00:02:38,730
+Nogmaals, is dit goed of verkeerd?
+
+41
+00:02:38,730 --> 00:02:40,100
+Ik weet het niet meteen,
+
+42
+00:02:40,100 --> 00:02:43,205
+maar ik weet dat deze specifiek genoeg zijn om
+
+43
+00:02:45,410 --> 00:02:47,865
+deze hypothesen te valideren of te vervalsen met interviews met proefpersonen.
+
+44
+00:02:47,865 --> 00:02:51,185
+Als we denken dat de voorstellen er veelbelovend uitzien, MVP's.
+
+45
+00:02:51,185 --> 00:02:54,020
+Nog een klein tactisch ding dat je misschien wilt doen,
+
+46
+00:02:54,020 --> 00:02:56,810
+soms vind ik
+
+47
+00:02:59,870 --> 00:03:01,040
+wat handig als je hier naar
+
+48
+00:03:03,995 --> 00:03:05,510
+binnen gaat en je gaat naar Bladwijzer invoegen, dan kun je een kleine link hebben die je kunt kopiëren en plakken in dit document of
+
+49
+00:03:05,510 --> 00:03:08,090
+ergens anders waar je aan het tekenen bent, bijvoorbeeld
+
+50
+00:03:08,090 --> 00:03:09,530
+met je gebruikersverhalen of
+
+51
+00:03:09,530 --> 00:03:10,670
+gewoon een notitie waar je naar wilt
+
+52
+00:03:10,670 --> 00:03:12,035
+verwijzen, bijvoorbeeld,
+
+53
+00:03:12,035 --> 00:03:15,290
+veel van de tijd om
+
+54
+00:03:15,290 --> 00:03:17,390
+dit spul te kunnen gebruiken heeft een element om
+
+55
+00:03:17,390 --> 00:03:18,620
+het gewoon enigszins georganiseerd te houden op
+
+56
+00:03:18,620 --> 00:03:19,880
+een manier die voor iedereen werkt.
+
+57
+00:03:19,880 --> 00:03:21,140
+Dat kan
+
+58
+00:03:21,140 --> 00:03:22,370
+in uw specifieke context verschillende dingen betekenen,
+
+59
+00:03:22,370 --> 00:03:24,400
+maar het is een korte schoonmaaknotitie.
+
+60
+00:03:24,400 --> 00:03:26,180
+Over het algemeen denk ik dat het belangrijk is
+
+61
+00:03:26,180 --> 00:03:27,970
+dat deze relevant zijn voor de klant. Ze
+
+62
+00:03:27,970 --> 00:03:29,390
+zijn specifiek genoeg om te worden
+
+63
+00:03:29,390 --> 00:03:31,380
+gevalideerd of vervalst met
+
+64
+00:03:31,380 --> 00:03:33,080
+de tests
+
+65
+00:03:33,080 --> 00:03:35,630
+waarover je hebt gehoord en die ze verkopen.
+
+66
+00:03:35,630 --> 00:03:37,370
+Het is makkelijk te doen. Je kunt het op het whiteboard doen.
+
+67
+00:03:37,370 --> 00:03:39,410
+Je zou het zelfs in een informeel gesprek kunnen doen
+
+68
+00:03:39,410 --> 00:03:41,630
+en het op dat moment niet noodzakelijk meteen typen.
+
+69
+00:03:41,630 --> 00:03:43,580
+Een tool die je gewoon
+
+70
+00:03:43,580 --> 00:03:46,010
+regelmatig kunt gebruiken in plaats van er veel over te doen.
+
+71
+00:03:46,010 --> 00:03:47,540
+Dat is het belangrijkste om
+
+72
+00:03:47,540 --> 00:03:49,250
+ervoor te zorgen dat we voortbouwen op een mooie,
+
+73
+00:03:49,250 --> 00:03:52,860
+solide basis van begrip over de klant.

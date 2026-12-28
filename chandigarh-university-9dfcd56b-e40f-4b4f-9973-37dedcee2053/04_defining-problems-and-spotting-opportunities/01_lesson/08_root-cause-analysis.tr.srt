@@ -1,0 +1,467 @@
+1
+00:00:06,720 --> 00:00:09,860
+Islak zeminden hemen hemen kurtulmak için robotik bir zemin paspası sağlayarak sızıntı yapan bir boru sorununu çözdüğünüz bir senaryo hayal edin.
+
+2
+00:00:09,860 --> 00:00:13,220
+Zemin kuru ve sorunun düzeltildiğini düşünüyorsunuz.
+
+3
+00:00:13,220 --> 00:00:15,560
+Ama sorunun kökenine ulaştınız mı?
+
+4
+00:00:15,560 --> 00:00:17,480
+Hayır. Sızıntı yapan bor
+
+5
+00:00:17,480 --> 00:00:19,300
+unun gerçek sorununu asla çözmedin.
+
+6
+00:00:19,300 --> 00:00:20,940
+Hala su sızdırıyor.
+
+7
+00:00:20,940 --> 00:00:23,140
+Kendinizi tekrarlayan bir
+
+8
+00:00:23,140 --> 00:00:25,520
+sorun
+
+9
+00:00:27,340 --> 00:00:30,195
+la uğraştığınız ve temel konuya gerçekten ulaşmadan yalnızca semptomları ele aldığınızı hissettiğiniz bir durumda buldunuz mu?
+
+10
+00:00:30,195 --> 00:00:32,705
+Problem çözmenin stresli dünyasında,
+
+11
+00:00:34,960 --> 00:00:38,270
+kök sorunları çözmek yerine semptomları tedavi etmeye kapılmak kolaydır.
+
+12
+00:00:38,270 --> 00:00:41,370
+Ancak karmaşık bir problemi çözmeye çalışırken, neyin
+
+13
+00:00:41,370 --> 00:00:44,980
+önemli olanın arkasındaki nedenini anlayın.
+
+14
+00:00:44,980 --> 00:00:46,560
+Bu videoda, temel
+
+15
+00:00:46,560 --> 00:00:49,420
+neden analiz sürecini
+
+16
+00:00:49,420 --> 00:00:52,080
+ve problem tanımlama tekniklerinden biri olan
+
+17
+00:00:52,080 --> 00:00:53,650
+beş neden keşfedeceksiniz.
+
+18
+00:00:53,650 --> 00:00:55,760
+Daha
+
+19
+00:01:00,580 --> 00:01:03,600
+etkili ve kalıcı bir çözüm sunmak için bir sorunun daha derin katmanlarını ortaya çıkarmanıza ve yüzey düzeyinde düzeltmelerin ötesine geçmenize nasıl yardımcı olabileceklerini keşfedeceksiniz. Z@@
+
+20
+00:01:03,600 --> 00:01:06,060
+or bir
+
+21
+00:01:07,880 --> 00:01:10,000
+zorlukla karşılaşan küçük ama başarılı bir şirketin gerçek hayattan bir örneğine bakalım.
+
+22
+00:01:10,000 --> 00:01:11,860
+Satışları azalıyordu.
+
+23
+00:01:11,860 --> 00:01:15,380
+Satış ekibi hedeflere ulaşmak için yorulmadan çalıştı.
+
+24
+00:01:15,380 --> 00:01:17,700
+Onlara ekstra ikramiyeler,
+
+25
+00:01:17,700 --> 00:01:21,260
+ek satış eğitimi ve günlük motivasyon görüşmeleri teklif edildi.
+
+26
+00:01:21,260 --> 00:01:24,735
+Yine de satış rakamları düşmeye devam etti.
+
+27
+00:01:24,735 --> 00:01:28,730
+Yönetim şaşkına döndü ve panik başlamaya başladı.
+
+28
+00:01:28,730 --> 00:01:32,250
+Acil bir toplantıda, CEO Jane, sorunun
+
+29
+00:01:34,230 --> 00:01:36,430
+ne olduğunu tahmin etmeye çalışmak yerine,
+
+30
+00:01:41,130 --> 00:01:43,970
+satış düşüşünün arkasındaki nedenleri ortaya çıkarmak için denenmiş ve güvenilir kök neden analizi tekniğini kullanmanın daha iyi olacağına karar verdi.
+
+31
+00:01:43,970 --> 00:01:46,330
+Jane'in bundan sonra ne yaptığını kontrol etmeden önce,
+
+32
+00:01:48,090 --> 00:01:50,565
+kök neden analizinin veya RCA'nın özünü anlayalım.
+
+33
+00:01:50,565 --> 00:01:54,730
+Özünde RCA,
+
+34
+00:01:56,030 --> 00:01:59,205
+sadece semptomlara bakmak yerine bir sorunun altında yatan nedenlerini bulmak için kullanılan yapılandırılmış bir yöntemdir.
+
+35
+00:01:59,205 --> 00:02:02,500
+Bir sorunun katmanlarını soymayı,
+
+36
+00:02:02,500 --> 00:02:04,640
+katkıda bulunan faktörleri belirlemeyi
+
+37
+00:02:04,640 --> 00:02:06,380
+ve sorunun var olmasının
+
+38
+00:02:06,380 --> 00:02:09,365
+temel nedeni olan kök nedene ulaşmayı içerir.
+
+39
+00:02:09,365 --> 00:02:11,360
+Jane'in hikayesine geri dönelim.
+
+40
+00:02:11,360 --> 00:02:14,300
+Jane,
+
+41
+00:02:14,300 --> 00:02:17,520
+satış,
+
+42
+00:02:17,520 --> 00:02:21,000
+pazarlama, müşteri hizmetleri ve ürün geliştirme personelini kullanarak içgörüler sağlamak için çeşitli bir ekip oluşturdu.
+
+43
+00:02:21,000 --> 00:02:24,405
+Her üye masaya benzersiz bir bakış açısı getirdi.
+
+44
+00:02:24,405 --> 00:02:26,785
+Beyaz tahtalar, yapışkan notlar
+
+45
+00:02:26,785 --> 00:02:29,010
+ve davayı çözme kararlılığıyla donanmış olarak,
+
+46
+00:02:29,010 --> 00:02:32,190
+temel neden analizi yolculuklarına başladılar.
+
+47
+00:02:32,190 --> 00:02:33,790
+Ekip,
+
+48
+00:02:33,790 --> 00:02:36,510
+sorunu açıkça tanımlayarak başladı; azalmış satışlar.
+
+49
+00:02:36,510 --> 00:02:38,590
+Ancak, nedenlerle ilgili sonuçlara
+
+50
+00:02:38,590 --> 00:02:40,930
+atlamaktan kaçındılar.
+
+51
+00:02:40,930 --> 00:02:42,650
+Bunun yerine,
+
+52
+00:02:44,730 --> 00:02:46,950
+birçok farklı kaynaktan gerçekleri ve içgörüleri toplamaya odaklandılar ve
+
+53
+00:02:46,950 --> 00:02:50,160
+ünlü beş neden sorusunu sormaya başladılar.
+
+54
+00:02:50,160 --> 00:02:52,065
+Satışlar neden düşüyor?
+
+55
+00:02:52,065 --> 00:02:54,950
+Çünkü müşteriler eskisinden daha az satın alıyor.
+
+56
+00:02:54,950 --> 00:02:57,270
+Müşteriler Neden Daha Az Satın Alıyor?
+
+57
+00:02:57,270 --> 00:03:00,195
+Çünkü ürün kalitesi düştü.
+
+58
+00:03:00,195 --> 00:03:02,020
+Malzemelerdeki değişiklik
+
+59
+00:03:02,020 --> 00:03:05,220
+nedeniyle ürün kalitesi neden düştü?
+
+60
+00:03:05,220 --> 00:03:07,440
+Malzemeler neden değişti?
+
+61
+00:03:07,440 --> 00:03:11,265
+Çünkü fiyatlar son altı ayda keskin bir şekilde arttı.
+
+62
+00:03:11,265 --> 00:03:14,070
+Malzeme fiyatları neden arttı?
+
+63
+00:03:14,070 --> 00:03:17,740
+Çünkü ödeme koşullarımızı 90 güne kadar uzattık.
+
+64
+00:03:17,740 --> 00:03:19,920
+Ekibin neden
+
+65
+00:03:19,920 --> 00:03:22,840
+temel bir sorunu ortaya çıkardığını defalarca sor
+
+66
+00:03:22,840 --> 00:03:25,420
+arak: Üretim malzemelerindeki son bir
+
+67
+00:03:25,420 --> 00:03:28,200
+değişiklik ürün kalitesini olumsuz etkiledi.
+
+68
+00:03:28,200 --> 00:03:30,340
+Ekip,
+
+69
+00:03:30,340 --> 00:03:32,490
+üretim malzemelerindeki değişikliğin etkisini daha da araştırdı.
+
+70
+00:03:32,490 --> 00:03:34,880
+Yeni malzemelerin
+
+71
+00:03:34,880 --> 00:03:38,400
+uygun maliyetli olmasına rağmen
+
+72
+00:03:38,400 --> 00:03:40,480
+sadık müşterilerinin beklediği kalite standartlarını karşılamadığını keşfettiler.
+
+73
+00:03:40,480 --> 00:03:43,520
+Satışlardaki düşüşe katkıda bulunan bir faktördü.
+
+74
+00:03:43,520 --> 00:03:45,540
+Ancak daha fazla araştırma yaparak, neden
+
+75
+00:03:45,540 --> 00:03:47,380
+in arkasındaki nedeni buld
+
+76
+00:03:47,380 --> 00:03:49,610
+ular. Bir domino etkisi.
+
+77
+00:03:49,610 --> 00:03:51,720
+Daha uzun ödeme koşullarının müzakere edilmesi,
+
+78
+00:03:51,720 --> 00:03:54,280
+malzeme fiyatlarında keskin bir artışa neden oldu,
+
+79
+00:03:54,280 --> 00:03:55,760
+bu da
+
+80
+00:03:55,760 --> 00:03:58,520
+kar marjlarını korumak için ürün malzemelerinde bir değişikliğe yol açtı,
+
+81
+00:03:58,520 --> 00:04:01,040
+bu da ürün kalitesinde bir düşüşe
+
+82
+00:04:01,040 --> 00:04:03,100
+yol açtı ve bu da satışlarda düşüşe yol açtı.
+
+83
+00:04:03,100 --> 00:04:05,600
+Beş neden
+
+84
+00:04:05,600 --> 00:04:07,220
+tekniği aracılığıyla kök maliyet analizinin uygulanması, azalan
+
+85
+00:04:07,220 --> 00:04:10,620
+satışlarının arkasındaki gerçek nedeni ortaya çıkardı.
+
+86
+00:04:10,620 --> 00:04:12,800
+Pazarlama çabalarının eksikliği
+
+87
+00:04:12,800 --> 00:04:15,085
+veya tüketici tercihlerinde ani bir değişim
+
+88
+00:04:15,085 --> 00:04:16,620
+değildi,
+
+89
+00:04:16,620 --> 00:04:19,550
+üretim sürecindeki ürün kalitesini etkileyen somut konuydu.
+
+90
+00:04:19,550 --> 00:04:21,820
+Sorunun temel nedenini
+
+91
+00:04:21,820 --> 00:04:24,060
+ve katkıda bulunan faktörleri belirledikten sonra
+
+92
+00:04:24,060 --> 00:04:27,220
+ekip, pratik bir çözüm önerebilir.
+
+93
+00:04:27,220 --> 00:04:30,560
+Önceki üretim malzemesine geri dönmek ve
+
+94
+00:04:30,560 --> 00:04:32,820
+daha kısa ödeme koşulları için indirim almak
+
+95
+00:04:32,820 --> 00:04:35,100
+veya alternatif tedarikçiler aramak için.
+
+96
+00:04:35,100 --> 00:04:37,980
+Sonuç olarak, ürün kalitesi artacak,
+
+97
+00:04:37,980 --> 00:04:40,060
+müşteri memnuniyeti artacak
+
+98
+00:04:40,060 --> 00:04:43,410
+ve ürün satışları bir kez daha yükselmeye başlayacaktı.
+
+99
+00:04:43,410 --> 00:04:46,500
+Jane'in hikayesinden önemli çıkarımlar nelerdir?
+
+100
+00:04:46,500 --> 00:04:48,620
+Semptomlara odaklanmak yerine,
+
+101
+00:04:48,620 --> 00:04:51,160
+kök neden analizi ekibi sorunun
+
+102
+00:04:51,160 --> 00:04:54,570
+temel nedenini tanımlama ve ele alma konusunda güçlendirdi.
+
+103
+00:04:54,570 --> 00:04:57,400
+Fonksiyonlar arası işbirliği, kon
+
+104
+00:04:57,400 --> 00:04:58,800
+uyu
+
+105
+00:04:58,800 --> 00:05:00,440
+birçok farklı perspektiften incelemelerine
+
+106
+00:05:00,440 --> 00:05:03,140
+ve hiçbir şeyin göz ardı edilmemesini sağlamalarına izin verdi. E@@
+
+107
+00:05:03,140 --> 00:05:05,880
+kip, varsayımlara ve tahminlere güvenmek yerine, sor
+
+108
+00:05:05,880 --> 00:05:07,960
+unun temel neden
+
+109
+00:05:07,960 --> 00:05:10,280
+ini belirlem
+
+110
+00:05:10,280 --> 00:05:11,760
+ede çok önemli olan üretim malzemeleri değişikliği hakkında önemli
+
+111
+00:05:11,760 --> 00:05:14,370
+veriler topladı.
+
+112
+00:05:14,370 --> 00:05:17,860
+Azalan satışların hikayesi bize
+
+113
+00:05:17,860 --> 00:05:21,520
+kök neden analizinin gücünü ve beş neden tekniğini gösterdi.
+
+114
+00:05:21,520 --> 00:05:24,640
+Kendi hayatımızda, hem kişisel hem de profesyonel olarak,
+
+115
+00:05:26,460 --> 00:05:28,820
+zorluklarımızın arkasındaki nedenleri anlamak,
+
+116
+00:05:28,820 --> 00:05:30,480
+hikayenin dibine inmenin ve
+
+117
+00:05:30,480 --> 00:05:33,900
+etkili ve kalıcı çözümlerin kilidini açmanın anahtarı olabilir.

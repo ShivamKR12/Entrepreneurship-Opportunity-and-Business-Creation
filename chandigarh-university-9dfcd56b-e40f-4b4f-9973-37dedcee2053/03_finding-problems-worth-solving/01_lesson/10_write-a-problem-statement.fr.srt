@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+La rédaction d'un énoncé du problème vous aide à
+
+2
+00:00:02,400 --> 00:00:04,740
+rassembler les principaux éléments du problème
+
+3
+00:00:04,740 --> 00:00:06,074
+et à fournir une
+
+4
+00:00:06,074 --> 00:00:08,175
+description concise et précise du problème.
+
+5
+00:00:08,175 --> 00:00:09,780
+Pour énoncer un problème,
+
+6
+00:00:09,780 --> 00:00:12,840
+vous devez inclure des informations clés sur qui,
+
+7
+00:00:12,840 --> 00:00:15,705
+quand, où et quoi de la situation,
+
+8
+00:00:15,705 --> 00:00:18,420
+et omettre les causes de la situation,
+
+9
+00:00:18,420 --> 00:00:20,235
+telles que le pourquoi et le comment,
+
+10
+00:00:20,235 --> 00:00:22,980
+et ne pas prévoir de solutions car il est trop tôt dans
+
+11
+00:00:22,980 --> 00:00:26,130
+le processus pour commencer à identifier des solutions potentielles.
+
+12
+00:00:26,130 --> 00:00:28,260
+Cette technique agile vous aide à
+
+13
+00:00:28,260 --> 00:00:30,975
+définir clairement ce que vous voulez atteindre.
+
+14
+00:00:30,975 --> 00:00:34,120
+Examinons quelques énoncés de problèmes.

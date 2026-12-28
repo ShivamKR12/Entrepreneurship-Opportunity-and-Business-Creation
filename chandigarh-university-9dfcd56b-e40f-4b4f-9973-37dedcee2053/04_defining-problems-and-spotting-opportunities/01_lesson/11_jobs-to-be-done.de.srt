@@ -1,0 +1,319 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done ist ein anderer Ansatz, den Sie
+
+2
+00:00:05,070 --> 00:00:09,315
+im Gegensatz oder als Ergänzung zur Gap Analysis verwenden können.
+
+3
+00:00:09,315 --> 00:00:13,080
+Dies ist ein ergebnisorientierter Innovationsansatz
+
+4
+00:00:13,080 --> 00:00:14,880
+, der anhand von Wichtigkeit und
+
+5
+00:00:14,880 --> 00:00:17,430
+Zufriedenheit Chancen quantifiziert, ähnlich wie bei der
+
+6
+00:00:17,430 --> 00:00:18,900
+Gap-Analyse, jedoch aus
+
+7
+00:00:18,900 --> 00:00:20,485
+einer etwas anderen Perspektive.
+
+8
+00:00:20,485 --> 00:00:22,560
+Hier ist die Rechnung so,
+
+9
+00:00:22,560 --> 00:00:24,690
+dass Sie diesen wichtigen Wert nehmen und dann
+
+10
+00:00:24,690 --> 00:00:26,250
+das Maximum aus
+
+11
+00:00:26,250 --> 00:00:29,655
+Wichtigkeit minus Zufriedenheit oder 0 hinzufügen würden,
+
+12
+00:00:29,655 --> 00:00:31,930
+je nachdem, welcher dieser Faktoren höher ist,
+
+13
+00:00:31,930 --> 00:00:34,725
+und das ergibt einen Chancenwert.
+
+14
+00:00:34,725 --> 00:00:39,290
+Was das bewirkt, ist, dass Sie das Gefühl haben, eine Bewertung zu erhalten.
+
+15
+00:00:39,290 --> 00:00:40,970
+Sie können
+
+16
+00:00:40,970 --> 00:00:43,130
+beispielsweise 0-10 für jede Bewertung verwenden.
+
+17
+00:00:43,130 --> 00:00:47,105
+Von dort aus können Sie den
+
+18
+00:00:50,240 --> 00:00:51,320
+verschiedenen Merkmalen oder
+
+19
+00:00:51,320 --> 00:00:52,835
+Funktionen, die Sie in Betracht ziehen, mithilfe dieser Formel eine Punktzahl zuweisen.
+
+20
+00:00:52,835 --> 00:00:54,805
+Höhere Punktzahlen sind besser.
+
+21
+00:00:54,805 --> 00:00:56,570
+Sie können weiter
+
+22
+00:00:56,570 --> 00:00:58,730
+unterscheiden, welche Funktionen Sie möglicherweise
+
+23
+00:00:58,730 --> 00:01:00,830
+priorisieren möchten oder welche Vorteile Sie
+
+24
+00:01:00,830 --> 00:01:03,860
+im Vergleich zu anderen hervorheben möchten.
+
+25
+00:01:03,860 --> 00:01:07,145
+In dieser Definition von Jobs to be Done
+
+26
+00:01:07,145 --> 00:01:10,275
+sehen wir hier die Methodik,
+
+27
+00:01:10,275 --> 00:01:11,970
+die Art und Weise, wie Sie Kunden betrachten können
+
+28
+00:01:11,970 --> 00:01:13,695
+und warum sie Produkte kaufen.
+
+29
+00:01:13,695 --> 00:01:15,120
+Was ist der Zweck?
+
+30
+00:01:15,120 --> 00:01:16,940
+Was ist die Aufgabe oder der Job
+
+31
+00:01:16,940 --> 00:01:19,195
+, den das Produkt für Sie erledigen soll?
+
+32
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen hat auch
+
+33
+00:01:21,140 --> 00:01:22,520
+einige Arbeiten in diesem Bereich geleistet und
+
+34
+00:01:22,520 --> 00:01:25,700
+diesen Ansatz von Jobs to be Done gefördert.
+
+35
+00:01:25,700 --> 00:01:28,445
+Es geht nicht nur darum, ob Sie einen Slide Advancer
+
+36
+00:01:28,445 --> 00:01:31,625
+oder einen Clicker benötigen, es ist nun gut, warum brauchen Sie ihn
+
+37
+00:01:31,625 --> 00:01:33,125
+und wofür werden Sie ihn verwenden
+
+38
+00:01:33,125 --> 00:01:35,330
+und was ist der Vorteil und der Zweck,
+
+39
+00:01:35,330 --> 00:01:36,470
+und welche Merkmale und
+
+40
+00:01:36,470 --> 00:01:38,510
+Funktionen sind Ihnen dabei wichtig?
+
+41
+00:01:38,510 --> 00:01:41,850
+Auch hier ist es eine andere Art, über das Warum nachzudenken.
+
+42
+00:01:42,620 --> 00:01:47,435
+Sind die Ergebnisse den Kundenbedürfnissen oder -vorteilen überlegen?
+
+43
+00:01:47,435 --> 00:01:51,320
+Wahrscheinlich. Wenn man an Kunden denkt,
+
+44
+00:01:51,320 --> 00:01:53,060
+sind sie oft vielleicht etwas
+
+45
+00:01:53,060 --> 00:01:56,710
+zweideutig oder ungenau in der Sprache, die sie wählen,
+
+46
+00:01:56,710 --> 00:01:58,505
+und was wir
+
+47
+00:01:58,505 --> 00:02:00,710
+bei unserer Arbeit im Produktmanagement anerkennen wollen,
+
+48
+00:02:00,710 --> 00:02:02,750
+ist, dass wir verstehen müssen, wie wir uns von
+
+49
+00:02:02,750 --> 00:02:05,465
+anderen unterscheiden können, und uns ein bisschen damit auseinandersetzen müssen.
+
+50
+00:02:05,465 --> 00:02:08,090
+Auf diese Weise können wir helfen, diese Bedürfnisse zu definieren,
+
+51
+00:02:08,090 --> 00:02:10,405
+indem wir den Job selbst besser verstehen,
+
+52
+00:02:10,405 --> 00:02:13,430
+und warum möchten Sie die Sache tun?
+
+53
+00:02:13,660 --> 00:02:18,245
+Ein kurzes Zitat, das ich hier mit Ihnen lesen werde
+
+54
+00:02:18,245 --> 00:02:21,860
+: „Wenn Sie zum ersten Mal versuchen, ein Problem zu lösen,
+
+55
+00:02:21,860 --> 00:02:25,220
+sind die ersten Lösungen, die Sie finden, sehr komplex,
+
+56
+00:02:25,220 --> 00:02:26,990
+und die meisten Leute hören dort auf.
+
+57
+00:02:26,990 --> 00:02:28,580
+Aber wenn Sie weitermachen
+
+58
+00:02:28,580 --> 00:02:30,095
+und mit dem Problem leben
+
+59
+00:02:30,095 --> 00:02:32,480
+und mehr Schichten von der Zwiebel schälen,
+
+60
+00:02:32,480 --> 00:02:35,060
+können Sie oft zu
+
+61
+00:02:35,060 --> 00:02:37,625
+sehr eleganten und einfachen Lösungen kommen.
+
+62
+00:02:37,625 --> 00:02:39,800
+Die meisten Menschen investieren einfach nicht die
+
+63
+00:02:39,800 --> 00:02:42,715
+Zeit oder Energie, um dorthin zu gelangen.“
+
+64
+00:02:42,715 --> 00:02:45,410
+Ich gebe Ihnen einen Moment, um über
+
+65
+00:02:45,410 --> 00:02:48,650
+die Person nachzudenken, für die Sie das halten könnten,
+
+66
+00:02:48,650 --> 00:02:52,630
+oder vielleicht über das Unternehmen, das Ihnen einfällt
+
+67
+00:02:52,630 --> 00:02:58,910
+, das elegante und einfache Produkte liefert.
+
+68
+00:02:58,910 --> 00:03:04,470
+Das löst zwingende Probleme und macht es gut.
+
+69
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, der Gründer von Apple,
+
+70
+00:03:09,305 --> 00:03:12,680
+ist es, dem dieses Zitat zugeschrieben wird.
+
+71
+00:03:12,680 --> 00:03:14,630
+Denken Sie noch einmal ein wenig darüber
+
+72
+00:03:14,630 --> 00:03:16,745
+nach, was dafür nötig sein wird?
+
+73
+00:03:16,745 --> 00:03:18,320
+Wie viel Mühe sind Sie bereit zu
+
+74
+00:03:18,320 --> 00:03:20,530
+investieren, um zu verstehen, warum
+
+75
+00:03:20,530 --> 00:03:23,090
+und wie Sie die
+
+76
+00:03:23,090 --> 00:03:25,975
+Mindestanzahl an Funktionen erhalten, die Sie möglicherweise benötigen, um dieses Problem zu lösen?
+
+77
+00:03:25,975 --> 00:03:29,460
+Machen Sie es einfach, es zu entwerfen und
+
+78
+00:03:29,460 --> 00:03:32,280
+benutzerfreundlicher zu machen, damit die
+
+79
+00:03:32,280 --> 00:03:34,195
+Leute es vielleicht erwarten,
+
+80
+00:03:34,195 --> 00:03:38,010
+und leisten Sie gleichzeitig hervorragende Arbeit bei der Lösung dieses Problems.

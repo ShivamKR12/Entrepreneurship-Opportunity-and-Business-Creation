@@ -1,0 +1,511 @@
+1
+00:00:09,040 --> 00:00:10,145
+Salom, o'rganuvchilar. U@@
+
+2
+00:00:10,145 --> 00:00:14,785
+mid qilamanki, hozirga kelib miyangiz chuqurlashdi va ba'zi g'oyalarni keltirib chiqar
+
+3
+00:00:14,785 --> 00:00:19,090
+di, atrofingizdagi dunyoga qarab, yaqin atrofingizga qarab, o'zin
+
+4
+00:00:19,090 --> 00:00:21,529
+gizning o'simliklar ro'yxatlarini yaratdi va boshqalar.
+
+5
+00:00:21,529 --> 00:00:26,464
+Shunday qilib, ushbu modulda men
+
+6
+00:00:26,464 --> 00:00:30,653
+innovatsiya va tadbirkorlikning ushbu kontekstida ishlatiladigan uchta so'z orasidagi aloqani chizishga yordam beraman.
+
+7
+00:00:30,653 --> 00:00:34,350
+Biz ijod so'zini ishlatamiz, ixtiro bor, yangilik bor,
+
+8
+00:00:34,350 --> 00:00:35,949
+tadbirkorlik bor.
+
+9
+00:00:35,949 --> 00:00:38,645
+Shunday qilib, keling, unga chuqur sho'ng'iylik.
+
+10
+00:00:38,645 --> 00:00:40,048
+Bu Piter Druckerdan, u
+
+11
+00:00:40,048 --> 00:00:44,005
+innovatsiya Tadbirkorning o'ziga xos vositasi ekanligini aytadi.
+
+12
+00:00:44,005 --> 00:00:48,915
+Va birinchi navbatda sizni sezishingizni istagan narsa shundaki, to'g'ri chiziq mavjud bo'lsa-da, do
+
+13
+00:00:48,915 --> 00:00:54,459
+iralar nima masala, ya'ni siz doimo iteratsiya qilyapsiz degan ma'noni anglatadi.
+
+14
+00:00:54,459 --> 00:00:57,380
+Ba'zida siz tushunchadan boshlamaysiz, lekin
+
+15
+00:00:57,380 --> 00:01:00,507
+siz muammodan boshlaysiz va keyin tushunchaga kirasiz.
+
+16
+00:01:00,507 --> 00:01:02,765
+Masalan, Britaniya kunlarimdan boshlab
+
+17
+00:01:02,765 --> 00:01:05,867
+men Britannia kompaniyasining marketing bo'yicha bosh xodimi edim.
+
+18
+00:01:05,867 --> 00:01:11,011
+Biz hal qilmoqchi bo'lgan muammolardan biri bolalar uchun ovqatlanish edi.
+
+19
+00:01:11,011 --> 00:01:13,419
+Bu muammo sifatida yaxshi tushunilgan.
+
+20
+00:01:13,419 --> 00:01:15,059
+Va bu muammoni qanday hal qilasiz?
+
+21
+00:01:15,059 --> 00:01:18,861
+Ularga juda sog'lom ovqat berish yoki oqsilga boy oziq-ovqat berish yoki ularga nima bo'lishidan
+
+22
+00:01:18,861 --> 00:01:20,409
+qat'iy nazar berish orqali.
+
+23
+00:01:20,409 --> 00:01:25,295
+Va bunda bir iste'molchidan o'rgangan tushunchalarimdan
+
+24
+00:01:25,295 --> 00:01:28,985
+biri va u ayol men, uning yuzini hech qachon unutmayman.
+
+25
+00:01:28,985 --> 00:01:35,305
+Bu Uttar Pradesh shtatidagi qishloqda edi va u menga, bu bingo kabi edi, dedi.
+
+26
+00:01:35,305 --> 00:01:40,327
+Bu Eureka kabi edi, mening Eureka lahzasi, agar men buni shunday deb atay olsam,
+
+27
+00:01:40,327 --> 00:01:46,121
+chunki u mening yosh bolalarimni boqish uchun eng qiyin harakat qila olaman deydi.
+
+28
+00:01:46,121 --> 00:01:49,363
+Yaxshi oziq-ovqat, sog'lom oziq-ovqat, u hatto
+
+29
+00:01:49,363 --> 00:01:50,935
+bu nuqtada xarajat yoki narx haqida gapirmagan edi.
+
+30
+00:01:50,935 --> 00:01:56,143
+U aytayotgan edi, men bolamni majburlab boqishga harakat qilishim mumkin, lekin majburiy ovqatlanish hech qachon ishlamaydi.
+
+31
+00:01:56,143 --> 00:01:58,567
+Ular haqiqatan ham uni eyishni xohlashlari kerak.
+
+32
+00:01:58,567 --> 00:02:00,455
+Va bu so'zma-so'z.
+
+33
+00:02:00,455 --> 00:02:04,731
+Shunday qilib, sizning mijozlaringiz yoki manfaatdor tomonlaringiz bilan uchrashganingizda,
+
+34
+00:02:04,731 --> 00:02:08,591
+umid qilamanki, barchangizda shunday aha lahzasi bor.
+
+35
+00:02:08,591 --> 00:02:10,319
+Xo'sh, bu tushuncha bizga nima dedi?
+
+36
+00:02:10,319 --> 00:02:15,453
+Bu tushuncha bizga bizning yechimimiz mazali va sog'lom bo'lishi kerakligini aytdi.
+
+37
+00:02:19,482 --> 00:02:22,437
+Aytmoqchimanki, bu dunyodagi eng oddiy narsa temir qo'yish kabi tuyuladi yoki biz pechenyelarimizga temir solayotgan edik va menga ishoning
+
+38
+00:02:22,437 --> 00:02:27,189
+, ular umuman yaxshi ta'mga ega emasdi, chunki temir bilan ishlash uchun metall materialdir.
+
+39
+00:02:27,189 --> 00:02:28,957
+Biz 16 ta sinovdan o'tdik. Temir
+
+40
+00:02:28,957 --> 00:02:35,533
+birikmasini to'g'ri olish uchun emas, temir sulfat, temir fumarat. U@@
+
+41
+00:02:35,533 --> 00:02:40,111
+mid qilamanki, men ularni to'g'ri olishyapman, lekin shunchaki og'iz o'ng his olish haqida.
+
+42
+00:02:40,111 --> 00:02:46,575
+Shunday qilib, sizning yechimingiz siz bilan ishlashni tanlagan tushunchaga javob berishi kerak. Mu@@
+
+43
+00:02:46,575 --> 00:02:50,304
+ammo bir xil, bu bolalar ovqatlanishi,
+
+44
+00:02:50,304 --> 00:02:55,420
+biz bilan ishlashni tanlagan tushuncha, hatto pechene va pechene kabi atirlar ham maz
+
+45
+00:02:55,420 --> 00:03:01,415
+ali tarzda bo'lsa-da, ovqatlanishni ta'minlashda onalarga yordam berishi kerak edi.
+
+46
+00:03:01,415 --> 00:03:02,783
+Shunday qilib, bu bizning yechimimiz edi.
+
+47
+00:03:02,783 --> 00:03:05,551
+Bularning barchasini keyinchalik qayta tiklash juda oson.
+
+48
+00:03:05,551 --> 00:03:10,487
+Lekin men zakovat sifatida olgan o'sha bitta so'z yoki bu bitta satr eng muhimi edi.
+
+49
+00:03:10,487 --> 00:03:14,113
+Va keyin biznes modeli, bu kimga sotish, qaerga sotish,
+
+50
+00:03:14,113 --> 00:03:17,119
+qanday narxda sotish, qaerda ishlab chiqarish, bularning barchasi haqida.
+
+51
+00:03:17,119 --> 00:03:21,390
+Lekin siz bir tushunchadan boshlashingiz va muammoga kirishingiz va yechimni loyihalashingiz
+
+52
+00:03:21,390 --> 00:03:25,663
+mumkin yoki siz muammodan boshlashingiz, tushunchaga kirishingiz va keyin yechimga kirishingiz mumkin.
+
+53
+00:03:25,663 --> 00:03:30,551
+Shunday qilib, men uchun ushbu innovatsiya jarayonining iterativligi muhim ahamiyatga ega.
+
+54
+00:03:30,551 --> 00:03:36,367
+Men sinfda yana bir misolni ishlataman, bu Velcro haqida, kamtar Velcro haqida.
+
+55
+00:03:36,367 --> 00:03:38,431
+Boshlash juda kamtar emas edi.
+
+56
+00:03:38,431 --> 00:03:44,415
+Velcro kosmik tadqiqotlardan kelib chiqqan va u astronavt kiyimlari uchun ishlatilgan.
+
+57
+00:03:44,415 --> 00:03:47,159
+Ammo bugungi kunda biz hamma narsa uchun Velcrodan foydalanamiz.
+
+58
+00:03:47,159 --> 00:03:48,751
+Shunday qilib, yechim mavjud edi.
+
+59
+00:03:48,751 --> 00:03:50,543
+Velcro mavjud edi.
+
+60
+00:03:50,543 --> 00:03:53,087
+U erdan biz bordik va foydalanish holatlarini qidirdik.
+
+61
+00:03:53,087 --> 00:03:56,167
+Ushbu Velcro boshqa qanday foydalanish holatlariga murojaat qilishi mumkin?
+
+62
+00:03:56,167 --> 00:03:59,079
+Va men kiygan sandallarda bor.
+
+63
+00:03:59,079 --> 00:04:04,058
+Bizda u sumkalarimizda bor, qo'l soatlari belbog'larida bor va
+
+64
+00:04:04,058 --> 00:04:05,665
+boshqalar va boshqalar.
+
+65
+00:04:05,665 --> 00:04:08,977
+Shunday qilib, bu erda muammoni qidiradigan yechim bor edi.
+
+66
+00:04:08,977 --> 00:04:10,977
+Qayerdan boshlashingiz muhim emas.
+
+67
+00:04:10,977 --> 00:04:15,547
+Muhimi shundaki, siz buni
+
+68
+00:04:15,547 --> 00:04:19,585
+yaxshi Lego bloki kabi chertmaguncha takroriy ravishda rivojlantirishda davom etasiz.
+
+69
+00:04:19,585 --> 00:04:23,857
+Shunday qilib, ijod haqiqatan ham imkoniyatlarni kashf etishdan iborat.
+
+70
+00:04:23,857 --> 00:04:27,225
+Va bu jarayonning oxirida siz yangi fikrga ega bo'lasiz.
+
+71
+00:04:27,225 --> 00:04:30,777
+Innovatsiyada siz o'sha g'oya bilan ishlashni boshlay
+
+72
+00:04:30,777 --> 00:04:34,361
+siz va siz birinchi bo'lib kontseptsiyaning isboti deb ataladigan narsalarni yaratasiz.
+
+73
+00:04:34,361 --> 00:04:37,785
+Ammo innovatsiya bosqichining chiqishi haqiqatan ham prototipdir.
+
+74
+00:04:37,785 --> 00:04:40,564
+Prototip oxirgi mahsulotga o'xshamaydi,
+
+75
+00:04:40,564 --> 00:04:43,025
+lekin u oxirgi mahsulot kabi ishlaydi.
+
+76
+00:04:43,025 --> 00:04:46,406
+Tadbirkorlikda esa siz imkoniyatdan foydalan
+
+77
+00:04:46,406 --> 00:04:48,681
+asiz, bozorda qiymat yaratasiz.
+
+78
+00:04:48,681 --> 00:04:53,658
+Va bu erda chiqish tayyor mahsulot bo'lib, ishlab chiqarilgan mahsulot yoki tay
+
+79
+00:04:53,658 --> 00:04:57,623
+yor mahsulot yoki xizmatga o'xshaydi va u bozorga ketdi va
+
+80
+00:04:57,623 --> 00:05:00,549
+odamlar buni sotib olish uchun pul qo'yishmoqda.
+
+81
+00:05:00,549 --> 00:05:04,005
+Demak, ijodkorlik, innovatsiya, tadbirkorlik, yana uni
+
+82
+00:05:04,005 --> 00:05:07,781
+iterativ, tsiklik tarzda qurishni istagan bo'lardim.
+
+83
+00:05:07,781 --> 00:05:11,133
+Ammo ijod san'at va chizmachilik haqida emas, iltimos, tushuning.
+
+84
+00:05:11,133 --> 00:05:14,525
+Gap g'oyalarni yaratish, tendentsiyani aniqlash haqida.
+
+85
+00:05:14,525 --> 00:05:18,725
+Va chiqish, bu slaydda yozilgan kabi, bu yangi g'oyalardir.
+
+86
+00:05:18,725 --> 00:05:20,973
+Xo'sh, innovatsiya nima qiladi?
+
+87
+00:05:20,973 --> 00:05:25,147
+Bu imkoniyatlarni ongli, maqsadga muvofiq izlashdir.
+
+88
+00:05:25,147 --> 00:05:28,155
+Bunga ikkita narsa kerak, ularning ikkalasi ham oson emas.
+
+89
+00:05:28,155 --> 00:05:33,129
+Biri - yaxshi fikrni yaratish haqidagi tasavvur, ikkinchisi esa bu
+
+90
+00:05:33,129 --> 00:05:37,531
+fikrni bozor, mahsulot yoki echimga aylantirish uchun qat'iyat.
+
+91
+00:05:37,531 --> 00:05:42,478
+Mening so'zlarim bilan aytg
+
+92
+00:05:42,478 --> 00:05:47,575
+anda, innovatsiya ixtiroga tengdir, bu sizning laboratoriyada qilasiz va ortiqcha asrab olishni yaratasiz, kimdir uni qabul qil
+
+93
+00:05:47,575 --> 00:05:51,825
+ganda, kimdir foydalansa, kimdir uni sotib olish uchun pul sarflaganda.
+
+94
+00:05:51,825 --> 00:05:56,340
+Shunday qilib, bizning
+
+95
+00:05:56,340 --> 00:06:00,457
+laboratoriyalarimizda sodir bo'ladigan ixtiroga ega bo'lish juda yoqimli, ammo bu foydali emas.
+
+96
+00:06:00,457 --> 00:06:05,241
+Bu yoqimli, biz u bilan qog'ozlar yozamiz, u bilan patent yaratamiz, lekin u
+
+97
+00:06:05,241 --> 00:06:10,537
+mijozlar majmui tomonidan qabul qilinganida faqat yangilikka aylanadi.
+
+98
+00:06:10,537 --> 00:06:13,784
+Shunday qilib, iltimos, esda tutingki, innovatsiya ixtiroga teng
+
+99
+00:06:13,784 --> 00:06:18,705
+dir, bu yaratilish ortiqcha qabul qilishdir, bu siz kimga sotayotganingiz tomonidan amalga oshiriladi.
+
+100
+00:06:18,705 --> 00:06:23,176
+Tadbirkorlik, bu erda eng muhimi bilish kerak bo'lgan bu uch so'z,
+
+101
+00:06:23,176 --> 00:06:26,841
+qaysi muammo, qaysi innovatsiya, va qaysi qadriyat.
+
+102
+00:06:26,841 --> 00:06:30,931
+Shunday qilib, siz muammoni aniqladingiz, imkoniyatni aniqlad
+
+103
+00:06:30,931 --> 00:06:35,697
+ingiz, muammoni hal qilish yoki imkoniyatni hal qilish uchun fikr keldingiz.
+
+104
+00:06:35,697 --> 00:06:40,301
+Siz mahsulotni yoki echimni ishlab chiqish uchun innovatsiya jarayonidan foydalangan
+
+105
+00:06:40,301 --> 00:06:43,041
+siz va uni qiymat yaratish uchun amalga oshirdingiz.
+
+106
+00:06:43,041 --> 00:06:45,807
+Mijoz undan qiymat oladi.
+
+107
+00:06:45,807 --> 00:06:50,023
+Foydalanadigan har qanday mahsulotni va hayotingizga qanday qiymat olib kelishini o'ylab ko'ring.
+
+108
+00:06:50,023 --> 00:06:54,536
+Va iltimos, sizga tadbirkor bo'lish,
+
+109
+00:06:54,536 --> 00:06:58,909
+muammoni aniqlash, innovatsion tarzda ishlash, yechim yaratish va yechimni
+
+110
+00:06:58,909 --> 00:07:02,223
+amalga oshirish uchun barcha uchta narsa kerakligini tushuning, shunda qiymat yaratiladi.
+
+111
+00:07:02,223 --> 00:07:05,583
+Tadbirkor - bu yangi ish qiladigan kishi.
+
+112
+00:07:05,583 --> 00:07:08,207
+Tadbirkorlik uchun zarur bo'lgan ikkita narsa.
+
+113
+00:07:08,207 --> 00:07:10,468
+Qimmatbaho imkoniyat va tash
+
+114
+00:07:10,468 --> 00:07:13,063
+abbuskor shaxs bo'lishi kerak.
+
+115
+00:07:13,063 --> 00:07:15,663
+Men sizga gapirganda o'ng qo'l tomonga qarayman,
+
+116
+00:07:15,663 --> 00:07:18,027
+bu tashabbuskor shaxs bo'lish haqida.
+
+117
+00:07:18,027 --> 00:07:21,739
+Sizga xavfni qabul qilish, ijodiy,
+
+118
+00:07:21,739 --> 00:07:26,755
+innovatsion, imkoniyatlarga qaratilgan, ehtirosli bo'lish haqida bo'lgan fikrlash kerak.
+
+119
+00:07:26,755 --> 00:07:31,158
+Va juda tez-tez odamlar bir
+
+120
+00:07:31,158 --> 00:07:35,683
+tadbirkor uchun etarli hech qachon on ehtiros tez bo'lishi ehtiros noto'g'ri tushunish.
+
+121
+00:07:35,683 --> 00:07:40,475
+Ehtiros va qat'iyat birlashganda faqat siz tadbirkor bo'lasiz.
+
+122
+00:07:40,475 --> 00:07:43,998
+Shunday qilib, sizga mahorat to'plami kerak va umid qilamizki, bu kurs sizga mahorat to'plamini yoki ma
+
+123
+00:07:43,998 --> 00:07:45,483
+horat to'plamining ba'zi bir qismini beradi.
+
+124
+00:07:45,483 --> 00:07:49,803
+Siz o'zingizning fikringizga muhtojsiz va sizga qarashingiz kerak va qat'iyat kerak.
+
+125
+00:07:49,803 --> 00:07:53,254
+Tadbirkor bo'lish orqali nimaga ega bo'lasiz, siz
+
+126
+00:07:53,254 --> 00:07:57,859
+o'zingiz uchun, xodimlaringiz uchun, aktsiyadorlaringiz uchun boylik yaratasiz va siz mustaqillikka erishasiz.
+
+127
+00:07:57,859 --> 00:08:00,870
+Shunday qilib, bu muhim tadbirkorlikdir.
+
+128
+00:08:00,870 --> 00:08:01,370
+[MUSIQA]

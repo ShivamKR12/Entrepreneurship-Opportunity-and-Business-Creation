@@ -1,0 +1,339 @@
+1
+00:00:00,290 --> 00:00:03,420
+Agora é a hora de apresentar
+
+2
+00:00:03,420 --> 00:00:05,565
+as suposições específicas que você está fazendo
+
+3
+00:00:05,565 --> 00:00:08,040
+sobre por que esse conceito específico
+
+4
+00:00:08,040 --> 00:00:10,590
+passa em cada um desses testes.
+
+5
+00:00:10,590 --> 00:00:12,870
+Talvez você ache que esse é um bom momento para voltar ao
+
+6
+00:00:12,870 --> 00:00:15,645
+resumo do projeto e aos critérios de design.
+
+7
+00:00:15,645 --> 00:00:17,880
+O resumo do design deve lembrá-lo
+
+8
+00:00:17,880 --> 00:00:20,670
+das metas organizacionais estratégicas
+
+9
+00:00:20,670 --> 00:00:22,080
+que você queria alcançar ao
+
+10
+00:00:22,080 --> 00:00:24,150
+iniciar essa jornada de inovação.
+
+11
+00:00:24,150 --> 00:00:27,840
+Os critérios de design contêm os elementos essenciais
+
+12
+00:00:27,840 --> 00:00:29,580
+que o conceito deve atender para
+
+13
+00:00:29,580 --> 00:00:31,650
+criar valor para seus usuários.
+
+14
+00:00:31,650 --> 00:00:33,570
+Isso se baseia em seu trabalho de descoberta,
+
+15
+00:00:33,570 --> 00:00:35,475
+relembre durante o que é.
+
+16
+00:00:35,475 --> 00:00:38,405
+Você quer ter certeza de que suas suposições relacionadas a
+
+17
+00:00:38,405 --> 00:00:41,330
+cada teste individual, aos
+
+18
+00:00:44,420 --> 00:00:49,225
+testes de valor, execução, escalabilidade e defensibilidade sejam tão explícitas e testáveis quanto você puder.
+
+19
+00:00:49,225 --> 00:00:52,130
+Agora, lembre-se de que essas suposições
+
+20
+00:00:52,130 --> 00:00:55,555
+giram em torno de um conjunto de suposições fundamentadas que você fez.
+
+21
+00:00:55,555 --> 00:00:59,220
+Com a incerteza, tudo o que podemos fazer é adivinhar,
+
+22
+00:00:59,220 --> 00:01:02,690
+então você adivinhou sobre suas principais partes interessadas e
+
+23
+00:01:02,690 --> 00:01:04,580
+clientes e por que acha que
+
+24
+00:01:04,580 --> 00:01:07,435
+esse conceito criará valor superior para eles.
+
+25
+00:01:07,435 --> 00:01:09,710
+Você fez algumas suposições fundamentadas sobre
+
+26
+00:01:09,710 --> 00:01:11,240
+sua organização e como
+
+27
+00:01:11,240 --> 00:01:13,310
+criará e fornecerá esse valor, além de
+
+28
+00:01:13,310 --> 00:01:15,200
+quais parceiros e
+
+29
+00:01:15,200 --> 00:01:18,160
+recursos precisará aproveitar.
+
+30
+00:01:18,160 --> 00:01:20,990
+Você fez algumas suposições mais fundamentadas
+
+31
+00:01:20,990 --> 00:01:22,370
+sobre a vantagem que
+
+32
+00:01:22,370 --> 00:01:24,110
+seu novo conceito tem em relação às
+
+33
+00:01:24,110 --> 00:01:26,930
+outras alternativas disponíveis para os usuários.
+
+34
+00:01:26,930 --> 00:01:29,390
+Quais outras organizações provavelmente serão
+
+35
+00:01:29,390 --> 00:01:32,080
+afetadas e como elas reagirão?
+
+36
+00:01:32,080 --> 00:01:35,120
+Eles são capazes de copiar suas ideias rapidamente
+
+37
+00:01:35,120 --> 00:01:38,015
+ou interferir com elas de outras formas?
+
+38
+00:01:38,015 --> 00:01:40,550
+Agora, neste ponto, você provavelmente criou
+
+39
+00:01:40,550 --> 00:01:43,415
+muito mais suposições do que você pode testar.
+
+40
+00:01:43,415 --> 00:01:46,850
+Agora, é importante destacar algumas dessas
+
+41
+00:01:46,850 --> 00:01:51,415
+suposições realmente decisivas por trás de sua ideia.
+
+42
+00:01:51,415 --> 00:01:54,530
+É extremamente importante
+
+43
+00:01:54,530 --> 00:01:56,425
+considerar o tempo em tudo isso.
+
+44
+00:01:56,425 --> 00:01:58,580
+Geralmente, os dois testes
+
+45
+00:01:58,580 --> 00:02:00,560
+que mais importam nos estágios iniciais
+
+46
+00:02:00,560 --> 00:02:04,610
+da inovação são o teste de valor e o teste de execução. O
+
+47
+00:02:04,610 --> 00:02:07,370
+dimensionamento e a sustentabilidade quase sempre
+
+48
+00:02:07,370 --> 00:02:10,600
+vêm mais tarde, à medida que você aprende mais sobre a nova oferta.
+
+49
+00:02:10,600 --> 00:02:12,215
+Como eu disse anteriormente, a
+
+50
+00:02:12,215 --> 00:02:15,295
+maioria dos novos conceitos falha no teste de valor,
+
+51
+00:02:15,295 --> 00:02:16,760
+então é aí que
+
+52
+00:02:16,760 --> 00:02:19,915
+sugerimos que você concentre seus primeiros experimentos.
+
+53
+00:02:19,915 --> 00:02:22,490
+Depois de reduzir suas suposições a
+
+54
+00:02:22,490 --> 00:02:24,635
+um número gerenciável agora para testes,
+
+55
+00:02:24,635 --> 00:02:26,420
+você
+
+56
+00:02:26,420 --> 00:02:29,030
+precisa descobrir quais são os dados necessários para testá-las
+
+57
+00:02:29,030 --> 00:02:31,640
+e onde encontrará esses dados.
+
+58
+00:02:31,640 --> 00:02:34,250
+Ao começar, é fundamental
+
+59
+00:02:34,250 --> 00:02:36,560
+pensar na aparência dos dados para
+
+60
+00:02:36,560 --> 00:02:41,665
+confirmar ou refutar sua hipótese.
+
+61
+00:02:41,665 --> 00:02:45,755
+Agora, considerando o quão obcecados por dados muitos de nós somos,
+
+62
+00:02:45,755 --> 00:02:49,490
+você pensaria que tudo isso seria muito fácil.
+
+63
+00:02:49,490 --> 00:02:51,830
+Bem, eu tenho que te avisar.
+
+64
+00:02:51,830 --> 00:02:53,945
+Essa tarefa acaba sendo
+
+65
+00:02:53,945 --> 00:02:57,195
+surpreendentemente difícil. Por que isso?
+
+66
+00:02:57,195 --> 00:03:00,470
+Bem, é porque a maioria de nós foi ensinada a pegar
+
+67
+00:03:00,470 --> 00:03:04,225
+as informações que alguém nos dá e trabalhar com elas.
+
+68
+00:03:04,225 --> 00:03:06,380
+Mas agora estamos pedindo que você
+
+69
+00:03:06,380 --> 00:03:08,765
+aja de forma baseada em hipóteses, o
+
+70
+00:03:08,765 --> 00:03:11,645
+que significa que estamos fazendo exatamente o oposto.
+
+71
+00:03:11,645 --> 00:03:14,600
+Primeiro, estamos identificando as informações de
+
+72
+00:03:14,600 --> 00:03:17,290
+que precisamos e depois descobrindo onde obtê-las.
+
+73
+00:03:17,290 --> 00:03:20,675
+Isso exige paciência e prática,
+
+74
+00:03:20,675 --> 00:03:24,665
+e exige uma equipe com uma variedade de perspectivas.
+
+75
+00:03:24,665 --> 00:03:27,710
+É aqui que os céticos designados sobre os
+
+76
+00:03:27,710 --> 00:03:30,655
+quais falamos são realmente úteis.
+
+77
+00:03:30,655 --> 00:03:34,445
+Os céticos são hábeis em procurar falhas na lógica, enquanto,
+
+78
+00:03:34,445 --> 00:03:36,185
+como líderes em inovação,
+
+79
+00:03:36,185 --> 00:03:39,215
+tendemos a ser otimistas desesperados.
+
+80
+00:03:39,215 --> 00:03:40,925
+Mas você precisa de qualidades,
+
+81
+00:03:40,925 --> 00:03:46,320
+ceticismo e otimismo para encontrar e executar a inovação,
+
+82
+00:03:46,320 --> 00:03:48,680
+e é aqui que você descobre como
+
+83
+00:03:48,680 --> 00:03:50,840
+atrair esses céticos e céticos para
+
+84
+00:03:50,840 --> 00:03:54,230
+sua equipe para que eles possam compartilhar suas preocupações de
+
+85
+00:03:54,230 --> 00:03:59,100
+forma produtiva e ajudá-lo a planejar experimentos melhores.

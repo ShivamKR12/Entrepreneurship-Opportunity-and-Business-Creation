@@ -1,0 +1,51 @@
+In this video, you'll
+learn how to use a decision matrix to choose the most promising idea
+for your course project. For this session,
+you'll need a copy of a decision matrix you can
+work with in real time. So here's step one. List all of the options
+you brainstorm, as the road labels in
+the first column of the table. Next, list the
+factors you need to consider as the column headings across the top of your table. These factors could be
+blockchain design principles, like integrity or trustlessness. Other factors could
+be distributed power, aligned
+incentives, security, privacy of individuals,
+preservation of property rights
+or inclusiveness. Or they could be
+more typical technical factors, like scalability, latency,
+energy consumed, size, size of installed base, transaction fees, interoperability,
+open-source protocols, private versus permissioned
+networks and so forth. Okay, good. Now here's step two. Work your way down
+each column of your table. Give each option
+a score from zero to five for each factor
+in your decision. Let's say zero is poor
+and five is excellent. You don't need to give a
+different score to each option. We're not ranking
+the options here, we're merely scoring them. So if all of your options are, say good on a particular factor, then it's okay to give them
+a score of, say three. Now let's move to step three. Here, you're going to work out the relative importance of all the factors in your decision. Like some factors
+matter more than others to your target audience. Mark these as numbers, from zero to five, where zero means
+the factor is not important in your final decision, and five means it's of
+crucial importance, a must-have. You can get factors
+the same weight. Again, this is not
+a ranking exercise. For instance, the
+factors of security and privacy of personal data may both be essential to
+your target market, but the transparency of activity across the network may not be. Okay, now for step four, here, multiply each of
+your scores from step two by the values
+calculated in step three, for the product, the relative
+importance of the factors. This gives you weighted scores for each opinion by each factor. I'll say that again, multiply the score
+for each option by the score for each decision
+factor within each box. We finish up with step five. Add the weighted scores across the rows for
+each of your options. The option with
+the highest score may well likely be your best option. But here's a pro tip, maybe your gut's telling you the top score option isn't
+really the best score, and that's okay, because
+this was a process to help you define what's
+important and what's not. Think about the scores you've
+given across each row, think about the weightings
+you've given each column. Your gut may be telling you
+some factors are really more important to you than
+you thought at first. Also, ask yourself
+whether an option with a low score on a factor
+really belongs on your list. So to sum up,
+the decision matrix, helps you decide amongst
+several options where you need to weigh
+several different factors. Any questions? Go to
+the discussion forum, can talk.

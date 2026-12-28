@@ -1,0 +1,344 @@
+1
+00:00:07,960 --> 00:00:12,520
+Nachdem Sie dieses Video gesehen haben, werden Sie in
+der Lage sein, die Grenzen von selbstgefälligen Metriken zu erkennen,
+
+2
+00:00:12,520 --> 00:00:14,721
+den Wert verwertbarer Metriken zu beschreiben, und
+
+3
+00:00:14,721 --> 00:00:18,240
+Beispiele für verwertbare Metriken aufzulisten.
+
+4
+00:00:18,240 --> 00:00:20,910
+Hüten Sie sich vor selbstgefälligen Metriken.
+
+5
+00:00:20,910 --> 00:00:24,660
+Eitelkeitsmetriken sind gut, um sich großartig zu fühlen,
+aber schlecht, um etwas zu unternehmen.
+
+6
+00:00:24,660 --> 00:00:28,000
+Betrachten Sie beispielsweise die Metrik "Treffer"
+auf einer Website.
+
+7
+00:00:28,000 --> 00:00:31,730
+Sie könnten ausrufen: "Das ist großartig, wir haben
+10.000 Zugriffe auf unsere Website!"
+
+8
+00:00:31,730 --> 00:00:34,120
+Aber... was bedeutet ein Treffer?
+
+9
+00:00:34,120 --> 00:00:36,060
+Was repräsentiert ein Treffer?
+
+10
+00:00:36,060 --> 00:00:38,890
+Hat eine Person nervös 10.000 Mal geklickt?
+
+11
+00:00:38,890 --> 00:00:42,230
+Haben 10.000 Menschen einmal geklickt und sind wieder gegangen?
+
+12
+00:00:42,230 --> 00:00:43,640
+Sie wissen es nicht.
+
+13
+00:00:43,640 --> 00:00:47,080
+Sie wissen nicht, was Sie als nächstes tun sollen
+weil Sie nicht wissen, was
+
+14
+00:00:47,080 --> 00:00:51,929
+die Besucher überhaupt erst auf Ihre Website
+gelockt hat, und so wissen Sie nicht, was Sie
+
+15
+00:00:51,929 --> 00:00:54,010
+als nächstes tun sollen.
+
+16
+00:00:54,010 --> 00:00:57,300
+Die Anzahl der Klicks allein ist keine verwertbare
+Kennzahl.
+
+17
+00:00:57,300 --> 00:01:01,420
+Es zeigt Aktivität an, aber man weiß nicht,
+ob es sich um gute oder schlechte Aktivität handelt.
+
+18
+00:01:01,420 --> 00:01:05,830
+In den meisten Fällen ist dies keine sehr hilfreiche Kennzahl.
+
+19
+00:01:05,830 --> 00:01:10,230
+Stattdessen möchten Sie verwertbare Metriken verwenden.
+
+20
+00:01:10,230 --> 00:01:14,530
+Stellen Sie sich vor, Sie fügen eine neue Funktion
+zu Ihrer Website hinzu, und Sie führen sie zunächst
+
+21
+00:01:14,530 --> 00:01:20,180
+mit A/B-Tests ein, bei denen 50 % der Kunden
+in Gruppe B die neue Funktion sehen
+
+22
+00:01:20,180 --> 00:01:22,920
+und die anderen 50 % der Gruppe A nicht.
+
+23
+00:01:22,920 --> 00:01:28,170
+Ein paar Tage später vergleichen Sie die Einnahmen,
+die Sie bei jeder Kundengruppe erzielt haben,
+
+24
+00:01:28,170 --> 00:01:33,380
+und stellen fest, dass Gruppe B einen um 20 % höheren
+Umsatz pro Kunde hat.
+
+25
+00:01:33,380 --> 00:01:35,500
+Denken Sie an all die Entscheidungen, die Sie treffen können.
+
+26
+00:01:35,500 --> 00:01:39,939
+Natürlich möchten Sie die Funktion
+für 100 % Ihrer Kunden bereitstellen, um
+
+27
+00:01:39,939 --> 00:01:42,189
+steigende Einnahmen von allen zu bekommen.
+
+28
+00:01:42,189 --> 00:01:45,549
+Sie könnten weiterhin mit weiteren Features wie diesem experimentieren.
+
+29
+00:01:45,549 --> 00:01:48,000
+Jetzt haben Sie eine Ursache und eine Wirkung.
+
+30
+00:01:48,000 --> 00:01:53,730
+Sie wissen, was Sie getan haben, und können Maßnahmen ergreifen,
+um mehr oder weniger das gleiche gewünschte Ergebnis zu erzielen.
+
+31
+00:01:53,730 --> 00:01:57,799
+Machen Sie sich klar, dass Sie wahrscheinlich auch
+etwas entdeckt haben, das besonders wertvoll für Ihre
+
+32
+00:01:57,799 --> 00:01:59,009
+Kunden ist.
+
+33
+00:01:59,009 --> 00:02:04,340
+Das ist die Stärke von verwertbaren Metriken; also,
+stellen Sie sicher, dass Ihre Kennzahlen verwertbar sind.
+
+34
+00:02:04,340 --> 00:02:07,189
+Hier einige Beispiele für verwertbare Metriken.
+
+35
+00:02:07,189 --> 00:02:11,170
+Diese stammen von Eric Ries, dem Autor von The Lean
+Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Verkürzen Sie die Markteinführungszeit für neue Funktionen.
+
+37
+00:02:13,010 --> 00:02:16,980
+Es ist sehr wichtig, dass Sie neue Funktionen veröffentlichen,
+um Ihre Kunden so schnell wie möglich
+
+38
+00:02:16,980 --> 00:02:19,560
+begeistern zu können.
+
+39
+00:02:19,560 --> 00:02:21,750
+Erhöhen Sie die Gesamtverfügbarkeit des Produkts.
+
+40
+00:02:21,750 --> 00:02:25,300
+Es spielt keine Rolle, welche neuen Funktionen Sie
+einführen, wenn das Produkt nicht verfügbar ist,
+
+41
+00:02:25,300 --> 00:02:27,840
+sodass Ihre Kunden es nicht nutzen können.
+
+42
+00:02:27,840 --> 00:02:30,440
+Verkürzen Sie die Zeit, die für die Bereitstellung einer
+Softwareversion benötigt wird.
+
+43
+00:02:30,440 --> 00:02:34,866
+Dies ist Teil der ersten Metrik, konzentriert sich aber
+auf die Bereitstellung, sobald die Version fertig ist, um
+
+44
+00:02:34,866 --> 00:02:35,866
+sie einzusetzen.
+
+45
+00:02:36,173 --> 00:02:40,640
+Erhöhen Sie den Prozentsatz der, in den Tests, entdeckten Fehler
+vor der Produktion.
+
+46
+00:02:40,640 --> 00:02:44,630
+Es ist sehr wichtig, Mängel so früh wie möglich zu erkennen.
+
+47
+00:02:44,630 --> 00:02:49,340
+Eine andere Betrachtungsweise ist die Verringerung
+der Fehler auf Produktionsebene.
+
+48
+00:02:49,340 --> 00:02:52,120
+Nutzen Sie Ihre Hardware-Infrastruktur effizienter.
+
+49
+00:02:52,120 --> 00:02:54,390
+Dies wirkt sich direkt auf die Kosten der verkauften Waren aus.
+
+50
+00:02:54,390 --> 00:02:59,200
+Wenn Sie die Kosten senken, bedeutet das mehr Gewinn,
+bereits vorhandene Ressourcen effizienter zu nutzen
+
+51
+00:02:59,200 --> 00:03:02,690
+ist etwas, das Sie messen und entsprechend handeln können.
+
+52
+00:03:02,690 --> 00:03:06,690
+Und schnelle Bereitstellung von Leistungs- und Benutzerfeedback
+an den Produktmanager.
+
+53
+00:03:06,690 --> 00:03:11,416
+Informationen zu besitzen, wenn es darauf ankommt,
+ist wichtig, um fundierte Entscheidungen zu treffen.
+
+54
+00:03:12,546 --> 00:03:18,530
+In ihrem 2017 gehaltenen Vortrag mit dem Titel "Tools
+Won't Fix Your Broken DevOps" erklärte Nicole Forsgren
+
+55
+00:03:18,530 --> 00:03:22,470
+die ihrer Meinung nach vier wichtigsten
+verwertbaren Metriken.
+
+56
+00:03:22,470 --> 00:03:24,660
+Die erste ist die mittlere Vorlaufzeit.
+
+57
+00:03:24,660 --> 00:03:28,300
+Wie lange dauert es, bis eine Idee zur Produktion kommt?
+
+58
+00:03:28,300 --> 00:03:32,290
+Wie lange dauert es von dem Zeitpunkt an, an dem Ihr
+Stakeholder nach der neuen Funktion fragt, bis diese Funktion
+
+59
+00:03:32,290 --> 00:03:34,710
+in seine Hände kommt?
+
+60
+00:03:34,710 --> 00:03:36,500
+Die zweite ist die Release-Frequenz.
+
+61
+00:03:36,500 --> 00:03:38,420
+Wie schnell können Sie Dinge freigeben?
+
+62
+00:03:38,420 --> 00:03:41,500
+Hoffentlich so schnell wie nötig und nicht früher.
+
+63
+00:03:41,500 --> 00:03:46,640
+Sie möchten nicht von einem Wettbewerber unter Druck gesetzt
+werden und dann viel Zeit brauchen, um zu antworten.
+
+64
+00:03:46,640 --> 00:03:49,070
+Der dritte Punkt ist die Ausfallquote von Änderungen.
+
+65
+00:03:49,070 --> 00:03:52,120
+Wie oft scheitern die Dinge, die Sie in Umlauf bringen?
+
+66
+00:03:52,120 --> 00:03:56,900
+Sie möchten sicherstellen, dass während Sie schneller
+freigeben, die Änderungen nicht fehlschlagen, wenn
+
+67
+00:03:56,900 --> 00:03:58,240
+sie bereitgestellt werden.
+
+68
+00:03:58,240 --> 00:04:02,570
+Geschwindigkeit ist bedeutungslos, wenn sie das System
+destabilisiert.
+
+69
+00:04:02,570 --> 00:04:04,870
+Die vierte ist die mittlere Zeit bis zur Wiederherstellung.
+
+70
+00:04:04,870 --> 00:04:08,460
+Wie lange dauert es, wenn etwas
+scheitert, um sich von dem Fehler zu erholen?
+
+71
+00:04:08,460 --> 00:04:13,330
+Anstatt sich mit der mittleren Zeit bis zum Scheitern zu
+beschäftigen, sollten Sie widerstandsfähig sein, wenn Sie scheitern
+
+72
+00:04:13,330 --> 00:04:16,250
+und sich schnell erholen können, wenn es passiert.
+
+73
+00:04:16,250 --> 00:04:20,910
+In diesem Video haben Sie gelernt, dass Eitelkeitsmetriken
+auf den ersten Blick verlockend sein mögen, aber
+
+74
+00:04:20,910 --> 00:04:23,323
+begrenzte verwertbare Erkenntnisse geben.
+
+75
+00:04:23,323 --> 00:04:28,800
+Verwertbare Metriken bieten sinnvolle Möglichkeiten,
+Ihren Prozess zu messen und Ziele zu erreichen.
+
+76
+00:04:28,800 --> 00:04:34,889
+Zu den verwertbaren DevOps-Kennzahlen gehören die durchschnittliche Vorlaufzeit,
+die Häufigkeit von Veröffentlichungen, die Fehlerquote bei Änderungen,
+
+77
+00:04:34,889 --> 00:04:36,868
+und die mittlere Zeit bis zur Wiederherstellung.

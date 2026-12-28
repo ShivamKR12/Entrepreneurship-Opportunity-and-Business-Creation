@@ -1,0 +1,203 @@
+1
+00:00:00,110 --> 00:00:02,460
+Ini adalah momen yang telah kita
+
+2
+00:00:02,460 --> 00:00:04,815
+tunggu, tolong, drum roll.
+
+3
+00:00:04,815 --> 00:00:07,455
+Kami siap untuk menulis pernyataan masalah.
+
+4
+00:00:07,455 --> 00:00:10,035
+Sebuah pernyataan masalah adalah deskripsi yang jelas
+
+5
+00:00:10,035 --> 00:00:12,775
+tentang kebutuhan pengguna yang harus ditangani.
+
+6
+00:00:12,775 --> 00:00:15,125
+Pernyataan masalah menyelaraskan tim
+
+7
+00:00:15,125 --> 00:00:17,405
+pada masalah pengguna yang harus difokuskan,
+
+8
+00:00:17,405 --> 00:00:19,540
+memberikan setiap orang tujuan yang jelas.
+
+9
+00:00:19,540 --> 00:00:23,010
+Sebuah pernyataan masalah yang kuat berpusat pada manusia.
+
+10
+00:00:23,010 --> 00:00:24,770
+Ini harus cukup luas
+
+11
+00:00:24,770 --> 00:00:26,795
+untuk memungkinkan kebebasan kreatif,
+
+12
+00:00:26,795 --> 00:00:29,060
+tetapi cukup sempit sehingga benar-benar
+
+13
+00:00:29,060 --> 00:00:31,430
+dapat diselesaikan dengan solusi desain.
+
+14
+00:00:31,430 --> 00:00:35,255
+Pernyataan masalah dapat ditulis menggunakan rumus sederhana.
+
+15
+00:00:35,255 --> 00:00:38,200
+Mulailah dengan nama pengguna.
+
+16
+00:00:38,200 --> 00:00:42,065
+Tambahkan deskripsi singkat tentang karakteristik pengguna.
+
+17
+00:00:42,065 --> 00:00:44,795
+Jelaskan dengan jelas kebutuhan pengguna
+
+18
+00:00:44,795 --> 00:00:47,945
+dan jelaskan mengapa pengguna memiliki kebutuhan itu.
+
+19
+00:00:47,945 --> 00:00:50,795
+Dengan kata lain, wawasan tentang pengguna.
+
+20
+00:00:50,795 --> 00:00:54,980
+Misalnya, Amal adalah nama pengguna.
+
+21
+00:00:54,980 --> 00:00:58,325
+Karakteristik penggunanya adalah bahwa dia seorang atlet.
+
+22
+00:00:58,325 --> 00:01:00,380
+Kebutuhan penggunanya adalah dia
+
+23
+00:01:00,380 --> 00:01:02,660
+ingin mendaftar ke kelas latihan,
+
+24
+00:01:02,660 --> 00:01:05,000
+dan wawasan atau mengapa dia mem
+
+25
+00:01:05,000 --> 00:01:06,170
+butuhkannya adalah bahwa
+
+26
+00:01:06,170 --> 00:01:09,050
+kelas latihan terisi dengan cepat.
+
+27
+00:01:09,050 --> 00:01:12,815
+Apa yang bisa kita pelajari dari pernyataan masalah yang efektif?
+
+28
+00:01:12,815 --> 00:01:16,890
+Pertama, pernyataan masalah membantu kita menetapkan tujuan.
+
+29
+00:01:16,890 --> 00:01:18,845
+Sebuah pernyataan masalah yang efektif
+
+30
+00:01:18,845 --> 00:01:21,350
+memberi tahu Anda apa yang benar-benar dibutuhkan pengguna.
+
+31
+00:01:21,350 --> 00:01:24,695
+Mendefinisikan tujuan dengan jelas dan ringkas membuat semua
+
+32
+00:01:24,695 --> 00:01:26,015
+orang di tim desain bergabung
+
+33
+00:01:26,015 --> 00:01:28,570
+dan fokus pada hal yang sama.
+
+34
+00:01:28,570 --> 00:01:30,710
+Kedua, pernyataan masalah
+
+35
+00:01:30,710 --> 00:01:32,960
+membantu kita memahami kendala.
+
+36
+00:01:32,960 --> 00:01:34,670
+Kami ingin tahu apa yang
+
+37
+00:01:34,670 --> 00:01:37,120
+mencegah pengguna memenuhi kebutuhan mereka.
+
+38
+00:01:37,120 --> 00:01:41,480
+Ketiga, pernyataan masalah membantu kami mendefinisikan kiriman.
+
+39
+00:01:41,480 --> 00:01:43,895
+Ketika kita akhirnya menyelesaikan masalah,
+
+40
+00:01:43,895 --> 00:01:45,680
+apa yang harus kita tunjukkan untuk itu?
+
+41
+00:01:45,680 --> 00:01:48,925
+Sangat membantu untuk mengetahui apa yang akan dihasilkan solusi kami.
+
+42
+00:01:48,925 --> 00:01:51,350
+Akhirnya, pernyataan masalah membantu kita
+
+43
+00:01:51,350 --> 00:01:53,660
+membuat tolok ukur untuk sukses.
+
+44
+00:01:53,660 --> 00:01:56,150
+Bagaimana kita tahu kapan kita berhasil?
+
+45
+00:01:56,150 --> 00:01:59,419
+Jika tujuan Anda adalah membuka pintu, misalnya,
+
+46
+00:01:59,419 --> 00:02:01,070
+Anda akan tahu bahwa Anda telah berhasil ketika Anda
+
+47
+00:02:01,070 --> 00:02:03,065
+dapat melihat apa yang ada di balik pintu.
+
+48
+00:02:03,065 --> 00:02:04,820
+Sebagian besar masalah desain akan
+
+49
+00:02:04,820 --> 00:02:06,980
+lebih rumit daripada membuka pintu,
+
+50
+00:02:06,980 --> 00:02:08,180
+tetapi tolok ukur untuk
+
+51
+00:02:08,180 --> 00:02:11,520
+sukses harus sama mudahnya.

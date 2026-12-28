@@ -1,0 +1,463 @@
+1
+00:00:04,040 --> 00:00:07,560
+Tehát most készen állsz arra, hogy
+
+2
+00:00:07,560 --> 00:00:09,690
+ötletgenerálásról a tesztelésre lépj a
+
+3
+00:00:09,690 --> 00:00:12,345
+projektjével. Izgalmas munka. Megvizsgál@@
+
+4
+00:00:12,345 --> 00:00:14,430
+tuk az utolsó két kérdést, amelyet
+
+5
+00:00:14,430 --> 00:00:16,275
+ezen a tanfolyamon fogunk vizsgálni, hogy
+
+6
+00:00:16,275 --> 00:00:19,830
+mi lenyűgöz és mi működik
+
+7
+00:00:19,830 --> 00:00:24,060
+az IBM kiállítási tapasztalataik újratervezésére irányuló munkájának történetében.
+
+8
+00:00:24,060 --> 00:00:26,585
+Megvizsgáltuk,
+
+9
+00:00:30,950 --> 00:00:35,200
+hogy az emberi interakcióval és tanulással kapcsolatos első kutatásuk hogyan alakult át prototípusok sorozatává, amelyek aztán egy tanulási indításban jöttek össze.
+
+10
+00:00:35,200 --> 00:00:38,690
+Most, a 11. lépésben egyenként vesszük fel a szal
+
+11
+00:00:38,690 --> 00:00:42,625
+vétákat, és ugyanezt a folyamatot végezzük.
+
+12
+00:00:42,625 --> 00:00:44,540
+Kezdjük azzal, hogy megvizsgáljuk,
+
+13
+00:00:44,540 --> 00:00:47,360
+miért gondolja, hogy az új koncepció jó.
+
+14
+00:00:47,360 --> 00:00:49,370
+Más szavakkal,
+
+15
+00:00:49,370 --> 00:00:51,860
+felfedezi az egyes
+
+16
+00:00:54,410 --> 00:00:56,935
+új üzleti koncepciók vonzerejének alapjául szolgáló kulcsfontosságú feltételezéseket.
+
+17
+00:00:56,935 --> 00:01:00,800
+Ezután gondolja át, hogyan gyűjtsön adatokat ezeknek a
+
+18
+00:01:00,800 --> 00:01:02,600
+feltételezéseknek a teszteléséhez, és
+
+19
+00:01:02,600 --> 00:01:05,600
+értékelje annak valószínűségét, hogy valóban igazak.
+
+20
+00:01:05,600 --> 00:01:08,990
+Egy másik módja annak, hogy elgondolkodjunk azon, mit fogunk tenni,
+
+21
+00:01:08,990 --> 00:01:11,735
+az, hogy gondoljuk azt, amit a tudósok csinálnak.
+
+22
+00:01:11,735 --> 00:01:16,840
+Amikor meg akarjuk próbálni aktívan semmisíteni hipotézisünket.
+
+23
+00:01:16,840 --> 00:01:19,820
+Vagyis különös figyelmet fordítunk
+
+24
+00:01:19,820 --> 00:01:23,530
+arra, hogy feltételezéseink miért nem igazak.
+
+25
+00:01:23,530 --> 00:01:25,985
+Most, mint vezetők, természetesen
+
+26
+00:01:25,985 --> 00:01:28,870
+mindig reméljük, hogy ötleteink jóak.
+
+27
+00:01:28,870 --> 00:01:31,910
+De ha valójában a siker kul
+
+28
+00:01:31,910 --> 00:01:35,750
+csa a rossz ötletek gyors és hatékony eltávolítása,
+
+29
+00:01:35,750 --> 00:01:38,875
+akkor nullhipotézisre kell gondolnunk.
+
+30
+00:01:38,875 --> 00:01:40,760
+Gondoljunk vissza a kockázati
+
+31
+00:01:40,760 --> 00:01:43,280
+tőke-befektetőkről szóló vitáinkra, és ez 10 projekt,
+
+32
+00:01:43,280 --> 00:01:44,390
+amelyből tudják, hogy
+
+33
+00:01:44,390 --> 00:01:47,675
+kevesebb, mint kettő lesz jó. A
+
+34
+00:01:47,675 --> 00:01:50,945
+baj az, hogy előre nem tudják, melyik kettőt.
+
+35
+00:01:50,945 --> 00:01:55,040
+Tehát ugyan
+
+36
+00:01:55,040 --> 00:01:59,320
+olyan fontos, hogy felhívják figyelmüket arra, hogy kiderítsék, melyik nyolc esetben állítsák le a vizsgálatot.
+
+37
+00:01:59,320 --> 00:02:01,280
+Talán még inkább a
+
+38
+00:02:01,280 --> 00:02:04,220
+kockázat csökkentésére és a
+
+39
+00:02:04,220 --> 00:02:08,305
+befektetések maximalizálására, mint annak kitalálására, hogy melyik kettő nyertes.
+
+40
+00:02:08,305 --> 00:02:11,205
+Ha gyorsan és olcsón akarsz kudarcot vallani,
+
+41
+00:02:11,205 --> 00:02:13,560
+az a régi Szilícium-völgy mott
+
+42
+00:02:13,560 --> 00:02:16,010
+ója, az
+
+43
+00:02:16,010 --> 00:02:19,085
+az a nem megerősítő adatok, amelyek azt mondják, hogy feltételezései ham
+
+44
+00:02:19,085 --> 00:02:23,990
+isak, a legértékesebb adatnak bizonyulhatnak az összes közül.
+
+45
+00:02:23,990 --> 00:02:27,200
+Most különböző feltételezéseket
+
+46
+00:02:27,200 --> 00:02:29,570
+kell tesztelni különböző megközelítésekkel.
+
+47
+00:02:29,570 --> 00:02:32,090
+Más szavakkal, különböző típusú
+
+48
+00:02:32,090 --> 00:02:34,735
+kísérletek vannak, amelyeket el tudunk képzelni.
+
+49
+00:02:34,735 --> 00:02:37,565
+Néhány feltételezés esetén például
+
+50
+00:02:37,565 --> 00:02:39,895
+már rendelkezhet hasznos adatokkal.
+
+51
+00:02:39,895 --> 00:02:42,235
+Rendben, és ezért szeretnénk használni.
+
+52
+00:02:42,235 --> 00:02:44,330
+Ha ez lehetővé teszi
+
+53
+00:02:44,330 --> 00:02:47,155
+gondolkodási kísérletek elvégzését, használja azt.
+
+54
+00:02:47,155 --> 00:02:49,340
+Ezeket a kísérleteket
+
+55
+00:02:49,340 --> 00:02:51,965
+hagyományosan végzik a stratégiai tanácsadók.
+
+56
+00:02:51,965 --> 00:02:55,295
+A hagyományos elemzés segít nekünk.
+
+57
+00:02:55,295 --> 00:02:57,440
+Ez felhasználja a meglévő adatokat
+
+58
+00:02:57,440 --> 00:02:59,905
+a jövőről szóló ítéletek meghozatalához.
+
+59
+00:02:59,905 --> 00:03:02,960
+Mindig az ilyen típusú
+
+60
+00:03:02,960 --> 00:03:06,140
+kísérletekkel kezdjük, mert ezek a legolcs
+
+61
+00:03:06,140 --> 00:03:10,315
+óbb és legkevésbé tolakodó kísérletek.
+
+62
+00:03:10,315 --> 00:03:13,535
+De ha nincsenek ezekkel a relatív adatokkal,
+
+63
+00:03:13,535 --> 00:03:16,445
+akkor terepi kísérletekhez kell lépnünk.
+
+64
+00:03:16,445 --> 00:03:18,170
+Vagyis olyan kísérletek, amelyek magukban
+
+65
+00:03:18,170 --> 00:03:20,300
+foglalják a terepen való kimen
+
+66
+00:03:20,300 --> 00:03:21,830
+ést, az
+
+67
+00:03:21,830 --> 00:03:23,915
+irodai és az Excel táblázatok biztonságának kijutását a
+
+68
+00:03:23,915 --> 00:03:26,375
+valódi ügyfelekkel
+
+69
+00:03:26,375 --> 00:03:28,565
+vagy más kulcsfontosságú érdekelt felekkel való interakció érdekében.
+
+70
+00:03:28,565 --> 00:03:32,450
+Ezen egyéb kísérletek legegyszerűbb formája a
+
+71
+00:03:32,450 --> 00:03:34,550
+piac szimulálása az
+
+72
+00:03:34,550 --> 00:03:37,025
+ügyfelekkel folytatott beszélgetések révén,
+
+73
+00:03:37,025 --> 00:03:39,920
+alacsony hűségű prototípusokat használva, amelyek
+
+74
+00:03:39,920 --> 00:03:42,070
+segítenek nekik pontos visszajelzést adni,
+
+75
+00:03:42,070 --> 00:03:43,790
+és a
+
+76
+00:03:43,790 --> 00:03:46,370
+12. lépésben többet fogunk beszélni ezekről a prototípusokról.
+
+77
+00:03:46,370 --> 00:03:50,780
+A legpontosabb kísérletek azonban a
+
+78
+00:03:50,780 --> 00:03:52,710
+harmadik kategóriába tartoznak.
+
+79
+00:03:52,710 --> 00:03:54,895
+Ezek olyan kísérletek, amelyeket
+
+80
+00:03:54,895 --> 00:03:57,040
+a tényleges piacon végeznek úgy, hogy lehetőség
+
+81
+00:03:57,040 --> 00:04:02,000
+szerint nagyobb hűségű prototípusokat kínálnak értékesítésre. Egyes
+
+82
+00:04:02,000 --> 00:04:04,990
+feltételezések esetében, különösen azok, amelyek az
+
+83
+00:04:04,990 --> 00:04:08,035
+érdekelt felek fogyasztói viselkedésén alapulnak,
+
+84
+00:04:08,035 --> 00:04:12,365
+ezek elengedhetetlenek a pontos teszt megszerzéséhez.
+
+85
+00:04:12,365 --> 00:04:14,890
+Ugyanakkor ezek a leg
+
+86
+00:04:14,890 --> 00:04:17,290
+drágább és legigé
+
+87
+00:04:17,290 --> 00:04:18,835
+nyesebb kísérletek is.
+
+88
+00:04:18,835 --> 00:04:20,845
+Tehát meg akarjuk menteni őket a
+
+89
+00:04:20,845 --> 00:04:25,015
+legerősebb új koncepcióinkhoz, és először az első két fajtát, a
+
+90
+00:04:25,015 --> 00:04:28,715
+Gondolatkísérletet és a szimulációs kísérleteket használjuk fel,
+
+91
+00:04:28,715 --> 00:04:31,880
+hogy kipróbáljuk a kevésbé sikeres ötleteket eltávolítani.
+
+92
+00:04:31,880 --> 00:04:35,265
+Mindig a legalacsonyabb költségű, legalacsony
+
+93
+00:04:35,265 --> 00:04:38,275
+abb kockázatú megközelítést szeretnénk választani a munka elvégzéséhez,
+
+94
+00:04:38,275 --> 00:04:40,955
+és mindig a
+
+95
+00:04:40,955 --> 00:04:44,790
+legkritikusabb feltételezéseivel is szeretnénk kezdeni.
+
+96
+00:04:45,430 --> 00:04:48,965
+Mindezek a kísérletek azzal a feltevéssel kezdődnek, hogy
+
+97
+00:04:48,965 --> 00:04:51,140
+minden új koncepció, amelyet kifejlesztett,
+
+98
+00:04:51,140 --> 00:04:53,750
+valójában hipotézis,
+
+99
+00:04:53,750 --> 00:04:56,750
+jól megalapozott találgatás arról, hogy
+
+100
+00:04:56,750 --> 00:05:00,215
+az érdekelt felek mire vágynak és mit fognak értékelni.
+
+101
+00:05:00,215 --> 00:05:04,010
+Mint minden hipotézis, egy új koncepció bizonyos felté
+
+102
+00:05:04,010 --> 00:05:09,020
+telezésekre épül arról, hogy mi teszi vonzóvá az ötletet.
+
+103
+00:05:09,020 --> 00:05:11,735
+Amikor az innovációs projektek ku
+
+104
+00:05:11,735 --> 00:05:14,180
+darcot vallanak, az
+
+105
+00:05:14,180 --> 00:05:15,770
+mindig azért van, mert a valóság
+
+106
+00:05:15,770 --> 00:05:18,160
+más, mint gondoltad volna.
+
+107
+00:05:18,160 --> 00:05:21,890
+Lehet, hogy az ügyfelek nem akarnak új ajánlatot, vagy az
+
+108
+00:05:21,890 --> 00:05:23,870
+érdekelt felek
+
+109
+00:05:23,870 --> 00:05:25,790
+teljesen figyelmen kívül hagyják az új folyamatot, vagy felforgatják azt.
+
+110
+00:05:25,790 --> 00:05:28,580
+Lehet, hogy a szervezete végrehajthatja,
+
+111
+00:05:28,580 --> 00:05:30,530
+vagy a fontos partnerek nem szeretik,
+
+112
+00:05:30,530 --> 00:05:33,115
+vagy a versenytársak gyorsan másolják.
+
+113
+00:05:33,115 --> 00:05:36,685
+Új koncepciók elindítása annak megállapítására, hogy eladnak-e,
+
+114
+00:05:36,685 --> 00:05:37,970
+kockázatos és
+
+115
+00:05:37,970 --> 00:05:40,580
+potenciálisan nagyon drága megközelítés,
+
+116
+00:05:40,580 --> 00:05:45,610
+amelyet a legvonzóbbak kivételével mindenki számára el kell kerülni.

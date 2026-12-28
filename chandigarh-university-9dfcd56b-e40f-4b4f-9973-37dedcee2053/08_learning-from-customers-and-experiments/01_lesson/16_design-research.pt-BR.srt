@@ -1,0 +1,431 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MÚSICA]
+
+2
+00:00:06,116 --> 00:00:08,113
+Olá, sou Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+Nos próximos vídeos minha colega Martha Cotton e
+
+4
+00:00:10,778 --> 00:00:14,980
+eu focaremos em como usamos a pesquisa em design para revelar insights.
+
+5
+00:00:14,980 --> 00:00:19,590
+E como esses insights nos levam a explorar melhor uma grande gama de ideias.
+
+6
+00:00:19,590 --> 00:00:23,440
+Nós iremos aprofundar em como visualizar ideias de forma que outros possam compreendê-las e
+
+7
+00:00:23,440 --> 00:00:27,250
+interagir com elas, e equipar você a dar vida às suas ideias.
+
+8
+00:00:27,250 --> 00:00:30,960
+Então vamos mergulhar na pesquisa em design, e como fazê-la.
+
+9
+00:00:30,960 --> 00:00:34,320
+Você já aprendeu sobre a importância do contexto e
+
+10
+00:00:34,320 --> 00:00:36,510
+de fazer pesquisa em design em campo.
+
+11
+00:00:36,510 --> 00:00:39,720
+Ao invés de em frente do seu computador para compreender as pessoas reais no
+
+12
+00:00:39,720 --> 00:00:41,900
+contexto de suas vidas diárias.
+
+13
+00:00:41,900 --> 00:00:46,630
+Agora você pode estar se perguntado "a pesquisa em design é diferente da pesquisa de mercado"?
+
+14
+00:00:46,630 --> 00:00:50,560
+Pesquisa em design apoia-se em amostras de tamanho pequeno que contextualizem a experiência
+
+15
+00:00:50,560 --> 00:00:54,530
+humana, frequentemente trazendo à luz necessidades não articuladas.
+
+16
+00:00:54,530 --> 00:00:57,160
+É qualitativo, não quantitativo.
+
+17
+00:00:57,160 --> 00:01:02,070
+Pesquisa de mercado, por outro lado, frequentemente apoia-se em grandes volumes de dados para isolar
+
+18
+00:01:02,070 --> 00:01:06,880
+comportamento, validar e ou provar através de meios estatísticos.
+
+19
+00:01:06,880 --> 00:01:09,580
+Devido às crescentes pressões na indústria para inovar,
+
+20
+00:01:09,580 --> 00:01:14,160
+a pesquisa em design ganhou força como uma forma de revelar insights mais ricos
+
+21
+00:01:14,160 --> 00:01:18,570
+que levam a produtos, serviços e sistemas mais significativos.
+
+22
+00:01:18,570 --> 00:01:22,140
+Por favor, entenda que não estamos afirmando que a pesquisa em design é melhor
+
+23
+00:01:22,140 --> 00:01:23,480
+que a pesquisa de mercado.
+
+24
+00:01:23,480 --> 00:01:25,710
+Ambas servem a diferentes propósitos.
+
+25
+00:01:25,710 --> 00:01:29,450
+E, ao final, trabalham em conjunto para informar a tomada de decisão.
+
+26
+00:01:29,450 --> 00:01:34,380
+Nos vídeos anteriores, você foi exposto à ideia de pesquisa como uma inspiração.
+
+27
+00:01:34,380 --> 00:01:37,790
+Um ponto de partida para descoberta de oportunidades.
+
+28
+00:01:37,790 --> 00:01:42,300
+É importante lembrar que o objetivo da pesquisa em design é compreender.
+
+29
+00:01:42,300 --> 00:01:46,570
+É um processo de aprendizado, não de prova ou justificativa.
+
+30
+00:01:46,570 --> 00:01:50,430
+Inovadores buscam compreender a experiência humana real e 
+
+31
+00:01:50,430 --> 00:01:53,910
+estão abertos a aprender sobre as pessoas e suas vidas.
+
+32
+00:01:53,910 --> 00:01:56,460
+Aprendizado e inovação andam de mãos dadas.
+
+33
+00:01:56,460 --> 00:02:00,530
+Ao se inscrever neste curso você está abraçando essa característica de liderança.
+
+34
+00:02:00,530 --> 00:02:02,830
+Dois exemplos de técnicas que usamos para
+
+35
+00:02:02,830 --> 00:02:07,680
+pesquisa em design são observação imersiva e entrevistas estruturadas.
+
+36
+00:02:07,680 --> 00:02:12,420
+Observação imersiva, que é a pesquisa conduzida no contexto onde produtos ou 
+
+37
+00:02:12,420 --> 00:02:14,440
+serviços são realmente experienciados,
+
+38
+00:02:14,440 --> 00:02:19,430
+pode ser usada para identificar oportunidades e explorar ideias.
+
+39
+00:02:19,430 --> 00:02:25,370
+O contexto oferece pistas ricas muito além do que pode ser visto em um ambiente mais anônimo.
+
+40
+00:02:25,370 --> 00:02:28,380
+Entrevistas estruturadas são conversas guiadas que ajudam 
+
+41
+00:02:28,380 --> 00:02:32,260
+na construção ou entendimento de um usuário e suas necessidades.
+
+42
+00:02:32,260 --> 00:02:35,400
+Para fazer isso, precisamos fazer com que o usuário se sinta confortável.
+
+43
+00:02:35,400 --> 00:02:39,020
+Empoderá-lo para que ele conte suas histórias.
+
+44
+00:02:39,020 --> 00:02:43,630
+É através desses métodos que necessidades não conhecidas ou não articuladas são reveladas.
+
+45
+00:02:43,630 --> 00:02:46,530
+Dando ao inovador uma perspectiva empática
+
+46
+00:02:46,530 --> 00:02:49,030
+que informa o processo de tomada de decisão
+
+47
+00:02:49,030 --> 00:02:52,960
+enquanto auxilia a iluminar o estado futuro do que poderia ser possível.
+
+48
+00:02:52,960 --> 00:02:55,860
+A pesquisa em design nos ensina a nunca assumir que nós já
+
+49
+00:02:55,860 --> 00:03:00,890
+conhecemos como são as experiências das pessoas antes de as vermos por nós mesmos.
+
+50
+00:03:00,890 --> 00:03:05,050
+O processo de realizar pesquisa em design é se abrir para o aprendizado
+
+51
+00:03:05,050 --> 00:03:06,450
+e se surpreender.
+
+52
+00:03:06,450 --> 00:03:10,510
+Mesmo se o trabalho que você está fazendo é sobre algo aparentemente mundano e 
+
+53
+00:03:10,510 --> 00:03:13,770
+ordinário como estudar como as pessoas compram comida.
+
+54
+00:03:13,770 --> 00:03:18,980
+Então você deve estar imaginando, que tipo de resultados são obtidos da pesquisa em design?
+
+55
+00:03:18,980 --> 00:03:21,620
+O que se apreender da pesquisa em design?
+
+56
+00:03:21,620 --> 00:03:26,550
+Aqui está um exemplo do que um time de design apreende ao conduzir uma pesquisa em design.
+
+57
+00:03:26,550 --> 00:03:29,640
+O projeto estava explorando a experiência do cliente de fazer o pedido e 
+
+58
+00:03:29,640 --> 00:03:32,090
+recebê-lo em um restaurante de comida rápida.
+
+59
+00:03:32,090 --> 00:03:35,590
+Através da observação imersiva e de entrevistas estruturadas o time descobriu
+
+60
+00:03:35,590 --> 00:03:38,600
+uma variedade de pontos de dor conhecidos e 
+
+61
+00:03:38,600 --> 00:03:42,290
+desconhecidos que revelaram um conjunto de oportunidades para inovação.
+
+62
+00:03:43,550 --> 00:03:47,110
+Agora vamos conversar sobre como você se prepara para uma pesquisa em design.
+
+63
+00:03:47,110 --> 00:03:50,580
+Pesquisa em design é mais do que passar um tempo e fazer perguntas.
+
+64
+00:03:50,580 --> 00:03:55,870
+Precisa ser cuidadosamente planejada, desenvolvida e rigorosamente executada.
+
+65
+00:03:55,870 --> 00:03:59,069
+A primeira coisa em que você precisa pensar são seus objetivos de pesquisa.
+
+66
+00:04:00,110 --> 00:04:03,700
+O que você quer aprender e onde?
+
+67
+00:04:03,700 --> 00:04:06,540
+Seus objetivos de pesquisa são melhor elaborados quando eles começam com
+
+68
+00:04:06,540 --> 00:04:08,570
+verbos como compreender.
+
+69
+00:04:08,570 --> 00:04:12,160
+Então vamos considerar o desafio de desenvolver novas oportunidades de produto para
+
+70
+00:04:12,160 --> 00:04:14,940
+famílias durante o horário agitado do café da manhã.
+
+71
+00:04:14,940 --> 00:04:17,570
+Um bom objetivo da pesquisa em design seria
+
+72
+00:04:17,570 --> 00:04:20,577
+compreender as rotinas do café da manhã de famílias ocupadas.
+
+73
+00:04:20,577 --> 00:04:25,020
+Do contrário, um objetivo de pesquisa em design não-tão-bom seria,
+
+74
+00:04:25,020 --> 00:04:27,060
+por que famílias comem menos cereais?
+
+75
+00:04:27,060 --> 00:04:31,020
+O primeiro objetivo te dá espaço para observar uma gama de interações,
+
+76
+00:04:31,020 --> 00:04:35,160
+atividades e ambientes familiares, enquanto o último define um problema que pode,
+
+77
+00:04:35,160 --> 00:04:38,130
+ou não, ser o problema mais significativo a ser resolvido.
+
+78
+00:04:38,130 --> 00:04:39,710
+Após você elaborar seus objetivos,
+
+79
+00:04:39,710 --> 00:04:43,350
+você deverá considerar aonde você irá para conduzir a pesquisa em design.
+
+80
+00:04:43,350 --> 00:04:46,930
+Lembre-se, é importante compreender que a pesquisa em design precisar ocorrer
+
+81
+00:04:46,930 --> 00:04:48,500
+fora do escritório.
+
+82
+00:04:48,500 --> 00:04:52,820
+As observações, em conjunto com entrevistas abrangentes, são fundamentais para
+
+83
+00:04:52,820 --> 00:04:56,150
+a compreensão significativa das pessoas, dos ambientes.
+
+84
+00:04:56,150 --> 00:04:58,500
+Eventos, comportamentos e interações.
+
+85
+00:04:58,500 --> 00:05:01,630
+Portanto, se o seu desafio são novas oportunidades de produtos para
+
+86
+00:05:01,630 --> 00:05:05,560
+famílias durante o horário agitado do café da manhã, você consideraria conduzir
+
+87
+00:05:05,560 --> 00:05:09,440
+a sua pesquisa com a família em seu lar durante o café da manhã.
+
+88
+00:05:09,440 --> 00:05:13,580
+Se aquela família come no carro, você iria com eles no carro.
+
+89
+00:05:13,580 --> 00:05:18,830
+Essa imersão pessoal, tão desconfortável quando parece num primeiro momento, é importante
+
+90
+00:05:18,830 --> 00:05:22,830
+para o inovador formar uma lente empática para projetar a partir dela.
+
+91
+00:05:22,830 --> 00:05:26,500
+Para ser claro, empatia é a ação de compreender e 
+
+92
+00:05:26,500 --> 00:05:30,860
+a habilidade de compartilhar os sentimentos de outrem através da experiência.
+
+93
+00:05:30,860 --> 00:05:34,970
+Inovadores não são apenas melhor informados através da experiência vivida e 
+
+94
+00:05:34,970 --> 00:05:38,980
+do desenvolvimento de uma lente empática, mas são também inspirados.
+
+95
+00:05:38,980 --> 00:05:39,960
+Para expandir isso,
+
+96
+00:05:39,960 --> 00:05:43,990
+eu recomendaria focar nos usuários extremos para se compreender modos
+
+97
+00:05:43,990 --> 00:05:48,100
+de comportamento únicos, os quais poderiam não só inspirar novas possibilidades, mas
+
+98
+00:05:48,100 --> 00:05:53,190
+também desacreditar mitos ou verdades comumente conhecidas sobre a área na qual você está trabalhando.
+
+99
+00:05:53,190 --> 00:05:57,150
+É também importante ter em mente que para esse tipo de pesquisa
+
+100
+00:05:57,150 --> 00:06:01,510
+seus participantes são especialistas e você precisa tratá-los como tal.
+
+101
+00:06:01,510 --> 00:06:04,940
+Você é o aprendiz e um convidado em seu mundo.
+
+102
+00:06:04,940 --> 00:06:07,790
+Seu papel é ficar de mente aberta, ser paciente e 
+
+103
+00:06:07,790 --> 00:06:11,924
+e respeitoso sobre como os usuários vivem suas vidas e nunca julgar.
+
+104
+00:06:13,160 --> 00:06:16,040
+Uma vez que você tem seus objetivos e seu guia solidificados, você
+
+105
+00:06:16,040 --> 00:06:20,810
+precisará pensar sobre quais métodos de pesquisa em design você irá querer usar em campo.
+
+106
+00:06:20,810 --> 00:06:23,454
+No próximo vídeo iremos explorar as ferramentas e
+
+107
+00:06:23,454 --> 00:06:27,151
+técnicas necessárias para conduzir uma pesquisa em design efetiva.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MÚSICA]

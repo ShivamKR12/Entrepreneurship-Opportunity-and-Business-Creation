@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+We zullen het nu hebben over Lean Startup. Zoals we al zeiden,
+
+2
+00:00:10,343 --> 00:00:17,517
+verschillen de methodologieën om een bedrijf te leiden dat zijn bedrijfsmodel al kent, van de methoden waarvan we nu hebben
+
+3
+00:00:17,517 --> 00:00:26,526
+ontdekt dat ze beter zijn wanneer we een ondernemerschap of een start-up doen. En een methodologie die
+
+4
+00:00:26,559 --> 00:00:35,101
+het denken van ondernemers heeft gedomineerd en die ze hebben gebruikt. Zeer succesvolle ondernemers.
+
+5
+00:00:35,201 --> 00:00:45,145
+Het is deze genaamd Lean Startup. Lean Startup is een methodiek die is gebaseerd
+
+6
+00:00:45,245 --> 00:00:52,819
+op veel concepten waarmee we in de jaren 80 hebben samengewerkt met Lean Manufacturing, fabrikanten van banden. En
+
+7
+00:00:52,852 --> 00:00:59,859
+er was een personage, de auteur van het boek... dat trouwens in de aanbevolen lectuur
+
+8
+00:00:59,893 --> 00:01:06,399
+van deze cursus staat, precies dat over Lean Startup is, geschreven door Eric Ries, die
+
+9
+00:01:06,733 --> 00:01:12,405
+ons vertelt hoe we deze methodologie kunnen gebruiken om de methodologie aan te passen aan een start-up
+
+10
+00:01:12,439 --> 00:01:19,345
+en niet aan een bedrijf. En dat is vallen en opstaan. We zullen dus het concept
+
+11
+00:01:19,379 --> 00:01:25,385
+van iteraties en pivoteren moeten begrijpen. Het is met de markt meegaan, ervan leren, corrigeren wat
+
+12
+00:01:25,552 --> 00:01:34,394
+ik geloofde, teruggaan. En op een heel eenvoudige manier, in staat om
+
+13
+00:01:34,694 --> 00:01:40,233
+de initiële ideeën of de aanvankelijke hypothesen te leren en aan te passen waarmee ik dacht dat mijn bedrijf
+
+14
+00:01:40,266 --> 00:01:49,342
+succesvol zou zijn. Lean Startup kan worden opgevat als drie methodologieën
+
+15
+00:01:49,375 --> 00:01:57,317
+binnen de Lean. Een daarvan is een methodologie van Steve Blank, namelijk de ontwikkeling van
+
+16
+00:01:57,350 --> 00:02:05,592
+de klant of de ontdekking van de klant. Hij vertelt ons dat we eerst een klant moeten ontdekken
+
+17
+00:02:05,625 --> 00:02:11,264
+en valideren. Dat is waar het zoekproces van de ondernemer, het experimenteren van
+
+18
+00:02:11,297 --> 00:02:17,504
+de ondernemer, van pas komt. Om een bedrijf op te bouwen dat de uitvoering is, om een bedrijf te hebben, te verkopen, te
+
+19
+00:02:17,537 --> 00:02:24,677
+verkopen en te verkopen om op weg te zijn naar een bedrijf. Een deel van de Lean Startup is ook
+
+20
+00:02:24,677 --> 00:02:29,549
+om agile engineering te doen. Agile engineering is om een product te hebben, maar niet het
+
+21
+00:02:29,582 --> 00:02:35,588
+eindproduct om het te kunnen verkopen, maar om te leren een levensvatbaar minimumproduct te maken. en met
+
+22
+00:02:35,622 --> 00:02:40,360
+dit levensvatbare product, het naar de markt brengen en om feedback vragen en terugkomen om
+
+23
+00:02:40,527 --> 00:02:47,200
+wijzigingen aan te brengen en dus een proces van gaan en komen, een spil, een iteratie
+
+24
+00:02:47,267 --> 00:02:55,108
+om echt preciezer te kunnen weten wat een klant zoekt in een product. En tot slot, de
+
+25
+00:02:55,141 --> 00:03:04,684
+tool die al deze methodologieën samenbrengt, is het business model
+
+26
+00:03:04,717 --> 00:03:10,723
+canvas waar we het in het vorige deel van Osterwalder over hadden.
+
+27
+00:03:10,757 --> 00:03:18,565
+Wanneer we Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Startup gebruiken, willen we eerst een validatie uitvoeren, om een probleem te vinden dat een probleem met een oplossing belichaamt. Dat is wat we de probleemoplossingsfeed noemen, de feed van de probleemoplossing.
+
+29
+00:03:23,836 --> 00:03:30,643
+En er is een probleem dat mensen hebben, dat uw klant heeft, en dat relevant is en dat
+
+30
+00:03:30,710 --> 00:03:35,315
+belangrijk is voor veel mensen. En dat is de eerste stap. Voordat we aan technologie
+
+31
+00:03:35,348 --> 00:03:41,454
+denken, voordat we aan een fysiek product of dienst denken, zullen we
+
+32
+00:03:41,621 --> 00:03:50,029
+eerst verliefd worden op het probleem. En daarvoor moeten we het gebouw verlaten en met veel van mijn klanten praten die volgens mij
+
+33
+00:03:50,029 --> 00:03:58,271
+dat probleem of behoefte hebben. En ik heb de oplossing om dat probleem op te lossen. En hier gaan we
+
+34
+00:03:58,338 --> 00:04:00,106
+innovatie aan. Er is innovatie.
+
+35
+00:04:04,244 --> 00:04:09,249
+iets dat de manier waarop dit probleem momenteel wordt opgelost, kan verbeteren. En dat is de
+
+36
+00:04:09,249 --> 00:04:14,320
+eerste fase van het lean learning-proces. Om te kunnen valideren of er een probleem is
+
+37
+00:04:14,387 --> 00:04:18,925
+en of ik de oplossing heb die dat probleem oplost. Zodra dit gevalideerd is, gaan we naar de
+
+38
+00:04:18,992 --> 00:04:26,666
+markt om te kijken of er een product op voorraad is. Ik durf te zeggen dat... Maar eerst het
+
+39
+00:04:26,699 --> 00:04:34,307
+probleem valideren. Ten tweede durf ik een product of een dienst te bouwen om het aan de
+
+40
+00:04:34,340 --> 00:04:39,812
+klant te kunnen presenteren en ervan te leren. En dit wordt de product market fit genoemd.
+
+41
+00:04:39,846 --> 00:04:48,688
+Kan ik een product of dienst bouwen dat het probleem echt oplost en een
+
+42
+00:04:48,721 --> 00:04:56,262
+waardevoorstel doet aan dat segment van de klant? En ik moet het doen met het concept van een levensvatbaar
+
+43
+00:04:56,296 --> 00:05:08,641
+product. Ik bouw iets dat een kortere weg is om sneller en goedkoper te leren over wat een klant
+
+44
+00:05:08,775 --> 00:05:16,316
+wil. Met deze methodologie paste de productmarkt dus bij het integreren van het haalbare minimumproduct,
+
+45
+00:05:16,349 --> 00:05:23,289
+dat niet meer is dan een eenvoudig product dat een waardevol voorstel heeft en dat ik
+
+46
+00:05:23,289 --> 00:05:29,395
+aan de klant presenteer, zodat we van daaruit kunnen beginnen met het verbeteren en het product of de dienst kunnen vinden
+
+47
+00:05:29,429 --> 00:05:35,702
+die hij wil. Dat is het tweede deel van de methodiek. Als ik later het product heb
+
+48
+00:05:35,735 --> 00:05:40,406
+en de klanten me vertellen waar het is, waar ik het wil kopen, dan
+
+49
+00:05:41,874 --> 00:05:47,647
+kan ik, als ik het al heb, beginnen met de definitieve validatie van het bedrijfsmodel. Als er een
+
+50
+00:05:47,647 --> 00:05:57,156
+bedrijfsmodel is dat past, met andere woorden, als ik geld kan verdienen en ik op tijd een duurzaam bedrijf kan opzetten.
+
+51
+00:05:59,192 --> 00:06:05,398
+En we noemen dit onderdeel het bedrijfsmodel fit. En hoe doen we dit allemaal? Dat hebben we gedaan, het is niet
+
+52
+00:06:05,431 --> 00:06:09,635
+gedaan met Google-zoekopdrachten, het is niet gedaan met zoekopdrachten op internet. Het gebeurt buiten het gebouw.
+
+53
+00:06:09,669 --> 00:06:16,008
+Ik moet in elke fase buiten het gebouw naar buiten om met mensen te praten, met klantensegmenten, met mensen,
+
+54
+00:06:16,042 --> 00:06:23,950
+met mensen, zowel om mijn probleem te valideren, om te valideren of ik de oplossing heb,
+
+55
+00:06:24,384 --> 00:06:31,991
+om te valideren wanneer ik een levensvatbaar minimumproduct bouw, als het de kenmerken heeft waar een klant om
+
+56
+00:06:32,058 --> 00:06:38,364
+vraagt, om te valideren of er een markt is. en tot slot om te valideren of ik
+
+57
+00:06:38,531 --> 00:06:43,069
+geld ga verdienen met dit bedrijfsidee. Dat zijn dus de drie fasen. Onthoud dat het marktproduct past bij
+
+58
+00:06:43,102 --> 00:06:51,077
+de probleemoplossing en dat het bedrijfsmodel past. Hoe doe ik dat? het gebouw verlaten,
+
+59
+00:06:51,110 --> 00:06:56,582
+interviews afnemen. En je moet ook een structuur hebben om deze interviews te doen. Plan
+
+60
+00:06:56,582 --> 00:07:02,321
+het interview, voer het interview uit, voer het interview uit en zodra u gegevens hebt, keert u terug
+
+61
+00:07:02,388 --> 00:07:08,594
+naar het gebouw, interpreteert u het en begint u met het aanpassen van de aanvankelijke hypothesen die u had. Waar
+
+62
+00:07:08,628 --> 00:07:18,438
+heb je ze laten schrijven? Op het canvas van uw bedrijfsmodel. Dit is dus een samenvatting van hoe we Lean Startups leven.
+
+63
+00:07:18,671 --> 00:07:24,377
+en wat we hebben ontdekt is dat we met deze methodiek de
+
+64
+00:07:24,377 --> 00:07:25,244
+kans op mislukking verkleinen.

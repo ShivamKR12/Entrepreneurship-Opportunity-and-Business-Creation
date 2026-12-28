@@ -1,0 +1,447 @@
+1
+00:00:00,110 --> 00:00:03,060
+Bienvenido de nuevo. Ahora conoces
+
+2
+00:00:03,060 --> 00:00:05,010
+algunos tipos comunes de sesgo que
+
+3
+00:00:05,010 --> 00:00:07,410
+pueden entrar en juego durante los estudios de usabilidad.
+
+4
+00:00:07,410 --> 00:00:10,080
+Ten en cuenta que estar al tanto de sesgos como
+
+5
+00:00:10,080 --> 00:00:12,980
+estos es, en realidad, el primer paso para reducirlos,
+
+6
+00:00:12,980 --> 00:00:14,910
+por lo que ya estamos en camino.
+
+7
+00:00:14,910 --> 00:00:17,580
+En este vídeo, analizaremos las estrategias para
+
+8
+00:00:17,580 --> 00:00:20,725
+reducir su propio sesgo al realizar estudios de usabilidad.
+
+9
+00:00:20,725 --> 00:00:23,160
+Lo primero que puede hacer para superar los prejuicios es
+
+10
+00:00:23,160 --> 00:00:26,220
+identificar y admitir sus propios sesgos.
+
+11
+00:00:26,220 --> 00:00:27,855
+Como parte de nuestro trabajo,
+
+12
+00:00:27,855 --> 00:00:30,210
+los diseñadores de UX hacen muchas suposiciones,
+
+13
+00:00:30,210 --> 00:00:31,770
+pero también las probamos y
+
+14
+00:00:31,770 --> 00:00:34,290
+las revisamos cuando obtenemos nueva información.
+
+15
+00:00:34,290 --> 00:00:36,555
+Al reconocer tus propios sesgos,
+
+16
+00:00:36,555 --> 00:00:39,120
+puedes ser más objetivo y cuestionar
+
+17
+00:00:39,120 --> 00:00:42,085
+tus suposiciones al realizar un estudio de usabilidad.
+
+18
+00:00:42,085 --> 00:00:44,240
+Por ejemplo, imagina que estás
+
+19
+00:00:44,240 --> 00:00:46,550
+diseñando un sitio web que vende bolsos.
+
+20
+00:00:46,550 --> 00:00:48,275
+Antes de diseñar el sitio web,
+
+21
+00:00:48,275 --> 00:00:48,890
+empecemos con
+
+22
+00:00:48,890 --> 00:00:51,365
+una pequeña introspección o introspección.
+
+23
+00:00:51,365 --> 00:00:54,470
+Asegúrese de tener una hoja de papel y un bolígrafo listos.
+
+24
+00:00:54,470 --> 00:00:56,915
+Pausa el vídeo si necesitas conseguir suministros.
+
+25
+00:00:56,915 --> 00:01:00,110
+Piensa en los bolsos y responde a las siguientes preguntas.
+
+26
+00:01:00,110 --> 00:01:01,700
+Te daremos diez segundos para que
+
+27
+00:01:01,700 --> 00:01:03,845
+escribas ideas para cada una.
+
+28
+00:01:03,845 --> 00:01:06,720
+¿Quién usa bolsos?
+
+29
+00:01:15,770 --> 00:01:19,300
+¿Cómo se usan los bolsos?
+
+30
+00:01:28,120 --> 00:01:31,220
+¿Qué otras ideas tienes cuando
+
+31
+00:01:31,220 --> 00:01:34,440
+piensas en la palabra bolsos?
+
+32
+00:01:43,610 --> 00:01:46,785
+Revisemos lo que has escrito.
+
+33
+00:01:46,785 --> 00:01:48,150
+Cuando te hicieron la pregunta
+
+34
+00:01:48,150 --> 00:01:49,670
+: «¿Quién usa bolsos?», ¿
+
+35
+00:01:49,670 --> 00:01:52,040
+mencionaste a un determinado grupo de personas como las mujeres?
+
+36
+00:01:52,040 --> 00:01:55,120
+¿Ha considerado que los hombres también pueden llevar bolsos?
+
+37
+00:01:55,120 --> 00:01:56,660
+Si pensó principalmente en que
+
+38
+00:01:56,660 --> 00:01:58,550
+las mujeres usaran bolsos,
+
+39
+00:01:58,550 --> 00:02:00,200
+es posible que tenga el sesgo de que los hombres
+
+40
+00:02:00,200 --> 00:02:02,135
+no están interesados en los bolsos.
+
+41
+00:02:02,135 --> 00:02:04,010
+En algunas culturas, es común que los
+
+42
+00:02:04,010 --> 00:02:06,235
+hombres usen bolsos todos los días.
+
+43
+00:02:06,235 --> 00:02:07,895
+Cuando le hicieron la pregunta
+
+44
+00:02:07,895 --> 00:02:09,455
+: «¿Cómo se usan los bolsos?»,
+
+45
+00:02:09,455 --> 00:02:12,005
+¿mencionó llevar lápiz labial
+
+46
+00:02:12,005 --> 00:02:13,370
+, llaves o una billetera?
+
+47
+00:02:13,370 --> 00:02:15,035
+Según lo que hayas enumerado,
+
+48
+00:02:15,035 --> 00:02:16,310
+es posible que tengas un sesgo de que
+
+49
+00:02:16,310 --> 00:02:18,665
+los bolsos se utilizan para llevar ciertos artículos.
+
+50
+00:02:18,665 --> 00:02:22,115
+A veces, los bolsos se utilizan para llevar perros o para llevar el almuerzo.
+
+51
+00:02:22,115 --> 00:02:24,245
+Aprender sobre todos tus prejuicios
+
+52
+00:02:24,245 --> 00:02:26,419
+requerirá mucho trabajo y reflexión.
+
+53
+00:02:26,419 --> 00:02:28,805
+Incluso puede resultar difícil e incómodo.
+
+54
+00:02:28,805 --> 00:02:31,400
+Este ejercicio es solo un ejemplo sencillo
+
+55
+00:02:31,400 --> 00:02:34,105
+para que piense en cuáles podrían ser sus sesgos.
+
+56
+00:02:34,105 --> 00:02:37,280
+Ser consciente de tus propios prejuicios puede ayudarte a
+
+57
+00:02:37,280 --> 00:02:38,780
+evitar
+
+58
+00:02:38,780 --> 00:02:40,640
+formarte opiniones antes de obtener los resultados de tu investigación.
+
+59
+00:02:40,640 --> 00:02:42,590
+Cuando realices estudios de usabilidad,
+
+60
+00:02:42,590 --> 00:02:44,450
+asegúrate de formular las preguntas de una manera que
+
+61
+00:02:44,450 --> 00:02:47,030
+permita una diversidad de respuestas.
+
+62
+00:02:47,030 --> 00:02:50,360
+Lo siguiente que puede hacer para reducir el sesgo al realizar
+
+63
+00:02:50,360 --> 00:02:52,325
+estudios de usabilidad es encontrar
+
+64
+00:02:52,325 --> 00:02:55,150
+participantes de una muestra representativa.
+
+65
+00:02:55,150 --> 00:02:57,260
+El pequeño grupo de participantes
+
+66
+00:02:57,260 --> 00:02:59,330
+con el que realices tu estudio de usabilidad
+
+67
+00:02:59,330 --> 00:03:01,630
+debe representar a tu grupo de usuarios clave,
+
+68
+00:03:01,630 --> 00:03:03,805
+así como a los grupos de usuarios que suelen quedar marginados.
+
+69
+00:03:04,805 --> 00:03:07,765
+A continuación, defina los criterios de investigación de antemano.
+
+70
+00:03:07,765 --> 00:03:09,190
+¿Recuerdas cuando creaste
+
+71
+00:03:09,190 --> 00:03:10,930
+un plan para tu estudio de usabilidad?
+
+72
+00:03:10,930 --> 00:03:13,090
+Un par de los elementos clave se centraron en los
+
+73
+00:03:13,090 --> 00:03:15,429
+objetivos de la investigación y las preguntas de investigación.
+
+74
+00:03:15,429 --> 00:03:17,590
+Al establecer objetivos de investigación con
+
+75
+00:03:17,590 --> 00:03:20,095
+tu equipo antes de que comience el estudio de usabilidad
+
+76
+00:03:20,095 --> 00:03:21,400
+, reduces la posibilidad
+
+77
+00:03:21,400 --> 00:03:24,640
+de que los sesgos de los diseñadores te lleven por la ruta de acceso equivocada.
+
+78
+00:03:24,640 --> 00:03:28,290
+Además, formule las preguntas de la entrevista con cuidado.
+
+79
+00:03:28,290 --> 00:03:29,785
+Si le preguntamos a un participante:
+
+80
+00:03:29,785 --> 00:03:31,470
+¿Le gusta la experiencia de diseño?
+
+81
+00:03:31,470 --> 00:03:33,970
+Puede que no obtengamos toda la información que necesitamos.
+
+82
+00:03:33,970 --> 00:03:35,410
+Cíñete a
+
+83
+00:03:35,410 --> 00:03:38,245
+preguntas abiertas que no sean importantes, como «¿cómo te fue?»
+
+84
+00:03:38,245 --> 00:03:40,240
+«¿Cómo fue tu experiencia»
+
+85
+00:03:40,240 --> 00:03:43,720
+o «qué funcionó y qué no funcionó para ti y por qué?»
+
+86
+00:03:43,720 --> 00:03:46,100
+Recuerde que el objetivo de los estudios de usabilidad es
+
+87
+00:03:46,100 --> 00:03:48,710
+obtener comentarios honestos de los participantes.
+
+88
+00:03:48,710 --> 00:03:50,600
+Luego, deje que los participantes
+
+89
+00:03:50,600 --> 00:03:53,330
+se expresen plenamente y con sus propias palabras.
+
+90
+00:03:53,330 --> 00:03:54,890
+Durante el estudio de usabilidad
+
+91
+00:03:54,890 --> 00:03:56,480
+, asegúrate de entender
+
+92
+00:03:56,480 --> 00:03:58,370
+exactamente cómo se sienten los participantes y por qué.
+
+93
+00:03:58,370 --> 00:03:59,870
+Como comentamos anteriormente,
+
+94
+00:03:59,870 --> 00:04:02,975
+si necesita más claridad sobre lo que dice un participante,
+
+95
+00:04:02,975 --> 00:04:04,820
+haga una pregunta de seguimiento.
+
+96
+00:04:04,820 --> 00:04:07,925
+Por último, ten en cuenta tu lenguaje corporal.
+
+97
+00:04:07,925 --> 00:04:09,530
+¿Recuerdas el sesgo de simpatía?
+
+98
+00:04:09,530 --> 00:04:11,920
+A muchos de nosotros nos gusta complacer a la gente.
+
+99
+00:04:11,920 --> 00:04:14,180
+Si reaccionas favorablemente a algo cuando
+
+100
+00:04:14,180 --> 00:04:16,715
+eres el moderador asintiendo con la cabeza o sonriendo,
+
+101
+00:04:16,715 --> 00:04:18,710
+esto podría animar a los participantes a compartir
+
+102
+00:04:18,710 --> 00:04:21,560
+comentarios que les harán más asentir con la cabeza o sonreír.
+
+103
+00:04:21,560 --> 00:04:23,600
+Un lenguaje corporal como este puede sesgar
+
+104
+00:04:23,600 --> 00:04:26,125
+los comentarios que brindan los participantes.
+
+105
+00:04:26,125 --> 00:04:29,810
+Identificar sus propios sesgos y la forma en que sus acciones
+
+106
+00:04:29,810 --> 00:04:32,030
+pueden sesgar a los participantes es un proceso largo
+
+107
+00:04:32,030 --> 00:04:33,665
+que requiere mucha práctica.
+
+108
+00:04:33,665 --> 00:04:36,080
+Has aprendido algunos de los sesgos más comunes en la investigación sobre
+
+109
+00:04:36,080 --> 00:04:39,760
+UX y estrategias eficaces para combatir los sesgos,
+
+110
+00:04:39,760 --> 00:04:42,590
+por lo que ya has tenido un buen comienzo.
+
+111
+00:04:42,590 --> 00:04:44,600
+Próximamente, aprenderemos cómo
+
+112
+00:04:44,600 --> 00:04:47,670
+tomar notas durante un estudio de usabilidad.

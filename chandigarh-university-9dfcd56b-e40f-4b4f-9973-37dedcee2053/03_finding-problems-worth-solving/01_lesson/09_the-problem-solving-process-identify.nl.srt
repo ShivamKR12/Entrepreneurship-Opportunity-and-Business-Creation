@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+De eerste stap van het probleemoplossingsproces is het zo
+
+2
+00:00:04,990 --> 00:00:06,574
+nauwkeurig mogelijk identificeren van het probleem.
+
+3
+00:00:06,574 --> 00:00:09,941
+Door het beantwoorden van de wie, wanneer, waar en wat vragen,
+
+4
+00:00:09,941 --> 00:00:12,940
+begrijpt u de situatie beter.
+
+5
+00:00:12,940 --> 00:00:15,969
+Dit is in lijn met het agile principe om te beginnen,
+
+6
+00:00:15,969 --> 00:00:18,942
+met duidelijkheid over het probleem voordat u het probeert op te lossen.
+
+7
+00:00:18,942 --> 00:00:22,080
+U moet dan de huidige situatie in ogenschouw nemen en
+
+8
+00:00:22,080 --> 00:00:25,800
+evalueren hoe deze verschilt van een meer wenselijke situatie.
+
+9
+00:00:25,800 --> 00:00:29,761
+Om te beginnen moet u met een beknopte beschrijving van het probleem komen.

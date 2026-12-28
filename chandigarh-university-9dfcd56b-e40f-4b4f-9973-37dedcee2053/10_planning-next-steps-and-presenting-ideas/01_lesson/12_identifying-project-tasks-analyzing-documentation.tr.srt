@@ -1,0 +1,387 @@
+1
+00:00:01,340 --> 00:00:05,903
+Merhaba. Bu videoda,
+
+2
+00:00:05,903 --> 00:00:11,330
+yeni bir proje için görevleri belirlemek için önceki projelerden belgeler de dahil olmak üzere proje belgelerini analiz etmeyi öğreneceksiniz.
+
+3
+00:00:11,330 --> 00:00:15,928
+Bu belgeler, yeni bir kuruluşa
+
+4
+00:00:15,928 --> 00:00:19,916
+katıldığınızda veya yeni bir projeye geçtiğinizde bir işletmenin kullanabileceği proje tüzüklerini, e-postaları ve eski
+
+5
+00:00:19,916 --> 00:00:22,200
+proje planlarını içerir.
+
+6
+00:00:22,200 --> 00:00:26,232
+Ardından, yaklaşan etkinlikte, proje planınız
+
+7
+00:00:28,005 --> 00:00:32,940
+olarak hizmet edecek bir elektronik tabloya proje görevleri ekleyerek Sauce ve Spoon'un tablet sunumu için proje planını oluşturmaya başlayacaksınız.
+
+8
+00:00:32,940 --> 00:00:36,273
+Belgenizi başlatmak için sağlanan proje planı şablonunu kullan
+
+9
+00:00:36,273 --> 00:00:37,099
+manızı öneririm,
+
+10
+00:00:37,099 --> 00:00:39,897
+ancak kendi elektronik tablonuzu oluşturabilir veya
+
+11
+00:00:39,897 --> 00:00:42,361
+tercih ettiğiniz proje yönetimi yazılımını kullanabilirsiniz.
+
+12
+00:00:43,540 --> 00:00:49,340
+Hadi başlayalım. İlk olarak, bir proje planının amacını ve işlevini gözden geçireceğiz.
+
+13
+00:00:49,340 --> 00:00:52,346
+Bir proje planı, projeyi yolunda tutmak için
+
+14
+00:00:52,346 --> 00:00:57,332
+kapsamı, görevleri, kilometre taşlarını, bütçeyi ve
+
+15
+00:00:57,332 --> 00:01:01,520
+genel faaliyetleri belgelemenize yardımcı olduğu için büyük veya küçük herhangi bir proje için kullanışlıdır. Proje
+
+16
+00:01:01,520 --> 00:01:05,340
+planının merkezinde proje takvimi bulunur.
+
+17
+00:01:05,340 --> 00:01:09,231
+Program, proje görevleri için zaman tahminleri yapmak
+
+18
+00:01:09,231 --> 00:01:14,040
+, kilometre taşlarını belirlemek ve projenin genel ilerlemesini izlemek için rehberinizdir.
+
+19
+00:01:14,040 --> 00:01:19,038
+Bir proje yöneticisi olarak ana işlerinizden biri, tüm proje görevlerini belirlemek, her göre
+
+20
+00:01:19,038 --> 00:01:24,440
+vin ne kadar zaman alacağını tahmin etmek ve her görevin ilerlemesini izlemektir.
+
+21
+00:01:24,440 --> 00:01:27,658
+Peki plana
+
+22
+00:01:27,658 --> 00:01:29,720
+ilk kez görevler ve kilometre taşları eklemeye nasıl devam edersiniz?
+
+23
+00:01:29,720 --> 00:01:33,740
+Yaptığım ilk şey, proje tüzüğündeki hedefleri ve çıktıları gözden geçirmek.
+
+24
+00:01:33,740 --> 00:01:36,663
+Ardından, onlarla
+
+25
+00:01:36,663 --> 00:01:39,460
+ilişkili görevleri veya kilometre taşları olan tüm öğelerin bir listesini yaparım.
+
+26
+00:01:39,460 --> 00:01:40,204
+Hatırlatma olarak,
+
+27
+00:01:40,204 --> 00:01:44,680
+kilometre taşları program içinde ilerlemeyi gösteren önemli noktalardır.
+
+28
+00:01:44,680 --> 00:01:49,180
+Genellikle projenin bir teslimatının veya aşamasının tamamlanmasını ifade ederler.
+
+29
+00:01:49,180 --> 00:01:53,698
+Ve proje görevleri, belirli bir
+
+30
+00:01:53,698 --> 00:01:55,340
+süre içinde gerçekleştirilmesi gereken faaliyetleri ifade eder.
+
+31
+00:01:55,340 --> 00:01:58,865
+Her bireyin
+
+32
+00:01:58,865 --> 00:01:59,661
+rolüne ve becerilerine göre ekibin farklı üyelerine atanırlar.
+
+33
+00:02:00,840 --> 00:02:05,610
+Bir dönüm noktasına ulaşmak için, siz ve ekibiniz belirli görevleri tamamlamanız gerekir.
+
+34
+00:02:05,610 --> 00:02:08,557
+Örneğin, Sauce and
+
+35
+00:02:08,557 --> 00:02:13,700
+Spoon projesinin sonuçlarından biri, yeni tablet menülerini masa tabelaları ve e-posta patlamaları ile tanıtmaktır.
+
+36
+00:02:13,700 --> 00:02:17,461
+Bu durumda,
+
+37
+00:02:20,373 --> 00:02:23,953
+pazarlama materyallerinin son sürümlerinde imza almak ve
+
+38
+00:02:23,953 --> 00:02:26,740
+e-posta patlamalarının tarihlerini onaylamak için gereken tüm görevleri içeren bu teslimatın tamamlanması bir kilometre taşı olabilir.
+
+39
+00:02:26,740 --> 00:02:31,686
+Bu görevlerden bazıları, farklı pazarlama
+
+40
+00:02:31,686 --> 00:02:34,090
+materyallerinin birden fazla taslağını yazmayı, bir e-posta listesi oluşturmayı ve
+
+41
+00:02:34,090 --> 00:02:37,335
+e-postaları doğru tarihlerde gönderilecek programlamayı içerir.
+
+42
+00:02:37,335 --> 00:02:39,403
+Her teslimat için kendinize sorun:
+
+43
+00:02:39,403 --> 00:02:42,410
+Bunu başarmak için hangi adımları atmamız gerekiyor?
+
+44
+00:02:42,410 --> 00:02:47,240
+Adımlar, tamamlanması gereken bireysel görevler haline gelecektir.
+
+45
+00:02:47,240 --> 00:02:51,054
+Dikkatimizi Sauce and Spoon için başka bir teslimata çevirelim:
+
+46
+00:02:51,054 --> 00:02:55,261
+müşteri memnuniyetini değerlendirmek için yemek sonrası anketin uygulanması. Bu çıkt@@
+
+47
+00:02:56,340 --> 00:03:00,046
+ıyı elde etmek için hangi adımları atmanız gerekiyor?
+
+48
+00:03:00,046 --> 00:03:04,140
+Bir anket geliştirmek için bir ekip üyesi atamanız gerekebilir.
+
+49
+00:03:04,140 --> 00:03:07,056
+Ayrıca, anketi nasıl teslim edeceğinizi belirlemeniz ve bunu gerçekleştir
+
+50
+00:03:07,056 --> 00:03:08,761
+mek için bir süreç oluşturmanız gerekir.
+
+51
+00:03:10,040 --> 00:03:13,935
+Bunlar, teslimatı
+
+52
+00:03:13,935 --> 00:03:15,940
+elde etmek için tamamlamanız gereken birçok görevin sadece birkaçı.
+
+53
+00:03:15,940 --> 00:03:19,640
+Görevlerin geri kalanını ortaya çıkarmaya yardımcı olmak sizin işinizdir. Daha
+
+54
+00:03:19,640 --> 00:03:21,840
+fazla görevi nasıl ortaya çıkarırsınız?
+
+55
+00:03:21,840 --> 00:03:25,947
+Proje tüzüğüne ek olarak,
+
+56
+00:03:25,947 --> 00:03:28,140
+görevleri belirlemenize yardımcı olabilecek diğer yaygın dokümantasyon biçimleri de vardır.
+
+57
+00:03:28,140 --> 00:03:30,864
+Örneğin, paydaşlarınızdan veya
+
+58
+00:03:30,864 --> 00:03:35,540
+meslektaşlarınızdan benzer bir proje için e-postaları veya eski bir proje planını paylaşmalarını isteyebilirsiniz. Gö@@
+
+59
+00:03:35,540 --> 00:03:40,340
+rev listenizi oluştururken bunların nasıl yararlı olabileceğini tartışalım.
+
+60
+00:03:40,340 --> 00:03:44,653
+Projeyle ilgili e-postalar,
+
+61
+00:03:44,653 --> 00:03:45,991
+görevleri almanız için birçok yararlı bilgi sağlayabilir.
+
+62
+00:03:45,991 --> 00:03:49,575
+İşyerinde çok fazla iletişim e-posta üzerinden gerçekleştiğinden,
+
+63
+00:03:49,575 --> 00:03:53,863
+projenin
+
+64
+00:03:53,863 --> 00:03:55,336
+ayrıntılarıyla ilgili tartışmalar içeren ilgili e-postaların size iletilmesini isteyin.
+
+65
+00:03:55,336 --> 00:03:59,805
+Bu e-postalar görevleri ortaya çıkarmanıza yardımcı olabilir, ve ayrıca
+
+66
+00:03:59,805 --> 00:04:03,561
+ek sorularınız varsa daha fazla bağlantı kurabileceğiniz ekip üyelerini belirlemenize yardımcı olabilirler.
+
+67
+00:04:04,740 --> 00:04:07,500
+Ne
+
+68
+00:04:07,500 --> 00:04:11,740
+tür görevlerin dahil edildiğini bulmak için benzer bir girişim için eski bir proje planını gözden geçirmek de yararlıdır.
+
+69
+00:04:11,740 --> 00:04:16,257
+Örneğin, yeni bir ürün piyasaya sürmekle görevli bir proje yöneticisiy
+
+70
+00:04:16,257 --> 00:04:20,303
+seniz,
+
+71
+00:04:20,303 --> 00:04:23,694
+aynı şirket için başka ürünleri piyasaya sürme deneyimi olan bir meslektaşınızdan proje planını örnek olarak paylaşmasını isteyebilirsiniz.
+
+72
+00:04:23,694 --> 00:04:27,140
+Veya, projeniz bazı inşaat işleri içeriyorsa,
+
+73
+00:04:27,140 --> 00:04:31,701
+meslektaşlarınıza inşaat bileşenleri de içeren ilgisiz projeler hakkında soru sorabilirsiniz.
+
+74
+00:04:32,740 --> 00:04:37,095
+Önceki proje planları, kendi görev listenizi oluştururken yararlı ilham
+
+75
+00:04:37,095 --> 00:04:38,420
+sağlayabilir.
+
+76
+00:04:38,420 --> 00:04:41,811
+Ayrıca,
+
+77
+00:04:41,811 --> 00:04:47,340
+projenize yardımcı olabilecek olası görev sürelerini, konu uzmanlarını ve hatta tedarikçileri belirlemenize yardımcı olabilirler.
+
+78
+00:04:47,340 --> 00:04:51,671
+Proje belgelerini incelerken,
+
+79
+00:04:51,671 --> 00:04:56,840
+ekibinizin proje çıktılarını yürütmek için tamamlaması gereken diğer görevleri öneren bilgileri not edin.
+
+80
+00:04:56,840 --> 00:04:59,891
+Bu süreç sırasında kendinize şu gibi sorular sorun:
+
+81
+00:04:59,891 --> 00:05:04,159
+Birçok kişi tarafından üzerinde çalışılan ve bireylere atanan
+
+82
+00:05:04,159 --> 00:05:07,240
+daha küçük görevlere ayrılabilecek büyük bir görev var mı?
+
+83
+00:05:07,240 --> 00:05:11,740
+Önceki görevlerin önce tamamlanması gerektiğini ima eden sinyaller var mı?
+
+84
+00:05:11,740 --> 00:05:15,118
+Örneğin, “tablet yükle” gibi bir teslimat,
+
+85
+00:05:15,118 --> 00:05:19,440
+önceki görev olarak bir tablet satıcısının seçilmesi anlamına gelebilir.
+
+86
+00:05:19,440 --> 00:05:23,895
+Harika! Bu videoda çok şey ele aldık, bu yüzden gözden geçirelim.
+
+87
+00:05:23,895 --> 00:05:28,543
+Proje planı, projeyi yolunda tutmak için kapsamı, görevleri, kilometre taş
+
+88
+00:05:28,543 --> 00:05:33,534
+larını, bütçeyi ve genel faaliyetleri belgelemeye yardımcı olur.
+
+89
+00:05:33,534 --> 00:05:38,344
+Planınıza görevler eklemek için, proje tüzüğü
+
+90
+00:05:38,344 --> 00:05:42,436
+, e-posta dizileri ve
+
+91
+00:05:42,436 --> 00:05:45,640
+benzer bir projedeki eski proje planları gibi mevcut proje belgelerinden faydalı bilgiler arayın.
+
+92
+00:05:45,640 --> 00:05:47,729
+Proje belgelerini incelerken
+
+93
+00:05:47,729 --> 00:05:52,099
+, proje çıktılarını
+
+94
+00:05:52,099 --> 00:05:56,440
+karşılamak için ekibinizin tamamlaması gereken ek görevleri ve kilometre taşlarını öneren bilgileri not edin.
+
+95
+00:05:56,440 --> 00:05:59,005
+Harika! Bir sonraki etkinlikte, Sos ve K
+
+96
+00:05:59,005 --> 00:06:04,040
+aşık proje planını oluşturmaya başlamak için destekleyici malzemeleri gözden geçireceksiniz.
+
+97
+00:06:04,040 --> 00:06:06,562
+İşiniz bittiğinde, bir sonraki videoda görüşürüz.

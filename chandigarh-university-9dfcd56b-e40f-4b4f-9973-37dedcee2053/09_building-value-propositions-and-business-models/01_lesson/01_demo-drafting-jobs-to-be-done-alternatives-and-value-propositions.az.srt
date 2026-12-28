@@ -1,0 +1,227 @@
+1
+00:00:00,000 --> 00:00:02,520
+Gəlin görüləcək
+
+2
+00:00:02,520 --> 00:00:04,920
+işlərin,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternativlərin və dəyər təkliflərinin bu üçlüyünü necə es
+
+4
+00:00:07,259 --> 00:00:23,115
+kiz etdiyimizə nəzər salaq ki, istifadəçimiz üçün həqiqətən vacib olan şeylər haqqında gözəl, sıx, diqqət mərkəzli müştəri baxımından və oradan tullantıları minimuma endirən yaxşı, möhkəm proqram tətbiqetmələrinə əmin olmaq üçün.
+
+5
+00:00:23,115 --> 00:00:29,580
+HDD şablonuna qayıtdım və tələsiklə HVAC üçün davam edəcəyəm.
+
+6
+00:00:29,580 --> 00:00:33,735
+Düşündükləri görüləcəkləri bir iş təmir və xidmətin bi
+
+7
+00:00:33,735 --> 00:00:42,130
+tirilməsi üçün HVAC sənədlərini tapmaqdır.
+
+8
+00:00:42,130 --> 00:00:49,160
+Mövcud alternativlər satıcının
+
+9
+00:00:49,160 --> 00:00:52,895
+saytlarında bu sənədlər üçün Google-a və ya indi sahib olduğumuz
+
+10
+00:00:52,895 --> 00:00:59,085
+məhdud sənədlər sistemindən istifadə etməkdir.
+
+11
+00:00:59,085 --> 00:01:02,200
+Dəyər təklifimiz, burada yenə də bunları hə
+
+12
+00:01:02,200 --> 00:01:04,970
+mişə sınaq
+
+13
+00:01:04,970 --> 00:01:08,030
+dan keçirilə bilən bir sillogizm kimi yazardım ki, saxtalaşdırıla bilər və nə axtardığınızı bilsən.
+
+14
+00:01:08,030 --> 00:01:25,765
+Bu təli
+
+15
+00:01:25,765 --> 00:01:28,745
+matları standartlaşdıran və birləşdirən bir sənəd repo qursaq, istifadə edəcəyimiz mətnlərdən sonra saytdakı vaxt
+
+16
+00:01:28,745 --> 00:01:34,660
+larını azaldacaq.
+
+17
+00:01:34,660 --> 00:01:38,040
+Biz oradayıq. Doğru və ya səhv. Xüsusdur.
+
+18
+00:01:38,040 --> 00:01:40,500
+Hipotetik olaraq kimə uyğun olduğunu bilirik
+
+19
+00:01:40,500 --> 00:01:42,905
+və mövzu müsahibələri edə bilərik,
+
+20
+00:01:42,905 --> 00:01:46,130
+bu barədə ümidverici maraqlı nəticələr əldə etsək, bə
+
+21
+00:01:46,130 --> 00:01:49,700
+lkə də MVP testinə irəliləyə bilərik.
+
+22
+00:01:49,700 --> 00:01:52,445
+Yaxşı ölçü üçün başqa birini götürək.
+
+23
+00:01:52,445 --> 00:01:59,040
+Mən a -yə əvəzedici hissələr alı
+
+24
+00:02:00,220 --> 00:02:02,630
+ram, bu, araşdırdıqları başqa biridir.
+
+25
+00:02:02,630 --> 00:02:05,795
+Onlar zəng edə və ya mesaj göndərə
+
+26
+00:02:05,795 --> 00:02:12,135
+və müştəri ilə qarşılıqlı əlaqə kimi çıxış edə bilərlər.
+
+27
+00:02:12,135 --> 00:02:14,800
+Bu o qədər də əla deyil.
+
+28
+00:02:15,140 --> 00:02:24,635
+Özünə xidmət hissələri sifariş proqramı qursaq, mətnlər
+
+29
+00:02:24,635 --> 00:02:29,630
+ondan istifadə edəcək və bu, ödənil
+
+30
+00:02:29,630 --> 00:02:35,575
+məyən vaxtı azaldacaq.
+
+31
+00:02:35,575 --> 00:02:38,730
+Yenə də bu doğrudur, yoxsa səhvdir? Dər@@
+
+32
+00:02:38,730 --> 00:02:40,100
+hal bilmirəm, amma bilir
+
+33
+00:02:40,100 --> 00:02:43,205
+əm ki, bunlar gedə biləcəyimiz və
+
+34
+00:02:43,205 --> 00:02:47,865
+mövzu müsahibələri ilə bu fərziyyələri təsdiqləyə və ya saxtalaşdıra biləcəyimiz kifayət qədər spesifikdir.
+
+35
+00:02:47,865 --> 00:02:51,185
+Təkliflərin perspektivli göründüyünü düşünürsək, MVP. Et@@
+
+36
+00:02:51,185 --> 00:02:54,020
+mək istəyə biləcəyiniz başqa bir kiçik taktiki şey, bəz
+
+37
+00:02:54,020 --> 00:02:56,810
+ən buraya girsəniz və Əlfəcinizi Daxil etsəniz
+
+38
+00:02:56,810 --> 00:02:59,870
+,
+
+39
+00:02:59,870 --> 00:03:01,040
+onda edə biləcəyiniz bir
+
+40
+00:03:01,040 --> 00:03:01,910
+kiçik bir bağlantınız var
+
+41
+00:03:01,910 --> 00:03:19,880
+ki, onu bu sənəddə və ya tərtib etdiyiniz hər yerə, məsələn, istifadəçi hekayələrinizlə və ya sadəcə buna istinad etmək istədiyiniz bir qeydlə kopyalayıb yapışdıra bilərsiniz, məsələn, çox vaxt bu şeylərdən istifadə edə bilirsiniz onu hər kəs üçün işləyəcək şəkildə bir qədər təşkil etmək elementidir.
+
+42
+00:03:19,880 --> 00:03:21,140
+Bu,
+
+43
+00:03:21,140 --> 00:03:22,370
+xüsusi kontekstinizdə fərqli şeylər demək ola bilər,
+
+44
+00:03:22,370 --> 00:03:24,400
+lakin bu, sürətli ev işi qeydidir.
+
+45
+00:03:24,400 --> 00:03:26,180
+Ümumiyyətlə, düşünürəm ki, vacib şey bun
+
+46
+00:03:26,180 --> 00:03:27,970
+ların müştəri ilə əlaqəli olmasıdır.
+
+47
+00:03:27,970 --> 00:03:29,390
+Öyrəndiyiniz və satdıqları
+
+48
+00:03:29,390 --> 00:03:33,080
+testlərlə təsdiqlənə və ya saxtalaşdırılacaq
+
+49
+00:03:33,080 --> 00:03:35,630
+kifayət qədər spesifik var.
+
+50
+00:03:35,630 --> 00:03:37,370
+Bunu etmək asandır. Bunu lövhədə edə bilərsiniz.
+
+51
+00:03:37,370 --> 00:03:39,410
+Bunu hətta təsadüfi söhbətdə edə
+
+52
+00:03:39,410 --> 00:03:41,630
+bilərsiniz və mütləq o vaxt açıq yazmırsınız.
+
+53
+00:03:41,630 --> 00:03:43,580
+Bu barədə böyük bir şey etmək əvəzin
+
+54
+00:03:43,580 --> 00:03:46,010
+ə müntəzəm olaraq istifadə edə biləcəyiniz bir vasitə.
+
+55
+00:03:46,010 --> 00:03:47,540
+Müştəri haqqında gözəl
+
+56
+00:03:47,540 --> 00:03:49,250
+, möhkəm bir anlayış əsasını qurduğumuzdan ə
+
+57
+00:03:49,250 --> 00:03:52,860
+min olmaqda vacib şey budur.

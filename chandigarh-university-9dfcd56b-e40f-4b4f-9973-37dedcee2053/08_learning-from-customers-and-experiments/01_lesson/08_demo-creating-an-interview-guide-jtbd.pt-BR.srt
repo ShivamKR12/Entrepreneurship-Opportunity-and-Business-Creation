@@ -1,0 +1,363 @@
+1
+00:00:00,408 --> 00:00:04,116
+Vamos continuar com esse guia de entrevista aqui, vamos examinar
+
+2
+00:00:04,116 --> 00:00:08,031
+algumas perguntas, especificamente relacionadas ao nosso trabalho a ser feito, hipótese.
+
+3
+00:00:08,031 --> 00:00:12,618
+Agora, como mencionei, não há problema se houver alguma redundância nessas perguntas,
+
+4
+00:00:12,618 --> 00:00:14,985
+especialmente se for redundância lógica.
+
+5
+00:00:14,985 --> 00:00:19,367
+Um entrevistado pode responder exatamente à mesma pergunta, essencialmente à mesma pergunta,
+
+6
+00:00:19,367 --> 00:00:21,567
+de forma diferente mais tarde em uma entrevista.
+
+7
+00:00:21,567 --> 00:00:23,552
+Como ele está pensando em coisas diferentes,
+
+8
+00:00:23,552 --> 00:00:26,205
+talvez esteja entendendo um pouco melhor o que o senhor quer.
+
+9
+00:00:26,205 --> 00:00:31,039
+E, da mesma forma, uma pergunta logicamente semelhante feita de forma ligeiramente diferente
+
+10
+00:00:31,039 --> 00:00:33,578
+às vezes lhe dará respostas melhores.
+
+11
+00:00:33,578 --> 00:00:36,017
+Vamos falar um pouco mais especificamente,
+
+12
+00:00:36,017 --> 00:00:39,818
+sobre como isso pode funcionar com alguns dos formulários de perguntas que temos aqui.
+
+13
+00:00:39,818 --> 00:00:43,023
+Então, aqui está uma pergunta de propósito geral, uma espécie de pergunta de enquadramento geral para
+
+14
+00:00:43,023 --> 00:00:43,971
+H-back com pressa.
+
+15
+00:00:43,971 --> 00:00:49,888
+Podemos, se estivermos falando com Trent, o técnico,
+
+16
+00:00:49,888 --> 00:00:54,646
+perguntar, fale-me sobre seu processo para
+
+17
+00:00:54,646 --> 00:00:59,417
+sair para fazer um reparo, como o senhor faz?
+
+18
+00:00:59,417 --> 00:01:03,633
+E então poderíamos perguntar, se não ouvirmos falar de peças de reposição, mas
+
+19
+00:01:03,633 --> 00:01:05,858
+quisermos ouvi-los sobre isso.
+
+20
+00:01:05,858 --> 00:01:09,112
+Poderíamos perguntar algo como:
+
+21
+00:01:09,112 --> 00:01:14,881
+como o senhor lida com a necessidade de obter peças de reposição?
+
+22
+00:01:14,881 --> 00:01:19,345
+Mas é sempre melhor começar com algo mais geral e restringir para
+
+23
+00:01:19,345 --> 00:01:24,591
+coisas mais específicas, para minimizar a condução do assunto e, idealmente, evitá-la.
+
+24
+00:01:24,591 --> 00:01:29,579
+Agora, a próxima pergunta é: estamos tentando chegar à tensão entre hipoteticamente
+
+25
+00:01:29,579 --> 00:01:34,589
+os trabalhos a serem feitos que identificamos com eles e as alternativas existentes.
+
+26
+00:01:34,589 --> 00:01:41,560
+Então, poderíamos perguntar a eles: o que é difícil na conclusão de um trabalho?
+
+27
+00:01:41,560 --> 00:01:47,848
+Provavelmente, a pergunta mais geral que poderíamos fazer é:
+
+28
+00:01:47,848 --> 00:01:54,529
+o que é difícil em garantir que o cliente fique feliz,
+
+29
+00:01:54,529 --> 00:02:01,480
+satisfeito, o que é difícil em trabalhar com a expedição?
+
+30
+00:02:01,480 --> 00:02:06,136
+Talvez não seja necessário usar todas essas perguntas em todas as entrevistas e
+
+31
+00:02:06,136 --> 00:02:07,863
+isso é perfeitamente normal.
+
+32
+00:02:07,863 --> 00:02:11,626
+Assim, alguns entrevistados são muito falantes e lhe darão muitas informações,
+
+33
+00:02:11,626 --> 00:02:14,304
+outros, você tem de mantê-los em movimento.
+
+34
+00:02:14,304 --> 00:02:16,997
+Com mais e mais perguntas como essa,
+
+35
+00:02:16,997 --> 00:02:20,962
+para ajudá-los a desvendar o que começaram a lhe dizer.
+
+36
+00:02:20,962 --> 00:02:24,847
+Da mesma forma, as cinco coisas mais difíceis, o senhor pode pular essa pergunta se tiver alguém
+
+37
+00:02:24,847 --> 00:02:28,255
+que simplesmente vai em frente e oferece esse tipo de informação como voluntário,
+
+38
+00:02:28,255 --> 00:02:30,972
+é assim que eu faço, mas essa parte é realmente difícil.
+
+39
+00:02:30,972 --> 00:02:37,768
+Mas, novamente, estamos nos restringindo, estamos ficando mais específicos,
+
+40
+00:02:37,768 --> 00:02:41,957
+e uma pergunta aqui pode ser, bem, ok,
+
+41
+00:02:41,957 --> 00:02:48,661
+diga-me quais são as cinco coisas mais difíceis de terminar um reparo?
+
+42
+00:02:48,661 --> 00:02:52,278
+Quais são as cinco coisas mais difíceis de trabalhar com a expedição,
+
+43
+00:02:52,278 --> 00:02:53,966
+de satisfazer um cliente?
+
+44
+00:02:53,966 --> 00:02:57,800
+Se perguntarmos e eles nos derem uma resposta genérica como, bem, não sei,
+
+45
+00:02:57,800 --> 00:03:01,595
+é que, às vezes, o caminhão não é consertado tão bem quanto eu gostaria, ou algo assim.
+
+46
+00:03:01,595 --> 00:03:03,900
+Então, o senhor pode perguntar a eles essas cinco coisas principais,
+
+47
+00:03:03,900 --> 00:03:08,011
+para ter a ideia de que quer dar a eles um monte de coisas diferentes e, novamente,
+
+48
+00:03:08,011 --> 00:03:10,715
+às vezes a pergunta certa não está nessa lista.
+
+49
+00:03:10,715 --> 00:03:13,522
+O senhor pode ouvir algo deles e pedir que falem mais a respeito, portanto,
+
+50
+00:03:13,522 --> 00:03:14,724
+o importante é isso.
+
+51
+00:03:14,724 --> 00:03:19,200
+Esse guia de entrevista ajuda o senhor a contornar a entrevista e não deixar passar nada,
+
+52
+00:03:19,200 --> 00:03:22,619
+e a escolher o melhor conjunto de perguntas para fazer a um determinado assunto.
+
+53
+00:03:22,619 --> 00:03:26,215
+Para não ser algo que o senhor tenha de se certificar de fazer sempre todas
+
+54
+00:03:26,215 --> 00:03:30,125
+essas perguntas em ordem, para que tenha dados comparativos ou algo assim.
+
+55
+00:03:30,125 --> 00:03:35,899
+Mais uma vez, o senhor pode pular completamente essa pergunta,
+
+56
+00:03:35,899 --> 00:03:40,197
+mas quais são as cinco principais coisas em que gostaria
+
+57
+00:03:40,197 --> 00:03:45,175
+de melhorar este ano com os reparos?
+
+58
+00:03:45,175 --> 00:03:48,632
+Isso atinge, mais uma vez, o tipo de tensão, as aspirações,
+
+59
+00:03:48,632 --> 00:03:52,592
+a tensão entre como as coisas são e como gostariam que fossem, sem induzi-los.
+
+60
+00:03:52,592 --> 00:03:56,654
+E então, se o senhor ficar surpreso por não ter ouvido determinada coisa, pode perguntar:
+
+61
+00:03:56,654 --> 00:03:59,129
+por que tal coisa não está na sua lista,
+
+62
+00:03:59,129 --> 00:04:02,771
+Já ouvi isso de outras pessoas, essa é uma pergunta que induz?
+
+63
+00:04:02,771 --> 00:04:04,653
+Sim, é muito direcionada, mas não tem problema,
+
+64
+00:04:04,653 --> 00:04:06,692
+porque está no final do guia de entrevista.
+
+65
+00:04:06,692 --> 00:04:12,209
+Portanto, não está influenciando em nada mais, o senhor já ouviu falar desse entrevistado, então essas
+
+66
+00:04:12,209 --> 00:04:17,365
+são algumas ideias sobre como elaborar e usar um guia de entrevista com entrevistados reais.
+
+67
+00:04:17,365 --> 00:04:20,138
+Outro item é como o senhor faz anotações,
+
+68
+00:04:20,138 --> 00:04:21,792
+onde o senhor faz isso pessoalmente?
+
+69
+00:04:21,792 --> 00:04:24,716
+Eu gosto de digitar rapidamente, cometo muitos erros de digitação e
+
+70
+00:04:24,716 --> 00:04:26,837
+depois limpo a transcrição.
+
+71
+00:04:26,837 --> 00:04:30,530
+O entrevistado não se importará com a digitação, na maioria dos casos não há problema.
+
+72
+00:04:30,530 --> 00:04:32,591
+Algumas pessoas gravam as entrevistas.
+
+73
+00:04:32,591 --> 00:04:36,144
+Descobri que o que acontece na prática é que, embora o senhor possa enviar essas
+
+74
+00:04:36,144 --> 00:04:40,116
+coisas para serviços de transcrição automatizados e obtê-las transcritas.
+
+75
+00:04:40,116 --> 00:04:43,169
+Parece que ninguém, com quem já trabalhei, tem tempo para voltar e
+
+76
+00:04:43,169 --> 00:04:45,164
+realmente fazer alguma coisa com essas transcrições.
+
+77
+00:04:45,164 --> 00:04:48,199
+Por isso, pessoalmente, gosto de escrevê-las, um pouco bagunçadas,
+
+78
+00:04:48,199 --> 00:04:50,326
+limpá-las logo em seguida e
+
+79
+00:04:50,326 --> 00:04:54,250
+especialmente separar as partes que acho que são realmente importantes no momento.
+
+80
+00:04:54,250 --> 00:04:58,094
+Embora seja importante ter uma boa transcrição completa,
+
+81
+00:04:58,094 --> 00:05:02,067
+o senhor poderá voltar a ela quando sua perspectiva sobre o que é importante mudar.
+
+82
+00:05:02,067 --> 00:05:05,935
+Por fim, se tiver uma segunda pessoa que o acompanhe e faça anotações,
+
+83
+00:05:05,935 --> 00:05:07,976
+isso é excelente.
+
+84
+00:05:07,976 --> 00:05:09,972
+Mas, mais uma vez, eu me certificaria de convergir com essa pessoa,
+
+85
+00:05:09,972 --> 00:05:11,181
+certificando-me de que o senhor entenda as anotações dela.
+
+86
+00:05:11,181 --> 00:05:14,916
+Se for o senhor quem dará os próximos passos para esboçar a persona,
+
+87
+00:05:14,916 --> 00:05:15,902
+os trabalhos a serem realizados.
+
+88
+00:05:15,902 --> 00:05:20,442
+Muito bem, considere a possibilidade de sair e conversar com alguns entrevistados,
+
+89
+00:05:20,442 --> 00:05:23,709
+acho que o senhor se surpreenderá de maneiras interessantes.
+
+90
+00:05:23,709 --> 00:05:28,121
+E, independentemente disso, boa sorte com seu trabalho de criar melhores personas,
+
+91
+00:05:28,121 --> 00:05:30,044
+e hipóteses de trabalhos a serem realizados.

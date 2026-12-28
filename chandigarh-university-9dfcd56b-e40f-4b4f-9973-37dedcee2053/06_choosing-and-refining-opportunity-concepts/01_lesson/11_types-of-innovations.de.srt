@@ -1,0 +1,607 @@
+1
+00:00:17,510 --> 00:00:20,490
+Innovation wird in der Regel
+
+2
+00:00:20,490 --> 00:00:24,210
+als allgemeiner Sammelbegriff verwendet, der für alle passt.
+
+3
+00:00:24,210 --> 00:00:28,080
+In Wirklichkeit gibt es viele Kategorien von Innovationen.
+
+4
+00:00:28,080 --> 00:00:29,550
+In der Anfangsphase
+
+5
+00:00:29,550 --> 00:00:33,525
+der Branche dominiert die Produktinnovation.
+
+6
+00:00:33,525 --> 00:00:35,910
+Im Laufe der Zeit
+
+7
+00:00:35,910 --> 00:00:39,415
+sinken die Produktinnovationsraten sogar.
+
+8
+00:00:39,415 --> 00:00:43,430
+Andererseits beginnt die Prozessinnovation zu
+
+9
+00:00:43,430 --> 00:00:44,780
+Beginn der
+
+10
+00:00:44,780 --> 00:00:48,935
+Branche mit niedrigeren Raten und nimmt dann in der Folge Fahrt auf.
+
+11
+00:00:48,935 --> 00:00:51,410
+Wenn immer mehr Verbraucher
+
+12
+00:00:51,410 --> 00:00:52,850
+in das System kommen.
+
+13
+00:00:52,850 --> 00:00:55,490
+Wenn Skalierbarkeit in der Branche eingeführt wird,
+
+14
+00:00:55,490 --> 00:00:57,620
+können Unternehmen
+
+15
+00:00:57,620 --> 00:00:59,450
+die Kosten tatsächlich auf einer größeren Basis amortisieren und
+
+16
+00:00:59,450 --> 00:01:02,345
+so kostenorientierte Vorteile erzielen.
+
+17
+00:01:02,345 --> 00:01:06,005
+Noch wichtiger ist, dass
+
+18
+00:01:06,005 --> 00:01:07,850
+die Branche irgendwann zu
+
+19
+00:01:07,850 --> 00:01:10,970
+einem einzigen Design tendiert, das als dominantes Design bezeichnet wird,
+
+20
+00:01:10,970 --> 00:01:13,700
+was zur Standardisierung und
+
+21
+00:01:13,700 --> 00:01:16,445
+damit zur Effizienz der Branche beiträgt.
+
+22
+00:01:16,445 --> 00:01:17,600
+Nehmen wir das Beispiel der
+
+23
+00:01:17,600 --> 00:01:20,805
+Autoindustrie in den frühen 1900er Jahren.
+
+24
+00:01:20,805 --> 00:01:24,485
+Seit ihren Ursprüngen im Fahrrad- und Kutschenverkehr
+
+25
+00:01:24,485 --> 00:01:28,205
+gab es
+
+26
+00:01:28,205 --> 00:01:30,350
+in den frühen 1900er Jahren bedeutende Produktinnovationen in der Autoindustrie.
+
+27
+00:01:30,350 --> 00:01:32,690
+Sie hatten vorne montierte Vierzylindermotoren.
+
+28
+00:01:32,690 --> 00:01:35,030
+Sie hatten wellengetriebene Getriebe.
+
+29
+00:01:35,030 --> 00:01:36,815
+Du hattest einen gepressten Stahlrahmen.
+
+30
+00:01:36,815 --> 00:01:40,595
+All dies trug dazu bei, sich den Luxusautos
+
+31
+00:01:40,595 --> 00:01:45,590
+zuzuwenden, die tatsächlich im ersten Ford Model T gipfelten,
+
+32
+00:01:45,590 --> 00:01:48,320
+was der Höhepunkt vieler
+
+33
+00:01:48,320 --> 00:01:50,150
+Produktentwicklungsbemühungen war, mit denen das
+
+34
+00:01:50,150 --> 00:01:52,550
+erste Auto für den Massenmarkt entwickelt wurde.
+
+35
+00:01:52,550 --> 00:01:54,950
+1909
+
+36
+00:01:54,950 --> 00:01:57,290
+fand der Verkaufsstart in der Automobilindustrie statt.
+
+37
+00:01:57,290 --> 00:02:01,730
+Das Fließband wurde 1913 von Henry Ford eingeführt.
+
+38
+00:02:01,730 --> 00:02:05,270
+Was wir danach sahen, war, dass die Rate der
+
+39
+00:02:05,270 --> 00:02:07,760
+Produktverbesserungen viel
+
+40
+00:02:07,760 --> 00:02:10,595
+niedriger war als die der Prozessverbesserungen.
+
+41
+00:02:10,595 --> 00:02:14,435
+Dieser Trend rückläufiger Produktinnovationen
+
+42
+00:02:14,435 --> 00:02:15,905
+in der
+
+43
+00:02:15,905 --> 00:02:18,980
+Reifephase mit einhergehender Zunahme der Prozessinnovation
+
+44
+00:02:18,980 --> 00:02:22,295
+wiederholt sich in allen Branchen.
+
+45
+00:02:22,295 --> 00:02:24,320
+Was ist ein dominantes Design?
+
+46
+00:02:24,320 --> 00:02:25,790
+Wenn Sie eine
+
+47
+00:02:25,790 --> 00:02:29,825
+Innovation haben, die neu auf der Welt ist, konkurrieren alternative Designs.
+
+48
+00:02:29,825 --> 00:02:34,115
+Denken Sie zum Beispiel an die Videobandindustrie.
+
+49
+00:02:34,115 --> 00:02:38,375
+Sie hatten zwei konkurrierende Standards, VHS und Betamax.
+
+50
+00:02:38,375 --> 00:02:40,400
+Natürlich hat sich VHS durchgesetzt.
+
+51
+00:02:40,400 --> 00:02:43,270
+Denken Sie an die Schreibmaschinenindustrie.
+
+52
+00:02:43,270 --> 00:02:47,795
+Sie hatten die QWERTY-Tastatur im Vergleich zur Dvorak-Tastatur.
+
+53
+00:02:47,795 --> 00:02:50,875
+Und natürlich hat sich die QWERTZ-Tastatur durchgesetzt.
+
+54
+00:02:50,875 --> 00:02:54,455
+Denken Sie an den Krieg der Strömungen Ende des 19. Jahrhunderts.
+
+55
+00:02:54,455 --> 00:02:56,075
+Sie hatten die Wechselströme
+
+56
+00:02:56,075 --> 00:02:58,285
+im Vergleich zu den Gleichströmen.
+
+57
+00:02:58,285 --> 00:03:00,740
+Das Fazit ist,
+
+58
+00:03:00,740 --> 00:03:02,930
+dass, wenn Sie mehrere konkurrierende Designs haben, auf
+
+59
+00:03:05,270 --> 00:03:07,010
+lange Sicht nur eine Architektur zum Standard wird.
+
+60
+00:03:07,010 --> 00:03:11,645
+Diese Architektur nennen wir das dominante Design.
+
+61
+00:03:11,645 --> 00:03:15,320
+Dominantes Design ist das Design, das
+
+62
+00:03:15,320 --> 00:03:19,130
+beispielsweise von den Mainstream-Verbrauchern bevorzugt wird.
+
+63
+00:03:19,130 --> 00:03:22,275
+MS Dos oder Windows.
+
+64
+00:03:22,275 --> 00:03:24,795
+Diese wurden alle zu dominantem Design.
+
+65
+00:03:24,795 --> 00:03:27,680
+Aufgrund der Entwicklung des vorherrschenden Designs gibt es
+
+66
+00:03:27,680 --> 00:03:30,575
+eine Standardisierung in der Branche und die
+
+67
+00:03:30,575 --> 00:03:34,055
+anschließende Entwicklung ergänzender Produkte.
+
+68
+00:03:34,055 --> 00:03:36,950
+Ein Punkt, den es zu betonen gilt, ist, dass
+
+69
+00:03:36,950 --> 00:03:41,030
+dominante Designs in der Regel nicht immer besser sind,
+
+70
+00:03:41,030 --> 00:03:43,985
+aber sie gewinnen die Loyalität des Marktes.
+
+71
+00:03:43,985 --> 00:03:45,980
+Sie gewinnen die Loyalität des Marktes
+
+72
+00:03:45,980 --> 00:03:47,990
+entweder aufgrund von Netzwerkeffekten
+
+73
+00:03:47,990 --> 00:03:50,930
+oder aufgrund ihrer technologischen Überlegenheit
+
+74
+00:03:50,930 --> 00:03:52,850
+oder manchmal aufgrund von beidem.
+
+75
+00:03:52,850 --> 00:03:55,130
+Der entscheidende Punkt ist jedoch
+
+76
+00:03:55,130 --> 00:03:57,230
+, dass sie die Standardisierung in
+
+77
+00:03:57,230 --> 00:03:59,180
+der Branche durchsetzen, sodass
+
+78
+00:03:59,180 --> 00:04:02,450
+tatsächlich Kosteneinsparungen angestrebt werden können.
+
+79
+00:04:02,450 --> 00:04:06,485
+Wenn wir an die verschiedenen Arten von Innovationen denken,
+
+80
+00:04:08,240 --> 00:04:10,820
+fallen normalerweise fünf Arten von Innovationen auf.
+
+81
+00:04:10,820 --> 00:04:14,960
+An erster Stelle steht die Prozessinnovation,
+
+82
+00:04:14,960 --> 00:04:19,355
+die dafür sorgt, dass Unternehmen effizienter werden.
+
+83
+00:04:19,355 --> 00:04:24,635
+Dies geschieht in der Regel erst nach der Standardisierung und
+
+84
+00:04:24,635 --> 00:04:27,395
+ermöglicht es Unternehmen, die Kosten für das System zu senken
+
+85
+00:04:27,395 --> 00:04:30,980
+und die Verbraucher auf kostengünstige Weise zu bedienen.
+
+86
+00:04:30,980 --> 00:04:33,860
+Die zweite Art von Innovation
+
+87
+00:04:33,860 --> 00:04:36,830
+nennen wir inkrementelle Innovation.
+
+88
+00:04:36,830 --> 00:04:39,725
+Wenn Verbraucher ein Produkt kaufen, konzentrieren
+
+89
+00:04:39,725 --> 00:04:41,870
+sie sich normalerweise auf ein
+
+90
+00:04:41,870 --> 00:04:46,560
+Attribut oder einen vorbestellten Satz von Attributen.
+
+91
+00:04:46,560 --> 00:04:49,400
+Inkrementelle Innovation ist in der Regel
+
+92
+00:04:49,400 --> 00:04:51,410
+ein sanfter Sprung in
+
+93
+00:04:51,410 --> 00:04:54,485
+die Dimension, die für die Verbraucher am wichtigsten ist.
+
+94
+00:04:54,485 --> 00:04:56,630
+Radical ist
+
+95
+00:04:56,630 --> 00:04:58,460
+inkrementell insofern sehr ähnlich, als es
+
+96
+00:04:58,460 --> 00:05:02,465
+einen Sprung in die Dimension darstellt, die für die Verbraucher wichtig ist.
+
+97
+00:05:02,465 --> 00:05:08,020
+Aber normalerweise ist es ein drastischer Sprung oder ein diskontinuierlicher Sprung.
+
+98
+00:05:08,020 --> 00:05:11,030
+Die vierte Art von Innovation
+
+99
+00:05:11,030 --> 00:05:13,340
+nennen wir disruptive Innovation.
+
+100
+00:05:13,340 --> 00:05:15,200
+Disruptive Innovation kann
+
+101
+00:05:15,200 --> 00:05:17,815
+anhand des folgenden Beispiels veranschaulicht werden.
+
+102
+00:05:17,815 --> 00:05:21,420
+Denken Sie an Borders in den frühen 1990er Jahren.
+
+103
+00:05:21,420 --> 00:05:24,200
+Borders war ein sehr erfolgreicher stationärer Einzelhändler
+
+104
+00:05:24,200 --> 00:05:26,355
+, der Bücher verkaufte.
+
+105
+00:05:26,355 --> 00:05:31,295
+amazon.com wurde als Online-Händler gegründet.
+
+106
+00:05:31,295 --> 00:05:34,130
+Sie konnten zwar nach Borders gehen
+
+107
+00:05:34,130 --> 00:05:37,220
+und ein Buch kaufen und sofort nach Hause zurückkehren, aber
+
+108
+00:05:37,220 --> 00:05:38,780
+Sie mussten ein Buch auf
+
+109
+00:05:38,780 --> 00:05:42,160
+Amazon.com bestellen und ein paar Tage warten.
+
+110
+00:05:42,160 --> 00:05:45,200
+In erster Linie aufgrund des Wettbewerbs, also der
+
+111
+00:05:45,200 --> 00:05:47,915
+Zeit, die
+
+112
+00:05:47,915 --> 00:05:51,305
+Sie benötigen, um ein Buch mit nach Hause zu nehmen,
+
+113
+00:05:51,305 --> 00:05:55,520
+schneidet Amazon.com im Vergleich zu Borders tatsächlich schlecht ab.
+
+114
+00:05:55,520 --> 00:05:59,390
+Aber mit der Zeit wurden sie immer besser und besser.
+
+115
+00:05:59,390 --> 00:06:01,460
+Sie haben mehr Produkte hinzugefügt und sind
+
+116
+00:06:01,460 --> 00:06:03,755
+ein besseres Unternehmen geworden, wenn man so will.
+
+117
+00:06:03,755 --> 00:06:07,939
+Disruption ist im Grunde eine Art von Innovation, bei
+
+118
+00:06:07,939 --> 00:06:11,600
+der die anfängliche Qualität viel
+
+119
+00:06:11,600 --> 00:06:13,850
+niedriger ist als das, was der Mainstream
+
+120
+00:06:13,850 --> 00:06:16,880
+will, und somit einen Nischenmarkt bedient.
+
+121
+00:06:16,880 --> 00:06:23,000
+Aber mit der Zeit wächst der Nischenmarkt zu einem Massenmarkt.
+
+122
+00:06:23,000 --> 00:06:25,549
+Die letzte Art von Innovation
+
+123
+00:06:25,549 --> 00:06:27,335
+ist eine Geschäftsmodellinnovation,
+
+124
+00:06:27,335 --> 00:06:29,465
+die ich an einem Beispiel veranschaulichen werde.
+
+125
+00:06:29,465 --> 00:06:31,775
+Nehmen wir den Fall eines Unternehmens
+
+126
+00:06:31,775 --> 00:06:35,480
+, das Elektrowerkzeuge an einen Business-to-Business-Markt verkauft,
+
+127
+00:06:35,480 --> 00:06:38,060
+wobei das Unternehmen Elektrowerkzeuge an
+
+128
+00:06:38,060 --> 00:06:42,065
+seine Kunden verkauft, die sie auf ihren Baustellen verwenden.
+
+129
+00:06:42,065 --> 00:06:45,370
+Das sind mehrere Schwachstellen in diesem Geschäftsmodell.
+
+130
+00:06:45,370 --> 00:06:48,155
+Die Kunden sind für den Service verantwortlich.
+
+131
+00:06:48,155 --> 00:06:50,900
+Sie müssen die Ersatzteile auf Lager halten.
+
+132
+00:06:50,900 --> 00:06:52,370
+Noch wichtiger ist, dass sie
+
+133
+00:06:52,370 --> 00:06:54,830
+sicherstellen müssen, dass sie über die richtigen Werkzeuge für
+
+134
+00:06:54,830 --> 00:06:57,560
+die Baustelle verfügen, da das Fehlen
+
+135
+00:06:57,560 --> 00:07:00,800
+des richtigen Tools zu Umsatzeinbußen führt.
+
+136
+00:07:00,800 --> 00:07:06,770
+Wenn dieses Unternehmen beschließt, die Schwachstellen zu lindern und
+
+137
+00:07:06,770 --> 00:07:08,960
+das Geschäftsmodell von
+
+138
+00:07:08,960 --> 00:07:10,955
+einem produktorientierten Geschäftsmodell
+
+139
+00:07:10,955 --> 00:07:13,160
+auf ein serviceorientiertes Geschäftsmodell umzustellen.
+
+140
+00:07:13,160 --> 00:07:16,490
+Dann nennen wir es eine Geschäftsmodellinnovation.
+
+141
+00:07:16,490 --> 00:07:18,215
+Was beinhaltet es?
+
+142
+00:07:18,215 --> 00:07:20,345
+Das wird serviceorientiert?
+
+143
+00:07:20,345 --> 00:07:22,070
+Das Unternehmen ist nun
+
+144
+00:07:22,070 --> 00:07:25,235
+für die regelmäßige Wartung der Werkzeuge verantwortlich.
+
+145
+00:07:25,235 --> 00:07:27,320
+Das Unternehmen wartet das Ersatzteil
+
+146
+00:07:27,320 --> 00:07:29,165
+für seine Kunden und
+
+147
+00:07:29,165 --> 00:07:33,530
+stellt absolut sicher, dass die richtigen Werkzeuge für die richtige Aufgabe verfügbar sind.
+
+148
+00:07:33,530 --> 00:07:35,660
+Noch wichtiger ist, dass es ein
+
+149
+00:07:35,660 --> 00:07:39,035
+Leihwerkzeug zur Verfügung stellt, falls ein Werkzeug kaputt geht.
+
+150
+00:07:39,035 --> 00:07:42,215
+Dies nennen wir eine Änderung des Geschäftsmodells,
+
+151
+00:07:42,215 --> 00:07:46,160
+bei der der produktzentrierte Fokus auf
+
+152
+00:07:46,160 --> 00:07:51,000
+einen ganzheitlichen serviceorientierten Fokus geändert wurde.

@@ -1,0 +1,295 @@
+1
+00:00:00,516 --> 00:00:06,140
+Hemos cubierto toda la parte derecha del lienzo del modelo de negocio y
+
+2
+00:00:06,140 --> 00:00:09,360
+ahora es el momento de pasar a la parte izquierda, aunque no vamos a dedicar tanto
+
+3
+00:00:09,360 --> 00:00:12,200
+tiempo a ello en este curso.
+
+4
+00:00:12,200 --> 00:00:15,810
+La razón no es porque no sea importante, la razón es porque lo más
+
+5
+00:00:15,810 --> 00:00:19,640
+importante es conseguir un producto que encaje en el mercado cuando se está empezando.
+
+6
+00:00:19,640 --> 00:00:22,390
+Y queremos centrarnos en eso y
+
+7
+00:00:22,390 --> 00:00:25,450
+los demás elementos se citarán por sí mismos.
+
+8
+00:00:26,490 --> 00:00:30,610
+El otro lado del lienzo se refiere a lo que podríamos llamar los elementos internos de
+
+9
+00:00:30,610 --> 00:00:31,440
+la empresa.
+
+10
+00:00:31,440 --> 00:00:33,960
+Hasta ahora nos hemos centrado en los elementos externos.
+
+11
+00:00:33,960 --> 00:00:36,950
+Qué vamos a ofrecer como valor a nuestros clientes,
+
+12
+00:00:36,950 --> 00:00:41,260
+a qué clientes se lo vamos a ofrecer, cómo se lo vamos a ofrecer y
+
+13
+00:00:41,260 --> 00:00:43,450
+cómo nos van a pagar.
+
+14
+00:00:43,450 --> 00:00:47,020
+Ahora vamos a hablar de cómo vamos a entregar este valor.
+
+15
+00:00:47,020 --> 00:00:47,720
+¿Quién va a hacerlo?
+
+16
+00:00:47,720 --> 00:00:49,670
+¿Cuánto va a costar hacerlo?
+
+17
+00:00:49,670 --> 00:00:51,410
+¿Qué necesitamos para hacerlo?
+
+18
+00:00:51,410 --> 00:00:55,220
+Y de eso trata el otro lado del lienzo, de los elementos internos.
+
+19
+00:00:55,220 --> 00:00:59,810
+El primer recuadro aquí a la izquierda del lienzo es lo que
+
+20
+00:00:59,810 --> 00:01:01,840
+llamamos actividades clave.
+
+21
+00:01:01,840 --> 00:01:05,360
+Las actividades clave son ¿cuáles son sus competencias básicas?
+
+22
+00:01:05,360 --> 00:01:08,050
+¿Cuáles son las cosas en las que es realmente bueno?
+
+23
+00:01:08,050 --> 00:01:09,110
+¿En qué debería centrarse?
+
+24
+00:01:10,440 --> 00:01:11,620
+¿Es la fabricación?
+
+25
+00:01:11,620 --> 00:01:14,820
+¿Es usted un fabricante inigualable y de bajo coste?
+
+26
+00:01:14,820 --> 00:01:15,950
+¿Es el desarrollo de software?
+
+27
+00:01:15,950 --> 00:01:20,980
+¿Tiene un ojo de lince para saber qué software complacerá a los usuarios?
+
+28
+00:01:20,980 --> 00:01:22,800
+¿Es el servicio personal?
+
+29
+00:01:22,800 --> 00:01:27,720
+¿Es su capacidad para ofrecer una experiencia de servicio al cliente
+
+30
+00:01:27,720 --> 00:01:28,820
+más eficaz a su gente?
+
+31
+00:01:28,820 --> 00:01:30,880
+Ésas son las actividades clave.
+
+32
+00:01:30,880 --> 00:01:35,040
+Y definir las actividades clave está obviamente relacionado con el resto de su modelo de negocio
+
+33
+00:01:35,040 --> 00:01:37,985
+, pero también es una función de aquello en lo que usted es bueno.
+
+34
+00:01:40,539 --> 00:01:42,740
+Luego están los socios clave.
+
+35
+00:01:42,740 --> 00:01:47,140
+Sus socios son las personas que trabajan con usted para ofrecer el valor en su negocio.
+
+36
+00:01:47,140 --> 00:01:49,090
+Un tipo de socio muy importante son sus proveedores.
+
+37
+00:01:49,090 --> 00:01:50,880
+¿Quiénes son sus proveedores?
+
+38
+00:01:50,880 --> 00:01:55,850
+¿Quién más se asociará con usted en otras partes no fundamentales de su negocio?
+
+39
+00:01:55,850 --> 00:01:57,560
+Todos ellos van a ser sus socios.
+
+40
+00:01:57,560 --> 00:02:00,360
+Y con los socios, ¿qué obtiene de ellos,
+
+41
+00:02:00,360 --> 00:02:02,420
+y qué les da a ellos?
+
+42
+00:02:02,420 --> 00:02:04,530
+Porque la asociación es una calle de doble sentido.
+
+43
+00:02:06,500 --> 00:02:12,180
+En términos de su modelo de negocio, ¿qué recursos necesita?
+
+44
+00:02:12,180 --> 00:02:15,550
+Obviamente recursos financieros, pero también recursos físicos.
+
+45
+00:02:15,550 --> 00:02:17,730
+¿Necesita espacio de fabricación?
+
+46
+00:02:17,730 --> 00:02:18,790
+¿Propiedad intelectual?
+
+47
+00:02:18,790 --> 00:02:21,390
+¿Necesita patentes o marcas registradas?
+
+48
+00:02:21,390 --> 00:02:23,620
+¿Qué necesita en cuanto a recursos humanos?
+
+49
+00:02:23,620 --> 00:02:25,500
+Si necesita grandes desarrolladores web,
+
+50
+00:02:25,500 --> 00:02:28,980
+probablemente no va a hacer un buen trabajo montando su empresa en la Antártida.
+
+51
+00:02:30,090 --> 00:02:33,410
+Así que ese tipo de consideraciones, ¿cuáles son los recursos que necesita?
+
+52
+00:02:33,410 --> 00:02:38,400
+Y por último la estructura de costes que es la otra cara de los ingresos.
+
+53
+00:02:38,400 --> 00:02:43,460
+¿Cuáles son los costes más importantes y lo más importante es que usted hace la cosa por
+
+54
+00:02:43,460 --> 00:02:46,050
+menos de un coste cuando usted consigue venderlo.
+
+55
+00:02:46,050 --> 00:02:48,470
+Porque si no puedes, no tienes un negocio.
+
+56
+00:02:48,470 --> 00:02:52,470
+Así que todo esto es el lado izquierdo y es una especie de acto de equilibrio.
+
+57
+00:02:52,470 --> 00:02:55,070
+Las actividades clave son ¿qué vas a hacer?
+
+58
+00:02:55,070 --> 00:02:59,480
+Los recursos clave son ¿qué cosas vas a hacer tú mismo?
+
+59
+00:02:59,480 --> 00:03:02,440
+Y los socios clave son qué van a hacer los demás y
+
+60
+00:03:02,440 --> 00:03:05,400
+tienes que averiguar cuáles son las cosas que se te dan mejor.
+
+61
+00:03:05,400 --> 00:03:08,910
+¿Cuáles son las cosas que puede establecer de forma rentable?
+
+62
+00:03:08,910 --> 00:03:13,680
+¿Cuáles son las cosas que es mejor obtener de otra persona y
+
+63
+00:03:13,680 --> 00:03:15,360
+hacer una especie de acto de equilibrio como ese.
+
+64
+00:03:15,360 --> 00:03:17,970
+Eso es en gran parte de lo que trata el lado izquierdo del lienzo.
+
+65
+00:03:19,360 --> 00:03:21,170
+Así que lo principal aquí es,
+
+66
+00:03:21,170 --> 00:03:24,030
+que el lado izquierdo describe el interior del modelo de negocio.
+
+67
+00:03:25,090 --> 00:03:27,960
+Habla de lo que necesita para generar producto para sus clientes y
+
+68
+00:03:27,960 --> 00:03:28,660
+entregárselo.
+
+69
+00:03:29,670 --> 00:03:32,380
+Tiene que ver con lo que debería hacer usted mismo.
+
+70
+00:03:32,380 --> 00:03:35,290
+Y qué debe utilizar para otros aspectos del negocio.
+
+71
+00:03:35,290 --> 00:03:36,850
+¿A quién debe recurrir?
+
+72
+00:03:36,850 --> 00:03:39,410
+Y, ¿cuánto costará todo?
+
+73
+00:03:39,410 --> 00:03:42,260
+Estas son las preguntas que se encuentran en la parte izquierda del modelo de negocio.
+
+74
+00:03:42,260 --> 00:03:42,760
+Gracias.

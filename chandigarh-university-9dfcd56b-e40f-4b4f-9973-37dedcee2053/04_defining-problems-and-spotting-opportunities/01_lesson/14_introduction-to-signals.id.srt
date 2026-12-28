@@ -1,0 +1,607 @@
+1
+00:00:07,070 --> 00:00:09,855
+Selamat datang kembali. Minggu ini
+
+2
+00:00:09,855 --> 00:00:11,475
+Anda akan belajar bagaimana bekerja dengan
+
+3
+00:00:11,475 --> 00:00:13,035
+blok bangunan dasar dari
+
+4
+00:00:13,035 --> 00:00:16,035
+semua pemikiran masa depan, sinyal.
+
+5
+00:00:16,035 --> 00:00:19,950
+Sinyal adalah futuris apa kata-kata untuk penulis,
+
+6
+00:00:19,950 --> 00:00:21,720
+atau cat untuk pelukis,
+
+7
+00:00:21,720 --> 00:00:23,385
+atau makanan untuk koki,
+
+8
+00:00:23,385 --> 00:00:26,130
+atau kode komputer untuk pemrogram.
+
+9
+00:00:26,130 --> 00:00:30,280
+Sinyal adalah media dasar tempat fitur bekerja.
+
+10
+00:00:30,280 --> 00:00:32,040
+Sinyal adalah apa yang kita bangun
+
+11
+00:00:32,040 --> 00:00:34,699
+dari hal-hal baru, dan secara pribadi,
+
+12
+00:00:34,699 --> 00:00:36,575
+saya suka menganggap sinyal
+
+13
+00:00:36,575 --> 00:00:40,240
+sebagai alat untuk membantu kita melihat dalam kegelapan.
+
+14
+00:00:40,240 --> 00:00:41,825
+Mari saya tunjukkan apa yang saya maksud.
+
+15
+00:00:43,790 --> 00:00:45,440
+Almarhum penulis Inggris yang hebat
+
+16
+00:00:45,440 --> 00:00:47,030
+Virginia Woolf pernah menulis,
+
+17
+00:00:47,030 --> 00:00:49,220
+“Masa depan gelap,
+
+18
+00:00:49,220 --> 00:00:51,140
+yang merupakan hal terbaik yang bisa terjadi di masa depan,
+
+19
+00:00:51,140 --> 00:00:53,500
+saya pikir,” Dia tidak bermaksud gelap tidak
+
+20
+00:00:53,500 --> 00:00:56,175
+menyedihkan atau penuh dengan hal-hal buruk, maksudnya
+
+21
+00:00:56,175 --> 00:00:59,340
+gelap seperti dalam tidak terlihat, tidak dapat diketahui, dan saya setuju.
+
+22
+00:00:59,340 --> 00:01:01,925
+Masa depan yang gelap dan tidak terlihat
+
+23
+00:01:01,925 --> 00:01:03,680
+adalah anugerah yang luar biasa karena jika kita
+
+24
+00:01:03,680 --> 00:01:06,230
+tidak dapat melihat dengan tepat seperti apa masa depan,
+
+25
+00:01:06,230 --> 00:01:08,165
+maka kita masih dapat mengubahnya,
+
+26
+00:01:08,165 --> 00:01:11,135
+membentuknya, menjadikannya apa pun yang dapat kita bayangkan.
+
+27
+00:01:11,135 --> 00:01:14,014
+Tetapi jika kita ingin membentuk masa depan,
+
+28
+00:01:14,014 --> 00:01:17,165
+kita harus bisa melakukan sesuatu,
+
+29
+00:01:17,165 --> 00:01:20,905
+kita tidak bisa begitu saja melambaikan tangan kita dalam kegelapan.
+
+30
+00:01:20,905 --> 00:01:24,550
+Bagi futuris, benda yang kami pegang,
+
+31
+00:01:24,550 --> 00:01:26,900
+benda yang kami coba bentuk dan bentuk
+
+32
+00:01:26,900 --> 00:01:29,480
+hampir seperti tanah liat pemodelan,
+
+33
+00:01:29,480 --> 00:01:31,430
+itu adalah sinyal.
+
+34
+00:01:31,430 --> 00:01:33,725
+Jadi izinkan saya memberi Anda contoh sinyal,
+
+35
+00:01:33,725 --> 00:01:35,975
+dan kemudian kita akan melihat beberapa definisi.
+
+36
+00:01:35,975 --> 00:01:38,870
+Saya berada di taman lokal tempo hari dan saya melihat
+
+37
+00:01:38,870 --> 00:01:41,705
+tanda ini, NO DRONE ZONE.
+
+38
+00:01:41,705 --> 00:01:43,880
+Ini pertama kalinya aku melihat tanda seperti ini.
+
+39
+00:01:43,880 --> 00:01:45,290
+Itu menarik perhatian saya,
+
+40
+00:01:45,290 --> 00:01:48,015
+Itu membuat saya berkata, itu baru,
+
+41
+00:01:48,015 --> 00:01:49,760
+itu aneh, dan itu membuat
+
+42
+00:01:49,760 --> 00:01:51,620
+saya bertanya-tanya apa yang ada di balik tanda itu,
+
+43
+00:01:51,620 --> 00:01:53,315
+apa yang ada di balik aturan ini.
+
+44
+00:01:53,315 --> 00:01:55,105
+Jadi saya mulai memikirkannya.
+
+45
+00:01:55,105 --> 00:01:57,480
+Apakah ini masalah kebisingan?
+
+46
+00:01:57,480 --> 00:01:59,150
+Atau mungkin sesuatu tentang
+
+47
+00:01:59,150 --> 00:02:01,250
+ingin pergi ke taman dan melihat ke atas dan melihat
+
+48
+00:02:01,250 --> 00:02:03,980
+langit biru dan saya mulai membayangkan
+
+49
+00:02:03,980 --> 00:02:05,240
+seperti apa masa depan
+
+50
+00:02:05,240 --> 00:02:06,980
+jika orang ini penuh dengan drone,
+
+51
+00:02:06,980 --> 00:02:09,350
+terus-menerus berdengung di latar belakang
+
+52
+00:02:09,350 --> 00:02:11,750
+dan mengaburkan pandangan kita tentang awan.
+
+53
+00:02:11,750 --> 00:02:14,810
+Kemudian, saya bertanya-tanya mungkin itu masalah keamanan.
+
+54
+00:02:14,810 --> 00:02:19,250
+Ada beberapa kasus serangan baru-baru ini menggunakan drone.
+
+55
+00:02:19,250 --> 00:02:21,980
+Misalnya, Presiden Venezuela diserang
+
+56
+00:02:21,980 --> 00:02:25,550
+saat pidato publik di parade militer oleh pesawat tak berawak.
+
+57
+00:02:25,550 --> 00:02:27,910
+Kemudian saya mulai bertanya-tanya dengan baik,
+
+58
+00:02:27,910 --> 00:02:29,240
+bagaimana mereka akan menegakkan
+
+59
+00:02:29,240 --> 00:02:30,935
+aturan ini karena drone adalah
+
+60
+00:02:30,935 --> 00:02:34,845
+objek jarak jauh dan baru-baru ini
+
+61
+00:02:34,845 --> 00:02:36,350
+ketika ada bandara di
+
+62
+00:02:36,350 --> 00:02:38,375
+London yang ditutup karena ada
+
+63
+00:02:38,375 --> 00:02:40,160
+laporan drone yang
+
+64
+00:02:40,160 --> 00:02:42,425
+dikutip yang mungkin mengganggu pesawat,
+
+65
+00:02:42,425 --> 00:02:44,210
+tidak ada yang bisa mengetahui siapa yang
+
+66
+00:02:44,210 --> 00:02:46,160
+menerbangkan drone dari mana mereka berasal.
+
+67
+00:02:46,160 --> 00:02:49,070
+Jadi bagaimana tepatnya kita akan menegakkan aturan seperti ini,
+
+68
+00:02:49,070 --> 00:02:51,740
+dan tiket mereka, atau menghukum mereka.
+
+69
+00:02:51,740 --> 00:02:55,760
+Saya juga mulai bertanya-tanya bagaimana dengan penggunaan drone oleh polisi,
+
+70
+00:02:55,760 --> 00:02:57,980
+karena itu semakin populer.
+
+71
+00:02:57,980 --> 00:02:59,900
+Mulai melihat banyak berita
+
+72
+00:02:59,900 --> 00:03:01,670
+tentang polisi menempatkan kamera pada
+
+73
+00:03:01,670 --> 00:03:05,510
+drone dan menerbangkannya ke TKP yang dilaporkan,
+
+74
+00:03:05,510 --> 00:03:09,060
+untuk mengambil gambar sebelum polisi benar-benar bisa sampai di sana,
+
+75
+00:03:09,060 --> 00:03:12,870
+dan NO DRONE ZONE tidak akan terbuka untuk drone polisi,
+
+76
+00:03:12,870 --> 00:03:14,715
+tetapi tidak semua orang lain.
+
+77
+00:03:14,715 --> 00:03:16,940
+Apa yang
+
+78
+00:03:16,940 --> 00:03:19,820
+mulai terbentuk dari semua Ide dan pertanyaan ini
+
+79
+00:03:19,820 --> 00:03:22,205
+adalah kesadaran bahwa kita memasuki periode yang
+
+80
+00:03:22,205 --> 00:03:25,010
+benar-benar berantakan dan tidak diketahui.
+
+81
+00:03:25,010 --> 00:03:27,860
+Sebuah dunia, di mana ada banyak drone dan kita
+
+82
+00:03:27,860 --> 00:03:31,145
+masih mencari tahu seperti apa kita ingin dunia itu terlihat seperti.
+
+83
+00:03:31,145 --> 00:03:33,860
+Kami masih mencari tahu masalah privasi,
+
+84
+00:03:33,860 --> 00:03:35,915
+kami mencari tahu masalah keamanan,
+
+85
+00:03:35,915 --> 00:03:38,630
+kualitas hidup dan masalah kesehatan mental,
+
+86
+00:03:38,630 --> 00:03:40,160
+dan itulah yang membuat
+
+87
+00:03:40,160 --> 00:03:43,760
+tanda ini menjadi sinyal bagi saya tentang masa depan.
+
+88
+00:03:43,760 --> 00:03:46,010
+Ini mungkin dihentikan dan menjadi sadar akan
+
+89
+00:03:46,010 --> 00:03:48,230
+perubahan yang sedang berlangsung dan itu
+
+90
+00:03:48,230 --> 00:03:49,610
+membantu saya memikirkan
+
+91
+00:03:49,610 --> 00:03:53,075
+apa realitas perubahan itu.
+
+92
+00:03:53,075 --> 00:03:55,010
+Sekarang setelah Anda memiliki contoh
+
+93
+00:03:55,010 --> 00:03:57,760
+sinyal, mari kita bicara definisi.
+
+94
+00:03:57,760 --> 00:04:00,665
+Definisi pertama sinyal berasal dari
+
+95
+00:04:00,665 --> 00:04:02,030
+Direktur Eksekutif kami di sini di
+
+96
+00:04:02,030 --> 00:04:03,740
+institut Marina Gorbis.
+
+97
+00:04:03,740 --> 00:04:05,810
+Dia berkata, “Sinyal
+
+98
+00:04:05,810 --> 00:04:09,340
+adalah contoh spesifik dari masa depan di masa sekarang.”
+
+99
+00:04:09,340 --> 00:04:13,325
+Ini menunjukkan aspek sinyal yang sangat penting.
+
+100
+00:04:13,325 --> 00:04:15,875
+Mereka nyata dan konkret.
+
+101
+00:04:15,875 --> 00:04:18,650
+Mereka sudah ada, Anda dapat melihat mereka,
+
+102
+00:04:18,650 --> 00:04:19,910
+Anda dapat mengalaminya,
+
+103
+00:04:19,910 --> 00:04:21,245
+Anda dapat berbicara dengan mereka.
+
+104
+00:04:21,245 --> 00:04:23,754
+Ini adalah hal-hal yang sudah terjadi,
+
+105
+00:04:23,754 --> 00:04:27,145
+mereka ada sekarang, mereka nyata.
+
+106
+00:04:27,145 --> 00:04:30,590
+Definisi kedua yang banyak kita gunakan untuk berbicara tentang
+
+107
+00:04:30,590 --> 00:04:31,970
+sinyal berasal dari
+
+108
+00:04:31,970 --> 00:04:34,429
+penulis fiksi ilmiah William Gibson,
+
+109
+00:04:34,429 --> 00:04:38,555
+dia terkenal berkata, “Masa depan sudah ada di sini.
+
+110
+00:04:38,555 --> 00:04:41,205
+Hanya saja tidak didistribusikan secara merata.”
+
+111
+00:04:41,205 --> 00:04:44,570
+Ini juga menunjukkan aspek penting lainnya dari sinyal.
+
+112
+00:04:44,570 --> 00:04:48,410
+Mereka menarik karena mereka menunjuk ke
+
+113
+00:04:48,410 --> 00:04:52,340
+masa depan di mana mereka mungkin menjadi lebih terdistribusi,
+
+114
+00:04:52,340 --> 00:04:55,420
+mereka mungkin lebih umum dan tersebar luas.
+
+115
+00:04:55,420 --> 00:04:58,010
+Apa yang membuat sinyal menarik adalah,
+
+116
+00:04:58,010 --> 00:05:00,245
+mereka seperti puncak gunung es.
+
+117
+00:05:00,245 --> 00:05:02,330
+Ketika kita mulai membayangkan bagaimana
+
+118
+00:05:02,330 --> 00:05:04,880
+masa depan mungkin terungkap dan seperti apa dunia ini,
+
+119
+00:05:04,880 --> 00:05:07,340
+sinyal seperti tip kecil
+
+120
+00:05:07,340 --> 00:05:10,430
+orang yang bereksperimen dengan hal-hal baru dan mereka dapat
+
+121
+00:05:10,430 --> 00:05:12,680
+membantu kita membayangkan
+
+122
+00:05:12,680 --> 00:05:16,390
+seperti apa dunia jika didistribusikan secara merata.
+
+123
+00:05:16,390 --> 00:05:19,010
+Definisi terakhir datang untuk saya.
+
+124
+00:05:19,010 --> 00:05:22,280
+Saya suka mengatakan bahwa sinyal adalah petunjuk bahwa
+
+125
+00:05:22,280 --> 00:05:26,250
+segala sesuatunya akan segera menjadi berbeda, dan berbeda, bagaimana?
+
+126
+00:05:26,250 --> 00:05:29,900
+Itu adalah bagian sinyal yang sangat menyenangkan dan menarik.
+
+127
+00:05:29,900 --> 00:05:34,085
+Mereka berhenti dan mengatakan ha atau aha,
+
+128
+00:05:34,085 --> 00:05:37,710
+karena mereka menunjukkan kepada kita beberapa perubahan,
+
+129
+00:05:37,710 --> 00:05:40,515
+beberapa perubahan, beberapa gangguan.
+
+130
+00:05:40,515 --> 00:05:43,640
+Itulah aspek favorit saya dari sinyal untuk dimainkan,
+
+131
+00:05:43,640 --> 00:05:46,250
+untuk mencoba mencari tahu apa sifat perubahan,
+
+132
+00:05:46,250 --> 00:05:47,510
+apa perubahan arah seperti itu,
+
+133
+00:05:47,510 --> 00:05:49,110
+apa penyebab perubahan,
+
+134
+00:05:49,110 --> 00:05:51,680
+dan dengan melihat arah perubahan itu,
+
+135
+00:05:51,680 --> 00:05:55,220
+kita mendapatkan gambaran yang lebih jelas tentang ke mana kita semua akan pergi.
+
+136
+00:05:55,220 --> 00:05:57,590
+Sekarang, sinyal sering kali
+
+137
+00:05:57,590 --> 00:06:01,250
+merupakan teknologi baru atau terobosan ilmiah baru,
+
+138
+00:06:01,250 --> 00:06:02,675
+tetapi tidak harus demikian.
+
+139
+00:06:02,675 --> 00:06:06,735
+Sinyal juga bisa menjadi model bisnis baru,
+
+140
+00:06:06,735 --> 00:06:08,804
+bisa jadi proyek pemerintah,
+
+141
+00:06:08,804 --> 00:06:11,565
+bisa jadi perubahan demografi,
+
+142
+00:06:11,565 --> 00:06:14,330
+bahkan bisa jadi hanya beberapa perilaku aneh
+
+143
+00:06:14,330 --> 00:06:15,680
+yang dilakukan orang yang
+
+144
+00:06:15,680 --> 00:06:17,740
+belum pernah kita lihat sebelumnya.
+
+145
+00:06:17,740 --> 00:06:20,700
+Seringkali, sinyal adalah undang-undang,
+
+146
+00:06:20,700 --> 00:06:22,640
+atau kebijakan, atau peraturan baru,
+
+147
+00:06:22,640 --> 00:06:24,200
+dan kita akan
+
+148
+00:06:24,200 --> 00:06:25,865
+melihat di video berikutnya
+
+149
+00:06:25,865 --> 00:06:27,740
+semua jenis sinyal yang berbeda ini.
+
+150
+00:06:27,740 --> 00:06:30,590
+Kemudian, kita akan berbicara tentang bagian yang sangat menyenangkan,
+
+151
+00:06:30,590 --> 00:06:32,000
+yang adalah apa yang Anda lakukan dengan
+
+152
+00:06:32,000 --> 00:06:34,840
+sinyal ini, setelah Anda menangkapnya.

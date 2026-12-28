@@ -1,0 +1,1783 @@
+1
+00:00:10,040 --> 00:00:12,450
+Bienvenido al módulo 4 de
+
+2
+00:00:12,450 --> 00:00:14,805
+emprendimiento, sentando las bases.
+
+3
+00:00:14,805 --> 00:00:16,620
+En la lección 1,
+
+4
+00:00:16,620 --> 00:00:19,035
+hablaré sobre el proceso de descubrimiento de clientes.
+
+5
+00:00:19,035 --> 00:00:20,820
+Mencioné el descubrimiento
+
+6
+00:00:20,820 --> 00:00:22,500
+de clientes en un par de nuestras lecciones anteriores,
+
+7
+00:00:22,500 --> 00:00:24,660
+pero ahora voy a profundizar en el tema.
+
+8
+00:00:24,660 --> 00:00:27,210
+Descubrir clientes es fundamental
+
+9
+00:00:27,210 --> 00:00:29,789
+porque es la mejor manera de que los emprendedores determinen
+
+10
+00:00:29,789 --> 00:00:31,800
+si serán capaces de
+
+11
+00:00:31,800 --> 00:00:34,820
+adaptarse al mercado de sus productos y si su modelo de negocio es potencialmente
+
+12
+00:00:34,820 --> 00:00:37,190
+viable antes
+
+13
+00:00:37,190 --> 00:00:38,765
+de tener que empezar a gastar mucho dinero para crear el producto
+
+14
+00:00:38,765 --> 00:00:40,505
+y lanzar la empresa.
+
+15
+00:00:40,505 --> 00:00:44,000
+Esta es nuestra nube de palabras para esta lección de descubrimiento de clientes.
+
+16
+00:00:44,000 --> 00:00:46,130
+Como puede ver, el proceso consiste en
+
+17
+00:00:46,130 --> 00:00:48,350
+hacer suposiciones acerca de la solución que
+
+18
+00:00:48,350 --> 00:00:50,855
+necesitan los clientes y, a continuación, tratar de confirmar
+
+19
+00:00:50,855 --> 00:00:53,725
+que esas suposiciones son correctas preguntándoles.
+
+20
+00:00:53,725 --> 00:00:55,260
+No hace mucho tiempo,
+
+21
+00:00:55,260 --> 00:00:57,230
+la opinión generalizada parecía ser que
+
+22
+00:00:57,230 --> 00:00:59,150
+la mejor manera de lanzar una empresa emergente
+
+23
+00:00:59,150 --> 00:01:00,785
+era instalarla en el garaje,
+
+24
+00:01:00,785 --> 00:01:03,155
+construir un prototipo mientras se estaba en modo oculto
+
+25
+00:01:03,155 --> 00:01:06,170
+y, a continuación, introducir la solución final en el mercado.
+
+26
+00:01:06,170 --> 00:01:07,910
+En realidad,
+
+27
+00:01:07,910 --> 00:01:09,425
+el descubrimiento de clientes es lo opuesto a ese enfoque.
+
+28
+00:01:09,425 --> 00:01:11,510
+Se trata de hablar con todos
+
+29
+00:01:11,510 --> 00:01:13,865
+los clientes que puedas para asegurarte de que
+
+30
+00:01:13,865 --> 00:01:16,370
+entiendes sus necesidades y las soluciones que estarían
+
+31
+00:01:16,370 --> 00:01:19,775
+dispuestos a comprar antes de empezar a crear algo.
+
+32
+00:01:19,775 --> 00:01:21,620
+Si descubres que la mayoría de las
+
+33
+00:01:21,620 --> 00:01:22,970
+suposiciones de tu modelo de negocio
+
+34
+00:01:22,970 --> 00:01:24,620
+son correctas, estupendo.
+
+35
+00:01:24,620 --> 00:01:26,090
+Sus posibilidades de lanzar
+
+36
+00:01:26,090 --> 00:01:29,125
+un negocio exitoso son mucho más altas de lo que eran.
+
+37
+00:01:29,125 --> 00:01:30,860
+Si descubres que la mayoría de
+
+38
+00:01:30,860 --> 00:01:32,270
+tus suposiciones son incorrectas,
+
+39
+00:01:32,270 --> 00:01:33,500
+aún estás mejor.
+
+40
+00:01:33,500 --> 00:01:36,080
+No es demasiado tarde para que cambies tu producto,
+
+41
+00:01:36,080 --> 00:01:38,150
+tu modelo de ingresos o alguna otra parte
+
+42
+00:01:38,150 --> 00:01:41,060
+del modelo de negocio y comiences el proceso de nuevo.
+
+43
+00:01:41,060 --> 00:01:43,130
+A estas alturas, todos deberían
+
+44
+00:01:43,130 --> 00:01:45,470
+entender que una startup no es un negocio.
+
+45
+00:01:45,470 --> 00:01:47,720
+Es un grupo de personas que
+
+46
+00:01:47,720 --> 00:01:50,120
+buscan un modelo de negocio viable y escalable.
+
+47
+00:01:50,120 --> 00:01:52,145
+Este es el concepto fundamental en el que se
+
+48
+00:01:52,145 --> 00:01:54,815
+basa el enfoque empresarial basado en la metodología Lean Startup.
+
+49
+00:01:54,815 --> 00:01:58,085
+Al principio tienes muy pocos datos.
+
+50
+00:01:58,085 --> 00:02:00,320
+Todo lo que tienes son tus ideas y
+
+51
+00:02:00,320 --> 00:02:01,970
+las suposiciones que has hecho sobre cómo
+
+52
+00:02:01,970 --> 00:02:04,295
+convertirlas en un negocio viable. El
+
+53
+00:02:04,295 --> 00:02:07,100
+descubrimiento de clientes se basa en la premisa de que,
+
+54
+00:02:07,100 --> 00:02:09,785
+en lugar de limitarse a hacer suposiciones y llevarlas
+
+55
+00:02:09,785 --> 00:02:11,780
+a la práctica, hay que desafiarlos antes de que estés
+
+56
+00:02:11,780 --> 00:02:14,225
+realmente preparado para comprometerte con un modelo de negocio.
+
+57
+00:02:14,225 --> 00:02:17,195
+Si tus suposiciones están validadas, estupendo.
+
+58
+00:02:17,195 --> 00:02:19,010
+Si se demuestra que son incorrectas, tendrás que
+
+59
+00:02:19,010 --> 00:02:21,380
+hacer cambios en el modelo de negocio e intentarlo de nuevo.
+
+60
+00:02:21,380 --> 00:02:23,600
+La forma de validar o refutar
+
+61
+00:02:23,600 --> 00:02:26,464
+tus suposiciones es hablando con clientes reales,
+
+62
+00:02:26,464 --> 00:02:28,400
+escuchando sus respuestas
+
+63
+00:02:28,400 --> 00:02:30,345
+y observando su comportamiento.
+
+64
+00:02:30,345 --> 00:02:33,080
+Puedes realizar experimentos midiendo cómo
+
+65
+00:02:33,080 --> 00:02:34,100
+reaccionan ante
+
+66
+00:02:34,100 --> 00:02:36,545
+las diferentes estrategias que estés considerando.
+
+67
+00:02:36,545 --> 00:02:39,925
+Las suposiciones que estás probando son muy importantes.
+
+68
+00:02:39,925 --> 00:02:41,420
+Incluyen suposiciones sobre
+
+69
+00:02:41,420 --> 00:02:44,810
+la propuesta de valor real que buscan los clientes,
+
+70
+00:02:44,810 --> 00:02:47,915
+el segmento de clientes que necesita una solución,
+
+71
+00:02:47,915 --> 00:02:50,090
+los canales de los que dispones,
+
+72
+00:02:50,090 --> 00:02:51,740
+la naturaleza de la relación que
+
+73
+00:02:51,740 --> 00:02:53,255
+debes tener con tus clientes
+
+74
+00:02:53,255 --> 00:02:54,860
+y el modelo de ingresos que
+
+75
+00:02:54,860 --> 00:02:57,275
+captará el máximo valor para tu negocio.
+
+76
+00:02:57,275 --> 00:02:59,090
+Aquellos de ustedes que estén familiarizados con el
+
+77
+00:02:59,090 --> 00:03:01,729
+modelo de negocio Canvas de Alex Osterwalder
+
+78
+00:03:01,729 --> 00:03:03,260
+reconocerán que todos
+
+79
+00:03:03,260 --> 00:03:05,435
+estos artículos están en el lado derecho del Canvas,
+
+80
+00:03:05,435 --> 00:03:07,475
+el lado orientado al cliente.
+
+81
+00:03:07,475 --> 00:03:09,410
+Ahora, también estáis haciendo
+
+82
+00:03:09,410 --> 00:03:11,720
+suposiciones sobre el lado izquierdo del lienzo.
+
+83
+00:03:11,720 --> 00:03:12,830
+Sin embargo, la forma en que debe probar
+
+84
+00:03:12,830 --> 00:03:15,065
+esas suposiciones es hablando con los socios
+
+85
+00:03:15,065 --> 00:03:18,245
+, los proveedores y otras personas en lugar de con los clientes.
+
+86
+00:03:18,245 --> 00:03:21,680
+Utilizo mucho la palabra suposiciones en esta lección.
+
+87
+00:03:21,680 --> 00:03:24,440
+Si lo prefieres, puedes llamarlas hipótesis.
+
+88
+00:03:24,440 --> 00:03:26,780
+El método científico consiste en crear
+
+89
+00:03:26,780 --> 00:03:28,490
+una hipótesis y luego
+
+90
+00:03:28,490 --> 00:03:31,405
+realizar un experimento para ver si se puede confirmar.
+
+91
+00:03:31,405 --> 00:03:34,210
+Básicamente, eso es lo que estamos haciendo aquí también.
+
+92
+00:03:34,210 --> 00:03:37,220
+Al igual que una hipótesis, la mejor manera de hacer
+
+93
+00:03:37,220 --> 00:03:38,450
+una suposición es en forma de
+
+94
+00:03:38,450 --> 00:03:40,610
+afirmación, no de pregunta.
+
+95
+00:03:40,610 --> 00:03:43,115
+No se puede probar ni refutar
+
+96
+00:03:43,115 --> 00:03:44,480
+una pregunta, pero se
+
+97
+00:03:44,480 --> 00:03:46,855
+puede determinar que una afirmación es verdadera o falsa.
+
+98
+00:03:46,855 --> 00:03:49,265
+¿De qué tipo de suposiciones estoy hablando?
+
+99
+00:03:49,265 --> 00:03:50,930
+Te daré una lista para empezar.
+
+100
+00:03:50,930 --> 00:03:52,700
+Creo que estará de acuerdo en que estas
+
+101
+00:03:52,700 --> 00:03:54,620
+suposiciones son muy importantes. Si
+
+102
+00:03:54,620 --> 00:03:56,405
+alguna de ellas resulta ser falsa,
+
+103
+00:03:56,405 --> 00:03:58,655
+todo su modelo de negocio está en riesgo.
+
+104
+00:03:58,655 --> 00:04:01,155
+Puede rellenar los espacios en blanco usted mismo.
+
+105
+00:04:01,155 --> 00:04:02,980
+Una de las primeras suposiciones tiene que ver
+
+106
+00:04:02,980 --> 00:04:04,779
+con tus clientes objetivo.
+
+107
+00:04:04,779 --> 00:04:09,130
+Los mejores clientes objetivo de mi solución están en blanco.
+
+108
+00:04:09,130 --> 00:04:11,830
+Debes rellenar el espacio en blanco con todos
+
+109
+00:04:11,830 --> 00:04:14,080
+los detalles que puedas sobre quiénes crees que son,
+
+110
+00:04:14,080 --> 00:04:16,975
+qué tienen en común, etc.
+
+111
+00:04:16,975 --> 00:04:20,395
+Mis clientes objetivo necesitan una solución al problema del espacio en blanco.
+
+112
+00:04:20,395 --> 00:04:22,960
+Esta sería una descripción de la necesidad o el problema, de su
+
+113
+00:04:22,960 --> 00:04:24,490
+importancia y de
+
+114
+00:04:24,490 --> 00:04:27,145
+por qué pagarían por una solución al mismo.
+
+115
+00:04:27,145 --> 00:04:32,160
+Otras soluciones no han sido satisfactorias porque están en blanco.
+
+116
+00:04:32,160 --> 00:04:33,820
+Aquí explicaría por qué cree que
+
+117
+00:04:33,820 --> 00:04:35,290
+sus
+
+118
+00:04:35,290 --> 00:04:36,910
+clientes aceptarán su solución y por qué
+
+119
+00:04:36,910 --> 00:04:39,325
+cree que tiene una ventaja competitiva.
+
+120
+00:04:39,325 --> 00:04:43,815
+Los clientes comprarán mi solución si incluye material en blanco.
+
+121
+00:04:43,815 --> 00:04:46,430
+Esto incluiría los beneficios clave que debe
+
+122
+00:04:46,430 --> 00:04:47,690
+ofrecer y las
+
+123
+00:04:47,690 --> 00:04:50,465
+funciones clave que debe incluir la solución.
+
+124
+00:04:50,465 --> 00:04:52,970
+Estas son algunas más. Incluyen
+
+125
+00:04:52,970 --> 00:04:54,140
+las suposiciones que haces sobre
+
+126
+00:04:54,140 --> 00:04:56,050
+los canales de marketing y distribución
+
+127
+00:04:56,050 --> 00:04:58,290
+que serán
+
+128
+00:04:58,290 --> 00:05:00,770
+eficaces para llegar a tus clientes, la estrategia de precios que mejor se adapte a ti,
+
+129
+00:05:00,770 --> 00:05:03,800
+la naturaleza del modelo de ingresos que debes implementar
+
+130
+00:05:03,800 --> 00:05:04,940
+y los riesgos que tendrás que
+
+131
+00:05:04,940 --> 00:05:07,415
+afrontar para que la empresa tenga éxito.
+
+132
+00:05:07,415 --> 00:05:11,210
+Este es el manifiesto de Steve Blank para descubrir clientes.
+
+133
+00:05:11,210 --> 00:05:14,900
+No hay datos dentro de su edificio, así que salga.
+
+134
+00:05:14,900 --> 00:05:18,200
+Necesita hechos para probar o refutar su suposición.
+
+135
+00:05:18,200 --> 00:05:21,425
+Muchos de esos hechos recaen en sus clientes.
+
+136
+00:05:21,425 --> 00:05:23,690
+Debe salir del edificio y hablar con
+
+137
+00:05:23,690 --> 00:05:26,775
+esos clientes para obtener esos datos.
+
+138
+00:05:26,775 --> 00:05:30,295
+El descubrimiento de clientes es un proceso que debe gestionarse.
+
+139
+00:05:30,295 --> 00:05:31,570
+No solo estás entrevistando
+
+140
+00:05:31,570 --> 00:05:32,965
+a los clientes por el gusto de hacerlo.
+
+141
+00:05:32,965 --> 00:05:34,600
+Debes establecer objetivos para
+
+142
+00:05:34,600 --> 00:05:37,615
+el proceso y concentrarte en alcanzarlos.
+
+143
+00:05:37,615 --> 00:05:39,625
+Uno de sus objetivos más importantes
+
+144
+00:05:39,625 --> 00:05:41,230
+es confirmar o refutar
+
+145
+00:05:41,230 --> 00:05:42,550
+sus suposiciones sobre lo que se necesitará
+
+146
+00:05:42,550 --> 00:05:44,725
+para lograr que los productos se adapten al mercado.
+
+147
+00:05:44,725 --> 00:05:47,020
+Debes hacer las preguntas correctas a
+
+148
+00:05:47,020 --> 00:05:49,690
+los clientes correctos para lograr este objetivo.
+
+149
+00:05:49,690 --> 00:05:52,480
+Otro objetivo es comprender las
+
+150
+00:05:52,480 --> 00:05:53,800
+características clave que necesita tener
+
+151
+00:05:53,800 --> 00:05:55,585
+su producto para que sea aceptable.
+
+152
+00:05:55,585 --> 00:05:58,045
+Para ello, harás diferentes preguntas.
+
+153
+00:05:58,045 --> 00:05:59,920
+Hay muchos otros objetivos
+
+154
+00:05:59,920 --> 00:06:01,870
+relacionados con tu estrategia de comercialización.
+
+155
+00:06:01,870 --> 00:06:03,400
+Incluyen confirmar o
+
+156
+00:06:03,400 --> 00:06:04,690
+refutar sus suposiciones sobre
+
+157
+00:06:04,690 --> 00:06:06,445
+las mejores formas de comercializar sus productos y servicios
+
+158
+00:06:06,445 --> 00:06:08,935
+y vender sus productos y servicios.
+
+159
+00:06:08,935 --> 00:06:12,145
+Descubrir clientes no es vender.
+
+160
+00:06:12,145 --> 00:06:14,395
+Su objetivo es obtener los datos que necesita,
+
+161
+00:06:14,395 --> 00:06:16,510
+no vender en este momento.
+
+162
+00:06:16,510 --> 00:06:18,130
+Es importante que
+
+163
+00:06:18,130 --> 00:06:20,185
+comprenda plenamente las necesidades de sus clientes
+
+164
+00:06:20,185 --> 00:06:21,640
+antes de preguntarles qué
+
+165
+00:06:21,640 --> 00:06:24,415
+opinan de sus productos o servicios.
+
+166
+00:06:24,415 --> 00:06:26,620
+El proceso comienza con
+
+167
+00:06:26,620 --> 00:06:29,200
+la identificación de las suposiciones más importantes que debes validar.
+
+168
+00:06:29,200 --> 00:06:31,720
+Centrémonos primero en el segmento de clientes.
+
+169
+00:06:31,720 --> 00:06:33,340
+Anota las suposiciones que
+
+170
+00:06:33,340 --> 00:06:35,125
+haces sobre tus clientes objetivo.
+
+171
+00:06:35,125 --> 00:06:38,305
+Esto incluiría: quiénes son los clientes objetivo,
+
+172
+00:06:38,305 --> 00:06:40,150
+cuántos de ellos hay,
+
+173
+00:06:40,150 --> 00:06:42,040
+cuáles de ellos tienen más probabilidades de
+
+174
+00:06:42,040 --> 00:06:44,590
+ser los primeros en adoptarlos, etc.
+
+175
+00:06:44,590 --> 00:06:46,450
+¿Qué suposiciones hace sobre
+
+176
+00:06:46,450 --> 00:06:48,775
+la importancia o la magnitud del problema?
+
+177
+00:06:48,775 --> 00:06:50,560
+¿Es realmente importante para ellos?
+
+178
+00:06:50,560 --> 00:06:52,420
+¿Crees que lo consideran
+
+179
+00:06:52,420 --> 00:06:54,850
+una picadura de tiburón o de mosquito?
+
+180
+00:06:54,850 --> 00:06:57,790
+¿Crees que considerarían que tu producto
+
+181
+00:06:57,790 --> 00:07:01,075
+es una necesidad o una buena solución?
+
+182
+00:07:01,075 --> 00:07:02,830
+¿Qué valor crees que le
+
+183
+00:07:02,830 --> 00:07:05,125
+darían a tu solución?
+
+184
+00:07:05,125 --> 00:07:07,660
+Una vez más, documente sus suposiciones
+
+185
+00:07:07,660 --> 00:07:08,935
+para poder probarlas.
+
+186
+00:07:08,935 --> 00:07:10,990
+Probablemente incluyan suposiciones sobre
+
+187
+00:07:10,990 --> 00:07:14,770
+qué tan preparados o ansiosos están los clientes para comprar una nueva solución,
+
+188
+00:07:14,770 --> 00:07:17,095
+las funciones que deben incluir,
+
+189
+00:07:17,095 --> 00:07:19,060
+los canales que funcionarían mejor para
+
+190
+00:07:19,060 --> 00:07:20,935
+generar demanda, cerrar ventas
+
+191
+00:07:20,935 --> 00:07:23,079
+y ofrecer sus productos y servicios,
+
+192
+00:07:23,079 --> 00:07:24,910
+y cómo se
+
+193
+00:07:24,910 --> 00:07:27,145
+tomarán las decisiones de compra y quién influye en ellas.
+
+194
+00:07:27,145 --> 00:07:29,335
+Partiendo de estos supuestos clave,
+
+195
+00:07:29,335 --> 00:07:31,390
+puedes empezar a elaborar la lista de preguntas
+
+196
+00:07:31,390 --> 00:07:34,195
+que quieres hacer en las entrevistas con los clientes.
+
+197
+00:07:34,195 --> 00:07:37,360
+Ahora necesitas que los clientes hablen contigo.
+
+198
+00:07:37,360 --> 00:07:39,565
+Como comentamos en una lección anterior,
+
+199
+00:07:39,565 --> 00:07:41,320
+es probable que ya conozcas a
+
+200
+00:07:41,320 --> 00:07:43,995
+personas que estarían interesadas en tu solución. Esto se
+
+201
+00:07:43,995 --> 00:07:45,540
+debe a que
+
+202
+00:07:45,540 --> 00:07:47,310
+tu experiencia en tu sector y tu comprensión
+
+203
+00:07:47,310 --> 00:07:49,020
+del problema pueden haberte ayudado a
+
+204
+00:07:49,020 --> 00:07:51,350
+idear tu idea de emprendimiento desde el principio.
+
+205
+00:07:51,350 --> 00:07:53,410
+Sin embargo, no es una buena idea
+
+206
+00:07:53,410 --> 00:07:54,910
+hablar con demasiadas personas que
+
+207
+00:07:54,910 --> 00:07:56,410
+ya conoces cuando
+
+208
+00:07:56,410 --> 00:07:58,330
+realizas entrevistas para descubrir clientes. No
+
+209
+00:07:58,330 --> 00:08:00,610
+cabe duda de que no puedes dar mucha importancia
+
+210
+00:08:01,930 --> 00:08:03,550
+a las entrevistas con personas que consideras tus amigos íntimos.
+
+211
+00:08:03,550 --> 00:08:05,440
+Es muy probable que la respuesta que
+
+212
+00:08:05,440 --> 00:08:08,095
+recibas sea la que ellos creen que quieres escuchar.
+
+213
+00:08:08,095 --> 00:08:10,120
+Para obtener respuestas verdaderamente objetivas,
+
+214
+00:08:10,120 --> 00:08:12,700
+debes hablar con personas que no te conocen.
+
+215
+00:08:12,700 --> 00:08:16,600
+Pide recomendaciones a tus amigos y contactos cercanos.
+
+216
+00:08:16,600 --> 00:08:18,640
+Probablemente puedan conectarte con personas de
+
+217
+00:08:18,640 --> 00:08:21,010
+la industria que aún no conoces.
+
+218
+00:08:21,010 --> 00:08:23,410
+Deberías ir a donde están tus clientes.
+
+219
+00:08:23,410 --> 00:08:25,600
+Puede haber conferencias, ferias comerciales
+
+220
+00:08:25,600 --> 00:08:28,210
+e incluso reuniones de la industria a las que pueda asistir, donde
+
+221
+00:08:28,210 --> 00:08:31,285
+podrá encontrar a muchas personas a las que entrevistar al mismo tiempo.
+
+222
+00:08:31,285 --> 00:08:33,220
+Puede que la sala de la feria en sí
+
+223
+00:08:33,220 --> 00:08:35,245
+no sea el mejor lugar para realizar una entrevista,
+
+224
+00:08:35,245 --> 00:08:36,730
+pero puedes concertar una cita para
+
+225
+00:08:36,730 --> 00:08:39,115
+una entrevista individual más adelante.
+
+226
+00:08:39,115 --> 00:08:43,314
+Si estás iniciando un negocio orientado al consumidor o B2C,
+
+227
+00:08:43,314 --> 00:08:45,280
+probablemente haya muchos lugares cerca de
+
+228
+00:08:45,280 --> 00:08:47,770
+ti donde puedas encontrar clientes potenciales.
+
+229
+00:08:47,770 --> 00:08:50,755
+Es posible que desees hacer lo que se llama emboscar a extraños.
+
+230
+00:08:50,755 --> 00:08:52,720
+Esto implica acercarse a las personas cuando se encuentran en
+
+231
+00:08:52,720 --> 00:08:56,065
+situaciones que sugieren que podrían ser clientes.
+
+232
+00:08:56,065 --> 00:08:57,670
+Esto podría incluir
+
+233
+00:08:57,670 --> 00:08:58,990
+presentarte mientras esperas en la cola de
+
+234
+00:08:58,990 --> 00:09:00,370
+la cafetería y
+
+235
+00:09:00,370 --> 00:09:02,020
+pedirles unos minutos de su tiempo.
+
+236
+00:09:02,020 --> 00:09:04,300
+Sería mejor presentarte a la gente
+
+237
+00:09:04,300 --> 00:09:06,580
+cuando estén en el aparcamiento de una ferretería,
+
+238
+00:09:06,580 --> 00:09:08,830
+o incluso cuando estén dentro de la tienda viendo
+
+239
+00:09:08,830 --> 00:09:11,665
+los productos de la competencia en las estanterías.
+
+240
+00:09:11,665 --> 00:09:13,780
+Te sorprendería lo útiles que
+
+241
+00:09:13,780 --> 00:09:16,345
+pueden resultar algunas personas cuando les pidas consejos.
+
+242
+00:09:16,345 --> 00:09:19,375
+Lo que a la gente no le gusta es un argumento de venta no solicitado,
+
+243
+00:09:19,375 --> 00:09:21,835
+así que recuerda que todavía no estás intentando vender nada.
+
+244
+00:09:21,835 --> 00:09:23,890
+Pídeles solo consejos
+
+245
+00:09:23,890 --> 00:09:25,360
+y es más probable que
+
+246
+00:09:25,360 --> 00:09:27,160
+acepten hablar contigo.
+
+247
+00:09:27,160 --> 00:09:28,765
+Si eres estudiante,
+
+248
+00:09:28,765 --> 00:09:31,180
+como seguramente lo son todos los que asisten a esta clase,
+
+249
+00:09:31,180 --> 00:09:33,085
+tienes una carta adicional con la que puedes jugar.
+
+250
+00:09:33,085 --> 00:09:34,420
+Hazles saber que eres un estudiante que
+
+251
+00:09:34,420 --> 00:09:35,830
+trabaja en un proyecto de clase. A
+
+252
+00:09:35,830 --> 00:09:38,380
+la gente le gusta dar consejos a los estudiantes.
+
+253
+00:09:38,380 --> 00:09:40,810
+Usa las redes que tienes a tu disposición
+
+254
+00:09:40,810 --> 00:09:42,805
+para encontrar posibles temas para entrevistar,
+
+255
+00:09:42,805 --> 00:09:44,815
+incluida la red de exalumnos de tu escuela,
+
+256
+00:09:44,815 --> 00:09:47,005
+si eres estudiante o exalumno.
+
+257
+00:09:47,005 --> 00:09:49,510
+LinkedIn, Facebook y otros grupos de redes sociales
+
+258
+00:09:49,510 --> 00:09:51,010
+también pueden funcionar para ti.
+
+259
+00:09:51,010 --> 00:09:53,200
+Si estás lanzando una empresa B2B
+
+260
+00:09:53,200 --> 00:09:54,925
+y necesitas hablar con los ejecutivos,
+
+261
+00:09:54,925 --> 00:09:56,410
+probablemente tendrás que lidiar con los
+
+262
+00:09:56,410 --> 00:09:58,630
+guardianes de muchas empresas.
+
+263
+00:09:58,630 --> 00:10:01,150
+El guardián puede ser un asistente ejecutivo
+
+264
+00:10:01,150 --> 00:10:03,970
+o un programador para el CEO o un jefe de departamento.
+
+265
+00:10:03,970 --> 00:10:06,700
+Pídele a esa persona que te ponga
+
+266
+00:10:08,350 --> 00:10:09,625
+en contacto con las personas responsables de las distintas áreas funcionales de la empresa,
+
+267
+00:10:09,625 --> 00:10:11,575
+si aún no sabes quiénes son.
+
+268
+00:10:11,575 --> 00:10:14,110
+Es más probable que te devuelvan las llamadas si
+
+269
+00:10:14,110 --> 00:10:16,960
+puedes decir que el asistente ejecutivo te ha recomendado.
+
+270
+00:10:16,960 --> 00:10:19,255
+Ahora, he aquí otra sugerencia para ti.
+
+271
+00:10:19,255 --> 00:10:21,550
+Es muy probable que algunas de las personas
+
+272
+00:10:21,550 --> 00:10:23,020
+a las que quieras entrevistar quieran
+
+273
+00:10:23,020 --> 00:10:25,000
+echarte un vistazo antes de acordar una reunión.
+
+274
+00:10:25,000 --> 00:10:26,784
+Me buscarán en LinkedIn,
+
+275
+00:10:26,784 --> 00:10:28,630
+así que asegúrate de que tu perfil esté actualizado y
+
+276
+00:10:28,630 --> 00:10:30,895
+diga lo que quieres que diga sobre tu startup.
+
+277
+00:10:30,895 --> 00:10:32,425
+Sin embargo, no se detendrán ahí.
+
+278
+00:10:32,425 --> 00:10:34,810
+Querrán visitar el sitio web de tu empresa.
+
+279
+00:10:34,810 --> 00:10:36,220
+Esa es una buena razón para
+
+280
+00:10:38,020 --> 00:10:40,090
+configurar al menos un sitio web o una página de destino de aspecto profesional.
+
+281
+00:10:40,090 --> 00:10:42,835
+Dales la URL para que puedan encontrarla.
+
+282
+00:10:42,835 --> 00:10:44,560
+No tiene que decir demasiado,
+
+283
+00:10:44,560 --> 00:10:47,365
+pero debería ser suficiente para demostrarles que eres de fiar.
+
+284
+00:10:47,365 --> 00:10:49,240
+Una vez que estés en una entrevista,
+
+285
+00:10:49,240 --> 00:10:50,845
+¿qué preguntas debes hacer?
+
+286
+00:10:50,845 --> 00:10:51,820
+Quieres asegurarte de que
+
+287
+00:10:51,820 --> 00:10:53,340
+los comentarios que recibas sean valiosos,
+
+288
+00:10:53,340 --> 00:10:54,890
+algo en lo que puedas actuar.
+
+289
+00:10:54,890 --> 00:10:56,780
+Qué opinas de mi producto
+
+290
+00:10:56,780 --> 00:10:58,595
+no es una pregunta con la que debas empezar.
+
+291
+00:10:58,595 --> 00:11:00,175
+Lo único que es peor es:
+
+292
+00:11:00,175 --> 00:11:03,325
+¿qué opinas de mi producto, mamá?
+
+293
+00:11:03,325 --> 00:11:05,350
+Empieza por describir el propósito
+
+294
+00:11:05,350 --> 00:11:06,700
+de la reunión o entrevista
+
+295
+00:11:06,700 --> 00:11:08,680
+y pídeles que usen sus propias palabras
+
+296
+00:11:08,680 --> 00:11:10,990
+para describir el problema que te interesa.
+
+297
+00:11:10,990 --> 00:11:12,310
+Es posible que descubras que hay
+
+298
+00:11:12,310 --> 00:11:14,740
+un problema relacionado en el que no habías pensado.
+
+299
+00:11:14,740 --> 00:11:18,205
+Estos son algunos ejemplos de algunas preguntas abiertas.
+
+300
+00:11:18,205 --> 00:11:21,295
+¿Cómo le afecta el problema a usted o a su empresa?
+
+301
+00:11:21,295 --> 00:11:23,560
+La respuesta a esta pregunta puede darte mucha información sobre
+
+302
+00:11:23,560 --> 00:11:25,945
+cuánto les importa encontrar una solución
+
+303
+00:11:25,945 --> 00:11:28,585
+y cuánto estarían dispuestos a pagar para resolverla.
+
+304
+00:11:28,585 --> 00:11:31,825
+¿Con qué frecuencia o cuándo tienes el problema?
+
+305
+00:11:31,825 --> 00:11:33,415
+Esto te dará una idea de
+
+306
+00:11:33,415 --> 00:11:34,990
+cuándo y dónde tienes que llegar a ellos
+
+307
+00:11:34,990 --> 00:11:36,940
+a través de tus canales de marketing para
+
+308
+00:11:36,940 --> 00:11:39,790
+que puedas verlos cuando estén listos para comprar.
+
+309
+00:11:39,790 --> 00:11:41,980
+¿Cómo compararía esta solución
+
+310
+00:11:41,980 --> 00:11:43,570
+con otras posibles soluciones?
+
+311
+00:11:43,570 --> 00:11:45,610
+Esto le dará una buena idea de cómo puede
+
+312
+00:11:45,610 --> 00:11:46,870
+diferenciar su producto
+
+313
+00:11:46,870 --> 00:11:49,105
+de los productos de la competencia.
+
+314
+00:11:49,105 --> 00:11:51,685
+¿Qué importancia tiene el problema?
+
+315
+00:11:51,685 --> 00:11:54,145
+¿Cuánto le cuesta el problema a su empresa
+
+316
+00:11:54,145 --> 00:11:57,160
+y cuánto ha presupuestado para encontrar una solución?
+
+317
+00:11:57,160 --> 00:11:58,510
+Estas preguntas le ayudarán a
+
+318
+00:11:58,510 --> 00:12:00,655
+empezar a tomar decisiones sobre los precios.
+
+319
+00:12:00,655 --> 00:12:02,650
+¿Qué funciones son necesarias
+
+320
+00:12:02,650 --> 00:12:04,345
+para que la solución funcione para usted?
+
+321
+00:12:04,345 --> 00:12:06,550
+La respuesta a esta pregunta te ayudará a determinar qué
+
+322
+00:12:06,550 --> 00:12:08,905
+necesitas y qué no necesitas tener en tu MVP
+
+323
+00:12:08,905 --> 00:12:12,005
+y en la versión 1.0 de tu producto.
+
+324
+00:12:12,005 --> 00:12:14,490
+¿Dónde y cómo esperarías
+
+325
+00:12:14,490 --> 00:12:16,470
+comprar una solución a este problema?
+
+326
+00:12:16,470 --> 00:12:17,670
+Esto le ayudará a determinar
+
+327
+00:12:17,670 --> 00:12:18,870
+los canales de venta que necesita
+
+328
+00:12:18,870 --> 00:12:20,565
+utilizar y el modelo de ingresos
+
+329
+00:12:20,565 --> 00:12:22,595
+que sería el más aceptable.
+
+330
+00:12:22,595 --> 00:12:25,645
+¿Quién tendría que participar en la decisión de compra?
+
+331
+00:12:25,645 --> 00:12:27,340
+Esto le indicará qué tan complejo
+
+332
+00:12:27,340 --> 00:12:29,200
+puede ser su proceso de venta
+
+333
+00:12:29,200 --> 00:12:32,650
+y si su usuario final es realmente su cliente o no.
+
+334
+00:12:32,650 --> 00:12:34,810
+¿Qué más debería haberte preguntado?
+
+335
+00:12:34,810 --> 00:12:36,250
+Esta pregunta puede revelar
+
+336
+00:12:36,250 --> 00:12:37,840
+algunas cuestiones importantes que no has
+
+337
+00:12:37,840 --> 00:12:39,340
+considerado
+
+338
+00:12:39,340 --> 00:12:41,140
+y que podrían generar tanto problemas como oportunidades.
+
+339
+00:12:41,140 --> 00:12:44,320
+También te ayudará a planificar tu próxima entrevista.
+
+340
+00:12:44,320 --> 00:12:46,480
+Estos son algunos consejos sobre cómo aprovechar
+
+341
+00:12:46,480 --> 00:12:47,950
+al máximo tus entrevistas.
+
+342
+00:12:47,950 --> 00:12:50,965
+En primer lugar, lo mejor son las reuniones presenciales e individuales.
+
+343
+00:12:50,965 --> 00:12:52,360
+Las reuniones virtuales son mejores que
+
+344
+00:12:52,360 --> 00:12:54,370
+nada y ahora todos sabemos cómo organizarlas.
+
+345
+00:12:54,370 --> 00:12:56,170
+Aun así, es difícil leer
+
+346
+00:12:56,170 --> 00:12:58,945
+el lenguaje corporal de los clientes a través de su cámara web.
+
+347
+00:12:58,945 --> 00:13:01,390
+Las reuniones de grupo pueden ser un problema.
+
+348
+00:13:01,390 --> 00:13:04,120
+Hacen que sea demasiado fácil que una persona domine
+
+349
+00:13:04,120 --> 00:13:05,830
+la conversación mientras todos los demás
+
+350
+00:13:05,830 --> 00:13:08,065
+asienten con la cabeza y están de acuerdo con lo que dijo el líder.
+
+351
+00:13:08,065 --> 00:13:10,630
+Esto es especialmente cierto si el grupo incluye personas que
+
+352
+00:13:10,630 --> 00:13:13,585
+trabajan para la misma empresa y una de ellas es el jefe.
+
+353
+00:13:13,585 --> 00:13:16,150
+Haga preguntas abiertas y pídales que
+
+354
+00:13:16,150 --> 00:13:18,445
+compartan historias sobre sus experiencias.
+
+355
+00:13:18,445 --> 00:13:20,200
+Sus respuestas le proporcionarán
+
+356
+00:13:20,200 --> 00:13:21,760
+más información de la que
+
+357
+00:13:21,760 --> 00:13:24,205
+podría haber obtenido con un rápido sí o un no.
+
+358
+00:13:24,205 --> 00:13:27,265
+Escuche atentamente y observe su lenguaje corporal.
+
+359
+00:13:27,265 --> 00:13:29,020
+Si es posible, puede ser
+
+360
+00:13:29,020 --> 00:13:30,640
+útil tener a alguien contigo que tome
+
+361
+00:13:30,640 --> 00:13:31,990
+notas para que puedas
+
+362
+00:13:31,990 --> 00:13:34,765
+concentrarte en tu interacción con el cliente.
+
+363
+00:13:34,765 --> 00:13:38,170
+Recuerda que descubrir clientes no significa vender.
+
+364
+00:13:38,170 --> 00:13:40,000
+No describas tu solución demasiado
+
+365
+00:13:40,000 --> 00:13:43,445
+pronto ni conviertas la reunión en un argumento de venta.
+
+366
+00:13:43,445 --> 00:13:45,675
+Al final de la reunión, no
+
+367
+00:13:45,675 --> 00:13:47,760
+olvides preguntarles si hay algo más que
+
+368
+00:13:47,760 --> 00:13:50,550
+quieran compartir y sobre el que no hayas preguntado todavía,
+
+369
+00:13:50,550 --> 00:13:53,390
+y comprueba si puedes conseguir que te recomienden a otra persona.
+
+370
+00:13:53,390 --> 00:13:55,420
+Quiero decir unas palabras
+
+371
+00:13:55,420 --> 00:13:57,835
+sobre tu producto mínimo viable o MVP.
+
+372
+00:13:57,835 --> 00:13:59,110
+Como mencioné anteriormente,
+
+373
+00:13:59,110 --> 00:14:01,240
+es la versión más simple y básica
+
+374
+00:14:01,240 --> 00:14:03,445
+del producto o servicio que puedes ofrecer.
+
+375
+00:14:03,445 --> 00:14:07,090
+Su propósito es demostrar el valor suficiente a los clientes para
+
+376
+00:14:07,090 --> 00:14:08,680
+que puedan decidir si lo
+
+377
+00:14:08,680 --> 00:14:10,975
+usarán o no y, con suerte, pagarlo.
+
+378
+00:14:10,975 --> 00:14:13,330
+Es una forma de obtener comentarios tempranos de
+
+379
+00:14:13,330 --> 00:14:14,950
+los clientes para guiarte en
+
+380
+00:14:14,950 --> 00:14:17,185
+el desarrollo de tus futuros productos.
+
+381
+00:14:17,185 --> 00:14:19,270
+Puede que no sea un producto en absoluto.
+
+382
+00:14:19,270 --> 00:14:20,530
+El producto mínimo viable para
+
+383
+00:14:20,530 --> 00:14:22,120
+Dropbox era un vídeo que las personas
+
+384
+00:14:22,120 --> 00:14:23,500
+pudieran ver y un botón en el que pudieran
+
+385
+00:14:23,500 --> 00:14:25,795
+hacer clic para expresar su interés.
+
+386
+00:14:25,795 --> 00:14:29,050
+Una vez más, no presentes tu solución hasta que
+
+387
+00:14:29,050 --> 00:14:31,870
+sepas cuál es la solución que realmente necesitan.
+
+388
+00:14:31,870 --> 00:14:33,820
+Sin embargo, una vez que llegues a ese punto,
+
+389
+00:14:33,820 --> 00:14:36,010
+puede resultar útil utilizar tu MVP
+
+390
+00:14:36,010 --> 00:14:38,500
+durante la búsqueda de clientes para demostrar
+
+391
+00:14:38,500 --> 00:14:41,260
+la solución que estás creando y conseguir que los clientes
+
+392
+00:14:41,260 --> 00:14:44,695
+den su opinión sobre lo que les funciona y lo que no.
+
+393
+00:14:44,695 --> 00:14:47,679
+Una vez que un cliente empieza a interactuar con tu MVP,
+
+394
+00:14:47,679 --> 00:14:49,390
+puede resultar difícil conseguir que vuelva
+
+395
+00:14:49,390 --> 00:14:51,760
+a centrarse en el problema en sí.
+
+396
+00:14:51,760 --> 00:14:53,830
+Dile al cliente que quieres que te
+
+397
+00:14:53,830 --> 00:14:55,495
+dé una valoración sincera.
+
+398
+00:14:55,495 --> 00:14:57,475
+No es necesario que sean educados.
+
+399
+00:14:57,475 --> 00:15:00,145
+Si te dicen que les gusta tu producto,
+
+400
+00:15:00,145 --> 00:15:02,335
+no des por sentado que están dispuestos a comprarlo.
+
+401
+00:15:02,335 --> 00:15:04,150
+Hay una gran diferencia entre que les guste
+
+402
+00:15:04,150 --> 00:15:06,310
+un producto y que estén dispuestos a pagar por él.
+
+403
+00:15:06,310 --> 00:15:08,200
+Solo cuando estés bastante seguro de
+
+404
+00:15:08,200 --> 00:15:10,030
+que tu solución satisfará sus necesidades,
+
+405
+00:15:10,030 --> 00:15:11,380
+deberías preguntarles si es algo por lo
+
+406
+00:15:11,380 --> 00:15:12,940
+que estarían dispuestos a pagar.
+
+407
+00:15:12,940 --> 00:15:16,480
+Si dicen que no, asegúrate de entender por qué no.
+
+408
+00:15:16,480 --> 00:15:19,150
+Si te dicen que sí, es porque aún no
+
+409
+00:15:19,150 --> 00:15:20,950
+has terminado, tienes que preguntarles qué proceso deberían
+
+410
+00:15:20,950 --> 00:15:23,110
+seguir para que se apruebe la compra,
+
+411
+00:15:23,110 --> 00:15:25,914
+qué modelo de precios e ingresos sería aceptable
+
+412
+00:15:25,914 --> 00:15:29,120
+y qué canales serían más adecuados para ellos.
+
+413
+00:15:29,120 --> 00:15:31,515
+Después de hablar con varios clientes,
+
+414
+00:15:31,515 --> 00:15:32,820
+detectarás algunos patrones
+
+415
+00:15:32,820 --> 00:15:34,065
+en las respuestas que recibas.
+
+416
+00:15:34,065 --> 00:15:36,570
+Eso está bien. Eso es lo que esperas.
+
+417
+00:15:36,570 --> 00:15:37,980
+Solo asegúrate de haber hablado con
+
+418
+00:15:37,980 --> 00:15:41,195
+suficientes clientes para sacar una conclusión sólida.
+
+419
+00:15:41,195 --> 00:15:44,395
+Intenta entrevistar al menos de 5 a 10 clientes y, a
+
+420
+00:15:44,395 --> 00:15:45,955
+continuación, evalúa lo que has aprendido.
+
+421
+00:15:45,955 --> 00:15:47,770
+Usa métricas cuantificables para
+
+422
+00:15:47,770 --> 00:15:49,570
+ver si estás llegando a un consenso.
+
+423
+00:15:49,570 --> 00:15:51,940
+Si la mayoría de las personas con las que hablas
+
+424
+00:15:51,940 --> 00:15:54,294
+confirman una de tus principales suposiciones,
+
+425
+00:15:54,294 --> 00:15:57,280
+márcala como verdadera y comienza a probar otras.
+
+426
+00:15:57,280 --> 00:15:58,870
+Si una mayoría clara
+
+427
+00:15:58,870 --> 00:16:00,669
+refuta una de tus suposiciones,
+
+428
+00:16:00,669 --> 00:16:02,530
+pregúntate qué cambios debes
+
+429
+00:16:02,530 --> 00:16:04,765
+hacer en tu modelo antes de continuar.
+
+430
+00:16:04,765 --> 00:16:06,535
+Si te encuentras en un punto intermedio,
+
+431
+00:16:06,535 --> 00:16:08,170
+refina tus preguntas con lo que has
+
+432
+00:16:08,170 --> 00:16:11,275
+aprendido y ve a hablar con 5 o 10 clientes más.
+
+433
+00:16:11,275 --> 00:16:14,110
+Después de haber entrevistado a los clientes durante un tiempo,
+
+434
+00:16:14,110 --> 00:16:15,895
+deberías poder empezar a centrarte
+
+435
+00:16:15,895 --> 00:16:18,070
+en quiénes serán tus primeros usuarios.
+
+436
+00:16:18,070 --> 00:16:20,290
+Cuando descubras que más de la mitad de las personas con las
+
+437
+00:16:20,290 --> 00:16:22,480
+que hablas son potenciales usuarios pioneros,
+
+438
+00:16:22,480 --> 00:16:24,460
+sabrás que estás en el camino correcto.
+
+439
+00:16:24,460 --> 00:16:26,080
+Probablemente termines entrevistando
+
+440
+00:16:26,080 --> 00:16:29,365
+al menos a 20 o 30 clientes antes de llegar a este punto.
+
+441
+00:16:29,365 --> 00:16:32,230
+He aquí un libro que te recomiendo para ayudarte a
+
+442
+00:16:32,230 --> 00:16:33,790
+entender mejor cómo obtener buenos resultados en
+
+443
+00:16:33,790 --> 00:16:35,440
+tus entrevistas de descubrimiento de clientes.
+
+444
+00:16:35,440 --> 00:16:38,620
+Se llama Talking to Humans de Gift Constable.
+
+445
+00:16:38,620 --> 00:16:40,720
+Los clientes pioneros serán
+
+446
+00:16:40,720 --> 00:16:43,760
+el tema central de nuestra próxima lección.

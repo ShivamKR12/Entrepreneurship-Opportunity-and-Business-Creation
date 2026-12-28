@@ -1,0 +1,299 @@
+1
+00:00:07,960 --> 00:00:12,520
+Ushbu videoni tomosha qilgandan so'ng, siz bekorchilik metrikalarining cheklovlarini aniqlay olasiz, harakat qilish mumkin bo'lgan metrikal
+
+2
+00:00:12,520 --> 00:00:14,721
+arning qiymatini tasvirlashingiz va harakat qilish mumkin bo'lgan metrikalarning
+
+3
+00:00:14,721 --> 00:00:18,240
+misollarini ro'yxatlashingiz mumkin.
+
+4
+00:00:18,240 --> 00:00:20,910
+Uzoqlik metrikalariga ehtiyot bo'ling.
+
+5
+00:00:20,910 --> 00:00:24,660
+Vanity metrikalari ajoyib his qilish uchun yaxshi, ammo chora ko'rish uchun yomon.
+
+6
+00:00:24,660 --> 00:00:28,000
+Misol uchun, veb-saytga “hitlar” metrikasini ko'rib chiqing.
+
+7
+00:00:28,000 --> 00:00:31,730
+Siz shunday deb e'lon qilishingiz mumkin: “Bu ajoyib, biz veb-saytimizga 10,000 ta hit oldik!”
+
+8
+00:00:31,730 --> 00:00:34,120
+Ammo... urish nimani anglatadi?
+
+9
+00:00:34,120 --> 00:00:36,060
+Xit nimani anglatadi?
+
+10
+00:00:36,060 --> 00:00:38,890
+Bir kishi asabiy ravishda 10 000 marta bosganmi?
+
+11
+00:00:38,890 --> 00:00:42,230
+10 ming kishi bir marta bosib ketdimi?
+
+12
+00:00:42,230 --> 00:00:43,640
+Siz bilmaysiz.
+
+13
+00:00:43,640 --> 00:00:47,080
+Keyinchalik qanday harakatni amalga oshirishingiz kerakligini bilmaysiz
+
+14
+00:00:47,080 --> 00:00:51,929
+, chunki siz veb-saytingizga tashrif buyuruvchilarni birinchi navbatda qanday harakat qilganini bilmaysiz va keyin qanday
+
+15
+00:00:51,929 --> 00:00:54,010
+harakat qilishni bilmaysiz.
+
+16
+00:00:54,010 --> 00:00:57,300
+Faqat sekin urish soni amaldagi metrik emas.
+
+17
+00:00:57,300 --> 00:01:01,420
+Bu faoliyatni bildiradi, lekin bu yaxshi faoliyat yoki yomon faoliyat ekanligini bilmaysiz.
+
+18
+00:01:01,420 --> 00:01:05,830
+Aksariyat hollarda bu juda foydali metrik emas.
+
+19
+00:01:05,830 --> 00:01:10,230
+Buning o'rniga, siz harakat qilish mumkin bo'lgan metrikalardan foydalanishni xohlaysiz. B@@
+
+20
+00:01:10,230 --> 00:01:14,530
+uni ko'rib chiqing: siz veb-saytingiz
+
+21
+00:01:14,530 --> 00:01:20,180
+ga yangi xususiy
+
+22
+00:01:28,170 --> 00:01:33,380
+at qo'shsangiz tasavvur qiling va siz dastlab B guruhidagi mijozlarning 50% yangi xususiyati va boshqa 50% A guruhida yo'q ko'rish bo'lgan A/B split test yordamida joriy qilasiz. bir necha kun o'tgach, siz har bir mijoz guruhidan olingan ayting daromadni solishtiring, B guruhi har bir mijoz boshiga 20% yuqori daromad borligini payqab. Siz qabul
+
+23
+00:01:33,380 --> 00:01:35,500
+qilishingiz mumkin bo'lgan barcha qarorlarni o'ylab ko'ring.
+
+24
+00:01:35,500 --> 00:01:39,939
+Shubhasiz, siz ularning barchasidan daromadni oshirishni boshlash uchun mijozlaringizning 100% ga ushbu
+
+25
+00:01:39,939 --> 00:01:42,189
+xususiyatni amalga oshirishni xohlaysiz.
+
+26
+00:01:42,189 --> 00:01:45,549
+Siz bu kabi boshqa xususiyatlar bilan tajriba qilishni davom ettirishingiz mumkin.
+
+27
+00:01:45,549 --> 00:01:48,000
+Endi sizda sabab va oqibat bor.
+
+28
+00:01:48,000 --> 00:01:53,730
+Siz nima qilganingizni bilasiz va ko'proq yoki kamroq bir xil kerakli natijaga erishish uchun chora ko'rishingiz mumkin.
+
+29
+00:01:53,730 --> 00:01:57,799
+Ehtimol,
+
+30
+00:01:57,799 --> 00:01:59,009
+mijozlaringiz uchun ayniqsa qimmatli narsalarni kashf etganingizni tushunib oling.
+
+31
+00:01:59,009 --> 00:02:04,340
+Bu harakat qilinadigan metrikalarning kuchi; shuning uchun, metrikalaringiz harakatga keladiganligiga ishonch hosil qiling.
+
+32
+00:02:04,340 --> 00:02:07,189
+Mana, amaldagi metrikalarning bir necha misollari keltirilgan.
+
+33
+00:02:07,189 --> 00:02:11,170
+Ular The Lean Startup muallifi Erik Riesdan olingan.
+
+34
+00:02:11,170 --> 00:02:13,010
+Yangi xususiyatlar uchun bozorga chiqish vaqtini qisqartiring.
+
+35
+00:02:13,010 --> 00:02:16,980
+Mijozlaringizni iloji boricha
+
+36
+00:02:16,980 --> 00:02:19,560
+tezroq quvontirish uchun yangi xususiyatlarni olish juda muhimdir.
+
+37
+00:02:19,560 --> 00:02:21,750
+Mahsulotning umumiy mavjudligini oshiring.
+
+38
+00:02:21,750 --> 00:02:25,300
+Agar mahsulot
+
+39
+00:02:25,300 --> 00:02:27,840
+mijozlaringiz ulardan foydalanishi uchun mavjud bo'lmasa, qanday yangi xususiyatlarni kiritganingiz muhim emas.
+
+40
+00:02:27,840 --> 00:02:30,440
+Dasturiy ta'minot chiqaruvini joylashtirish uchun zarur bo'lgan vaqtni qisqartiring.
+
+41
+00:02:30,440 --> 00:02:34,866
+Bu birinchi metrikaning bir qismidir, lekin relef kemaga tayyor bo'lgach, joylashtirishga qar
+
+42
+00:02:34,866 --> 00:02:35,866
+atilgan.
+
+43
+00:02:36,173 --> 00:02:40,640
+Ishlab chiqarishdan oldin sinovlarda aniqlangan nuqsonlar foizini oshiring.
+
+44
+00:02:40,640 --> 00:02:44,630
+Kamchiliklarni iloji boricha erta aniqlash juda muhimdir.
+
+45
+00:02:44,630 --> 00:02:49,340
+Bunga qarashning yana bir usuli - ishlab chiqarish darajasidagi nuqsonlarning kamayishi.
+
+46
+00:02:49,340 --> 00:02:52,120
+Uskuna infratuzilmasidan samaraliroq foydalaning.
+
+47
+00:02:52,120 --> 00:02:54,390
+Bu sizning sotilgan tovarlarning narxingizga bevosita ta'sir qiladi.
+
+48
+00:02:54,390 --> 00:02:59,200
+Agar siz xarajatlarni kamaytirsangiz, u ko'proq foyda olishni anglatadi, shuning uchun alla
+
+49
+00:02:59,200 --> 00:03:02,690
+qachon mavjud bo'lgan resurslardan samarali foydalanish siz o'lchashingiz va harakat qilishingiz mumkin bo'lgan narsadir.
+
+50
+00:03:02,690 --> 00:03:06,690
+Va mahsulot menejeriga ishlash va foydalanuvchi fikr-mulohazalarini tezda taqdim etish.
+
+51
+00:03:06,690 --> 00:03:11,416
+Muhim paytda ma'lumotga ega bo'lish ongli qarorlar qabul qilish uchun muhimdir.
+
+52
+00:03:12,546 --> 00:03:18,530
+Nikol Forsgren 2017 yilgi “Asboblar sizning buzilgan DevOps-ni tuzatmaydi” nom
+
+53
+00:03:18,530 --> 00:03:22,470
+li nutqida nimani eng yaxshi to'rtta tadbiq deb hisoblashini aniqladi.
+
+54
+00:03:22,470 --> 00:03:24,660
+Birinchisi, o'rtacha yetkazib berish muddati.
+
+55
+00:03:24,660 --> 00:03:28,300
+Fikrning ishlab chiqarishga tushishi uchun qancha vaqt ketadi?
+
+56
+00:03:28,300 --> 00:03:32,290
+Sizning manfaatdor tomonlaringiz yangi xususiyatni so'ragan vaqtdan boshlab, bu xususiyatni
+
+57
+00:03:32,290 --> 00:03:34,710
+ularning qo'liga olish uchun qancha vaqt ketadi?
+
+58
+00:03:34,710 --> 00:03:36,500
+Ikkinchisi - ozod qilish chastotasi.
+
+59
+00:03:36,500 --> 00:03:38,420
+Narsalarni qanchalik tez ozod qilishingiz mumkin?
+
+60
+00:03:38,420 --> 00:03:41,500
+Umid qilamanki, kerakli darajada tez va tezroq.
+
+61
+00:03:41,500 --> 00:03:46,640
+Siz raqib tomonidan buzilishni istamaysiz va javob berish uchun uzoq vaqt talab qilasiz.
+
+62
+00:03:46,640 --> 00:03:49,070
+Uchinchisi - o'zgarishning muvaffaqiyatsizligi darajasi.
+
+63
+00:03:49,070 --> 00:03:52,120
+Narsalarni tashqariga chiqarib yuborganingizda, ular qanchalik tez-tez muvaffaqiyatsizlikka uchraydi?
+
+64
+00:03:52,120 --> 00:03:56,900
+Siz tezroq chiqarishingiz mumkin bo'lsa-da, o'zgarishlar joylashtirilganda muvaffaqiyatsizlikka uchramasligiga ishonch hosil
+
+65
+00:03:56,900 --> 00:03:58,240
+qilishni xohlaysiz.
+
+66
+00:03:58,240 --> 00:04:02,570
+Tezlik tizimni beqarorlashtirsa, ma'nosizdir.
+
+67
+00:04:02,570 --> 00:04:04,870
+To'rtinchisi, tiklanish vaqtini anglatadi.
+
+68
+00:04:04,870 --> 00:04:08,460
+Biror narsa muvaffaqiyatsizlikdan tiklanish muvaffaqiyatsizlikka uchraganida qancha vaqt ketadi? Muva@@
+
+69
+00:04:08,460 --> 00:04:13,330
+ffaqiyatsizlikka erishish vaqti bilan tashvishlanishning o'rniga, muvaffaqiyatsizlikka chidamli bo'lishni
+
+70
+00:04:13,330 --> 00:04:16,250
+va sodir bo'lganda tezda tiklanishni xohlaysiz.
+
+71
+00:04:16,250 --> 00:04:20,910
+Ushbu videoda siz bekoralik metrikalari bir qarashda jozibali bo'lishi mumkinligini bilib oldingiz, ammo
+
+72
+00:04:20,910 --> 00:04:23,323
+cheklangan amaliy tushunchalarni taqdim etadi.
+
+73
+00:04:23,323 --> 00:04:28,800
+Amalga oshiriladigan metrikalar jarayoningizni o'lchash va maqsadlar sari ishlashning mazmunli usullarini taqdim etadi.
+
+74
+00:04:28,800 --> 00:04:34,889
+DevOps amaldagi metrikalarga o'rtacha qo'rg'oshin vaqti, ozod chastotasi, o'zgarish muvaffaqiyatsizligi darajasi
+
+75
+00:04:34,889 --> 00:04:36,868
+va tiklanishning o'rtacha vaqti kiradi.

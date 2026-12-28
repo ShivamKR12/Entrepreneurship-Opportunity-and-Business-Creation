@@ -1,0 +1,466 @@
+1
+00:00:04,400 --> 00:00:08,220
+Hello there. In this video
+we're going to talk about
+
+2
+00:00:08,220 --> 00:00:11,340
+the difference between
+problem solution fit,
+
+3
+00:00:11,340 --> 00:00:15,815
+product market fit,
+and commercial fit.
+
+4
+00:00:15,815 --> 00:00:20,060
+These are three important
+and distinct processes
+
+5
+00:00:20,060 --> 00:00:22,400
+in how we think about
+taking a product,
+
+6
+00:00:22,400 --> 00:00:24,485
+service, or
+experience to market.
+
+7
+00:00:24,485 --> 00:00:27,440
+Problem solution
+fit is typically
+
+8
+00:00:27,440 --> 00:00:30,934
+where we have evidence
+that there is a problem,
+
+9
+00:00:30,934 --> 00:00:33,830
+a pain point that
+exists for a user,
+
+10
+00:00:33,830 --> 00:00:35,585
+for a customer in the market
+
+11
+00:00:35,585 --> 00:00:37,700
+that we think we can resolve.
+
+12
+00:00:37,700 --> 00:00:40,160
+Problems solution
+fit is where I see I
+
+13
+00:00:40,160 --> 00:00:42,875
+have a problem, or there
+is a problem and I
+
+14
+00:00:42,875 --> 00:00:44,540
+think through some of
+
+15
+00:00:44,540 --> 00:00:46,400
+those original design processes
+
+16
+00:00:46,400 --> 00:00:48,415
+I can generate a solution for.
+
+17
+00:00:48,415 --> 00:00:50,490
+I've evidence of the problem
+
+18
+00:00:50,490 --> 00:00:52,190
+and I've also
+developed a solution.
+
+19
+00:00:52,190 --> 00:00:53,645
+These are typically what we call
+
+20
+00:00:53,645 --> 00:00:56,300
+value propositions, or CDPS.
+
+21
+00:00:56,300 --> 00:00:58,775
+They're an important
+part of that process.
+
+22
+00:00:58,775 --> 00:01:02,750
+However, we often find that
+
+23
+00:01:02,750 --> 00:01:06,920
+the problem solution fit
+is what lands in market.
+
+24
+00:01:06,920 --> 00:01:09,955
+In other words,
+companies, teams,
+
+25
+00:01:09,955 --> 00:01:12,975
+innovators solve for
+problem solution fit,
+
+26
+00:01:12,975 --> 00:01:14,465
+but then they rush to take
+
+27
+00:01:14,465 --> 00:01:16,625
+that value proposition
+to market.
+
+28
+00:01:16,625 --> 00:01:18,469
+But now unfortunately customers
+
+29
+00:01:18,469 --> 00:01:20,794
+don't buy value propositions.
+
+30
+00:01:20,794 --> 00:01:23,014
+They buy products.
+
+31
+00:01:23,014 --> 00:01:25,625
+Therefore, we have to solve for
+
+32
+00:01:25,625 --> 00:01:29,605
+product market fit before
+we can deploy to market.
+
+33
+00:01:29,605 --> 00:01:33,650
+Product market fit is about
+determining the utility,
+
+34
+00:01:33,650 --> 00:01:36,020
+the functionality,
+the engagement with
+
+35
+00:01:36,020 --> 00:01:38,815
+the product before we
+deploy it to market.
+
+36
+00:01:38,815 --> 00:01:41,120
+Product market fit
+is essentially
+
+37
+00:01:41,120 --> 00:01:43,700
+resolved through
+developing prototypes,
+
+38
+00:01:43,700 --> 00:01:45,755
+taking those
+prototypes to market,
+
+39
+00:01:45,755 --> 00:01:47,180
+and getting results on
+
+40
+00:01:47,180 --> 00:01:49,280
+the back of the development
+of that prototype.
+
+41
+00:01:49,280 --> 00:01:51,275
+Product market fit is about
+
+42
+00:01:51,275 --> 00:01:55,070
+demonstrating that the
+value, the thoughts,
+
+43
+00:01:55,070 --> 00:01:57,230
+the ideas that we developed in
+
+44
+00:01:57,230 --> 00:02:01,655
+problem solution fit
+actually are creating value,
+
+45
+00:02:01,655 --> 00:02:03,095
+are making a change,
+
+46
+00:02:03,095 --> 00:02:06,295
+are delivering them
+for our users.
+
+47
+00:02:06,295 --> 00:02:09,635
+This is a prerequisite to
+gaining traction in market.
+
+48
+00:02:09,635 --> 00:02:10,865
+Because if we haven't got
+
+49
+00:02:10,865 --> 00:02:13,910
+evidence that the solution
+or service that we're
+
+50
+00:02:13,910 --> 00:02:18,590
+building has generated
+value for our customer,
+
+51
+00:02:18,590 --> 00:02:21,560
+we should not
+proceed into market.
+
+52
+00:02:21,560 --> 00:02:23,105
+We should not fund
+
+53
+00:02:23,105 --> 00:02:25,205
+the development of that
+product any further.
+
+54
+00:02:25,205 --> 00:02:28,460
+That's why the prototyping
+process becomes so significant
+
+55
+00:02:28,460 --> 00:02:31,680
+for us because it allows
+us to through maybe 1, 2,
+
+56
+00:02:31,680 --> 00:02:33,360
+3 iterations of the prototype,
+
+57
+00:02:33,360 --> 00:02:37,460
+really define if the solution
+we've developed is going to
+
+58
+00:02:37,460 --> 00:02:39,365
+have utility and is going to
+
+59
+00:02:39,365 --> 00:02:41,725
+relieve a pain point
+for our customers.
+
+60
+00:02:41,725 --> 00:02:45,905
+We seek the evidence of that
+through product market fit.
+
+61
+00:02:45,905 --> 00:02:48,290
+Then we start to talk
+about commercial fit,
+
+62
+00:02:48,290 --> 00:02:51,995
+or at sometimes being referred
+to as business model fit.
+
+63
+00:02:51,995 --> 00:02:54,679
+Commercial fit is
+where I've solved
+
+64
+00:02:54,679 --> 00:02:57,140
+for product market
+fit, in other words,
+
+65
+00:02:57,140 --> 00:02:59,540
+I have evidence that the idea
+
+66
+00:02:59,540 --> 00:03:02,200
+the value proposition I've
+developed has utility.
+
+67
+00:03:02,200 --> 00:03:04,130
+It is actually solving for
+
+68
+00:03:04,130 --> 00:03:07,100
+a pain point in market
+and only then do I
+
+69
+00:03:07,100 --> 00:03:08,990
+start to innovate on
+
+70
+00:03:08,990 --> 00:03:10,640
+the business model fit side or I
+
+71
+00:03:10,640 --> 00:03:12,440
+start to focus on
+the commercial side.
+
+72
+00:03:12,440 --> 00:03:14,630
+Because I know it works.
+I know people are
+
+73
+00:03:14,630 --> 00:03:16,130
+deriving benefit from it and I
+
+74
+00:03:16,130 --> 00:03:17,720
+have evidence to support that.
+
+75
+00:03:17,720 --> 00:03:19,940
+The commercial fit
+process is really about
+
+76
+00:03:19,940 --> 00:03:22,850
+how do I then take that
+product or service and how do
+
+77
+00:03:22,850 --> 00:03:25,940
+I scale it into the
+hands of more customers?
+
+78
+00:03:25,940 --> 00:03:28,370
+How do I move from my
+early adopters into
+
+79
+00:03:28,370 --> 00:03:31,445
+my main markets at
+scale and at pace?
+
+80
+00:03:31,445 --> 00:03:36,125
+The relationship between
+problem solution fit,
+
+81
+00:03:36,125 --> 00:03:40,055
+product market fit, and
+commercial fit is very important.
+
+82
+00:03:40,055 --> 00:03:43,730
+All from what we observe
+is that organizations
+
+83
+00:03:43,730 --> 00:03:44,750
+and teams want to
+
+84
+00:03:44,750 --> 00:03:47,380
+fast-track and skip
+some of those stages.
+
+85
+00:03:47,380 --> 00:03:48,920
+But it's just common sense,
+
+86
+00:03:48,920 --> 00:03:51,330
+you should not be deploying
+a solution to market.
+
+87
+00:03:51,330 --> 00:03:53,840
+You should not be
+investing large amounts of
+
+88
+00:03:53,840 --> 00:03:55,250
+capital in something
+unless we've
+
+89
+00:03:55,250 --> 00:03:56,825
+proved that it's working.
+
+90
+00:03:56,825 --> 00:03:59,090
+The best way to prove
+that it's working is
+
+91
+00:03:59,090 --> 00:04:01,295
+to ensure that we have
+problem solution fit,
+
+92
+00:04:01,295 --> 00:04:03,949
+so we have a good valuable
+value proposition.
+
+93
+00:04:03,949 --> 00:04:07,550
+But then we evidence that
+in product market fit,
+
+94
+00:04:07,550 --> 00:04:09,290
+in that we can ensure that
+
+95
+00:04:09,290 --> 00:04:12,140
+our customer agrees
+with us because they're
+
+96
+00:04:12,140 --> 00:04:14,180
+telling us they're
+deriving value from
+
+97
+00:04:14,180 --> 00:04:15,860
+the utility and utilization
+
+98
+00:04:15,860 --> 00:04:17,720
+of that particular
+product or service.
+
+99
+00:04:17,720 --> 00:04:22,085
+Then we can obtain commercial
+fit and scale in market.
+
+100
+00:04:22,085 --> 00:04:25,320
+Thanks for joining me. Hope
+to see you again soon.

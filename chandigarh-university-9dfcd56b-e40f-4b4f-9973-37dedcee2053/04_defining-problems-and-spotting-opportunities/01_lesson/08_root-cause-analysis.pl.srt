@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:01,920
+Wyobraź sobie scenariusz, w którym
+
+2
+00:00:01,920 --> 00:00:04,260
+rozwiązujesz problem przeciekającej rury,
+
+3
+00:00:04,260 --> 00:00:06,720
+dostarczając zrobotyzowany mop podłogowy, aby
+
+4
+00:00:06,720 --> 00:00:09,860
+szybko, niemal natychmiast pozbyć się mokrej podłogi.
+
+5
+00:00:09,860 --> 00:00:13,220
+Podłoga jest sucha i uważasz, że problem jest naprawiony.
+
+6
+00:00:13,220 --> 00:00:15,560
+Ale czy dotarłeś do źródła problemu?
+
+7
+00:00:15,560 --> 00:00:17,480
+Nie. Nigdy nie poradziłeś sobie
+
+8
+00:00:17,480 --> 00:00:19,300
+z prawdziwym problemem wyciekającej rury.
+
+9
+00:00:19,300 --> 00:00:20,940
+Wciąż przecieka woda.
+
+10
+00:00:20,940 --> 00:00:23,140
+Czy kiedykolwiek znalazłeś się w sytuacji, w
+
+11
+00:00:23,140 --> 00:00:25,520
+której masz do czynienia z powtarzającym się problemem i
+
+12
+00:00:25,520 --> 00:00:27,340
+wydaje się, że zajmujesz się tylko
+
+13
+00:00:27,340 --> 00:00:30,195
+objawami, nie docierając do podstawowego problemu?
+
+14
+00:00:30,195 --> 00:00:32,705
+W stresującym świecie rozwiązywania problemów
+
+15
+00:00:32,705 --> 00:00:34,960
+łatwo jest dać się wciągnąć w leczenie
+
+16
+00:00:34,960 --> 00:00:38,270
+objawów, a nie rozwiązywanie problemów pierwotnych.
+
+17
+00:00:38,270 --> 00:00:41,370
+Ale kiedy próbujesz rozwiązać złożony problem,
+
+18
+00:00:41,370 --> 00:00:44,980
+zrozumienie, dlaczego kryje się za tym, co jest kluczowe.
+
+19
+00:00:44,980 --> 00:00:46,560
+W tym filmie poznasz
+
+20
+00:00:46,560 --> 00:00:49,420
+proces analizy przyczyn pierwotnych
+
+21
+00:00:49,420 --> 00:00:52,080
+i jedną z technik identyfikacji problemów,
+
+22
+00:00:52,080 --> 00:00:53,650
+pięć powodów.
+
+23
+00:00:53,650 --> 00:00:55,760
+Dowiesz się, w jaki sposób mogą pomóc Ci
+
+24
+00:00:55,760 --> 00:00:58,280
+odkryć głębsze warstwy problemu i wyj
+
+25
+00:00:58,280 --> 00:01:00,580
+ść poza poprawki na poziomie powierzchni, aby
+
+26
+00:01:00,580 --> 00:01:03,600
+zapewnić bardziej skuteczne i trwałe rozwiązanie.
+
+27
+00:01:03,600 --> 00:01:06,060
+Spójrzmy na prawdziwy przykład
+
+28
+00:01:06,060 --> 00:01:07,880
+małej, ale dobrze prosperującej firmy, która stanęła przed
+
+29
+00:01:07,880 --> 00:01:10,000
+trudnym wyzwaniem.
+
+30
+00:01:10,000 --> 00:01:11,860
+Ich sprzedaż malała.
+
+31
+00:01:11,860 --> 00:01:15,380
+Zespół sprzedaży niestrudzenie pracował nad osiągnięciem celów. Za@@
+
+32
+00:01:15,380 --> 00:01:17,700
+oferowano im dodatkowe bonusy,
+
+33
+00:01:17,700 --> 00:01:21,260
+dodatkowe szkolenia sprzedażowe i codzienne rozmowy motywacyjne.
+
+34
+00:01:21,260 --> 00:01:24,735
+Jednak liczby sprzedaży nadal spadały.
+
+35
+00:01:24,735 --> 00:01:28,730
+Kierownictwo było zakłopotane i zaczęła panika.
+
+36
+00:01:28,730 --> 00:01:32,250
+Na nagłym spotkaniu Jane, dyrektor generalny,
+
+37
+00:01:32,250 --> 00:01:34,230
+zdecydowała, że zamiast
+
+38
+00:01:34,230 --> 00:01:36,430
+próbować zgadywać, na czym polega problem,
+
+39
+00:01:36,430 --> 00:01:38,090
+lepiej byłoby użyć wy
+
+40
+00:01:38,090 --> 00:01:41,130
+próbowanej i zaufanej techniki analizy przyczyn pierwotnych,
+
+41
+00:01:41,130 --> 00:01:43,970
+aby odkryć przyczyny spadku sprzedaży.
+
+42
+00:01:43,970 --> 00:01:46,330
+Zanim sprawdzimy, co Jane robi dalej,
+
+43
+00:01:46,330 --> 00:01:48,090
+zrozummy istotę
+
+44
+00:01:48,090 --> 00:01:50,565
+analizy przyczyn pierwotnych lub RCA.
+
+45
+00:01:50,565 --> 00:01:54,730
+W swej istocie, RCA jest ustrukturyzowaną metodą stosowaną do znajdowania
+
+46
+00:01:54,730 --> 00:01:56,030
+podstawowych przycz
+
+47
+00:01:56,030 --> 00:01:59,205
+yn problemu, a nie tylko patrzenia na objawy.
+
+48
+00:01:59,205 --> 00:02:02,500
+Polega na usunięciu warstw problemu,
+
+49
+00:02:02,500 --> 00:02:04,640
+identyfikacji czynników przyczyniających
+
+50
+00:02:04,640 --> 00:02:06,380
+się i dotarciu do pierwotnej przyczyny,
+
+51
+00:02:06,380 --> 00:02:09,365
+podstawowej przyczyny, dla której problem istnieje.
+
+52
+00:02:09,365 --> 00:02:11,360
+Wróćmy do historii Jane.
+
+53
+00:02:11,360 --> 00:02:14,300
+Jane zebrała zróżnicowany zespół ludzi, aby
+
+54
+00:02:14,300 --> 00:02:17,520
+zapewnić wgląd, korzystając z pracowników ze sprzedaży
+
+55
+00:02:17,520 --> 00:02:21,000
+, marketingu, obsługi klienta i rozwoju produktu.
+
+56
+00:02:21,000 --> 00:02:24,405
+Każdy członek przyniósł do stołu wyjątkową perspektywę.
+
+57
+00:02:24,405 --> 00:02:26,785
+Uzbrojeni w tablice, karteczki samoprzylepne
+
+58
+00:02:26,785 --> 00:02:29,010
+i determinację, by rozwiązać sprawę, wyruszy
+
+59
+00:02:29,010 --> 00:02:32,190
+li w podróż do analizy przyczyn pierwotnych.
+
+60
+00:02:32,190 --> 00:02:33,790
+Zespół zaczął od jasnego
+
+61
+00:02:33,790 --> 00:02:36,510
+zdefiniowania problemu; malejącej sprzedaży.
+
+62
+00:02:36,510 --> 00:02:38,590
+Powstrzymali się jednak od wyciągania
+
+63
+00:02:38,590 --> 00:02:40,930
+wniosków na temat przyczyn.
+
+64
+00:02:40,930 --> 00:02:42,650
+Zamiast tego skupili się na
+
+65
+00:02:42,650 --> 00:02:44,730
+zebraniu faktów i spostrzeżeń z
+
+66
+00:02:44,730 --> 00:02:46,950
+wielu różnych źródeł i zaczęli
+
+67
+00:02:46,950 --> 00:02:50,160
+zadawać słynne pytania o pięć powodów.
+
+68
+00:02:50,160 --> 00:02:52,065
+Dlaczego sprzedaż spada?
+
+69
+00:02:52,065 --> 00:02:54,950
+Ponieważ klienci kupują mniej niż wcześniej.
+
+70
+00:02:54,950 --> 00:02:57,270
+Dlaczego klienci kupują mniej?
+
+71
+00:02:57,270 --> 00:03:00,195
+Ponieważ jakość produktu spadła.
+
+72
+00:03:00,195 --> 00:03:02,020
+Dlaczego jakość produktu
+
+73
+00:03:02,020 --> 00:03:05,220
+spadła z powodu zmiany materiałów?
+
+74
+00:03:05,220 --> 00:03:07,440
+Dlaczego zmieniły się materiały?
+
+75
+00:03:07,440 --> 00:03:11,265
+Ponieważ ceny gwałtownie wzrosły w ciągu ostatnich sześciu miesięcy.
+
+76
+00:03:11,265 --> 00:03:14,070
+Dlaczego ceny materiałów wzrosły?
+
+77
+00:03:14,070 --> 00:03:17,740
+Ponieważ przedłużyliśmy nasze warunki płatności do 90 dni.
+
+78
+00:03:17,740 --> 00:03:19,920
+Wielokrotnie pytając, dlaczego
+
+79
+00:03:19,920 --> 00:03:22,840
+zespół odkrył fundamentalny problem: Niedaw
+
+80
+00:03:22,840 --> 00:03:25,420
+na zmiana w materiałach produkcyjnych
+
+81
+00:03:25,420 --> 00:03:28,200
+negatywnie wpłynęła na jakość produktu.
+
+82
+00:03:28,200 --> 00:03:30,340
+Zespół dalej badał wpływ
+
+83
+00:03:30,340 --> 00:03:32,490
+zmian w materiałach produkcyjnych.
+
+84
+00:03:32,490 --> 00:03:34,880
+Odkryli, że nowe materiały,
+
+85
+00:03:34,880 --> 00:03:38,400
+choć opłacalne, nie spełniają standardów jakości
+
+86
+00:03:38,400 --> 00:03:40,480
+oczekiwanych przez ich lojalnych klientów.
+
+87
+00:03:40,480 --> 00:03:43,520
+Był to czynnik przyczyniający się do spadku sprzedaży.
+
+88
+00:03:43,520 --> 00:03:45,540
+Ale badając jeszcze dalej,
+
+89
+00:03:45,540 --> 00:03:47,380
+odkryli przyczynę
+
+90
+00:03:47,380 --> 00:03:49,610
+przyczyny. Efekt domina.
+
+91
+00:03:49,610 --> 00:03:51,720
+Negocjowanie dłuższych warunków płatności s
+
+92
+00:03:51,720 --> 00:03:54,280
+powodowało gwałtowny wzrost cen materiałów,
+
+93
+00:03:54,280 --> 00:03:55,760
+co doprowadziło do zmiany
+
+94
+00:03:55,760 --> 00:03:58,520
+materiałów produktowych w celu utrzymania marż zysku,
+
+95
+00:03:58,520 --> 00:04:01,040
+co doprowadziło do spadku jakości produktu,
+
+96
+00:04:01,040 --> 00:04:03,100
+co doprowadziło do spadku sprzedaży.
+
+97
+00:04:03,100 --> 00:04:05,600
+Zastosowanie analizy kosztów podstawowych za pomocą
+
+98
+00:04:05,600 --> 00:04:07,220
+techniki pięciu powodów ujawniło
+
+99
+00:04:07,220 --> 00:04:10,620
+prawdziwą przyczynę spadku sprzedaży.
+
+100
+00:04:10,620 --> 00:04:12,800
+Nie był to brak działań marketingowych
+
+101
+00:04:12,800 --> 00:04:15,085
+czy nagła zmiana preferencji konsumentów,
+
+102
+00:04:15,085 --> 00:04:16,620
+był to namacalny problem w
+
+103
+00:04:16,620 --> 00:04:19,550
+procesie produkcyjnym wpływający na jakość produktu.
+
+104
+00:04:19,550 --> 00:04:21,820
+Po zidentyfikowaniu podstawowej przyczyny
+
+105
+00:04:21,820 --> 00:04:24,060
+problemu i czynników przyczyniających się
+
+106
+00:04:24,060 --> 00:04:27,220
+zespół mógłby również zalecić praktyczne rozwiązanie.
+
+107
+00:04:27,220 --> 00:04:30,560
+Aby powrócić do poprzedniego materiału produkcyjnego i
+
+108
+00:04:30,560 --> 00:04:32,820
+uzyskać zniżki na krótsze terminy płatności
+
+109
+00:04:32,820 --> 00:04:35,100
+lub poszukać alternatywnych dostawców.
+
+110
+00:04:35,100 --> 00:04:37,980
+W rezultacie poprawiłaby się jakość produktu, wz
+
+111
+00:04:37,980 --> 00:04:40,060
+rośnie zadowolenie klientów,
+
+112
+00:04:40,060 --> 00:04:43,410
+a sprzedaż produktów znów zacznie rosnąć.
+
+113
+00:04:43,410 --> 00:04:46,500
+Jakie są kluczowe wnioski z historii Jane?
+
+114
+00:04:46,500 --> 00:04:48,620
+Zamiast skupiać się na objawach,
+
+115
+00:04:48,620 --> 00:04:51,160
+analiza przyczyn pierwotnych umożliwiła zespoł
+
+116
+00:04:51,160 --> 00:04:54,570
+owi zidentyfikowanie i rozwiązanie pierwotnej przyczyny problemu.
+
+117
+00:04:54,570 --> 00:04:57,400
+Współpraca międzyfunkcjonalna pozwoliła
+
+118
+00:04:57,400 --> 00:04:58,800
+im zbadać problem
+
+119
+00:04:58,800 --> 00:05:00,440
+z wielu różnych perspektyw
+
+120
+00:05:00,440 --> 00:05:03,140
+i upewnić się, że nic nie zostało przeoczone.
+
+121
+00:05:03,140 --> 00:05:05,880
+Zamiast opierać się na założeniach i domysłach,
+
+122
+00:05:05,880 --> 00:05:07,960
+zespół zebrał ważne dane
+
+123
+00:05:07,960 --> 00:05:10,280
+dotyczące zmiany materiałów produkcyjnych,
+
+124
+00:05:10,280 --> 00:05:11,760
+co miało kluczowe znaczenie dla
+
+125
+00:05:11,760 --> 00:05:14,370
+ustalenia pierwotnej przyczyny problemu.
+
+126
+00:05:14,370 --> 00:05:17,860
+Opowieść o spadającej sprzedaży pokazała nam sił
+
+127
+00:05:17,860 --> 00:05:21,520
+ę analizy przyczyn pierwotnych i techniki pięciu powodów.
+
+128
+00:05:21,520 --> 00:05:24,640
+W naszym własnym życiu, zarówno osobiście, jak i zawodowym,
+
+129
+00:05:24,640 --> 00:05:26,460
+zrozumienie, dlaczego stoją za nas
+
+130
+00:05:26,460 --> 00:05:28,820
+zymi wyzwaniami, może być kluczem
+
+131
+00:05:28,820 --> 00:05:30,480
+do dotarcia do sedna historii i
+
+132
+00:05:30,480 --> 00:05:33,900
+odblokowania skutecznych i trwałych rozwiązań.

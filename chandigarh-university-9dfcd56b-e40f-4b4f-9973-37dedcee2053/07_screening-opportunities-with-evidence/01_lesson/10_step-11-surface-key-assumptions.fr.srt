@@ -1,0 +1,467 @@
+1
+00:00:04,040 --> 00:00:07,560
+Vous êtes donc maintenant prêt à passer de la
+
+2
+00:00:07,560 --> 00:00:09,690
+génération d'idées aux tests de
+
+3
+00:00:09,690 --> 00:00:12,345
+votre projet. Un travail passionnant.
+
+4
+00:00:12,345 --> 00:00:14,430
+Nous avons exploré les deux dernières questions
+
+5
+00:00:14,430 --> 00:00:16,275
+que nous allons aborder dans ce cours, à savoir ce qui
+
+6
+00:00:16,275 --> 00:00:19,830
+impressionne et ce qui fonctionne à travers l'histoire
+
+7
+00:00:19,830 --> 00:00:24,060
+du travail d'IBM visant à repenser son expérience en matière de salons professionnels.
+
+8
+00:00:24,060 --> 00:00:26,585
+Nous avons examiné comment leurs recherches préliminaires sur
+
+9
+00:00:26,585 --> 00:00:28,760
+l'interaction humaine et l'apprentissage se sont
+
+10
+00:00:28,760 --> 00:00:30,950
+traduites par une série de
+
+11
+00:00:30,950 --> 00:00:35,200
+prototypes qui ont ensuite été assemblés dans le cadre d'un lancement pédagogique.
+
+12
+00:00:35,200 --> 00:00:38,690
+À l'étape 11, nous allons prendre vos torchons de serviettes
+
+13
+00:00:38,690 --> 00:00:42,625
+un par un et procéder de la même manière.
+
+14
+00:00:42,625 --> 00:00:44,540
+Nous allons commencer par examiner
+
+15
+00:00:44,540 --> 00:00:47,360
+pourquoi vous pensez que votre nouveau concept est bon.
+
+16
+00:00:47,360 --> 00:00:49,370
+En d'autres termes, vous allez exposer
+
+17
+00:00:49,370 --> 00:00:51,860
+les principales hypothèses
+
+18
+00:00:51,860 --> 00:00:54,410
+qui sous-tendent l'attractivité de
+
+19
+00:00:54,410 --> 00:00:56,935
+chacun de vos nouveaux concepts commerciaux.
+
+20
+00:00:56,935 --> 00:01:00,800
+Réfléchissez ensuite à la manière de recueillir des données pour tester
+
+21
+00:01:00,800 --> 00:01:02,600
+ces hypothèses et évaluer
+
+22
+00:01:02,600 --> 00:01:05,600
+la probabilité qu'elles soient réellement vraies.
+
+23
+00:01:05,600 --> 00:01:08,990
+Une autre façon de penser à ce que nous allons faire
+
+24
+00:01:08,990 --> 00:01:11,735
+est de penser à ce que font les scientifiques.
+
+25
+00:01:11,735 --> 00:01:16,840
+Lorsque nous voulons essayer d'annuler activement notre hypothèse.
+
+26
+00:01:16,840 --> 00:01:19,820
+C'est-à-dire que nous prêtons une attention particulière
+
+27
+00:01:19,820 --> 00:01:23,530
+aux raisons pour lesquelles nos hypothèses peuvent ne pas être vraies.
+
+28
+00:01:23,530 --> 00:01:25,985
+Maintenant, en tant que managers,
+
+29
+00:01:25,985 --> 00:01:28,870
+nous espérons toujours que nos idées sont bonnes.
+
+30
+00:01:28,870 --> 00:01:31,910
+Mais si en fait la clé du succès est d'
+
+31
+00:01:31,910 --> 00:01:35,750
+éliminer rapidement et efficacement les mauvaises idées,
+
+32
+00:01:35,750 --> 00:01:38,875
+alors nous devons penser à une hypothèse nulle.
+
+33
+00:01:38,875 --> 00:01:40,760
+Repensez à nos discussions sur les
+
+34
+00:01:40,760 --> 00:01:43,280
+sociétés de capital-risque.
+
+35
+00:01:44,390 --> 00:01:47,675
+Il s'agit de 10 projets dont ils savent que moins de deux seront de bons projets.
+
+36
+00:01:47,675 --> 00:01:50,945
+Le problème, c'est qu'ils ne savent pas lesquels à l'avance.
+
+37
+00:01:50,945 --> 00:01:55,040
+Il est donc tout aussi
+
+38
+00:01:55,040 --> 00:01:59,320
+important de se concentrer sur les huit qu'il faut arrêter d'enquêter.
+
+39
+00:01:59,320 --> 00:02:01,280
+Peut-être plus encore,
+
+40
+00:02:01,280 --> 00:02:04,220
+pour atténuer les risques et maximiser l'
+
+41
+00:02:04,220 --> 00:02:08,305
+investissement que pour déterminer quels sont les deux gagnants.
+
+42
+00:02:08,305 --> 00:02:11,205
+Si vous voulez échouer rapidement et à moindre coût,
+
+43
+00:02:11,205 --> 00:02:13,560
+cette vieille devise de la Silicon Valley, qui
+
+44
+00:02:13,560 --> 00:02:16,010
+consiste à réfuter les données qui
+
+45
+00:02:16,010 --> 00:02:19,085
+vous indiquent que vos suppositions sont fausses,
+
+46
+00:02:19,085 --> 00:02:23,990
+peut s'avérer être la donnée la plus précieuse de toutes.
+
+47
+00:02:23,990 --> 00:02:27,200
+À présent, différentes hypothèses doivent
+
+48
+00:02:27,200 --> 00:02:29,570
+être testées à l'aide de différentes approches.
+
+49
+00:02:29,570 --> 00:02:32,090
+En d'autres termes, il existe différents types
+
+50
+00:02:32,090 --> 00:02:34,735
+d'expériences que nous pouvons imaginer.
+
+51
+00:02:34,735 --> 00:02:37,565
+Pour certaines hypothèses, par exemple,
+
+52
+00:02:37,565 --> 00:02:39,895
+vous disposez peut-être déjà de données utiles.
+
+53
+00:02:39,895 --> 00:02:42,235
+Très bien, et nous voulons donc l'utiliser.
+
+54
+00:02:42,235 --> 00:02:44,330
+Si cela vous permet de mener des
+
+55
+00:02:44,330 --> 00:02:47,155
+expériences de pensée, utilisez-le. C'
+
+56
+00:02:47,155 --> 00:02:49,340
+est le genre d'expériences que les
+
+57
+00:02:49,340 --> 00:02:51,965
+consultants en stratégie font traditionnellement.
+
+58
+00:02:51,965 --> 00:02:55,295
+Le genre d'analyse traditionnelle qui nous aide.
+
+59
+00:02:55,295 --> 00:02:57,440
+Cela utilise les données existantes
+
+60
+00:02:57,440 --> 00:02:59,905
+pour porter des jugements sur l'avenir.
+
+61
+00:02:59,905 --> 00:03:02,960
+Nous commençons toujours par ce type d'
+
+62
+00:03:02,960 --> 00:03:06,140
+expériences parce que ce sont les expériences les
+
+63
+00:03:06,140 --> 00:03:10,315
+moins coûteuses et les moins intrusives à réaliser.
+
+64
+00:03:10,315 --> 00:03:13,535
+Mais si nous ne disposons pas de ces données relatives,
+
+65
+00:03:13,535 --> 00:03:16,445
+nous devons passer à des expériences sur le terrain.
+
+66
+00:03:16,445 --> 00:03:18,170
+Il s'agit d'expériences qui
+
+67
+00:03:18,170 --> 00:03:20,300
+impliquent d'aller sur le terrain,
+
+68
+00:03:20,300 --> 00:03:21,830
+de sortir de la sécurité de
+
+69
+00:03:21,830 --> 00:03:23,915
+votre bureau et de vos feuilles de calcul Excel
+
+70
+00:03:23,915 --> 00:03:26,375
+pour interagir avec de vrais clients
+
+71
+00:03:26,375 --> 00:03:28,565
+ou d'autres parties prenantes clés.
+
+72
+00:03:28,565 --> 00:03:32,450
+La forme la plus simple de ces autres expériences consiste à
+
+73
+00:03:32,450 --> 00:03:34,550
+simuler le marché en
+
+74
+00:03:34,550 --> 00:03:37,025
+discutant avec les clients,
+
+75
+00:03:37,025 --> 00:03:39,920
+en utilisant des prototypes basse fidélité pour
+
+76
+00:03:39,920 --> 00:03:42,070
+les aider à vous fournir des commentaires précis,
+
+77
+00:03:42,070 --> 00:03:43,790
+et nous allons parler plus en détail de
+
+78
+00:03:43,790 --> 00:03:46,370
+ces prototypes à l'étape 12.
+
+79
+00:03:46,370 --> 00:03:50,780
+Cependant, les expériences les plus précises de toutes se
+
+80
+00:03:50,780 --> 00:03:52,710
+situent dans la troisième catégorie.
+
+81
+00:03:52,710 --> 00:03:54,895
+Il s'agit d'expériences qui sont menées sur
+
+82
+00:03:54,895 --> 00:03:57,040
+le marché réel en
+
+83
+00:03:57,040 --> 00:04:02,000
+proposant à la vente, si possible, des prototypes plus fidèles.
+
+84
+00:04:02,000 --> 00:04:04,990
+Pour certaines hypothèses, en particulier celles
+
+85
+00:04:04,990 --> 00:04:08,035
+basées sur le comportement des consommateurs des parties prenantes,
+
+86
+00:04:08,035 --> 00:04:12,365
+elles sont essentielles pour obtenir un test précis.
+
+87
+00:04:12,365 --> 00:04:14,890
+Cependant, il s'agit également du
+
+88
+00:04:17,290 --> 00:04:18,835
+type d'expérience le plus coûteux et le plus long à réaliser.
+
+89
+00:04:18,835 --> 00:04:20,845
+Nous voulons donc les conserver pour
+
+90
+00:04:20,845 --> 00:04:25,015
+nos nouveaux concepts les plus forts et utiliser les deux premiers types,
+
+91
+00:04:25,015 --> 00:04:28,715
+les expériences de pensée et de simulation en premier,
+
+92
+00:04:28,715 --> 00:04:31,880
+pour essayer d'éliminer les idées les moins réussies.
+
+93
+00:04:31,880 --> 00:04:35,265
+Nous voulons toujours choisir l'
+
+94
+00:04:35,265 --> 00:04:38,275
+approche la moins coûteuse et la moins risquée pour accomplir le travail,
+
+95
+00:04:38,275 --> 00:04:40,955
+et nous voulons également toujours
+
+96
+00:04:40,955 --> 00:04:44,790
+commencer par vos hypothèses les plus critiques.
+
+97
+00:04:45,430 --> 00:04:48,965
+Toutes ces expériences partent du principe que
+
+98
+00:04:48,965 --> 00:04:51,140
+tout nouveau concept que vous avez développé
+
+99
+00:04:51,140 --> 00:04:53,750
+est en fait une hypothèse,
+
+100
+00:04:53,750 --> 00:04:56,750
+une estimation éclairée de
+
+101
+00:04:56,750 --> 00:05:00,215
+ce que souhaitent vos parties prenantes et de ce qu'elles apprécieront.
+
+102
+00:05:00,215 --> 00:05:04,010
+Comme toute hypothèse, un nouveau concept repose sur
+
+103
+00:05:04,010 --> 00:05:09,020
+certaines hypothèses concernant ce qui rend une idée attrayante.
+
+104
+00:05:09,020 --> 00:05:11,735
+Lorsque les projets d'innovation échouent,
+
+105
+00:05:11,735 --> 00:05:14,180
+c'est toujours parce que
+
+106
+00:05:14,180 --> 00:05:15,770
+la réalité s'avère
+
+107
+00:05:15,770 --> 00:05:18,160
+différente de ce que vous pensiez.
+
+108
+00:05:18,160 --> 00:05:21,890
+Peut-être que les clients ne veulent pas de nouvelle offre ou que
+
+109
+00:05:21,890 --> 00:05:23,870
+les parties prenantes ignorent
+
+110
+00:05:23,870 --> 00:05:25,790
+complètement le nouveau processus ou le bouleversent.
+
+111
+00:05:25,790 --> 00:05:28,580
+Peut-être que votre organisation peut l'exécuter, que des
+
+112
+00:05:28,580 --> 00:05:30,530
+partenaires importants ne l'apprécient pas
+
+113
+00:05:30,530 --> 00:05:33,115
+ou que vos concurrents le copient rapidement.
+
+114
+00:05:33,115 --> 00:05:36,685
+Lancer de nouveaux concepts pour voir s'ils se vendent
+
+115
+00:05:36,685 --> 00:05:37,970
+est une
+
+116
+00:05:37,970 --> 00:05:40,580
+approche risquée et potentiellement très coûteuse que
+
+117
+00:05:40,580 --> 00:05:45,610
+vous devez éviter pour tous, sauf pour les plus attractifs.

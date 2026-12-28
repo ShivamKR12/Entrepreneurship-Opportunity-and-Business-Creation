@@ -1,0 +1,507 @@
+1
+00:00:00,740 --> 00:00:04,627
+Wir haben über die Bedeutung von guten User Stories gesprochen,
+
+2
+00:00:04,627 --> 00:00:09,560
+sowohl als Qualitätsankerpunkt für Ihre Arbeit mit einem agilen Team.
+
+3
+00:00:09,560 --> 00:00:14,134
+als auch als eine Art Signal, wenn Sie wirklich nicht genug wissen, um
+
+4
+00:00:14,134 --> 00:00:18,134
+loszulegen und etwas zu bauen, und was Sie tun müssen, ist, ein wenig
+
+5
+00:00:18,134 --> 00:00:21,789
+Zeit damit zu verbringen, etwas über Ihre Benutzer herauszufinden.
+
+6
+00:00:21,789 --> 00:00:24,141
+Und wir haben speziell darüber gesprochen, wie
+
+7
+00:00:24,141 --> 00:00:28,220
+jede User Story zu einer Persona und einer zu erledigenden Aufgabe zurückführen sollte.
+
+8
+00:00:28,220 --> 00:00:32,775
+Jede Story sollte eine testbare Belohnung enthalten, von der wir wissen, dass sie für den Kunden wichtig ist.
+
+9
+00:00:32,775 --> 00:00:34,492
+aufgrund unseres Angebots und
+
+10
+00:00:34,492 --> 00:00:38,610
+aufgrund der Beziehung unseres Angebots zu einer seiner Aufgaben.
+
+11
+00:00:38,610 --> 00:00:39,915
+Also kein Problem, oder?
+
+12
+00:00:39,915 --> 00:00:40,731
+Sie gehen einfach los und tun das.
+
+13
+00:00:40,731 --> 00:00:43,941
+Die meisten von uns stellen fest, dass es immer schwierig ist, Zeit für Recherchen zu finden, selbst wenn wir ein Ein-Personen-Startup sind oder
+
+14
+00:00:43,941 --> 00:00:48,640
+wir in einem Unternehmen mit 100.000 Mitarbeitern arbeiten.
+
+15
+00:00:48,640 --> 00:00:53,131
+Sie werden zum Beispiel von Ihren Stakeholdern Dinge wie diese hören.
+
+16
+00:00:53,131 --> 00:00:55,930
+Nun, das wäre toll, aber wir haben jetzt einfach keine Zeit.
+
+17
+00:00:55,930 --> 00:01:00,714
+Ich glaube, wir haben schon ein paar Cliparts besorgt und ein paar Personas erstellt.
+
+18
+00:01:00,714 --> 00:01:02,338
+Wir müssen das einfach erledigen.
+
+19
+00:01:02,338 --> 00:01:05,372
+Wir wollen kein wissenschaftliches Projekt daraus machen.
+
+20
+00:01:05,372 --> 00:01:08,936
+Und dahinter steckt ein völlig legitimer Gedanke.
+
+21
+00:01:08,936 --> 00:01:13,666
+Wahrscheinlich haben sie schlechte Erfahrungen mit Forschung gemacht, die wirtschaftlich nicht sehr
+
+22
+00:01:13,666 --> 00:01:18,059
+relevant war, die nicht gut gemacht war, die vielleicht im Vorfeld viel Geld gekostet hat.
+
+23
+00:01:18,059 --> 00:01:22,182
+Und sie sind ein wenig schüchtern, das werden Sie wahrscheinlich feststellen.
+
+24
+00:01:22,182 --> 00:01:26,087
+Die Statistiken sprechen jedoch nicht für uns, wenn wir glauben, dass ein Großteil
+
+25
+00:01:26,087 --> 00:01:30,090
+der Verschwendung darauf zurückzuführen ist, dass wir nicht genug über den Benutzer wissen.
+
+26
+00:01:30,090 --> 00:01:34,610
+Wenn wir also davon ausgehen, dass wir gerade genug
+
+27
+00:01:34,610 --> 00:01:38,855
+Arbeit leisten sollten, um sicherzustellen, dass wir wissen, dass etwas für den Benutzer wichtig ist, bevor wir
+
+28
+00:01:38,855 --> 00:01:42,500
+geometrisch mehr Zeit und Geld aufwenden, um es in Software umzusetzen.
+
+29
+00:01:42,500 --> 00:01:47,478
+Nun, lassen Sie uns ein wenig mehr über diese Forschungsmethoden
+
+30
+00:01:47,478 --> 00:01:49,659
+innerhalb des kontinuierlichen Designs sprechen.
+
+31
+00:01:49,659 --> 00:01:54,542
+Es gibt drei Hauptmethoden, über die wir bisher
+
+32
+00:01:54,542 --> 00:01:58,529
+gesprochen haben und auf die wir uns in diesem Kurs konzentrieren:
+
+33
+00:01:58,529 --> 00:02:02,856
+die Frage, wie wir Befragungen von Probanden durchführen. Wir haben eine Testperson
+
+34
+00:02:02,856 --> 00:02:06,340
+und führen diese Befragungen durch.
+
+35
+00:02:06,340 --> 00:02:07,880
+Wir fragen sie zum Beispiel:
+
+36
+00:02:07,880 --> 00:02:12,010
+Was sind die drei schwierigsten Dinge bei der Durchführung von HLK-Reparaturen?
+
+37
+00:02:12,010 --> 00:02:13,970
+Wir sagen nichts weiter, wir sagen es ihnen nicht.
+
+38
+00:02:13,970 --> 00:02:16,679
+Wir würden ihnen nicht unbedingt sagen, dass wir an einem Stück Software arbeiten und
+
+39
+00:02:16,679 --> 00:02:19,191
+wir sehen, was wir hören, das ist das Instrument, über das Sie etwas lernen.
+
+40
+00:02:19,191 --> 00:02:22,911
+Das ist das Instrument, das wir dafür verwenden und Sie machen keine große Sache daraus.
+
+41
+00:02:22,911 --> 00:02:24,631
+Sie können sich einen Nachmittag oder einen Tag Zeit nehmen.
+
+42
+00:02:24,631 --> 00:02:27,024
+Es muss kein wochenlanger Sprint sein.
+
+43
+00:02:27,024 --> 00:02:29,501
+Und Sie sollten dies wie eine Hypothese behandeln.
+
+44
+00:02:29,501 --> 00:02:33,230
+Es ist nicht so, dass Sie eine Persona erstellen und damit ein Zementfundament legen.
+
+45
+00:02:33,230 --> 00:02:36,667
+Es ist ein Asset, das die Fragen beantwortet, die Sie zu diesem Zeitpunkt hatten.
+
+46
+00:02:36,667 --> 00:02:41,019
+Und es ist völlig normal und vorhersehbar, dass Sie in
+
+47
+00:02:41,019 --> 00:02:44,091
+eine Situation geraten, in der die Forschung und die Personas, die Sie
+
+48
+00:02:44,091 --> 00:02:48,451
+erstellt haben, die Fragen, die Sie im Moment haben, nicht beantworten, und das ist in Ordnung.
+
+49
+00:02:48,451 --> 00:02:50,680
+Es ist nur ein Signal, dass Sie losziehen und sie auffrischen sollten.
+
+50
+00:02:50,680 --> 00:02:54,186
+Holen Sie sich die Antworten, von denen Sie wissen, dass Sie sie brauchen.
+
+51
+00:02:54,186 --> 00:02:58,072
+Rekapitulieren wir noch einmal kurz die Nachfragehypothese:
+
+52
+00:02:58,072 --> 00:03:00,540
+Haben wir Beweise dafür, dass die Persona das will?
+
+53
+00:03:00,540 --> 00:03:03,980
+Wie nutzen wir MVPs und die Werkzeuge von Lean Startup, um das zu tun.
+
+54
+00:03:03,980 --> 00:03:06,567
+Damit werden wir uns im nächsten Kurs
+
+55
+00:03:06,567 --> 00:03:10,598
+in der Spezialisierung Hypothesengesteuerte Entwicklung und im darauffolgenden Kurs
+
+56
+00:03:10,598 --> 00:03:12,778
+in der agilen Analytik eingehender beschäftigen.
+
+57
+00:03:12,778 --> 00:03:16,636
+Aber im Wesentlichen geht es darum, Experimente zu erstellen, bei denen
+
+58
+00:03:16,636 --> 00:03:18,318
+der Benutzer die Wahl hat und
+
+59
+00:03:18,318 --> 00:03:22,396
+sich dafür entscheidet, dass er an diesem Angebot interessiert ist.
+
+60
+00:03:22,396 --> 00:03:25,182
+Ich werde Ihnen gleich ein Beispiel und ein Gegenbeispiel dafür zeigen.
+
+61
+00:03:25,182 --> 00:03:29,803
+Und schließlich haben wir diese Usability-Hypothese, bei der wir Usability-Tests mit nur einem
+
+62
+00:03:29,803 --> 00:03:34,370
+Probanden durchführen, ohne uns um das richtige Problem zu kümmern.
+
+63
+00:03:34,370 --> 00:03:35,890
+Wir machen uns keine Gedanken über die Nachfrage.
+
+64
+00:03:35,890 --> 00:03:39,211
+Wir konzentrieren uns speziell auf die Beantwortung der Frage,
+
+65
+00:03:39,211 --> 00:03:40,973
+ob der Benutzer diese Software nutzen kann.
+
+66
+00:03:40,973 --> 00:03:44,753
+All diese Dinge lernen Sie im Laufe der Specializations an einem Nachmittag
+
+67
+00:03:44,753 --> 00:03:48,473
+und Sie bekommen so viel Übung, dass Sie einfach loslegen und
+
+68
+00:03:48,473 --> 00:03:51,806
+gerade genug recherchieren können, um die Fragen zu beantworten, die Sie haben.
+
+69
+00:03:51,806 --> 00:03:54,767
+Und ich hoffe, Sie gewöhnen sich an diese Gewohnheit und
+
+70
+00:03:54,767 --> 00:03:59,479
+an den Gedanken, dass gute Designforschung und gute Kundenermittlung
+
+71
+00:03:59,479 --> 00:04:03,810
+nicht etwas ist, das für alle möglichen Fragen gilt, die auftauchen könnten.
+
+72
+00:04:03,810 --> 00:04:07,608
+Es geht darum, gerade genug Forschung zu betreiben, um die Fragen zu beantworten, die für Sie
+
+73
+00:04:07,608 --> 00:04:08,140
+gerade wichtig sind.
+
+74
+00:04:08,140 --> 00:04:11,040
+Mehr ist zu viel, weniger ist zu wenig.
+
+75
+00:04:11,040 --> 00:04:15,483
+Hier ist eine wirklich interessante Geschichte: Phillips hatte eine Fokusgruppe, ich glaube,
+
+76
+00:04:15,483 --> 00:04:19,591
+in der sie junge Leute hatten, die sich ihre neuen Boombox-Designs anschauten.
+
+77
+00:04:19,591 --> 00:04:23,217
+Und sie hatten eine neue gelbe Box, die sie herstellen wollten, und fragten,
+
+78
+00:04:23,217 --> 00:04:25,340
+gefällt euch diese gelbe Box?
+
+79
+00:04:25,340 --> 00:04:28,285
+Und alle sagten: Natürlich, ja, das klingt toll.
+
+80
+00:04:28,285 --> 00:04:31,289
+Ich bekomme jetzt meine 30 Dollar für die Teilnahme und
+
+81
+00:04:31,289 --> 00:04:35,306
+ich gehe nach Hause und schaue mir das an, was junge Leute heutzutage im Fernsehen sehen.
+
+82
+00:04:35,306 --> 00:04:38,974
+Was sie allerdings herausfanden, war, dass sie ihnen auch einen Ghettoblaster anboten, den sie
+
+83
+00:04:38,974 --> 00:04:42,951
+auf dem Weg nach draußen mitnehmen konnten, was irgendwie interessant war, und wissen Sie, was passierte?
+
+84
+00:04:44,340 --> 00:04:45,890
+Sie nahmen alle den schwarzen Ghettoblaster.
+
+85
+00:04:45,890 --> 00:04:47,215
+Warum ist das so?
+
+86
+00:04:47,215 --> 00:04:50,131
+War es, weil sie, warum haben sie diesen Moderator angelogen?
+
+87
+00:04:50,131 --> 00:04:55,723
+Nun, das ist der Grund, warum es, wenn wir uns die verschiedenen Forschungsmethoden ansehen,
+
+88
+00:04:55,723 --> 00:05:00,250
+einen Unterschied zwischen dem gibt, was wir hier tun, und dem, was wir hier tun.
+
+89
+00:05:00,250 --> 00:05:04,040
+Wenn wir einfach die Probanden befragen würden und sie fragen könnten:
+
+90
+00:05:04,040 --> 00:05:07,830
+Jetzt, wo wir Ihre Probleme verstehen, würden Sie gerne eine von diesen kaufen und
+
+91
+00:05:07,830 --> 00:05:09,054
+eine verlässliche Antwort erhalten.
+
+92
+00:05:09,054 --> 00:05:12,230
+Das wäre so viel besser, das wäre es wirklich, aber wir können das nicht tun.
+
+93
+00:05:12,230 --> 00:05:17,780
+Und so zeigt uns diese Geschichte mit dem gelben Ghettoblaster, warum wir diese Dinge tun müssen.
+
+94
+00:05:17,780 --> 00:05:22,717
+Ich würde also Ihre Bedarfshypothese als etwas anderes betrachten als das Material,
+
+95
+00:05:22,717 --> 00:05:26,073
+das Sie jetzt bei den Interviews mit den Probanden kennenlernen.
+
+96
+00:05:26,073 --> 00:05:27,932
+Später wird sich der Kurs darauf konzentrieren.
+
+97
+00:05:27,932 --> 00:05:32,223
+Aber eine Möglichkeit ist, dass wir diese Bedarfshypothesen immer so formulieren:
+
+98
+00:05:32,223 --> 00:05:36,271
+wenn wir etwas für die Persona tun, wird sie auf eine bestimmte Weise reagieren.
+
+99
+00:05:36,271 --> 00:05:39,570
+Und anstatt sie nur zu fragen: "Würden Sie das als Hypothese wollen?
+
+100
+00:05:39,570 --> 00:05:42,001
+müssen wir sie vor eine echte Wahl stellen und
+
+101
+00:05:42,001 --> 00:05:44,564
+das könnte bedeuten, eine Google AdWords-Anzeige zu schalten und
+
+102
+00:05:44,564 --> 00:05:48,131
+zu sehen, ob jemand im Internet darauf klickt oder nicht.
+
+103
+00:05:48,131 --> 00:05:50,813
+In einem Unternehmenskontext könnte es bedeuten, dass wir sagen: Hey, also,
+
+104
+00:05:50,813 --> 00:05:54,180
+wenn Sie das wirklich für wichtig halten, was halten Sie davon,
+
+105
+00:05:54,180 --> 00:05:55,810
+eine Reihe von Lizenzen im Voraus zu bezahlen oder so etwas?
+
+106
+00:05:55,810 --> 00:05:59,762
+Aber darüber erfahren wir natürlich mehr in den Ressourcen am Ende des Kurses, aber
+
+107
+00:05:59,762 --> 00:06:04,025
+es ist etwas anderes als die Arbeit, die wir hier machen, wo wir mit Subjekten sprechen, die sich auch
+
+108
+00:06:04,025 --> 00:06:05,654
+von der Arbeit unterscheiden, die wir machen.
+
+109
+00:06:05,654 --> 00:06:07,191
+Wir machen Usability-Tests,
+
+110
+00:06:07,191 --> 00:06:10,340
+über die Sie später in der Specialization auch noch etwas lernen werden.
+
+111
+00:06:10,340 --> 00:06:14,483
+Die Quintessenz ist also, dass Sie lernen sollten, Ihre Recherchen zu fokussieren und die Fragen zu beantworten,
+
+112
+00:06:14,483 --> 00:06:17,905
+die Sie haben. Sie sollten sich darüber im Klaren sein, dass, nur weil Sie schon einmal recherchiert haben,
+
+113
+00:06:17,905 --> 00:06:21,807
+das nicht bedeutet, dass Sie damit alle Fragen beantworten können, die Sie jemals haben werden, und
+
+114
+00:06:21,807 --> 00:06:22,728
+das ist normal.
+
+115
+00:06:22,728 --> 00:06:24,510
+Und versuchen Sie, sich Zeit dafür zu nehmen.
+
+116
+00:06:24,510 --> 00:06:27,483
+Es muss nicht unbedingt viel Zeit sein,
+
+117
+00:06:27,483 --> 00:06:29,538
+wenn Sie mehr Übung darin bekommen.
+
+118
+00:06:29,538 --> 00:06:32,057
+Und ein paar Kursressourcen, wenn Sie das Gefühl haben,
+
+119
+00:06:32,057 --> 00:06:34,476
+ich möchte jetzt mehr darüber wissen und das ist in Ordnung.
+
+120
+00:06:34,476 --> 00:06:39,192
+Erstens finden Sie hier einen Link zu einem Vortrag mit dem Titel Just Enough Research von einer Frau
+
+121
+00:06:39,192 --> 00:06:40,430
+namens Erika Hall.
+
+122
+00:06:40,430 --> 00:06:43,600
+Es ist ein hervorragender Vortrag, der sich im Wesentlichen mit genau diesem Thema befasst.
+
+123
+00:06:43,600 --> 00:06:47,315
+Und der zweite Link führt zu dem Customer Discovery Handbook, das ich
+
+124
+00:06:47,315 --> 00:06:48,041
+veröffentlicht habe.
+
+125
+00:06:48,041 --> 00:06:51,600
+Darin finden Sie eine Art Spickzettel, eine Reihe von Kochbüchern darüber, wie Sie diese drei
+
+126
+00:06:51,600 --> 00:06:55,442
+verschiedenen Arten von Untersuchungen durchführen können, je nachdem, wo Sie sich in diesem kontinuierlichen Design
+
+127
+00:06:55,442 --> 00:06:57,861
+Prozess befinden und welche Fragen Sie im Moment haben.

@@ -1,0 +1,493 @@
+1
+00:00:01,170 --> 00:00:05,330
+We're going to cover this final
+element of the Canvas cost structure.
+
+2
+00:00:05,330 --> 00:00:08,810
+And here's how it might look for
+Enable Quiz.
+
+3
+00:00:08,810 --> 00:00:13,471
+They have this assessment
+development of creating the quizzes.
+
+4
+00:00:13,471 --> 00:00:16,969
+And this product development of creating
+the platform that the users use to run
+
+5
+00:00:16,969 --> 00:00:19,090
+them, and they use to manage them.
+
+6
+00:00:19,090 --> 00:00:22,810
+Both of these are what
+are called fixed costs.
+
+7
+00:00:22,810 --> 00:00:27,650
+So they're relatively fixed, meaning
+that if they added another customer,
+
+8
+00:00:27,650 --> 00:00:29,890
+they don't really incur a lot
+of additional costs here.
+
+9
+00:00:31,310 --> 00:00:35,010
+Whereas a variable cost is one,
+like promotion,
+
+10
+00:00:35,010 --> 00:00:37,280
+where especially if
+they're using paid media,
+
+11
+00:00:37,280 --> 00:00:40,840
+especially if they're using pay per
+click media, that's highly variable.
+
+12
+00:00:40,840 --> 00:00:44,270
+So we spend two more dollars,
+we get one more customer.
+
+13
+00:00:44,270 --> 00:00:46,370
+We spend another $2,
+we get one more customer.
+
+14
+00:00:46,370 --> 00:00:46,950
+It's variable.
+
+15
+00:00:46,950 --> 00:00:49,170
+Whereas the product development is,
+we built it,
+
+16
+00:00:49,170 --> 00:00:52,200
+now let's try to sell as many
+people through it as possible.
+
+17
+00:00:52,200 --> 00:00:55,940
+That's one obvious basic thing
+to think about with your costs.
+
+18
+00:00:57,420 --> 00:01:00,890
+These general and
+administrative are usually fixed costs.
+
+19
+00:01:00,890 --> 00:01:03,348
+This is like accounting and HR,
+
+20
+00:01:03,348 --> 00:01:07,359
+things like that that are part
+of running a company.
+
+21
+00:01:07,359 --> 00:01:09,718
+I mean, they're a little bit variable
+with how big your company is,
+
+22
+00:01:09,718 --> 00:01:10,870
+but they're relatively fixed.
+
+23
+00:01:12,020 --> 00:01:16,059
+Support is another thing
+that I didn't put in here.
+
+24
+00:01:16,059 --> 00:01:20,996
+And maybe consulting or any kind of
+onboarding, things they do by hand.
+
+25
+00:01:20,996 --> 00:01:21,700
+What do you think they are?
+
+26
+00:01:23,090 --> 00:01:26,990
+I would say variable because they
+correlate pretty directly with how many
+
+27
+00:01:26,990 --> 00:01:27,900
+customers they have.
+
+28
+00:01:27,900 --> 00:01:29,290
+More customers, more support,
+
+29
+00:01:29,290 --> 00:01:32,010
+more onboarding help,
+fewer customers and fewer.
+
+30
+00:01:32,010 --> 00:01:36,200
+So you want to think about that and
+how these things relate to revenue.
+
+31
+00:01:36,200 --> 00:01:38,500
+That's what's really crucial.
+
+32
+00:01:38,500 --> 00:01:40,383
+A good lens to come back to for
+
+33
+00:01:40,383 --> 00:01:44,713
+this might be these three sort of
+fundamental engines of growth.
+
+34
+00:01:44,713 --> 00:01:47,774
+In that they're a good
+way to think about how we
+
+35
+00:01:47,774 --> 00:01:50,910
+need our revenues to pair with our costs.
+
+36
+00:01:50,910 --> 00:01:57,430
+If it's paid, then we're really looking
+at the relationship between promotion and
+
+37
+00:01:57,430 --> 00:02:02,470
+driving subscription revenue, which is
+really their main source of revenue.
+
+38
+00:02:02,470 --> 00:02:05,380
+They've hypothesized that maybe
+they can get referral fees
+
+39
+00:02:05,380 --> 00:02:08,040
+if they sell other stuff or
+advertisements on their platform.
+
+40
+00:02:08,040 --> 00:02:10,600
+But that's not something they're
+focused on right now because
+
+41
+00:02:10,600 --> 00:02:13,380
+it has nothing to do with
+their core product market fit.
+
+42
+00:02:13,380 --> 00:02:17,040
+And it's not even clear it has
+to do with their business model.
+
+43
+00:02:17,040 --> 00:02:18,750
+The paid engine is, really,
+
+44
+00:02:18,750 --> 00:02:21,640
+we're looking at the relationship
+between these two things.
+
+45
+00:02:21,640 --> 00:02:25,370
+Is our cost of acquiring
+a new customer less than
+
+46
+00:02:25,370 --> 00:02:28,570
+the lifetime value of how much
+we earn on that customer?
+
+47
+00:02:30,130 --> 00:02:35,384
+If the engine is sticky, what we're really
+looking at is this lifetime value and
+
+48
+00:02:35,384 --> 00:02:38,875
+how it correlates with the way
+that we handle things.
+
+49
+00:02:38,875 --> 00:02:42,593
+Like things that happen in
+the customer journey, and
+
+50
+00:02:42,593 --> 00:02:46,144
+that we may have to spend
+extra money on support, or
+
+51
+00:02:46,144 --> 00:02:51,560
+even kind of proactive consulting and
+stuff like that, which are variable.
+
+52
+00:02:51,560 --> 00:02:54,294
+And is that actually working?
+
+53
+00:02:54,294 --> 00:02:57,893
+If we call a customer that we see is
+inactive and show them the love, and
+
+54
+00:02:57,893 --> 00:03:01,553
+ask them, hey, can we help you use
+the platform, what's happening,
+
+55
+00:03:01,553 --> 00:03:04,440
+rather than just sending
+them an e-mail bugging them.
+
+56
+00:03:04,440 --> 00:03:08,540
+Does that lead to more activity and
+a greater lifetime value, or not?
+
+57
+00:03:08,540 --> 00:03:13,198
+Those are the kind of things we might
+want to test and focus our testing on.
+
+58
+00:03:13,198 --> 00:03:17,640
+And viral, we're really looking
+at this customer journey, and
+
+59
+00:03:17,640 --> 00:03:20,740
+our work on promotion is
+going to be a little more fixed.
+
+60
+00:03:20,740 --> 00:03:24,300
+Because what we're trying to do is
+organize the customer journey probably
+
+61
+00:03:24,300 --> 00:03:29,810
+online, so that the customers, we're
+doing experiments that increase their
+
+62
+00:03:29,810 --> 00:03:34,450
+propensity to share and talk about the
+platform organically and drive revenue.
+
+63
+00:03:34,450 --> 00:03:38,810
+So we're going to have maybe more
+of a kind of fixed cost since we're
+
+64
+00:03:38,810 --> 00:03:42,490
+basically an infrastructure company and we
+have a relatively fixed customer journey
+
+65
+00:03:42,490 --> 00:03:46,030
+of trying to amplify this,
+at least in Enable Quizzes' case.
+
+66
+00:03:46,030 --> 00:03:50,356
+As you think about costs, another
+thing that I would consider is, and
+
+67
+00:03:50,356 --> 00:03:55,196
+a place where costs get out of control,
+especially with mature companies is,
+
+68
+00:03:55,196 --> 00:03:59,621
+if we're building something new and
+we don't know it's innovative.
+
+69
+00:03:59,621 --> 00:04:02,070
+So by definition,
+we don't know if it's going to work.
+
+70
+00:04:02,070 --> 00:04:07,230
+Are we thinking about costs in a way that
+minimizes the uncertainty around them?
+
+71
+00:04:07,230 --> 00:04:12,290
+For example, if we're going to build a
+talking bicycle compass, the kind of, I'll
+
+72
+00:04:12,290 --> 00:04:16,940
+call it scale friendly legacy view of how
+we would do this is, we write a long plan,
+
+73
+00:04:16,940 --> 00:04:21,880
+we allocate budget to it,
+we get the costs down as low as we can.
+
+74
+00:04:21,880 --> 00:04:26,890
+We package it up and worry about
+massively scalable distribution.
+
+75
+00:04:26,890 --> 00:04:28,810
+Maybe we hold focus groups.
+
+76
+00:04:28,810 --> 00:04:32,190
+And then, we hope that it's successful.
+
+77
+00:04:32,190 --> 00:04:36,740
+But any new product, especially in today's
+hyper competitive fast-moving environment,
+
+78
+00:04:36,740 --> 00:04:40,360
+has only kind of moderate odds of success,
+individually.
+
+79
+00:04:40,360 --> 00:04:44,400
+Whereas the more innovation
+friendly approach is we go out and
+
+80
+00:04:44,400 --> 00:04:47,970
+we observe personas and problem scenarios,
+and we just start from that.
+
+81
+00:04:47,970 --> 00:04:49,396
+We learn about those things.
+
+82
+00:04:49,396 --> 00:04:51,738
+We find out what's really
+on their A-list and
+
+83
+00:04:51,738 --> 00:04:55,050
+whether we see an important problem
+that has a weak alternative.
+
+84
+00:04:55,050 --> 00:04:56,093
+In which case,
+
+85
+00:04:56,093 --> 00:05:00,930
+we use a product proxy to test
+whether the customer's really engaged.
+
+86
+00:05:00,930 --> 00:05:06,080
+For example, with the talking bicycle
+compass, maybe we hand a phone that we've
+
+87
+00:05:06,080 --> 00:05:10,065
+made a phone call to and
+turn on location tracking, to a cyclist.
+
+88
+00:05:10,065 --> 00:05:14,190
+And we can track them and we give them
+verbal guidance when they need it,
+
+89
+00:05:14,190 --> 00:05:15,130
+as they're taking a trip.
+
+90
+00:05:15,130 --> 00:05:17,940
+And we see if they like that or
+not, they care about it.
+
+91
+00:05:17,940 --> 00:05:21,761
+Wildly impractical, not scalable at all,
+in any fashion, but
+
+92
+00:05:21,761 --> 00:05:23,472
+very innovation friendly.
+
+93
+00:05:23,472 --> 00:05:27,017
+because it helps us not waste a lot of
+money on potentially doing all this
+
+94
+00:05:27,017 --> 00:05:29,690
+stuff and
+getting something that doesn't sell.
+
+95
+00:05:30,940 --> 00:05:35,730
+And then in the innovation friendly
+environment, we are iteratively scaling up
+
+96
+00:05:35,730 --> 00:05:39,850
+our development of this thing based on the
+evidence that we see from the customer.
+
+97
+00:05:39,850 --> 00:05:43,740
+And so this is a little bit of a kind of
+macroscopic approach issue that will also
+
+98
+00:05:43,740 --> 00:05:45,350
+help you minimize costs.
+
+99
+00:05:45,350 --> 00:05:48,180
+And I would be sure to think about that if
+
+100
+00:05:48,180 --> 00:05:52,950
+your business model innovation
+project has to do with going out and
+
+101
+00:05:52,950 --> 00:05:56,850
+doing something new and
+rethinking the business in that fashion.
+
+102
+00:05:56,850 --> 00:06:00,177
+So those are some ideas about costs,
+where to focus, what to consider,
+
+103
+00:06:00,177 --> 00:06:01,493
+questions to ask yourself.

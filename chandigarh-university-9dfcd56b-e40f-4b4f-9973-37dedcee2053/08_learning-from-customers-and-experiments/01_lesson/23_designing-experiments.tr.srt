@@ -1,0 +1,307 @@
+1
+00:00:01,680 --> 00:00:05,370
+Farklı MVP Araçlarının
+
+2
+00:00:05,370 --> 00:00:07,150
+gözlem derinliği ve
+
+3
+00:00:07,150 --> 00:00:10,960
+talep hipoteziniz hakkında size verebilecekleri çıkarım miktarı açısından nasıl performans gösterdiğine baktık. Buna
+
+4
+00:00:10,960 --> 00:00:16,180
+bakmanın bir başka iyi yolu
+
+5
+00:00:16,180 --> 00:00:18,560
+da, neden nitel kanıtlara ihtiyacımız olduğunun peşinde miyiz ve sonra
+
+6
+00:00:18,560 --> 00:00:21,290
+örneğin, konsiyerj MVP"si iyi bir uyum.
+
+7
+00:00:30,660 --> 00:00:33,020
+Yoksa kullanıcının hangi davranışları gösterdiğini gerçekten görmek istiyor muyuz, bu durumda neyin peşindeyiz, özellikle ne aramak istediğimizi özellikle biliyorsak.
+
+8
+00:00:34,770 --> 00:00:39,592
+Öğrenciler dışarı çıktıkça tavsiyelerde bulunurlar ve ben ve onlar bir röportaj adamı yarattık.
+
+9
+00:00:39,592 --> 00:00:43,970
+Umarım önce kişilikleri üzerinde çalışacaklar, problemleri veya
+
+10
+00:00:43,970 --> 00:00:45,150
+yapılacak hipotez işleri.
+
+11
+00:00:45,150 --> 00:00:46,790
+Konularla röportaj
+
+12
+00:00:46,790 --> 00:00:50,160
+yaparlar ve çoğu insan sadece konuyu sormanın cazibesine karşı koyamaz.
+
+13
+00:00:50,160 --> 00:00:51,667
+Yapmaya çalıştığım bu şeyi almak ister misin?
+
+14
+00:00:51,667 --> 00:00:53,774
+Ve bunda yanlış bir şey yok, ancak
+
+15
+00:00:53,774 --> 00:00:57,267
+gerçek şu ki, kullanıcılar gelecekteki davranışlarını tahmin etmekte iyi
+
+16
+00:00:57,267 --> 00:00:59,660
+değiller ve ayrıca size ne duymak istediğinizi söyleyecekler.
+
+17
+00:01:03,790 --> 00:01:07,060
+Sony'nin Sarı ve Siyah Walkman'ların olduğu bir odak grubuna sahip olduğu Sarı Walkman hakkında harika bir hikaye var.
+
+18
+00:01:07,060 --> 00:01:09,150
+Bu yeni Sarı Walkman'i yapmayı düşünüyorlardı ya da
+
+19
+00:01:09,150 --> 00:01:11,040
+onu nasıl pazarlayacaklarını
+
+20
+00:01:11,040 --> 00:01:13,660
+düşünüyorlardı ve deneklere hangisini sarı mı yoksa siyahı mı tercih edeceğinizi sordular.
+
+21
+00:01:13,660 --> 00:01:16,510
+Herkes dedi ki, sarı harika görünüyor.
+
+22
+00:01:16,510 --> 00:01:18,150
+Ve sonra ek olarak çıkış yolunda,
+
+23
+00:01:18,150 --> 00:01:20,180
+Bu odak grubunda olmaları için onlara ödeme yapmam gerekiyordu.
+
+24
+00:01:20,180 --> 00:01:21,030
+Hey dediler, biliyor musun?
+
+25
+00:01:21,030 --> 00:01:23,260
+Bir Walkman'iniz olabilir, sarı veya siyah olana sahip olabilirsiniz.
+
+26
+00:01:23,260 --> 00:01:28,560
+Herkes siyah olanı aldı ve bundan çıkan bulgu, kullanıcıların
+
+27
+00:01:28,560 --> 00:01:32,520
+özellikle gelirleri garip
+
+28
+00:01:32,520 --> 00:01:35,060
+durumdaysa duymak istediklerini size söyleyecekleridir., bu tür bir araştırma yaparken neredeyse her zaman oldukları ve
+
+29
+00:01:35,060 --> 00:01:37,400
+gerçekten Lean Startup araçlarına ihtiyacımız olduğunu.
+
+30
+00:01:42,400 --> 00:01:47,290
+Talep veya değer hipotezimiz hakkında gerçekten her türlü yararlı eyleme geçirilebilir sonuca varmak için değer alışverişi olan bir tür kanıta ihtiyacımız var.
+
+31
+00:01:47,290 --> 00:01:48,670
+Bunu gerçekten nasıl yapıyoruz?
+
+32
+00:01:48,670 --> 00:01:51,570
+Burada bir deney şablonuna adım atacağız.
+
+33
+00:01:51,570 --> 00:01:54,890
+Ve bu gerçekten sadece
+
+34
+00:01:54,890 --> 00:01:58,230
+bu deneylerden birini nasıl yürüteceğinizi düşünmek için genel bir kontrol listesi.
+
+35
+00:01:59,730 --> 00:02:01,842
+Öncelikle ve en önemlisi, bu testin hangi hipotezi belirlemek istersiniz.
+
+36
+00:02:01,842 --> 00:02:06,917
+Ve bunların
+
+37
+00:02:06,917 --> 00:02:11,854
+HVAC"dan ne olabileceğine aceleyle, etkin
+
+38
+00:02:11,854 --> 00:02:17,340
+sınav örnekleriyle baktık., ama bunlar
+
+39
+00:02:17,340 --> 00:02:22,294
+X yaparsak y müşteri Z şeyi yapacak.
+
+40
+00:02:22,294 --> 00:02:25,340
+Yani bunun her zaman format olması gerekmediğini istiyoruz.
+
+41
+00:02:25,340 --> 00:02:29,330
+Ancak, neden ve sonuç hakkındaki fikriniz ne olursa olsun ve bunu
+
+42
+00:02:29,330 --> 00:02:32,880
+kimin için yapacağınızdan emin olmak istersiniz ki, bunlar açık ve
+
+43
+00:02:32,880 --> 00:02:34,360
+burada hipotezde tasvir eder.
+
+44
+00:02:34,360 --> 00:02:37,950
+Aksi takdirde,
+
+45
+00:02:37,950 --> 00:02:40,850
+buradaki ayrıntılardan geçerken ormanı ağaçların arasından kaybetmek kolaydır, başka bir başarısızlık modu.
+
+46
+00:02:40,850 --> 00:02:45,990
+Bu testlerde istediğiniz konuyu net bir şekilde tararsanız çok şey görüyorum?
+
+47
+00:02:45,990 --> 00:02:51,236
+Sonuçlarınızın çok tutarsız olması muhtemeldir, çünkü bir
+
+48
+00:02:51,236 --> 00:02:56,762
+ortaokul öğrencisine veya her gece
+
+49
+00:02:56,762 --> 00:03:02,780
+evde oturan bir kişiye karşı bir büyükanne veya büyükbaba için test yapıyorsanız, her gece akşam yemeğine çıkıyorsanız çok önemlidir..
+
+50
+00:03:02,780 --> 00:03:07,365
+Ve burada testin nasıl
+
+51
+00:03:07,365 --> 00:03:12,033
+çalışacağına dair bazı genel notlar almak için bir alan var ve ardından bazı önemli metriklerin tanımlandığından emin olmak istiyorsunuz.
+
+52
+00:03:12,033 --> 00:03:16,196
+Ve bu,
+
+53
+00:03:16,196 --> 00:03:19,655
+olumlu mu yoksa olumsuz mu
+
+54
+00:03:19,655 --> 00:03:21,910
+olduğuna karar vermek için bu şeye gireceğiniz gözlem ne olursa olsun ve buradaki bir sonraki şey bu.
+
+55
+00:03:23,410 --> 00:03:26,130
+Gerçek bir düşüşe karşı eşik nedir?
+
+56
+00:03:26,130 --> 00:03:31,000
+Örneğin, diyelim ki sadece basit bir AdWords testi
+
+57
+00:03:31,000 --> 00:03:34,410
+yapıyorsunuz ve kuma ve bunların karşılaştırılabilirlerine bir çizgi koymak iyi bir şey,
+
+58
+00:03:34,410 --> 00:03:39,070
+neyin başarısızlığa karşı bir başarı oluşturduğunu önceden bulabilirsiniz.
+
+59
+00:03:39,070 --> 00:03:41,830
+Olumlu olmasanız bile pratik bulgu,
+
+60
+00:03:41,830 --> 00:03:45,410
+kum türünde bir çizginiz yoksa metriktir.
+
+61
+00:03:45,410 --> 00:03:48,380
+Bu şekilde karar verme alışkanlığı kazanmak çok zor olacak.
+
+62
+00:03:48,380 --> 00:03:51,130
+Onları her zaman yeniden değerlendirebilirsiniz, ancak çalışma eşiğine sahip olmak iyidir.
+
+63
+00:03:51,130 --> 00:03:55,450
+Örneğin, iyi söyleyebiliriz, bu kampanya için,
+
+64
+00:03:55,450 --> 00:03:58,425
+sitemize en az yüzde beş tıklama oranı görmek istiyoruz.
+
+65
+00:03:58,425 --> 00:04:03,096
+Aksi takdirde, tekrarlayacağımız ve başka bir şey yapacağımız bir başarısızlıktır.
+
+66
+00:04:03,096 --> 00:04:05,460
+Sonuçlar doğru ya da yanlışsa ne yapacaksınız?
+
+67
+00:04:05,460 --> 00:04:07,486
+Bunu bilmek gerçekten önemlidir,
+
+68
+00:04:07,486 --> 00:04:11,920
+böylece ürün Boru Hattımızda aşağı akışa geçebilir ve sırada ne olduğunu
+
+69
+00:04:11,920 --> 00:04:16,477
+düşünebiliriz ve bu sonucun eyleme geçirilebilirliğini bilmiyorsak, o zaman
+
+70
+00:04:16,477 --> 00:04:20,278
+Agile Analytics'in amaca yönelik yinelemesini etkinleştirmek gerçekten zor olacaktır.
+
+71
+00:04:20,278 --> 00:04:23,929
+iyi kararlar verme ve ulaşmak istediğimiz yeri ileriye düşünme yeteneğimiz.
+
+72
+00:04:25,529 --> 00:04:27,930
+Ve sonunda bunun ne kadar para alacağına dair bazı notlar var?
+
+73
+00:04:27,930 --> 00:04:29,705
+Koşmak ne kadar sürer?
+
+74
+00:04:29,705 --> 00:04:34,500
+Ve bunlar hem planlama hem de belki bunlardan
+
+75
+00:04:34,500 --> 00:04:37,970
+birkaçını çizmek ve hangisini gerçekten çalıştırmak istediğinizi düşünmek için sahip olmanız gereken iyi şeylerdir..
+
+76
+00:04:37,970 --> 00:04:41,270
+Tamam bir sonraki videoda, bunun belirli bir örneğini inceleyeceğiz, böylece
+
+77
+00:04:45,190 --> 00:04:47,040
+talep hipotezinizi test etmek için bu yaklaşımı nasıl uygulayabileceğinizi düşünmeye başlayabilirsiniz.

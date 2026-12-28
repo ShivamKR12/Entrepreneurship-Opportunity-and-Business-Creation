@@ -1,0 +1,404 @@
+1
+00:00:00,290 --> 00:00:03,420
+Now is the time to lay
+
+2
+00:00:03,420 --> 00:00:05,565
+out the specific
+assumptions you're making
+
+3
+00:00:05,565 --> 00:00:08,040
+about why this
+particular concept
+
+4
+00:00:08,040 --> 00:00:10,590
+passes each of those tests.
+
+5
+00:00:10,590 --> 00:00:12,870
+You may find this as a
+good time to go back to
+
+6
+00:00:12,870 --> 00:00:15,645
+your design brief and
+your design criteria.
+
+7
+00:00:15,645 --> 00:00:17,880
+The design brief
+should remind you of
+
+8
+00:00:17,880 --> 00:00:20,670
+the strategic
+organizational goals you
+
+9
+00:00:20,670 --> 00:00:22,080
+wanted to accomplish as you
+
+10
+00:00:22,080 --> 00:00:24,150
+began this innovation journey.
+
+11
+00:00:24,150 --> 00:00:27,840
+The design criteria contain
+the essential elements
+
+12
+00:00:27,840 --> 00:00:29,580
+that the concept must meet to
+
+13
+00:00:29,580 --> 00:00:31,650
+create value for your users.
+
+14
+00:00:31,650 --> 00:00:33,570
+This is based on
+your discovery work,
+
+15
+00:00:33,570 --> 00:00:35,475
+recall during what is.
+
+16
+00:00:35,475 --> 00:00:38,405
+You want to make sure that
+your assumptions related to
+
+17
+00:00:38,405 --> 00:00:41,330
+each individual test, the value,
+
+18
+00:00:41,330 --> 00:00:44,420
+execution, scalability,
+and defensibility
+
+19
+00:00:44,420 --> 00:00:49,225
+tests are as explicit and
+testable as you can make them.
+
+20
+00:00:49,225 --> 00:00:52,130
+Now, remember, these assumptions
+
+21
+00:00:52,130 --> 00:00:55,555
+revolve around a set of
+educated guesses you've made.
+
+22
+00:00:55,555 --> 00:00:59,220
+With uncertainty, all
+we can do is guess,
+
+23
+00:00:59,220 --> 00:01:02,690
+and so you've guessed about
+your key stakeholders and
+
+24
+00:01:02,690 --> 00:01:04,580
+customers and why you think
+
+25
+00:01:04,580 --> 00:01:07,435
+this concept will create
+superior value for them.
+
+26
+00:01:07,435 --> 00:01:09,710
+You've made some
+educated guesses about
+
+27
+00:01:09,710 --> 00:01:11,240
+your organization and how
+
+28
+00:01:11,240 --> 00:01:13,310
+you'll create and
+deliver this value,
+
+29
+00:01:13,310 --> 00:01:15,200
+and what partners and
+
+30
+00:01:15,200 --> 00:01:18,160
+capabilities you're going
+to need to leverage.
+
+31
+00:01:18,160 --> 00:01:20,990
+You've made some more
+educated guesses
+
+32
+00:01:20,990 --> 00:01:22,370
+about the advantage that
+
+33
+00:01:22,370 --> 00:01:24,110
+your new concept enjoys against
+
+34
+00:01:24,110 --> 00:01:26,930
+the other alternatives
+available to users.
+
+35
+00:01:26,930 --> 00:01:29,390
+What other organizations
+are likely to be
+
+36
+00:01:29,390 --> 00:01:32,080
+affected and how
+will they react?
+
+37
+00:01:32,080 --> 00:01:35,120
+Are they capable of copying
+your ideas quickly,
+
+38
+00:01:35,120 --> 00:01:38,015
+or interfering with
+it in other ways?
+
+39
+00:01:38,015 --> 00:01:40,550
+Now at this point,
+you've probably created
+
+40
+00:01:40,550 --> 00:01:43,415
+way more assumptions than
+you can possibly test.
+
+41
+00:01:43,415 --> 00:01:46,850
+Now it's important to
+highlight the handful of those
+
+42
+00:01:46,850 --> 00:01:51,415
+really make or break
+assumptions behind your idea.
+
+43
+00:01:51,415 --> 00:01:54,530
+Timing is critically important
+
+44
+00:01:54,530 --> 00:01:56,425
+to consider in all of this.
+
+45
+00:01:56,425 --> 00:01:58,580
+Generally, the two tests
+
+46
+00:01:58,580 --> 00:02:00,560
+that matter most in
+the early stages
+
+47
+00:02:00,560 --> 00:02:04,610
+of innovation are the value
+test and the execution test.
+
+48
+00:02:04,610 --> 00:02:07,370
+Scaling and sustainability
+almost always
+
+49
+00:02:07,370 --> 00:02:10,600
+come later as you learn more
+about the new offering.
+
+50
+00:02:10,600 --> 00:02:12,215
+As I said earlier,
+
+51
+00:02:12,215 --> 00:02:15,295
+most new concepts
+fail the value test,
+
+52
+00:02:15,295 --> 00:02:16,760
+so that is where we
+
+53
+00:02:16,760 --> 00:02:19,915
+suggest you focus your
+early experiments.
+
+54
+00:02:19,915 --> 00:02:22,490
+Having narrowed your
+assumptions down to
+
+55
+00:02:22,490 --> 00:02:24,635
+a manageable number
+now for testing,
+
+56
+00:02:24,635 --> 00:02:26,420
+you've got to figure out
+
+57
+00:02:26,420 --> 00:02:29,030
+what's the data you're
+going to need to test them,
+
+58
+00:02:29,030 --> 00:02:31,640
+and where will you
+find that data.
+
+59
+00:02:31,640 --> 00:02:34,250
+As you get started,
+it's critical to think
+
+60
+00:02:34,250 --> 00:02:36,560
+through what the
+data looks like that
+
+61
+00:02:36,560 --> 00:02:41,665
+would either confirm or
+disprove your hypothesis.
+
+62
+00:02:41,665 --> 00:02:45,755
+Now, given how obsessed
+with data many of us are,
+
+63
+00:02:45,755 --> 00:02:49,490
+you'd think this was all
+going to be a piece of cake.
+
+64
+00:02:49,490 --> 00:02:51,830
+Well, I have to warn you.
+
+65
+00:02:51,830 --> 00:02:53,945
+This task turns out to be
+
+66
+00:02:53,945 --> 00:02:57,195
+surprisingly difficult.
+Why is that?
+
+67
+00:02:57,195 --> 00:03:00,470
+Well, it's because most of
+us have been taught to take
+
+68
+00:03:00,470 --> 00:03:04,225
+the information someone
+gives us and work with it.
+
+69
+00:03:04,225 --> 00:03:06,380
+But now we're asking you to
+
+70
+00:03:06,380 --> 00:03:08,765
+act in a hypothesis-driven way,
+
+71
+00:03:08,765 --> 00:03:11,645
+which means we're doing
+the exact opposite.
+
+72
+00:03:11,645 --> 00:03:14,600
+We're first identifying
+the information we need,
+
+73
+00:03:14,600 --> 00:03:17,290
+and then we're figuring
+out where to get it.
+
+74
+00:03:17,290 --> 00:03:20,675
+This takes patience
+and practice,
+
+75
+00:03:20,675 --> 00:03:24,665
+and it takes a team with
+a range of perspectives.
+
+76
+00:03:24,665 --> 00:03:27,710
+Here is where those
+designated doubters
+
+77
+00:03:27,710 --> 00:03:30,655
+that we've talked about
+come in really handy.
+
+78
+00:03:30,655 --> 00:03:34,445
+The skeptics are adept at
+looking for flaws in logic,
+
+79
+00:03:34,445 --> 00:03:36,185
+where as the leaders
+of innovation,
+
+80
+00:03:36,185 --> 00:03:39,215
+well, we tend to be
+hopeless optimists.
+
+81
+00:03:39,215 --> 00:03:40,925
+But you need both qualities,
+
+82
+00:03:40,925 --> 00:03:46,320
+skepticism and optimism to
+find and execute innovation,
+
+83
+00:03:46,320 --> 00:03:48,680
+and so this is where
+you figure out how to
+
+84
+00:03:48,680 --> 00:03:50,840
+get those doubters,
+those skeptics,
+
+85
+00:03:50,840 --> 00:03:54,230
+onto your team so they can
+share their concerns in
+
+86
+00:03:54,230 --> 00:03:59,100
+a productive way and help you
+design better experiments.

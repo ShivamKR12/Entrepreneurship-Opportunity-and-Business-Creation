@@ -1,0 +1,647 @@
+1
+00:00:00,000 --> 00:00:02,475
+Talep hipotezi nedir?
+
+2
+00:00:06,195 --> 00:00:09,180
+Hipoteze dayalı gelişime sahip bir boru hattı işletmenin bu daha büyük resmine nereye uyuyor?
+
+3
+00:00:09,180 --> 00:00:10,650
+Bu işi yapmak
+
+4
+00:00:10,650 --> 00:00:12,255
+boru hattınızın sağlığını ve sonuçlarınızı nasıl iyileştirir? Şuna
+
+5
+00:00:12,255 --> 00:00:14,970
+bir göz atalım.
+
+6
+00:00:14,970 --> 00:00:16,050
+Şimdi, yeni çıkıyorsanız,
+
+7
+00:00:16,050 --> 00:00:17,460
+uzmanlığı yapıyorsanız,
+
+8
+00:00:18,870 --> 00:00:20,130
+hipotez odaklı geliştirme kursundan yeni çıkıyorsunuz,
+
+9
+00:00:20,130 --> 00:00:21,180
+bu biraz gözden geçirme olacak,
+
+10
+00:00:21,180 --> 00:00:22,440
+ancak sonra bazı
+
+11
+00:00:22,440 --> 00:00:25,455
+güzel yeni örneklere gireceğiz. ve uygulamanın daha derin bir açıklaması.
+
+12
+00:00:25,455 --> 00:00:28,710
+Ürün boru hattımız var.
+
+13
+00:00:28,710 --> 00:00:30,330
+Bu
+
+14
+00:00:30,330 --> 00:00:32,960
+sürekli tasarım alanındayız ve soruyoruz,
+
+15
+00:00:34,790 --> 00:00:36,830
+yayınladığımız özelliklerin kullanıcı için değerli olan kısmını,
+
+16
+00:00:38,630 --> 00:00:40,880
+hedefimizdeki veya üzerindeki deniz seviyesindeki etkileşimi, niyetimizi nasıl geliştirebiliriz?
+
+17
+00:00:40,880 --> 00:00:42,950
+Çoğu zaman,
+
+18
+00:00:42,950 --> 00:00:44,060
+tüm bu boru hattından geçmek ve
+
+19
+00:00:44,060 --> 00:00:45,335
+çok şey inşa
+
+20
+00:00:45,335 --> 00:00:47,030
+etmek ve serbest bırakmak yerine, israfı
+
+21
+00:00:47,030 --> 00:00:49,280
+en aza indirmek için bunu nasıl kısa devre yapabileceğimizi anlamaya çalışıyoruz.
+
+22
+00:00:51,035 --> 00:00:53,480
+Talep hipotezini test etmenin peşinde olduğumuz şey budur ve
+
+23
+00:00:53,480 --> 00:00:56,180
+bu konudaki çalışma, Eric Ries'in
+
+24
+00:00:56,180 --> 00:00:59,360
+Lean Startup adlı bir kitabından ve şimdi diğer birçok uygulayıcıdan geliyor., yenilik yapma
+
+25
+00:01:01,220 --> 00:01:03,425
+şeklimizi gerçekten değiştirdi, girişimler yapmak.
+
+26
+00:01:03,425 --> 00:01:05,290
+Burada biraz daha ayrıntıya giriyoruz.
+
+27
+00:01:05,290 --> 00:01:07,580
+Buradaki fikir,
+
+28
+00:01:09,950 --> 00:01:11,490
+bundan önce bile doğru bir problem hipotezini test ettik ve tanımladık.
+
+29
+00:01:19,820 --> 00:01:22,445
+Teknisyen Trent gibi bir tarama sorusuyla tarama yapabileceğimiz çok özel bir kullanıcımız var ve yapılacak bir işimiz var hipotez,
+
+30
+00:01:22,445 --> 00:01:24,530
+Trent A listesinde neler olduğuna dair bir bakış,
+
+31
+00:01:24,530 --> 00:01:26,540
+ve
+
+32
+00:01:26,540 --> 00:01:28,490
+onun için önemli
+
+33
+00:01:30,275 --> 00:01:32,240
+olan mevcut işler ile mevcut alternatifler arasındaki gerilim nerede, bu da
+
+34
+00:01:32,240 --> 00:01:33,980
+nitel görüşmelerle tespit edebileceğimiz,
+
+35
+00:01:33,980 --> 00:01:36,175
+ancak lider olmayan sorular sorduğumuz ve gördüğümüz duyma eğiliminde olduğumuz şey.
+
+36
+00:01:36,175 --> 00:01:39,470
+Buraya, bu talep testi fikrine geçtik.
+
+37
+00:01:39,470 --> 00:01:41,000
+Soruyoruz,
+
+38
+00:01:47,180 --> 00:01:48,560
+kullanıcı adına harekete geçeceğimiz bu işi yaparken mevcut alternatiflerden daha iyi bir teklifimiz var mı?
+
+39
+00:01:48,560 --> 00:01:49,910
+Ve Lean Startup ile ilgili harika şey,
+
+40
+00:01:49,910 --> 00:01:51,260
+bize
+
+41
+00:01:51,260 --> 00:01:52,745
+bunu
+
+42
+00:01:52,745 --> 00:01:54,725
+tüm büyük bir ürünün içinden geçmeden ve inşa etmeden yapmanın bazı yollarını veriyor..
+
+43
+00:01:54,725 --> 00:01:56,945
+Şimdi,
+
+44
+00:01:56,945 --> 00:01:58,420
+faydalı olduğunu düşündüğüm buna bakmanın bir yolu
+
+45
+00:01:58,420 --> 00:02:00,855
+BJ Fogg'un Eğrisi.
+
+46
+00:02:00,855 --> 00:02:04,080
+BJ Fogg, Stanford Business School'da öğretim üyesidir
+
+47
+00:02:04,080 --> 00:02:06,140
+ve
+
+48
+00:02:06,140 --> 00:02:08,540
+temelde
+
+49
+00:02:08,540 --> 00:02:13,010
+motivasyon arasında bir ilişki olduğunu söyleyen veya onu talep ve yetenek olarak çerçeveleyen, kullanılabilirliğin
+
+50
+00:02:13,010 --> 00:02:14,720
+tam tersi olan bu eğriye sahiptir.
+
+51
+00:02:14,720 --> 00:02:16,475
+Yetenek bir şey ne kadar kolay,
+
+52
+00:02:16,475 --> 00:02:19,670
+bir eğri üzerinde kullanılabilirlik ne kadar zor?
+
+53
+00:02:19,670 --> 00:02:20,975
+Burada bir nokta hayal edin.
+
+54
+00:02:20,975 --> 00:02:23,360
+Bu kanser için bir tedavi,
+
+55
+00:02:23,360 --> 00:02:24,500
+başa çıkması çok zor,
+
+56
+00:02:24,500 --> 00:02:26,515
+ama bunu elde etmek için son derece motive oluyorsunuz
+
+57
+00:02:26,515 --> 00:02:28,170
+ve bu bir sakız çubuğu
+
+58
+00:02:28,170 --> 00:02:30,275
+ve bunun bize söylediği şey,
+
+59
+00:02:30,275 --> 00:02:33,080
+bu iki şeyin birbiriyle ilişkili olduğu, ancak farklı oldukları. Bununla
+
+60
+00:02:33,080 --> 00:02:35,510
+ilgili yararlı olan
+
+61
+00:02:35,510 --> 00:02:38,030
+şey, bunları nasıl
+
+62
+00:02:38,030 --> 00:02:40,670
+ayıracağımızı düşünmektir, böylece
+
+63
+00:02:42,230 --> 00:02:44,150
+vahşi doğada ve analitik alan analizlerimizi gördüğümüzde,
+
+64
+00:02:44,150 --> 00:02:45,950
+diyelim ki kullanıcıların bir şey yapıp yapmadığını kabul ederken sorunu karıştırmayız.
+
+65
+00:02:47,630 --> 00:02:49,890
+Talep veya motivasyon ve yeteneğin bir kombinasyonu olacak.
+
+66
+00:02:49,890 --> 00:02:51,635
+Bununla birlikte, pratikte
+
+67
+00:02:51,635 --> 00:02:54,485
+takımların burada test altında ve burada test edilme eğiliminde
+
+68
+00:02:54,485 --> 00:02:56,450
+olduğunu söyleyeceğim, pratik sonuçlar budur.
+
+69
+00:02:56,450 --> 00:02:59,195
+Bu şekilde talep testi ile,
+
+70
+00:02:59,195 --> 00:03:00,620
+temelde diyoruz
+
+71
+00:03:02,525 --> 00:03:07,380
+ki, tamam, bizim durumumuzda bu doğrulanmış bir problem hipotezi olan bir
+
+72
+00:03:07,380 --> 00:03:09,200
+fikrimiz var ve
+
+73
+00:03:10,590 --> 00:03:13,610
+bu uygulamayı
+
+74
+00:03:13,610 --> 00:03:16,175
+Teknisyen Trent'e sunup sunmadığımızın basit bir ifadesiyle bir talep hipotezimiz var, diyelim ki o zaman
+
+75
+00:03:16,175 --> 00:03:18,840
+onu kullanacak ve parçalarının çoğunu sipariş etmek için kullanacak.
+
+76
+00:03:18,840 --> 00:03:22,415
+Bu kadar basit, ancak
+
+77
+00:03:22,415 --> 00:03:24,275
+test edilebilir forumdaki niyetin sizi
+
+78
+00:03:24,275 --> 00:03:26,605
+bu uygulamaya doğru uzun bir yol alacağını beyan etmek
+
+79
+00:03:26,605 --> 00:03:28,835
+ve sonra bu ilginç kısım,
+
+80
+00:03:30,860 --> 00:03:32,180
+duymuş olabileceğiniz MVP minimum uygulanabilir ürün
+
+81
+00:03:32,180 --> 00:03:33,770
+ve fikir şu ki, talebi
+
+82
+00:03:33,770 --> 00:03:36,185
+test etmek için bir araç, 1.0 değil.
+
+83
+00:03:36,185 --> 00:03:38,560
+Bu büyük bir fark. [duyulamaz] bir şeydir.
+
+84
+00:03:38,560 --> 00:03:40,910
+1.0 ve MVP,
+
+85
+00:03:40,910 --> 00:03:42,020
+karşıt oldukları şekilde aynı şey değildir, çünkü bir
+
+86
+00:03:42,020 --> 00:03:43,310
+MVP ile ilgili tüm fikir, bir grup yazılım oluşturmadan
+
+87
+00:03:43,310 --> 00:03:45,830
+talebi nasıl test edip doğrulayabilir veya
+
+88
+00:03:45,830 --> 00:03:48,470
+geçersiz kılacağımızdır. Bu
+
+89
+00:03:48,470 --> 00:03:50,570
+gerçekten bunun
+
+90
+00:03:50,570 --> 00:03:52,735
+peşinde olduğumuz uygulama, iyi uygulama.
+
+91
+00:03:52,735 --> 00:03:55,880
+İşte bu MVP'lerin birkaç arketipleri.
+
+92
+00:03:55,880 --> 00:03:58,130
+Bu, oldukları tüm MVP türleri değildir
+
+93
+00:03:58,130 --> 00:03:59,675
+ve
+
+94
+00:03:59,675 --> 00:04:01,625
+benzer görünen bir şey için başka terimler kullanırsanız, sorun değil.
+
+95
+00:04:01,625 --> 00:04:02,990
+Kelimeler hatalı araçlardır,
+
+96
+00:04:02,990 --> 00:04:05,700
+ancak bunlar yapmaya değer.
+
+97
+00:04:05,700 --> 00:04:08,145
+Duman testleri klasik MVP'niz.
+
+98
+00:04:09,330 --> 00:04:13,095
+Uygulama atışında araba yıkama yapmayı
+
+99
+00:04:13,095 --> 00:04:16,100
+düşünüyorsak, Kaliforniya,
+
+100
+00:04:16,100 --> 00:04:17,585
+o bölgede araba yıkama için arama yapan kullanıcılar için reklamlar yayınlayabilir
+
+101
+00:04:17,585 --> 00:04:19,260
+ve insanların araba yıkamamızı tıklayıp
+
+102
+00:04:21,185 --> 00:04:23,520
+tıklamadığını görebiliriz, ve bu, bir alternatif arayıp aramadıklarını test etmemizi sağlar.
+
+103
+00:04:23,520 --> 00:04:25,910
+Bu bize bir
+
+104
+00:04:25,910 --> 00:04:27,235
+sonraki adıma geçmemiz için oldukça iyi eyleme geçirilebilir kanıtlar veriyor.
+
+105
+00:04:27,235 --> 00:04:30,050
+Oradaki çıkarım değerinin oldukça yüksek olduğunu söyleyebilirim.
+
+106
+00:04:30,050 --> 00:04:31,490
+Gözlem derinliği,
+
+107
+00:04:31,490 --> 00:04:32,935
+ancak, oldukça düşük.
+
+108
+00:04:32,935 --> 00:04:34,210
+Neden birisi buna tıkladı?
+
+109
+00:04:34,210 --> 00:04:35,530
+Neden birisi buna tıklamadı?
+
+110
+00:04:35,530 --> 00:04:36,730
+Gerçekten hakkında pek bir şey bilmiyorum.
+
+111
+00:04:36,730 --> 00:04:39,040
+Bu kullanıcı hakkında çok az şey biliyoruz.
+
+112
+00:04:39,040 --> 00:04:40,390
+İnternette birileri var.
+
+113
+00:04:40,390 --> 00:04:41,935
+Pek bir şey bilmiyoruz.
+
+114
+00:04:41,935 --> 00:04:45,780
+Bu sonraki model bize çok daha fazla gözlem veriyor.
+
+115
+00:04:45,780 --> 00:04:47,840
+Kullanıcı deneyimini oluşturabileceğimiz yer burasıdır.
+
+116
+00:04:47,840 --> 00:04:49,340
+HVAC in a Acele,
+
+117
+00:04:49,340 --> 00:04:50,915
+bu,
+
+118
+00:04:50,915 --> 00:04:52,460
+teknisyenleri
+
+119
+00:04:52,460 --> 00:04:53,600
+bir cep telefonuyla takip etmek ve sadece,
+
+120
+00:04:53,600 --> 00:04:55,115
+Hey, sipariş edilen bir parçaya ihtiyacınız varsa,
+
+121
+00:04:55,115 --> 00:04:58,020
+sadece yoldan çekilip sizin için halledeceğim.
+
+122
+00:04:58,020 --> 00:04:59,720
+Sana cevabı ver, siparişi tamamla,
+
+123
+00:04:59,720 --> 00:05:01,955
+ve biz sadece bu deneyimin nasıl bir şey olduğunu görüyoruz.
+
+124
+00:05:01,955 --> 00:05:03,245
+Bunu yapmamıza ne zaman ihtiyaçları var?
+
+125
+00:05:03,245 --> 00:05:04,970
+O sırada başka ne yapıyorlar?
+
+126
+00:05:04,970 --> 00:05:06,870
+Bu süreçte başka hangi sorular ortaya çıkıyor?
+
+127
+00:05:06,870 --> 00:05:08,630
+Bu,
+
+128
+00:05:08,630 --> 00:05:11,255
+yola çıkıp bir şeyler inşa etmeden önce müşteri deneyimini öğrenmenin bir yoludur,
+
+129
+00:05:11,255 --> 00:05:13,000
+çok iyi bir fikir,
+
+130
+00:05:13,000 --> 00:05:15,905
+ve bize gözlem konusunda mükemmel bir derinlik verir.
+
+131
+00:05:15,905 --> 00:05:17,990
+Ancak, geçerli çıkarım oldukça düşüktür.
+
+132
+00:05:17,990 --> 00:05:19,430
+Bu gerçekten
+
+133
+00:05:19,430 --> 00:05:21,575
+talep konusunda çok gelişti çünkü burada bu kişiyle birlikte.
+
+134
+00:05:21,575 --> 00:05:22,790
+Onlara sorarsak, Hey,
+
+135
+00:05:22,790 --> 00:05:24,335
+bunu senin için yapmamızı ister misin,
+
+136
+00:05:24,335 --> 00:05:25,970
+o zaman muhtemelen evet diyecekler,
+
+137
+00:05:25,970 --> 00:05:27,710
+bilinmeyenin garipliğinden kaçınmak için, yanlış
+
+138
+00:05:27,710 --> 00:05:29,980
+bir pozitif alıyoruz.
+
+139
+00:05:29,980 --> 00:05:33,260
+Son olarak, Oz Büyücüsü,
+
+140
+00:05:33,260 --> 00:05:35,750
+gerçek bir şeye benzeyen bir arayüz oluşturduğumuz bir modeldir,
+
+141
+00:05:35,750 --> 00:05:37,835
+ancak daha sonra arkasındaki etkileşimi taklit ediyoruz.
+
+142
+00:05:37,835 --> 00:05:40,070
+Form örneği, deseydik, Hey,
+
+143
+00:05:42,050 --> 00:05:44,345
+teknisyenlerin bir botla mesaj gönderebilmesi için metin tabanlı arayüzü deneyeceğiz,
+
+144
+00:05:44,345 --> 00:05:45,665
+ama bu gerçekten gerçek bir insan.
+
+145
+00:05:45,665 --> 00:05:48,270
+Sihirbaz bu, ve mesaj atıyorlar.
+
+146
+00:05:48,270 --> 00:05:50,330
+Teknisyenler aşağıdaki gibi sorular alabilir:,
+
+147
+00:05:50,330 --> 00:05:52,520
+bu kısım ne kadar ve ne zaman
+
+148
+00:05:52,520 --> 00:05:54,800
+alabiliriz ve metin botu,
+
+149
+00:05:54,800 --> 00:05:56,630
+gerçek kişi onlara mesaj gönderecek.
+
+150
+00:05:59,270 --> 00:06:00,620
+Bu, bir konsiyerjde
+
+151
+00:06:00,620 --> 00:06:02,600
+kullanıcıya gerçek bir ürüne benzeyen bir şey sunduğumuzu göstermek gibidir.
+
+152
+00:06:02,600 --> 00:06:04,580
+Ancak aslında işi
+
+153
+00:06:04,580 --> 00:06:06,190
+yapan perde arkasında bir sihirbaz olarak çalışmıyor
+
+154
+00:06:06,190 --> 00:06:08,870
+ve bu, talebi test etmenin
+
+155
+00:06:08,870 --> 00:06:10,010
+ya da en azından
+
+156
+00:06:11,540 --> 00:06:13,720
+dışarı çıkıp gerçekten bir şeyler inşa etmeden önce müşteri yolculuğunu anlamanın başka bir iyi yolu.
+
+157
+00:06:13,720 --> 00:06:17,180
+Talep testi ile ne demek istediğimizin temelleri bunlar.
+
+158
+00:06:20,510 --> 00:06:22,040
+İhtiyaç duyduğumuzda hipoteze dayalı gelişimin daha büyük resmine nasıl uyuyor ve
+
+159
+00:06:22,040 --> 00:06:24,050
+gerçekte ne kadar iyi bir uygulama gibi görünüyor.
+
+160
+00:06:24,050 --> 00:06:25,250
+Şimdi, bunun
+
+161
+00:06:25,250 --> 00:06:26,600
+nasıl
+
+162
+00:06:26,600 --> 00:06:30,270
+açılacağına dair bazı özel örneklere bir göz atacağız ve bu deneylerden bazılarını gerçekten çalıştıracağız.

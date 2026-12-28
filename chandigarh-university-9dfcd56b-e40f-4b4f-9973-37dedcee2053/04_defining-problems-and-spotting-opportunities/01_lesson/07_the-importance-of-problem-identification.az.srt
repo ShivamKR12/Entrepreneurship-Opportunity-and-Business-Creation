@@ -1,0 +1,607 @@
+1
+00:00:00,000 --> 00:00:02,220
+Layihənin uğuru tez-tez
+
+2
+00:00:02,220 --> 00:00:05,860
+Albert Eynşteyn qeyd edib ki, layihənin uğuru düzgün problemin müəyyən edilməsi bacarığından asılıdır.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Eynşteyn belə demişdi,
+
+4
+00:00:08,070 --> 00:00:10,160
+Dünyanı xilas etmək üçün bir saat vaxtım olsaydı,
+
+5
+00:00:10,160 --> 00:00:13,000
+Mən 59 dəqiqəni problemin tərifini verməyə sərf edərdim.
+
+6
+00:00:13,000 --> 00:00:16,200
+Sürətli iş şəraitində bir problemi həll etmək üçün,
+
+7
+00:00:16,200 --> 00:00:18,040
+Siz bu saatı necə istifadə edərdiniz?
+
+8
+00:00:18,040 --> 00:00:19,460
+Adətən ilk reaksiya
+
+9
+00:00:19,460 --> 00:00:21,620
+probleminə tez nəticəyə gəlmək və
+
+10
+00:00:21,620 --> 00:00:23,460
+simptomları aradan qaldırmağa cəhd etmək
+
+11
+00:00:23,460 --> 00:00:26,135
+əsas səbəbə fokuslanmaq əvəzinə.
+
+12
+00:00:26,135 --> 00:00:28,430
+Ayağınızda su pörtləməsi olanda,
+
+13
+00:00:28,430 --> 00:00:30,490
+ona yara bandı yapışdırırsınız, yoxsa
+
+14
+00:00:30,490 --> 00:00:32,750
+daha rahat ayaqqabılarla dəyişirsiniz?
+
+15
+00:00:32,750 --> 00:00:35,030
+Həll etməli olduğunuz problem ayaqqabılardır.
+
+16
+00:00:35,030 --> 00:00:37,190
+Büllur sadəcə simptomdur.
+
+17
+00:00:37,190 --> 00:00:40,925
+Başqa ayaqqabılara keçmək daha çox püsküllərin yaranmasının qarşısını alır.
+
+18
+00:00:40,925 --> 00:00:43,000
+Gəlin iki nümunəyə baxaq
+
+19
+00:00:43,000 --> 00:00:45,620
+biznes problemini səhv tanımaq və
+
+20
+00:00:45,620 --> 00:00:48,020
+yanlış diaqnozun necə səhv identifikasiya edilməsinə baxın
+
+21
+00:00:48,020 --> 00:00:50,240
+necə bir sıra problemlər zəncirinə səbəb ola biləcəyinigörək.
+
+22
+00:00:50,240 --> 00:00:53,660
+o cümlədən resursların israfı, səhv istiqamətə yönəldilmiş səylər,
+
+23
+00:00:53,660 --> 00:00:56,360
+və nəticədə layihənin uğursuzluğuna gətirib çıxara bilər.
+
+24
+00:00:56,360 --> 00:00:58,820
+Əvvəlcə, bir ssenarini nəzərdən keçirin
+
+25
+00:00:58,820 --> 00:01:00,560
+böyük bir dərman şirkəti
+
+26
+00:01:00,560 --> 00:01:03,320
+işçi məhsuldarlığının azalması ilə mübarizə aparır,
+
+27
+00:01:03,320 --> 00:01:05,580
+nəticədə dərman təsdiq prosesi
+
+28
+00:01:05,580 --> 00:01:07,795
+tamamlanması getdikcə daha çox vaxt aparır.
+
+29
+00:01:07,795 --> 00:01:10,000
+Birinci reaksiya ola bilər ki, fərz etmək
+
+30
+00:01:10,000 --> 00:01:12,100
+prosesin avtomatlaşdırılması ilə
+
+31
+00:01:12,100 --> 00:01:13,860
+onlayn təqdimat yaratmaqla
+
+32
+00:01:13,860 --> 00:01:17,035
+dərman sənədlərinin onlayn təqdim edilməsi prosesi sürətləndirəcək.
+
+33
+00:01:17,035 --> 00:01:21,130
+Lakin bacarıqlı biznes analitiki aşkar edə bilər ki
+
+34
+00:01:21,130 --> 00:01:23,290
+əsas problemdə deyil
+
+35
+00:01:23,290 --> 00:01:26,990
+fərdlərin məhsuldarlığında və ya prosesin özündə deyil, sənədlərin keyfiyyətindədir.
+
+36
+00:01:26,990 --> 00:01:29,650
+amma sənədlərin keyfiyyətində və
+
+37
+00:01:29,650 --> 00:01:31,550
+tələb olunan həddən artıq yoxlamalar
+
+38
+00:01:31,550 --> 00:01:33,750
+zəruri məlumatları toplamaq.
+
+39
+00:01:33,750 --> 00:01:35,830
+Həll aşağıdakıları əhatə edə bilər
+
+40
+00:01:35,830 --> 00:01:39,510
+dərman sənədləşdirilməsi üçün standartlaşdırılmış şablon yaratmaq və seminarlar keçirmək
+
+41
+00:01:39,510 --> 00:01:43,030
+sabitlik və tamlığı təmin etmək və seminarlar keçirmək
+
+42
+00:01:43,030 --> 00:01:44,870
+işçilərə necə doldurmağı öyrətmək üçün
+
+43
+00:01:44,870 --> 00:01:46,950
+bu şablonları düzgün doldurmağı öyrənmək üçün.
+
+44
+00:01:46,950 --> 00:01:48,370
+-in müdaxiləsi olmadan
+
+45
+00:01:48,370 --> 00:01:50,270
+biznes analitiki, bu halda,
+
+46
+00:01:50,270 --> 00:01:52,130
+təşkilat sərmayə qoya bilər
+
+47
+00:01:52,130 --> 00:01:55,030
+vaxt və pul avtomatlaşdırma yeniləmələrinə sərf oluna bilər.
+
+48
+00:01:55,030 --> 00:01:57,290
+Bu yanlış fokus etmir
+
+49
+00:01:57,290 --> 00:01:59,750
+real problemi həll etmir və diqqəti yayındırır
+
+50
+00:01:59,750 --> 00:02:01,990
+resurslar yaxşılaşdırma üçün istifadə oluna bilər
+
+51
+00:02:01,990 --> 00:02:04,770
+sənədləşdirməni yaxşılaşdırmaq və artıq yoxlamaları azaltmaq.
+
+52
+00:02:04,770 --> 00:02:06,250
+İkinci nümunə üçün,
+
+53
+00:02:06,250 --> 00:02:09,800
+Gəlin 1971-ci ildən bir real layihəni nəzərdən keçirək.
+
+54
+00:02:09,800 --> 00:02:12,730
+Norveç hökuməti ilə əməkdaşlıqda,
+
+55
+00:02:12,730 --> 00:02:14,610
+Böyük Britaniya Norveç hökuməti ilə əməkdaşlıqda Turkana xalqının həyatını yaxşılaşdırmaq üçün bir layihəyə başladı
+
+56
+00:02:14,610 --> 00:02:17,750
+Turkana xalqının həyat şəraitinin yaxşılaşdırılması layihəsini həyata keçirdi.
+
+57
+00:02:17,750 --> 00:02:22,050
+Keniyanın Turkana gölü ətrafında yaşayan yarı köçər tayfa.
+
+58
+00:02:22,050 --> 00:02:25,690
+Layihənin ideyası Turkana balıqçılarının
+
+59
+00:02:25,690 --> 00:02:29,545
+Nil somonu və tilapiya adlanan göl balıqlarını tutmaq.
+
+60
+00:02:29,545 --> 00:02:32,490
+Sonra dondurulmuş balıqları Kenyanın şəhərlərində satacaqdılar
+
+61
+00:02:32,490 --> 00:02:36,070
+və həmçinin tutduqları balıqları digər Afrika ölkələrinə ixrac etmək.
+
+62
+00:02:36,070 --> 00:02:38,560
+Donmuş balıq sxemi hazırlanmışdır
+
+63
+00:02:38,560 --> 00:02:41,140
+bu balıqları yerli balıqçıların necə tutduğunu öyrənən Norveçli məsləhətçilər tərəfindən hazırlanmışdı
+
+64
+00:02:41,140 --> 00:02:43,780
+yerli balıqçıların bu balıqları tutduqlarını
+
+65
+00:02:43,780 --> 00:02:47,020
+Ferguson Körfəzi və yaxınlıqdakı Turkana Gölü Körfəzi.
+
+66
+00:02:47,020 --> 00:02:49,740
+22 milyon dollarlıq investisiya
+
+67
+00:02:49,740 --> 00:02:53,040
+böyük balıq emalı zavodu tikdilər.
+
+68
+00:02:53,040 --> 00:02:54,640
+gözlənilən nəticələr
+
+69
+00:02:54,640 --> 00:02:57,320
+layihənin nəticəsi olaraq iş yerləri yaradılacaqdı
+
+70
+00:02:57,320 --> 00:02:59,380
+balıqçılıq və balıq emalı
+
+71
+00:02:59,380 --> 00:03:02,660
+gəlirləri artırmaq və yerli yoxsulluğu azaltmaq.
+
+72
+00:03:02,660 --> 00:03:04,795
+Möhtəşəm təşəbbüs kimi görünür?
+
+73
+00:03:04,795 --> 00:03:08,240
+Xeyr. Layihə kolossal uğursuzluq oldu.
+
+74
+00:03:08,240 --> 00:03:09,780
+Balıq emalı zavodu
+
+75
+00:03:09,780 --> 00:03:12,080
+tamamlanandan qısa müddət sonra bağlandı,
+
+76
+00:03:12,080 --> 00:03:15,080
+bu da böyük sərmayəni dəyərsiz etdi.
+
+77
+00:03:15,080 --> 00:03:18,200
+Layihə yerli yoxsulluğu aradan qaldırmağa yönəlmişdi,
+
+78
+00:03:18,200 --> 00:03:20,815
+semptom idi, əsas problem deyildi.
+
+79
+00:03:20,815 --> 00:03:23,750
+Turkana yarı köçərilərdəndilər.
+
+80
+00:03:23,750 --> 00:03:26,430
+Onlar əsasən süd və ətlə qidalanırdılar
+
+81
+00:03:26,430 --> 00:03:29,055
+mal-qarasından, nadir hallarda isə balıqdan.
+
+82
+00:03:29,055 --> 00:03:31,970
+Balıqçılıq alçaldıcı peşə sayılırdı.
+
+83
+00:03:31,970 --> 00:03:34,030
+Bəzi yerli balıqçılar tutduqları halda
+
+84
+00:03:34,030 --> 00:03:35,970
+Ferguson körfəzində balıq tuturdular,
+
+85
+00:03:35,970 --> 00:03:38,010
+onlar yalnız Turkana yerliləri idi
+
+86
+00:03:38,010 --> 00:03:39,790
+Onlar heç bir mal-qara sahibi deyildilər.
+
+87
+00:03:39,790 --> 00:03:41,730
+Başqa bir gözlənilməz problem
+
+88
+00:03:41,730 --> 00:03:43,750
+balıq dondurma zavodu
+
+89
+00:03:43,750 --> 00:03:46,010
+tələb edirdi
+
+90
+00:03:46,010 --> 00:03:48,450
+bütün Turkana rayonunda mövcud idi,
+
+91
+00:03:48,450 --> 00:03:50,930
+və yüksək soyutma xərclərinə görə,
+
+92
+00:03:50,930 --> 00:03:53,710
+Heç kəs dondurulmuş balığı almağa pul tapa bilmirdi.
+
+93
+00:03:53,710 --> 00:03:56,050
+Layihənin həyata keçirilməsi də
+
+94
+00:03:56,050 --> 00:03:59,035
+layihənin icrası digər, daha da ciddi nəticələrə səbəb oldu.
+
+95
+00:03:59,035 --> 00:04:01,460
+Yaxşı niyyətli məsləhətçilər gətirdilər
+
+96
+00:04:01,460 --> 00:04:03,775
+Turkana xalqının bir çoxunu göl sahilinə gətirdilər,
+
+97
+00:04:03,775 --> 00:04:06,850
+onlara qayıqlar verdi və balıq tutmağı öyrətdi.
+
+98
+00:04:06,850 --> 00:04:08,880
+Layihə uğursuzluğa düçar olanda,
+
+99
+00:04:08,880 --> 00:04:11,620
+o insanlar özlərini təmin etmək vasitələrindən məhrum qaldılar
+
+100
+00:04:11,620 --> 00:04:14,840
+özlərini təmin etmək üçün vasitələri itirdilər və sağ qalmaq üçün qida yardımı almağa məcbur oldular.
+
+101
+00:04:14,840 --> 00:04:18,140
+Layihə təkcə xeyli miqdarda pulu israf etmədi,
+
+102
+00:04:18,140 --> 00:04:20,120
+amma vəziyyəti daha da pisləşdirdi.
+
+103
+00:04:20,120 --> 00:04:22,940
+Əgər problemə dair hərtərəfli təhlil aparılsaydı,
+
+104
+00:04:22,940 --> 00:04:25,040
+bütün maraqlı tərəfləri cəlb etməklə,
+
+105
+00:04:25,040 --> 00:04:27,820
+layihə heç vaxt həyata keçirməyə yararlı hesab edilməzdi.
+
+106
+00:04:27,820 --> 00:04:30,240
+Vəziyyəti daha dərindən araşdırmaq və
+
+107
+00:04:30,240 --> 00:04:32,880
+həllin mümkünlüyünü araşdırmaq
+
+108
+00:04:32,880 --> 00:04:35,400
+göstərərdi ki, balıqçılıq
+
+109
+00:04:35,400 --> 00:04:38,380
+mövsümi və uzunmüddətli perspektivdə davamlı olmayan,
+
+110
+00:04:38,380 --> 00:04:41,680
+soyuducu zavodu işlətmək iqtisadi cəhətdən səmərəsiz idi,
+
+111
+00:04:41,680 --> 00:04:44,720
+və yarı köçər tayfa tutmaq ideyası
+
+112
+00:04:44,720 --> 00:04:48,095
+balıqçılıqla məşğul olmağın praktik imkan olmadığını göstərərdi.
+
+113
+00:04:48,095 --> 00:04:49,920
+Komanda qarşısını ala bilərdi
+
+114
+00:04:49,920 --> 00:04:51,740
+milyonları bir həllə israf etmək
+
+115
+00:04:51,740 --> 00:04:53,520
+mədəni və
+
+116
+00:04:53,520 --> 00:04:55,980
+Turkana xalqının iqtisadi dinamikası.
+
+117
+00:04:55,980 --> 00:04:57,920
+Bu iki nümunə göstərir
+
+118
+00:04:57,920 --> 00:05:01,420
+problemləri səhv müəyyən etməyin mümkün nəticələrini.
+
+119
+00:05:01,420 --> 00:05:03,520
+Çətinliklərlə üzləşdiyinizdən asılı olmayaraq
+
+120
+00:05:03,520 --> 00:05:05,380
+məhsuldarlığın azalması kimi tarixi uğursuzluqlardan öyrənmək
+
+121
+00:05:05,380 --> 00:05:07,280
+tarixi uğursuzluqlardan öyrənmək kimi
+
+122
+00:05:07,280 --> 00:05:10,100
+Turkana layihəsi ilə bağlı olsun, mesaj aydın idi.
+
+123
+00:05:10,100 --> 00:05:13,540
+Dəqiq problem identifikasiyası və iştirakın təmin edilməsi
+
+124
+00:05:13,540 --> 00:05:15,680
+layihənin erkən mərhələsində bütün maraqlı tərəflərin cəlb edilməsi əsas məsuliyyətlərdir
+
+125
+00:05:15,680 --> 00:05:17,660
+layihənin əsas məsuliyyətləridir.
+
+126
+00:05:17,660 --> 00:05:19,040
+biznes analitikinin əsas məsuliyyətlərindəndir.
+
+127
+00:05:19,040 --> 00:05:20,960
+Layihəyə başlamaq olmadan
+
+128
+00:05:20,960 --> 00:05:22,620
+düzgün problem tərifi olmadan
+
+129
+00:05:22,620 --> 00:05:24,930
+Bu, xəritəsiz səyahətə çıxmaq kimidir.
+
+130
+00:05:24,930 --> 00:05:26,760
+Sənaye səhv yerdə olduğunu kəşf edə bilərsən.
+
+131
+00:05:26,760 --> 00:05:29,160
+səhv yerdə olduğunuzu kəşf edəcəksiniz.
+
+132
+00:05:29,160 --> 00:05:30,580
+ilə edilən səhvlər
+
+133
+00:05:30,580 --> 00:05:33,780
+Donmuş balıq layihəsində edilən səhvləri sadalamaq mümkün deyil.
+
+134
+00:05:33,780 --> 00:05:35,520
+Əgər analitiklər araşdırsaydılar
+
+135
+00:05:35,520 --> 00:05:38,660
+daha dərindən araşdırsaydılar, Turkana xalqının necə yaşadığı və onların qavrayışı
+
+136
+00:05:38,660 --> 00:05:41,580
+balıqçılığı həyat tərzi kimi qəbul edən və mübahisə edən
+
+137
+00:05:41,580 --> 00:05:43,575
+Dünya Bankının fərziyyələrini
+
+138
+00:05:43,575 --> 00:05:45,560
+ki, yoxsulluq əsas problem idi,
+
+139
+00:05:45,560 --> 00:05:48,525
+layihənin nəticəsi çox fərqli olardı.
+
+140
+00:05:48,525 --> 00:05:50,570
+Nəticədə, ilə əməkdaşlıq
+
+141
+00:05:50,570 --> 00:05:53,270
+bütün müvafiq tərəfləri cəlb etmək, araşdırıcı suallar vermək,
+
+142
+00:05:53,270 --> 00:05:55,540
+və fərziyyələri mübahisə predmeti etmək imkan verir
+
+143
+00:05:55,540 --> 00:05:57,010
+biznes analitiklərinə müxtəlif perspektivlərdən anlayışlar qazanmağa imkan verir
+
+144
+00:05:57,010 --> 00:05:59,170
+fərqli perspektivlərdən anlayışlar əldə etməyə imkan verir,
+
+145
+00:05:59,170 --> 00:06:01,350
+gizli çətinlikləri üzə çıxarmağa və
+
+146
+00:06:01,350 --> 00:06:03,470
+müxtəlif perspektivlərdən anlayış əldə etməyə, gizli çağırışları üzə çıxarmağa və biznes mühitinin mürəkkəb dinamikasını anlamağa imkan verir.
+
+147
+00:06:03,470 --> 00:06:04,910
+Biznes mühiti ilə bağlı incə dinamikaları anlamağa imkan verir.
+
+148
+00:06:04,910 --> 00:06:08,710
+Bu ətraflı təhlil əvvəlcədən formalaşmış təsəvvürlərin
+
+149
+00:06:08,710 --> 00:06:12,850
+və ya məhdud baxış bucaqları müəyyən edilmiş problemləri təhrif etmir.
+
+150
+00:06:12,850 --> 00:06:15,710
+Bu, həmçinin təkliflər vermək üçün möhkəm təməl rolunu oynayır
+
+151
+00:06:15,710 --> 00:06:18,690
+sadəcə səthi həllər olmayan həllər,
+
+152
+00:06:18,690 --> 00:06:22,710
+amma doğru problemləri həll edən doğru həllər təklif etmək üçün əsas rolunu oynayır.

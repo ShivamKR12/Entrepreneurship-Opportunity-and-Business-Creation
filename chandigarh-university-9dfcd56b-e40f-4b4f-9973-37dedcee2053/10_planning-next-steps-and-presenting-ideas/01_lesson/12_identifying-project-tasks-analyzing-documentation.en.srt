@@ -1,0 +1,472 @@
+1
+00:00:01,340 --> 00:00:05,903
+Hi there. In this video, you'll learn
+to analyze project documentation,
+
+2
+00:00:05,903 --> 00:00:11,330
+including documents from previous projects,
+to identify tasks for a new project.
+
+3
+00:00:11,330 --> 00:00:15,928
+This documentation includes project
+charters, emails, and old project plans
+
+4
+00:00:15,928 --> 00:00:19,916
+which a business may have available
+when you join a new organization or
+
+5
+00:00:19,916 --> 00:00:22,200
+switch to a new project.
+
+6
+00:00:22,200 --> 00:00:26,232
+Then, in the upcoming activity,
+you'll begin building the project plan for
+
+7
+00:00:26,232 --> 00:00:28,005
+Sauce and Spoon's tablet rollout
+
+8
+00:00:28,005 --> 00:00:32,940
+by adding project tasks to a spreadsheet
+that will serve as your project plan.
+
+9
+00:00:32,940 --> 00:00:36,273
+I recommend that you use the provided
+project plan template to start
+
+10
+00:00:36,273 --> 00:00:37,099
+your document,
+
+11
+00:00:37,099 --> 00:00:39,897
+but you're also welcome to
+create your own spreadsheet or
+
+12
+00:00:39,897 --> 00:00:42,361
+use your preferred project
+management software.
+
+13
+00:00:43,540 --> 00:00:49,340
+Let's get started. First, we'll review the
+purpose and function of a project plan.
+
+14
+00:00:49,340 --> 00:00:52,346
+A project plan is useful for
+any project, big or
+
+15
+00:00:52,346 --> 00:00:57,332
+small, since it helps you document
+the scope, tasks, milestones, budget, and
+
+16
+00:00:57,332 --> 00:01:01,520
+overall activities in order
+to keep the project on track.
+
+17
+00:01:01,520 --> 00:01:05,340
+At the center of the project
+plan is the project schedule.
+
+18
+00:01:05,340 --> 00:01:09,231
+The schedule is your guide for
+making time estimates for project tasks,
+
+19
+00:01:09,231 --> 00:01:14,040
+determining milestones, and monitoring
+the overall progress of the project.
+
+20
+00:01:14,040 --> 00:01:19,038
+One of your main jobs as a project manager
+is to identify all of the project tasks,
+
+21
+00:01:19,038 --> 00:01:24,440
+estimate how much time each task will
+take, and track each task's progress.
+
+22
+00:01:24,440 --> 00:01:27,658
+So how do you go about adding tasks and
+milestones to the plan for
+
+23
+00:01:27,658 --> 00:01:29,720
+the very first time?
+
+24
+00:01:29,720 --> 00:01:33,740
+The first thing I do is review the goals
+and deliverables in the project charter.
+
+25
+00:01:33,740 --> 00:01:36,663
+Then, I make a list of all
+the items that have tasks or
+
+26
+00:01:36,663 --> 00:01:39,460
+milestones associated with them.
+
+27
+00:01:39,460 --> 00:01:40,204
+As a reminder,
+
+28
+00:01:40,204 --> 00:01:44,680
+milestones are important points within
+the schedule that indicate progress.
+
+29
+00:01:44,680 --> 00:01:49,180
+They usually signify the completion of
+a deliverable or phase of the project.
+
+30
+00:01:49,180 --> 00:01:53,698
+And project tasks refer to activities
+that need to be accomplished within a set
+
+31
+00:01:53,698 --> 00:01:55,340
+period of time.
+
+32
+00:01:55,340 --> 00:01:58,865
+They're assigned to different members
+of the team according to each person's
+
+33
+00:01:58,865 --> 00:01:59,661
+role and skills.
+
+34
+00:02:00,840 --> 00:02:05,610
+In order to reach a milestone, you and
+your team must complete certain tasks.
+
+35
+00:02:05,610 --> 00:02:08,557
+For example,
+one of the deliverables of the Sauce and
+
+36
+00:02:08,557 --> 00:02:13,700
+Spoon project is promoting the new tablet
+menus with table signs and email blasts.
+
+37
+00:02:13,700 --> 00:02:17,461
+In this instance, a milestone could be
+the completion of this deliverable,
+
+38
+00:02:17,461 --> 00:02:20,373
+which would include all of
+the tasks that are required for
+
+39
+00:02:20,373 --> 00:02:23,953
+getting sign offs on the final versions
+of the marketing materials and
+
+40
+00:02:23,953 --> 00:02:26,740
+confirming the dates of the email blasts.
+
+41
+00:02:26,740 --> 00:02:31,686
+Some of these tasks would include writing
+multiple drafts of the different marketing
+
+42
+00:02:31,686 --> 00:02:34,090
+materials, generating an email list, and
+
+43
+00:02:34,090 --> 00:02:37,335
+programming the emails to be
+sent on the correct dates.
+
+44
+00:02:37,335 --> 00:02:39,403
+For each deliverable, ask yourself:
+
+45
+00:02:39,403 --> 00:02:42,410
+What steps do we need to take
+in order to achieve this?
+
+46
+00:02:42,410 --> 00:02:47,240
+The steps will become the individual
+tasks that need to be completed.
+
+47
+00:02:47,240 --> 00:02:51,054
+Let's turn our attention to another
+deliverable for Sauce and Spoon:
+
+48
+00:02:51,054 --> 00:02:55,261
+the implementation of a post-dining
+survey to assess customer satisfaction.
+
+49
+00:02:56,340 --> 00:03:00,046
+What steps do you need to take in
+order to achieve this deliverable?
+
+50
+00:03:00,046 --> 00:03:04,140
+You might need to assign a team
+member to develop a survey.
+
+51
+00:03:04,140 --> 00:03:07,056
+You'll also need to determine how
+you'll deliver the survey and
+
+52
+00:03:07,056 --> 00:03:08,761
+create a process for carrying it out.
+
+53
+00:03:10,040 --> 00:03:13,935
+These are just a couple of examples of the
+many tasks you'll need to complete in order
+
+54
+00:03:13,935 --> 00:03:15,940
+to achieve the deliverable.
+
+55
+00:03:15,940 --> 00:03:19,640
+It's your job to help uncover
+the rest of the tasks.
+
+56
+00:03:19,640 --> 00:03:21,840
+How do you uncover more tasks?
+
+57
+00:03:21,840 --> 00:03:25,947
+In addition to the project charter, there
+are other common forms of documentation
+
+58
+00:03:25,947 --> 00:03:28,140
+that can help you identify tasks.
+
+59
+00:03:28,140 --> 00:03:30,864
+For example,
+you might ask your stakeholders or
+
+60
+00:03:30,864 --> 00:03:35,540
+colleagues to share emails or an older
+project plan for a similar project.
+
+61
+00:03:35,540 --> 00:03:40,340
+Let's discuss how these might be useful
+as you build your list of tasks.
+
+62
+00:03:40,340 --> 00:03:44,653
+Emails that relate to the project can
+provide lots of helpful information for
+
+63
+00:03:44,653 --> 00:03:45,991
+you to pull tasks from.
+
+64
+00:03:45,991 --> 00:03:49,575
+Since so much communication in
+the workplace happens over email,
+
+65
+00:03:49,575 --> 00:03:53,863
+ask to have relevant emails that
+contained discussions about the project's
+
+66
+00:03:53,863 --> 00:03:55,336
+details forwarded to you.
+
+67
+00:03:55,336 --> 00:03:59,805
+These emails can help you uncover tasks,
+and they can also help you identify team
+
+68
+00:03:59,805 --> 00:04:03,561
+members to connect with further
+if you have additional questions.
+
+69
+00:04:04,740 --> 00:04:07,500
+It's also helpful to review
+an older project plan for
+
+70
+00:04:07,500 --> 00:04:11,740
+a similar initiative to find out
+what kind of tasks were included.
+
+71
+00:04:11,740 --> 00:04:16,257
+For example, if you are a project manager
+tasked with launching a new product,
+
+72
+00:04:16,257 --> 00:04:20,303
+you might ask a colleague with
+experience launching other products for
+
+73
+00:04:20,303 --> 00:04:23,694
+the same company to share their
+project plan as an example.
+
+74
+00:04:23,694 --> 00:04:27,140
+Or, if your project includes some
+construction work, you might
+
+75
+00:04:27,140 --> 00:04:31,701
+ask colleagues about unrelated projects
+that also had construction components.
+
+76
+00:04:32,740 --> 00:04:37,095
+Previous project plans can provide helpful
+inspiration as you create your own list
+
+77
+00:04:37,095 --> 00:04:38,420
+of tasks.
+
+78
+00:04:38,420 --> 00:04:41,811
+They can also help you identify
+possible task durations,
+
+79
+00:04:41,811 --> 00:04:47,340
+subject matter experts, and even suppliers
+that may be helpful to your project.
+
+80
+00:04:47,340 --> 00:04:51,671
+As you review project documentation, take
+note of information that suggests other
+
+81
+00:04:51,671 --> 00:04:56,840
+tasks your team will need to complete in
+order to execute on project deliverables.
+
+82
+00:04:56,840 --> 00:04:59,891
+During this process,
+ask yourself questions like:
+
+83
+00:04:59,891 --> 00:05:04,159
+Is there a large task being worked on by
+many people that could be broken into
+
+84
+00:05:04,159 --> 00:05:07,240
+smaller tasks assigned to individuals?
+
+85
+00:05:07,240 --> 00:05:11,740
+Are there signals that imply prior
+tasks need to be completed first?
+
+86
+00:05:11,740 --> 00:05:15,118
+For example,
+a deliverable like "install tablets"
+
+87
+00:05:15,118 --> 00:05:19,440
+might imply selecting a tablet
+vendor as a prior task.
+
+88
+00:05:19,440 --> 00:05:23,895
+Great! We've covered a lot in this video,
+so let's review.
+
+89
+00:05:23,895 --> 00:05:28,543
+The project plan helps document the scope,
+tasks, milestones,
+
+90
+00:05:28,543 --> 00:05:33,534
+budget, and overall activities in
+order to keep the project on track.
+
+91
+00:05:33,534 --> 00:05:38,344
+To add tasks to your plan, search for
+useful information from existing project
+
+92
+00:05:38,344 --> 00:05:42,436
+documentation, such as the project
+charter, email threads, and
+
+93
+00:05:42,436 --> 00:05:45,640
+old project plans from a similar project.
+
+94
+00:05:45,640 --> 00:05:47,729
+As you review project documentation,
+
+95
+00:05:47,729 --> 00:05:52,099
+take note of information that suggests
+additional tasks and milestones that your
+
+96
+00:05:52,099 --> 00:05:56,440
+team will need to complete in order
+to meet project deliverables.
+
+97
+00:05:56,440 --> 00:05:59,005
+Great! In the next activity, you'll review
+
+98
+00:05:59,005 --> 00:06:04,040
+the supporting materials to start building
+the Sauce and Spoon project plan.
+
+99
+00:06:04,040 --> 00:06:06,562
+Once you're finished,
+I'll meet you in the next video.

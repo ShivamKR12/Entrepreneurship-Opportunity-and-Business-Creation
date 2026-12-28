@@ -1,0 +1,883 @@
+1
+00:00:01,840 --> 00:00:04,200
+Witaj, jestem Shlomo Maital,
+
+2
+00:00:04,200 --> 00:00:09,450
+witam z powrotem w Cracking the Creativity Code Część druga, Dostarczanie pomysłów.
+
+3
+00:00:09,450 --> 00:00:11,480
+Idziemy do naszej skrzynki z narzędziami,
+
+4
+00:00:11,480 --> 00:00:16,700
+otworzymy ją i wyskakuje narzędzie numer osiem.
+
+5
+00:00:16,700 --> 00:00:21,070
+Narzędzie numer osiem jest ważnym narzędziem, ma związek z mapowaniem ryzyka.
+
+6
+00:00:22,430 --> 00:00:27,590
+Czy możesz zrobić wizualną prezentację ryzyka, przed którym stoi Twój startup?
+
+7
+00:00:28,940 --> 00:00:29,780
+Chcemy to zrobić?
+
+8
+00:00:30,830 --> 00:00:33,840
+Wiemy, że startupy to ryzykowny biznes, ale
+
+9
+00:00:33,840 --> 00:00:39,520
+czy naprawdę chcemy wizualizować to ryzyko i przestraszyć naszych inwestorów i
+
+10
+00:00:39,520 --> 00:00:45,390
+przestraszyć samych siebie, a odpowiedź brzmi: tak, robimy.
+
+11
+00:00:45,390 --> 00:00:50,910
+Zobaczę, czy mogę zapewnić Ci przydatne narzędzie, które pomoże Ci mapować ryzyko,
+
+12
+00:00:50,910 --> 00:00:53,680
+a także w mapowaniu go, zarządzać nim, a
+
+13
+00:00:53,680 --> 00:00:59,550
+być może w jakiś sposób nawet je zmniejszyć.
+
+14
+00:00:59,550 --> 00:01:04,720
+Jest takie wyrażenie w języku angielskim, przysłowie, uprzedzony jest uzbrojony.
+
+15
+00:01:05,940 --> 00:01:09,760
+Jeśli możesz jakoś spróbować przewidzieć złe rzeczy, które mogą się zdarzyć,
+
+16
+00:01:10,960 --> 00:01:16,250
+możesz być psychicznie i inaczej, przygotowany do radzenia sobie z tymi złymi rzeczami.
+
+17
+00:01:17,290 --> 00:01:21,660
+Czasami myślimy, że kiedy robimy prezentację inwestorowi lub
+
+18
+00:01:21,660 --> 00:01:22,950
+osobom, które chcemy zatrudnić.
+
+19
+00:01:24,452 --> 00:01:29,850
+Jesteśmy jak ktoś, kto próbuje znaleźć partnera, małżonka.
+
+20
+00:01:29,850 --> 00:01:33,380
+Chcemy przedstawić piękną stronę naszej osobowości, a
+
+21
+00:01:33,380 --> 00:01:38,270
+nie niektóre ciemne strony, i to jest błędne założenie.
+
+22
+00:01:38,270 --> 00:01:40,620
+Musimy przedstawić rzeczywistość.
+
+23
+00:01:40,620 --> 00:01:43,991
+Inwestorzy, którzy są zwykle doświadczeni i bardzo doświadczeni,
+
+24
+00:01:43,991 --> 00:01:48,070
+chcą usłyszeć, że zdajemy sobie sprawę z całego ryzyka, które może się
+
+25
+00:01:48,070 --> 00:01:50,530
+zdarzyć, wszystkich złych rzeczy, które mogą się zdarzyć.
+
+26
+00:01:50,530 --> 00:01:56,860
+Chcemy widzieć ludzi, którzy są gotowi poradzić sobie z tymi rzeczami, chociaż zawsze,
+
+27
+00:01:56,860 --> 00:02:02,890
+zawsze, zdarzają się rzeczy, których po prostu nie można przewidzieć.
+
+28
+00:02:02,890 --> 00:02:06,960
+Więc pod pewnymi względami startup jest jak Rocky Horror Show.
+
+29
+00:02:06,960 --> 00:02:10,500
+Dzieje się wiele przerażających i złych rzeczy,
+
+30
+00:02:10,500 --> 00:02:15,190
+wielu z nich nie możemy przewidzieć, niektóre z nich możemy, a
+
+31
+00:02:15,190 --> 00:02:20,240
+po prostu musimy być zwinni, odporni i gotowi do radzenia sobie z nimi.
+
+32
+00:02:22,080 --> 00:02:25,190
+Mam więc przed sobą biznesplan i
+
+33
+00:02:25,190 --> 00:02:29,220
+chciałbym opowiedzieć wam historię tego biznesplanu.
+
+34
+00:02:29,220 --> 00:02:34,392
+Został napisany w lutym 2004 roku przez studenta Babson College,
+
+35
+00:02:34,392 --> 00:02:38,040
+Babson College to prywatna uczelnia na przedmieściach Bostonu.
+
+36
+00:02:39,420 --> 00:02:45,150
+Jest uważany za uczelnię numer jeden w edukacji przedsiębiorczości na poziomie licencjackim,
+
+37
+00:02:45,150 --> 00:02:46,390
+ma program MBA.
+
+38
+00:02:47,760 --> 00:02:52,772
+James Poss, który napisał biznesplan z kolegami, wygrał konkurs,
+
+39
+00:02:52,772 --> 00:02:57,170
+20 000$ i konkurs na biznesplan,
+
+40
+00:02:57,170 --> 00:03:00,990
+założył firmę i biznes odniósł sukces.
+
+41
+00:03:02,280 --> 00:03:06,440
+Udostępnił biznesplan, ale w bardzo użyteczny sposób,
+
+42
+00:03:06,440 --> 00:03:12,050
+opisał go, a potem wrócił później i powiedział, które rzeczy są dobre, które
+
+43
+00:03:12,050 --> 00:03:17,190
+mniej dobre, jakie lekcje wyciągnął z doświadczenia, którymi może się
+
+44
+00:03:17,190 --> 00:03:22,080
+z nami podzielić czytając ten wspaniały, nagrodzony biznesplan.
+
+45
+00:03:22,080 --> 00:03:29,080
+Szybko do przodu, byłem w Bostonie w zeszłym roku i byłem podekscytowany, gdy zobaczyłem w Brookline,
+
+46
+00:03:29,080 --> 00:03:34,970
+przedmieście Bostonu, produkt, który firma Jamesa Possa nazwała Sea Horse Power.
+
+47
+00:03:34,970 --> 00:03:36,870
+Widziałem sam produkt.
+
+48
+00:03:36,870 --> 00:03:40,710
+To słoneczna zagęszczarka śmieci.
+
+49
+00:03:40,710 --> 00:03:45,600
+Tak więc na ulicach Brookline widać te niepozorne czarne
+
+50
+00:03:45,600 --> 00:03:48,730
+pojemniki na śmieci, więc są całkiem atrakcyjne.
+
+51
+00:03:48,730 --> 00:03:51,796
+Na górze znajduje się błyszcząca czarna fotowoltaiczna ogniwo.
+
+52
+00:03:51,796 --> 00:03:55,020
+Tak więc ogniwo fotowoltaiczne ładuje akumulator,
+
+53
+00:03:55,020 --> 00:04:00,220
+akumulator zasila silnik elektryczny, silnik elektryczny zagęszcza śmieci
+
+54
+00:04:00,220 --> 00:04:05,700
+do jednej czwartej jego wielkości, a więc potrzebujesz jednej czwartej liczby
+
+55
+00:04:05,700 --> 00:04:10,780
+wycieczek zbiórkowych śmieciarkami z silnikiem Diesla, co znacznie oszczędza środowisko.
+
+56
+00:04:10,780 --> 00:04:13,430
+I byłem bardzo zadowolony, widząc ten produkt, ponieważ
+
+57
+00:04:13,430 --> 00:04:18,170
+wskazywał, że biznes Jamesa Possa rzeczywiście odnosi sukcesy.
+
+58
+00:04:18,170 --> 00:04:23,010
+Teraz chcę tutaj powiedzieć, że ten nagrodzony biznesplan zawiera
+
+59
+00:04:23,010 --> 00:04:28,130
+szczegółową sekcję dotyczącą ryzyka, a
+
+60
+00:04:28,130 --> 00:04:32,900
+autorzy bardzo ostrożnie
+
+61
+00:04:32,900 --> 00:04:36,630
+wskazali, że są świadomi wszystkich różnych rzeczy, które mogą pójść nie tak.
+
+62
+00:04:36,630 --> 00:04:40,830
+Istnieje więc ryzyko operacyjne, opóźniona produkcja,
+
+63
+00:04:40,830 --> 00:04:46,920
+dostawcy nie dostarczają na czas, nie pozyskujemy wystarczającego kapitału zgodnie z planem,
+
+64
+00:04:46,920 --> 00:04:51,080
+ryzyko technologiczne, maszyny nie działają, ciężkie torby,
+
+65
+00:04:51,080 --> 00:04:56,210
+wyciekające płyny, zła pogoda, własność intelektualna, własność intelektualna.
+
+66
+00:04:56,210 --> 00:05:00,060
+Firmy naruszają twój patent, a ty nie masz pieniędzy, aby je pozwać.
+
+67
+00:05:01,110 --> 00:05:05,500
+Związki zawodowe, związki zawodowe nie są zachwycone, gdy trzeba odbyć jedną
+
+68
+00:05:05,500 --> 00:05:10,540
+czwartą liczby podróży śmieciarkami prowadzonymi przez członków związków zawodowych.
+
+69
+00:05:10,540 --> 00:05:13,650
+Członkowie Teamsterów, na
+
+70
+00:05:13,650 --> 00:05:17,300
+przykład firmy zajmujące się transportem odpadów, które zmniejszają ich przychody.
+
+71
+00:05:17,300 --> 00:05:19,070
+Nie będą zachwyceni.
+
+72
+00:05:19,070 --> 00:05:22,910
+Tak więc, jest tutaj szczegółowa lista wszystkich
+
+73
+00:05:22,910 --> 00:05:25,580
+ryzyk operacyjnych i innych, które mogą pójść nie tak w biznesplanie,
+
+74
+00:05:25,580 --> 00:05:31,150
+a chodzi o to, że powinno to być częścią Twojej osobistej mapy drogowej.
+
+75
+00:05:31,150 --> 00:05:33,530
+Powinien być częścią Twojego biznesplanu.
+
+76
+00:05:33,530 --> 00:05:35,370
+Musisz zmapować ryzyko i
+
+77
+00:05:35,370 --> 00:05:39,040
+pomyśleć o wszystkich różnych rzeczach, które mogą pójść nie tak.
+
+78
+00:05:39,040 --> 00:05:43,020
+Jaka jest mapa ryzyka Twojego startupu?
+
+79
+00:05:43,020 --> 00:05:47,950
+Biorąc swój pomysł, a następnie zastanawiając się, w jaki sposób zamierzasz go zrealizować,
+
+80
+00:05:47,950 --> 00:05:52,766
+dostarczyć wartość klientowi i do tej pory korzystałeś z narzędzi.
+
+81
+00:05:52,766 --> 00:05:57,525
+Opracowaliśmy siedem narzędzi, a to jest ósma mapa ryzyka,
+
+82
+00:05:57,525 --> 00:06:02,600
+zawiera listę różnych rodzajów ryzyka, operacji,
+
+83
+00:06:02,600 --> 00:06:07,181
+tego, co robisz, aby wytworzyć wartość, technologię, prawo, patenty,
+
+84
+00:06:07,181 --> 00:06:13,680
+własność intelektualną, konkurentów, regulacje, rynek.
+
+85
+00:06:13,680 --> 00:06:17,725
+Spróbuj więc oszacować złe rzeczy, które mogą się zdarzyć,
+
+86
+00:06:17,725 --> 00:06:24,650
+być może używając analizy scenariuszy, opowiedz małe historie o tym, co może pójść nie tak.
+
+87
+00:06:24,650 --> 00:06:26,810
+Opowiedz historie swoim kolegom z drużyny i
+
+88
+00:06:26,810 --> 00:06:31,830
+porozmawiaj o tym, co byś zrobił, aby sobie z nimi poradzić, gdyby faktycznie się wydarzyły, a
+
+89
+00:06:31,830 --> 00:06:36,840
+sposób, w jaki chciałbym, żebyś o tym myślał, to stworzenie mapy ryzyka.
+
+90
+00:06:36,840 --> 00:06:41,146
+Więc mapa ryzyka, a za chwilę pokażę wam przykład, mapa ryzyka jest mapą,
+
+91
+00:06:41,146 --> 00:06:43,600
+to diagram X, Y.
+
+92
+00:06:43,600 --> 00:06:53,600
+Na osi X masz prawdopodobną maskę, że coś się dzieje,
+
+93
+00:06:53,600 --> 00:06:57,980
+a na osi Y masz wpływ lub
+
+94
+00:06:57,980 --> 00:07:02,310
+całkowity efekt ryzyka, jeśli tak się stanie.
+
+95
+00:07:03,340 --> 00:07:07,570
+Uderzenie osi Y, prawdopodobieństwo osi X.
+
+96
+00:07:07,570 --> 00:07:11,680
+Więc będziesz miał coś, co jest bardzo prawdopodobne, ale nie ma większego wpływu, lub
+
+97
+00:07:11,680 --> 00:07:16,590
+coś naprawdę ogromnego, ale bardzo nieprawdopodobnego, ale rzeczy,
+
+98
+00:07:16,590 --> 00:07:22,540
+o których chcesz pomyśleć, to ryzyko wysokiego prawdopodobieństwa z dużym prawdopodobieństwem i dużym wpływem.
+
+99
+00:07:22,540 --> 00:07:25,560
+To są te, z którymi naprawdę chcemy mieć do czynienia.
+
+100
+00:07:27,170 --> 00:07:32,020
+Zanim spojrzymy na rzeczywistą mapę ryzyka, chciałbym to podkreślić.
+
+101
+00:07:32,020 --> 00:07:34,230
+Bardzo trudno jest poradzić sobie z niepewnością.
+
+102
+00:07:35,630 --> 00:07:39,650
+Niepewność to stan niepewności co do czegoś.
+
+103
+00:07:39,650 --> 00:07:42,640
+Wiemy, że zdarzają się złe rzeczy, nie wiemy, czym one są,
+
+104
+00:07:42,640 --> 00:07:47,692
+nie wiemy, jakie jest ich prawdopodobieństwo, więc w zasadzie wszystko, co możemy zrobić, to trochę się martwić.
+
+105
+00:07:47,692 --> 00:07:55,290
+Musisz przekształcić niepewność, będąc niepewnym czegoś, w ryzyko,
+
+106
+00:07:55,290 --> 00:08:01,220
+a ryzyko jest prawdopodobieństwem czegoś, co powoduje szkodę lub uszkodzenie.
+
+107
+00:08:01,220 --> 00:08:03,460
+Trudno jest poradzić sobie z niepewnością.
+
+108
+00:08:03,460 --> 00:08:05,990
+Wszystko, co możesz zrobić, to martwić się i martwić, ale
+
+109
+00:08:05,990 --> 00:08:11,140
+możesz zarządzać ryzykiem, ale aby to zrobić, musimy mieć kilka liczb.
+
+110
+00:08:11,140 --> 00:08:18,080
+Jak więc przekształcić niepewność, niepewność w ryzyko, i robimy to,
+
+111
+00:08:18,080 --> 00:08:23,300
+wymieniając złe rzeczy, które mogą się zdarzyć, a następnie podając dwie liczby dla każdego.
+
+112
+00:08:23,300 --> 00:08:27,560
+Będą domysły, jestem pewien, ale musimy mieć te liczby.
+
+113
+00:08:27,560 --> 00:08:32,050
+Wielkość uderzenia, to wielkość obrażeń, a
+
+114
+00:08:32,050 --> 00:08:37,140
+następnie prawdopodobieństwo, lub prawdopodobieństwo, że ta zła rzecz rzeczywiście
+
+115
+00:08:37,140 --> 00:08:43,480
+się wydarzy, a potem, gdy już to zrobisz, możesz stworzyć tę mapę, tę mapę ryzyka.
+
+116
+00:08:43,480 --> 00:08:47,690
+Więc chciałbym pokazać wam na ekranie mapę globalnego ryzyka.
+
+117
+00:08:48,890 --> 00:08:53,600
+Teraz ta globalna mapa ryzyka jest tworzona co roku
+
+118
+00:08:53,600 --> 00:08:58,435
+przez Światowe Forum Ekonomiczne z siedzibą w Davos w Szwajcarii,
+
+119
+00:08:58,435 --> 00:09:01,570
+założone przez Klausa Schwaba i Michaela Portera i innych.
+
+120
+00:09:02,650 --> 00:09:06,760
+Każdego roku rozmawiają z ekspertami z całego świata i
+
+121
+00:09:06,760 --> 00:09:09,550
+próbują stworzyć mapę ryzyka dla świata.
+
+122
+00:09:09,550 --> 00:09:14,980
+Wszystkie różne złe rzeczy, które mogą pójść nie tak pod względem ekonomii,
+
+123
+00:09:14,980 --> 00:09:19,930
+środowiska, technologii, społeczeństwa
+
+124
+00:09:19,930 --> 00:09:24,770
+i innych rzeczy, a każda z nich jest oznaczona kolorami, a
+
+125
+00:09:24,770 --> 00:09:29,760
+każda z nich jest kropką w przestrzeni X, Y opartą na prawdopodobieństwie i wpływie.
+
+126
+00:09:30,770 --> 00:09:36,468
+Tak więc rzeczy, o które musimy się martwić, mają duże prawdopodobieństwo i
+
+127
+00:09:36,468 --> 00:09:39,640
+duży wpływ, dotyczy to 2014 roku.
+
+128
+00:09:45,890 --> 00:09:51,601
+Nasze kryzysy wodne, wojny między krajami, konflikty międzystanowe,
+
+129
+00:09:51,601 --> 00:09:56,666
+bezrobocie, zmiany klimatyczne i brak przystosowania się do nich,
+
+130
+00:09:56,666 --> 00:10:01,946
+bezrobocie, kryzysy fiskalne, duże deficyty budżetowe,
+
+131
+00:10:01,946 --> 00:10:06,950
+cyberataki, rozprzestrzenianie się chorób zakaźnych, Ebola, ptasia grypa i tak dalej, integrują wiele innych rzeczy.
+
+132
+00:10:06,950 --> 00:10:11,991
+Tak więc ta globalna mapa ryzyka zmienia się z roku na rok i chodzi mi o
+
+133
+00:10:11,991 --> 00:10:18,310
+to, że dobrze jest dla twojego startupu sprawdzić, czy możesz zrobić podobny rodzaj mapy ryzyka.
+
+134
+00:10:18,310 --> 00:10:22,520
+Może chcesz go kodować kolorem pod kątem ryzyka operacyjnego, ryzyka technologicznego,
+
+135
+00:10:23,830 --> 00:10:29,148
+ryzyka finansowania, ryzyka własności intelektualnej i tak dalej.
+
+136
+00:10:29,148 --> 00:10:32,200
+Prawdopodobieństwo kontra wpływ, a
+
+137
+00:10:32,200 --> 00:10:38,560
+następnie spróbuj skupić się na zdarzeniach o wysokim prawdopodobieństwie i dużym wpływie.
+
+138
+00:10:38,560 --> 00:10:42,335
+Tak więc, patrząc na ekran, są cztery pudełka,
+
+139
+00:10:42,335 --> 00:10:47,970
+ryzyko o niskim wpływie i niskim prawdopodobieństwie jest mniej niepokojące.
+
+140
+00:10:47,970 --> 00:10:51,510
+Te, o które się martwimy, to
+
+141
+00:10:51,510 --> 00:10:55,850
+większe prawdopodobieństwo i większy wpływ, a beżowy kwadrat na tym ekranie,
+
+142
+00:10:55,850 --> 00:10:59,511
+to taki, o którym naprawdę chcielibyśmy z wyprzedzeniem dokładnie przemyśleć
+
+143
+00:10:59,511 --> 00:11:04,478
+i być może opracować plan awaryjny, jak sobie z tym poradzić.
+
+144
+00:11:04,478 --> 00:11:11,700
+Teraz, jest inny punkt widzenia na ten temat, daje nam inny punkt widzenia,
+
+145
+00:11:12,740 --> 00:11:19,650
+a zostało to naprawdę skutecznie przedstawione w książce opublikowanej w 2007 roku przez
+
+146
+00:11:19,650 --> 00:11:24,750
+Nassima Taleba, zwanej czarnym łabędziem, wpływem wysoce nieprawdopodobnego.
+
+147
+00:11:25,830 --> 00:11:30,131
+Zauważ, że ta książka została opublikowana tuż przed globalnym
+
+148
+00:11:30,131 --> 00:11:35,770
+krachem finansowym, co dla wielu było nieprzewidywalne,
+
+149
+00:11:35,770 --> 00:11:40,730
+chociaż garstka osób to przewidziała, mimo że sygnalizowała
+
+150
+00:11:40,730 --> 00:11:45,740
+jej nadejście na wiele sposobów, co widzimy z perspektywy czasu.
+
+151
+00:11:45,740 --> 00:11:51,670
+To wspaniała metafora, czarny łabędź, a autor Taleb mówi
+
+152
+00:11:51,670 --> 00:11:56,900
+o tym, że kiedyś wierzyliśmy, że nie ma czegoś takiego jak czarny łabędź.
+
+153
+00:11:56,900 --> 00:12:01,700
+Wiemy, że wszystkie łabędzie są białe, a potem raz w Australii
+
+154
+00:12:01,700 --> 00:12:06,880
+zaobserwowano czarne łabędzie, co zaskakujące, a po ich zaobserwowaniu,
+
+155
+00:12:06,880 --> 00:12:12,470
+wtedy oczywiście wszyscy byliśmy nowi, że czarne łabędzie są całkowicie możliwe.
+
+156
+00:12:12,470 --> 00:12:17,009
+Używa więc tej metafory, aby wyjaśnić, że kiedy
+
+157
+00:12:17,009 --> 00:12:21,986
+zdarzają się nieoczekiwane i nieprzewidywalne wydarzenia, analizujemy je z perspektywy czasu i
+
+158
+00:12:21,986 --> 00:12:25,760
+nagle stają się całkowicie zrozumiałe.
+
+159
+00:12:25,760 --> 00:12:31,140
+Jego celem i radą jest to, że przeceniamy nasze zdolności,
+
+160
+00:12:31,140 --> 00:12:37,130
+to, co jesteśmy w stanie zrobić, i nie doceniamy tego, co może pójść nie tak.
+
+161
+00:12:37,130 --> 00:12:42,753
+W artykule Harvard Business Review Taleb i współautorzy mówią o
+
+162
+00:12:42,753 --> 00:12:50,270
+sześciu błędach popełnianych przez kierownictwo w zarządzaniu ryzykiem, warto o tym pomyśleć.
+
+163
+00:12:50,270 --> 00:12:56,440
+Pierwszym błędem jest to, że myślimy, że możemy zarządzać ryzykiem, przewidując ekstremalne zdarzenia.
+
+164
+00:12:56,440 --> 00:13:02,510
+Więc zawsze z twoim startupem przytrafią się złe rzeczy, których nie spodziewałeś się
+
+165
+00:13:02,510 --> 00:13:09,060
+z góry, a do tego potrzebujemy odporności, zwinności i elastyczności,
+
+166
+00:13:10,490 --> 00:13:15,100
+ponieważ zawsze będą się zdarzać rzeczy, które były nieprzewidywalne.
+
+167
+00:13:17,210 --> 00:13:17,880
+Ryzyko numer dwa,
+
+168
+00:13:17,880 --> 00:13:22,490
+jesteśmy przekonani, że badanie przeszłości pomoże nam zarządzać ryzykiem.
+
+169
+00:13:22,490 --> 00:13:27,500
+W 2008 roku mieliśmy globalny kryzys finansowy, dopiero teraz się z niego wychodzimy.
+
+170
+00:13:27,500 --> 00:13:30,420
+W drodze może nastąpić nowy kryzys finansowy.
+
+171
+00:13:30,420 --> 00:13:33,510
+Znam ekspertów, którzy uważają, że tak jest.
+
+172
+00:13:33,510 --> 00:13:38,930
+Będzie to zupełnie inne niż kryzys kredytów hipotecznych subprime z 2008 roku.
+
+173
+00:13:38,930 --> 00:13:43,862
+Będzie to przybierać zupełnie inne formy, badanie kryzysu kredytów hipotecznych subprime
+
+174
+00:13:43,862 --> 00:13:48,278
+nie pomoże nam zbytnio w radzeniu sobie z kolejnym kryzysem finansowym,
+
+175
+00:13:48,278 --> 00:13:51,440
+który może się rozwijać, gdy mówimy.
+
+176
+00:13:51,440 --> 00:13:56,980
+I wreszcie, kolejne ryzyko, o którym mówi Nassim Taleb, nie
+
+177
+00:13:56,980 --> 00:14:02,070
+doceniamy tego, że to, co jest matematycznie równoważne, nie jest psychologicznie takie.
+
+178
+00:14:03,080 --> 00:14:08,960
+Chodzi o to, że ryzyko jest postrzegane psychicznie
+
+179
+00:14:08,960 --> 00:14:13,560
+i możesz manipulować postrzeganiem ryzyka przez ludzi poprzez sposób, w jaki przedstawiasz problem.
+
+180
+00:14:13,560 --> 00:14:20,020
+Uważaj więc, aby nie manipulować sposobem, w jaki ludzie stwarzają ryzyko.
+
+181
+00:14:20,020 --> 00:14:23,210
+Czasami ryzyko jest przedstawiane jako szansa.
+
+182
+00:14:24,790 --> 00:14:30,560
+Więc kiedy badasz ryzykowną sytuację, traktuj ją jak monetę.
+
+183
+00:14:30,560 --> 00:14:32,821
+Spójrz na to z różnych punktów widzenia,
+
+184
+00:14:32,821 --> 00:14:36,300
+przeformułuj go, aby uniknąć psychologicznego uprzedzenia i
+
+185
+00:14:36,300 --> 00:14:41,220
+uniknąć manipulacji przez ludzi, którzy próbują manipulować naszą percepcją,
+
+186
+00:14:41,220 --> 00:14:46,420
+zwiększając naszą percepcję ryzyka lub w wielu przypadkach je zmniejszając.
+
+187
+00:14:49,010 --> 00:14:53,170
+Sprawdź swoje zrozumienie, więc przejdź do sekcji zadań i
+
+188
+00:14:53,170 --> 00:14:58,410
+odpowiedz na te pytania wielokrotnego wyboru, i wreszcie nauka działania.
+
+189
+00:14:59,450 --> 00:15:04,070
+Więc weź swój pomysł, wpadłeś na pomysł.
+
+190
+00:15:04,070 --> 00:15:09,570
+Masz kreatywny pomysł, który może zmienić życie ludzi i stworzyć wartość.
+
+191
+00:15:09,570 --> 00:15:15,280
+Próbujemy teraz użyć narzędzi, aby go wdrożyć, to ósme narzędzie, mapy ryzyka.
+
+192
+00:15:15,280 --> 00:15:19,690
+Dla swojego pomysłu, gdy myślisz o tym, jak go wdrożyć,
+
+193
+00:15:20,950 --> 00:15:24,590
+zrób listę wszystkich rzeczy, które mogą pójść nie tak.
+
+194
+00:15:24,590 --> 00:15:29,470
+Wszystkie złe rzeczy, które mogą się zdarzyć, i staraj się nie pomijać rzeczy, które
+
+195
+00:15:30,770 --> 00:15:35,060
+są nieco prawdopodobne, prawdopodobne lub bardzo wpływowe.
+
+196
+00:15:36,060 --> 00:15:41,090
+Następnie wykonaj mapę ryzyka, więc dla każdego z kluczowych ryzyk i diagramu X, Y,
+
+197
+00:15:42,120 --> 00:15:47,870
+prawdopodobieństwa lub prawdopodobieństwa na osi X, wpływ na oś Y.
+
+198
+00:15:47,870 --> 00:15:50,860
+Wiem, że trudno oszacować te prawdopodobieństwa.
+
+199
+00:15:50,860 --> 00:15:54,500
+Możesz użyć niskiego, średniego i wysokiego, jeśli chcesz.
+
+200
+00:15:54,500 --> 00:15:57,540
+To prawdopodobnie wystarczająco dobre, a nawet po prostu niskie i wysokie.
+
+201
+00:15:58,580 --> 00:16:05,280
+Zmapuj każde z zagrożeń, a następnie umieść je na ścianie, a następnie pomyśl o scenariuszach.
+
+202
+00:16:05,280 --> 00:16:06,570
+Jak to się mogło rozwinąć?
+
+203
+00:16:06,570 --> 00:16:07,350
+Jak by to się stało?
+
+204
+00:16:07,350 --> 00:16:09,480
+Jak miałbym to zauważyć?
+
+205
+00:16:09,480 --> 00:16:13,430
+Jak zorganizowałbym mój zespół, aby sobie z tym poradzić.
+
+206
+00:16:13,430 --> 00:16:18,209
+Alibaba została założona w 1999 roku, pod koniec 1999 roku,
+
+207
+00:16:18,209 --> 00:16:22,660
+a bańka .com pękła w marcu 2000 roku.
+
+208
+00:16:22,660 --> 00:16:29,588
+Tak więc firma .com narodziła się niecały rok przed pęknięciem bańki .com,
+
+209
+00:16:29,588 --> 00:16:34,841
+a rynki finansowe przeszły od rzucania pieniędzy w każdą
+
+210
+00:16:34,841 --> 00:16:40,764
+spółkę.com do wątpienia w rentowność jakiejkolwiek firmy .com,
+
+211
+00:16:40,764 --> 00:16:47,440
+nawet rentownej takiej jak Alibaba, jak byś sobie z tym poradził?
+
+212
+00:16:47,440 --> 00:16:51,110
+Ciekawe, jak Alibaba sobie z tym poradził, z wielką odwagą i dużą
+
+213
+00:16:51,110 --> 00:16:54,030
+odpornością i elastycznością.
+
+214
+00:16:56,000 --> 00:17:01,344
+Przygotuj plan, może być mentalny, może to być plan pisemny, plan awaryjny,
+
+215
+00:17:01,344 --> 00:17:06,296
+zastanów się, jak poradziłbyś sobie z każdym ryzykiem, zwłaszcza tym o dużym wpływie i
+
+216
+00:17:06,296 --> 00:17:07,890
+wysokim prawdopodobieństwie.
+
+217
+00:17:07,890 --> 00:17:10,370
+To uzupełnia narzędzie ósme, mapa ryzyka.
+
+218
+00:17:10,370 --> 00:17:12,671
+Narzędzie dziewiąte wiąże się z ryzykiem,
+
+219
+00:17:12,671 --> 00:17:18,474
+ma związek z ryzykiem, które staje się szansą, chociaż to banał,
+
+220
+00:17:18,474 --> 00:17:24,850
+naprawdę istnieje narzędzie, które może nam w tym pomóc, a to narzędzie nazywa się prawdziwymi opcjami.
+
+221
+00:17:24,850 --> 00:17:27,430
+Dołącz do nas, aby uzyskać narzędzie numer dziewięć.

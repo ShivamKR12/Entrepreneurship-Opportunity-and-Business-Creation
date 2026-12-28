@@ -1,0 +1,314 @@
+1
+00:00:00,730 --> 00:00:02,940
+Chào mừng các bạn đã quay trở lại, 
+đây là mô-đun thứ 5.
+
+2
+00:00:04,700 --> 00:00:08,960
+Cho đến nay, chúng ta đã đưa ra quyết định 
+liên quan đến phân khúc khách hàng,
+
+3
+00:00:08,960 --> 00:00:13,490
+các đề xuất giá trị, các kênh 
+và quan hệ với khách hàng.
+
+4
+00:00:14,830 --> 00:00:19,116
+Bây giờ hãy đến với thành tố thứ 5 và thứ 6.
+
+5
+00:00:19,116 --> 00:00:21,357
+Các dòng doanh thu và 
+các nguồn lực chủ chốt.
+
+6
+00:00:26,282 --> 00:00:31,836
+Ở mức cơ bản, thành tố dòng doanh thu 
+được đưa ra để trả lời cho câu hỏi,
+
+7
+00:00:31,836 --> 00:00:38,020
+với mức giá trị hay giá cả nào 
+phân khúc khách hàng sẽ sẵn sàng để chi trả?
+
+8
+00:00:38,020 --> 00:00:43,468
+Những kỹ thuật phổ biến để xác định 
+chiến lược định giá của bạn đó là giá niêm yết cố định,
+
+9
+00:00:43,468 --> 00:00:47,468
+giá giảm dần, đó là khi 
+bạn thường bắt đầu ở mức giá cao
+
+10
+00:00:47,468 --> 00:00:52,300
+Và có lẽ, đưa ra các đợt giảm giá lớn 
+để thu hút khách hàng sớm.
+
+11
+00:00:52,300 --> 00:00:56,030
+Định giá phụ thuộc vào số lượng 
+và định giá phụ thuộc thị trường.
+
+12
+00:00:57,230 --> 00:01:02,460
+Hai loại dòng doanh thu chính bao gồm 
+doanh thu giao dịch,
+
+13
+00:01:02,460 --> 00:01:09,610
+giống như khi bạn mua một chiếc ô tô mới 
+hay gì đó trên amazon.com và các doanh thu định kỳ.
+
+14
+00:01:09,610 --> 00:01:14,790
+Các ví dụ điển hình của kiểu doanh thu này là phí đặt mua, 
+phí sử dụng và phí cấp giấy phép.
+
+15
+00:01:17,380 --> 00:01:21,740
+Tiếp theo, chúng ta cần xác định 
+các nguồn lực chính để tạo lập
+
+16
+00:01:21,740 --> 00:01:23,510
+và truyền tải đề xuất giá trị của chúng ta.
+
+17
+00:01:25,910 --> 00:01:30,250
+Các nguồn lực chính bao gồm 
+nguồn lực vật chất.
+
+18
+00:01:31,400 --> 00:01:35,930
+Loại này bao gồm những tài sản vật chất
+như máy móc, nhà máy,
+
+19
+00:01:35,930 --> 00:01:41,270
+nhà kho, phương tiện hay các hệ thống bán hàng,...
+ tôi chỉ nêu ra một số ít
+
+20
+00:01:43,720 --> 00:01:46,740
+Mục tiếp theo chính là 
+con người và trí tuệ.
+
+21
+00:01:48,380 --> 00:01:52,560
+Hầu hết các doanh nghiệp hiện nay 
+đòi hỏi phải có nguồn nhân lực
+
+22
+00:01:52,560 --> 00:01:56,510
+và họ là phần quan trọng nhất trong 
+thị trường chuyên sâu kiến thức mới của chúng tôi.
+
+23
+00:01:58,320 --> 00:02:03,936
+Nguồn lực trí tuệ thường bao gồm 
+thương hiệu của bạn, kiến thức thuộc quyền sở hữu trí tuệ,
+
+24
+00:02:03,936 --> 00:02:07,770
+và thi thoảng còn được 
+gọi là vốn trí tuệ.
+
+25
+00:02:07,770 --> 00:02:11,116
+Một ví dụ khác về nguồn lực 
+trí tuệ là bằng sáng chế.
+
+26
+00:02:11,116 --> 00:02:13,430
+Và tất nhiên, cơ sở dữ liệu 
+khách hàng của bạn.
+
+27
+00:02:15,042 --> 00:02:19,358
+Và cuối cùng nhưng cũng không kém phần quan trọng
+các nguồn tài chính.
+
+28
+00:02:19,358 --> 00:02:24,958
+Phần lớn các mô hình kinh doanh đều 
+đòi hỏi nguồn tài chính đáng kể
+
+29
+00:02:24,958 --> 00:02:30,158
+xuất phát từ sự kết hợp các nguồn 
+như tiền mặt, các dòng tín dụng từ ngân hàng
+
+30
+00:02:30,158 --> 00:02:34,399
+và có lẽ, cung cấp các quyền chọn cổ phiếu 
+để đổi lấy các khoản đầu tư.
+
+31
+00:02:34,399 --> 00:02:39,190
+Và đối với rất nhiều doanh nghiệp mới, 
+nguồn tài chính thường đến từ
+
+32
+00:02:39,190 --> 00:02:42,277
+tài sản riêng của bạn và thi thoảng 
+từ gia đình và bạn bè bạn.
+
+33
+00:02:47,318 --> 00:02:49,935
+Đối với dự án mô hình kinh doanh tại trường đại học của tôi,
+
+34
+00:02:49,935 --> 00:02:55,020
+Tôi nghĩ rằng nguồn doanh thu sẽ 
+được thu từ hai nguồn chính.
+
+35
+00:02:56,120 --> 00:03:01,440
+Đầu tiên, phí cho mỗi giao dịch của từng người 
+lúc mà các phụ huynh đặt mua
+
+36
+00:03:01,440 --> 00:03:05,340
+chương trình học tập trên điện thoại về kỹ năng nghề nghiệpcho con cái họ.
+
+37
+00:03:06,890 --> 00:03:12,004
+Chương trình trực tuyến được trò chơi hoá này 
+sẽ cung cấp khoảng 15 giờ đồng hồ
+
+38
+00:03:12,004 --> 00:03:16,947
+đào tạo chuyên sâu về cách phát triển 
+và thực hiện một kế hoạch nghề nghiệp thành công.
+
+39
+00:03:16,947 --> 00:03:22,095
+Chúng tôi nghĩ rằng 
+giá niêm yết sẽ
+
+40
+00:03:22,095 --> 00:03:26,746
+dao động trong khoảng 
+195$ đến 395$ mỗi người.
+
+41
+00:03:26,746 --> 00:03:32,636
+Nguồn doanh thu thứ hai có thể là 
+tài trợ từ các công ty.
+
+42
+00:03:32,636 --> 00:03:38,334
+Nếu như chúng tôi có thể thu hút nhiều nhà tài trợ 
+từ các công ty, những người thực sự tin tưởng vào
+
+43
+00:03:38,334 --> 00:03:42,441
+nhu cầu đối với chương trình hoạch định nghề nghiệp 
+chất lượng cao cho người trẻ,
+
+44
+00:03:42,441 --> 00:03:46,906
+vậy thì phí mỗi người sẽ 
+gần với mức 195$
+
+45
+00:03:46,906 --> 00:03:49,239
+Nếu như chúng tôi không thể 
+thu hút các nhà tài trợ,
+
+46
+00:03:49,239 --> 00:03:51,970
+thì phí của mỗi người sẽ có thể 
+gần với mức 395$.
+
+47
+00:03:51,970 --> 00:03:57,551
+Với các nguồn lực chính, tôi dự đoán rằng
+
+48
+00:03:57,551 --> 00:04:03,915
+chúng tôi sẽ chủ yếu dựa vào 
+con người và trí tuệ.
+
+49
+00:04:03,915 --> 00:04:08,754
+Nguồn trí tuệ bao gồm 
+việc tiếp cận với các nền tảng
+
+50
+00:04:08,754 --> 00:04:13,592
+học tập di động chất lượng cao mà được thiết kế 
+sử dụng những thực tiễn tốt nhất trong
+
+51
+00:04:13,592 --> 00:04:14,758
+trò chơi hoá và học trực tuyến.
+
+52
+00:04:17,797 --> 00:04:22,510
+Nguồn nhân lực sẽ là các nhóm 
+gồm những chuyên gia tại trường đại học
+
+53
+00:04:22,510 --> 00:04:24,695
+được cử tham gia dự án.
+
+54
+00:04:24,695 --> 00:04:30,010
+Ngoài ra, để tuyển dụng những người hướng dẫn 
+có bằng cấp về hoạch định nghề nghiệp tham gia vào dự án
+
+55
+00:04:34,238 --> 00:04:36,095
+Và bây giờ đến lượt bạn.
+
+56
+00:04:36,095 --> 00:04:40,274
+Nhiệm vụ trong phần học 5 
+như các bạn còn nhớ,
+
+57
+00:04:40,274 --> 00:04:45,424
+công việc của các bạn là tham gia 
+vào cuộc thảo luận nhóm bằng cách
+
+58
+00:04:45,424 --> 00:04:50,088
+trả lời câu hỏi, điều quan trọng nhất 
+mà tôi đã học được là gì
+
+59
+00:04:50,088 --> 00:04:54,579
+khi xem đoạn video hoạt hình có tiêu đề Chứng minh nó?
+
+60
+00:04:54,579 --> 00:04:57,060
+Tiếp theo sẽ là 
+hai nhiệm vụ ứng dụng.
+
+61
+00:04:58,290 --> 00:05:01,000
+Với ý tưởng của mình, hãy xác định
+
+62
+00:05:01,000 --> 00:05:05,430
+và miêu tả dòng doanh thu 
+và các nguồn lực chính của mình.
+
+63
+00:05:06,590 --> 00:05:12,010
+Và giống như những gì tôi làm, hãy 
+đưa những quyết định của mình vào trong mô hình kinh doanh canvas.
+
+64
+00:05:12,010 --> 00:05:15,880
+Và nhân tiện, chúc mừng các bạn đã đi được 
+hơn nửa chặng đường của chương trình.
+
+65
+00:05:17,040 --> 00:05:21,040
+Chúng ta sẽ trở lại 
+vào đầu mô-đun 6.

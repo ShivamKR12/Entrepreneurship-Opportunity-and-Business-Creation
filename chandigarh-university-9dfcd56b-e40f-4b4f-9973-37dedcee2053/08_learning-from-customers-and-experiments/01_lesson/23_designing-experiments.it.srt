@@ -1,0 +1,327 @@
+1
+00:00:01,680 --> 00:00:05,370
+Abbiamo esaminato le prestazioni dei diversi veicoli MVP in termini di profondità di
+
+2
+00:00:05,370 --> 00:00:07,150
+osservazione e
+
+3
+00:00:07,150 --> 00:00:10,960
+quantità di inferenze che sono in grado di fornirti sulla tua ipotesi di domanda.
+
+4
+00:00:10,960 --> 00:00:16,180
+Un altro buon modo di vedere la questione è capire se stiamo cercando il perché,
+
+5
+00:00:16,180 --> 00:00:18,560
+nel qual caso abbiamo bisogno di prove qualitative e
+
+6
+00:00:18,560 --> 00:00:21,290
+, ad esempio, il concierge MVP è la scelta giusta.
+
+7
+00:00:21,290 --> 00:00:25,720
+Oppure vogliamo davvero solo vedere quali comportamenti
+
+8
+00:00:25,720 --> 00:00:30,660
+dimostra l'utente, nel qual caso siamo più attenti a cosa,
+
+9
+00:00:30,660 --> 00:00:33,020
+soprattutto se sappiamo esattamente cosa vogliamo cercare.
+
+10
+00:00:34,770 --> 00:00:39,592
+Quando gli studenti escono, i consulenti escono e io e loro abbiamo creato un addetto ai colloqui.
+
+11
+00:00:39,592 --> 00:00:43,970
+Si spera che lavorino prima sulla loro persona, sul loro problema o sull'ipotesi del
+
+12
+00:00:43,970 --> 00:00:45,150
+lavoro da fare.
+
+13
+00:00:45,150 --> 00:00:46,790
+Intervistano i soggetti e
+
+14
+00:00:46,790 --> 00:00:50,160
+la maggior parte delle persone non riesce a resistere alla tentazione di chiedere semplicemente l'argomento.
+
+15
+00:00:50,160 --> 00:00:51,667
+Ehi, vuoi comprare questa cosa che sto cercando di fare?
+
+16
+00:00:51,667 --> 00:00:53,774
+E che non c'è niente di sbagliato in questo, ma
+
+17
+00:00:53,774 --> 00:00:57,267
+la realtà è che gli utenti non sono bravi a prevedere il loro comportamento futuro e
+
+18
+00:00:57,267 --> 00:00:59,660
+ti diranno anche quello che vuoi sentire.
+
+19
+00:00:59,660 --> 00:01:03,790
+C'è una bella storia sul Walkman giallo, in cui
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony ha tenuto un focus group: c'erano Walkman gialli e neri.
+
+21
+00:01:07,060 --> 00:01:09,150
+Stavano pensando di realizzare questo nuovo Yellow Walkman o
+
+22
+00:01:09,150 --> 00:01:11,040
+pensando a come lo commercializzeranno e
+
+23
+00:01:11,040 --> 00:01:13,660
+hanno chiesto ai soggetti quale preferireste il giallo o il nero?
+
+24
+00:01:13,660 --> 00:01:16,510
+Tutti hanno detto che il giallo ha un bell'aspetto.
+
+25
+00:01:16,510 --> 00:01:18,150
+E poi, uscendo,
+
+26
+00:01:18,150 --> 00:01:20,180
+avrei dovuto pagarli per partecipare a questo gruppo di discussione.
+
+27
+00:01:20,180 --> 00:01:21,030
+Hanno detto ehi, sai una cosa?
+
+28
+00:01:21,030 --> 00:01:23,260
+Puoi avere un Walkman, puoi averne uno giallo o nero.
+
+29
+00:01:23,260 --> 00:01:28,560
+Tutti hanno scelto quello nero e la conclusione è che gli utenti
+
+30
+00:01:28,560 --> 00:01:32,520
+ti diranno quello che vuoi sentire, soprattutto se il loro reddito è scomodo, come
+
+31
+00:01:32,520 --> 00:01:35,060
+quasi sempre accade quando fai questo tipo di ricerca e
+
+32
+00:01:35,060 --> 00:01:37,400
+che abbiamo davvero bisogno degli strumenti di Lean Startup.
+
+33
+00:01:37,400 --> 00:01:42,400
+Abbiamo bisogno di un qualche tipo di prova, che sia uno scambio di valore, per trarre davvero
+
+34
+00:01:42,400 --> 00:01:47,290
+qualsiasi tipo di conclusione utile e attuabile sulla nostra ipotesi di domanda o valore.
+
+35
+00:01:47,290 --> 00:01:48,670
+Come possiamo farlo effettivamente?
+
+36
+00:01:48,670 --> 00:01:51,570
+Qui esamineremo un modello di esperimento.
+
+37
+00:01:51,570 --> 00:01:54,890
+E questa è in realtà solo una sorta di lista di controllo generale per
+
+38
+00:01:54,890 --> 00:01:58,230
+riflettere su come eseguire uno di questi esperimenti.
+
+39
+00:01:59,730 --> 00:02:01,842
+Prima di tutto volete identificare l'ipotesi di questo test.
+
+40
+00:02:01,842 --> 00:02:06,917
+E abbiamo analizzato in
+
+41
+00:02:06,917 --> 00:02:11,854
+fretta quali potrebbero essere i risultati del sistema HVAC, gli esempi dei
+
+42
+00:02:11,854 --> 00:02:17,340
+quiz abilitati, ma queste cose sono
+
+43
+00:02:17,340 --> 00:02:22,294
+del tipo: se facciamo X allora il mio cliente farà una cosa Z.
+
+44
+00:02:22,294 --> 00:02:25,340
+Quindi vogliamo che questo non debba essere sempre il formato.
+
+45
+00:02:25,340 --> 00:02:29,330
+Ma volete assicurarvi che qualunque sia la vostra idea di causa ed effetto e
+
+46
+00:02:29,330 --> 00:02:32,880
+per chi avete intenzione di farlo, queste siano chiare e
+
+47
+00:02:32,880 --> 00:02:34,360
+delineatela qui nell'ipotesi.
+
+48
+00:02:34,360 --> 00:02:37,950
+Altrimenti, è facile perdere la foresta tra gli alberi, visto che
+
+49
+00:02:37,950 --> 00:02:40,850
+esamineremo i dettagli qui, un'altra modalità di errore.
+
+50
+00:02:40,850 --> 00:02:45,990
+Vedo molte cose, se cerchi chiaramente il soggetto che desideri in questi test? È
+
+51
+00:02:45,990 --> 00:02:51,236
+probabile che i tuoi risultati siano molto incoerenti perché è molto importante
+
+52
+00:02:51,236 --> 00:02:56,762
+se esegui un test per un nonno rispetto a uno studente delle medie o per
+
+53
+00:02:56,762 --> 00:03:02,780
+una persona che sta seduta a casa tutte le sere anziché uscire a cena tutte le sere.
+
+54
+00:03:02,780 --> 00:03:07,365
+Qui c'è anche uno spazio per prendere appunti generali su come
+
+55
+00:03:07,365 --> 00:03:12,033
+funzionerà il test, per poi assicurarvi di aver identificato alcune metriche fondamentali.
+
+56
+00:03:12,033 --> 00:03:16,196
+E questa è l'osservazione che intendete utilizzare
+
+57
+00:03:16,196 --> 00:03:19,655
+per decidere se sia positiva o negativa, e
+
+58
+00:03:19,655 --> 00:03:21,910
+questa è la prossima cosa da fare.
+
+59
+00:03:23,410 --> 00:03:26,130
+Qual è la soglia tra un vero e un calo?
+
+60
+00:03:26,130 --> 00:03:31,000
+Supponiamo, ad esempio, che stiate eseguendo un semplice test
+
+61
+00:03:31,000 --> 00:03:34,410
+di AdWords e che abbiate intenzione di mettere a nudo una linea comparabile per
+
+62
+00:03:34,410 --> 00:03:39,070
+scoprire in anticipo cosa si intende per fallimento o successo.
+
+63
+00:03:39,070 --> 00:03:41,830
+Anche se non sei sicuro, la conclusione pratica
+
+64
+00:03:41,830 --> 00:03:45,410
+è che se non hai una linea nella sabbia è una specie di metrica.
+
+65
+00:03:45,410 --> 00:03:48,380
+Sapete, è molto difficile prendere l'abitudine di prendere decisioni in questo modo.
+
+66
+00:03:48,380 --> 00:03:51,130
+Puoi sempre rivalutarle, ma è bene avere una soglia operativa.
+
+67
+00:03:51,130 --> 00:03:55,450
+Quindi, ad esempio, potremmo dire bene, per questa campagna,
+
+68
+00:03:55,450 --> 00:03:58,425
+vogliamo che il nostro sito abbia una percentuale di clic di almeno il cinque percento.
+
+69
+00:03:58,425 --> 00:04:03,096
+Altrimenti, è un fallimento, ripeteremo e faremo qualcos'altro.
+
+70
+00:04:03,096 --> 00:04:05,460
+Cosa farai se i risultati sono veri o falsi?
+
+71
+00:04:05,460 --> 00:04:07,486
+È molto importante saperlo
+
+72
+00:04:07,486 --> 00:04:11,920
+in modo da poter passare alla fase successiva della nostra pipeline di prodotti e pensare al futuro.
+
+73
+00:04:11,920 --> 00:04:16,477
+Se non conosciamo l'attuabilità di questo risultato, allora sarà davvero difficile
+
+74
+00:04:16,477 --> 00:04:20,278
+consentire a Agile Analytics un'iterazione mirata della nostra capacità di
+
+75
+00:04:20,278 --> 00:04:23,929
+prendere buone decisioni e pensare al futuro che vogliamo raggiungere.
+
+76
+00:04:25,529 --> 00:04:27,930
+E poi finalmente ci sono alcune note su quanto tempo ci vorrà per farlo?
+
+77
+00:04:27,930 --> 00:04:29,705
+Quanto tempo ci vorrà per correre?
+
+78
+00:04:29,705 --> 00:04:34,500
+E queste sono cose utili da avere sia per la pianificazione che anche per magari
+
+79
+00:04:34,500 --> 00:04:37,970
+abbozzarne alcune e pensare a quale vuoi effettivamente eseguire.
+
+80
+00:04:37,970 --> 00:04:41,270
+Bene, nel prossimo video, esamineremo un esempio specifico di ciò in modo che
+
+81
+00:04:41,270 --> 00:04:45,190
+possiate iniziare a pensare a come applicare questo approccio per
+
+82
+00:04:45,190 --> 00:04:47,040
+verificare la vostra ipotesi di domanda.

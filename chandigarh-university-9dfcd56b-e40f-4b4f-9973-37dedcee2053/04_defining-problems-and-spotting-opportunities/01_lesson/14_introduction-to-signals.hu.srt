@@ -1,0 +1,571 @@
+1
+00:00:07,070 --> 00:00:09,855
+Üdvözöljük újra. Ezen a héten
+
+2
+00:00:09,855 --> 00:00:11,475
+meg fogod tanulni, hogyan kell dolgozni
+
+3
+00:00:11,475 --> 00:00:13,035
+a
+
+4
+00:00:13,035 --> 00:00:16,035
+gondolkodás jövőjének alapvető építőelemével, a jellel. A
+
+5
+00:00:16,035 --> 00:00:19,950
+jelek futuristák, melyek a
+
+6
+00:00:21,720 --> 00:00:23,385
+szavak az íróknak, a festés a festőknek, vagy az étel a szakácsoknak,
+
+7
+00:00:23,385 --> 00:00:26,130
+vagy a számítógépes kód a programozóknak. A
+
+8
+00:00:26,130 --> 00:00:30,280
+jelek az alapvető közeg, amelyben a funkciók működnek. A
+
+9
+00:00:30,280 --> 00:00:32,040
+jelek azok, ami
+
+10
+00:00:32,040 --> 00:00:34,699
+ből új dolgokat építünk, és személyesen szeretek
+
+11
+00:00:34,699 --> 00:00:36,575
+a jelekre gondolni, mint
+
+12
+00:00:36,575 --> 00:00:40,240
+eszközre, amely segít nekünk látni a sötétben.
+
+13
+00:00:40,240 --> 00:00:41,825
+Hadd mutassam meg, mire gondolok.
+
+14
+00:00:41,825 --> 00:00:43,790
+A néhai nagy brit író
+
+15
+00:00:43,790 --> 00:00:45,440
+, Virginia Woolf egyszer
+
+16
+00:00:49,220 --> 00:00:51,140
+azt írta: „A jövő sötét, ami a legjobb dolog, ami lehet a jövő, azt hiszem,” Nem úgy gondolta, hogy a sötét nem nyomasztó
+
+17
+00:00:51,140 --> 00:00:53,500
+vagy tele szörnyű dolgokkal, hanem a
+
+18
+00:00:53,500 --> 00:00:56,175
+sötét, mint a láthatatlan, ismeretlen, és egyetértek
+
+19
+00:00:56,175 --> 00:00:59,340
+.
+
+20
+00:00:59,340 --> 00:01:01,925
+A sötét, láthatatlan jövő
+
+21
+00:01:01,925 --> 00:01:03,680
+csodálatos ajándék, mert ha
+
+22
+00:01:03,680 --> 00:01:06,230
+nem tudjuk pontosan látni,
+
+23
+00:01:08,165 --> 00:01:11,135
+hogy mi lesz a jövő, akkor is megváltoztathatjuk, alakíthatjuk, olyanná tehetjük, amit el tudunk képzelni.
+
+24
+00:01:11,135 --> 00:01:14,014
+De ha alakítani akarjuk a jövőt,
+
+25
+00:01:14,014 --> 00:01:17,165
+képesnek kell lennünk valamire,
+
+26
+00:01:17,165 --> 00:01:20,905
+nem szabad csak vakon integetni kezünket a sötétben. A
+
+27
+00:01:20,905 --> 00:01:24,550
+futuristák számára az a dolog, amihez megragadunk, az a
+
+28
+00:01:24,550 --> 00:01:26,900
+dolog, amit
+
+29
+00:01:26,900 --> 00:01:29,480
+szinte úgy próbáltunk formázni és formázni, mint egy modellező agyag,
+
+30
+00:01:29,480 --> 00:01:31,430
+ez egy jel.
+
+31
+00:01:31,430 --> 00:01:33,725
+Tehát hadd mondjak egy példát egy jelre,
+
+32
+00:01:33,725 --> 00:01:35,975
+majd megnézünk néhány definíciót.
+
+33
+00:01:35,975 --> 00:01:38,870
+A minap egy helyi parkban voltam, és láttam ezt a
+
+34
+00:01:38,870 --> 00:01:41,705
+táblát, NO DRONE ZONE.
+
+35
+00:01:41,705 --> 00:01:43,880
+Ez volt az első alkalom, hogy láttam ilyen jelet.
+
+36
+00:01:43,880 --> 00:01:45,290
+Felkeltette a figyel
+
+37
+00:01:45,290 --> 00:01:48,015
+memet, elmondtam, hogy ez új,
+
+38
+00:01:48,015 --> 00:01:49,760
+furcsa, és elgondolkodtatott,
+
+39
+00:01:49,760 --> 00:01:51,620
+mi van a jel mögött,
+
+40
+00:01:51,620 --> 00:01:53,315
+mi áll a szabály mögött.
+
+41
+00:01:53,315 --> 00:01:55,105
+Tehát elkezdtem gondolkodni rajta.
+
+42
+00:01:55,105 --> 00:01:57,480
+Ez zajkérdés?
+
+43
+00:01:57,480 --> 00:01:59,150
+Vagy talán valami arról,
+
+44
+00:02:03,980 --> 00:02:05,240
+hogy el akarnék menni egy parkba, felnézni és megnézni a kék eget, és elkezdtem elképzelni, milyen lehet a jövő,
+
+45
+00:02:05,240 --> 00:02:06,980
+ha ez a fickó tele lenne dróno
+
+46
+00:02:09,350 --> 00:02:11,750
+kkal, folyamatosan zümmögő a háttérben, és elhomályosítják a felhők látványát.
+
+47
+00:02:11,750 --> 00:02:14,810
+Aztán azon tűnődtem, hogy talán biztonsági kérdés. A
+
+48
+00:02:14,810 --> 00:02:19,250
+közelmúltban támadások történtek drónokkal.
+
+49
+00:02:19,250 --> 00:02:21,980
+Például a venezuelai elnököt egy
+
+50
+00:02:21,980 --> 00:02:25,550
+katonai felvonuláson tartott nyilvános beszéd során egy drón támadta meg. Az@@
+
+51
+00:02:25,550 --> 00:02:27,910
+tán elkezdtem azon gondolkodni,
+
+52
+00:02:27,910 --> 00:02:29,240
+hogyan fogják érvényesíteni
+
+53
+00:02:29,240 --> 00:02:30,935
+ezt a szabályt, mert a drónok
+
+54
+00:02:30,935 --> 00:02:34,845
+távolsági tárgyak, és nemrégiben,
+
+55
+00:02:34,845 --> 00:02:36,350
+amikor
+
+56
+00:02:36,350 --> 00:02:38,375
+Londonban volt egy repülőtér, amelyet bezártak, mert beszámoltak arról,
+
+57
+00:02:40,160 --> 00:02:42,425
+hogy drónokról idéztek, amelyek zavarhatják a repülőgépet,
+
+58
+00:02:42,425 --> 00:02:44,210
+senki sem tudta rájönni, hogy
+
+59
+00:02:44,210 --> 00:02:46,160
+ki repül a drónokkal, honnan származnak.
+
+60
+00:02:46,160 --> 00:02:49,070
+Tehát hogyan fogunk pontosan érvényesíteni egy ilyen szabályt, belép
+
+61
+00:02:49,070 --> 00:02:51,740
+ni őket, vagy büntetni őket.
+
+62
+00:02:51,740 --> 00:02:55,760
+Azt is elkezdtem azon gondolkodni, hogy mi a helyzet a rendőrség drónok használatával,
+
+63
+00:02:55,760 --> 00:02:57,980
+mert ez egyre népszerűbb. El@@
+
+64
+00:02:57,980 --> 00:02:59,900
+kezdtem sok hírt látni
+
+65
+00:02:59,900 --> 00:03:01,670
+arról, hogy a rendőrök kamerákat helyeznek a
+
+66
+00:03:01,670 --> 00:03:05,510
+drónokra, és repülnek a bejelentett bűncselekmények helyszínére,
+
+67
+00:03:05,510 --> 00:03:09,060
+hogy fényképeket készítsen, mielőtt a rendőrség valóban odaérhet,
+
+68
+00:03:09,060 --> 00:03:12,870
+és nem lesz nyitva a DRONE ZONE a rendőrségi drónok számára, de
+
+69
+00:03:12,870 --> 00:03:14,715
+nem mindenki más számára.
+
+70
+00:03:14,715 --> 00:03:16,940
+Ami
+
+71
+00:03:16,940 --> 00:03:19,820
+be ezek az ötletek és kérdések kezdtek kialakulni,
+
+72
+00:03:19,820 --> 00:03:22,205
+az a felismerés, hogy
+
+73
+00:03:22,205 --> 00:03:25,010
+egy igazán rendetlen és ismeretlen időszakba lépünk.
+
+74
+00:03:25,010 --> 00:03:27,860
+Egy olyan világ, ahol rengeteg drón van, és
+
+75
+00:03:27,860 --> 00:03:31,145
+még mindig kitaláljuk, hogyan akarjuk, hogy nézzen ki az a világ. Még
+
+76
+00:03:31,145 --> 00:03:33,860
+mindig kitaláljuk az adatvédelmi aggályokat,
+
+77
+00:03:33,860 --> 00:03:35,915
+kitaláljuk a biztonsági aggályokat, az
+
+78
+00:03:35,915 --> 00:03:38,630
+életminőséget és
+
+79
+00:03:38,630 --> 00:03:40,160
+a mentális egészséget, és ez tette ezt
+
+80
+00:03:40,160 --> 00:03:43,760
+a jelet számomra a jövőről.
+
+81
+00:03:43,760 --> 00:03:46,010
+Lehet,
+
+82
+00:03:46,010 --> 00:03:48,230
+hogy megállíthatjuk, és tudatában leszek egy folyamatban lévő változásnak, és ez
+
+83
+00:03:48,230 --> 00:03:49,610
+segített átgondolni, mi
+
+84
+00:03:49,610 --> 00:03:53,075
+lehet ennek a változásnak a valósága.
+
+85
+00:03:53,075 --> 00:03:55,010
+Most, hogy van egy példa
+
+86
+00:03:55,010 --> 00:03:57,760
+egy jelre, beszéljünk definíciókról.
+
+87
+00:03:57,760 --> 00:04:00,665
+A jel első meghatározása a
+
+88
+00:04:02,030 --> 00:04:03,740
+Marina Gorbis intézet ügyvezető igazgatójától származik.
+
+89
+00:04:03,740 --> 00:04:05,810
+Azt mondja: „A jel
+
+90
+00:04:05,810 --> 00:04:09,340
+a jelen jövőjének konkrét példája.”
+
+91
+00:04:09,340 --> 00:04:13,325
+Ez a jelek nagyon fontos aspektusára mutat.
+
+92
+00:04:13,325 --> 00:04:15,875
+Valósak és konkrétak.
+
+93
+00:04:15,875 --> 00:04:18,650
+Már léteznek, megnézheted őket,
+
+94
+00:04:18,650 --> 00:04:19,910
+megtapasztalhatod őket,
+
+95
+00:04:19,910 --> 00:04:21,245
+beszélhetsz velük.
+
+96
+00:04:21,245 --> 00:04:23,754
+Ezek olyan dolgok, amelyek már történ
+
+97
+00:04:23,754 --> 00:04:27,145
+nek, most léteznek, valódiak.
+
+98
+00:04:27,145 --> 00:04:30,590
+A második meghatározás, amelyet sokat használunk a
+
+99
+00:04:30,590 --> 00:04:31,970
+jelekről beszélni,
+
+100
+00:04:31,970 --> 00:04:34,429
+William Gibson tudományos fantasztikus írótól származik, hí
+
+101
+00:04:34,429 --> 00:04:38,555
+resen azt mondta: „A jövő már itt van.
+
+102
+00:04:38,555 --> 00:04:41,205
+Egyszerűen nem egyenletesen oszlik el.”
+
+103
+00:04:41,205 --> 00:04:44,570
+Ez is rámutat a jelek másik fontos aspektusára.
+
+104
+00:04:44,570 --> 00:04:48,410
+Érdekesek, mert
+
+105
+00:04:48,410 --> 00:04:52,340
+egy olyan jövőre utalnak, ahol elterjedtebbek
+
+106
+00:04:52,340 --> 00:04:55,420
+lehetnek, gyakoribbak és elterjedtebbek lehetnek.
+
+107
+00:04:55,420 --> 00:04:58,010
+Ami a jeleket érdekessé teszi,
+
+108
+00:04:58,010 --> 00:05:00,245
+hogy pont olyanok, mint a jéghegy csúcsa. A@@
+
+109
+00:05:02,330 --> 00:05:04,880
+hogy elkezdjük elképzelni, hogyan alakulhat ki a jövő, és milyen lehet a világ, a
+
+110
+00:05:04,880 --> 00:05:07,340
+jelek olyanok, mint egy kis tippe az
+
+111
+00:05:07,340 --> 00:05:10,430
+új dolgokkal kísérletező embereknek, és
+
+112
+00:05:10,430 --> 00:05:12,680
+segíthet
+
+113
+00:05:12,680 --> 00:05:16,390
+nek elképzelni, milyen lenne a világ, ha egyenletesen oszlanak el.
+
+114
+00:05:16,390 --> 00:05:19,010
+Az utolsó definíció számomra jön.
+
+115
+00:05:19,010 --> 00:05:22,280
+Szeretem azt mondani, hogy a jel arra utal, hogy a
+
+116
+00:05:22,280 --> 00:05:26,250
+dolgok hamarosan máskévá válhatnak, és hogyan?
+
+117
+00:05:26,250 --> 00:05:29,900
+Ez a jelek igazán szórakoztató és lenyűgöző része.
+
+118
+00:05:29,900 --> 00:05:34,085
+Megállnak és azt mondják ha vagy aha,
+
+119
+00:05:34,085 --> 00:05:37,710
+mert megmutatnak nekünk némi változást, némi vál
+
+120
+00:05:37,710 --> 00:05:40,515
+tást, némi zavarást.
+
+121
+00:05:40,515 --> 00:05:43,640
+Ez a kedvenc szempontom a jeleknek, amelyekkel játszhat
+
+122
+00:05:43,640 --> 00:05:46,250
+ok, hogy megpróbáljam kitalálni, mi a változás természete,
+
+123
+00:05:46,250 --> 00:05:47,510
+mi az irányváltozás,
+
+124
+00:05:47,510 --> 00:05:49,110
+mi az oka a változásnak,
+
+125
+00:05:49,110 --> 00:05:51,680
+és ha megnézzük a változás ezen irányát,
+
+126
+00:05:51,680 --> 00:05:55,220
+sokkal világosabb képet kapunk arról, hová tartunk mindannyian.
+
+127
+00:05:55,220 --> 00:05:57,590
+Most a jelek gyakran
+
+128
+00:05:57,590 --> 00:06:01,250
+új technológiát vagy új tudományos áttörést jelentenek, de
+
+129
+00:06:01,250 --> 00:06:02,675
+nem kell, hogy így legyenek. A
+
+130
+00:06:02,675 --> 00:06:06,735
+jelek új üzleti modellek is lehetnek,
+
+131
+00:06:06,735 --> 00:06:08,804
+lehet kormányzati projekt,
+
+132
+00:06:08,804 --> 00:06:11,565
+változás lehet a demográfiai adatokban, akár
+
+133
+00:06:11,565 --> 00:06:14,330
+valami furcsa viselkedés is lehet,
+
+134
+00:06:14,330 --> 00:06:15,680
+amit az emberek csinálnak, amit még
+
+135
+00:06:15,680 --> 00:06:17,740
+soha nem láttunk.
+
+136
+00:06:17,740 --> 00:06:20,700
+Gyakran a jelek új törvények,
+
+137
+00:06:20,700 --> 00:06:22,640
+irányelvek vagy rendeletek,
+
+138
+00:06:22,640 --> 00:06:24,200
+és a
+
+139
+00:06:24,200 --> 00:06:25,865
+következő videóban megnézzük
+
+140
+00:06:25,865 --> 00:06:27,740
+ezeket a különböző típusú jeleket.
+
+141
+00:06:27,740 --> 00:06:30,590
+Aztán az igazán szórakoztató részről fogunk beszélni,
+
+142
+00:06:30,590 --> 00:06:32,000
+ami az, hogy mit csinálsz ezzel a
+
+143
+00:06:32,000 --> 00:06:34,840
+jellel, ha elkapsz egyet.

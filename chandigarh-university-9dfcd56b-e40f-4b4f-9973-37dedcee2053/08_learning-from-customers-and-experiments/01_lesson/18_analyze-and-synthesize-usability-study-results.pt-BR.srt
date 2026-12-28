@@ -1,0 +1,139 @@
+1
+00:00:01,250 --> 00:00:02,420
+Bem vindo de volta.
+
+2
+00:00:02,420 --> 00:00:06,130
+Estamos avançando nas etapas de uma pesquisa de UX.
+
+3
+00:00:06,130 --> 00:00:11,260
+Até agora, abordamos as duas primeiras etapas: planejar o estudo e conduzir a pesquisa.
+
+4
+00:00:11,260 --> 00:00:15,000
+Agora, é hora de passar para a terceira etapa de um estudo de pesquisa de UX:
+
+5
+00:00:15,000 --> 00:00:20,190
+analisar e sintetizar os dados que você coletou durante seu estudo de usabilidade.
+
+6
+00:00:20,190 --> 00:00:21,910
+Vamos começar nossa análise.
+
+7
+00:00:21,910 --> 00:00:24,860
+Agora que você planejou cuidadosamente seu estudo de pesquisa de UX e
+
+8
+00:00:24,860 --> 00:00:28,945
+conduziu a pesquisa com os participantes, você está pronto para transformar suas observações
+
+9
+00:00:28,945 --> 00:00:31,830
+da pesquisa em insights acionáveis.
+
+10
+00:00:31,830 --> 00:00:35,749
+Lembre-se de que um insight é uma observação que ajuda você a entender o usuário ou
+
+11
+00:00:35,749 --> 00:00:37,630
+suas necessidades a partir de uma nova perspectiva. Os
+
+12
+00:00:38,670 --> 00:00:41,750
+insights ajudam a explicar o que os dados significam e o que fazer com eles.
+
+13
+00:00:42,940 --> 00:00:43,960
+Em apenas quatro etapas,
+
+14
+00:00:43,960 --> 00:00:48,400
+podemos transformar as observações de nossa pesquisa em insights acionáveis.
+
+15
+00:00:48,400 --> 00:00:53,200
+Primeiro, reunimos todos os dados do nosso estudo de usabilidade em um só lugar.
+
+16
+00:00:53,200 --> 00:00:55,231
+Isso inclui todas as anotações e rabiscos que você e
+
+17
+00:00:55,231 --> 00:00:57,170
+os outros observadores fizeram durante o estudo.
+
+18
+00:00:58,580 --> 00:01:03,660
+Em segundo lugar, organizamos os dados. A forma como você organiza isso depende de você.
+
+19
+00:01:03,660 --> 00:01:07,740
+Dois métodos que exploramos foram diagramação de afinidade e anotações em planilhas.
+
+20
+00:01:08,750 --> 00:01:12,200
+Seja qual for o método escolhido, seja consistente durante todo o estudo.
+
+21
+00:01:12,200 --> 00:01:14,300
+Em terceiro lugar, encontramos temas nos dados.
+
+22
+00:01:15,310 --> 00:01:18,517
+Um dos principais objetivos da pesquisa com usuários é identificar temas ou
+
+23
+00:01:18,517 --> 00:01:21,960
+padrões comuns entre os participantes.
+
+24
+00:01:21,960 --> 00:01:23,418
+Depois de reconhecer os temas,
+
+25
+00:01:23,418 --> 00:01:26,280
+é mais fácil transformar o feedback em algo acionável.
+
+26
+00:01:27,370 --> 00:01:31,200
+E, finalmente, criamos uma lista de insights com base nos temas.
+
+27
+00:01:31,200 --> 00:01:33,158
+Insights sólidos são baseados em dados reais e
+
+28
+00:01:33,158 --> 00:01:36,870
+respondem às perguntas de pesquisa que foram apresentadas em seu plano.
+
+29
+00:01:36,870 --> 00:01:40,550
+Os insights devem ser fáceis de entender e aumentar a empatia pela experiência do usuário.
+
+30
+00:01:41,650 --> 00:01:43,876
+E os melhores insights inspiram ações diretas e
+
+31
+00:01:43,876 --> 00:01:45,790
+ajudam a equipe de design a melhorar o produto.
+
+32
+00:01:47,000 --> 00:01:49,634
+Agora que você tem uma lista de insights do seu estudo de usabilidade,
+
+33
+00:01:49,634 --> 00:01:52,570
+está pronto para fazer melhorias em seu design.
+
+34
+00:01:52,570 --> 00:01:54,500
+É isso que abordaremos no próximo vídeo:
+
+35
+00:01:54,500 --> 00:01:57,150
+Iterando seus designs de protótipo de alta fidelidade. Encontro você lá.

@@ -1,0 +1,239 @@
+1
+00:00:00,000 --> 00:00:07,920
+Imagine ending every planning meeting with a complete task breakdown.
+
+2
+00:00:07,920 --> 00:00:12,479
+Every activity named, every owner confirmed, every timeline set.
+
+3
+00:00:12,479 --> 00:00:15,119
+That's what this video shows you how to do.
+
+4
+00:00:15,119 --> 00:00:20,760
+In this video, you will follow a manager as she converts a high-level organizational objective
+
+5
+00:00:20,760 --> 00:00:24,879
+into a structured task breakdown her team can act on.
+
+6
+00:00:24,879 --> 00:00:27,040
+The process has three steps.
+
+7
+00:00:27,040 --> 00:00:32,319
+She begins by reviewing the objective in a Microsoft Teams meeting, then builds a task
+
+8
+00:00:32,319 --> 00:00:38,360
+breakdown in Excel Online and confirms alignment and ownership before the meeting ends.
+
+9
+00:00:38,360 --> 00:00:39,799
+Here's how it works.
+
+10
+00:00:39,799 --> 00:00:44,880
+The manager opens the Teams meeting by presenting the organizational objective.
+
+11
+00:00:44,880 --> 00:00:49,119
+The company goal for the quarter is to improve client retention by 10%.
+
+12
+00:00:49,119 --> 00:00:52,000
+Her first task is translation.
+
+13
+00:00:52,000 --> 00:00:54,439
+Corporate objectives are often broad.
+
+14
+00:00:54,439 --> 00:00:57,840
+She asks, what does this mean for the team?
+
+15
+00:00:57,840 --> 00:01:00,520
+What do we need to produce to support this goal?
+
+16
+00:01:00,520 --> 00:01:04,480
+To answer that, she shares her screen and writes two things.
+
+17
+00:01:04,480 --> 00:01:09,120
+The objective as stated and what it means in practice.
+
+18
+00:01:09,120 --> 00:01:14,760
+Improving retention means auditing accounts and strengthening client communications.
+
+19
+00:01:14,760 --> 00:01:19,360
+Reframing the objective out loud gives the team a shared starting point.
+
+20
+00:01:19,360 --> 00:01:23,160
+Everyone understands the destination before they discuss the route.
+
+21
+00:01:23,160 --> 00:01:27,160
+That clarity prevents misalignment before it starts.
+
+22
+00:01:27,160 --> 00:01:32,599
+With the objective clear, she opens a shared Excel Online workbook and creates a simple
+
+23
+00:01:32,599 --> 00:01:33,720
+table.
+
+24
+00:01:33,720 --> 00:01:40,639
+The columns are activity, owner, timeline, and the objective each activity supports.
+
+25
+00:01:40,639 --> 00:01:45,879
+She works through the objective and identifies three specific activities.
+
+26
+00:01:45,879 --> 00:01:49,959
+First, audit the top 50 at-risk accounts.
+
+27
+00:01:49,959 --> 00:01:55,279
+Second, draft a new client check-in email template for the team to use.
+
+28
+00:01:55,279 --> 00:02:00,400
+Third, schedule regular check-ins with Tier 1 clients.
+
+29
+00:02:00,400 --> 00:02:05,120
+Each activity is specific enough to assign, complete, and measure.
+
+30
+00:02:05,120 --> 00:02:09,960
+None of them simply say help clients or improve the relationship.
+
+31
+00:02:09,960 --> 00:02:14,000
+At this stage, for each row, she adds a clear timeline.
+
+32
+00:02:14,000 --> 00:02:17,720
+Not a full project schedule, but a defined window.
+
+33
+00:02:17,720 --> 00:02:21,139
+This activity needs to be complete by the end of Week 2.
+
+34
+00:02:21,139 --> 00:02:24,919
+As she builds each row, she asks one question.
+
+35
+00:02:24,919 --> 00:02:28,699
+Does this activity directly support the retention goal?
+
+36
+00:02:28,699 --> 00:02:32,360
+If the answer is no, the activity doesn't belong in the plan.
+
+37
+00:02:32,360 --> 00:02:36,880
+With the activities mapped, she assigns one named owner to each row.
+
+38
+00:02:36,880 --> 00:02:38,919
+One activity, one owner.
+
+39
+00:02:38,919 --> 00:02:43,559
+When a task belongs to the whole team, it effectively belongs to no one.
+
+40
+00:02:43,559 --> 00:02:46,119
+So she doesn't just type names into the sheet.
+
+41
+00:02:46,119 --> 00:02:49,000
+She confirms each assignment out loud.
+
+42
+00:02:49,000 --> 00:02:52,119
+David, you own the check-in template.
+
+43
+00:02:52,119 --> 00:02:53,919
+Does that timeline work for you?
+
+44
+00:02:53,919 --> 00:02:59,199
+This verbal confirmation gives each owner a chance to flag a conflict before the meeting
+
+45
+00:02:59,199 --> 00:03:00,199
+ends.
+
+46
+00:03:00,199 --> 00:03:04,960
+It also ensures the whole team hears every assignment and understands the full plan.
+
+47
+00:03:04,960 --> 00:03:09,960
+Once every row has an activity, owner, and timeline, she saves the workbook to the team's
+
+48
+00:03:09,960 --> 00:03:10,960
+channel.
+
+49
+00:03:10,960 --> 00:03:15,360
+It becomes a shared reference the team can return to at any time.
+
+50
+00:03:15,360 --> 00:03:20,199
+In this video, you've learned how a manager translates a high-level objective into specific
+
+51
+00:03:20,199 --> 00:03:22,119
+owned activities.
+
+52
+00:03:22,119 --> 00:03:27,080
+She reviewed the goal, built a structured breakdown, and confirmed ownership with her
+
+53
+00:03:27,080 --> 00:03:28,080
+team.
+
+54
+00:03:28,080 --> 00:03:32,800
+When you use this approach, your team moves from a goal to a plan ready to execute.
+
+55
+00:03:32,800 --> 00:03:34,759
+The objective stays the same.
+
+56
+00:03:34,759 --> 00:03:37,800
+The team's ability to act on it grows.
+
+57
+00:03:37,800 --> 00:03:39,639
+Start with one objective.
+
+58
+00:03:39,639 --> 00:03:42,679
+Identify three specific activities it requires.
+
+59
+00:03:42,679 --> 00:03:46,360
+Assign one owner to each and set a clear timeline.
+
+60
+00:03:46,360 --> 00:03:49,119
+That is what task translation means in practice.

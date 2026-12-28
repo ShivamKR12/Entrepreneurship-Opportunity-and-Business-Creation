@@ -1,0 +1,463 @@
+1
+00:00:01,275 --> 00:00:06,307
+I den här videon skulle jag vilja prata om kraften i att skapa och jämföra alternativ.
+
+2
+00:00:06,307 --> 00:00:08,723
+Och för att göra det kommer jag att dela lite forskning
+
+3
+00:00:08,723 --> 00:00:13,572
+som Steven Dow gjorde som postdoktor med mig vid Stanford University.
+
+4
+00:00:14,741 --> 00:00:18,340
+När du designar, är det mer meningsfullt att gå efter kvalitet
+
+5
+00:00:18,340 --> 00:00:21,940
+och försöka komma med bästa möjliga design?
+
+6
+00:00:21,940 --> 00:00:29,131
+Eller är det mer meningsfullt att gå efter kvantitet först som en väg att försöka lära sig och förstå?
+
+7
+00:00:29,131 --> 00:00:34,967
+Det finns en historia som Bayles och Orland berättar om en konstlärare som delar klassen i hälften,
+
+8
+00:00:34,967 --> 00:00:37,046
+och han berättar för hälften av klassen,
+
+9
+00:00:37,046 --> 00:00:42,779
+”Du kommer att betygsättas uteslutande på kvaliteten på det allra bästa du gör.”
+
+10
+00:00:42,779 --> 00:00:44,557
+Han berättar för den andra halvan av klassen,
+
+11
+00:00:44,557 --> 00:00:48,281
+”Du kommer att betygsättas på mängden saker du gör.
+
+12
+00:00:48,281 --> 00:00:52,446
+Det spelar ingen roll hur bra det är; allt som spelar roll är hur mycket du tjänar.
+
+13
+00:00:52,446 --> 00:00:57,799
+Och vad den här läraren fann var att medan kvantitetsgruppen ivrigt krossade våra arbetshögar -
+
+14
+00:00:57,799 --> 00:00:59,842
+och lärde sig av sina misstag -
+
+15
+00:00:59,842 --> 00:01:02,613
+satt kvalitetsgruppen runt och teoretiserade, och i slutet av dagen
+
+16
+00:01:02,613 --> 00:01:07,705
+hade de lite mer att visa för sina ansträngningar än grandiosa teorier och högar av död lera.
+
+17
+00:01:07,705 --> 00:01:14,096
+Så detta ger oss en viss intuition att snabbt producera många alternativ har mycket värde.
+
+18
+00:01:14,096 --> 00:01:19,095
+Och för att utforska detta ytterligare, Steven och jag fick människor att skapa äggdroppsenheter.
+
+19
+00:01:19,095 --> 00:01:21,096
+Du kanske har gjort det när du gick i gymnasiet.
+
+20
+00:01:21,096 --> 00:01:23,898
+Om du inte har gjort det, det är mycket roligt, och jag föreslår att du testar det.
+
+21
+00:01:23,898 --> 00:01:25,708
+Och vad du kan göra med en äggdroppsenhet
+
+22
+00:01:25,708 --> 00:01:30,286
+är att du bygger en utrustning som skyddar ett ägg från ett fall.
+
+23
+00:01:30,286 --> 00:01:36,432
+Här kastade vi en ut mitt tredje vånings kontorsfönster och, se och se, ägget överlever.
+
+24
+00:01:36,432 --> 00:01:42,083
+Och vi testade en hel massa människor i strid med denna design och folk kommer med alla möjliga saker.
+
+25
+00:01:42,083 --> 00:01:47,588
+De kommer med bra idéer, och dåliga idéer, och kreativa lösningar, och verkligen fantasilösa.
+
+26
+00:01:47,588 --> 00:01:50,460
+Och en sak som är riktigt intressant är att,
+
+27
+00:01:50,460 --> 00:01:58,479
+sammantaget, människor väljer ofta en idé tidigt, och de håller fast vid det till deras nackdel.
+
+28
+00:01:58,479 --> 00:02:02,582
+Och så här är ett par deltagare som pratar om den upplevelsen.
+
+29
+00:02:02,582 --> 00:02:07,395
+(Nej, jag vet inte, av någon anledning är detta... detta verkar vara den enda idén, eftersom
+
+30
+00:02:07,395 --> 00:02:12,163
+det måste finnas en plattform och sedan kommer det att dämpa, om möjligt, med materialen.
+
+31
+00:02:12,163 --> 00:02:14,286
+Jag... Jag ser inget, på något annat sätt.
+
+32
+00:02:14,286 --> 00:02:18,331
+>> Jag är inte en särskilt bra tänkare utanför boxen,
+
+33
+00:02:18,331 --> 00:02:21,977
+så jag hade bara en idé och jag skulle försöka få det att fungera.
+
+34
+00:02:21,977 --> 00:02:27,512
+>> Jag gick liksom med hela fallskärmsidén och vad jag hade från början. Så.
+
+35
+00:02:27,512 --> 00:02:33,249
+>> Detta är det bästa tillvägagångssättet för en sådan design.)
+
+36
+00:02:34,172 --> 00:02:38,970
+Det vi ser här är ett exempel på vad Karl Duncker kallade ”funktionell fixering”.
+
+37
+00:02:38,970 --> 00:02:44,585
+I ett antal experiment som han körde på 1940-talet gav han människor uppgifter som denna:
+
+38
+00:02:44,585 --> 00:02:50,103
+”Fäst ljuset på väggen så att inget av vaxet droppar på bordet.”
+
+39
+00:02:50,103 --> 00:02:53,352
+Tio, tjugo procent av folket räknade ut det.
+
+40
+00:02:53,352 --> 00:03:03,245
+Ta en stund och se om du kan räkna ut det.
+
+41
+00:03:03,245 --> 00:03:07,665
+Lösningen - som ett par av er har, men jag slår vad om att många inte gjorde
+
+42
+00:03:07,665 --> 00:03:13,495
+det - är att ta lådan som håller klibbarna och använda den som en behållare för ljuset.
+
+43
+00:03:13,495 --> 00:03:16,619
+Det skyddar vaxet från att droppa på bordet.
+
+44
+00:03:16,619 --> 00:03:24,239
+Och det som är intressant med detta är att eftersom klibbarna är i en låda ser vi inte rutan.
+
+45
+00:03:24,239 --> 00:03:29,640
+Om du ger människor exakt samma uppsättning, där klibbarna är utanför lådan,
+
+46
+00:03:29,640 --> 00:03:33,851
+plötsligt blir lådan uppenbarligen tillgänglig som en resurs
+
+47
+00:03:33,851 --> 00:03:37,074
+och nästan alla löser exakt samma problem.
+
+48
+00:03:37,074 --> 00:03:39,463
+Så Stephen och jag gav oss iväg och försökte ta reda på
+
+49
+00:03:39,463 --> 00:03:44,788
+om vi kunde förstärka människors designprocess för att få dem att utforska fler alternativ.
+
+50
+00:03:44,788 --> 00:03:49,533
+Och en av de saker som vi gjorde, är att vi tvingade människor att komma med flera alternativ parallellt.
+
+51
+00:03:49,533 --> 00:03:52,162
+Vi kallar detta parallella prototyper,
+
+52
+00:03:52,162 --> 00:03:58,653
+och i den här studien fick vi människor att designa grafiska annonser för webben.
+
+53
+00:03:58,653 --> 00:04:01,509
+Så, vi kommer att sätta människor i ett av två villkor:
+
+54
+00:04:01,509 --> 00:04:07,824
+Du kommer antingen att vara i ett seriellt tillstånd, där du iterativt skapar sex prototyper från början till slut;
+
+55
+00:04:07,824 --> 00:04:13,635
+eller i ett parallellt tillstånd, där du skapar tre alternativ, får feedback, skapar två till,
+
+56
+00:04:13,635 --> 00:04:16,080
+får feedback, och gör sedan en sista.
+
+57
+00:04:16,080 --> 00:04:20,834
+Jag bör klargöra att den tid som var tillgänglig var exakt densamma under båda förhållandena,
+
+58
+00:04:20,834 --> 00:04:24,506
+och under båda förhållandena fick människor exakt samma mängd feedback.
+
+59
+00:04:24,506 --> 00:04:27,631
+Den enda skillnaden är när och hur de fick det.
+
+60
+00:04:29,354 --> 00:04:33,709
+Och igen, människor kommer med alla möjliga saker: Kreativa idéer och skumma idéer,
+
+61
+00:04:33,709 --> 00:04:41,923
+väl genomförda och dåligt genomförda, och totalt sett kan vi mäta, med hjälp av webbanalys,
+
+62
+00:04:41,923 --> 00:04:46,617
+klickfrekvensen som folk klickade på dessa annonser.
+
+63
+00:04:46,617 --> 00:04:52,580
+Och så, under de senaste åren, vi har kört miljontals annonser ute på webben.
+
+64
+00:04:52,580 --> 00:04:57,868
+Och vad vi ser, sammanlagt, är att deltagare som fick en parallell designmedicin -
+
+65
+00:04:57,868 --> 00:05:02,806
+som tvingades skapa flera alternativ parallellt - hade en högre klickfrekvens:
+
+66
+00:05:02,806 --> 00:05:07,168
+Annonserna de skapade klickades på mer än annonser i seriellt skick.
+
+67
+00:05:07,168 --> 00:05:13,247
+Och inte bara det, men de människor som klickade på dessa annonser och sedan gick till webbplatsen
+
+68
+00:05:13,247 --> 00:05:16,329
+tillbringade därefter mycket mer tid på den webbplatsen
+
+69
+00:05:16,329 --> 00:05:21,500
+och vad detta berättar för oss är att vi får rätt personer till dessa annonser.
+
+70
+00:05:22,039 --> 00:05:27,799
+Vi hade också experter - både reklamproffs och kunder för denna webbplats -
+
+71
+00:05:27,799 --> 00:05:34,171
+betygsätter kvaliteten på annonserna och experterna bedömde också att kvaliteten på de parallella annonserna var högre.
+
+72
+00:05:34,171 --> 00:05:38,720
+Och sedan fick vi annonserna rankade av en publik online för mångfalden av annonserna.
+
+73
+00:05:38,720 --> 00:05:42,592
+Och vad vi ser är att annonserna i parallellt tillstånd också är mer olika.
+
+74
+00:05:44,330 --> 00:05:48,625
+Och så varför ger ett parallellt tillvägagångssätt bättre resultat?
+
+75
+00:05:49,379 --> 00:05:53,754
+Jag tror att en av de viktiga sakerna som att skapa flera alternativ parallellt gör,
+
+76
+00:05:53,754 --> 00:05:56,904
+är att det skiljer ditt ego från det du gör.
+
+77
+00:05:56,904 --> 00:06:02,655
+Om jag bara har en idé och du kritiserar den, kommer jag att behandla det som feedback om mig;
+
+78
+00:06:02,655 --> 00:06:06,412
+medan om jag har flera olika idéer och jag får kritik om dem,
+
+79
+00:06:06,412 --> 00:06:12,150
+kan jag se att dess feedback om idéerna och inte en folkomröstning om mig som person,
+
+80
+00:06:12,150 --> 00:06:18,083
+också automatiskt, genom att skapa flera alternativ, inspireras människor att jämföra vad de har skapat
+
+81
+00:06:18,083 --> 00:06:23,213
+och försöka överföra vad de har lärt sig av en design när de går framåt i framtiden.
+
+82
+00:06:24,029 --> 00:06:27,173
+Och vi ser denna överföring över en mängd olika domäner.
+
+83
+00:06:27,173 --> 00:06:30,847
+Till exempel, i Dedre Gentners forskning om affärsförhandlingar,
+
+84
+00:06:30,847 --> 00:06:34,524
+fick hon deltagarna att läsa handelshögskolans fall,
+
+85
+00:06:34,524 --> 00:06:40,286
+och antingen lät hon folk läsa fallen en i taget och tänka på var och en individuellt,
+
+86
+00:06:40,286 --> 00:06:44,555
+eller så lät hon folk läsa dem två åt gången och jämföra dem.
+
+87
+00:06:44,555 --> 00:06:49,219
+Och vad hon fann var att att få människor att jämföra två fall -
+
+88
+00:06:49,219 --> 00:06:53,057
+för att kunna kontrastera dem och se likheter -
+
+89
+00:06:53,057 --> 00:06:58,804
+gav efter för en trefaldig ökning av mängden visdom som de kunde komma
+
+90
+00:06:58,804 --> 00:07:04,506
+ur dessa fall och överföra till en ny förhandlingsuppgift.
+
+91
+00:07:04,506 --> 00:07:10,410
+Så vad vi fick ut av detta är att det kanske finns några stora fördelar med att skapa flera alternativ,
+
+92
+00:07:10,410 --> 00:07:13,980
+särskilt för designteam och inte bara för individuell design.
+
+93
+00:07:13,980 --> 00:07:18,925
+Så nästa experiment vi körde tittade på att dela flera alternativ.
+
+94
+00:07:20,064 --> 00:07:23,846
+Samma grundtanke - vi har en ny kund den här gången.
+
+95
+00:07:23,846 --> 00:07:27,048
+Och vi kommer att låta människor antingen skapa och dela flera,
+
+96
+00:07:27,048 --> 00:07:29,423
+skapa flera och dela sitt bästa,
+
+97
+00:07:29,423 --> 00:07:32,319
+eller skapa och dela bara en.
+
+98
+00:07:32,319 --> 00:07:35,758
+Deltagarna kom med massor av olika mönster.
+
+99
+00:07:35,758 --> 00:07:37,781
+Och [vad] du kan se är att
+
+100
+00:07:37,781 --> 00:07:42,327
+villkoret ”dela flera” drastiskt överträffar de andra två villkoren.
+
+101
+00:07:42,327 --> 00:07:48,257
+Så att kunna skapa och dela flera mönster har särskilt betydande fördelar för team.
+
+102
+00:07:48,257 --> 00:07:50,826
+Och det finns ett antal skäl till detta.
+
+103
+00:07:50,826 --> 00:07:55,117
+Jag vill särskilt påpeka en, vilket är ökningen av grupprapporten.
+
+104
+00:07:55,117 --> 00:07:59,745
+När vi frågade människor hur de kände för sin lagkamrat, både före och efter uppgiften, under
+
+105
+00:07:59,745 --> 00:08:06,784
+skapa- och delningsvillkoren, kände människor sig sämre om sin lagkamrat efteråt -
+
+106
+00:08:06,784 --> 00:08:13,907
+den enda designmetoden kan skapa fiendskap mellan lagkamrater, och fientlighet -
+
+107
+00:08:13,907 --> 00:08:19,404
+medan, när de skapade och delade flera mönster, människor kände sig bättre om sina lagkamrater efteråt.
+
+108
+00:08:20,465 --> 00:08:25,290
+En viktig fördel med att dela flera mönster, både med användare och med designers,
+
+109
+00:08:25,290 --> 00:08:30,898
+är att alternativ ger ett ordförråd för att prata om utrymmet för möjliga mönster.
+
+110
+00:08:30,898 --> 00:08:35,072
+Som Tohidi och kollegor visade kan detta vara särskilt värdefullt för användare
+
+111
+00:08:35,072 --> 00:08:38,220
+eftersom användare inte vet vad utrymmet för möjliga mönster är.
+
+112
+00:08:38,220 --> 00:08:42,407
+Och så att ha flera alternativ ger detta ordförråd.
+
+113
+00:08:43,268 --> 00:08:46,559
+Jag hoppas att dagens föreläsning har gett dig de konceptuella verktygen
+
+114
+00:08:46,559 --> 00:08:49,490
+för varför det är värdefullt att skapa många olika alternativ.
+
+115
+00:08:49,490 --> 00:08:53,302
+Och jag hoppas att detta kommer att vara riktigt användbart för dig när du går igenom dina designprojekt.
+
+116
+00:08:53,302 --> 00:08:56,640
+Jag ses nästa gång.

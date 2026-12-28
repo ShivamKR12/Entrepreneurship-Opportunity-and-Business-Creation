@@ -1,0 +1,259 @@
+1
+00:00:00,730 --> 00:00:02,940
+Üdvözöljük újra, ez az ötödik modul.
+
+2
+00:00:04,700 --> 00:00:08,960
+Eddig döntéseket hoztunk az ügyfélszegmenssel, az
+
+3
+00:00:08,960 --> 00:00:13,490
+értékjavaslatokkal, a csatornákkal és az ügyfélkapcsolatokkal kapcsolatban.
+
+4
+00:00:14,830 --> 00:00:19,116
+Most az ötödik és a hatodik építőelemekhez fordulunk.
+
+5
+00:00:19,116 --> 00:00:21,357
+Bevételi források és kulcsfontosságú források.
+
+6
+00:00:26,282 --> 00:00:31,836
+Alapszinten a bevételi források építőköve megpróbálja megválaszolni azt a
+
+7
+00:00:31,836 --> 00:00:38,020
+kérdést, hogy milyen értékért vagy árért lesz hajlandó fizetni az ügyfélszegmens?
+
+8
+00:00:38,020 --> 00:00:43,468
+Az árstratégia meghatározására szolgáló általános technikák a fix listás árképzés, a
+
+9
+00:00:43,468 --> 00:00:47,468
+kedvezményes árképzés, itt általában magas szinten indul.
+
+10
+00:00:47,468 --> 00:00:52,300
+És talán jelentős kedvezményeket kínálnak a korai ügyfelek vonzása érdekében.
+
+11
+00:00:52,300 --> 00:00:56,030
+Volumenfüggő árképzés és piacfüggő árképzés.
+
+12
+00:00:57,230 --> 00:01:02,460
+A bevételi források két fő kategóriája közé tartozik a tran
+
+13
+00:01:02,460 --> 00:01:09,610
+zakciós bevételek, például amikor autót vagy valamit vásárol az amazon.com-on, és az ismétlődő bevételek.
+
+14
+00:01:09,610 --> 00:01:14,790
+Jó példák ezekre az előfizetési díjak, a használati díjak és az engedélyezési díjak.
+
+15
+00:01:17,380 --> 00:01:21,740
+Ezután meg kell határoznunk az értékjavaslataink létrehozásához és megvalósításához szükséges kul
+
+16
+00:01:21,740 --> 00:01:23,510
+csfontosságú erőforrásokat.
+
+17
+00:01:25,910 --> 00:01:30,250
+A kulcsfontosságú erőforrások fő típusai közé tartoznak a fizikai erőforrások.
+
+18
+00:01:31,400 --> 00:01:35,930
+Ebbe a kategóriába tartoznak a fizikai eszközök, például gépek, üzemek
+
+19
+00:01:35,930 --> 00:01:41,270
+, raktárak, járművek vagy értékesítési helyszíni rendszerek, hogy csak néhányat említsünk.
+
+20
+00:01:43,720 --> 00:01:46,740
+A következő kategória az emberi és az intellektuális.
+
+21
+00:01:48,380 --> 00:01:52,560
+Manapság szinte minden vállalkozás emberi erőforrásokat igényel, és
+
+22
+00:01:52,560 --> 00:01:56,510
+ezek a legkritikusabbak az új tudásintenzív piacunkon. A
+
+23
+00:01:58,320 --> 00:02:03,936
+szellemi erőforrások gyakran magukban foglalják a márkát, a saját tu
+
+24
+00:02:03,936 --> 00:02:07,770
+dását, amelyet néha szellemi tőkének is neveznek. A sz@@
+
+25
+00:02:07,770 --> 00:02:11,116
+ellemi erőforrások további példái a szabadalmak.
+
+26
+00:02:11,116 --> 00:02:13,430
+És természetesen az ügyfelek adatbázisa.
+
+27
+00:02:15,042 --> 00:02:19,358
+És végül, de nem utolsósorban pénzügyi források.
+
+28
+00:02:19,358 --> 00:02:24,958
+Az üzleti modellek többsége jelentős pénzügyi forrásokat igényel, amelyek olyan források
+
+29
+00:02:24,958 --> 00:02:30,158
+kombinációjából származnak, mint például a készpénz, egy banki hitelkeretek
+
+30
+00:02:30,158 --> 00:02:34,399
+, és talán a befektetésekért cserébe részvényopciókat kínálnak.
+
+31
+00:02:34,399 --> 00:02:39,190
+És sok új vállalkozás számára, a pénzügyi források általában a
+
+32
+00:02:39,190 --> 00:02:42,277
+saját vagyonából származnak, néha a családtól és a barátoktól.
+
+33
+00:02:47,318 --> 00:02:49,935
+Üzleti modell campus projektemhez azt
+
+34
+00:02:49,935 --> 00:02:55,020
+gondolom, hogy a bevételi források két elsődleges forrásból származnak.
+
+35
+00:02:56,120 --> 00:03:01,440
+Először is, személyenkénti díjfizetés, amikor a szülők megvásárol
+
+36
+00:03:01,440 --> 00:03:05,340
+ják a karrierkészség mobil tanulási programot fiuk vagy lányuk számára.
+
+37
+00:03:06,890 --> 00:03:12,004
+Az online gamified program körülbelül 15 órás mélyreható
+
+38
+00:03:12,004 --> 00:03:16,947
+képzést kínál a nyertes karrierterv kidolgozásáról és végrehajtásáról. Úgy
+
+39
+00:03:16,947 --> 00:03:22,095
+gondoljuk, hogy a fix listaár személyen
+
+40
+00:03:22,095 --> 00:03:26,746
+ként 195 és 395 dollár között mozogna.
+
+41
+00:03:26,746 --> 00:03:32,636
+A második bevételi forrás lehet a vállalati szponzorálás.
+
+42
+00:03:32,636 --> 00:03:38,334
+Ha képesek vagyunk olyan vállalati szponzorokat vonzani, akik szintén mélyen hisznek abban, hogy a
+
+43
+00:03:38,334 --> 00:03:42,441
+fiatalok számára magas színvonalú karriertervezési programok szükségesek,
+
+44
+00:03:42,441 --> 00:03:46,906
+akkor az egy személyenkénti díj megközelítené személyenként 195 dollárt.
+
+45
+00:03:46,906 --> 00:03:49,239
+Ha nem tudunk vállalati szponzorokat vonzani,
+
+46
+00:03:49,239 --> 00:03:51,970
+akkor a személyenkénti díj közelebb kerülhet a 395-höz. A
+
+47
+00:03:51,970 --> 00:03:57,551
+kulcsfontosságú erőforrásokkal azt jósolom,
+
+48
+00:03:57,551 --> 00:04:03,915
+hogy elsősorban emberi és intellektuális természetűek leszünk.
+
+49
+00:04:03,915 --> 00:04:08,754
+A szellemi erőforrás magában foglalná a magas színvonalú mobil
+
+50
+00:04:08,754 --> 00:04:13,592
+tanulási platformokhoz való hozzáférést, amelyeket a játékosítás és az
+
+51
+00:04:13,592 --> 00:04:14,758
+online tanulás bevált gyakorlatainak felhasználásával terveztek.
+
+52
+00:04:17,797 --> 00:04:22,510
+Az emberi erőforrások azok a szakemberekből álló csapatok lesznek, amelyeket az egyet
+
+53
+00:04:22,510 --> 00:04:24,695
+em rendelkezésre bocsát a projekthez.
+
+54
+00:04:24,695 --> 00:04:30,010
+Továbbá, minősített karriertervező edzők toborzása az ügyhöz való csatlakozáshoz.
+
+55
+00:04:34,238 --> 00:04:36,095
+Most már te vagy a sor. Az ötödik
+
+56
+00:04:36,095 --> 00:04:40,274
+modul feladatai olyanok, amire emléksz
+
+57
+00:04:40,274 --> 00:04:45,424
+el, az a feladatod, hogy részt vegyél a vitacsoportban a
+
+58
+00:04:45,424 --> 00:04:50,088
+kérdés megválaszolásával, mi a legfontosabb dolog, amit megtanultam a Pro
+
+59
+00:04:50,088 --> 00:04:54,579
+ving It című animációs videó nézése közben?
+
+60
+00:04:54,579 --> 00:04:57,060
+Ezután két alkalmazási feladat van.
+
+61
+00:04:58,290 --> 00:05:01,000
+Ötletét szem előtt tartva azonosítsa és
+
+62
+00:05:01,000 --> 00:05:05,430
+írja le bevételi forrásait és kulcsfontosságú erőforrásait.
+
+63
+00:05:06,590 --> 00:05:12,010
+Akkor, ahogy én tettem, adja hozzá döntéseit az üzleti modell vászonjához.
+
+64
+00:05:12,010 --> 00:05:15,880
+És mellesleg, gratulálok, már több mint fél úton vagy a programon.
+
+65
+00:05:17,040 --> 00:05:21,040
+Nos, újra összejövünk a hatodik modul elején.

@@ -1,0 +1,503 @@
+1
+00:00:00,740 --> 00:00:04,627
+Abbiamo parlato dell'importanza delle buone storie degli utenti,
+
+2
+00:00:04,627 --> 00:00:09,560
+sia come punto di riferimento di qualità per il lavoro con un team agile.
+
+3
+00:00:09,560 --> 00:00:14,134
+E, per dirla tutta, quando davvero non ne sai abbastanza per
+
+4
+00:00:14,134 --> 00:00:18,134
+iniziare a creare qualcosa, devi solo dedicare un
+
+5
+00:00:18,134 --> 00:00:21,789
+po' di tempo a fare scoperte sui tuoi utenti.
+
+6
+00:00:21,789 --> 00:00:24,141
+E abbiamo parlato nello specifico di come
+
+7
+00:00:24,141 --> 00:00:28,220
+ogni storia utente debba ricondursi a un personaggio e a un lavoro da svolgere.
+
+8
+00:00:28,220 --> 00:00:32,775
+Ognuno dovrebbe ricevere questa ricompensa verificabile che sappiamo essere importante per il cliente per
+
+9
+00:00:32,775 --> 00:00:34,492
+via della nostra proposta e per la
+
+10
+00:00:34,492 --> 00:00:38,610
+relazione tra le nostre proposte e uno dei loro lavori da svolgere.
+
+11
+00:00:38,610 --> 00:00:39,915
+Quindi nessun problema, giusto?
+
+12
+00:00:39,915 --> 00:00:40,731
+Allora vai via e fallo.
+
+13
+00:00:40,731 --> 00:00:43,941
+Beh, la maggior parte di noi ritiene che, anche se siamo una startup con una sola persona o
+
+14
+00:00:43,941 --> 00:00:48,640
+lavoriamo in un'azienda da 100.000 persone, è sempre difficile trovare il tempo per fare ricerche.
+
+15
+00:00:48,640 --> 00:00:53,131
+Ascolterai, ad esempio, dai tuoi stakeholder cose del genere.
+
+16
+00:00:53,131 --> 00:00:55,930
+Beh, sarebbe fantastico, ma ora non abbiamo tempo.
+
+17
+00:00:55,930 --> 00:01:00,714
+Penso che abbiamo già ricevuto delle clip art e creato dei personaggi.
+
+18
+00:01:00,714 --> 00:01:02,338
+Dobbiamo solo finire questa cosa.
+
+19
+00:01:02,338 --> 00:01:05,372
+Non vogliamo farne un progetto scientifico.
+
+20
+00:01:05,372 --> 00:01:08,936
+E c'è un sentimento perfettamente legittimo dietro queste cose.
+
+21
+00:01:08,936 --> 00:01:13,666
+Probabilmente hanno avuto brutte esperienze con ricerche che non erano molto
+
+22
+00:01:13,666 --> 00:01:18,059
+rilevanti dal punto di vista economico, che non erano state fatte bene, che forse erano importanti ricerche iniziali.
+
+23
+00:01:18,059 --> 00:01:22,182
+E sono un po' timidi con le armi, è quello che probabilmente tenderai a trovare.
+
+24
+00:01:22,182 --> 00:01:26,087
+Eppure, le statistiche non sono a nostro favore, se riteniamo che
+
+25
+00:01:26,087 --> 00:01:30,090
+la maggior parte degli sprechi avvenga perché non sappiamo abbastanza sull'utente.
+
+26
+00:01:30,090 --> 00:01:34,610
+Quindi, supponendo di condividere questa idea, dovremmo
+
+27
+00:01:34,610 --> 00:01:38,855
+lavorare quanto basta per assicurarci di sapere che qualcosa è importante per l'utente prima di spendere
+
+28
+00:01:38,855 --> 00:01:42,500
+geometricamente più tempo e denaro per integrarlo nel software.
+
+29
+00:01:42,500 --> 00:01:47,478
+Bene, parliamo un po' di più di questi metodi di ricerca
+
+30
+00:01:47,478 --> 00:01:49,659
+nell'ambito della progettazione continua.
+
+31
+00:01:49,659 --> 00:01:54,542
+Ne abbiamo parlato, ce ne sono tre principali, in realtà quello
+
+32
+00:01:54,542 --> 00:01:58,529
+di cui abbiamo parlato finora e quello su
+
+33
+00:01:58,529 --> 00:02:02,856
+cui ci siamo concentrati in questo corso in particolare è questo: come usciamo e facciamo interviste tematiche su un soggetto, le
+
+34
+00:02:02,856 --> 00:02:06,340
+esaminiamo e le facciamo.
+
+35
+00:02:06,340 --> 00:02:07,880
+Abbiamo chiesto loro, ad esempio,
+
+36
+00:02:07,880 --> 00:02:12,010
+quali sono le tre cose più difficili del completamento di queste riparazioni HVAC?
+
+37
+00:02:12,010 --> 00:02:13,970
+Non diciamo nient'altro, non lo diciamo a loro.
+
+38
+00:02:13,970 --> 00:02:16,679
+Non diremmo necessariamente che stiamo lavorando su un software e
+
+39
+00:02:16,679 --> 00:02:19,191
+vediamo cosa sentiamo, questo è lo strumento che state imparando a conoscere. Questo
+
+40
+00:02:19,191 --> 00:02:22,911
+è lo strumento che usiamo per questo e non te ne importa molto.
+
+41
+00:02:22,911 --> 00:02:24,631
+Puoi prenderti un pomeriggio, puoi prenderti un giorno.
+
+42
+00:02:24,631 --> 00:02:27,024
+Non deve essere uno sprint di una settimana.
+
+43
+00:02:27,024 --> 00:02:29,501
+E dovresti trattarla però come un'ipotesi.
+
+44
+00:02:29,501 --> 00:02:33,230
+Non è che ti crei una persona ed è come gettare fondamenta di cemento.
+
+45
+00:02:33,230 --> 00:02:36,667
+È una risorsa che risponde alle domande che avevi in quel momento.
+
+46
+00:02:36,667 --> 00:02:41,019
+Ed è perfettamente normale e perfettamente prevedibile che vi imbattiate in
+
+47
+00:02:41,019 --> 00:02:44,091
+una situazione in cui quella ricerca e i personaggi che avete
+
+48
+00:02:44,091 --> 00:02:48,451
+creato non rispondono alle domande che avete al momento e va bene.
+
+49
+00:02:48,451 --> 00:02:50,680
+È solo un segnale che dovresti andare a rinfrescarli.
+
+50
+00:02:50,680 --> 00:02:54,186
+Vai a cercare quelle risposte che ora sai di aver bisogno.
+
+51
+00:02:54,186 --> 00:02:58,072
+Ora, ricapitoliamo rapidamente con l'ipotesi della domanda che stiamo dicendo,
+
+52
+00:02:58,072 --> 00:03:00,540
+abbiamo prove che la persona lo voglia?
+
+53
+00:03:00,540 --> 00:03:03,980
+Come utilizziamo gli MVP e gli strumenti di lean startup per farlo.
+
+54
+00:03:03,980 --> 00:03:06,567
+È qualcosa su cui dedicheremo molto più tempo nel
+
+55
+00:03:06,567 --> 00:03:10,598
+prossimo corso sullo sviluppo basato sulle ipotesi di specializzazione e nel
+
+56
+00:03:10,598 --> 00:03:12,778
+corso successivo, sull'analisi agile.
+
+57
+00:03:12,778 --> 00:03:16,636
+Ma essenzialmente ciò che stiamo facendo è creare esperimenti in cui
+
+58
+00:03:16,636 --> 00:03:18,318
+all'utente viene data una scelta e
+
+59
+00:03:18,318 --> 00:03:22,396
+fa la scelta che gli interessa quella proposta. Tra
+
+60
+00:03:22,396 --> 00:03:25,182
+un secondo vi mostrerò un esempio e un controesempio.
+
+61
+00:03:25,182 --> 00:03:29,803
+E poi, finalmente, abbiamo questa ipotesi di usabilità in cui eseguiamo
+
+62
+00:03:29,803 --> 00:03:34,370
+test di usabilità su un singolo soggetto, senza preoccuparci del problema giusto.
+
+63
+00:03:34,370 --> 00:03:35,890
+Non siamo preoccupati per la domanda. Ci
+
+64
+00:03:35,890 --> 00:03:39,211
+concentriamo in particolare sulla risposta alla domanda se
+
+65
+00:03:39,211 --> 00:03:40,973
+l'utente può utilizzare questo software.
+
+66
+00:03:40,973 --> 00:03:44,753
+Nel corso della specializzazione imparerai a fare tutte queste cose
+
+67
+00:03:44,753 --> 00:03:48,473
+in un pomeriggio e potrai fare abbastanza pratica da poter semplicemente imparare e
+
+68
+00:03:48,473 --> 00:03:51,806
+fare abbastanza ricerche per rispondere alle tue domande.
+
+69
+00:03:51,806 --> 00:03:54,767
+E spero che vi sentirete a vostro agio con questa abitudine e
+
+70
+00:03:54,767 --> 00:03:59,479
+con l'idea che una buona ricerca di design e una buona scoperta dei clienti
+
+71
+00:03:59,479 --> 00:04:03,810
+non siano qualcosa che regga qualsiasi possibile domanda che potrebbe sorgere.
+
+72
+00:04:03,810 --> 00:04:07,608
+È una ricerca sufficiente per rispondere alle domande che ti interessano in
+
+73
+00:04:07,608 --> 00:04:08,140
+questo momento.
+
+74
+00:04:08,140 --> 00:04:11,040
+Più è troppo, meno è troppo poco.
+
+75
+00:04:11,040 --> 00:04:15,483
+Ecco una storia davvero interessante. Credo che Phillips tenesse un gruppo di discussione,
+
+76
+00:04:15,483 --> 00:04:19,591
+in cui c'erano dei giovani e guardate i loro nuovi modelli di boombox.
+
+77
+00:04:19,591 --> 00:04:23,217
+E ne avevano uno nuovo giallo che stavano pensando di realizzare e mi chiesero, ehi,
+
+78
+00:04:23,217 --> 00:04:25,340
+vi piace questo giallo?
+
+79
+00:04:25,340 --> 00:04:28,285
+E tutti hanno detto che ovviamente sì, sembra fantastico.
+
+80
+00:04:28,285 --> 00:04:31,289
+Ora avrò i miei 30 dollari per partecipare e
+
+81
+00:04:31,289 --> 00:04:35,306
+me ne andrò a casa a guardare quello che i giovani guardano in TV al giorno d'oggi.
+
+82
+00:04:35,306 --> 00:04:38,974
+Ma hanno scoperto che avevano offerto loro anche un boombox. Potevano
+
+83
+00:04:38,974 --> 00:04:42,951
+effettivamente prenderne uno uscendo, qualcosa di interessante e sapete cos'è successo?
+
+84
+00:04:44,340 --> 00:04:45,890
+Hanno preso tutti il boombox nero.
+
+85
+00:04:45,890 --> 00:04:47,215
+Allora, perché è così?
+
+86
+00:04:47,215 --> 00:04:50,131
+Erano loro, perché hanno mentito a questo moderatore?
+
+87
+00:04:50,131 --> 00:04:55,723
+Bene, questo è il motivo per cui quando esaminiamo questi diversi metodi di ricerca,
+
+88
+00:04:55,723 --> 00:05:00,250
+c'è una differenza tra ciò che facciamo qui e ciò che facciamo qui.
+
+89
+00:05:00,250 --> 00:05:04,040
+Se ci limitassimo a fare le interviste tematiche e potessimo chiedere al soggetto,
+
+90
+00:05:04,040 --> 00:05:07,830
+ora che comprendiamo i vostri problemi, vorreste acquistare uno di questi e
+
+91
+00:05:07,830 --> 00:05:09,054
+ottenere una risposta affidabile.
+
+92
+00:05:09,054 --> 00:05:12,230
+Sarebbe molto meglio, lo sarebbe davvero, ma non possiamo farlo.
+
+93
+00:05:12,230 --> 00:05:17,780
+Quindi questa specie di storia gialla su un boombox ci mostra perché dobbiamo fare quelle cose.
+
+94
+00:05:17,780 --> 00:05:22,717
+Quindi, considererei la tua ipotesi della domanda distinta dal materiale che
+
+95
+00:05:22,717 --> 00:05:26,073
+stai imparando ora con le interviste tematiche.
+
+96
+00:05:26,073 --> 00:05:27,932
+Più avanti, il corso si concentrerà su questo.
+
+97
+00:05:27,932 --> 00:05:32,223
+Ma un modo è che, vogliamo sempre inquadrare queste ipotesi sulla domanda in questo modo:
+
+98
+00:05:32,223 --> 00:05:36,271
+se facciamo qualcosa per la persona, questa risponderà in un certo modo.
+
+99
+00:05:36,271 --> 00:05:39,570
+E invece di limitarsi a chiederlo a loro, lo vorresti come un'ipotesi?
+
+100
+00:05:39,570 --> 00:05:42,001
+Dobbiamo offrire loro una vera scelta e
+
+101
+00:05:42,001 --> 00:05:44,564
+ciò potrebbe significare creare un Google AdWords e
+
+102
+00:05:44,564 --> 00:05:48,131
+vedere se qualcuno là fuori su Internet ci fa clic o meno.
+
+103
+00:05:48,131 --> 00:05:50,813
+In un contesto aziendale, potrebbe significare dire «ehi, beh,
+
+104
+00:05:50,813 --> 00:05:54,180
+se pensi che questo sia davvero importante, cosa ne pensi del pagamento anticipato per
+
+105
+00:05:54,180 --> 00:05:55,810
+un sacco di licenze o qualcosa del genere?
+
+106
+00:05:55,810 --> 00:05:59,762
+Ma ne sapremo di più nelle loro risorse alla fine, ovviamente, ma
+
+107
+00:05:59,762 --> 00:06:04,025
+è diverso dal lavoro che svolgiamo qui, in cui parliamo di argomenti anch'essi
+
+108
+00:06:04,025 --> 00:06:05,654
+diversi dal nostro lavoro.
+
+109
+00:06:05,654 --> 00:06:07,191
+Stiamo eseguendo test di usabilità, di
+
+110
+00:06:07,191 --> 00:06:10,340
+cui imparerai anche più avanti nella specializzazione.
+
+111
+00:06:14,483 --> 00:06:17,905
+Quindi la battuta finale è: imparate a concentrare la ricerca e a rispondere alle domande che
+
+112
+00:06:17,905 --> 00:06:21,807
+avete, riconoscete che, solo perché avete già fatto qualche ricerca in precedenza,
+
+113
+00:06:21,807 --> 00:06:22,728
+ciò non significa che risponderà a tutte le domande che vi porrete, e questo è normale.
+
+114
+00:06:22,728 --> 00:06:24,510
+E cercate di trovare il tempo per farlo.
+
+115
+00:06:24,510 --> 00:06:27,483
+Non è necessario che ci voglia molto tempo, soprattutto
+
+116
+00:06:27,483 --> 00:06:29,538
+quando ci si esercita di più a farlo.
+
+117
+00:06:29,538 --> 00:06:32,057
+E ovviamente un paio di risorse, se ne hai voglia,
+
+118
+00:06:32,057 --> 00:06:34,476
+voglio saperne di più adesso e va bene.
+
+119
+00:06:34,476 --> 00:06:39,192
+Uno, potete vedere qui il link a un discorso chiamato Just Enough Research di una donna di
+
+120
+00:06:39,192 --> 00:06:40,430
+nome Erika Hall.
+
+121
+00:06:40,430 --> 00:06:43,600
+È un discorso eccellente, essenzialmente su questo argomento.
+
+122
+00:06:43,600 --> 00:06:47,315
+E poi il secondo link è al manuale di scoperta dei clienti che ho
+
+123
+00:06:47,315 --> 00:06:48,041
+pubblicato.
+
+124
+00:06:48,041 --> 00:06:51,600
+Che contiene una specie di trucco, una serie di libri di cucina su come eseguire questi tre
+
+125
+00:06:51,600 --> 00:06:55,442
+diversi tipi di domande, a seconda della fase in cui vi trovate in quel
+
+126
+00:06:55,442 --> 00:06:57,861
+processo di progettazione continuo e delle domande che avete al momento.

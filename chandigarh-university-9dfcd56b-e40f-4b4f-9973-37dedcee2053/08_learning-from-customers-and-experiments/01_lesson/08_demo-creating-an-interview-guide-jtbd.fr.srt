@@ -1,0 +1,363 @@
+1
+00:00:00,408 --> 00:00:04,116
+Poursuivons avec ce guide d'entretien, nous allons examiner
+
+2
+00:00:04,116 --> 00:00:08,031
+quelques questions, spécifiquement liées à notre travail à accomplir, l'hypothèse.
+
+3
+00:00:08,031 --> 00:00:12,618
+Comme je l'ai mentionné, il n'y a pas de mal à ce qu'il y ait une certaine redondance dans ces questions,
+
+4
+00:00:12,618 --> 00:00:14,985
+surtout s'il s'agit d'une redondance logique.
+
+5
+00:00:14,985 --> 00:00:19,367
+Un sujet peut répondre à la même question, essentiellement la même,
+
+6
+00:00:19,367 --> 00:00:21,567
+différemment plus tard dans l'entretien.
+
+7
+00:00:21,567 --> 00:00:23,552
+Parce qu'il pense à des choses différentes,
+
+8
+00:00:23,552 --> 00:00:26,205
+peut-être qu'il comprend un peu mieux ce que vous recherchez.
+
+9
+00:00:26,205 --> 00:00:31,039
+De même, une question logiquement similaire posée d'une manière légèrement différente,
+
+10
+00:00:31,039 --> 00:00:33,578
+vous donnera parfois de meilleures réponses.
+
+11
+00:00:33,578 --> 00:00:36,017
+Parlons un peu plus précisément,
+
+12
+00:00:36,017 --> 00:00:39,818
+de la façon dont cela pourrait fonctionner avec certains des formulaires de questions que nous avons ici.
+
+13
+00:00:39,818 --> 00:00:43,023
+Voici donc un objectif général, une sorte de question de cadrage général pour
+
+14
+00:00:43,023 --> 00:00:43,971
+H-back in a hurry.
+
+15
+00:00:43,971 --> 00:00:49,888
+Si nous parlons à Trent le technicien,
+
+16
+00:00:49,888 --> 00:00:54,646
+nous pourrions lui demander, parlez-moi de votre processus pour
+
+17
+00:00:54,646 --> 00:00:59,417
+aller faire une réparation, comment vous y prenez-vous ?
+
+18
+00:00:59,417 --> 00:01:03,633
+Puis nous pourrions demander, si nous n'entendons pas parler de pièces de rechange, mais
+
+19
+00:01:03,633 --> 00:01:05,858
+nous voulons l'entendre à ce sujet.
+
+20
+00:01:05,858 --> 00:01:09,112
+Nous pourrions demander quelque chose comme,
+
+21
+00:01:09,112 --> 00:01:14,881
+comment gérez-vous la nécessité d'obtenir des pièces de rechange ?
+
+22
+00:01:14,881 --> 00:01:19,345
+Mais il est toujours préférable de commencer par quelque chose de plus général, et de se limiter à
+
+23
+00:01:19,345 --> 00:01:24,591
+des choses plus spécifiques, pour minimiser l'orientation du sujet, et idéalement l'éviter.
+
+24
+00:01:24,591 --> 00:01:29,579
+La question suivante porte sur la tension entre
+
+25
+00:01:29,579 --> 00:01:34,589
+les tâches à accomplir que nous avons identifiées avec eux et les alternatives existantes.
+
+26
+00:01:34,589 --> 00:01:41,560
+Nous pourrions donc leur demander ce qu'il y a de difficile dans l'exécution d'un travail.
+
+27
+00:01:41,560 --> 00:01:47,848
+Probablement la question la plus générale que nous pourrions poser,
+
+28
+00:01:47,848 --> 00:01:54,529
+ce qu'il y a de difficile à s'assurer que le client est heureux,
+
+29
+00:01:54,529 --> 00:02:01,480
+satisfait, ce qu'il y a de difficile à travailler avec le dispatching ?
+
+30
+00:02:01,480 --> 00:02:06,136
+Il se peut que vous n'ayez pas besoin de poser toutes ces questions à chaque entretien et
+
+31
+00:02:06,136 --> 00:02:07,863
+c'est tout à fait normal.
+
+32
+00:02:07,863 --> 00:02:11,626
+Certaines personnes sont très bavardes et vous donnent beaucoup d'informations,
+
+33
+00:02:11,626 --> 00:02:14,304
+pour d'autres, vous devez les faire patienter.
+
+34
+00:02:14,304 --> 00:02:16,997
+Avec de plus en plus de questions de ce type,
+
+35
+00:02:16,997 --> 00:02:20,962
+pour les aider à déballer ce qu'elles ont commencé à vous dire.
+
+36
+00:02:20,962 --> 00:02:24,847
+De même, vous pouvez sauter cette étape si vous avez quelqu'un
+
+37
+00:02:24,847 --> 00:02:28,255
+qui va de l'avant et donne volontairement ce genre d'informations :
+
+38
+00:02:28,255 --> 00:02:30,972
+c'est comme ça que je fais, mais cette partie est vraiment difficile.
+
+39
+00:02:30,972 --> 00:02:37,768
+Mais, là encore, nous nous restreignons, nous devenons plus spécifiques,
+
+40
+00:02:37,768 --> 00:02:41,957
+et une question ici pourrait être, eh bien, ok,
+
+41
+00:02:41,957 --> 00:02:48,661
+dites-moi quelles sont les cinq choses les plus difficiles à faire pour terminer une réparation ?
+
+42
+00:02:48,661 --> 00:02:52,278
+Quelles sont les cinq choses les plus difficiles lorsqu'il s'agit de travailler avec le dispatching,
+
+43
+00:02:52,278 --> 00:02:53,966
+lorsqu'il s'agit de satisfaire un client ?
+
+44
+00:02:53,966 --> 00:02:57,800
+Si nous leur demandons et qu'ils nous donnent une réponse générale comme, eh bien, je ne sais pas,
+
+45
+00:02:57,800 --> 00:03:01,595
+c'est juste que parfois le camion n'est pas réparé aussi bien que je l'aurais voulu ou autre.
+
+46
+00:03:01,595 --> 00:03:03,900
+Ensuite, vous pouvez leur demander ces cinq choses principales,
+
+47
+00:03:03,900 --> 00:03:08,011
+pour avoir l'idée que vous voulez leur donner un tas de choses différentes et encore une fois,
+
+48
+00:03:08,011 --> 00:03:10,715
+parfois la bonne question n'est pas sur cette liste.
+
+49
+00:03:10,715 --> 00:03:13,522
+Vous pouvez entendre quelque chose de leur part et leur demander de vous en dire plus, donc
+
+50
+00:03:13,522 --> 00:03:14,724
+l'important c'est ça.
+
+51
+00:03:14,724 --> 00:03:19,200
+Ce guide d'entretien vous aide à définir les contours de l'entretien, à ne pas passer à côté de certaines choses,
+
+52
+00:03:19,200 --> 00:03:22,619
+et à choisir la meilleure série de questions à poser à un sujet donné.
+
+53
+00:03:22,619 --> 00:03:26,215
+Il ne s'agit pas de poser toutes
+
+54
+00:03:26,215 --> 00:03:30,125
+ces questions dans l'ordre, afin d'obtenir des données comparatives.
+
+55
+00:03:30,125 --> 00:03:35,899
+Là encore, vous pouvez tout à fait ignorer cette question,
+
+56
+00:03:35,899 --> 00:03:40,197
+mais quelles sont les cinq principales choses que vous
+
+57
+00:03:40,197 --> 00:03:45,175
+aimeriez améliorer cette année en matière de réparations ?
+
+58
+00:03:45,175 --> 00:03:48,632
+Cela permet d'aborder, une fois encore, leur tension, leurs aspirations,
+
+59
+00:03:48,632 --> 00:03:52,592
+la tension entre la façon dont les choses sont et la façon dont ils aimeraient qu'elles soient sans les diriger.
+
+60
+00:03:52,592 --> 00:03:56,654
+Et ensuite, si vous êtes surpris de ne pas avoir entendu une certaine chose, vous pouvez demander,
+
+61
+00:03:56,654 --> 00:03:59,129
+pourquoi telle ou telle chose n'est pas sur votre liste,
+
+62
+00:03:59,129 --> 00:04:02,771
+j'ai entendu cela de la part d'autres sujets, est-ce une question suggestive ?
+
+63
+00:04:02,771 --> 00:04:04,653
+Oui, c'est une question très suggestive, mais ce n'est pas grave,
+
+64
+00:04:04,653 --> 00:04:06,692
+parce qu'elle se trouve à la fin du guide d'entretien.
+
+65
+00:04:06,692 --> 00:04:12,209
+Ainsi, elle ne biaise rien d'autre, vous avez déjà entendu ce sujet, donc
+
+66
+00:04:12,209 --> 00:04:17,365
+ce sont quelques idées sur la rédaction et l'utilisation d'un guide d'entretien avec de vrais sujets.
+
+67
+00:04:17,365 --> 00:04:20,138
+Un autre point est de savoir comment prendre des notes,
+
+68
+00:04:20,138 --> 00:04:21,792
+où le faites-vous personnellement ?
+
+69
+00:04:21,792 --> 00:04:24,716
+J'aime bien taper rapidement, je fais beaucoup de fautes de frappe et
+
+70
+00:04:24,716 --> 00:04:26,837
+je nettoie la transcription plus tard.
+
+71
+00:04:26,837 --> 00:04:30,530
+En fin de compte, le sujet ne vous en voudra pas de taper, dans la plupart des cas, c'est très bien,
+
+72
+00:04:30,530 --> 00:04:32,591
+certaines personnes enregistrent les entretiens.
+
+73
+00:04:32,591 --> 00:04:36,144
+Je trouve que ce qui se passe en pratique, même si vous pouvez envoyer ces
+
+74
+00:04:36,144 --> 00:04:40,116
+choses à des services de transcription généralement automatisés, et les faire transcrire, personne ne semble, que je n'ai jamais vu, avoir besoin d'une transcription.
+
+75
+00:04:40,116 --> 00:04:43,169
+Personne, parmi ceux avec qui j'ai travaillé, ne semble avoir le temps de revenir en arrière et
+
+76
+00:04:43,169 --> 00:04:45,164
+de faire quoi que ce soit avec ces transcriptions.
+
+77
+00:04:45,164 --> 00:04:48,199
+Personnellement, j'aime donc les écrire, un peu en désordre,
+
+78
+00:04:48,199 --> 00:04:50,326
+les nettoyer tout de suite après, et
+
+79
+00:04:50,326 --> 00:04:54,250
+surtout séparer les parties qui me semblent vraiment focales à ce moment-là.
+
+80
+00:04:54,250 --> 00:04:58,094
+Bien qu'il soit important de disposer d'une bonne transcription complète,
+
+81
+00:04:58,094 --> 00:05:02,067
+vous pourrez y revenir lorsque votre point de vue sur ce qui est important changera.
+
+82
+00:05:02,067 --> 00:05:05,935
+Enfin, si vous avez une deuxième personne qui vous accompagne et prend des notes,
+
+83
+00:05:05,935 --> 00:05:07,976
+c'est une chose formidable à faire.
+
+84
+00:05:07,976 --> 00:05:09,972
+Mais là encore, je m'assurerais de converger avec cette personne,
+
+85
+00:05:09,972 --> 00:05:11,181
+de vous assurer que vous comprenez ses notes.
+
+86
+00:05:11,181 --> 00:05:14,916
+Si c'est vous qui allez franchir les étapes suivantes pour rédiger le persona,
+
+87
+00:05:14,916 --> 00:05:15,902
+les tâches à accomplir.
+
+88
+00:05:15,902 --> 00:05:20,442
+Très bien, alors envisagez de sortir et de parler à certains sujets,
+
+89
+00:05:20,442 --> 00:05:23,709
+je pense que vous serez surpris de façon intéressante.
+
+90
+00:05:23,709 --> 00:05:28,121
+Et quoi qu'il en soit, bonne chance dans votre travail de création de meilleurs persona,
+
+91
+00:05:28,121 --> 00:05:30,044
+et d'hypothèses sur les tâches à accomplir.

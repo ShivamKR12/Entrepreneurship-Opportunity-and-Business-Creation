@@ -1,0 +1,751 @@
+1
+00:00:00,000 --> 00:00:02,475
+Wat is een vraaghypothese?
+
+2
+00:00:02,475 --> 00:00:03,540
+Waar past dat in
+
+3
+00:00:03,540 --> 00:00:06,195
+dit grotere plaatje van het exploiteren van een pijplijn met
+
+4
+00:00:06,195 --> 00:00:09,180
+hypothesegestuurde ontwikkeling? Hoe
+
+5
+00:00:09,180 --> 00:00:10,650
+verbetert dit werk de gezondheid
+
+6
+00:00:10,650 --> 00:00:12,255
+van uw pijplijn en uw resultaten?
+
+7
+00:00:12,255 --> 00:00:14,970
+Laten we daar eens naar kijken. Nu, als je net klaar bent,
+
+8
+00:00:14,970 --> 00:00:16,050
+als je bezig bent met de specialisatie,
+
+9
+00:00:16,050 --> 00:00:17,460
+je komt net van de
+
+10
+00:00:17,460 --> 00:00:18,870
+hypothesegestuurde ontwikkelingscursus,
+
+11
+00:00:18,870 --> 00:00:20,130
+dit zal een kleine recensie zijn,
+
+12
+00:00:20,130 --> 00:00:21,180
+maar dan gaan we ingaan op enkele
+
+13
+00:00:21,180 --> 00:00:22,440
+mooie nieuwe voorbeelden en een
+
+14
+00:00:22,440 --> 00:00:25,455
+diepere uitleg van de praktijk.
+
+15
+00:00:25,455 --> 00:00:28,710
+We hebben onze productpijplijn.
+
+16
+00:00:28,710 --> 00:00:30,330
+We bevinden ons op dit gebied van
+
+17
+00:00:30,330 --> 00:00:32,960
+continu ontwerp en we vragen ons af:
+
+18
+00:00:32,960 --> 00:00:34,790
+hoe kunnen we het deel van de
+
+19
+00:00:34,790 --> 00:00:36,830
+functies dat we uitbrengen dat waardevol is voor de gebruiker,
+
+20
+00:00:36,830 --> 00:00:38,630
+dat zeeniveau van betrokkenheid op
+
+21
+00:00:38,630 --> 00:00:40,880
+of boven ons doel, onze intentie, verbeteren?
+
+22
+00:00:40,880 --> 00:00:42,950
+In plaats van
+
+23
+00:00:42,950 --> 00:00:44,060
+deze hele pijplijn te doorlopen en
+
+24
+00:00:44,060 --> 00:00:45,335
+veel spullen te bouwen en vrij te geven,
+
+25
+00:00:45,335 --> 00:00:47,030
+proberen we vaak uit te zoeken hoe we
+
+26
+00:00:47,030 --> 00:00:49,280
+dit kunnen kortsluiten om verspilling tot een minimum te beperken.
+
+27
+00:00:49,280 --> 00:00:51,035
+Dat is waar we naar op zoek zijn met het
+
+28
+00:00:51,035 --> 00:00:53,480
+testen van de vraaghypothese en het werk
+
+29
+00:00:53,480 --> 00:00:56,180
+hierrond komt uit een boek van Eric Ries genaamd
+
+30
+00:00:56,180 --> 00:00:59,360
+Lean Startup en nu ook veel andere beoefenaars,
+
+31
+00:00:59,360 --> 00:01:01,220
+heeft de manier waarop
+
+32
+00:01:01,220 --> 00:01:03,425
+we innoveren, startups doen, echt veranderd.
+
+33
+00:01:03,425 --> 00:01:05,290
+Ik ga hier wat meer in detail op in.
+
+34
+00:01:05,290 --> 00:01:07,580
+Het idee is dat we
+
+35
+00:01:07,580 --> 00:01:09,950
+al
+
+36
+00:01:09,950 --> 00:01:11,490
+eerder een juiste probleemhypothese hebben getest en gedefinieerd.
+
+37
+00:01:11,490 --> 00:01:13,670
+We hebben een heel specifieke gebruiker in gedachten die we kunnen
+
+38
+00:01:13,670 --> 00:01:16,040
+screenen met een screeningsvraag zoals Trent
+
+39
+00:01:16,040 --> 00:01:19,820
+, de technicus, en we hebben een hypothese die moet worden gedaan,
+
+40
+00:01:19,820 --> 00:01:22,445
+een overzicht van wat er op de Trent A-lijst staat,
+
+41
+00:01:22,445 --> 00:01:24,530
+en waar is de spanning tussen
+
+42
+00:01:24,530 --> 00:01:26,540
+zijn bestaande taken die belangrijk voor
+
+43
+00:01:26,540 --> 00:01:28,490
+hem zijn en de huidige alternatieven,
+
+44
+00:01:28,490 --> 00:01:30,275
+iets dat we kunnen vaststellen
+
+45
+00:01:30,275 --> 00:01:32,240
+met kwalitatieve interviews,
+
+46
+00:01:32,240 --> 00:01:33,980
+maar waar we niet-toonaangevende vragen hebben gesteld
+
+47
+00:01:33,980 --> 00:01:36,175
+en we zien wat we vaak horen.
+
+48
+00:01:36,175 --> 00:01:39,470
+Hier zijn we overgegaan op dit idee van vraagtesten.
+
+49
+00:01:39,470 --> 00:01:41,000
+We vragen ons af of we
+
+50
+00:01:41,000 --> 00:01:43,730
+een voorstel hebben dat beter genoeg is dan
+
+51
+00:01:43,730 --> 00:01:45,530
+de huidige alternatieven om
+
+52
+00:01:45,530 --> 00:01:47,180
+dit werk
+
+53
+00:01:47,180 --> 00:01:48,560
+te doen, waarbij we actie zullen ondernemen van de kant van de gebruiker.
+
+54
+00:01:48,560 --> 00:01:49,910
+En het mooie van Lean Startup is dat
+
+55
+00:01:49,910 --> 00:01:51,260
+het ons een aantal manieren biedt om
+
+56
+00:01:51,260 --> 00:01:52,745
+dat te doen zonder
+
+57
+00:01:52,745 --> 00:01:54,725
+een heel groot product te hoeven bouwen.
+
+58
+00:01:54,725 --> 00:01:56,945
+Een manier om dit te bekijken,
+
+59
+00:01:56,945 --> 00:01:58,420
+wat volgens mij nuttig is,
+
+60
+00:01:58,420 --> 00:02:00,855
+is met BJ Fogg's Curve.
+
+61
+00:02:00,855 --> 00:02:04,080
+BJ Fogg is een faculteitslid van de Stanford Business School,
+
+62
+00:02:04,080 --> 00:02:06,140
+en hij heeft deze curve die
+
+63
+00:02:06,140 --> 00:02:08,540
+in feite zegt dat er een verband bestaat tussen
+
+64
+00:02:08,540 --> 00:02:13,010
+motivatie of het in feite omkaderen van vraag en bekwaamheid,
+
+65
+00:02:13,010 --> 00:02:14,720
+wat precies het tegenovergestelde is van bruikbaarheid.
+
+66
+00:02:14,720 --> 00:02:16,475
+Bekwaamheid is hoe gemakkelijk is iets,
+
+67
+00:02:16,475 --> 00:02:19,670
+gebruiksvriendelijkheid is hoe moeilijk is het?
+
+68
+00:02:19,670 --> 00:02:20,975
+Stel je een punt hierboven voor.
+
+69
+00:02:20,975 --> 00:02:23,360
+Dit is een remedie tegen kanker,
+
+70
+00:02:23,360 --> 00:02:24,500
+heel moeilijk om mee om te gaan,
+
+71
+00:02:24,500 --> 00:02:26,515
+maar je bent zeer gemotiveerd om het te krijgen,
+
+72
+00:02:26,515 --> 00:02:28,170
+en dit is een stukje kauwgom,
+
+73
+00:02:28,170 --> 00:02:30,275
+en wat dit ons vertelt is dat
+
+74
+00:02:30,275 --> 00:02:33,080
+deze twee dingen met elkaar samenhangen, maar ze zijn verschillend.
+
+75
+00:02:33,080 --> 00:02:35,510
+Wat daarbij nuttig is, is om na te denken
+
+76
+00:02:35,510 --> 00:02:38,030
+over hoe we deze zaken van elkaar kunnen scheiden, zodat
+
+77
+00:02:38,030 --> 00:02:40,670
+we het probleem niet met elkaar verwarren
+
+78
+00:02:42,230 --> 00:02:44,150
+, maar tegelijkertijd erkennen dat
+
+79
+00:02:44,150 --> 00:02:45,950
+gebruikers iets wel of niet doen als we naar buiten kijken en onze analyses in het veld analyseren.
+
+80
+00:02:45,950 --> 00:02:47,630
+Het wordt een combinatie van
+
+81
+00:02:47,630 --> 00:02:49,890
+vraag of motivatie en bekwaamheid.
+
+82
+00:02:49,890 --> 00:02:51,635
+In de praktijk zal ik echter zeggen dat
+
+83
+00:02:51,635 --> 00:02:54,485
+teams de neiging hebben om hier te ondertesten en hier opnieuw te testen,
+
+84
+00:02:54,485 --> 00:02:56,450
+dat zijn de praktische resultaten.
+
+85
+00:02:56,450 --> 00:02:59,195
+Met vraagtesten op deze manier
+
+86
+00:02:59,195 --> 00:03:00,620
+zeggen we in feite: OK,
+
+87
+00:03:00,620 --> 00:03:02,525
+we hebben een idee
+
+88
+00:03:02,525 --> 00:03:07,380
+dat een, in ons geval een gevalideerde probleemhypothese is,
+
+89
+00:03:07,380 --> 00:03:09,200
+en we hebben een vraaghypothese
+
+90
+00:03:09,200 --> 00:03:10,590
+die eenvoudig is:
+
+91
+00:03:10,590 --> 00:03:13,610
+als we deze app aanbieden aan Trent,
+
+92
+00:03:13,610 --> 00:03:16,175
+de technicus, laten we zeggen, dan zal hij
+
+93
+00:03:16,175 --> 00:03:18,840
+deze gebruiken en gebruiken om de meeste van zijn onderdelen te bestellen. Zo
+
+94
+00:03:18,840 --> 00:03:22,415
+eenvoudig is het, maar als je die intentie
+
+95
+00:03:22,415 --> 00:03:24,275
+op dat testbare forum verklaart, kom je
+
+96
+00:03:24,275 --> 00:03:26,605
+al een heel eind op deze praktijk,
+
+97
+00:03:26,605 --> 00:03:28,835
+en dan is dit het interessante deel,
+
+98
+00:03:28,835 --> 00:03:30,860
+het
+
+99
+00:03:30,860 --> 00:03:32,180
+MVP-product waar je misschien van gehoord hebt,
+
+100
+00:03:32,180 --> 00:03:33,770
+en het idee is dat het een middel is om de
+
+101
+00:03:33,770 --> 00:03:36,185
+vraag te testen, niet 1.0.
+
+102
+00:03:36,185 --> 00:03:38,560
+Dat is een groot verschil. [onhoorbaar] is één ding.
+
+103
+00:03:38,560 --> 00:03:40,910
+1.0 en MVP zijn in
+
+104
+00:03:40,910 --> 00:03:42,020
+zekere zin niet hetzelfde, het zijn tegenpolen, want
+
+105
+00:03:42,020 --> 00:03:43,310
+het hele idee bij een MVP is:
+
+106
+00:03:43,310 --> 00:03:45,830
+hoe kunnen we de vraag testen en deze valideren of
+
+107
+00:03:45,830 --> 00:03:48,470
+ongeldig maken zonder een hoop software te bouwen.
+
+108
+00:03:48,470 --> 00:03:50,570
+Dat is echt de praktijk, de
+
+109
+00:03:50,570 --> 00:03:52,735
+goede praktijk die we hiermee nastreven.
+
+110
+00:03:52,735 --> 00:03:55,880
+Hier zijn enkele archetypen van deze MVP's.
+
+111
+00:03:55,880 --> 00:03:58,130
+Dit zijn niet alle soorten MVP's,
+
+112
+00:03:58,130 --> 00:03:59,675
+en als je andere termen gebruikt
+
+113
+00:03:59,675 --> 00:04:01,625
+voor iets dat op elkaar lijkt, is dat prima.
+
+114
+00:04:01,625 --> 00:04:02,990
+Woorden zijn foutieve instrumenten,
+
+115
+00:04:02,990 --> 00:04:05,700
+maar deze zijn de moeite waard om te doen.
+
+116
+00:04:05,700 --> 00:04:08,145
+Smoke tests zijn je klassieke MVP.
+
+117
+00:04:08,145 --> 00:04:09,330
+Als we overwegen om
+
+118
+00:04:09,330 --> 00:04:13,095
+een carwash te maken in App Toss, Californië,
+
+119
+00:04:13,095 --> 00:04:16,100
+kunnen we advertenties plaatsen voor gebruikers die zoeken naar
+
+120
+00:04:16,100 --> 00:04:17,585
+carwash in dat gebied
+
+121
+00:04:17,585 --> 00:04:19,260
+en kijken of mensen doorklikken op onze wasstraat,
+
+122
+00:04:19,260 --> 00:04:21,185
+zodat we kunnen testen
+
+123
+00:04:21,185 --> 00:04:23,520
+of ze op zoek zijn naar een alternatief.
+
+124
+00:04:23,520 --> 00:04:25,910
+Dat geeft ons behoorlijk goed bruikbaar bewijs
+
+125
+00:04:25,910 --> 00:04:27,235
+om naar de volgende stap te gaan.
+
+126
+00:04:27,235 --> 00:04:30,050
+Ik zou zeggen dat de inferentiewaarde daar behoorlijk hoog is.
+
+127
+00:04:30,050 --> 00:04:31,490
+De waarnemingsdiepte
+
+128
+00:04:31,490 --> 00:04:32,935
+is echter vrij laag.
+
+129
+00:04:32,935 --> 00:04:34,210
+Waarom heeft iemand daarop geklikt?
+
+130
+00:04:34,210 --> 00:04:35,530
+Waarom heeft iemand daar niet op geklikt?
+
+131
+00:04:35,530 --> 00:04:36,730
+Ik weet er echt niet veel van.
+
+132
+00:04:36,730 --> 00:04:39,040
+We weten heel weinig over die gebruiker.
+
+133
+00:04:39,040 --> 00:04:40,390
+Er is iemand op het internet.
+
+134
+00:04:40,390 --> 00:04:41,935
+We weten niet echt veel.
+
+135
+00:04:41,935 --> 00:04:45,780
+Dit volgende patroon geeft ons nog veel meer observaties.
+
+136
+00:04:45,780 --> 00:04:47,840
+Hier kunnen we de gebruikerservaring creëren.
+
+137
+00:04:47,840 --> 00:04:49,340
+Bij HVAC in a Hurry
+
+138
+00:04:49,340 --> 00:04:50,915
+zou dit zoiets zijn als
+
+139
+00:04:50,915 --> 00:04:52,460
+de technici volgen
+
+140
+00:04:52,460 --> 00:04:53,600
+met een mobiele telefoon en gewoon zeggen: „
+
+141
+00:04:53,600 --> 00:04:55,115
+Hé, als je een onderdeel besteld wilt hebben,
+
+142
+00:04:55,115 --> 00:04:58,020
+doe ik er alles aan om het voor je te regelen.” Ik
+
+143
+00:04:58,020 --> 00:04:59,720
+geef je het antwoord, zorg ervoor dat de bestelling wordt gedaan,
+
+144
+00:04:59,720 --> 00:05:01,955
+en we zien gewoon hoe die ervaring is.
+
+145
+00:05:01,955 --> 00:05:03,245
+Wanneer hebben ze ons daarvoor nodig?
+
+146
+00:05:03,245 --> 00:05:04,970
+Wat doen ze op dat moment nog meer?
+
+147
+00:05:04,970 --> 00:05:06,870
+Welke andere vragen komen in dat proces naar voren?
+
+148
+00:05:06,870 --> 00:05:08,630
+Dit is een manier om meer te weten te komen over
+
+149
+00:05:08,630 --> 00:05:11,255
+de klantervaring voordat we dingen gaan bouwen,
+
+150
+00:05:11,255 --> 00:05:13,000
+een heel goed idee,
+
+151
+00:05:13,000 --> 00:05:15,905
+en het geeft ons een uitstekende diepgaande observatie.
+
+152
+00:05:15,905 --> 00:05:17,990
+De geldige gevolgtrekking is echter vrij laag.
+
+153
+00:05:17,990 --> 00:05:19,430
+Dit is echt een stuk verbeterd aan de
+
+154
+00:05:19,430 --> 00:05:21,575
+vraag, want hier zijn we dan met deze persoon.
+
+155
+00:05:21,575 --> 00:05:22,790
+Als we hen vragen: „Hé,
+
+156
+00:05:22,790 --> 00:05:24,335
+wilt u dat wij dit voor u doen,
+
+157
+00:05:24,335 --> 00:05:25,970
+dan zullen ze het waarschijnlijk gewoon ja zeggen,
+
+158
+00:05:25,970 --> 00:05:27,710
+om de onhandigheid van het onbekende te vermijden,
+
+159
+00:05:27,710 --> 00:05:29,980
+krijgen we een vals positief resultaat.
+
+160
+00:05:29,980 --> 00:05:33,260
+Tot slot is Wizard of Oz een patroon waarbij we
+
+161
+00:05:33,260 --> 00:05:35,750
+een interface bouwen die er echt uitziet,
+
+162
+00:05:35,750 --> 00:05:37,835
+maar dan doen we alsof de interactie erachter zit.
+
+163
+00:05:37,835 --> 00:05:40,070
+Als we bijvoorbeeld zeggen: „Hallo,
+
+164
+00:05:40,070 --> 00:05:42,050
+we gaan proberen een op tekst gebaseerde interface te gebruiken,
+
+165
+00:05:42,050 --> 00:05:44,345
+zodat technici een bot kunnen sms'en,
+
+166
+00:05:44,345 --> 00:05:45,665
+maar het is echt een echte persoon.
+
+167
+00:05:45,665 --> 00:05:48,270
+Dat is de tovenaar, en ze sms'en terug.
+
+168
+00:05:48,270 --> 00:05:50,330
+Technici kunnen vragen beantwoorden zoals:
+
+169
+00:05:50,330 --> 00:05:52,520
+hoeveel kost dit onderdeel en wanneer
+
+170
+00:05:52,520 --> 00:05:54,800
+kunnen we het krijgen, en de tekstbot,
+
+171
+00:05:54,800 --> 00:05:56,630
+de echte persoon zal naar hen terugsms'en.
+
+172
+00:05:56,630 --> 00:05:59,270
+Het is alsof we laten zien dat we in een conciërge
+
+173
+00:05:59,270 --> 00:06:00,620
+iets aan de gebruiker presenteren dat
+
+174
+00:06:00,620 --> 00:06:02,600
+eruitziet als een echt product.
+
+175
+00:06:02,600 --> 00:06:04,580
+Maar het werkt niet echt
+
+176
+00:06:04,580 --> 00:06:06,190
+als een tovenaar achter de schermen die het werk doet,
+
+177
+00:06:06,190 --> 00:06:08,870
+en dat is een andere goede manier om te testen op de vraag,
+
+178
+00:06:08,870 --> 00:06:10,010
+of om op zijn minst
+
+179
+00:06:10,010 --> 00:06:11,540
+de klantreis te begrijpen voordat
+
+180
+00:06:11,540 --> 00:06:13,720
+we eropuit gaan en daadwerkelijk dingen gaan bouwen.
+
+181
+00:06:13,720 --> 00:06:17,180
+Dat zijn de basisprincipes van wat we bedoelen met vraagtesten.
+
+182
+00:06:17,180 --> 00:06:19,190
+Hoe het past in het grotere plaatje
+
+183
+00:06:19,190 --> 00:06:20,510
+van hypothesegestuurde ontwikkeling
+
+184
+00:06:20,510 --> 00:06:22,040
+wanneer we het nodig hebben en
+
+185
+00:06:22,040 --> 00:06:24,050
+hoe goede praktijken er eigenlijk uitzien.
+
+186
+00:06:24,050 --> 00:06:25,250
+Nu gaan we
+
+187
+00:06:25,250 --> 00:06:26,600
+enkele specifieke voorbeelden bekijken van hoe je
+
+188
+00:06:26,600 --> 00:06:30,270
+dat kunt uitpakken en een aantal van deze experimenten daadwerkelijk kunt uitvoeren.

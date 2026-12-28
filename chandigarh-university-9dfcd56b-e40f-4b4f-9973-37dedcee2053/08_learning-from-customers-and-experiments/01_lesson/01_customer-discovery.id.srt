@@ -1,0 +1,1791 @@
+1
+00:00:10,040 --> 00:00:12,450
+Selamat datang di Modul 4
+
+2
+00:00:12,450 --> 00:00:14,805
+kewirausahaan, meletakkan fondasi.
+
+3
+00:00:14,805 --> 00:00:16,620
+Dalam Pelajaran 1, saya akan
+
+4
+00:00:16,620 --> 00:00:19,035
+berbicara tentang proses penemuan pelanggan.
+
+5
+00:00:19,035 --> 00:00:20,820
+Saya telah menyebutkan penemuan pelanggan
+
+6
+00:00:20,820 --> 00:00:22,500
+dalam beberapa pelajaran kami sebelumnya,
+
+7
+00:00:22,500 --> 00:00:24,660
+tetapi sekarang saya akan menggali topiknya.
+
+8
+00:00:24,660 --> 00:00:27,210
+Penemuan pelanggan sangat penting
+
+9
+00:00:27,210 --> 00:00:29,789
+karena ini adalah cara terbaik bagi pengusaha untuk menentukan
+
+10
+00:00:29,789 --> 00:00:31,800
+apakah mereka akan dapat mencapai
+
+11
+00:00:31,800 --> 00:00:34,820
+kecocokan pasar produk dan apakah model bisnis
+
+12
+00:00:34,820 --> 00:00:37,190
+mereka berpotensi layak sebelum mereka harus mulai menghabiskan
+
+13
+00:00:37,190 --> 00:00:38,765
+banyak uang untuk membangun produk
+
+14
+00:00:38,765 --> 00:00:40,505
+dan meluncurkan perusahaan.
+
+15
+00:00:40,505 --> 00:00:44,000
+Inilah cloud kata kami untuk pelajaran penemuan pelanggan ini.
+
+16
+00:00:44,000 --> 00:00:46,130
+Seperti yang Anda lihat, prosesnya adalah tentang
+
+17
+00:00:46,130 --> 00:00:48,350
+membuat asumsi tentang solusi yang
+
+18
+00:00:48,350 --> 00:00:50,855
+dibutuhkan pelanggan dan kemudian mencoba mengkonfirmasi
+
+19
+00:00:50,855 --> 00:00:53,725
+bahwa asumsi tersebut benar dengan bertanya kepada mereka.
+
+20
+00:00:53,725 --> 00:00:55,260
+Belum lama
+
+21
+00:00:55,260 --> 00:00:57,230
+ini kebijaksanaan konvensional tampaknya bahwa
+
+22
+00:00:57,230 --> 00:00:59,150
+cara terbaik untuk meluncurkan perusahaan startup
+
+23
+00:00:59,150 --> 00:01:00,785
+adalah dengan mendirikan di garasi Anda,
+
+24
+00:01:00,785 --> 00:01:03,155
+membangun prototipe saat Anda berada dalam mode siluman,
+
+25
+00:01:03,155 --> 00:01:06,170
+dan kemudian memperkenalkan solusi akhir Anda ke pasar.
+
+26
+00:01:06,170 --> 00:01:07,910
+Penemuan pelanggan benar-benar
+
+27
+00:01:07,910 --> 00:01:09,425
+kebalikan dari pendekatan itu.
+
+28
+00:01:09,425 --> 00:01:11,510
+Ini semua tentang berbicara dengan pelanggan
+
+29
+00:01:11,510 --> 00:01:13,865
+sebanyak yang Anda bisa untuk memastikan bahwa Anda
+
+30
+00:01:13,865 --> 00:01:16,370
+memahami kebutuhan mereka dan solusi yang
+
+31
+00:01:16,370 --> 00:01:19,775
+bersedia mereka beli sebelum Anda mulai membangun apa pun.
+
+32
+00:01:19,775 --> 00:01:21,620
+Jika Anda mengetahui bahwa sebagian besar
+
+33
+00:01:21,620 --> 00:01:22,970
+asumsi model bisnis
+
+34
+00:01:22,970 --> 00:01:24,620
+Anda benar, itu bagus.
+
+35
+00:01:24,620 --> 00:01:26,090
+Peluang Anda untuk
+
+36
+00:01:26,090 --> 00:01:29,125
+meluncurkan bisnis yang sukses jauh lebih tinggi daripada sebelumnya.
+
+37
+00:01:29,125 --> 00:01:30,860
+Jika Anda mengetahui bahwa sebagian besar
+
+38
+00:01:30,860 --> 00:01:32,270
+asumsi Anda salah,
+
+39
+00:01:32,270 --> 00:01:33,500
+Anda masih lebih baik.
+
+40
+00:01:33,500 --> 00:01:36,080
+Belum terlambat bagi Anda untuk mengubah produk Anda,
+
+41
+00:01:36,080 --> 00:01:38,150
+model pendapatan Anda, atau bagian lain dari
+
+42
+00:01:38,150 --> 00:01:41,060
+model bisnis dan memulai proses dari awal.
+
+43
+00:01:41,060 --> 00:01:43,130
+Sekarang, Anda semua harus
+
+44
+00:01:43,130 --> 00:01:45,470
+memahami bahwa startup bukanlah bisnis.
+
+45
+00:01:45,470 --> 00:01:47,720
+Ini adalah sekelompok orang yang
+
+46
+00:01:47,720 --> 00:01:50,120
+mencari model bisnis yang layak dan terukur.
+
+47
+00:01:50,120 --> 00:01:52,145
+Ini adalah konsep dasar
+
+48
+00:01:52,145 --> 00:01:54,815
+di balik pendekatan lean startup untuk kewirausahaan.
+
+49
+00:01:54,815 --> 00:01:58,085
+Pada awalnya Anda hanya memiliki sedikit fakta.
+
+50
+00:01:58,085 --> 00:02:00,320
+Yang Anda miliki hanyalah ide dan
+
+51
+00:02:00,320 --> 00:02:01,970
+asumsi yang Anda buat tentang bagaimana
+
+52
+00:02:01,970 --> 00:02:04,295
+mengubahnya menjadi bisnis yang layak.
+
+53
+00:02:04,295 --> 00:02:07,100
+Penemuan pelanggan didasarkan pada premis bahwa
+
+54
+00:02:07,100 --> 00:02:09,785
+alih-alih hanya membuat asumsi dan menjalankannya,
+
+55
+00:02:09,785 --> 00:02:11,780
+mereka perlu ditantang sebelum Anda
+
+56
+00:02:11,780 --> 00:02:14,225
+benar-benar siap untuk berkomitmen pada model bisnis.
+
+57
+00:02:14,225 --> 00:02:17,195
+Jika asumsi Anda divalidasi, itu bagus,
+
+58
+00:02:17,195 --> 00:02:19,010
+jika terbukti salah, Anda perlu membuat
+
+59
+00:02:19,010 --> 00:02:21,380
+perubahan pada model bisnis dan mencoba lagi.
+
+60
+00:02:21,380 --> 00:02:23,600
+Cara Anda memvalidasi atau menyangkal
+
+61
+00:02:23,600 --> 00:02:26,464
+asumsi Anda adalah dengan berbicara dengan pelanggan nyata,
+
+62
+00:02:26,464 --> 00:02:28,400
+Anda mendengarkan tanggapan mereka,
+
+63
+00:02:28,400 --> 00:02:30,345
+dan Anda mengamati perilaku mereka.
+
+64
+00:02:30,345 --> 00:02:33,080
+Anda dapat melakukan eksperimen dengan mengukur bagaimana
+
+65
+00:02:33,080 --> 00:02:34,100
+mereka bereaksi terhadap berbagai
+
+66
+00:02:34,100 --> 00:02:36,545
+strategi yang Anda pertimbangkan.
+
+67
+00:02:36,545 --> 00:02:39,925
+Asumsi yang Anda uji cukup penting.
+
+68
+00:02:39,925 --> 00:02:41,420
+Mereka termasuk asumsi tentang
+
+69
+00:02:41,420 --> 00:02:44,810
+proposisi nilai riil yang dicari
+
+70
+00:02:44,810 --> 00:02:47,915
+pelanggan, segmen pelanggan yang membutuhkan solusi,
+
+71
+00:02:47,915 --> 00:02:50,090
+saluran yang tersedia untuk Anda,
+
+72
+00:02:50,090 --> 00:02:51,740
+sifat hubungan yang
+
+73
+00:02:51,740 --> 00:02:53,255
+harus Anda miliki dengan pelanggan Anda,
+
+74
+00:02:53,255 --> 00:02:54,860
+dan model pendapatan yang akan
+
+75
+00:02:54,860 --> 00:02:57,275
+menangkap nilai terbesar untuk bisnis Anda.
+
+76
+00:02:59,090 --> 00:03:01,729
+Anda yang akrab dengan
+
+77
+00:03:01,729 --> 00:03:03,260
+model bisnis Canvas Alex Osterwalder,
+
+78
+00:03:03,260 --> 00:03:05,435
+akan mengenali bahwa semua
+
+79
+00:03:05,435 --> 00:03:07,475
+item ini berada di sisi kanan Canvas, sisi pelanggan yang menghadap.
+
+80
+00:03:07,475 --> 00:03:09,410
+Sekarang, Anda juga membuat
+
+81
+00:03:09,410 --> 00:03:11,720
+asumsi tentang sisi kiri Kanvas.
+
+82
+00:03:11,720 --> 00:03:12,830
+Tetapi cara Anda harus menguji
+
+83
+00:03:12,830 --> 00:03:15,065
+asumsi tersebut adalah dengan berbicara dengan mitra,
+
+84
+00:03:15,065 --> 00:03:18,245
+pemasok, dan lainnya, bukan pelanggan.
+
+85
+00:03:18,245 --> 00:03:21,680
+Saya sering menggunakan kata asumsi dalam pelajaran ini,
+
+86
+00:03:21,680 --> 00:03:24,440
+jika Anda mau, Anda bisa menyebutnya hipotesis.
+
+87
+00:03:24,440 --> 00:03:26,780
+Metode ilmiah adalah tentang
+
+88
+00:03:26,780 --> 00:03:28,490
+menciptakan hipotesis dan kemudian
+
+89
+00:03:28,490 --> 00:03:31,405
+melakukan percobaan untuk melihat apakah itu dapat dikonfirmasi.
+
+90
+00:03:31,405 --> 00:03:34,210
+Itu pada dasarnya apa yang kita lakukan di sini juga.
+
+91
+00:03:34,210 --> 00:03:37,220
+Seperti hipotesis, cara terbaik bagi Anda untuk
+
+92
+00:03:37,220 --> 00:03:38,450
+membuat asumsi adalah dalam bentuk
+
+93
+00:03:38,450 --> 00:03:40,610
+pernyataan, bukan pertanyaan.
+
+94
+00:03:40,610 --> 00:03:43,115
+Sebuah pertanyaan tidak dapat dibuktikan atau dibantah,
+
+95
+00:03:43,115 --> 00:03:44,480
+tetapi pernyataan dapat
+
+96
+00:03:44,480 --> 00:03:46,855
+ditentukan benar atau salah.
+
+97
+00:03:46,855 --> 00:03:49,265
+Asumsi macam apa yang saya bicarakan?
+
+98
+00:03:49,265 --> 00:03:50,930
+Saya akan memberi Anda daftar sebagai permulaan.
+
+99
+00:03:50,930 --> 00:03:52,700
+Saya pikir Anda akan setuju bahwa ini adalah
+
+100
+00:03:52,700 --> 00:03:54,620
+asumsi yang cukup penting jika
+
+101
+00:03:54,620 --> 00:03:56,405
+salah satu dari mereka ternyata tidak benar,
+
+102
+00:03:56,405 --> 00:03:58,655
+seluruh model bisnis Anda berisiko.
+
+103
+00:03:58,655 --> 00:04:01,155
+Anda dapat mengisi bagian yang kosong untuk diri sendiri.
+
+104
+00:04:01,155 --> 00:04:02,980
+Salah satu asumsi pertama adalah
+
+105
+00:04:02,980 --> 00:04:04,779
+tentang target pelanggan Anda.
+
+106
+00:04:04,779 --> 00:04:09,130
+Target pelanggan terbaik dari solusi saya kosong.
+
+107
+00:04:09,130 --> 00:04:11,830
+Anda harus mengisi bagian kosong dengan detail
+
+108
+00:04:11,830 --> 00:04:14,080
+sebanyak yang Anda bisa tentang siapa Anda pikir mereka,
+
+109
+00:04:14,080 --> 00:04:16,975
+apa kesamaan mereka, dan sebagainya.
+
+110
+00:04:16,975 --> 00:04:20,395
+Target pelanggan saya membutuhkan solusi untuk mengosongkan.
+
+111
+00:04:20,395 --> 00:04:22,960
+Ini akan menjadi deskripsi kebutuhan atau masalah,
+
+112
+00:04:22,960 --> 00:04:24,490
+betapa pentingnya itu dan
+
+113
+00:04:24,490 --> 00:04:27,145
+mengapa mereka akan membayar solusi untuk itu.
+
+114
+00:04:27,145 --> 00:04:32,160
+Solusi lain belum memuaskan karena kosong.
+
+115
+00:04:32,160 --> 00:04:33,820
+Di sini Anda akan menyatakan mengapa
+
+116
+00:04:33,820 --> 00:04:35,290
+Anda berpikir solusi Anda akan diterima oleh
+
+117
+00:04:35,290 --> 00:04:36,910
+pelanggan Anda dan mengapa Anda
+
+118
+00:04:36,910 --> 00:04:39,325
+berpikir Anda memiliki keunggulan kompetitif.
+
+119
+00:04:39,325 --> 00:04:43,815
+Pelanggan akan membeli solusi saya jika sudah termasuk blanko.
+
+120
+00:04:43,815 --> 00:04:46,430
+Ini akan mencakup manfaat utama yang perlu Anda
+
+121
+00:04:46,430 --> 00:04:47,690
+berikan dan
+
+122
+00:04:47,690 --> 00:04:50,465
+fitur-fitur utama yang perlu disertakan oleh solusi tersebut.
+
+123
+00:04:50,465 --> 00:04:52,970
+Berikut ini beberapa lagi. Mereka termasuk
+
+124
+00:04:52,970 --> 00:04:54,140
+asumsi yang Anda buat tentang
+
+125
+00:04:54,140 --> 00:04:56,050
+saluran pemasaran dan distribusi
+
+126
+00:04:56,050 --> 00:04:58,290
+yang akan efektif dalam menjangkau pelanggan Anda,
+
+127
+00:04:58,290 --> 00:05:00,770
+strategi penetapan harga yang akan bekerja untuk Anda,
+
+128
+00:05:00,770 --> 00:05:03,800
+sifat model pendapatan yang harus Anda terapkan,
+
+129
+00:05:03,800 --> 00:05:04,940
+dan risiko yang harus Anda
+
+130
+00:05:04,940 --> 00:05:07,415
+tangani agar bisnis berhasil.
+
+131
+00:05:07,415 --> 00:05:11,210
+Inilah manifesto penemuan pelanggan Steve Blank.
+
+132
+00:05:11,210 --> 00:05:14,900
+Tidak ada fakta di dalam gedung Anda, jadi keluarlah.
+
+133
+00:05:14,900 --> 00:05:18,200
+Anda perlu fakta untuk membuktikan atau menyangkal asumsi Anda.
+
+134
+00:05:18,200 --> 00:05:21,425
+Banyak dari fakta-fakta tersebut berada di tangan pelanggan Anda.
+
+135
+00:05:21,425 --> 00:05:23,690
+Anda harus keluar dari gedung dan berbicara dengan
+
+136
+00:05:23,690 --> 00:05:26,775
+pelanggan tersebut untuk mendapatkan fakta-fakta itu.
+
+137
+00:05:26,775 --> 00:05:30,295
+Penemuan pelanggan adalah proses yang harus dikelola.
+
+138
+00:05:30,295 --> 00:05:31,570
+Anda tidak hanya mewawancarai
+
+139
+00:05:31,570 --> 00:05:32,965
+pelanggan untuk itu.
+
+140
+00:05:32,965 --> 00:05:34,600
+Anda perlu menetapkan tujuan untuk
+
+141
+00:05:34,600 --> 00:05:37,615
+proses dan tetap fokus untuk mencapainya.
+
+142
+00:05:37,615 --> 00:05:39,625
+Salah satu tujuan Anda yang paling penting
+
+143
+00:05:39,625 --> 00:05:41,230
+adalah untuk mengkonfirmasi atau menyangkal
+
+144
+00:05:41,230 --> 00:05:42,550
+asumsi Anda tentang apa yang
+
+145
+00:05:42,550 --> 00:05:44,725
+diperlukan untuk mencapai kecocokan pasar produk.
+
+146
+00:05:44,725 --> 00:05:47,020
+Anda harus mengajukan pertanyaan yang tepat dari
+
+147
+00:05:47,020 --> 00:05:49,690
+pelanggan yang tepat untuk mencapai tujuan ini.
+
+148
+00:05:49,690 --> 00:05:52,480
+Tujuan lain adalah untuk memahami
+
+149
+00:05:52,480 --> 00:05:53,800
+fitur-fitur utama yang perlu
+
+150
+00:05:53,800 --> 00:05:55,585
+Anda miliki dalam produk Anda agar dapat diterima.
+
+151
+00:05:55,585 --> 00:05:58,045
+Anda akan mengajukan pertanyaan yang berbeda untuk ini.
+
+152
+00:05:58,045 --> 00:05:59,920
+Ada banyak tujuan lain yang
+
+153
+00:05:59,920 --> 00:06:01,870
+terkait dengan strategi go-to-market Anda.
+
+154
+00:06:01,870 --> 00:06:03,400
+Mereka termasuk mengkonfirmasi atau
+
+155
+00:06:03,400 --> 00:06:04,690
+menyangkal asumsi Anda tentang
+
+156
+00:06:04,690 --> 00:06:06,445
+cara terbaik untuk memasarkan harga
+
+157
+00:06:06,445 --> 00:06:08,935
+dan menjual produk dan layanan Anda.
+
+158
+00:06:08,935 --> 00:06:12,145
+Penemuan pelanggan bukanlah penjualan.
+
+159
+00:06:12,145 --> 00:06:14,395
+Tujuan Anda adalah untuk mendapatkan fakta yang Anda butuhkan,
+
+160
+00:06:14,395 --> 00:06:16,510
+bukan untuk membuat penjualan pada saat ini.
+
+161
+00:06:16,510 --> 00:06:18,130
+Penting bagi Anda untuk sepenuhnya
+
+162
+00:06:18,130 --> 00:06:20,185
+memahami kebutuhan pelanggan Anda
+
+163
+00:06:20,185 --> 00:06:21,640
+sebelum Anda meminta
+
+164
+00:06:21,640 --> 00:06:24,415
+reaksi mereka terhadap produk atau layanan Anda.
+
+165
+00:06:24,415 --> 00:06:26,620
+Prosesnya dimulai dengan mengidentifikasi
+
+166
+00:06:26,620 --> 00:06:29,200
+asumsi paling penting yang perlu Anda validasi.
+
+167
+00:06:29,200 --> 00:06:31,720
+Mari kita fokus pada segmen pelanggan terlebih dahulu.
+
+168
+00:06:31,720 --> 00:06:33,340
+Tuliskan asumsi yang Anda
+
+169
+00:06:33,340 --> 00:06:35,125
+buat tentang target pelanggan Anda.
+
+170
+00:06:35,125 --> 00:06:38,305
+Ini akan mencakup: siapa target pelanggan,
+
+171
+00:06:38,305 --> 00:06:40,150
+berapa banyak dari mereka yang ada,
+
+172
+00:06:40,150 --> 00:06:42,040
+mana dari mereka yang paling mungkin
+
+173
+00:06:42,040 --> 00:06:44,590
+menjadi pengadopsi awal, dan sebagainya.
+
+174
+00:06:44,590 --> 00:06:46,450
+Asumsi apa yang Anda buat
+
+175
+00:06:46,450 --> 00:06:48,775
+tentang pentingnya atau besarnya masalah?
+
+176
+00:06:48,775 --> 00:06:50,560
+Apakah itu benar-benar penting bagi mereka?
+
+177
+00:06:50,560 --> 00:06:52,420
+Apakah Anda pikir mereka menganggapnya sebagai
+
+178
+00:06:52,420 --> 00:06:54,850
+gigitan hiu atau gigitan nyamuk?
+
+179
+00:06:54,850 --> 00:06:57,790
+Apakah Anda pikir mereka akan menganggap produk Anda
+
+180
+00:06:57,790 --> 00:07:01,075
+sebagai kebutuhan untuk memiliki atau solusi yang bagus?
+
+181
+00:07:01,075 --> 00:07:02,830
+Menurut Anda, berapa banyak nilai yang
+
+182
+00:07:02,830 --> 00:07:05,125
+akan mereka tempatkan pada solusi Anda?
+
+183
+00:07:05,125 --> 00:07:07,660
+Sekali lagi, dokumentasikan asumsi Anda
+
+184
+00:07:07,660 --> 00:07:08,935
+sehingga Anda dapat mengujinya.
+
+185
+00:07:08,935 --> 00:07:10,990
+Mereka mungkin termasuk asumsi tentang
+
+186
+00:07:10,990 --> 00:07:14,770
+seberapa siap atau bersemangat pelanggan untuk membeli solusi baru,
+
+187
+00:07:14,770 --> 00:07:17,095
+fitur yang perlu mereka sertakan,
+
+188
+00:07:17,095 --> 00:07:19,060
+saluran yang akan bekerja paling baik bagi Anda untuk
+
+189
+00:07:19,060 --> 00:07:20,935
+membangun permintaan, menutup penjualan,
+
+190
+00:07:20,935 --> 00:07:23,079
+dan mengirimkan produk dan layanan Anda,
+
+191
+00:07:23,079 --> 00:07:24,910
+dan bagaimana keputusan pembelian
+
+192
+00:07:24,910 --> 00:07:27,145
+akan dibuat dan siapa yang memengaruhi mereka.
+
+193
+00:07:27,145 --> 00:07:29,335
+Berdasarkan asumsi kunci ini,
+
+194
+00:07:29,335 --> 00:07:31,390
+Anda dapat mulai membangun daftar pertanyaan yang
+
+195
+00:07:31,390 --> 00:07:34,195
+ingin Anda tanyakan dalam wawancara pelanggan.
+
+196
+00:07:34,195 --> 00:07:37,360
+Sekarang Anda perlu mendapatkan pelanggan untuk berbicara dengan Anda.
+
+197
+00:07:37,360 --> 00:07:39,565
+Seperti yang telah kita bahas dalam pelajaran sebelumnya,
+
+198
+00:07:39,565 --> 00:07:41,320
+kemungkinan Anda sudah mengenal
+
+199
+00:07:41,320 --> 00:07:43,995
+orang-orang yang tertarik dengan solusi Anda.
+
+200
+00:07:43,995 --> 00:07:45,540
+Itu karena pengalaman Anda dalam
+
+201
+00:07:45,540 --> 00:07:47,310
+industri Anda dan pemahaman Anda tentang
+
+202
+00:07:47,310 --> 00:07:49,020
+masalah mungkin telah membantu Anda
+
+203
+00:07:49,020 --> 00:07:51,350
+menemukan ide startup Anda di tempat pertama.
+
+204
+00:07:51,350 --> 00:07:53,410
+Namun, bukan ide bagus
+
+205
+00:07:53,410 --> 00:07:54,910
+untuk berbicara dengan terlalu banyak orang yang
+
+206
+00:07:54,910 --> 00:07:56,410
+sudah Anda kenal ketika Anda
+
+207
+00:07:56,410 --> 00:07:58,330
+melakukan wawancara penemuan pelanggan.
+
+208
+00:07:58,330 --> 00:08:00,610
+Anda tentu tidak dapat menempatkan banyak stok dalam
+
+209
+00:08:00,610 --> 00:08:01,930
+wawancara dengan orang-orang yang
+
+210
+00:08:01,930 --> 00:08:03,550
+Anda anggap sebagai teman dekat.
+
+211
+00:08:03,550 --> 00:08:05,440
+Kemungkinan besar respons yang Anda
+
+212
+00:08:05,440 --> 00:08:08,095
+dapatkan adalah apa yang mereka pikir ingin Anda dengar.
+
+213
+00:08:08,095 --> 00:08:10,120
+Untuk mendapatkan jawaban yang benar-benar objektif,
+
+214
+00:08:10,120 --> 00:08:12,700
+Anda perlu berbicara dengan orang-orang yang tidak mengenal Anda.
+
+215
+00:08:12,700 --> 00:08:16,600
+Tanyakan teman Anda dan kontak dekat untuk referensi.
+
+216
+00:08:16,600 --> 00:08:18,640
+Mereka mungkin dapat menghubungkan Anda dengan orang-orang
+
+217
+00:08:18,640 --> 00:08:21,010
+di industri yang belum Anda kenal.
+
+218
+00:08:21,010 --> 00:08:23,410
+Anda harus pergi ke tempat pelanggan Anda berada.
+
+219
+00:08:23,410 --> 00:08:25,600
+Mungkin ada konferensi, pameran dagang,
+
+220
+00:08:25,600 --> 00:08:28,210
+dan bahkan pertemuan industri yang dapat Anda hadiri di mana Anda
+
+221
+00:08:28,210 --> 00:08:31,285
+dapat menemukan banyak orang untuk diwawancarai pada saat yang sama.
+
+222
+00:08:31,285 --> 00:08:33,220
+Lantai pameran dagang itu sendiri
+
+223
+00:08:33,220 --> 00:08:35,245
+mungkin bukan tempat terbaik untuk melakukan wawancara,
+
+224
+00:08:35,245 --> 00:08:36,730
+tetapi Anda dapat membuat janji untuk
+
+225
+00:08:36,730 --> 00:08:39,115
+wawancara satu lawan satu di kemudian hari.
+
+226
+00:08:39,115 --> 00:08:43,314
+Jika Anda memulai bisnis yang dihadapi konsumen atau B2C,
+
+227
+00:08:43,314 --> 00:08:45,280
+mungkin ada banyak tempat di dekat
+
+228
+00:08:45,280 --> 00:08:47,770
+Anda di mana Anda dapat menemukan pelanggan potensial.
+
+229
+00:08:47,770 --> 00:08:50,755
+Anda mungkin ingin melakukan apa yang disebut menyergap orang asing.
+
+230
+00:08:50,755 --> 00:08:52,720
+Itu melibatkan mendekati orang ketika mereka berada dalam
+
+231
+00:08:52,720 --> 00:08:56,065
+situasi yang menunjukkan bahwa mereka mungkin pelanggan.
+
+232
+00:08:56,065 --> 00:08:57,670
+Ini bisa termasuk memperkenalkan
+
+233
+00:08:57,670 --> 00:08:58,990
+diri saat Anda mengantri
+
+234
+00:08:58,990 --> 00:09:00,370
+di kedai kopi dan
+
+235
+00:09:00,370 --> 00:09:02,020
+meminta beberapa menit dari waktu mereka.
+
+236
+00:09:02,020 --> 00:09:04,300
+Mungkin lebih baik untuk memperkenalkan diri kepada orang-orang
+
+237
+00:09:04,300 --> 00:09:06,580
+ketika mereka berada di tempat parkir toko perangkat keras,
+
+238
+00:09:06,580 --> 00:09:08,830
+atau bahkan ketika mereka berada di dalam toko melihat
+
+239
+00:09:08,830 --> 00:09:11,665
+produk pesaing Anda di rak.
+
+240
+00:09:11,665 --> 00:09:13,780
+Anda akan terkejut betapa membantu
+
+241
+00:09:13,780 --> 00:09:16,345
+beberapa orang ketika Anda meminta nasihat mereka.
+
+242
+00:09:16,345 --> 00:09:19,375
+Apa yang tidak disukai orang adalah promosi penjualan yang tidak diminta,
+
+243
+00:09:19,375 --> 00:09:21,835
+jadi ingatlah bahwa Anda belum mencoba menjual apa pun.
+
+244
+00:09:21,835 --> 00:09:23,890
+Mintalah saran mereka saja
+
+245
+00:09:23,890 --> 00:09:25,360
+dan Anda lebih cenderung membuat
+
+246
+00:09:25,360 --> 00:09:27,160
+mereka setuju untuk berbicara dengan Anda.
+
+247
+00:09:27,160 --> 00:09:28,765
+Jika Anda seorang siswa,
+
+248
+00:09:28,765 --> 00:09:31,180
+karena semua orang yang mengikuti kelas ini tentu saja,
+
+249
+00:09:31,180 --> 00:09:33,085
+Anda memiliki kartu tambahan yang dapat Anda mainkan.
+
+250
+00:09:33,085 --> 00:09:34,420
+Beri tahu mereka bahwa Anda seorang siswa
+
+251
+00:09:34,420 --> 00:09:35,830
+yang mengerjakan proyek kelas.
+
+252
+00:09:35,830 --> 00:09:38,380
+Orang suka memberi nasihat kepada siswa.
+
+253
+00:09:38,380 --> 00:09:40,810
+Gunakan jaringan yang Anda miliki
+
+254
+00:09:40,810 --> 00:09:42,805
+untuk menemukan mata pelajaran wawancara potensial,
+
+255
+00:09:42,805 --> 00:09:44,815
+termasuk jaringan alumni sekolah Anda,
+
+256
+00:09:44,815 --> 00:09:47,005
+jika Anda seorang siswa atau tawas.
+
+257
+00:09:47,005 --> 00:09:49,510
+LinkedIn, Facebook, dan grup media sosial lainnya
+
+258
+00:09:49,510 --> 00:09:51,010
+juga dapat bekerja untuk Anda.
+
+259
+00:09:51,010 --> 00:09:53,200
+Jika Anda meluncurkan perusahaan B2B
+
+260
+00:09:53,200 --> 00:09:54,925
+dan Anda perlu berbicara dengan eksekutif,
+
+261
+00:09:54,925 --> 00:09:56,410
+Anda mungkin harus berurusan dengan penjaga
+
+262
+00:09:56,410 --> 00:09:58,630
+gerbang di banyak bisnis.
+
+263
+00:09:58,630 --> 00:10:01,150
+Penjaga gerbang mungkin asisten eksekutif
+
+264
+00:10:01,150 --> 00:10:03,970
+atau penjadwal untuk CEO atau kepala departemen.
+
+265
+00:10:03,970 --> 00:10:06,700
+Mintalah orang itu untuk menghubungkan Anda dengan orang-orang yang
+
+266
+00:10:06,700 --> 00:10:08,350
+bertanggung jawab atas berbagai
+
+267
+00:10:08,350 --> 00:10:09,625
+bidang fungsional dalam perusahaan,
+
+268
+00:10:09,625 --> 00:10:11,575
+jika Anda belum tahu siapa mereka.
+
+269
+00:10:11,575 --> 00:10:14,110
+Anda lebih mungkin untuk mendapatkan panggilan Anda kembali jika
+
+270
+00:10:14,110 --> 00:10:16,960
+Anda dapat mengatakan bahwa asisten eksekutif merujuk Anda.
+
+271
+00:10:16,960 --> 00:10:19,255
+Sekarang, inilah saran lain untuk Anda.
+
+272
+00:10:19,255 --> 00:10:21,550
+Sangat mungkin bahwa beberapa orang yang
+
+273
+00:10:21,550 --> 00:10:23,020
+ingin Anda wawancarai akan ingin
+
+274
+00:10:23,020 --> 00:10:25,000
+memeriksa Anda sebelum mereka menyetujui rapat.
+
+275
+00:10:25,000 --> 00:10:26,784
+Mereka akan mencari saya di LinkedIn,
+
+276
+00:10:26,784 --> 00:10:28,630
+jadi pastikan profil Anda terkini dan
+
+277
+00:10:28,630 --> 00:10:30,895
+katakan apa yang Anda inginkan tentang startup Anda.
+
+278
+00:10:30,895 --> 00:10:32,425
+Mereka tidak akan berhenti di situ.
+
+279
+00:10:32,425 --> 00:10:34,810
+Mereka akan ingin memeriksa situs web bisnis Anda.
+
+280
+00:10:34,810 --> 00:10:36,220
+Itu alasan bagus bagi Anda untuk mendapatkan
+
+281
+00:10:36,220 --> 00:10:38,020
+situs web atau
+
+282
+00:10:38,020 --> 00:10:40,090
+halaman arahan yang terlihat profesional setidaknya disiapkan.
+
+283
+00:10:40,090 --> 00:10:42,835
+Beri mereka URL sehingga mereka dapat menemukannya.
+
+284
+00:10:42,835 --> 00:10:44,560
+Itu tidak harus mengatakan terlalu banyak,
+
+285
+00:10:44,560 --> 00:10:47,365
+tetapi itu harus cukup untuk menunjukkan kepada mereka bahwa Anda sah.
+
+286
+00:10:47,365 --> 00:10:49,240
+Setelah Anda berada dalam sebuah wawancara,
+
+287
+00:10:49,240 --> 00:10:50,845
+pertanyaan apa yang harus Anda tanyakan?
+
+288
+00:10:50,845 --> 00:10:51,820
+Anda ingin memastikan bahwa
+
+289
+00:10:51,820 --> 00:10:53,340
+umpan balik yang Anda dapatkan berharga,
+
+290
+00:10:53,340 --> 00:10:54,890
+sesuatu yang dapat Anda lakukan.
+
+291
+00:10:54,890 --> 00:10:56,780
+Apa pendapat Anda tentang produk saya
+
+292
+00:10:56,780 --> 00:10:58,595
+bukanlah pertanyaan yang harus Anda pimpin.
+
+293
+00:10:58,595 --> 00:11:00,175
+Satu-satunya yang lebih buruk adalah,
+
+294
+00:11:00,175 --> 00:11:03,325
+apa pendapat Anda tentang produk saya, ibu?
+
+295
+00:11:03,325 --> 00:11:05,350
+Mulailah dengan menjelaskan tujuan
+
+296
+00:11:05,350 --> 00:11:06,700
+pertemuan atau wawancara,
+
+297
+00:11:06,700 --> 00:11:08,680
+dan minta mereka menggunakan kata-kata mereka sendiri
+
+298
+00:11:08,680 --> 00:11:10,990
+untuk menggambarkan masalah yang Anda minati.
+
+299
+00:11:10,990 --> 00:11:12,310
+Anda mungkin menemukan bahwa ada
+
+300
+00:11:12,310 --> 00:11:14,740
+masalah terkait yang tidak Anda pikirkan.
+
+301
+00:11:14,740 --> 00:11:18,205
+Berikut adalah beberapa contoh dari beberapa pertanyaan terbuka.
+
+302
+00:11:18,205 --> 00:11:21,295
+Bagaimana masalah ini memengaruhi Anda atau bisnis Anda?
+
+303
+00:11:21,295 --> 00:11:23,560
+Jawaban atas pertanyaan ini dapat memberi tahu Anda banyak tentang
+
+304
+00:11:23,560 --> 00:11:25,945
+seberapa besar mereka peduli tentang menemukan solusi,
+
+305
+00:11:25,945 --> 00:11:28,585
+dan berapa banyak mereka mungkin bersedia membayar untuk menyelesaikannya.
+
+306
+00:11:28,585 --> 00:11:31,825
+Seberapa sering atau kapan Anda memiliki masalah?
+
+307
+00:11:31,825 --> 00:11:33,415
+Ini akan memberi Anda beberapa wawasan tentang
+
+308
+00:11:33,415 --> 00:11:34,990
+kapan dan di mana Anda harus menjangkau mereka
+
+309
+00:11:34,990 --> 00:11:36,940
+melalui saluran pemasaran Anda sehingga
+
+310
+00:11:36,940 --> 00:11:39,790
+Anda dapat menangkap mereka ketika mereka siap untuk membeli.
+
+311
+00:11:39,790 --> 00:11:41,980
+Bagaimana Anda membandingkan solusi ini
+
+312
+00:11:41,980 --> 00:11:43,570
+dengan solusi potensial lainnya?
+
+313
+00:11:43,570 --> 00:11:45,610
+Ini akan memberi Anda ide bagus tentang bagaimana Anda dapat
+
+314
+00:11:45,610 --> 00:11:46,870
+membedakan produk Anda
+
+315
+00:11:46,870 --> 00:11:49,105
+dari produk pesaing Anda.
+
+316
+00:11:49,105 --> 00:11:51,685
+Seberapa penting masalahnya?
+
+317
+00:11:51,685 --> 00:11:54,145
+Berapa biaya masalah perusahaan Anda,
+
+318
+00:11:54,145 --> 00:11:57,160
+dan berapa banyak yang telah Anda anggarkan untuk menemukan solusi?
+
+319
+00:11:57,160 --> 00:11:58,510
+Pertanyaan-pertanyaan ini akan membantu Anda
+
+320
+00:11:58,510 --> 00:12:00,655
+mulai membuat keputusan harga.
+
+321
+00:12:00,655 --> 00:12:02,650
+Fitur apa yang diperlukan
+
+322
+00:12:02,650 --> 00:12:04,345
+agar solusi bekerja untuk Anda?
+
+323
+00:12:04,345 --> 00:12:06,550
+Jawaban untuk yang satu ini akan membantu Anda menentukan apa yang
+
+324
+00:12:06,550 --> 00:12:08,905
+Anda lakukan dan tidak perlu miliki di MVP Anda,
+
+325
+00:12:08,905 --> 00:12:12,005
+dan dalam versi 1.0 produk Anda.
+
+326
+00:12:12,005 --> 00:12:14,490
+Di mana dan bagaimana Anda berharap untuk
+
+327
+00:12:14,490 --> 00:12:16,470
+membeli solusi untuk masalah ini?
+
+328
+00:12:16,470 --> 00:12:17,670
+Ini akan membantu Anda mengetahui
+
+329
+00:12:17,670 --> 00:12:18,870
+saluran penjualan yang perlu Anda
+
+330
+00:12:18,870 --> 00:12:20,565
+gunakan dan model pendapatan
+
+331
+00:12:20,565 --> 00:12:22,595
+yang paling dapat diterima.
+
+332
+00:12:22,595 --> 00:12:25,645
+Siapa yang harus terlibat dalam keputusan pembelian?
+
+333
+00:12:25,645 --> 00:12:27,340
+Ini akan memberi tahu
+
+334
+00:12:27,340 --> 00:12:29,200
+Anda seberapa kompleks proses penjualan Anda,
+
+335
+00:12:29,200 --> 00:12:32,650
+dan apakah pengguna akhir Anda benar-benar pelanggan Anda atau tidak.
+
+336
+00:12:32,650 --> 00:12:34,810
+Apa lagi yang harus aku tanyakan padamu?
+
+337
+00:12:34,810 --> 00:12:36,250
+Pertanyaan ini mungkin mengungkap
+
+338
+00:12:36,250 --> 00:12:37,840
+beberapa masalah penting yang belum Anda
+
+339
+00:12:37,840 --> 00:12:39,340
+pertimbangkan yang dapat menyebabkan
+
+340
+00:12:39,340 --> 00:12:41,140
+masalah dan peluang.
+
+341
+00:12:41,140 --> 00:12:44,320
+Ini juga akan membantu Anda merencanakan wawancara berikutnya.
+
+342
+00:12:44,320 --> 00:12:46,480
+Berikut adalah beberapa saran tentang cara mendapatkan
+
+343
+00:12:46,480 --> 00:12:47,950
+hasil maksimal dari wawancara Anda.
+
+344
+00:12:47,950 --> 00:12:50,965
+Pertama, pertemuan tatap muka, satu lawan satu adalah yang terbaik.
+
+345
+00:12:50,965 --> 00:12:52,360
+Pertemuan virtual lebih baik daripada
+
+346
+00:12:52,360 --> 00:12:54,370
+tidak sama sekali dan kita semua tahu bagaimana memilikinya sekarang.
+
+347
+00:12:54,370 --> 00:12:56,170
+Namun, sulit untuk membaca
+
+348
+00:12:56,170 --> 00:12:58,945
+bahasa tubuh pelanggan melalui webcam mereka.
+
+349
+00:12:58,945 --> 00:13:01,390
+Pertemuan kelompok bisa menjadi masalah.
+
+350
+00:13:01,390 --> 00:13:04,120
+Mereka membuatnya terlalu mudah bagi satu orang untuk mendominasi
+
+351
+00:13:04,120 --> 00:13:05,830
+percakapan sementara orang lain
+
+352
+00:13:05,830 --> 00:13:08,065
+mengangguk dan setuju dengan apa yang dikatakan pemimpin.
+
+353
+00:13:08,065 --> 00:13:10,630
+Ini terutama benar jika grup tersebut mencakup orang-orang yang
+
+354
+00:13:10,630 --> 00:13:13,585
+bekerja untuk perusahaan yang sama dan salah satunya adalah bos.
+
+355
+00:13:13,585 --> 00:13:16,150
+Ajukan pertanyaan terbuka dan minta mereka untuk
+
+356
+00:13:16,150 --> 00:13:18,445
+berbagi cerita tentang pengalaman mereka.
+
+357
+00:13:18,445 --> 00:13:20,200
+Jawaban mereka akan memberi Anda
+
+358
+00:13:20,200 --> 00:13:21,760
+lebih banyak informasi daripada apa yang
+
+359
+00:13:21,760 --> 00:13:24,205
+bisa Anda peroleh dengan cepat ya atau tidak.
+
+360
+00:13:24,205 --> 00:13:27,265
+Dengarkan dengan seksama dan amati bahasa tubuh mereka.
+
+361
+00:13:27,265 --> 00:13:29,020
+Jika memungkinkan, akan
+
+362
+00:13:29,020 --> 00:13:30,640
+sangat membantu jika seseorang bersama Anda membuat
+
+363
+00:13:30,640 --> 00:13:31,990
+catatan sehingga Anda dapat tetap
+
+364
+00:13:31,990 --> 00:13:34,765
+fokus pada interaksi Anda dengan pelanggan.
+
+365
+00:13:34,765 --> 00:13:38,170
+Ingat bahwa penemuan pelanggan bukanlah penjualan.
+
+366
+00:13:38,170 --> 00:13:40,000
+Jangan menjelaskan solusi Anda terlalu
+
+367
+00:13:40,000 --> 00:13:43,445
+cepat dan jangan mengubah rapat menjadi promosi penjualan.
+
+368
+00:13:43,445 --> 00:13:45,675
+Di akhir pertemuan,
+
+369
+00:13:45,675 --> 00:13:47,760
+ingatlah untuk bertanya apakah ada hal lain yang
+
+370
+00:13:47,760 --> 00:13:50,550
+ingin mereka bagikan yang belum Anda tanyakan,
+
+371
+00:13:50,550 --> 00:13:53,390
+dan lihat apakah Anda bisa meminta mereka untuk merujuk Anda ke orang lain.
+
+372
+00:13:53,390 --> 00:13:55,420
+Saya ingin mengatakan beberapa kata
+
+373
+00:13:55,420 --> 00:13:57,835
+tentang produk minimum yang layak atau MVP Anda.
+
+374
+00:13:57,835 --> 00:13:59,110
+Seperti yang telah saya sebutkan sebelumnya,
+
+375
+00:13:59,110 --> 00:14:01,240
+ini adalah versi paling sederhana dan paling dasar
+
+376
+00:14:01,240 --> 00:14:03,445
+dari produk atau layanan yang dapat Anda berikan.
+
+377
+00:14:03,445 --> 00:14:07,090
+Tujuannya adalah untuk menunjukkan nilai yang cukup kepada pelanggan
+
+378
+00:14:07,090 --> 00:14:08,680
+sehingga mereka dapat memutuskan apakah mereka
+
+379
+00:14:08,680 --> 00:14:10,975
+akan menggunakannya atau tidak dan mudah-mudahan membayarnya.
+
+380
+00:14:10,975 --> 00:14:13,330
+Ini adalah cara untuk mendapatkan umpan balik awal dari
+
+381
+00:14:13,330 --> 00:14:14,950
+pelanggan untuk memandu Anda
+
+382
+00:14:14,950 --> 00:14:17,185
+dalam pengembangan produk masa depan Anda.
+
+383
+00:14:17,185 --> 00:14:19,270
+Ini mungkin bukan produk sama sekali.
+
+384
+00:14:19,270 --> 00:14:20,530
+Produk minimum yang layak untuk
+
+385
+00:14:20,530 --> 00:14:22,120
+Dropbox adalah video yang
+
+386
+00:14:22,120 --> 00:14:23,500
+dapat ditonton orang dan tombol yang dapat mereka
+
+387
+00:14:23,500 --> 00:14:25,795
+klik untuk mengatakan bahwa mereka tertarik.
+
+388
+00:14:25,795 --> 00:14:29,050
+Sekali lagi, jangan berikan solusi Anda sampai Anda
+
+389
+00:14:29,050 --> 00:14:31,870
+memahami solusi yang benar-benar mereka butuhkan.
+
+390
+00:14:31,870 --> 00:14:33,820
+Setelah Anda mencapai titik
+
+391
+00:14:33,820 --> 00:14:36,010
+itu, akan sangat berharga untuk menggunakan MVP Anda
+
+392
+00:14:36,010 --> 00:14:38,500
+selama penemuan pelanggan untuk menunjukkan
+
+393
+00:14:38,500 --> 00:14:41,260
+solusi yang Anda bangun dan membuat pelanggan
+
+394
+00:14:41,260 --> 00:14:44,695
+memberikan umpan balik tentang apa yang berhasil dan apa yang tidak untuk mereka.
+
+395
+00:14:44,695 --> 00:14:47,679
+Setelah pelanggan mulai berinteraksi dengan MVP Anda,
+
+396
+00:14:47,679 --> 00:14:49,390
+mungkin sulit untuk membuat mereka mengembalikan
+
+397
+00:14:49,390 --> 00:14:51,760
+fokus mereka ke masalah itu sendiri.
+
+398
+00:14:51,760 --> 00:14:53,830
+Beri tahu pelanggan bahwa Anda
+
+399
+00:14:53,830 --> 00:14:55,495
+ingin mereka memberikan umpan balik yang jujur.
+
+400
+00:14:55,495 --> 00:14:57,475
+Tidak perlu bagi mereka untuk bersikap sopan.
+
+401
+00:14:57,475 --> 00:15:00,145
+Jika mereka memberi tahu Anda bahwa mereka menyukai produk Anda,
+
+402
+00:15:00,145 --> 00:15:02,335
+jangan hanya berasumsi bahwa mereka bersedia membeli.
+
+403
+00:15:02,335 --> 00:15:04,150
+Ada perbedaan besar antara menyukai
+
+404
+00:15:04,150 --> 00:15:06,310
+produk dan bersedia membayarnya.
+
+405
+00:15:06,310 --> 00:15:08,200
+Hanya setelah Anda cukup yakin
+
+406
+00:15:08,200 --> 00:15:10,030
+bahwa solusi Anda akan memenuhi kebutuhan mereka,
+
+407
+00:15:10,030 --> 00:15:11,380
+haruskah Anda bertanya kepada
+
+408
+00:15:11,380 --> 00:15:12,940
+mereka apakah itu sesuatu yang bersedia mereka bayar.
+
+409
+00:15:12,940 --> 00:15:16,480
+Jika mereka mengatakan tidak, pastikan Anda mengerti mengapa tidak.
+
+410
+00:15:16,480 --> 00:15:19,150
+Jika mereka mengatakan ya, Anda masih belum selesai,
+
+411
+00:15:19,150 --> 00:15:20,950
+Anda harus bertanya proses apa yang
+
+412
+00:15:20,950 --> 00:15:23,110
+harus mereka lalui untuk mendapatkan pembelian disetujui,
+
+413
+00:15:23,110 --> 00:15:25,914
+model harga dan pendapatan apa yang dapat diterima,
+
+414
+00:15:25,914 --> 00:15:29,120
+dan saluran apa yang masuk akal bagi mereka.
+
+415
+00:15:29,120 --> 00:15:31,515
+Setelah Anda berbicara dengan beberapa pelanggan,
+
+416
+00:15:31,515 --> 00:15:32,820
+Anda akan menemukan beberapa pola
+
+417
+00:15:32,820 --> 00:15:34,065
+dalam jawaban yang Anda dapatkan.
+
+418
+00:15:34,065 --> 00:15:36,570
+Itu bagus. Itu yang kau harapkan.
+
+419
+00:15:36,570 --> 00:15:37,980
+Pastikan bahwa Anda telah berbicara dengan
+
+420
+00:15:37,980 --> 00:15:41,195
+pelanggan yang cukup untuk menarik kesimpulan yang solid.
+
+421
+00:15:41,195 --> 00:15:44,395
+Cobalah mewawancarai setidaknya 5-10 pelanggan,
+
+422
+00:15:44,395 --> 00:15:45,955
+kemudian menilai apa yang telah Anda pelajari.
+
+423
+00:15:45,955 --> 00:15:47,770
+Gunakan metrik yang dapat diukur untuk
+
+424
+00:15:47,770 --> 00:15:49,570
+melihat apakah Anda mencapai konsensus.
+
+425
+00:15:49,570 --> 00:15:51,940
+Jika mayoritas orang yang Anda ajak bicara
+
+426
+00:15:51,940 --> 00:15:54,294
+mengkonfirmasi salah satu asumsi utama Anda,
+
+427
+00:15:54,294 --> 00:15:57,280
+tandai itu sebagai benar dan mulailah menguji orang lain.
+
+428
+00:15:57,280 --> 00:15:58,870
+Jika mayoritas yang jelas
+
+429
+00:15:58,870 --> 00:16:00,669
+menyangkal salah satu asumsi Anda,
+
+430
+00:16:00,669 --> 00:16:02,530
+tanyakan pada diri sendiri perubahan apa yang
+
+431
+00:16:02,530 --> 00:16:04,765
+perlu Anda buat dalam model Anda sebelum melanjutkan.
+
+432
+00:16:04,765 --> 00:16:06,535
+Jika Anda berada di suatu tempat di tengah,
+
+433
+00:16:06,535 --> 00:16:08,170
+perbaiki pertanyaan Anda dengan apa yang telah Anda
+
+434
+00:16:08,170 --> 00:16:11,275
+pelajari dan bicaralah dengan 5-10 pelanggan lagi.
+
+435
+00:16:11,275 --> 00:16:14,110
+Setelah Anda mewawancarai pelanggan untuk sementara waktu,
+
+436
+00:16:14,110 --> 00:16:15,895
+Anda harus dapat mulai memusatkan perhatian
+
+437
+00:16:15,895 --> 00:16:18,070
+pada siapa pengguna awal Anda nantinya.
+
+438
+00:16:18,070 --> 00:16:20,290
+Ketika Anda menemukan bahwa lebih dari setengah orang yang Anda
+
+439
+00:16:20,290 --> 00:16:22,480
+ajak bicara adalah pengguna awal potensial,
+
+440
+00:16:22,480 --> 00:16:24,460
+Anda akan tahu bahwa Anda berada di jalur yang benar.
+
+441
+00:16:24,460 --> 00:16:26,080
+Anda mungkin akan mewawancarai
+
+442
+00:16:26,080 --> 00:16:29,365
+setidaknya 20 atau 30 pelanggan sebelum Anda sampai ke titik ini.
+
+443
+00:16:29,365 --> 00:16:32,230
+Berikut adalah buku yang saya rekomendasikan untuk membantu Anda lebih
+
+444
+00:16:32,230 --> 00:16:33,790
+memahami cara mendapatkan hasil yang baik
+
+445
+00:16:33,790 --> 00:16:35,440
+dari wawancara penemuan pelanggan Anda.
+
+446
+00:16:35,440 --> 00:16:38,620
+Ini disebut Talking to Humans oleh Gift Constable.
+
+447
+00:16:38,620 --> 00:16:40,720
+Pelanggan pengadopsi awal akan menjadi
+
+448
+00:16:40,720 --> 00:16:43,760
+fokus dalam pelajaran kami berikutnya.

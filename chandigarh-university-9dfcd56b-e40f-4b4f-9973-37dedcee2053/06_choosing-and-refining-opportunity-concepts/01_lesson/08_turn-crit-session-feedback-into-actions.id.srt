@@ -1,0 +1,571 @@
+1
+00:00:00,410 --> 00:00:03,960
+Selamat datang kembali. Anda baru saja menonton
+
+2
+00:00:03,960 --> 00:00:07,120
+bagian dari sesi kritik desain. Apa yang kau pikirkan?
+
+3
+00:00:07,120 --> 00:00:09,675
+Saya harap Anda dapat mempelajari bagaimana desainer UX
+
+4
+00:00:09,675 --> 00:00:12,660
+seperti saya mempresentasikan pekerjaan dan menerima masukan.
+
+5
+00:00:12,660 --> 00:00:15,240
+Anda juga mendapat kesempatan untuk mengamati bagaimana pengulas
+
+6
+00:00:15,240 --> 00:00:18,315
+memberikan masukan dalam format sesi kritik ini.
+
+7
+00:00:18,315 --> 00:00:20,850
+Dalam video ini, kita akan membahas apa yang
+
+8
+00:00:20,850 --> 00:00:23,325
+terjadi setelah sesi kritik desain.
+
+9
+00:00:23,325 --> 00:00:25,770
+Jika Anda adalah presenter, seperti saya, inilah
+
+10
+00:00:25,770 --> 00:00:29,505
+saatnya untuk memproses semua masukan dari pengulas.
+
+11
+00:00:29,505 --> 00:00:31,005
+Tujuannya adalah untuk memutuskan
+
+12
+00:00:31,005 --> 00:00:33,510
+saran mana yang akan dimasukkan atau tidak,
+
+13
+00:00:33,510 --> 00:00:36,015
+dan bekerja untuk menghasilkan item tindakan.
+
+14
+00:00:36,015 --> 00:00:38,490
+Mulailah dengan meninjau catatan yang Anda atau
+
+15
+00:00:38,490 --> 00:00:41,475
+pembuat catatan ambil selama sesi kritik.
+
+16
+00:00:41,475 --> 00:00:43,280
+Saat Anda meninjau catatan,
+
+17
+00:00:43,280 --> 00:00:45,200
+juga membantu untuk meluangkan waktu untuk
+
+18
+00:00:45,200 --> 00:00:47,360
+benar-benar memikirkan masukan yang Anda terima.
+
+19
+00:00:47,360 --> 00:00:49,550
+Tanyakan pada diri sendiri, bagaimana saya bisa
+
+20
+00:00:49,550 --> 00:00:52,615
+mensintesis masukan dari sesi kritik desain?
+
+21
+00:00:52,615 --> 00:00:55,370
+Lalu, masukan apa yang ingin saya
+
+22
+00:00:55,370 --> 00:00:58,640
+ambil tindakan untuk meningkatkan desain atau pengalaman pengguna saya?
+
+23
+00:00:58,640 --> 00:01:01,805
+Jadi mari kita evaluasi masukan yang saya
+
+24
+00:01:01,805 --> 00:01:03,440
+terima dan mengidentifikasi beberapa tindakan yang
+
+25
+00:01:03,440 --> 00:01:05,635
+mungkin ingin saya ambil untuk meningkatkan pekerjaan saya.
+
+26
+00:01:05,635 --> 00:01:09,110
+Saat kita melanjutkan, saya mungkin juga memikirkan beberapa
+
+27
+00:01:09,110 --> 00:01:10,490
+pertanyaan lanjutan bagi pengulas untuk meng
+
+28
+00:01:10,490 --> 00:01:12,440
+klarifikasi masukan yang mereka berikan.
+
+29
+00:01:12,440 --> 00:01:14,570
+Saya akan membuat desain
+
+30
+00:01:16,670 --> 00:01:18,595
+yang saya sajikan kepada Shabi dan Salvador sesuai jadwal alur penggunaan dog walker.
+
+31
+00:01:18,595 --> 00:01:20,990
+Saya juga akan meninjau catatan saya untuk
+
+32
+00:01:20,990 --> 00:01:23,480
+mengingatkan diri saya tentang masukan yang mereka berikan.
+
+33
+00:01:23,480 --> 00:01:25,700
+Satu hal yang perlu diingat,
+
+34
+00:01:25,700 --> 00:01:27,815
+karena hanya ada dua pengulas
+
+35
+00:01:27,815 --> 00:01:29,075
+dalam sesi kritik ini,
+
+36
+00:01:29,075 --> 00:01:31,730
+ada sedikit sintesis yang perlu saya lakukan.
+
+37
+00:01:31,730 --> 00:01:34,685
+Ingat ketika Anda mensintesis
+
+38
+00:01:34,685 --> 00:01:37,895
+masukan peserta dari studi kegunaan di kursus sebelumnya dengan Jason?
+
+39
+00:01:37,895 --> 00:01:39,950
+Dengan cara yang sama, jika Anda memiliki
+
+40
+00:01:39,950 --> 00:01:42,845
+beberapa pengulas dalam sesi kritik desain besar,
+
+41
+00:01:42,845 --> 00:01:44,570
+Anda mungkin perlu mensintesis
+
+42
+00:01:44,570 --> 00:01:47,045
+masukan itu dan mengidentifikasi tema.
+
+43
+00:01:47,045 --> 00:01:50,330
+Dalam hal ini, karena saya hanya memiliki dua pengulas,
+
+44
+00:01:50,330 --> 00:01:52,990
+saya akan mulai dengan catatan pertama yang saya ambil.
+
+45
+00:01:52,990 --> 00:01:56,220
+Oh ya, aku ingat yang satu ini.
+
+46
+00:01:56,220 --> 00:01:59,225
+Shabi merekomendasikan untuk mengubah kata-kata pertanyaan yang
+
+47
+00:01:59,225 --> 00:02:02,555
+ditanyakan pengguna ketika memilih kucing mana yang akan diantar.
+
+48
+00:02:02,555 --> 00:02:05,090
+Umpan balik dari Shabi ini tidak
+
+49
+00:02:05,090 --> 00:02:07,285
+didukung oleh prinsip desain tertentu.
+
+50
+00:02:07,285 --> 00:02:08,810
+Shabi juga tidak
+
+51
+00:02:08,810 --> 00:02:10,700
+menjelaskan bagaimana mengubah pertanyaan ini akan
+
+52
+00:02:10,700 --> 00:02:12,395
+memengaruhi pengalaman pengguna
+
+53
+00:02:12,395 --> 00:02:14,495
+atau fungsionalitas aplikasi.
+
+54
+00:02:14,495 --> 00:02:17,360
+Dengan mengingat hal ini, saya akan menafsirkan
+
+55
+00:02:17,360 --> 00:02:18,710
+masukan ini
+
+56
+00:02:18,710 --> 00:02:20,525
+sebagai saran yang menyenangkan untuk dimiliki
+
+57
+00:02:20,525 --> 00:02:22,580
+, tetapi bukan sesuatu yang harus saya perbaiki.
+
+58
+00:02:22,580 --> 00:02:24,305
+Jadi untuk bagian masukan ini
+
+59
+00:02:24,305 --> 00:02:26,840
+, saya akan mengatakan tidak ada tindakan yang diperlukan.
+
+60
+00:02:26,840 --> 00:02:28,910
+Sekarang, mari kita beralih ke
+
+61
+00:02:28,910 --> 00:02:31,040
+bagian masukan berikutnya dalam catatan saya.
+
+62
+00:02:31,040 --> 00:02:32,615
+Yang ini dari Salvador,
+
+63
+00:02:32,615 --> 00:02:34,835
+hampir bagian yang sama dari desainnya.
+
+64
+00:02:34,835 --> 00:02:38,330
+Salvador berbagi perspektif yang berguna tentang pengguna yang
+
+65
+00:02:38,330 --> 00:02:40,235
+memiliki anjing-kucing dengan jadwal berjalan yang berbeda
+
+66
+00:02:40,235 --> 00:02:42,350
+atau perlu berjalan-jalan sendirian.
+
+67
+00:02:42,350 --> 00:02:45,260
+Untuk mengetahui apakah saya harus menerapkan saran tersebut,
+
+68
+00:02:45,260 --> 00:02:47,000
+saya perlu berbicara dengan manajer produk
+
+69
+00:02:47,000 --> 00:02:48,785
+dan rekan tim saya dalam operasi.
+
+70
+00:02:48,785 --> 00:02:51,230
+Wawasan mereka tentang apakah opsi ini
+
+71
+00:02:51,230 --> 00:02:55,045
+praktis atau tidak akan membantu memandu setiap iterasi desain.
+
+72
+00:02:55,045 --> 00:02:56,930
+Perlu diingat, ini sering terjadi
+
+73
+00:02:56,930 --> 00:02:58,655
+selama sesi kritik.
+
+74
+00:02:58,655 --> 00:02:59,960
+Anda mungkin mendapatkan masukan
+
+75
+00:02:59,960 --> 00:03:01,955
+yang berdampak lebih dari sekedar desain.
+
+76
+00:03:01,955 --> 00:03:04,235
+Jadi item tindakan di sini adalah mengirim
+
+77
+00:03:04,235 --> 00:03:06,800
+email ke manajer produk
+
+78
+00:03:06,800 --> 00:03:09,230
+yang bekerja dengan saya untuk mengatur rapat dan menentukan apakah ini adalah perubahan yang
+
+79
+00:03:09,230 --> 00:03:12,395
+ingin kami terapkan. Ke yang berikutnya.
+
+80
+00:03:12,395 --> 00:03:14,810
+Salvador bertanya apa pengalaman yang akan
+
+81
+00:03:14,810 --> 00:03:17,620
+terjadi jika pengguna hanya memiliki satu kucing.
+
+82
+00:03:17,620 --> 00:03:20,330
+Pertanyaan Salvador berguna karena
+
+83
+00:03:20,330 --> 00:03:21,890
+berpusat pada pengguna dan ditujukan untuk
+
+84
+00:03:21,890 --> 00:03:24,500
+menciptakan opsi untuk solusi yang mungkin.
+
+85
+00:03:24,500 --> 00:03:28,595
+Kami berharap aplikasi mendukung pengguna dengan satu atau lebih anjing-kucing,
+
+86
+00:03:28,595 --> 00:03:30,890
+jadi saya mungkin perlu membuat lebih banyak layar untuk
+
+87
+00:03:30,890 --> 00:03:34,025
+memahami alur penggunaan untuk pemilik anjing-tunggal.
+
+88
+00:03:34,025 --> 00:03:36,680
+Saya akan mengambil item tindakan untuk membuat lebih banyak layar
+
+89
+00:03:36,680 --> 00:03:39,690
+untuk bagian pemilihan dog dari alur penggunaan.
+
+90
+00:03:39,940 --> 00:03:42,350
+Mari kita lanjutkan ke poin berikutnya yang saya
+
+91
+00:03:42,350 --> 00:03:44,620
+rekam selama sesi kritik.
+
+92
+00:03:44,620 --> 00:03:47,285
+Salvador bertanya tentang berbagai
+
+93
+00:03:47,285 --> 00:03:49,300
+ukuran tombol ajakan bertindak.
+
+94
+00:03:49,300 --> 00:03:51,890
+Saya akan menggunakan ini sebagai kesempatan untuk memeriksa
+
+95
+00:03:51,890 --> 00:03:55,010
+spesifikasi ukuran mockup saya di Figma.
+
+96
+00:03:55,010 --> 00:03:58,295
+Dalam hal ini, ada dua tindakan yang perlu saya ambil.
+
+97
+00:03:58,295 --> 00:04:00,620
+Pertama, saya ingin memeriksa semua maket
+
+98
+00:04:00,620 --> 00:04:01,670
+saya untuk memastikan tombolnya
+
+99
+00:04:01,670 --> 00:04:03,880
+memiliki tinggi dan lebar yang sama.
+
+100
+00:04:03,880 --> 00:04:06,500
+Kedua, saya akan meninjau
+
+101
+00:04:06,500 --> 00:04:09,770
+penempatan tombol di semua layar yang telah saya buat.
+
+102
+00:04:09,770 --> 00:04:12,635
+Ke bagian masukan berikutnya.
+
+103
+00:04:12,635 --> 00:04:15,275
+Shabi memiliki dua komentar.
+
+104
+00:04:15,275 --> 00:04:17,360
+Untuk mengatasi masukan ini
+
+105
+00:04:17,360 --> 00:04:18,635
+, saya perlu meluangkan
+
+106
+00:04:18,635 --> 00:04:20,270
+waktu untuk mengulangi desain ikon
+
+107
+00:04:20,270 --> 00:04:21,740
+dan label teks yang menyertainya yang
+
+108
+00:04:21,740 --> 00:04:24,065
+ditampilkan di bagian atas layar.
+
+109
+00:04:24,065 --> 00:04:26,780
+Ini juga tempat di mana saya memiliki pertanyaan lanjutan
+
+110
+00:04:26,780 --> 00:04:29,480
+untuk Shabi untuk mengklarifikasi masukan yang dia berikan.
+
+111
+00:04:29,480 --> 00:04:32,150
+Saya ingin bertanya apakah maksudnya menyederhanakan warna
+
+112
+00:04:32,150 --> 00:04:36,445
+ikon atau label teks di bawah ikon atau keduanya.
+
+113
+00:04:36,445 --> 00:04:38,360
+Bagian masukan berikutnya yang saya
+
+114
+00:04:38,360 --> 00:04:40,160
+tulis adalah dari Shabi, juga.
+
+115
+00:04:40,160 --> 00:04:42,050
+Itu tentang warna oranye yang saya
+
+116
+00:04:42,050 --> 00:04:44,095
+gunakan di tombol ajakan bertindak.
+
+117
+00:04:44,095 --> 00:04:47,075
+Dia bertanya apakah warnanya dapat diakses atau tidak.
+
+118
+00:04:47,075 --> 00:04:49,325
+Ini adalah masukan yang sangat penting.
+
+119
+00:04:49,325 --> 00:04:51,470
+Saya perlu memastikan bahwa desain saya bekerja
+
+120
+00:04:51,470 --> 00:04:53,555
+untuk semua pengguna dengan berbagai kemampuan.
+
+121
+00:04:53,555 --> 00:04:54,980
+Berdasarkan masukan ini
+
+122
+00:04:54,980 --> 00:04:56,840
+, saya perlu memeriksa apakah
+
+123
+00:04:56,840 --> 00:04:58,909
+kontras warna melewati standar aksesibilitas.
+
+124
+00:04:58,909 --> 00:05:02,225
+Jika warna oranye pada latar belakang putih tidak dapat diakses,
+
+125
+00:05:02,225 --> 00:05:04,400
+saya perlu mengubah warna tombol dan
+
+126
+00:05:04,400 --> 00:05:07,475
+ikon yang saya gunakan sepanjang alur pemesanan.
+
+127
+00:05:07,475 --> 00:05:09,590
+Misalnya, saya mungkin
+
+128
+00:05:09,590 --> 00:05:11,855
+perlu mengubah warna oranye yang lebih gelap.
+
+129
+00:05:11,855 --> 00:05:13,820
+Baiklah, itu semua
+
+130
+00:05:13,820 --> 00:05:16,375
+catatan yang saya ambil dari sesi kritik desain.
+
+131
+00:05:16,375 --> 00:05:19,190
+Ini hanya beberapa contoh dari banyak jenis
+
+132
+00:05:19,190 --> 00:05:21,050
+interaksi yang dapat terjadi antara pengulas
+
+133
+00:05:21,050 --> 00:05:23,455
+dan desainer yang mempresentasikan.
+
+134
+00:05:23,455 --> 00:05:25,040
+Seiring waktu, Anda akan mendapatkan
+
+135
+00:05:25,040 --> 00:05:26,360
+lebih banyak kepercayaan diri dengan
+
+136
+00:05:26,360 --> 00:05:28,940
+proses menerima atau memberikan masukan.
+
+137
+00:05:28,940 --> 00:05:31,790
+Anda juga akan mengembangkan lebih banyak strategi tentang cara mengambil mas
+
+138
+00:05:31,790 --> 00:05:33,590
+ukan yang berguna dan
+
+139
+00:05:33,590 --> 00:05:35,990
+menghasilkan item tindakan untuk terus meningkatkan desain Anda.
+
+140
+00:05:35,990 --> 00:05:37,820
+Selanjutnya, kami akan membahas
+
+141
+00:05:37,820 --> 00:05:39,500
+beberapa langkah yang terlibat dalam mengintegrasikan
+
+142
+00:05:39,500 --> 00:05:40,640
+item tindakan ini ke dalam mak
+
+143
+00:05:40,640 --> 00:05:43,680
+et Anda di Figma. Temui Anda di sana.

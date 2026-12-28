@@ -1,0 +1,603 @@
+1
+00:00:00,430 --> 00:00:05,790
+Mostrei anteriormente como entrar e editar esse modelo de tela de modelo de negócios.
+
+2
+00:00:05,790 --> 00:00:08,405
+Agora, por causa da minha caligrafia infeliz,
+
+3
+00:00:08,405 --> 00:00:12,390
+acho que nos divertiremos melhor se eu lhe mostrar como percorrer a tela usando isso.
+
+4
+00:00:12,390 --> 00:00:15,500
+Mas eu geralmente sugiro que você imprima
+
+5
+00:00:15,500 --> 00:00:18,765
+a tela e faça um esboço nela com papel inicialmente.
+
+6
+00:00:18,765 --> 00:00:21,230
+Caso contrário, você pode acabar ficando muito absorvido
+
+7
+00:00:21,230 --> 00:00:24,305
+nas complexidades de como colocar coisas nisso e assim por diante.
+
+8
+00:00:24,305 --> 00:00:25,865
+De qualquer forma, com isso dito,
+
+9
+00:00:25,865 --> 00:00:27,449
+vamos dar uma olhada aqui.
+
+10
+00:00:27,449 --> 00:00:30,200
+Agora, se você se lembrar, este tem esses slides diferentes que você pode
+
+11
+00:00:30,200 --> 00:00:33,405
+usar para chamar a atenção para coisas diferentes e assim por diante.
+
+12
+00:00:33,405 --> 00:00:37,130
+Mas se você quiser editar os elementos reais da tela aqui, como diz,
+
+13
+00:00:37,130 --> 00:00:42,160
+vamos para a visualização e para a versão master porque esse é um slide de fundo.
+
+14
+00:00:42,160 --> 00:00:43,310
+E, como você pode ver aqui,
+
+15
+00:00:43,310 --> 00:00:45,765
+podemos realmente editar esses itens.
+
+16
+00:00:45,765 --> 00:00:49,310
+O exemplo que vou abordar é o United Children's Theatre,
+
+17
+00:00:49,310 --> 00:00:54,098
+a empresa terceirizada de educação artística que analisamos nos exemplos.
+
+18
+00:00:54,098 --> 00:00:57,635
+Agora, eles têm, na verdade, vários segmentos diferentes com os quais trabalham.
+
+19
+00:00:57,635 --> 00:01:02,990
+Então, começaremos com seus principais usuários, que são filhos de
+
+20
+00:01:02,990 --> 00:01:05,450
+vários tipos de personas, mas vamos apenas colocar os
+
+21
+00:01:05,450 --> 00:01:08,670
+segmentos aqui e os pais.
+
+22
+00:01:08,670 --> 00:01:11,320
+Talvez os deixemos juntos em uma espécie de parágrafo.
+
+23
+00:01:11,320 --> 00:01:16,270
+E então os professores, são pessoas que recomendam e meio que trabalham com
+
+24
+00:01:16,270 --> 00:01:17,835
+eles, trabalham nas escolas públicas.
+
+25
+00:01:17,835 --> 00:01:20,840
+E administradores, ou seja, um
+
+26
+00:01:20,840 --> 00:01:24,815
+diretor ou alguém responsável por um programa geral de artes em uma escola.
+
+27
+00:01:24,815 --> 00:01:26,113
+E então eles têm doadores,
+
+28
+00:01:26,113 --> 00:01:28,765
+então há doadores individuais,
+
+29
+00:01:28,765 --> 00:01:35,860
+e há organizações de caridade e
+
+30
+00:01:35,860 --> 00:01:44,896
+instituições governamentais que talvez apoiem os grupos de artes.
+
+31
+00:01:44,896 --> 00:01:46,350
+OK. E vou tirar essas pequenas linhas.
+
+32
+00:01:46,350 --> 00:01:51,210
+Ok, agora os relacionamentos com os clientes são a forma como eles
+
+33
+00:01:51,210 --> 00:01:56,844
+interagem com esses diferentes segmentos para entregar suas propostas de valor.
+
+34
+00:01:56,844 --> 00:01:59,700
+Agora, o relacionamento com o cliente é a forma pela qual o
+
+35
+00:01:59,700 --> 00:02:03,626
+United Children's Theatre, neste caso, oferece suas propostas de valor.
+
+36
+00:02:03,626 --> 00:02:06,010
+E eles fazem isso de algumas maneiras diferentes.
+
+37
+00:02:06,010 --> 00:02:08,115
+Eles têm um serviço personalizado, onde
+
+38
+00:02:08,115 --> 00:02:11,455
+um professor pode ligar para eles e conversar com qualquer número de pessoas.
+
+39
+00:02:11,455 --> 00:02:15,660
+Então, como esse é um tipo de relacionamento de um para muitos,
+
+40
+00:02:15,660 --> 00:02:17,643
+não é de uma única pessoa para uma única pessoa,
+
+41
+00:02:17,643 --> 00:02:23,190
+chamaremos isso de serviço pessoal, pois eles estão conversando com alguém a quem
+
+42
+00:02:23,190 --> 00:02:26,045
+dão um nome e
+
+43
+00:02:26,045 --> 00:02:29,475
+conversam com eles em uma espécie de conversa normal de pessoa para pessoa.
+
+44
+00:02:29,475 --> 00:02:33,445
+E depois a relação professor-aluno em que o aluno tem um professor específico.
+
+45
+00:02:33,445 --> 00:02:36,995
+Então, isso seria o que chamaríamos de serviço pessoal direto.
+
+46
+00:02:36,995 --> 00:02:41,670
+Certo aluno sabe que o Sr. ou a Sra. Carmichael eram seus professores.
+
+47
+00:02:41,670 --> 00:02:43,665
+E então conversamos sobre como eles usam
+
+48
+00:02:43,665 --> 00:02:46,560
+muito um grupo do Facebook, então anotamos isso aqui.
+
+49
+00:02:46,560 --> 00:02:52,763
+Comunidade on-line que é uma forma de os pais responderem perguntas e assim por diante.
+
+50
+00:02:52,763 --> 00:02:54,043
+Então, até onde eu sei,
+
+51
+00:02:54,043 --> 00:02:56,410
+sempre podemos voltar a isso e mudá-lo. Tudo bem.
+
+52
+00:02:56,410 --> 00:02:59,955
+Esse é o relacionamento com o cliente que eles têm.
+
+53
+00:02:59,955 --> 00:03:03,450
+E os canais são os meios pelos quais eles
+
+54
+00:03:03,450 --> 00:03:07,395
+entregam esses relacionamentos aos segmentos de clientes.
+
+55
+00:03:07,395 --> 00:03:09,720
+Nesse caso, eles têm algumas coisas diferentes.
+
+56
+00:03:09,720 --> 00:03:11,607
+Eles têm os pais auxiliares,
+
+57
+00:03:11,607 --> 00:03:16,440
+então isso é algo do tipo PTA para os pais.
+
+58
+00:03:16,440 --> 00:03:20,155
+Eles têm o Facebook, seu grupo no Facebook.
+
+59
+00:03:20,155 --> 00:03:24,640
+E então eles têm as escolas locais, que provavelmente são o canal mais importante do
+
+60
+00:03:24,640 --> 00:03:29,850
+ponto de vista da entrega, onde eles entram em contato com estudantes e futuros alunos.
+
+61
+00:03:29,850 --> 00:03:33,250
+Ok, então agora vamos ao fluxo de receita, já que
+
+62
+00:03:33,250 --> 00:03:36,910
+meio que cobrimos o hemisfério voltado para o cliente de tudo isso.
+
+63
+00:03:36,910 --> 00:03:40,615
+A maneira como eles ganham dinheiro é, quero dizer, eles cobram, então eles têm ajuda financeira.
+
+64
+00:03:40,615 --> 00:03:42,733
+Então, eles têm mensalidades como uma única fonte de receita,
+
+65
+00:03:42,733 --> 00:03:47,590
+têm doações e também recebem subsídios, que são um pouco
+
+66
+00:03:47,590 --> 00:03:53,230
+como doações, mas é claro que eles têm uma carta específica e se inscrevem para recebê-la.
+
+67
+00:03:53,230 --> 00:03:54,910
+Então, esses são nossos fluxos de receita.
+
+68
+00:03:54,910 --> 00:03:59,725
+Agora vamos para esse tipo de item central das propostas de valor.
+
+69
+00:03:59,725 --> 00:04:03,815
+O que eles fazem por essas pessoas de quem gostam, por esses segmentos de clientes?
+
+70
+00:04:03,815 --> 00:04:05,758
+Eles fazem algumas coisas diferentes.
+
+71
+00:04:05,758 --> 00:04:11,170
+Então, começaremos com as crianças e os pais.
+
+72
+00:04:11,170 --> 00:04:15,270
+Então, eles oferecem educação artística de qualidade
+
+73
+00:04:15,270 --> 00:04:20,060
+e oferecem a esses alunos um grupo único de colegas.
+
+74
+00:04:20,060 --> 00:04:23,150
+Portanto, alguns estudantes podem achar muito importante não tanto que estejam recebendo
+
+75
+00:04:23,150 --> 00:04:26,995
+educação artística, mas que não se relacionem com as crianças que jogaram futebol ou futebol.
+
+76
+00:04:26,995 --> 00:04:32,055
+Eles queriam sair com outra equipe e isso talvez seja o mais importante para eles. A
+
+77
+00:04:32,055 --> 00:04:36,415
+acessibilidade é importante.
+
+78
+00:04:36,415 --> 00:04:40,220
+E para os professores e administradores, provavelmente a ideia de
+
+79
+00:04:40,220 --> 00:04:45,368
+poder terceirizar a função artística é importante.
+
+80
+00:04:45,368 --> 00:04:48,130
+Para os doadores, acho que eles provavelmente estão procurando,
+
+81
+00:04:48,130 --> 00:04:50,200
+pelo que entendemos, cultivar as artes localmente.
+
+82
+00:04:50,200 --> 00:04:55,195
+Então, cultivar as artes localmente é o que importa para eles.
+
+83
+00:04:55,195 --> 00:04:57,760
+E eles provavelmente se preocupam em melhorar a educação
+
+84
+00:04:57,760 --> 00:05:06,595
+para estudantes de baixa renda.
+
+85
+00:05:06,595 --> 00:05:11,910
+Tudo bem, então eu acho que essas são provavelmente suas principais propostas de valor.
+
+86
+00:05:11,910 --> 00:05:13,125
+Nos outros slides,
+
+87
+00:05:13,125 --> 00:05:15,960
+você pode chamar a atenção para quais
+
+88
+00:05:15,960 --> 00:05:20,485
+segmentos de clientes consideram quais propostas de valor são importantes.
+
+89
+00:05:20,485 --> 00:05:23,268
+Então, agora chegamos à entrega da metade da proposta.
+
+90
+00:05:23,268 --> 00:05:27,192
+Como eles entregam essas propostas de valor como empresa?
+
+91
+00:05:27,192 --> 00:05:29,700
+Então, eles têm algumas atividades-chave
+
+92
+00:05:29,700 --> 00:05:32,670
+sobre as quais falamos que têm a ver com a educação artística em si,
+
+93
+00:05:32,670 --> 00:05:34,500
+arrecadando dinheiro e criando
+
+94
+00:05:34,500 --> 00:05:39,964
+uma infraestrutura repetível para entregar essa proposta de valor.
+
+95
+00:05:39,964 --> 00:05:42,240
+Então, em termos de atividades-chave, podemos ter
+
+96
+00:05:42,240 --> 00:05:46,015
+coisas como: elas desenvolvem o currículo.
+
+97
+00:05:46,015 --> 00:05:49,725
+Eles não constroem muito de seu próprio currículo, eles o encontram em alguns lugares.
+
+98
+00:05:49,725 --> 00:05:53,735
+Mas isso ainda é uma parte importante da construção de sua infraestrutura.
+
+99
+00:05:53,735 --> 00:05:57,710
+Desenvolvimentos estudantis ou descobrir como levar Timmy ou
+
+100
+00:05:57,710 --> 00:06:01,998
+Tamra da primeira à sexta série em educação artística,
+
+101
+00:06:01,998 --> 00:06:05,420
+talvez seja o que eles chamariam de desenvolvimento estudantil.
+
+102
+00:06:05,420 --> 00:06:06,615
+Essa é definitivamente uma atividade fundamental,
+
+103
+00:06:06,615 --> 00:06:11,300
+criar uma continuidade de ano para ano para os alunos, de modo que não seja apenas
+
+104
+00:06:11,300 --> 00:06:16,970
+uma coisa única, mas sim uma espécie de arco repetível de experiências artísticas.
+
+105
+00:06:16,970 --> 00:06:19,148
+E então, o que mais? Programação escolar,
+
+106
+00:06:19,148 --> 00:06:21,740
+portanto, ser capaz de oferecer peças e coisas para as escolas, já
+
+107
+00:06:21,740 --> 00:06:25,400
+que as escolas valorizam isso e é assim que elas se apresentam ao público.
+
+108
+00:06:25,400 --> 00:06:27,620
+Desenvolvimento voluntário porque grande parte do
+
+109
+00:06:27,620 --> 00:06:30,320
+tempo que eles usam para
+
+110
+00:06:30,320 --> 00:06:33,620
+prestar o serviço é prestado pelos pais e outros voluntários.
+
+111
+00:06:33,620 --> 00:06:39,470
+E o envolvimento dos doadores, então, basicamente, vender os doadores para permanecerem envolvidos com a causa.
+
+112
+00:06:39,470 --> 00:06:45,444
+E então, quais são os ativos que eles têm que lhes permitem fazer isso?
+
+113
+00:06:45,444 --> 00:06:47,330
+Bem, o fato de eles terem esse histórico de
+
+114
+00:06:47,330 --> 00:06:49,825
+fazer isso por um tempo é muito importante.
+
+115
+00:06:49,825 --> 00:06:53,200
+A instalação, o prédio físico que eles têm, digamos,
+
+116
+00:06:53,200 --> 00:06:58,030
+foi doado e é em uma parte central da cidade que muitas escolas podem alcançar.
+
+117
+00:06:58,030 --> 00:06:59,840
+Eles têm muitos doadores recorrentes,
+
+118
+00:06:59,840 --> 00:07:02,780
+então esses relacionamentos com doadores são muito importantes. O
+
+119
+00:07:02,780 --> 00:07:06,290
+currículo que eles têm é um recurso.
+
+120
+00:07:06,290 --> 00:07:08,495
+E sua base de voluntários também é,
+
+121
+00:07:08,495 --> 00:07:12,583
+eu diria, um recurso, ok.
+
+122
+00:07:12,583 --> 00:07:15,224
+Então, aí temos uma ideia sobre recursos.
+
+123
+00:07:15,224 --> 00:07:17,535
+Agora, analisaremos esses parceiros.
+
+124
+00:07:17,535 --> 00:07:20,560
+Então, quem são as pessoas que os ajudam a executar
+
+125
+00:07:20,560 --> 00:07:25,036
+suas principais atividades que, na verdade, não funcionam para a empresa?
+
+126
+00:07:25,036 --> 00:07:28,735
+E podemos pensar em alguns deles, provavelmente os pais, os
+
+127
+00:07:28,735 --> 00:07:34,040
+voluntários, as escolas, os
+
+128
+00:07:34,040 --> 00:07:40,985
+doadores, o governo municipal os ajuda com doações e espaço, os
+
+129
+00:07:40,985 --> 00:07:47,285
+provedores de conteúdo lhes dão peças de teatro e musicais e assim por diante.
+
+130
+00:07:47,285 --> 00:07:49,024
+Agora, e sua estrutura de custos
+
+131
+00:07:49,024 --> 00:07:50,150
+, quais são seus grandes fatores de custo?
+
+132
+00:07:50,150 --> 00:07:51,320
+Bem, eles têm salários de professores,
+
+133
+00:07:51,320 --> 00:07:53,415
+esse é um grande problema.
+
+134
+00:07:53,415 --> 00:07:55,020
+Eles têm salários de funcionários,
+
+135
+00:07:55,020 --> 00:07:59,025
+então pessoas que ajudam a administrar o negócio, mas não estão envolvidas no ensino.
+
+136
+00:07:59,025 --> 00:08:03,000
+Licenciamento de conteúdo dessas várias peças e assim por diante.
+
+137
+00:08:03,000 --> 00:08:06,570
+E na produção, eles apresentaram essas peças.
+
+138
+00:08:06,570 --> 00:08:12,164
+Quero dizer, eles precisam promovê-los, embora, obviamente, as pessoas estejam agindo de graça.
+
+139
+00:08:12,164 --> 00:08:14,850
+Então, essa é uma maneira de resolver isso.
+
+140
+00:08:14,850 --> 00:08:17,130
+Agora, admito, estou familiarizado com
+
+141
+00:08:17,130 --> 00:08:20,320
+essa empresa e esse exercício, então fiz isso bem rápido.
+
+142
+00:08:20,320 --> 00:08:24,000
+Mas eu realmente acho que depois de praticar isso algumas vezes,
+
+143
+00:08:24,000 --> 00:08:27,420
+você descobrirá que pode fazer uma sessão de perguntas e respostas e esboçar isso em
+
+144
+00:08:27,420 --> 00:08:31,905
+cerca de 20 minutos com um colaborador que conheça o negócio em questão.
+
+145
+00:08:31,905 --> 00:08:35,670
+E você provavelmente achará essa uma maneira muito útil de ancorar seus
+
+146
+00:08:35,670 --> 00:08:38,120
+projetos de TI, principalmente.
+
+147
+00:08:38,120 --> 00:08:41,010
+E falaremos ao longo das aulas sobre
+
+148
+00:08:41,010 --> 00:08:44,040
+como transformar essas atividades-chave em
+
+149
+00:08:44,040 --> 00:08:47,820
+um processo de prototipagem para que você tenha certeza de que está impulsionando as coisas que são realmente
+
+150
+00:08:47,820 --> 00:08:49,830
+valiosas para a empresa ao implementar
+
+151
+00:08:49,830 --> 00:08:53,770
+sua TI, em vez de criar coisas que ninguém quer.

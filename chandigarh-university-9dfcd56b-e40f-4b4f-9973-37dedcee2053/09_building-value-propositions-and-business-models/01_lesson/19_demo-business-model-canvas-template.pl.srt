@@ -1,0 +1,603 @@
+1
+00:00:00,430 --> 00:00:05,790
+Pokazałem ci wcześniej, jak wejść i edytować ten szablon płótna modelu biznesowego.
+
+2
+00:00:05,790 --> 00:00:08,405
+Teraz, z powodu mojego niefortunnego pisma,
+
+3
+00:00:08,405 --> 00:00:12,390
+myślę, że lepiej się bawimy, jeśli pokażę ci, jak przejść przez płótno używając tego.
+
+4
+00:00:12,390 --> 00:00:15,500
+Ale generalnie sugerowałbym, abyś
+
+5
+00:00:15,500 --> 00:00:18,765
+początkowo wydrukował płótno i rodzaj szkicu na nim papierem.
+
+6
+00:00:18,765 --> 00:00:21,230
+Inaczej, możesz zbytnio pochłonąć
+
+7
+00:00:21,230 --> 00:00:24,305
+się zawiłościami, jak wkładać rzeczy do tego i tak dalej.
+
+8
+00:00:24,305 --> 00:00:25,865
+W każdym razie, mając to na uwadze,
+
+9
+00:00:25,865 --> 00:00:27,449
+spójrzmy tutaj.
+
+10
+00:00:27,449 --> 00:00:30,200
+Teraz, jeśli pamiętasz, to ma te różne slajdy, których możesz
+
+11
+00:00:30,200 --> 00:00:33,405
+użyć, aby zwrócić uwagę na różne rzeczy i tak dalej.
+
+12
+00:00:33,405 --> 00:00:37,130
+Ale jeśli chcesz tutaj edytować rzeczywiste elementy płótna, jak mówi,
+
+13
+00:00:37,130 --> 00:00:42,160
+idziemy do widoku i idziemy do mistrza, ponieważ jest to slajd tła.
+
+14
+00:00:42,160 --> 00:00:43,310
+I jak widać tutaj,
+
+15
+00:00:43,310 --> 00:00:45,765
+możemy faktycznie edytować te elementy.
+
+16
+00:00:45,765 --> 00:00:49,310
+Przykładem, który omówię, jest United Children's Theatre,
+
+17
+00:00:49,310 --> 00:00:54,098
+outsourcingowa firma zajmująca się edukacją artystyczną, którą przyjrzeliśmy się w przykładach.
+
+18
+00:00:54,098 --> 00:00:57,635
+Teraz, mają w rzeczywistości wiele różnych segmentów, z którymi pracują.
+
+19
+00:00:57,635 --> 00:01:02,990
+Więc, zaczniemy od ich podstawowych użytkowników, którzy są dziećmi,
+
+20
+00:01:02,990 --> 00:01:05,450
+mogą być różnego rodzaju osobowości, ale po prostu umieścimy
+
+21
+00:01:05,450 --> 00:01:08,670
+tutaj segmenty i rodziców.
+
+22
+00:01:08,670 --> 00:01:11,320
+Może zostawimy je razem w jakimś akapicie.
+
+23
+00:01:11,320 --> 00:01:16,270
+A potem nauczyciele, to ludzie, którzy polecają i pracują z nimi,
+
+24
+00:01:16,270 --> 00:01:17,835
+pracują w szkołach publicznych.
+
+25
+00:01:17,835 --> 00:01:20,840
+I administratorzy, czyli
+
+26
+00:01:20,840 --> 00:01:24,815
+dyrektor lub ktoś, kto jest odpowiedzialny za program artystyczny w szkole.
+
+27
+00:01:24,815 --> 00:01:26,113
+A potem mają darczyńców,
+
+28
+00:01:26,113 --> 00:01:28,765
+więc są indywidualni darczyńcy,
+
+29
+00:01:28,765 --> 00:01:35,860
+a potem są organizacje charytatywne i
+
+30
+00:01:35,860 --> 00:01:44,896
+instytucje rządowe, które być może wspierają grupy artystyczne.
+
+31
+00:01:44,896 --> 00:01:46,350
+Okej. I po prostu wyjmę te małe linie.
+
+32
+00:01:46,350 --> 00:01:51,210
+Okej, teraz relacje z klientami są sposobem, w jaki komunikują
+
+33
+00:01:51,210 --> 00:01:56,844
+się z tymi różnymi segmentami, aby dostarczyć swoje propozycje wartości.
+
+34
+00:01:56,844 --> 00:01:59,700
+Teraz relacje z klientami to sposób, w jaki
+
+35
+00:01:59,700 --> 00:02:03,626
+United Children's Theatre w tym przypadku dostarcza swoje propozycje wartości.
+
+36
+00:02:03,626 --> 00:02:06,010
+I robią to na kilka różnych sposobów.
+
+37
+00:02:06,010 --> 00:02:08,115
+Mają osobistą obsługę, w której
+
+38
+00:02:08,115 --> 00:02:11,455
+nauczyciel może do nich zadzwonić i porozmawiać z dowolną liczbą osób.
+
+39
+00:02:11,455 --> 00:02:15,660
+Więc, ponieważ jest to rodzaj relacji jeden do wielu,
+
+40
+00:02:15,660 --> 00:02:17,643
+to nie jedna osoba do jednej osoby,
+
+41
+00:02:17,643 --> 00:02:23,190
+po prostu zadzwonimy do tej osobistej usługi, ponieważ rozmawiają z kimś, komu
+
+42
+00:02:23,190 --> 00:02:26,045
+podają imię i
+
+43
+00:02:26,045 --> 00:02:29,475
+rozmawiają z nim w rodzaju zwykłej rozmowy między osobami.
+
+44
+00:02:29,475 --> 00:02:33,445
+A potem relacja uczeń-nauczyciel, w której uczeń ma konkretnego nauczyciela.
+
+45
+00:02:33,445 --> 00:02:36,995
+Więc, to byłoby to, co nazwalibyśmy bezpośrednią osobistą obsługą.
+
+46
+00:02:36,995 --> 00:02:41,670
+Pewny uczeń wie, że pan lub pani Carmichael był ich nauczycielem.
+
+47
+00:02:41,670 --> 00:02:43,665
+A potem rozmawialiśmy o tym, jak
+
+48
+00:02:43,665 --> 00:02:46,560
+często korzystają z grupy na Facebooku, więc zanotowaliśmy to tutaj.
+
+49
+00:02:46,560 --> 00:02:52,763
+Społeczność internetowa w ten sposób rodzice otrzymują odpowiedzi na pytania i tak dalej.
+
+50
+00:02:52,763 --> 00:02:54,043
+Tak więc, o ile mogę powiedzieć,
+
+51
+00:02:54,043 --> 00:02:56,410
+zawsze możemy do tego wrócić i to zmienić. To jest w porządku.
+
+52
+00:02:56,410 --> 00:02:59,955
+To są relacje z klientami, które mają.
+
+53
+00:02:59,955 --> 00:03:03,450
+Kanały są środkami, za pomocą których
+
+54
+00:03:03,450 --> 00:03:07,395
+dostarczają te relacje do swoich segmentów klientów.
+
+55
+00:03:07,395 --> 00:03:09,720
+W tym przypadku mają kilka różnych rzeczy.
+
+56
+00:03:09,720 --> 00:03:11,607
+Mają rodziców pomocniczych,
+
+57
+00:03:11,607 --> 00:03:16,440
+więc jest to coś w rodzaju rodzica, coś w rodzaju PTA.
+
+58
+00:03:16,440 --> 00:03:20,155
+Mają Facebooka, swoją grupę na Facebooku.
+
+59
+00:03:20,155 --> 00:03:24,640
+A potem mają lokalne szkoły, które są prawdopodobnie najważniejszym kanałem z
+
+60
+00:03:24,640 --> 00:03:29,850
+punktu widzenia dostawy, w którym mają kontakt z uczniami i przyszłymi uczniami.
+
+61
+00:03:29,850 --> 00:03:33,250
+Okej, więc przejdźmy teraz do strumienia przychodów, ponieważ w
+
+62
+00:03:33,250 --> 00:03:36,910
+pewnym sensie pokryliśmy półkulę klienta stojącego przed tym wszystkim.
+
+63
+00:03:36,910 --> 00:03:40,615
+Sposób, w jaki zarabiają pieniądze, to znaczy, że pobierają opłaty, więc mają pomoc finansową.
+
+64
+00:03:40,615 --> 00:03:42,733
+Więc, mają czesne jako jeden strumień przychodów,
+
+65
+00:03:42,733 --> 00:03:47,590
+mają darowizny, a następnie otrzymują również dotacje, które są trochę
+
+66
+00:03:47,590 --> 00:03:53,230
+podobne do darowizn, ale oczywiście mają określoną kartę i ubiegają się o nie.
+
+67
+00:03:53,230 --> 00:03:54,910
+To są nasze strumienie przychodów.
+
+68
+00:03:54,910 --> 00:03:59,725
+Teraz przechodzimy do tego rodzaju kluczowej pozycji propozycji wartości.
+
+69
+00:03:59,725 --> 00:04:03,815
+Co robią dla tych ludzi, na których im zależy, dla tych segmentów klientów?
+
+70
+00:04:03,815 --> 00:04:05,758
+Robią kilka różnych rzeczy.
+
+71
+00:04:05,758 --> 00:04:11,170
+Zaczniemy od dzieci i rodziców.
+
+72
+00:04:11,170 --> 00:04:15,270
+Zapewniają więc wysokiej jakości edukację artystyczną
+
+73
+00:04:15,270 --> 00:04:20,060
+i zapewniają tym uczniom wyjątkową grupę rówieśników.
+
+74
+00:04:20,060 --> 00:04:23,150
+Więc, niektórzy uczniowie mogą uznać za najważniejsze nie tyle, że zdobywają
+
+75
+00:04:23,150 --> 00:04:26,995
+wykształcenie artystyczne, ale to, że nie odnoszą się do dzieci, które grały w piłkę nożną lub piłkę nożną.
+
+76
+00:04:26,995 --> 00:04:32,055
+Chcieli spędzać czas z inną ekipą i to może jest dla nich najważniejsze.
+
+77
+00:04:32,055 --> 00:04:36,415
+Przystępność cenowa jest ważna.
+
+78
+00:04:36,415 --> 00:04:40,220
+A dla nauczycieli i administratorów prawdopodobnie ważna jest idea możliwości
+
+79
+00:04:40,220 --> 00:04:45,368
+outsourcingu funkcji artystycznej.
+
+80
+00:04:45,368 --> 00:04:48,130
+Myślę, że darczyńcy prawdopodobnie chcą,
+
+81
+00:04:48,130 --> 00:04:50,200
+z tego, co rozumiemy, kultywować sztukę lokalnie.
+
+82
+00:04:50,200 --> 00:04:55,195
+Więc, pielęgnowanie sztuki lokalnie jest tym, na czym im zależy.
+
+83
+00:04:55,195 --> 00:04:57,760
+I prawdopodobnie zależy im na poprawie edukacji
+
+84
+00:04:57,760 --> 00:05:06,595
+studentów o niskich dochodach.
+
+85
+00:05:06,595 --> 00:05:11,910
+W porządku, więc myślę, że to prawdopodobnie ich podstawowe propozycje wartości.
+
+86
+00:05:11,910 --> 00:05:13,125
+Na innych slajdach
+
+87
+00:05:13,125 --> 00:05:15,960
+możesz w pewnym sensie zwrócić uwagę na to, które
+
+88
+00:05:15,960 --> 00:05:20,485
+segmenty klientów uważają, które propozycje wartości są ważne.
+
+89
+00:05:20,485 --> 00:05:23,268
+Więc teraz dochodzimy do dostawy połowy propozycji.
+
+90
+00:05:23,268 --> 00:05:27,192
+Jak dostarczają te propozycje wartości jako firma?
+
+91
+00:05:27,192 --> 00:05:29,700
+Mają więc kilka kluczowych działań,
+
+92
+00:05:29,700 --> 00:05:32,670
+o których rozmawialiśmy, które mają związek z samą edukacją artystyczną,
+
+93
+00:05:32,670 --> 00:05:34,500
+zbieraniem pieniędzy i tworzeniem
+
+94
+00:05:34,500 --> 00:05:39,964
+powtarzalnej infrastruktury do dostarczania tej propozycji wartości.
+
+95
+00:05:39,964 --> 00:05:42,240
+Tak więc, jeśli chodzi o kluczowe działania, możemy mieć
+
+96
+00:05:42,240 --> 00:05:46,015
+takie rzeczy, jak dobrze, że opracowują program nauczania.
+
+97
+00:05:46,015 --> 00:05:49,725
+Nie budują zbyt wiele własnego programu nauczania, szukają go w niektórych miejscach.
+
+98
+00:05:49,725 --> 00:05:53,735
+Ale to wciąż ważny element budowy ich infrastruktury.
+
+99
+00:05:53,735 --> 00:05:57,710
+Rozwój uczniów lub zastanawianie się, jak przenosimy Timmy"ego lub
+
+100
+00:05:57,710 --> 00:06:01,998
+Tamrę z klasy pierwszej do szóstej w ramach edukacji artystycznej,
+
+101
+00:06:01,998 --> 00:06:05,420
+to może właśnie nazwali rozwojem uczniów.
+
+102
+00:06:05,420 --> 00:06:06,615
+To zdecydowanie kluczowe działanie,
+
+103
+00:06:06,615 --> 00:06:11,300
+tworzenie ciągłości z roku na rok dla uczniów, tak aby nie była to tylko
+
+104
+00:06:11,300 --> 00:06:16,970
+jednorazowa rzecz, ale raczej rodzaj powtarzalnego łuku doświadczeń artystycznych.
+
+105
+00:06:16,970 --> 00:06:19,148
+A potem, co jeszcze? Programowanie szkolne,
+
+106
+00:06:19,148 --> 00:06:21,740
+więc możliwość dostarczania sztuk i rzeczy do szkół, ponieważ
+
+107
+00:06:21,740 --> 00:06:25,400
+szkoły to cenią i w ten sposób stają przed tą publicznością.
+
+108
+00:06:25,400 --> 00:06:27,620
+Rozwój wolontariatu, ponieważ tyle
+
+109
+00:06:27,620 --> 00:06:30,320
+czasu, który poświęcają na
+
+110
+00:06:30,320 --> 00:06:33,620
+świadczenie usługi, poświęcają rodzice i inni wolontariusze.
+
+111
+00:06:33,620 --> 00:06:39,470
+I zaangażowanie darczyńców, więc w zasadzie sprzedawanie darczyńców za pozostawanie zaangażowanym w sprawę.
+
+112
+00:06:39,470 --> 00:06:45,444
+A jakie są aktywa, które mają, które im to umożliwiają?
+
+113
+00:06:45,444 --> 00:06:47,330
+Dobrze, fakt, że mają takie doświadczenie w
+
+114
+00:06:47,330 --> 00:06:49,825
+robieniu tego przez jakiś czas, jest naprawdę ważny.
+
+115
+00:06:49,825 --> 00:06:53,200
+Obiekt, fizyczny budynek, który mają, powiedzmy,
+
+116
+00:06:53,200 --> 00:06:58,030
+został przekazany i znajduje się w centralnej części miasta, do której może dotrzeć wiele szkół.
+
+117
+00:06:58,030 --> 00:06:59,840
+Mają wielu powtarzających się dawców,
+
+118
+00:06:59,840 --> 00:07:02,780
+więc te relacje z dawcami są naprawdę ważne.
+
+119
+00:07:02,780 --> 00:07:06,290
+Ich program nauczania, który mają, to zasób.
+
+120
+00:07:06,290 --> 00:07:08,495
+A ich baza wolontariuszy jest również,
+
+121
+00:07:08,495 --> 00:07:12,583
+powiedziałbym, zasobem, w porządku.
+
+122
+00:07:12,583 --> 00:07:15,224
+Mamy więc pomysł na zasoby.
+
+123
+00:07:15,224 --> 00:07:17,535
+Teraz przyjrzymy się tym partnerom.
+
+124
+00:07:17,535 --> 00:07:20,560
+Kim więc są ludzie, którzy pomagają
+
+125
+00:07:20,560 --> 00:07:25,036
+im wykonywać kluczowe czynności, które w rzeczywistości nie działają w firmie?
+
+126
+00:07:25,036 --> 00:07:28,735
+I możemy pomyśleć o kilku z nich, prawdopodobnie rodzice,
+
+127
+00:07:28,735 --> 00:07:34,040
+wolontariusze, szkoły, darczyńcy,
+
+128
+00:07:34,040 --> 00:07:40,985
+władze miasta pomagają im w darowiznach i przestrzeni,
+
+129
+00:07:40,985 --> 00:07:47,285
+dostawcy treści dają im sztuki, musicale i tak dalej.
+
+130
+00:07:47,285 --> 00:07:49,024
+Teraz, i ich struktura kosztów,
+
+131
+00:07:49,024 --> 00:07:50,150
+więc jakie są ich duże czynniki kosztowe?
+
+132
+00:07:50,150 --> 00:07:51,320
+Cóż, mają pensje nauczycieli,
+
+133
+00:07:51,320 --> 00:07:53,415
+to duże.
+
+134
+00:07:53,415 --> 00:07:55,020
+Mają pensje pracowników,
+
+135
+00:07:55,020 --> 00:07:59,025
+więc ludzie, którzy pomagają w prowadzeniu biznesu, ale nie są zaangażowani w nauczanie.
+
+136
+00:07:59,025 --> 00:08:03,000
+Licencjonowanie treści tych różnych sztuk i tak dalej.
+
+137
+00:08:03,000 --> 00:08:06,570
+I produkcja, wprowadzili te sztuki.
+
+138
+00:08:06,570 --> 00:08:12,164
+Chodzi mi o to, że muszą je promować, chociaż oczywiście ludzie działają za darmo.
+
+139
+00:08:12,164 --> 00:08:14,850
+Więc, to jest sposób, aby to zrobić ołówkiem.
+
+140
+00:08:14,850 --> 00:08:17,130
+Teraz, trzeba przyznać, że znam
+
+141
+00:08:17,130 --> 00:08:20,320
+tę firmę i to ćwiczenie, więc przeszedłem przez to dość szybko.
+
+142
+00:08:20,320 --> 00:08:24,000
+Ale naprawdę myślę, że po kilku ćwiczeniach
+
+143
+00:08:24,000 --> 00:08:27,420
+przekonasz się, że możesz zrobić pytania i odpowiedzi i możesz to naszkicować w
+
+144
+00:08:27,420 --> 00:08:31,905
+około 20 minut ze współpracownikiem, który wie o danej firmie.
+
+145
+00:08:31,905 --> 00:08:35,670
+I prawdopodobnie okaże się, że jest to naprawdę przydatny sposób na zakotwiczyć swoje,
+
+146
+00:08:35,670 --> 00:08:38,120
+szczególnie, projekty IT.
+
+147
+00:08:38,120 --> 00:08:41,010
+W trakcie lekcji porozmawiamy o tym,
+
+148
+00:08:41,010 --> 00:08:44,040
+jak wprowadzić te kluczowe działania do
+
+149
+00:08:44,040 --> 00:08:47,820
+procesu prototypowania, aby upewnić się, że kierujesz rzeczami, które są naprawdę
+
+150
+00:08:47,820 --> 00:08:49,830
+cenne dla firmy,
+
+151
+00:08:49,830 --> 00:08:53,770
+wdrażając IT zamiast tworzyć rzeczy, których nikt nie chce.

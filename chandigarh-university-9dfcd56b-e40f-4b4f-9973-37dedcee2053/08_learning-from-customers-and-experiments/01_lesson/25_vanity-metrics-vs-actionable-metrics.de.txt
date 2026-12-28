@@ -1,0 +1,38 @@
+Nachdem Sie dieses Video gesehen haben, werden Sie in
+der Lage sein, die Grenzen von selbstgefälligen Metriken zu erkennen, den Wert verwertbarer Metriken zu beschreiben, und Beispiele für verwertbare Metriken aufzulisten. Hüten Sie sich vor selbstgefälligen Metriken. Eitelkeitsmetriken sind gut, um sich großartig zu fühlen,
+aber schlecht, um etwas zu unternehmen. Betrachten Sie beispielsweise die Metrik "Treffer"
+auf einer Website. Sie könnten ausrufen: "Das ist großartig, wir haben
+10.000 Zugriffe auf unsere Website!" Aber... was bedeutet ein Treffer? Was repräsentiert ein Treffer? Hat eine Person nervös 10.000 Mal geklickt? Haben 10.000 Menschen einmal geklickt und sind wieder gegangen? Sie wissen es nicht. Sie wissen nicht, was Sie als nächstes tun sollen
+weil Sie nicht wissen, was die Besucher überhaupt erst auf Ihre Website
+gelockt hat, und so wissen Sie nicht, was Sie als nächstes tun sollen. Die Anzahl der Klicks allein ist keine verwertbare
+Kennzahl. Es zeigt Aktivität an, aber man weiß nicht,
+ob es sich um gute oder schlechte Aktivität handelt. In den meisten Fällen ist dies keine sehr hilfreiche Kennzahl. Stattdessen möchten Sie verwertbare Metriken verwenden. Stellen Sie sich vor, Sie fügen eine neue Funktion
+zu Ihrer Website hinzu, und Sie führen sie zunächst mit A/B-Tests ein, bei denen 50 % der Kunden
+in Gruppe B die neue Funktion sehen und die anderen 50 % der Gruppe A nicht. Ein paar Tage später vergleichen Sie die Einnahmen,
+die Sie bei jeder Kundengruppe erzielt haben, und stellen fest, dass Gruppe B einen um 20 % höheren
+Umsatz pro Kunde hat. Denken Sie an all die Entscheidungen, die Sie treffen können. Natürlich möchten Sie die Funktion
+für 100 % Ihrer Kunden bereitstellen, um steigende Einnahmen von allen zu bekommen. Sie könnten weiterhin mit weiteren Features wie diesem experimentieren. Jetzt haben Sie eine Ursache und eine Wirkung. Sie wissen, was Sie getan haben, und können Maßnahmen ergreifen,
+um mehr oder weniger das gleiche gewünschte Ergebnis zu erzielen. Machen Sie sich klar, dass Sie wahrscheinlich auch
+etwas entdeckt haben, das besonders wertvoll für Ihre Kunden ist. Das ist die Stärke von verwertbaren Metriken; also,
+stellen Sie sicher, dass Ihre Kennzahlen verwertbar sind. Hier einige Beispiele für verwertbare Metriken. Diese stammen von Eric Ries, dem Autor von The Lean
+Startup. Verkürzen Sie die Markteinführungszeit für neue Funktionen. Es ist sehr wichtig, dass Sie neue Funktionen veröffentlichen,
+um Ihre Kunden so schnell wie möglich begeistern zu können. Erhöhen Sie die Gesamtverfügbarkeit des Produkts. Es spielt keine Rolle, welche neuen Funktionen Sie
+einführen, wenn das Produkt nicht verfügbar ist, sodass Ihre Kunden es nicht nutzen können. Verkürzen Sie die Zeit, die für die Bereitstellung einer
+Softwareversion benötigt wird. Dies ist Teil der ersten Metrik, konzentriert sich aber
+auf die Bereitstellung, sobald die Version fertig ist, um sie einzusetzen. Erhöhen Sie den Prozentsatz der, in den Tests, entdeckten Fehler
+vor der Produktion. Es ist sehr wichtig, Mängel so früh wie möglich zu erkennen. Eine andere Betrachtungsweise ist die Verringerung
+der Fehler auf Produktionsebene. Nutzen Sie Ihre Hardware-Infrastruktur effizienter. Dies wirkt sich direkt auf die Kosten der verkauften Waren aus. Wenn Sie die Kosten senken, bedeutet das mehr Gewinn,
+bereits vorhandene Ressourcen effizienter zu nutzen ist etwas, das Sie messen und entsprechend handeln können. Und schnelle Bereitstellung von Leistungs- und Benutzerfeedback
+an den Produktmanager. Informationen zu besitzen, wenn es darauf ankommt,
+ist wichtig, um fundierte Entscheidungen zu treffen. In ihrem 2017 gehaltenen Vortrag mit dem Titel "Tools
+Won't Fix Your Broken DevOps" erklärte Nicole Forsgren die ihrer Meinung nach vier wichtigsten
+verwertbaren Metriken. Die erste ist die mittlere Vorlaufzeit. Wie lange dauert es, bis eine Idee zur Produktion kommt? Wie lange dauert es von dem Zeitpunkt an, an dem Ihr
+Stakeholder nach der neuen Funktion fragt, bis diese Funktion in seine Hände kommt? Die zweite ist die Release-Frequenz. Wie schnell können Sie Dinge freigeben? Hoffentlich so schnell wie nötig und nicht früher. Sie möchten nicht von einem Wettbewerber unter Druck gesetzt
+werden und dann viel Zeit brauchen, um zu antworten. Der dritte Punkt ist die Ausfallquote von Änderungen. Wie oft scheitern die Dinge, die Sie in Umlauf bringen? Sie möchten sicherstellen, dass während Sie schneller
+freigeben, die Änderungen nicht fehlschlagen, wenn sie bereitgestellt werden. Geschwindigkeit ist bedeutungslos, wenn sie das System
+destabilisiert. Die vierte ist die mittlere Zeit bis zur Wiederherstellung. Wie lange dauert es, wenn etwas
+scheitert, um sich von dem Fehler zu erholen? Anstatt sich mit der mittleren Zeit bis zum Scheitern zu
+beschäftigen, sollten Sie widerstandsfähig sein, wenn Sie scheitern und sich schnell erholen können, wenn es passiert. In diesem Video haben Sie gelernt, dass Eitelkeitsmetriken
+auf den ersten Blick verlockend sein mögen, aber begrenzte verwertbare Erkenntnisse geben. Verwertbare Metriken bieten sinnvolle Möglichkeiten,
+Ihren Prozess zu messen und Ziele zu erreichen. Zu den verwertbaren DevOps-Kennzahlen gehören die durchschnittliche Vorlaufzeit,
+die Häufigkeit von Veröffentlichungen, die Fehlerquote bei Änderungen, und die mittlere Zeit bis zur Wiederherstellung.

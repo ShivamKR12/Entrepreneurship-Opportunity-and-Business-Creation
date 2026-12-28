@@ -1,0 +1,443 @@
+1
+00:00:00,000 --> 00:00:07,826
+[MUSIQUE]
+
+2
+00:00:07,826 --> 00:00:12,140
+Alors, j'espère que vous êtes sur la bonne voie pour terminer votre projet Capstone.
+
+3
+00:00:13,210 --> 00:00:14,110
+Pour cette étape importante,
+
+4
+00:00:14,110 --> 00:00:17,289
+vous ferez une présentation approximative de votre produit ou service.
+
+5
+00:00:18,480 --> 00:00:20,060
+Voici les objectifs.
+
+6
+00:00:20,060 --> 00:00:24,610
+Vous identifierez le contenu et l'organisation appropriés pour les présentations courtes.
+
+7
+00:00:25,760 --> 00:00:30,020
+Vous allez passer en revue les directives relatives aux techniques de présentation efficaces.
+
+8
+00:00:30,020 --> 00:00:32,870
+Enfin, vous soumettrez votre présentation approximative pour
+
+9
+00:00:32,870 --> 00:00:34,940
+examen par les autres apprenants du cours.
+
+10
+00:00:36,070 --> 00:00:38,920
+Commençons par parler de courts pitchs.
+
+11
+00:00:38,920 --> 00:00:41,310
+Ces emplacements sont parfois appelés « elevator pitch »,
+
+12
+00:00:41,310 --> 00:00:45,540
+car vous êtes censé être capable de les fournir dans le temps nécessaire pour vous rendre
+
+13
+00:00:45,540 --> 00:00:50,630
+du rez-de-chaussée au dernier étage d'un immeuble de bureaux, généralement environ une minute.
+
+14
+00:00:52,230 --> 00:00:55,810
+Un argumentaire peut être utilisé pour persuader quelqu'un d'acheter votre produit ou
+
+15
+00:00:55,810 --> 00:01:00,750
+service, d'adopter une nouvelle idée ou parfois de vous donner un emploi.
+
+16
+00:01:01,820 --> 00:01:06,123
+Dans ce projet, cependant, vous allez donner un pitch légèrement plus long, d'une
+
+17
+00:01:06,123 --> 00:01:08,020
+durée de trois à cinq minutes.
+
+18
+00:01:08,020 --> 00:01:09,560
+Et le but de votre argumentaire
+
+19
+00:01:09,560 --> 00:01:12,870
+est de persuader quelqu'un d'investir dans votre produit ou service.
+
+20
+00:01:14,470 --> 00:01:21,250
+Les clés d'un pitch réussi sont qu'il soit court, clair et convaincant.
+
+21
+00:01:21,250 --> 00:01:25,300
+D'ailleurs, vous avez peut-être remarqué que nous avons utilisé ces mots à plusieurs reprises
+
+22
+00:01:25,300 --> 00:01:27,220
+au cours de la spécialisation.
+
+23
+00:01:27,220 --> 00:01:30,270
+C'est parce que le temps est très important dans la communication d'entreprise.
+
+24
+00:01:32,100 --> 00:01:34,340
+La première chose que vous pouvez faire, lorsque vous présentez votre argumentaire,
+
+25
+00:01:34,340 --> 00:01:37,120
+est de vous présenter avec votre nom et votre entreprise.
+
+26
+00:01:38,260 --> 00:01:40,260
+Vous l'avez déjà pratiqué lors d'une étape précédente.
+
+27
+00:01:41,260 --> 00:01:45,870
+Cependant, comme vous l'avez déjà appris, il est également courant d'attirer d'abord l'
+
+28
+00:01:45,870 --> 00:01:50,410
+attention de votre public avec un hook, puis de vous présenter.
+
+29
+00:01:51,610 --> 00:01:56,440
+Passons donc rapidement en revue ce que vous avez appris sur les crochets et listons quelques exemples de la
+
+30
+00:01:56,440 --> 00:02:00,330
+façon dont vous pouvez utiliser les crochets dans une présentation pour présenter un produit ou un service.
+
+31
+00:02:01,760 --> 00:02:05,330
+Tout d'abord, vous devez utiliser un crochet dans les dix premières secondes environ.
+
+32
+00:02:06,770 --> 00:02:10,070
+Très souvent, vous direz quelque chose en rapport avec le problème ou le
+
+33
+00:02:10,070 --> 00:02:12,850
+besoin auquel répond votre produit ou service.
+
+34
+00:02:13,890 --> 00:02:16,040
+Une technique est une question.
+
+35
+00:02:16,040 --> 00:02:20,750
+Vous pouvez poser des questions simples « oui non », en commençant par « Avez-vous déjà ? »
+
+36
+00:02:20,750 --> 00:02:22,410
+Et connectez-le à un problème ou à un besoin.
+
+37
+00:02:23,580 --> 00:02:26,550
+S'il engage le public sur le plan personnel ou
+
+38
+00:02:26,550 --> 00:02:29,150
+émotionnel, cela le rend encore meilleur.
+
+39
+00:02:30,180 --> 00:02:33,260
+Par exemple, avez-vous déjà bu de l'eau au mauvais goût ?
+
+40
+00:02:34,290 --> 00:02:38,070
+Ou êtes-vous déjà tombé malade en buvant de l'eau contaminée ?
+
+41
+00:02:39,740 --> 00:02:42,860
+Vous pouvez également poser des questions si vous le souhaitez.
+
+42
+00:02:42,860 --> 00:02:46,600
+Par exemple, avez-vous déjà rêvé de rentrer du travail, de
+
+43
+00:02:46,600 --> 00:02:50,360
+monter directement dans la voiture et de vous rendre dans un magnifique camping au bord de l'océan ?
+
+44
+00:02:52,410 --> 00:02:55,100
+Un autre type de question est une question négative.
+
+45
+00:02:55,100 --> 00:02:58,980
+Par exemple, ne penses-tu pas que nous passons trop de temps à déjeuner ?
+
+46
+00:03:00,520 --> 00:03:03,110
+Lorsque nous posons ce genre de questions,
+
+47
+00:03:03,110 --> 00:03:05,150
+vous vous attendez à ce que le public soit d'accord avec vous.
+
+48
+00:03:05,150 --> 00:03:07,470
+Voici d'autres exemples.
+
+49
+00:03:09,070 --> 00:03:11,460
+N'êtes-vous pas frustré par l'heure à laquelle les bus arrivent ?
+
+50
+00:03:13,020 --> 00:03:15,630
+N'est-il pas difficile de décider quoi manger pour le déjeuner tous les jours ?
+
+51
+00:03:17,920 --> 00:03:21,030
+Vous pouvez également utiliser des questions de rhétorique.
+
+52
+00:03:21,030 --> 00:03:24,350
+N'oubliez pas que ce sont des questions que vous poserez au public, mais
+
+53
+00:03:24,350 --> 00:03:25,980
+vous ne vous attendez pas à ce qu'il réponde.
+
+54
+00:03:27,150 --> 00:03:28,140
+Tu vas donner la réponse.
+
+55
+00:03:29,640 --> 00:03:31,140
+Voici un exemple.
+
+56
+00:03:31,140 --> 00:03:33,610
+Quel est l'objet le plus souvent laissé dans les chambres d'hôtel ?
+
+57
+00:03:35,520 --> 00:03:38,590
+N'oubliez pas que vous devez faire une pause pendant une seconde avant d'y répondre vous-même.
+
+58
+00:03:39,830 --> 00:03:42,020
+Quel est l'objet le plus souvent laissé dans les chambres d'hôtel ?
+
+59
+00:03:43,850 --> 00:03:44,450
+Chargeurs de téléphone
+
+60
+00:03:46,150 --> 00:03:50,130
+Ensuite, vous pouvez utiliser une histoire personnelle, que ce soit sur vous-même ou sur
+
+61
+00:03:50,130 --> 00:03:55,050
+quelqu'un d'autre, surtout si elle touche le public sur le plan émotionnel.
+
+62
+00:03:56,100 --> 00:03:57,500
+Par exemple, il y a
+
+63
+00:03:57,500 --> 00:04:01,890
+trois ans, j'ai passé un mois à l'hôpital après avoir bu de l'eau contaminée.
+
+64
+00:04:03,760 --> 00:04:06,600
+Troisièmement, vous pouvez fournir une statistique surprenante.
+
+65
+00:04:07,930 --> 00:04:10,520
+Vous pouvez le faire sous forme de déclaration.
+
+66
+00:04:10,520 --> 00:04:15,171
+Chaque année, les Américains jettent 14 millions de tonnes de vêtements.
+
+67
+00:04:15,171 --> 00:04:17,310
+Ou comme question.
+
+68
+00:04:17,310 --> 00:04:21,150
+Saviez-vous que les Américains jettent 14 millions de tonnes de vêtements par an ?
+
+69
+00:04:22,730 --> 00:04:25,630
+Bien, parlons de répétition ici.
+
+70
+00:04:25,630 --> 00:04:30,600
+Si vous voulez vraiment avoir un impact avec vos statistiques, vous pouvez les répéter.
+
+71
+00:04:32,380 --> 00:04:36,020
+Saviez-vous que les Américains jettent 14 millions de tonnes de vêtements par an ?
+
+72
+00:04:36,020 --> 00:04:38,980
+14 millions de tonnes.
+
+73
+00:04:40,280 --> 00:04:44,900
+Avez-vous remarqué que lorsque j'ai répété ces mots, j'ai insisté sur chacun d'eux ?
+
+74
+00:04:44,900 --> 00:04:46,720
+14 millions de tonnes.
+
+75
+00:04:48,170 --> 00:04:50,060
+OK, une fois que vous avez donné votre crochet et que
+
+76
+00:04:50,060 --> 00:04:54,420
+vous vous êtes présenté, vous devez expliquer quel est le problème ou le besoin.
+
+77
+00:04:54,420 --> 00:04:58,810
+Et comment votre produit ou service résoudra le problème ou répondra à ce besoin.
+
+78
+00:05:00,340 --> 00:05:04,350
+Lorsque vous décrivez votre produit ou service, soyez bref et simple et
+
+79
+00:05:04,350 --> 00:05:06,130
+évitez le vocabulaire technique.
+
+80
+00:05:07,530 --> 00:05:11,920
+Donnez ensuite quelques brèves informations sur vous, votre expérience et votre entreprise.
+
+81
+00:05:13,150 --> 00:05:16,380
+Vous pouvez ensuite parler de marketing, du marché cible, de
+
+82
+00:05:16,380 --> 00:05:18,050
+votre plan marketing et de votre prix.
+
+83
+00:05:19,350 --> 00:05:21,380
+N'oubliez pas de souligner en quoi votre produit ou
+
+84
+00:05:21,380 --> 00:05:24,060
+service sera différent de celui de vos concurrents.
+
+85
+00:05:25,550 --> 00:05:30,250
+Enfin, vous pouvez parler des informations financières et de vos prévisions de ventes, et de la question de
+
+86
+00:05:30,250 --> 00:05:32,079
+savoir si vous prévoyez de réussir.
+
+87
+00:05:33,600 --> 00:05:39,670
+Maintenant, n'oubliez pas que l'objectif principal est de demander un investissement dans votre produit ou service.
+
+88
+00:05:39,670 --> 00:05:41,780
+Vous pouvez le faire dès le début.
+
+89
+00:05:41,780 --> 00:05:44,840
+Par exemple, bonjour, je m'appelle Ann Tait et
+
+90
+00:05:44,840 --> 00:05:49,730
+je demande 100 000$ pour une participation de 10 % dans ma société Box Camp.
+
+91
+00:05:51,030 --> 00:05:52,250
+Ou vers la fin.
+
+92
+00:05:53,250 --> 00:05:55,615
+Je demande donc
+
+93
+00:05:55,615 --> 00:06:00,090
+100 000$ pour nous aider à étendre nos activités au Canada en échange d'une part de 10 %.
+
+94
+00:06:02,140 --> 00:06:04,200
+OK, c'est donc l'organisation.
+
+95
+00:06:04,200 --> 00:06:07,090
+Passons rapidement en revue certaines directives tirées
+
+96
+00:06:07,090 --> 00:06:10,310
+des scores des présentations pour rendre votre présentation efficace.
+
+97
+00:06:12,090 --> 00:06:15,530
+Donnez des indications claires lorsque vous passez d'un sujet à un autre.
+
+98
+00:06:16,880 --> 00:06:20,650
+Attirez l'attention sur tous les graphiques et donnez le point principal qu'ils montrent.
+
+99
+00:06:22,450 --> 00:06:24,940
+Assurez-vous que tout est clair et simple.
+
+100
+00:06:26,780 --> 00:06:30,190
+Pratiquez votre présentation plusieurs fois pour vous sentir en confiance.
+
+101
+00:06:31,510 --> 00:06:34,610
+Enregistrez votre voix, puis écoutez-la.
+
+102
+00:06:34,610 --> 00:06:40,720
+Assurez-vous de ne pas utiliser trop de remplisseuses, ni au mauvais endroit.
+
+103
+00:06:41,940 --> 00:06:43,750
+Assurez-vous de ne pas parler trop vite.
+
+104
+00:06:44,870 --> 00:06:50,160
+Assurez-vous également d'avoir l'air enthousiaste et de souligner les points importants.
+
+105
+00:06:51,330 --> 00:06:54,110
+Très bien, c'est tout pour cette étape importante.
+
+106
+00:06:54,110 --> 00:06:57,580
+Lorsque vous êtes prêt, soumettez votre présentation, puis vous pourrez donner et
+
+107
+00:06:57,580 --> 00:06:59,720
+obtenir des commentaires d'autres apprenants.
+
+108
+00:06:59,720 --> 00:07:03,220
+Vous pouvez ensuite réviser votre présentation en fonction de ces commentaires pour
+
+109
+00:07:03,220 --> 00:07:04,150
+la soumission finale.
+
+110
+00:07:05,340 --> 00:07:08,839
+Encore une fois, bonne chance pour franchir cette étape importante, vous y arriverez.
+
+111
+00:07:08,839 --> 00:07:13,559
+[MUSIQUE]

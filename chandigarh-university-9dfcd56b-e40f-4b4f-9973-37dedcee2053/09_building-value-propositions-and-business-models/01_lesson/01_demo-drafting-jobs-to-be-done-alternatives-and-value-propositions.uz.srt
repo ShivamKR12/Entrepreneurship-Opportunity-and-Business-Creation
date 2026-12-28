@@ -1,0 +1,227 @@
+1
+00:00:00,000 --> 00:00:02,520
+Keling, ushbu bajariladigan ishlarni
+
+2
+00:00:02,520 --> 00:00:04,920
+,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternativlarni va qiymat takliflarini qanday eskizimizni ko'rib chiqaylik, shun
+
+4
+00:00:07,259 --> 00:00:08,430
+da biz foydalanuvchimiz uchun muhim bo'lgan
+
+5
+00:00:08,430 --> 00:00:19,710
+narsalar haqida yaxshi, qattiq, muhim va sinovdan o'tkaziladigan mijozlarga qaratiladigan nuqtai nazarga ega bo'lamiz, shunda biz tegishli, yo'naltirilgan foydalanuvchi hikoyalarini va u erdan chiqindilarni kamaytiradigan
+
+6
+00:00:19,710 --> 00:00:23,115
+yaxshi, mustahkam dasturiy ta'minotni amalga oshirishimizga ishonch hosil qilamiz.
+
+7
+00:00:23,115 --> 00:00:24,900
+Men bu erda
+
+8
+00:00:24,900 --> 00:00:29,580
+HDD shablonini qaytib keldim va shoshilinch HVAC uchun davom etaman.
+
+9
+00:00:29,580 --> 00:00:33,735
+Ular ko'rib chiqadigan bir ish ta'mirlash va xizmat ko'rsatish
+
+10
+00:00:33,735 --> 00:00:42,130
+uchun HVAC hujjatlarini topishdir.
+
+11
+00:00:42,130 --> 00:00:49,160
+Hozirgi muqobil
+
+12
+00:00:49,160 --> 00:00:52,895
+sotuvchining saytlarda bu docs uchun Google uchun yoki biz hozir
+
+13
+00:00:52,895 --> 00:00:59,085
+bor cheklangan docs tizimi foydalanish.
+
+14
+00:00:59,085 --> 00:01:02,200
+Bizning qiymat takli
+
+15
+00:01:02,200 --> 00:01:06,785
+fimiz, bu erda yana, men ularni har doim sinovdan o'tkaziladigan sillogizm sifatida yozardim, shunda u soxtalashtiriladi
+
+16
+00:01:06,785 --> 00:01:08,030
+va siz nimani qidirayotganingizni bilasiz.
+
+17
+00:01:08,030 --> 00:01:15,995
+Agar biz ushbu qo'llanmalarni
+
+18
+00:01:15,995 --> 00:01:25,765
+standartlashtiradigan va birlashtiradigan hujjat repo tuzsak,
+
+19
+00:01:25,765 --> 00:01:28,745
+unda biz uni ishlatamiz matnlar, u saytdagi
+
+20
+00:01:28,745 --> 00:01:34,660
+vaqtini kamaytiradi.
+
+21
+00:01:34,660 --> 00:01:38,040
+Biz bor. To'g'ri yoki noto'g'ri. Bu o'ziga xos.
+
+22
+00:01:38,040 --> 00:01:40,500
+Biz u gipotetik tegishli ekanini kim bilamiz,
+
+23
+00:01:40,500 --> 00:01:42,905
+va biz
+
+24
+00:01:42,905 --> 00:01:46,130
+bu bir ustida qaytarib istiqbolli qiziqarli natijalar olish, agar biz mavzu intervyular qilish
+
+25
+00:01:46,130 --> 00:01:49,700
+mumkin, biz, ehtimol, MVP sinov oldinga harakat mumkin.
+
+26
+00:01:49,700 --> 00:01:52,445
+Yaxshi o'lchov uchun yana birini olaylik.
+
+27
+00:01:52,445 --> 00:01:59,040
+Men a uchun almashtirish qismlarini olmoqdaman,
+
+28
+00:02:00,220 --> 00:02:02,630
+bu ular o'rganib ayting yana biri.
+
+29
+00:02:02,630 --> 00:02:05,795
+Ular qo'ng'iroq yoki matnli jo'
+
+30
+00:02:05,795 --> 00:02:12,135
+natish va mijoz bilan go-between sifatida harakat qilishi mumkin.
+
+31
+00:02:12,135 --> 00:02:14,800
+Bu unchalik ajoyib emas.
+
+32
+00:02:15,140 --> 00:02:24,635
+Agar biz o'z-o'zini xizmat qismlari buyurtma ilovasini qursak,
+
+33
+00:02:24,635 --> 00:02:29,630
+matnlar uni ishlatadi va u hisob-kit
+
+34
+00:02:29,630 --> 00:02:35,575
+ob qilinmaydigan vaqtni kamaytiradi.
+
+35
+00:02:35,575 --> 00:02:38,730
+Yana bu haqmi yoki bu noto'g'ri?
+
+36
+00:02:38,730 --> 00:02:40,100
+Men darhol bilmayman,
+
+37
+00:02:40,100 --> 00:02:43,205
+lekin bilamanki, bu biz qaerga borib, bu farazlarni
+
+38
+00:02:43,205 --> 00:02:47,865
+mavzu intervyulari bilan tasdiqlashimiz yoki soxtalashtirishimiz mumkin bo'lgan joyga etarlicha o'ziga xos.
+
+39
+00:02:47,865 --> 00:02:51,185
+Agar takliflar istiqbolli ko'rinishga ega deb hisoblasak, MVPlar.
+
+40
+00:02:51,185 --> 00:02:54,020
+Siz qilishni xohlashingiz mumkin bo'lgan boshqa bir kichik taktik narsa,
+
+41
+00:02:54,020 --> 00:02:56,810
+agar siz bu yer
+
+42
+00:02:56,810 --> 00:03:18,620
+ga kirsangiz va Insert Bookmark ga kirsangiz, unda nima qilishingiz mumkin, bu doc ichidagi yoki boshqa joyga nusxa ko'chirishingiz va joylashtirishingiz mumkin bo'lgan ozgina havolangiz bor, masalan, foydalanuvchi hikoyalaringiz yoki bunga havola qilmoqchi bo'lgan eslatma bilan, masalan, ko'p vaqt bu narsalarni ishlatish imkoniyatiga ega uni hamma
+
+43
+00:03:18,620 --> 00:03:19,880
+uchun mos keladigan tarzda tartibga solish elementi.
+
+44
+00:03:19,880 --> 00:03:21,140
+Bu sizning muay
+
+45
+00:03:21,140 --> 00:03:22,370
+yan kontekstingizda turli narsalarni anglatishi mumkin,
+
+46
+00:03:22,370 --> 00:03:24,400
+ammo bu tez uy sharoitida eslatma.
+
+47
+00:03:24,400 --> 00:03:26,180
+Umuman olganda, menimcha, muhim narsa
+
+48
+00:03:26,180 --> 00:03:27,970
+shundaki, ular mijozlarga tegishli.
+
+49
+00:03:27,970 --> 00:03:29,390
+Siz
+
+50
+00:03:29,390 --> 00:03:35,630
+haqida bilib ayting va ular sotayotgan sinov bilan tasdiqlangan yoki soxtalashtirilgan bo'lishi uchun etarlicha o'ziga xos bor.
+
+51
+00:03:35,630 --> 00:03:37,370
+Buni qilish oson. Siz buni doskada qilishingiz mumkin.
+
+52
+00:03:37,370 --> 00:03:39,410
+Siz hatto tasodifiy suhbatda ham qilishingiz
+
+53
+00:03:39,410 --> 00:03:41,630
+mumkin edi va uni o'sha paytda aniq yozmasligingiz mumkin.
+
+54
+00:03:41,630 --> 00:03:43,580
+Bu haqda
+
+55
+00:03:43,580 --> 00:03:46,010
+katta bitim qilishdan ko'ra siz faqat muntazam ravishda foydalanishingiz mumkin bo'lgan vosita.
+
+56
+00:03:46,010 --> 00:03:47,540
+Bu mijoz
+
+57
+00:03:47,540 --> 00:03:52,860
+haqida tushunishning chiroyli, mustahkam poydevori asosida qurayotganimizga ishonch hosil qilishning muhim narsadir.

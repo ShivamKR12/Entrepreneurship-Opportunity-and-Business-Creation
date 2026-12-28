@@ -1,0 +1,443 @@
+1
+00:00:00,230 --> 00:00:03,480
+Willkommen zurück. Vorhin haben Sie
+
+2
+00:00:03,480 --> 00:00:06,015
+sich eine Beispielsitzung Designkritiksitzung angesehen.
+
+3
+00:00:06,015 --> 00:00:09,120
+Dann haben wir einige Strategien besprochen, wie Sie
+
+4
+00:00:09,120 --> 00:00:10,800
+Feedback aufnehmen und daraus
+
+5
+00:00:10,800 --> 00:00:13,005
+Maßnahmen zur Verbesserung Ihrer Designs generieren können.
+
+6
+00:00:13,005 --> 00:00:15,540
+In diesem Video werde ich das Feedback aus
+
+7
+00:00:15,540 --> 00:00:18,645
+der Designkritik nutzen, um einige Aktualisierungen an meinen Mockups vorzunehmen.
+
+8
+00:00:18,645 --> 00:00:20,460
+Zur Erinnerung: Hier sind
+
+9
+00:00:20,460 --> 00:00:23,115
+die fünf Punkte, bei denen ich beschlossen habe, Maßnahmen zu ergreifen:
+
+10
+00:00:23,115 --> 00:00:24,810
+Erstellen Sie mehr Bildschirme für
+
+11
+00:00:24,810 --> 00:00:27,300
+den Teil der Hundeauswahl im Aufrufabfolge von Webseiten.
+
+12
+00:00:27,300 --> 00:00:31,155
+Stellen Sie sicher, dass die Tasten die gleiche Höhe und Breite haben.
+
+13
+00:00:31,155 --> 00:00:34,155
+Überprüfen Sie die Platzierung der Tasten.
+
+14
+00:00:34,155 --> 00:00:39,190
+Iteriere die Icon-Designs am oberen Bildschirmrand.
+
+15
+00:00:39,190 --> 00:00:40,670
+Und überprüfen Sie, ob der Farbkontrast den
+
+16
+00:00:40,670 --> 00:00:42,530
+Barrierefreiheitsstandards entspricht.
+
+17
+00:00:42,530 --> 00:00:44,950
+Lassen Sie uns mit dem ersten Aktionselement beginnen,
+
+18
+00:00:44,950 --> 00:00:46,700
+bei dem mehr Bildschirme für
+
+19
+00:00:46,700 --> 00:00:48,770
+den Teil der Hundeauswahl im Aufrufabfolge von Webseiten erstellt werden.
+
+20
+00:00:48,770 --> 00:00:50,780
+Wie Sie sich vielleicht erinnern,
+
+21
+00:00:50,780 --> 00:00:52,939
+fragte Salvador, was die a) please paraphrase b) if paraphrasing is not possible: Nutzererfahrung c) for Cloud Marketing also:
+
+22
+00:00:52,939 --> 00:00:55,220
+User Experience bedeuten würde, wenn der Benutzer nur einen Hund hat.
+
+23
+00:00:55,220 --> 00:00:59,060
+Um dem entgegenzuwirken, habe ich meine Designs sofort überarbeitet.
+
+24
+00:00:59,060 --> 00:01:02,480
+Ich habe alternative Versionen einiger Bildschirme erstellt
+
+25
+00:01:02,480 --> 00:01:05,315
+, die den Aufrufabfolge von Webseiten für einzelne Hundebesitzer zeigen.
+
+26
+00:01:05,315 --> 00:01:06,875
+Lass mich dir einen von ihnen zeigen.
+
+27
+00:01:06,875 --> 00:01:09,275
+Zuvor
+
+28
+00:01:09,275 --> 00:01:11,075
+waren auf dem Bildschirm „Termine buchen“ drei Hundenamen aufgeführt
+
+29
+00:01:11,075 --> 00:01:13,475
+und der Nutzer musste mindestens einen auswählen.
+
+30
+00:01:13,475 --> 00:01:15,995
+Jetzt
+
+31
+00:01:15,995 --> 00:01:17,540
+zeigen meine neuen zusätzlichen Bildschirme, wie dieser,
+
+32
+00:01:17,540 --> 00:01:20,315
+nur einen Hundenamen, und er wird automatisch ausgewählt.
+
+33
+00:01:20,315 --> 00:01:22,275
+Dies spart dem Nutzer Zeit.
+
+34
+00:01:22,275 --> 00:01:24,995
+Nun zum zweiten Aktionspunkt:
+
+35
+00:01:24,995 --> 00:01:28,295
+Stellen Sie sicher, dass die Schaltflächen die gleiche Höhe und Breite haben.
+
+36
+00:01:28,295 --> 00:01:30,770
+Ich habe jede Schaltfläche des
+
+37
+00:01:30,770 --> 00:01:33,560
+Zeitplans, den ein Dogwalker-Benutzer in Figma verwendet, detailliert überprüft.
+
+38
+00:01:33,560 --> 00:01:35,210
+Fast alle Knöpfe hatten
+
+39
+00:01:35,210 --> 00:01:37,295
+bis auf einen die gleiche Höhe und Breite.
+
+40
+00:01:37,295 --> 00:01:38,995
+Also habe ich eine schnelle Anpassung vorgenommen.
+
+41
+00:01:38,995 --> 00:01:40,610
+Der dritte Aktionspunkt bestand darin,
+
+42
+00:01:40,610 --> 00:01:42,545
+die Platzierung der Tasten zu überprüfen.
+
+43
+00:01:42,545 --> 00:01:45,245
+Die gute Nachricht ist, dass sich alle meine verwandten Schaltflächen,
+
+44
+00:01:45,245 --> 00:01:47,300
+wie die Schaltfläche „Weiter“, bereits auf
+
+45
+00:01:47,300 --> 00:01:50,135
+derselben X- und Y-Achse des Raster befanden.
+
+46
+00:01:50,135 --> 00:01:53,380
+Sie fragen sich vielleicht, wie ich das überprüfe.
+
+47
+00:01:53,380 --> 00:01:55,755
+Um die Platzierung in Figma zu überprüfen,
+
+48
+00:01:55,755 --> 00:01:58,370
+kann ich auf eine Schaltfläche wie die Schaltfläche „Weiter“ klicken
+
+49
+00:01:58,370 --> 00:02:00,080
+und im rechten Bereich
+
+50
+00:02:00,080 --> 00:02:02,245
+nachsehen, wo sie auf dem Bildschirm positioniert ist.
+
+51
+00:02:02,245 --> 00:02:04,100
+Die Schaltfläche „Weiter“ sollte
+
+52
+00:02:04,100 --> 00:02:07,000
+einen X-Wert von 16 und einen Y-Wert von 8 haben,
+
+53
+00:02:07,000 --> 00:02:08,285
+um anzuzeigen, dass sich die Schaltfläche auf
+
+54
+00:02:08,285 --> 00:02:11,105
+allen Bildschirmen an derselben Stelle befindet.
+
+55
+00:02:11,105 --> 00:02:13,790
+Der vierte Aktionspunkt bestand darin,
+
+56
+00:02:13,790 --> 00:02:16,595
+die drei Symboldesigns oben auf dem Bildschirm zu wiederholen.
+
+57
+00:02:16,595 --> 00:02:18,400
+Shabi schlug vor, dass ich
+
+58
+00:02:18,400 --> 00:02:20,825
+diese Icons überprüfe, weil es ein Bit voll aussah.
+
+59
+00:02:20,825 --> 00:02:23,210
+Ich habe einige Wiederholungsrunden an diesem Teil
+
+60
+00:02:23,210 --> 00:02:26,360
+meines Mockup herauszufinden, wie ich auf dieses Feedback eingehen kann.
+
+61
+00:02:26,360 --> 00:02:28,520
+Denken Sie daran, dass die
+
+62
+00:02:28,520 --> 00:02:31,475
+Umsetzung einiger Feedback, die Sie möglicherweise erhalten, in Ihren Designs einige Zeit in Anspruch nehmen kann,
+
+63
+00:02:31,475 --> 00:02:33,470
+aber das ist nur ein Teil des Prozess.
+
+64
+00:02:33,470 --> 00:02:35,570
+In der früheren Version meines Designs
+
+65
+00:02:37,010 --> 00:02:38,690
+waren die drei Symbole oben auf dem Bildschirm jeweils
+
+66
+00:02:38,690 --> 00:02:40,190
+von einem Kreis umgeben und hatten
+
+67
+00:02:40,190 --> 00:02:42,150
+dazugehörige Textbeschriftungen darunter.
+
+68
+00:02:42,150 --> 00:02:44,540
+Jetzt steht das Symbol eigenständig ohne
+
+69
+00:02:44,540 --> 00:02:47,405
+Kreise und ohne begleitende Textbeschriftungen.
+
+70
+00:02:47,405 --> 00:02:49,325
+Diese neue Iteration Designs
+
+71
+00:02:49,325 --> 00:02:51,745
+sieht sauberer und weniger beschäftigt aus.
+
+72
+00:02:51,745 --> 00:02:54,590
+Schließlich
+
+73
+00:02:54,590 --> 00:02:56,600
+bestand der fünfte Aktionspunkt darin, den Orangeton, der in
+
+74
+00:02:56,600 --> 00:02:58,370
+meinem gesamten Design verwendet wird, zu überprüfen, um festzustellen, ob
+
+75
+00:02:58,370 --> 00:03:01,495
+der Farbkontrast den Barrierefreiheitsstandards entspricht.
+
+76
+00:03:01,495 --> 00:03:05,675
+WebAIM, das für Web Accessibility in Mind steht,
+
+77
+00:03:05,675 --> 00:03:07,580
+ermöglicht es Ihnen, den Kontrast
+
+78
+00:03:07,580 --> 00:03:09,800
+zwischen zwei Farben zu überprüfen und sie mit den Standards der
+
+79
+00:03:09,800 --> 00:03:10,970
+WCAG oder
+
+80
+00:03:10,970 --> 00:03:14,465
+den Standards der Web Content Accessibility Guidelines zu vergleichen.
+
+81
+00:03:14,465 --> 00:03:17,690
+Nachdem ich den Farbkontrast auf WebAIM überprüft hatte,
+
+82
+00:03:17,690 --> 00:03:19,310
+entschied ich mich, einen dunkleren
+
+83
+00:03:19,310 --> 00:03:21,680
+Orangeton für die Farbpalette in meiner App zu verwenden.
+
+84
+00:03:21,680 --> 00:03:24,815
+Dieser dunklere Farbton AAA AAA-Barrierefreiheit und
+
+85
+00:03:24,815 --> 00:03:27,775
+ist daher eine umfassendere Wahl für App-Benutzer.
+
+86
+00:03:27,775 --> 00:03:30,680
+Der empfohlene Hex-Wert für die aktualisierte Orange
+
+87
+00:03:30,680 --> 00:03:34,610
+ist D53E0B.
+
+88
+00:03:34,610 --> 00:03:36,200
+Ich werde diese Änderung an
+
+89
+00:03:36,200 --> 00:03:38,540
+den Schaltflächen in allen Bildschirmen meines Mockup vornehmen.
+
+90
+00:03:38,540 --> 00:03:41,900
+Sie können
+
+91
+00:03:43,400 --> 00:03:45,725
+hier beispielsweise die Änderung der Farbe von einem helleren Orangeton zu einem dunkleren Farbton auf den Schaltflächen sehen.
+
+92
+00:03:45,725 --> 00:03:47,600
+Ich werde auch die Farbe auf
+
+93
+00:03:47,600 --> 00:03:50,050
+meinem Stickerbogen auf diesen dunkleren Orangeton ändern,
+
+94
+00:03:50,050 --> 00:03:52,365
+um mir in Zukunft Zeit zu sparen.
+
+95
+00:03:52,365 --> 00:03:54,395
+Ich aktualisiere die Farbe der Schaltflächen,
+
+96
+00:03:54,395 --> 00:03:57,230
+Symbole, Bewertungssterne und des Textes.
+
+97
+00:03:57,230 --> 00:03:59,270
+Hier ist ein Profi-Tipp. Sie müssen
+
+98
+00:03:59,270 --> 00:04:01,474
+die Farbe jeder Taste nicht einzeln ändern.
+
+99
+00:04:01,474 --> 00:04:03,590
+Wenn Sie den Cursor gedrückt halten und ziehen, um
+
+100
+00:04:03,590 --> 00:04:06,305
+alle Schaltflächen und Symbole auf dem Stickerblatt auszuwählen,
+
+101
+00:04:06,305 --> 00:04:09,410
+können Sie einfach die Farbe im rechten Bereich ändern.
+
+102
+00:04:09,410 --> 00:04:12,000
+Suchen Sie nach der Überschrift „Auswahlfarben“
+
+103
+00:04:12,000 --> 00:04:13,760
+und bearbeiten Sie Ihre Stilfarbe.
+
+104
+00:04:13,760 --> 00:04:15,620
+Okay, wir haben es durch
+
+105
+00:04:15,620 --> 00:04:16,940
+die fünf Aktionspunkte aus
+
+106
+00:04:16,940 --> 00:04:18,880
+dem Feedback zur Designkritiksitzung geschafft.
+
+107
+00:04:18,880 --> 00:04:21,860
+Und damit haben Sie gelernt, wie Sie Feedback aus
+
+108
+00:04:21,860 --> 00:04:23,930
+einer Designkritiksitzung aufnehmen und es verwenden können, um
+
+109
+00:04:23,930 --> 00:04:26,545
+praktische Änderungen an Ihren Designs in Figma vorzunehmen.
+
+110
+00:04:26,545 --> 00:04:28,490
+Jetzt sind Sie an der Reihe,
+
+111
+00:04:28,490 --> 00:04:31,170
+anhand von Feedback an Ihren eigenen Mockups zu iterieren.

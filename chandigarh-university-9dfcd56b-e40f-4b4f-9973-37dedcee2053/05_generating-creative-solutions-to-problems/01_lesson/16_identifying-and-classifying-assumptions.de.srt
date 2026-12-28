@@ -1,0 +1,503 @@
+1
+00:00:03,745 --> 00:00:08,252
+In dieser Lektion werden wir uns eingehender mit einigen Schritten von Lean Startup
+
+2
+00:00:08,252 --> 00:00:12,762
+mit Design Thinking befassen. Die beiden Schritte, über die wir sprechen werden, sind, wie identifiziert man
+
+3
+00:00:12,762 --> 00:00:18,190
+Annahmen und wie kategorisiert man diese Annahmen in die riskantesten Annahmen?
+
+4
+00:00:18,190 --> 00:00:22,919
+Worüber wir in diesem Diagramm, über das wir gesprochen haben, wirklich
+
+5
+00:00:22,919 --> 00:00:25,634
+sprechen, ist Lean Startup mit Design Thinking.
+
+6
+00:00:25,634 --> 00:00:27,994
+Wir sprechen über diese beiden Schritte.
+
+7
+00:00:27,994 --> 00:00:31,038
+Die Annahmen über den Benutzer und die Lösung und
+
+8
+00:00:31,038 --> 00:00:35,580
+dann die Identifizierung der riskantesten Annahmen über den Benutzer und die Lösung.
+
+9
+00:00:36,690 --> 00:00:37,870
+Also, wie gehst du dabei vor?
+
+10
+00:00:38,970 --> 00:00:43,295
+Was Sie also tun, um die Annahmen aufzulisten, ist, dass Sie das gesamte
+
+11
+00:00:43,295 --> 00:00:45,089
+funktionsübergreifende Team einladen.
+
+12
+00:00:45,089 --> 00:00:48,575
+Also alle Mitglieder Ihres funktionsübergreifenden Teams,
+
+13
+00:00:48,575 --> 00:00:53,350
+die technischen Mitarbeiter, die Geschäftsleute, die Geschäftsinteressenten und
+
+14
+00:00:53,350 --> 00:00:57,138
+all die anderen Stakeholder, die an dieser Idee beteiligt sind und
+
+15
+00:00:57,138 --> 00:00:59,588
+Einblicke in die Benutzer geben können.
+
+16
+00:00:59,588 --> 00:01:04,450
+In diesem Fall unsere Schüler und eine Vorstellung von der Lösung.
+
+17
+00:01:04,450 --> 00:01:09,210
+Sobald Sie dieses funktionsübergreifende Team zusammengestellt haben,
+
+18
+00:01:09,210 --> 00:01:13,560
+werden sie fragen, was wir von unseren Benutzern und Kunden im Zusammenhang mit unserer Lösung oder
+
+19
+00:01:13,560 --> 00:01:16,839
+der Idee annehmen und was wir von unserer Lösung annehmen?
+
+20
+00:01:17,890 --> 00:01:21,386
+Und dann ist noch eine weitere Frage zu stellen, was passieren muss, damit
+
+21
+00:01:21,386 --> 00:01:24,738
+unsere Lösung nach der Veröffentlichung erfolgreich ist?
+
+22
+00:01:24,738 --> 00:01:27,819
+Sie möchten also verstehen, ob sich der Benutzer an
+
+23
+00:01:27,819 --> 00:01:30,590
+der Aktivität so beteiligen wird, wie wir es von ihm erwarten?
+
+24
+00:01:30,590 --> 00:01:35,314
+Wenn wir zum Beispiel eine App über etwas erstellen, das mit Laufen zu tun hat,
+
+25
+00:01:35,314 --> 00:01:39,280
+dann wollen wir sehen, ob sie diese App überhaupt herunterladen werden?
+
+26
+00:01:39,280 --> 00:01:42,070
+Werden die Nutzer den Wert dieser App erkennen?
+
+27
+00:01:42,070 --> 00:01:46,507
+Wenn sie sich also im Store nach dieser App umschauen,
+
+28
+00:01:46,507 --> 00:01:50,960
+wird ihnen dann gefallen, was wir dazu sagen?
+
+29
+00:01:50,960 --> 00:01:53,530
+Werden sie den Wert dieser App erkennen?
+
+30
+00:01:53,530 --> 00:01:55,481
+Kann der Benutzer diese App verwenden?
+
+31
+00:01:55,481 --> 00:02:00,150
+Werden sie also während des Laufens das verwenden können, was wir uns von ihnen erhoffen?
+
+32
+00:02:00,150 --> 00:02:04,275
+Und werden die Benutzer alle Dinge haben, die sie für die Nutzung dieser App benötigen?
+
+33
+00:02:04,275 --> 00:02:09,331
+Also zum Beispiel, wenn die Nutzergruppe, auf die wir uns konzentrieren,
+
+34
+00:02:09,331 --> 00:02:13,130
+beim Laufen wirklich ein Telefon dabei hat?
+
+35
+00:02:13,130 --> 00:02:16,979
+Haben sie also alles, was wir möchten,
+
+36
+00:02:16,979 --> 00:02:20,501
+dass sie während dieser Aktivität haben, für die sie unsere App verwenden sollen?
+
+37
+00:02:20,501 --> 00:02:25,148
+Also noch einmal, Sie werden all diese Fragen stellen, um einige
+
+38
+00:02:25,148 --> 00:02:30,330
+der Annahmen zu identifizieren, dass, wenn diese Annahmen falsch sind, dies unsere Idee ungültig machen könnte.
+
+39
+00:02:31,730 --> 00:02:34,334
+Sobald Sie diese Annahmen identifiziert haben,
+
+40
+00:02:34,334 --> 00:02:37,746
+möchten Sie über diese Annahmen in zwei Dimensionen sprechen.
+
+41
+00:02:42,618 --> 00:02:47,201
+Zum einen die Wahrscheinlichkeit, dass unsere Annahmen falsch sein werden, und zum anderen, welche Auswirkungen es auf unsere Lösung haben wird,
+
+42
+00:02:47,201 --> 00:02:50,100
+wenn unsere Annahme falsch ist?
+
+43
+00:02:50,100 --> 00:02:54,654
+In diesen beiden Dimensionen wollen wir also über unsere Annahmen sprechen oder sie klassifizieren.
+
+44
+00:02:54,654 --> 00:02:59,168
+Und Sie können eine sehr feinkörnige Klassifizierung vornehmen, bei der Sie viele
+
+45
+00:02:59,168 --> 00:03:01,760
+Klassifizierungen
+
+46
+00:03:01,760 --> 00:03:07,680
+vornehmen, viele Stufen, oder Sie können einfach zwei Stufen erstellen, die niedrig und hoch für jede dieser Dimensionen sind.
+
+47
+00:03:07,680 --> 00:03:09,403
+Das gibt Ihnen also vier Varianten.
+
+48
+00:03:09,403 --> 00:03:12,904
+Eine Variante wäre eine geringe Wahrscheinlichkeit, dass es falsch ist, und
+
+49
+00:03:12,904 --> 00:03:15,410
+geringe Auswirkungen auf die Lösung. Die
+
+50
+00:03:15,410 --> 00:03:18,815
+zweite ist die geringe Wahrscheinlichkeit, dass die Annahme falsch ist, aber
+
+51
+00:03:18,815 --> 00:03:21,727
+wenn sie falsch ist, wird sie große Auswirkungen auf die Lösung haben.
+
+52
+00:03:21,727 --> 00:03:25,301
+Die dritte wäre eine hohe Wahrscheinlichkeit, dass es falsch sein wird, aber
+
+53
+00:03:25,301 --> 00:03:29,906
+es wird geringe Auswirkungen auf die Lösung haben, und die letzte wäre eine hohe Wahrscheinlichkeit
+
+54
+00:03:29,906 --> 00:03:33,750
+, dass es falsch sein wird, und große Auswirkungen auf die Lösung.
+
+55
+00:03:33,750 --> 00:03:38,221
+Wenn Sie also all Ihre Annahmen in diese vier Bereiche eingeordnet haben,
+
+56
+00:03:38,221 --> 00:03:42,387
+möchten Sie darüber sprechen, ob es viele dieser Annahmen gibt,
+
+57
+00:03:42,387 --> 00:03:46,327
+welche dann die hohe Wahrscheinlichkeit und die große Wirkung sind, und
+
+58
+00:03:46,327 --> 00:03:49,623
+Sie sollten mit diesen Annahmen beginnen. Das heißt,
+
+59
+00:03:49,623 --> 00:03:54,960
+Sie möchten zuerst die Annahmen in diesem Bucket validieren oder für ungültig erklären.
+
+60
+00:03:54,960 --> 00:03:59,451
+Nehmen wir nun ein Beispiel und gehen diese Schritte durch.
+
+61
+00:03:59,451 --> 00:04:03,870
+Nehmen wir an, es gab ein College of Liberal Arts.
+
+62
+00:04:03,870 --> 00:04:07,412
+Es liegt in der ländlichen Gegend abseits der Stadt und
+
+63
+00:04:07,412 --> 00:04:11,157
+sie wollen das Image des Colleges verbessern.
+
+64
+00:04:11,157 --> 00:04:15,610
+Also stellten sie einen CTO von einer Hochschule für Wissenschaft und Technologie ein und
+
+65
+00:04:15,610 --> 00:04:20,325
+gaben ihm eine Aufgabe wie hey, kannst du das Image unseres Colleges verbessern?
+
+66
+00:04:20,325 --> 00:04:25,419
+Weil wir die Qualität der Studierenden
+
+67
+00:04:25,419 --> 00:04:29,956
+erhöhen und das Image der Hochschule in der Branche verbessern wollen.
+
+68
+00:04:29,956 --> 00:04:34,463
+Also sammelte der CTO sein Team zusammen oder organisierte sein Team,
+
+69
+00:04:34,463 --> 00:04:37,090
+stellte ein paar Berater ein.
+
+70
+00:04:37,090 --> 00:04:40,729
+Und sie sagten, was kann das Image des Colleges verbessern?
+
+71
+00:04:40,729 --> 00:04:44,160
+Und sie kamen auf die Idee, die Bücher zu digitalisieren.
+
+72
+00:04:44,160 --> 00:04:48,948
+Also wollten sie alle Bücher oder zumindest alle Lehrbücher, die die
+
+73
+00:04:48,948 --> 00:04:53,904
+Schüler verwenden, digitalisieren und dann wollen sie jedem Schüler ein Tablet geben,
+
+74
+00:04:53,904 --> 00:04:57,267
+damit er diese Bücher auf dem Tablet lesen kann.
+
+75
+00:04:57,267 --> 00:05:02,637
+Und die Kosten für all diese Recherchen und all diese Digitalisierung
+
+76
+00:05:02,637 --> 00:05:08,446
+und die Kosten für das Tablet werden in der Studiengebühr enthalten sein und
+
+77
+00:05:08,446 --> 00:05:16,790
+der Vorteil, den dieses Team als viel besseres Leseerlebnis durch diese Idee bezeichnete.
+
+78
+00:05:16,790 --> 00:05:18,226
+Es ist normal, die Bücher
+
+79
+00:05:18,226 --> 00:05:20,136
+zu umgehen, sodass die Schüler die Bücher nicht herumtragen müssen.
+
+80
+00:05:20,136 --> 00:05:22,682
+Es wird besser sein, um sich Notizen usw. zu machen, und
+
+81
+00:05:22,682 --> 00:05:26,569
+dann wird es den Ruf der Schule als technisch versierte Hochschule stärken.
+
+82
+00:05:28,472 --> 00:05:34,660
+Was sind nun einige der Annahmen, die wir für den Erfolg dieses Vorschlags treffen?
+
+83
+00:05:34,660 --> 00:05:37,784
+Wenn Sie es sich also ansehen würden, ist eine der Annahmen, die wir treffen, dass es
+
+84
+00:05:37,784 --> 00:05:40,352
+für Schüler tatsächlich ein Problem ist, Bücher mit sich herumzutragen.
+
+85
+00:05:40,352 --> 00:05:44,030
+Halten sie es wirklich für ein Problem, Bücher mit sich herumzutragen?
+
+86
+00:05:44,030 --> 00:05:48,385
+Eine weitere Annahme, die wir haben, ist, dass Tablets den
+
+87
+00:05:48,385 --> 00:05:51,005
+Schülern eine bessere Benutzererfahrung oder ein besseres Leseerlebnis bieten.
+
+88
+00:05:51,005 --> 00:05:54,480
+Für einen technisch versierten CEO ist dies ein Kinderspiel.
+
+89
+00:05:54,480 --> 00:05:57,650
+Denn wer mag keine Gadgets?
+
+90
+00:05:57,650 --> 00:06:02,210
+Die dritte Annahme könnte sein, dass die Studierenden bereit sind, für
+
+91
+00:06:02,210 --> 00:06:07,715
+das Tablet und die Digitalisierung all dieser Bücher zu zahlen, und dann
+
+92
+00:06:07,715 --> 00:06:13,200
+werden Studieninteressierte eine positive Bewertung für das College erhalten, wenn wir digitalisierte Bücher bereitstellen.
+
+93
+00:06:13,200 --> 00:06:17,380
+Das sind also mindestens diese vier Annahmen, die wir für
+
+94
+00:06:17,380 --> 00:06:20,720
+diese Idee oder diesen Vorschlag treffen.
+
+95
+00:06:20,720 --> 00:06:25,640
+Lassen Sie uns diese Annahmen nun in diese vier Bereiche einteilen.
+
+96
+00:06:25,640 --> 00:06:30,440
+Nun wird die Kategorisierung stark vom Kontext des Teams abhängen,
+
+97
+00:06:30,440 --> 00:06:34,112
+z. B. an was glauben sie oder was ist ihre Erfahrung?
+
+98
+00:06:34,112 --> 00:06:40,080
+In diesem Video werde ich nur meine Kategorisierung auf der Grundlage meiner Erfahrung teilen.
+
+99
+00:06:40,080 --> 00:06:44,530
+Was den ersten betrifft, denke ich, dass die Wahrscheinlichkeit gering ist, falsch zu liegen.
+
+100
+00:06:44,530 --> 00:06:49,870
+Weil ich Student war und es ziemlich anstrengend war,
+
+101
+00:06:49,870 --> 00:06:55,860
+all diese Bücher in verschiedenen Klassen den ganzen Tag mit sich herumzutragen.
+
+102
+00:06:55,860 --> 00:07:01,943
+Ich denke also, dass die Schüler das als ein bestehendes Problem betrachten könnten.
+
+103
+00:07:01,943 --> 00:07:05,101
+Aber ich denke, es wird nur geringe Auswirkungen haben, wenn es falsch ist,
+
+104
+00:07:05,101 --> 00:07:06,870
+wenn diese Annahme falsch ist.
+
+105
+00:07:06,870 --> 00:07:12,528
+Denn wenn es ein besseres Leseerlebnis bietet, warum dann nicht?
+
+106
+00:07:12,528 --> 00:07:15,730
+Die zweite Annahme ist also, dass das Tablet ein besseres Leseerlebnis bietet.
+
+107
+00:07:15,730 --> 00:07:18,364
+Meiner Meinung nach besteht eine hohe Wahrscheinlichkeit, dass es falsch liegt.
+
+108
+00:07:18,364 --> 00:07:20,127
+Denn meiner Erfahrung nach
+
+109
+00:07:20,127 --> 00:07:24,480
+hat ein Tablet noch nie ein so gutes Erlebnis geboten wie ein echtes Buch.
+
+110
+00:07:24,480 --> 00:07:29,264
+Für mich ist es also eine sehr hohe Wahrscheinlichkeit, falsch zu liegen, und
+
+111
+00:07:29,264 --> 00:07:34,060
+ich denke, es wird einen großen Einfluss auf die Idee haben, wenn sie falsch wäre.
+
+112
+00:07:34,060 --> 00:07:37,713
+Die dritte Annahme für mich ist, dass es eine hohe Wahrscheinlichkeit ist, falsch zu liegen.
+
+113
+00:07:37,713 --> 00:07:42,336
+Denn wenn ich es nicht als gutes Leseerlebnis betrachte,
+
+114
+00:07:42,336 --> 00:07:47,522
+glaube ich nicht, dass ich bereit sein werde, die Lösung als Unterricht zu bezahlen.
+
+115
+00:07:47,522 --> 00:07:52,211
+Ich werde also meine Studiengebühren nicht erhöhen, weil dadurch die Bücher digitalisiert werden und
+
+116
+00:07:52,211 --> 00:07:55,550
+es einen großen Einfluss darauf haben wird, falsch zu liegen.
+
+117
+00:07:55,550 --> 00:07:59,030
+Die vierte ist, dass Studieninteressierte dieses College höher bewerten werden,
+
+118
+00:07:59,030 --> 00:08:01,340
+wenn wir digitalisierte Bücher zur Verfügung stellen.
+
+119
+00:08:01,340 --> 00:08:04,335
+Auch hier denke ich, dass es eine hohe Wahrscheinlichkeit ist, falsch zu liegen.
+
+120
+00:08:04,335 --> 00:08:09,903
+Weil ich denke, das ist für mich kein Schlüsselkriterium bei der Auswahl eines Colleges,
+
+121
+00:08:09,903 --> 00:08:14,920
+aber es wird nur geringe Auswirkungen auf die Lösung oder die Idee haben.
+
+122
+00:08:14,920 --> 00:08:16,597
+Also hier nochmal, wir haben es klassifiziert.
+
+123
+00:08:16,597 --> 00:08:21,011
+Also, wenn es nach mir
+
+124
+00:08:21,011 --> 00:08:24,075
+ginge, werde ich damit beginnen, die Idee Nummer zwei und drei zu validieren oder für ungültig zu erklären.
+
+125
+00:08:24,075 --> 00:08:26,091
+Ich werde also
+
+126
+00:08:26,091 --> 00:08:30,964
+zuerst versuchen, diese beiden Ideen zu validieren oder für ungültig zu erklären, bevor ich zu den anderen Ideen übergehe.

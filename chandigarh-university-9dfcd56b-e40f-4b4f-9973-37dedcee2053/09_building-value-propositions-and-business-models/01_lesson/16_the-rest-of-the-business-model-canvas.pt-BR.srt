@@ -1,0 +1,295 @@
+1
+00:00:00,516 --> 00:00:06,140
+Cobrimos todo o lado direito da tela do modelo de negócios e
+
+2
+00:00:06,140 --> 00:00:09,360
+agora é hora de virar para o lado esquerdo, embora não dediquemos
+
+3
+00:00:09,360 --> 00:00:12,200
+muito tempo a isso neste curso.
+
+4
+00:00:12,200 --> 00:00:15,810
+O motivo não é porque não seja importante, o motivo é porque o mais
+
+5
+00:00:15,810 --> 00:00:19,640
+importante é conseguir um produto adequado ao mercado desde o início.
+
+6
+00:00:19,640 --> 00:00:22,390
+E queremos nos concentrar nisso, e
+
+7
+00:00:22,390 --> 00:00:25,450
+esses outros elementos, citamos, cuidarão de si mesmos.
+
+8
+00:00:26,490 --> 00:00:30,610
+O outro lado da tela diz respeito ao que você pode chamar de elementos internos
+
+9
+00:00:30,610 --> 00:00:31,440
+da empresa.
+
+10
+00:00:31,440 --> 00:00:33,960
+Até agora, estamos focados nos elementos externos.
+
+11
+00:00:33,960 --> 00:00:36,950
+O que vamos oferecer como valor aos nossos
+
+12
+00:00:36,950 --> 00:00:41,260
+clientes, a quais clientes vamos oferecer, como vamos oferecer isso a eles e
+
+13
+00:00:41,260 --> 00:00:43,450
+como seremos pagos por eles.
+
+14
+00:00:43,450 --> 00:00:47,020
+Agora vamos falar sobre como vamos entregar esse valor.
+
+15
+00:00:47,020 --> 00:00:47,720
+Quem vai fazer isso?
+
+16
+00:00:47,720 --> 00:00:49,670
+Quanto vai custar para fazer isso?
+
+17
+00:00:49,670 --> 00:00:51,410
+O que precisamos para fazer isso?
+
+18
+00:00:51,410 --> 00:00:55,220
+E é disso que trata o outro lado da tela, os elementos internos.
+
+19
+00:00:55,220 --> 00:00:59,810
+A primeira caixa aqui no lado esquerdo da tela é o que
+
+20
+00:00:59,810 --> 00:01:01,840
+chamamos de atividades-chave.
+
+21
+00:01:01,840 --> 00:01:05,360
+As principais atividades são quais são suas principais competências?
+
+22
+00:01:05,360 --> 00:01:08,050
+Quais são as coisas em que você é realmente bom?
+
+23
+00:01:08,050 --> 00:01:09,110
+Em que você deve se concentrar?
+
+24
+00:01:10,440 --> 00:01:11,620
+É manufatura?
+
+25
+00:01:11,620 --> 00:01:14,820
+Você é um fabricante inigualável e de baixo custo?
+
+26
+00:01:14,820 --> 00:01:15,950
+É desenvolvimento de software?
+
+27
+00:01:15,950 --> 00:01:20,980
+Você sabe qual software agradará aos usuários?
+
+28
+00:01:20,980 --> 00:01:22,800
+É um serviço personalizado?
+
+29
+00:01:22,800 --> 00:01:27,720
+É sua capacidade de oferecer uma experiência de atendimento ao cliente mais eficaz
+
+30
+00:01:27,720 --> 00:01:28,820
+para seu pessoal?
+
+31
+00:01:28,820 --> 00:01:30,880
+Essas são atividades fundamentais.
+
+32
+00:01:30,880 --> 00:01:35,040
+E definir atividades-chave está obviamente relacionado ao resto do seu
+
+33
+00:01:35,040 --> 00:01:37,985
+modelo de negócios, mas também é uma função daquilo em que você é bom.
+
+34
+00:01:40,539 --> 00:01:42,740
+Em seguida, estão os principais parceiros.
+
+35
+00:01:42,740 --> 00:01:47,140
+Seus parceiros são as pessoas que trabalham com você para agregar valor ao seu negócio.
+
+36
+00:01:47,140 --> 00:01:49,090
+Um tipo de parceiro muito importante são seus fornecedores.
+
+37
+00:01:49,090 --> 00:01:50,880
+Quem são seus fornecedores?
+
+38
+00:01:50,880 --> 00:01:55,850
+Quem mais fará parceria com você em outras partes não essenciais do seu negócio?
+
+39
+00:01:55,850 --> 00:01:57,560
+Todos eles serão seus parceiros.
+
+40
+00:01:57,560 --> 00:02:00,360
+E com parceiros, o que você está recebendo deles
+
+41
+00:02:00,360 --> 00:02:02,420
+e o que está dando a eles?
+
+42
+00:02:02,420 --> 00:02:04,530
+Porque a parceria é uma via de mão dupla.
+
+43
+00:02:06,500 --> 00:02:12,180
+Em termos de seu modelo de negócios, quais recursos você precisa?
+
+44
+00:02:12,180 --> 00:02:15,550
+Obviamente, recursos financeiros, mas recursos físicos.
+
+45
+00:02:15,550 --> 00:02:17,730
+Você precisa de espaço para fabricação?
+
+46
+00:02:17,730 --> 00:02:18,790
+Propriedade intelectual?
+
+47
+00:02:18,790 --> 00:02:21,390
+Você precisa de patentes ou marcas registradas?
+
+48
+00:02:21,390 --> 00:02:23,620
+O que você precisa em termos de recursos humanos?
+
+49
+00:02:23,620 --> 00:02:25,500
+Se você precisa de ótimos desenvolvedores web,
+
+50
+00:02:25,500 --> 00:02:28,980
+provavelmente não fará um bom trabalho configurando sua empresa na Antártica.
+
+51
+00:02:30,090 --> 00:02:33,410
+Então, esse tipo de consideração, quais são os recursos de que você precisa?
+
+52
+00:02:33,410 --> 00:02:38,400
+E, finalmente, a estrutura de custos, que é o outro lado da receita.
+
+53
+00:02:38,400 --> 00:02:43,460
+Quais são os custos mais importantes e, o mais importante, você fabrica o
+
+54
+00:02:43,460 --> 00:02:46,050
+produto por menos do que um custo ao vendê-lo.
+
+55
+00:02:46,050 --> 00:02:48,470
+Porque se você não pode, você não tem um negócio.
+
+56
+00:02:48,470 --> 00:02:52,470
+Então, isso é todo o lado esquerdo e é uma espécie de ato de equilíbrio.
+
+57
+00:02:52,470 --> 00:02:55,070
+As principais atividades são o que você vai fazer?
+
+58
+00:02:55,070 --> 00:02:59,480
+Os principais recursos são: quais são essas coisas que você vai fazer sozinho?
+
+59
+00:02:59,480 --> 00:03:02,440
+E o principal parceiro é o que os outros farão e
+
+60
+00:03:02,440 --> 00:03:05,400
+você precisa descobrir quais são as coisas em que você é melhor.
+
+61
+00:03:05,400 --> 00:03:08,910
+Quais são as coisas que você pode configurar de forma econômica?
+
+62
+00:03:08,910 --> 00:03:13,680
+Quais são as coisas que é melhor conseguir de outra pessoa e
+
+63
+00:03:13,680 --> 00:03:15,360
+fazer uma espécie de equilíbrio como essa.
+
+64
+00:03:15,360 --> 00:03:17,970
+É muito disso que trata o lado esquerdo da tela.
+
+65
+00:03:19,360 --> 00:03:21,170
+Portanto, as principais conclusões aqui são
+
+66
+00:03:21,170 --> 00:03:24,030
+que o lado esquerdo descreve o interior do modelo de negócios.
+
+67
+00:03:25,090 --> 00:03:27,960
+Ele fala sobre o que você precisa para gerar produtos para seus clientes e
+
+68
+00:03:27,960 --> 00:03:28,660
+entregá-los a eles.
+
+69
+00:03:29,670 --> 00:03:32,380
+Tem a ver com o que você deve fazer sozinho.
+
+70
+00:03:32,380 --> 00:03:35,290
+E o que você deve usar para outros aspectos do negócio.
+
+71
+00:03:35,290 --> 00:03:36,850
+Quem você deve usar?
+
+72
+00:03:36,850 --> 00:03:39,410
+E quanto custará tudo isso?
+
+73
+00:03:39,410 --> 00:03:42,260
+Essas são as perguntas que estão no lado esquerdo do modelo de negócios.
+
+74
+00:03:42,260 --> 00:03:42,760
+Obrigada

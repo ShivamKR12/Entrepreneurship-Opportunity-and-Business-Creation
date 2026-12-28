@@ -1,0 +1,87 @@
+In this video, we're
+going to take a look at how some of those experiment
+ideas might unpack. Now, whether you're not, you go and actually run these experiments or your own analogous
+experience with this type. This is my number
+one recommendation for active practice on this week's material
+is just go to the Google Docs template
+that I'll show you, which you can download
+as Microsoft Word, and to sketch out a
+demand experiment. Whether or not you're
+going to run it this will really help you think
+about how this might work in your
+particular situation and I think that'll
+be really useful. It won't take you that
+long to be really useful to get you going
+on some active practice. Here's an example; it's not like this
+is the only way to organize these tests, but this is one way. Well, what is this hypothesis? Well, if we offer quiz and solution, customers
+will subscribe. We're going to run a
+Google AdWords test and look at click-throughs. What are the pivotal metrics? Well, we're going to see a
+click-through rate of 4%. That just means of all
+the people that see the add 4% of them
+actually click on it, and then of those people
+that come through, we'd like to see 25% them
+convert sign-up per tree trial. Now, in real life practice, you're going to probably
+have to try lots of different ad copy and you
+might even have to go for a long tail of topics
+like for example, you might find that you
+need to run a.Net, which is one programming language and a Ruby version of this in a node version of
+this difference, specific things that recruiters
+might be searching for. Is another really good example of the relationship between your qualitative discovery and your ability to do good work
+on a demand hypothesis. Knowing what these HR managers are up to what kind
+of searches they do, what resources
+they find helpful, what language they use to talk about job descriptions
+or tech skills. All that stuff is
+really going to help you pick the
+right keywords, meaning just Google searches. What are they searching for that you can put
+your ad against? Without that, you're just
+going to be flying blind. Potentially chasing
+the same AdWords everyone else is chasing
+and paying a lot of money. That said, this is
+really important. It's the big difference between academic science and
+lean startup is, what are we going to do
+if the result is true versus what are we going to
+do if the result is false. You can't figure this out it's point of running
+this experiment. The only experiments that are worth bargaining are
+ones that are actionable. They're going to actually
+change your decisions, your behavior as a manager. If they find this as true,
+they're going to build a simple 1.0, and if it's false, they're going to
+revise their plan and perhaps look at another MVP test or check the right
+problem hypothesis. Then there are online resources, but I didn't pencil
+these parts out, I thought would be a
+little too tedious for here. You can
+go look that up. Here's how the concierge
+tests might look. If we create these quizzes, HR managers will at least use them and it'll make
+sense for them in work. This is a pretty reasonable
+thing to do too, and what we would want
+to look for is just quizzes administered to
+candidates interviewed, just so we can know
+how often they use this let's say quiz on a
+Google form or something. We're not going
+to have access to that data unless we just ask and talk with them,
+but that's doable. These concierge tests are not
+meant to be done at scale. They're meant to be done
+with a few subjects for a lot of depth
+of observation, and so how often, how effective are they at actually screening
+candidates out or being more confident
+about putting them to the hiring manager
+on this basis. This is not a test that says crisp inference wise
+as a smoke test. The last one we looked at. K that with these
+concierge tests were just looking at
+qualitative observations, the process that these
+users go through. We can understand better
+if and what to build, and this gives us a
+lot of nice depth on observation. We
+think this is true. We can confidently proceed to building out a smoke
+tests like in this case, they're going to try
+the concierge test first, and if not, they're going to consider or reconsider their
+value hypothesis, their jobs to be
+done hypothesis. The fundamentals of demand
+testing are to make sure that you know
+what hypothesis is, you have an idea about
+what the test vehicle is, what MVP pattern you might use, you have an idea forward
+on pivotal metrics. What's a past, what's a fail? Then finally, there's
+action ability. We know what we'll
+do if we get a pass, we know it will do
+if we get a fail. Just try to pencil that out
+and think through it is a great way to get started
+with this area of practice.

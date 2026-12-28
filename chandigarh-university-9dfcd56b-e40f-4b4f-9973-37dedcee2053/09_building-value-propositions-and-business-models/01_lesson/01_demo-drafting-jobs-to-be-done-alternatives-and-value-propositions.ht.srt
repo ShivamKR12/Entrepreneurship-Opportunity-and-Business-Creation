@@ -1,0 +1,247 @@
+1
+00:00:00,000 --> 00:00:02,520
+Se pou nou pran yon gade nan ki jan nou trase sa
+
+2
+00:00:02,520 --> 00:00:04,920
+yo trios nan travay yo dwe fè, altènativ,
+
+3
+00:00:04,920 --> 00:00:07,259
+ak valè pwopozisyon pou ke
+
+4
+00:00:07,259 --> 00:00:08,430
+nou gen yon bèl, sere, kon
+
+5
+00:00:08,430 --> 00:00:23,115
+santre kliyan enpòtan, ak testable pwen de vi sou sa reyèlman enpòtan nan itilizatè nou an pou ke nou asire w ke nou ap kondwi pou pi devan pou enpòtan, konsantre istwa itilizatè, ak soti nan la, bon, solid enplemantasyon lojisyèl ki minimize fatra.
+
+6
+00:00:23,115 --> 00:00:24,900
+Mwen tounen isit
+
+7
+00:00:24,900 --> 00:00:29,580
+la sou modèl la HDD epi yo pral kontinye pou HVAC nan yon prese.
+
+8
+00:00:29,580 --> 00:00:33,735
+Yon sèl travay yo dwe fè yo t ap konsidere se jwenn dokimant
+
+9
+00:00:33,735 --> 00:00:42,130
+asyon HVAC pou fini reparasyon ak sèvis.
+
+10
+00:00:42,130 --> 00:00:49,160
+Altènativ aktyèl yo Google pou sa yo docs sou sit mach
+
+11
+00:00:49,160 --> 00:00:52,895
+ann lan oswa sèvi ak sistèm
+
+12
+00:00:52,895 --> 00:00:59,085
+docs limite nou genyen kounye a.
+
+13
+00:00:59,085 --> 00:01:02,200
+Pwopozisyon valè nou an, isit la ankò,
+
+14
+00:01:02,200 --> 00:01:04,970
+mwen ta toujou ekri sa yo kòm kèk yon sillogism testable pou ke li nan
+
+15
+00:01:04,970 --> 00:01:06,785
+falsificable
+
+16
+00:01:06,785 --> 00:01:08,030
+epi ou konnen ki sa w ap chèche pou.
+
+17
+00:01:08,030 --> 00:01:15,995
+Si nou bati yon repo dokiman ki
+
+18
+00:01:15,995 --> 00:01:25,765
+estandadize ak konsolide manyèl sa yo
+
+19
+00:01:25,765 --> 00:01:28,745
+Lè sa a, tèks nou pral sèvi ak li nan,
+
+20
+00:01:28,745 --> 00:01:34,660
+li pral diminye tan yo sou sit.
+
+21
+00:01:34,660 --> 00:01:38,040
+Genyen nou ye. Dwa oswa mal. Li espesifik.
+
+22
+00:01:38,040 --> 00:01:40,500
+Nou konnen ki moun li nan ki enpòtan nan ipotetik,
+
+23
+00:01:40,500 --> 00:01:42,905
+epi nou ka fè entèvyou si
+
+24
+00:01:42,905 --> 00:01:46,130
+jè si nou jwenn pwomèt rezilta enteresan tounen sou yon sèl sa a,
+
+25
+00:01:46,130 --> 00:01:49,700
+nou ka avanse pou pi devan nan petèt MVP tès.
+
+26
+00:01:49,700 --> 00:01:52,445
+Se pou nou pran yon lòt jis pou bon mezi.
+
+27
+00:01:52,445 --> 00:01:59,040
+Mwen ap resevwa pati ranplasman nan yon,
+
+28
+00:02:00,220 --> 00:02:02,630
+sa a se yon lòt youn yo te eksplore.
+
+29
+00:02:02,630 --> 00:02:05,795
+Yo ka rele oswa tèks dispè
+
+30
+00:02:05,795 --> 00:02:12,135
+che ak aji kòm ale-ant ak kliyan an.
+
+31
+00:02:12,135 --> 00:02:14,800
+Sa a pa tèlman gwo.
+
+32
+00:02:15,140 --> 00:02:24,635
+Si nou bati yon pati pwòp tèt ou-sèvis kòmande app Lè sa
+
+33
+00:02:24,635 --> 00:02:29,630
+a, tèks yo pral sèvi ak li epi
+
+34
+00:02:29,630 --> 00:02:35,575
+li pral diminye tan ki pa factible.
+
+35
+00:02:35,575 --> 00:02:38,730
+Gen ankò, èske sa a dwat, oswa èske sa a mal?
+
+36
+00:02:38,730 --> 00:02:40,100
+Mwen pa konnen imedyatman,
+
+37
+00:02:40,100 --> 00:02:43,205
+men mwen konnen ke sa yo se espesifik ase kote nou ka ale ak
+
+38
+00:02:43,205 --> 00:02:45,410
+valide oswa falsifikasyon ipotè
+
+39
+00:02:45,410 --> 00:02:47,865
+z sa yo ak entèvyou sijè.
+
+40
+00:02:47,865 --> 00:02:51,185
+Si nou panse pwopozisyon yo gade pwomèt, MVP yo.
+
+41
+00:02:51,185 --> 00:02:54,020
+Yon lòt ti bagay taktik ou ta ka vle fè,
+
+42
+00:02:54,020 --> 00:02:56,810
+mwen jwenn kèk sou la men p
+
+43
+00:02:56,810 --> 00:03:03,995
+afwa si ou ale nan isit la epi ou ale nan Insert Bookmark, Lè
+
+44
+00:03:03,995 --> 00:03:09,530
+sa a, sa ou ka fè se ou gen yon lyen ti kras ke ou ka kopye ak kole
+
+45
+00:03:09,530 --> 00:03:19,880
+ki nan swa nan sa a doc oswa kèk lòt kote tout kote w ap defise, pou egzanp, ak istwa itilizatè ou oswa jis yon nòt kote ou vle referans sa a, pou egzanp, yon anpil nan tan an ke yo te kapab sèvi ak bagay sa a yon eleman nan jis kenbe li yon ti jan òganize nan yon fason ki travay pou tout moun.
+
+46
+00:03:19,880 --> 00:03:21,140
+Sa ka vle
+
+47
+00:03:21,140 --> 00:03:22,370
+di bagay sa yo diferan nan kontèks patikilye
+
+48
+00:03:22,370 --> 00:03:24,400
+ou, men li nan yon nòt housekeeping rapid.
+
+49
+00:03:24,400 --> 00:03:26,180
+An jeneral, mwen panse ke bagay enpòtan an se ke
+
+50
+00:03:26,180 --> 00:03:27,970
+sa yo se kliyan ki enpòtan.
+
+51
+00:03:27,970 --> 00:03:29,390
+Gen espesifik ase yo dwe
+
+52
+00:03:29,390 --> 00:03:31,380
+valide oswa falsifike ak t
+
+53
+00:03:31,380 --> 00:03:33,080
+ès la ke ou te aprann
+
+54
+00:03:33,080 --> 00:03:35,630
+sou ak ke yo ap vann.
+
+55
+00:03:35,630 --> 00:03:37,370
+Li fasil fè. Ou ka fè li sou tablo a.
+
+56
+00:03:37,370 --> 00:03:39,410
+Ou ta ka menm fè li nan konvèsasyon aksidant
+
+57
+00:03:39,410 --> 00:03:41,630
+èl epi yo pa nesesèman tape li kareman nan moman an.
+
+58
+00:03:41,630 --> 00:03:43,580
+Yon zouti ke ou ka jis itilize sou
+
+59
+00:03:43,580 --> 00:03:46,010
+yon baz regilye olye ke fè yon gwo kontra sou li. Sa
+
+60
+00:03:46,010 --> 00:03:47,540
+a bagay la enpòtan sou
+
+61
+00:03:47,540 --> 00:03:49,250
+asire w ke nou ap bati sou yon bèl,
+
+62
+00:03:49,250 --> 00:03:52,860
+fondasyon solid nan konpreyansyon sou kliyan an.

@@ -1,0 +1,451 @@
+1
+00:00:00,000 --> 00:00:03,900
+Pierwszym krokiem na tej ścieżce jest
+
+2
+00:00:03,900 --> 00:00:05,640
+zidentyfikowanie i wyartykułowanie
+
+3
+00:00:05,640 --> 00:00:08,355
+założeń leżących u podstaw Twojej koncepcji.
+
+4
+00:00:08,355 --> 00:00:10,860
+Kiedy to robimy, testowanie założeń
+
+5
+00:00:10,860 --> 00:00:12,585
+koncentruje się na identyfikacji tego, co
+
+6
+00:00:12,585 --> 00:00:16,770
+nazywamy elementami make lub break twoich koncepcji.
+
+7
+00:00:16,770 --> 00:00:18,110
+To nie jest łatwe.
+
+8
+00:00:18,110 --> 00:00:21,435
+Polega na zimnym przyjrzeniu się
+
+9
+00:00:21,435 --> 00:00:23,700
+kluczowym luk w zabezpieczeniach.
+
+10
+00:00:25,740 --> 00:00:28,590
+Teraz oczywiście, jako innowatorzy,
+
+11
+00:00:28,590 --> 00:00:32,235
+nie chcemy skupiać się na złych wiadomościach, ale
+
+12
+00:00:32,235 --> 00:00:34,530
+im szybciej znajdziesz fatalną wadę w nowej koncepcji,
+
+13
+00:00:34,530 --> 00:00:36,920
+tym szybciej możesz ją naprawić
+
+14
+00:00:36,920 --> 00:00:39,335
+swoją pomysłowością lub przejść do bardziej obiecującej koncepcji.
+
+15
+00:00:39,335 --> 00:00:41,810
+Zacznijmy od dogłębnego
+
+16
+00:00:41,810 --> 00:00:43,700
+dogłębnego założenia, od których zależy
+
+17
+00:00:43,700 --> 00:00:46,985
+sukces proponowanej koncepcji.
+
+18
+00:00:46,985 --> 00:00:50,510
+Aby to zrobić, udostępniliśmy szablon w Twojej książce terenowej.
+
+19
+00:00:50,510 --> 00:00:52,405
+Przyjrzyjmy się temu teraz.
+
+20
+00:00:52,405 --> 00:00:53,990
+W lewej kolumnie
+
+21
+00:00:53,990 --> 00:00:57,770
+zobaczysz, że zidentyfikowaliśmy cztery kluczowe testy, które
+
+22
+00:00:57,770 --> 00:00:59,390
+każda realna nowa koncepcja
+
+23
+00:00:59,390 --> 00:01:02,425
+musi przejść, aby odnieść sukces.
+
+24
+00:01:02,425 --> 00:01:06,860
+Pierwszym i najważniejszym jest oczywiście test użytkownika.
+
+25
+00:01:06,860 --> 00:01:09,880
+Nazywamy to testem wartości.
+
+26
+00:01:09,880 --> 00:01:12,500
+Oto założenia, które poczyniłeś, dlaczego
+
+27
+00:01:12,500 --> 00:01:15,275
+użytkownicy będą chcieli tego nowego pomysłu.
+
+28
+00:01:15,275 --> 00:01:18,785
+Istnieje również zestaw założeń, dlaczego partnerzy,
+
+29
+00:01:18,785 --> 00:01:20,405
+których pomocy potrzebujemy,
+
+30
+00:01:20,405 --> 00:01:22,990
+również znajdą wartość w Twojej nowej koncepcji.
+
+31
+00:01:22,990 --> 00:01:25,010
+Uważamy, że większość pomysłów,
+
+32
+00:01:25,010 --> 00:01:26,610
+gdy są nowe, nie przejdzie
+
+33
+00:01:26,610 --> 00:01:30,170
+testu wartości i dlatego tak ważne jest, aby
+
+34
+00:01:30,170 --> 00:01:32,270
+naprawdę dokładnie przemyśleć
+
+35
+00:01:32,270 --> 00:01:34,310
+założenia, które przyjmujesz,
+
+36
+00:01:34,310 --> 00:01:36,035
+dlaczego użytkownicy będą chcieli
+
+37
+00:01:36,035 --> 00:01:39,325
+wszystkiego, co stworzyłeś.
+
+38
+00:01:39,325 --> 00:01:43,950
+Oczywiście musimy również pomyśleć o egzekucji.
+
+39
+00:01:44,180 --> 00:01:46,730
+Aby faktycznie dostarczyć
+
+40
+00:01:46,730 --> 00:01:49,430
+produkt tym, miejmy nadzieję, zainteresowanym użytkownikom,
+
+41
+00:01:49,430 --> 00:01:51,350
+Twoja organizacja będzie
+
+42
+00:01:51,350 --> 00:01:53,230
+musiała być w stanie go wyprodukować,
+
+43
+00:01:53,230 --> 00:01:55,280
+co oznacza, że albo musi być
+
+44
+00:01:55,280 --> 00:01:57,380
+produkowany w ramach zestawu możliwości,
+
+45
+00:02:04,340 --> 00:02:06,290
+które już zbudowałeś jako organizacja, albo musisz ciężko pomyśleć o tym, kim są partnerzy, którzy pomogą
+
+46
+00:02:06,290 --> 00:02:08,990
+Ci wypełnić brakujący zestaw możliwości.
+
+47
+00:02:08,990 --> 00:02:11,875
+Następnie następuje test skali.
+
+48
+00:02:11,875 --> 00:02:14,690
+Jednym z naszych wielkich przesłań
+
+49
+00:02:14,690 --> 00:02:16,810
+jest to, że duże nie jest piękne i
+
+50
+00:02:16,810 --> 00:02:18,800
+że warto zacząć od
+
+51
+00:02:18,800 --> 00:02:22,115
+małych, gdy szukamy nowych pomysłów biznesowych.
+
+52
+00:02:22,115 --> 00:02:24,259
+Ale to, że zaczynamy od
+
+53
+00:02:24,259 --> 00:02:27,160
+małych, nie oznacza, że tak chcemy zostać.
+
+54
+00:02:27,160 --> 00:02:30,215
+Większość z was pracuje w dużych organizacjach i
+
+55
+00:02:30,215 --> 00:02:33,620
+aby ostatecznie pomysł był naprawdę interesujący,
+
+56
+00:02:33,620 --> 00:02:35,720
+musi być w stanie urosnąć, aby był
+
+57
+00:02:35,720 --> 00:02:38,675
+wystarczająco duży, aby zainteresować organizację.
+
+58
+00:02:38,675 --> 00:02:41,240
+Teraz nie będziemy się zbytnio martwić
+
+59
+00:02:41,240 --> 00:02:44,060
+o przeprowadzanie testów skali w tym momencie.
+
+60
+00:02:44,060 --> 00:02:46,425
+Ale chcemy już
+
+61
+00:02:46,425 --> 00:02:49,235
+zacząć proces myślenia o tym, czy
+
+62
+00:02:49,235 --> 00:02:54,220
+ten pomysł jest skalowalny, a jeśli nie, to co jest na drodze.
+
+63
+00:02:54,220 --> 00:02:56,600
+Ostatecznie ostateczny test, który
+
+64
+00:02:56,600 --> 00:02:59,690
+mamy, nazywa się testem zrównoważonego rozwoju.
+
+65
+00:02:59,690 --> 00:03:02,420
+Ten test jest najbardziej oczywisty, jeśli prowadzisz
+
+66
+00:03:02,420 --> 00:03:04,490
+projekt rozwoju biznesu, w którym jest całkiem
+
+67
+00:03:04,490 --> 00:03:06,860
+jasne, że istnieje zestaw konkurentów
+
+68
+00:03:06,860 --> 00:03:10,240
+i musimy chronić przed nimi naszą przewagę.
+
+69
+00:03:10,240 --> 00:03:12,740
+Pomysły, które są łatwe do
+
+70
+00:03:12,740 --> 00:03:14,870
+skopiowania przez konkurentów lub łatwe dla konkurentów,
+
+71
+00:03:14,870 --> 00:03:17,570
+nie są
+
+72
+00:03:17,570 --> 00:03:21,605
+tak atrakcyjne, jak pomysły bardziej obronne.
+
+73
+00:03:21,605 --> 00:03:23,600
+Ale nawet jeśli pracujesz w
+
+74
+00:03:23,600 --> 00:03:26,255
+sektorze społecznym lub
+
+75
+00:03:26,255 --> 00:03:28,520
+wykonujesz wewnętrzny projekt, radzę poświęcić trochę czasu na
+
+76
+00:03:28,520 --> 00:03:30,920
+przemyślenie testu zrównoważonego rozwoju.
+
+77
+00:03:30,920 --> 00:03:33,500
+Ponieważ konkurujesz z
+
+78
+00:03:33,500 --> 00:03:37,280
+innymi kosztami alternatywnymi związanymi z czasem ludzi.
+
+79
+00:03:37,280 --> 00:03:39,365
+Jeśli wprowadzasz nowy proces,
+
+80
+00:03:39,365 --> 00:03:42,170
+prosisz ludzi, aby przestali to, co robią,
+
+81
+00:03:42,170 --> 00:03:44,450
+przestali szukać innych alternatyw
+
+82
+00:03:44,450 --> 00:03:46,400
+i zobowiązać się do zmiany
+
+83
+00:03:46,400 --> 00:03:49,660
+swoich zachowań, aby kontynuować nowy proces.
+
+84
+00:03:49,660 --> 00:03:53,950
+Test zrównoważonego rozwoju pomaga to przemyśleć.
+
+85
+00:03:53,950 --> 00:03:56,840
+Nalega również, abyś
+
+86
+00:03:56,840 --> 00:03:59,000
+przemyślał trwałość swojego finansowania
+
+87
+00:03:59,000 --> 00:04:01,655
+bez względu na to, skąd pochodzi to finansowanie.
+
+88
+00:04:01,655 --> 00:04:04,850
+Po zidentyfikowaniu kluczowych założeń, które
+
+89
+00:04:04,850 --> 00:04:06,995
+przyjmujesz w każdej z tych kategorii,
+
+90
+00:04:06,995 --> 00:04:08,180
+możesz zastanowić się,
+
+91
+00:04:08,180 --> 00:04:12,100
+jakie podejście do testowania ma największy sens.
+
+92
+00:04:12,100 --> 00:04:14,420
+Są szanse, że test wartości
+
+93
+00:04:14,420 --> 00:04:16,160
+będzie wymagał rozmów z
+
+94
+00:04:16,160 --> 00:04:18,170
+użytkownikami, a ostatecznie nawet
+
+95
+00:04:18,170 --> 00:04:21,340
+kilku rzeczywistych eksperymentów w świecie rzeczywistym.
+
+96
+00:04:21,340 --> 00:04:23,810
+Z drugiej strony możesz mieć
+
+97
+00:04:23,810 --> 00:04:25,850
+już mnóstwo dobrych danych wewnętrznych, aby powiedzieć,
+
+98
+00:04:25,850 --> 00:04:28,010
+że masz pewność, że założenia stojące
+
+99
+00:04:28,010 --> 00:04:30,910
+za testem wykonania są prawdziwe.
+
+100
+00:04:30,910 --> 00:04:33,515
+Być może, jeśli jednak polegamy na partnerach,
+
+101
+00:04:33,515 --> 00:04:35,300
+w ramach testów wykonawczych
+
+102
+00:04:35,300 --> 00:04:37,280
+musimy poświęcić trochę czasu na
+
+103
+00:04:37,280 --> 00:04:39,770
+rozmowy z nimi o tym,
+
+104
+00:04:39,770 --> 00:04:43,485
+czy ten nowy pomysł naprawdę tworzy dla nich wartość.
+
+105
+00:04:43,485 --> 00:04:46,670
+To wszystko, zwrócimy uwagę na
+
+106
+00:04:46,670 --> 00:04:50,630
+cztery kluczowe testy, które musi przejść każda nowa koncepcja.
+
+107
+00:04:50,630 --> 00:04:54,305
+Zamierzamy przedstawić tak wyraźnie, jak to możliwe,
+
+108
+00:04:54,305 --> 00:04:58,915
+nasze założenia dotyczące tego, dlaczego nasza koncepcja przechodzi te testy.
+
+109
+00:04:58,915 --> 00:05:02,089
+Następnie zastanowimy się nad najlepszym eksperymentem
+
+110
+00:05:02,089 --> 00:05:03,965
+do przeprowadzenia, aby to zrobić.
+
+111
+00:05:03,965 --> 00:05:08,435
+Myśl, cenne, wykonalne, skalowalne i zrównoważone.
+
+112
+00:05:08,435 --> 00:05:11,630
+Są to podstawowe kwestie związane z identyfikacją
+
+113
+00:05:11,630 --> 00:05:15,690
+i testowaniem atrakcyjności każdej nowej koncepcji.

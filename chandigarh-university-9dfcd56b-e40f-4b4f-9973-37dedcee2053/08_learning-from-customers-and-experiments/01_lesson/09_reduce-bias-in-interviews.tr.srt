@@ -1,0 +1,387 @@
+1
+00:00:00,110 --> 00:00:03,060
+Tekrar hoşgeldin. Artık
+
+2
+00:00:05,010 --> 00:00:07,410
+kullanılabilirlik çalışmaları sırasında ortaya çıkabilecek birkaç yaygın önyargı türünü biliyorsunuz.
+
+3
+00:00:07,410 --> 00:00:10,080
+Bunun gibi önyargıların farkında olmanın
+
+4
+00:00:10,080 --> 00:00:12,980
+aslında onları azaltmanın ilk adımı olduğunu unutmayın,
+
+5
+00:00:12,980 --> 00:00:14,910
+bu yüzden zaten yoldayız.
+
+6
+00:00:14,910 --> 00:00:17,580
+Bu video
+
+7
+00:00:17,580 --> 00:00:20,725
+da, kullanılabilirlik çalışmaları yürütürken kendi önyargınızı azaltmaya yönelik stratejileri keşfedeceğiz.
+
+8
+00:00:20,725 --> 00:00:23,160
+Önyargının üstesinden gelmek için yapabileceğiniz ilk şey,
+
+9
+00:00:23,160 --> 00:00:26,220
+kendi önyargılarınızı tanımlamak ve kabul etmektir.
+
+10
+00:00:26,220 --> 00:00:27,855
+Çalışmam
+
+11
+00:00:27,855 --> 00:00:30,210
+ızın bir parçası olarak, UX tasarımcıları birçok varsayımda bulunur,
+
+12
+00:00:30,210 --> 00:00:31,770
+ancak
+
+13
+00:00:31,770 --> 00:00:34,290
+yeni bilgiler aldığımızda bunları test eder ve revize ederiz.
+
+14
+00:00:34,290 --> 00:00:36,555
+Kendi önyargılarınızı kabul ederek,
+
+15
+00:00:39,120 --> 00:00:42,085
+bir kullanılabilirlik çalışması yürütürken daha objektif olabilir ve varsayımlarınızı sorgulayabilirsiniz.
+
+16
+00:00:42,085 --> 00:00:44,240
+Örneğin,
+
+17
+00:00:44,240 --> 00:00:46,550
+el çantası satan bir web sitesi tasarladığınızı hayal edin.
+
+18
+00:00:46,550 --> 00:00:48,275
+Web sitesini tasarlamadan önce,
+
+19
+00:00:48,890 --> 00:00:51,365
+biraz iç gözlem veya ruh araştırmasıyla başlayalım.
+
+20
+00:00:51,365 --> 00:00:54,470
+Hazır bir kağıt parçası ve bir kalem olduğundan emin olun.
+
+21
+00:00:54,470 --> 00:00:56,915
+Sarf malzemeleri almanız gerekiyorsa videoyu duraklatın. Ç@@
+
+22
+00:00:56,915 --> 00:01:00,110
+antaları düşünün ve aşağıdaki soruları cevaplayın.
+
+23
+00:01:01,700 --> 00:01:03,845
+Her biri için fikirleri yazmanız için size on saniye vereceğiz.
+
+24
+00:01:03,845 --> 00:01:06,720
+Çanta kimler kullanır? Ç@@
+
+25
+00:01:15,770 --> 00:01:19,300
+antalar nasıl kullanılır?
+
+26
+00:01:28,120 --> 00:01:31,220
+El
+
+27
+00:01:31,220 --> 00:01:34,440
+çantası kelimesini düşündüğünüzde başka ne düşünceleriniz var?
+
+28
+00:01:43,610 --> 00:01:46,785
+Yazdıklarınızı gözden geçirelim.
+
+29
+00:01:48,150 --> 00:01:49,670
+“Çanta kim kullanıyor” sorusu sorulduğunda,
+
+30
+00:01:49,670 --> 00:01:52,040
+kadınlar gibi belirli bir grup insanı listelediniz mi?
+
+31
+00:01:52,040 --> 00:01:55,120
+Erkeklerin de çanta taşıyabileceğini düşündünüz mü?
+
+32
+00:01:55,120 --> 00:01:56,660
+Öncelikle
+
+33
+00:01:56,660 --> 00:01:58,550
+kadınlar tarafından kullanılan el çantalarını düşündüy
+
+34
+00:01:58,550 --> 00:02:00,200
+seniz, erkeklerin el
+
+35
+00:02:00,200 --> 00:02:02,135
+çantalarıyla ilgilenmediğine dair bir önyargınız olabilir.
+
+36
+00:02:02,135 --> 00:02:04,010
+Bazı kültürlerde
+
+37
+00:02:04,010 --> 00:02:06,235
+erkeklerin her gün çanta kullanması yaygındır.
+
+38
+00:02:07,895 --> 00:02:09,455
+“Çantalar nasıl kullanılır” sorusu sorulduğunda,
+
+39
+00:02:09,455 --> 00:02:12,005
+ruj,
+
+40
+00:02:12,005 --> 00:02:13,370
+anahtar veya cüzdan taşımayı listelediniz mi?
+
+41
+00:02:13,370 --> 00:02:15,035
+Listelediklerinize bağlı olarak,
+
+42
+00:02:16,310 --> 00:02:18,665
+çantaların belirli eşyaları taşımak için kullanıldığına dair bir önyargınız olabilir.
+
+43
+00:02:18,665 --> 00:02:22,115
+Bazen çantalar köpekleri veya öğle yemeğinizi taşımak için kullanılır.
+
+44
+00:02:22,115 --> 00:02:24,245
+Tüm önyargılarınızı öğrenmek
+
+45
+00:02:24,245 --> 00:02:26,419
+çok fazla çalışma ve düşünme gerektirecektir.
+
+46
+00:02:26,419 --> 00:02:28,805
+Hatta zor ve rahatsız edici olabilir.
+
+47
+00:02:28,805 --> 00:02:31,400
+Bu alıştırma, önyarg
+
+48
+00:02:31,400 --> 00:02:34,105
+ılarınızın ne olabileceğini düşünmenizi sağlayacak basit bir örnektir.
+
+49
+00:02:34,105 --> 00:02:37,280
+Kendi önyargılarınızın farkında olmak,
+
+50
+00:02:38,780 --> 00:02:40,640
+araştırmanızdan sonuç almadan önce herhangi bir fikir oluşturmaktan kaçınmanıza yardımcı olabilir.
+
+51
+00:02:40,640 --> 00:02:42,590
+Kullanılabilirlik çalışmaları yürü
+
+52
+00:02:42,590 --> 00:02:44,450
+türken, soruları çeşitli
+
+53
+00:02:44,450 --> 00:02:47,030
+yanıtlara izin verecek şekilde ifade ettiğinizden emin olun. Kullan@@
+
+54
+00:02:47,030 --> 00:02:50,360
+ıl
+
+55
+00:02:50,360 --> 00:02:52,325
+abilirlik çalışmaları yürütürken önyargıyı azaltmak için yapabileceğiniz bir sonraki şey,
+
+56
+00:02:52,325 --> 00:02:55,150
+temsili bir örneklemden katılımcıları bulmaktır. Kullanıl@@
+
+57
+00:02:57,260 --> 00:02:59,330
+abilirlik çalışmanızı birlikte yürüttüğünüz küçük katılımcı grubu,
+
+58
+00:02:59,330 --> 00:03:01,630
+kilit kullanıcı grubunuzu ve
+
+59
+00:03:01,630 --> 00:03:03,805
+genellikle marjinalleştirilmiş kullanıcı gruplarını temsil etmelidir..
+
+60
+00:03:04,805 --> 00:03:07,765
+Ardından, araştırma kriterlerini önceden tanımlayın. Kullanıl@@
+
+61
+00:03:09,190 --> 00:03:10,930
+abilirlik çalışmanız için bir plan oluşturduğunuzu hatırlıyor musunuz?
+
+62
+00:03:10,930 --> 00:03:13,090
+Temel unsurlardan birkaçı
+
+63
+00:03:13,090 --> 00:03:15,429
+araştırma hedeflerine ve araştırma sorularına odaklandı. Kullan@@
+
+64
+00:03:15,429 --> 00:03:17,590
+ıl
+
+65
+00:03:17,590 --> 00:03:20,095
+abilirlik çalışması başlamadan önce ekibinizle araştırma hedefleri belirleyerek,
+
+66
+00:03:21,400 --> 00:03:24,640
+tasarımcı önyargılarının sizi yanlış yola yönlendirme olasılığını azaltırsınız.
+
+67
+00:03:24,640 --> 00:03:28,290
+Ayrıca, düşünceli bir şekilde mülakat sorularını ifade edin.
+
+68
+00:03:28,290 --> 00:03:29,785
+Bir katılımcıya sorarsak,
+
+69
+00:03:29,785 --> 00:03:31,470
+Tasarım deneyimini beğendiniz mi?
+
+70
+00:03:31,470 --> 00:03:33,970
+İhtiyacımız olan tüm bilgileri alamayabiliriz.
+
+71
+00:03:35,410 --> 00:03:38,245
+“Nasıl gitti?” Gibi açık uçlu, öncü olmayan sorulara sadık kalın
+
+72
+00:03:38,245 --> 00:03:40,240
+“Deneyiminiz nasıldı”
+
+73
+00:03:40,240 --> 00:03:43,720
+veya “sizin için ne işe yaradı ve neyin işe yaramadı ve neden?”
+
+74
+00:03:43,720 --> 00:03:46,100
+Unutmayın, kullanılabilirlik çalışmalarının amacı
+
+75
+00:03:46,100 --> 00:03:48,710
+katılımcılardan dürüst geri bildirim almaktır.
+
+76
+00:03:48,710 --> 00:03:50,600
+Ardından, katılımcıların
+
+77
+00:03:50,600 --> 00:03:53,330
+kendilerini tam olarak ve kendi sözleriyle ifade etmelerine izin verin. Kullanıl@@
+
+78
+00:03:53,330 --> 00:03:54,890
+abilirlik çalışması sırasında,
+
+79
+00:03:56,480 --> 00:03:58,370
+katılımcıların nasıl hissettiğini ve nedenini tam olarak anladığınızdan emin olun. Daha
+
+80
+00:03:58,370 --> 00:03:59,870
+önce tartıştığımız gibi,
+
+81
+00:03:59,870 --> 00:04:02,975
+bir katılımcının ne söylediği konusunda daha fazla netliğe ihtiyacınız varsa,
+
+82
+00:04:02,975 --> 00:04:04,820
+bir takip sorusu sorun.
+
+83
+00:04:04,820 --> 00:04:07,925
+Son olarak, vücut dilinize dikkat edin. Dostluk
+
+84
+00:04:07,925 --> 00:04:09,530
+önyargısını hatırlıyor musun?
+
+85
+00:04:09,530 --> 00:04:11,920
+Birçoğumuz insanları memnun ediciyiz.
+
+86
+00:04:14,180 --> 00:04:16,715
+Moderatör olduğunuzda başınızı sallayarak veya gülümseyerek bir şeye olumlu tepki verirseniz,
+
+87
+00:04:16,715 --> 00:04:18,710
+bu, katılımcıları
+
+88
+00:04:18,710 --> 00:04:21,560
+daha fazla başını sallayacak veya gülümsemelerini sağlayacak geri bildirimleri paylaşmaya teşvik edebilir.
+
+89
+00:04:21,560 --> 00:04:23,600
+Bunun gibi beden dili,
+
+90
+00:04:23,600 --> 00:04:26,125
+katılımcıların sağladığı geri bildirimi önyargılı hale getirebilir.
+
+91
+00:04:26,125 --> 00:04:29,810
+Kendi önyargılarınızı ve eylemlerinizin
+
+92
+00:04:29,810 --> 00:04:32,030
+katılımcıları nasıl önyargılayabileceğini belirlemek,
+
+93
+00:04:32,030 --> 00:04:33,665
+çok fazla pratik gerektiren uzun bir süreçtir.
+
+94
+00:04:36,080 --> 00:04:39,760
+UX araştırmalarındaki en yaygın önyargılardan bazılarını ve önyargıyla mücadele için etkili stratejileri öğren
+
+95
+00:04:39,760 --> 00:04:42,590
+diniz, bu yüzden zaten harika bir başlangıç yaptınız.
+
+96
+00:04:42,590 --> 00:04:44,600
+Gelecekte,
+
+97
+00:04:44,600 --> 00:04:47,670
+bir kullanılabilirlik çalışması sırasında nasıl not alacağımızı öğreneceğiz.

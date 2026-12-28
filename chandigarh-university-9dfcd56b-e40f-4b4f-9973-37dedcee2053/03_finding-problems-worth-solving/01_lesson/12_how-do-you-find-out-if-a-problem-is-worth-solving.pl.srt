@@ -1,0 +1,59 @@
+1
+00:00:00,240 --> 00:00:03,211
+Widział Pan, jak dojść do sformułowania problemu, ale
+
+2
+00:00:03,211 --> 00:00:05,640
+czy każdy problem jest wart rozwiązania?
+
+3
+00:00:05,640 --> 00:00:07,324
+Przeanalizujmy pewien scenariusz,
+
+4
+00:00:07,324 --> 00:00:12,033
+załóżmy, że Pana kolega prezentuje zespołowi podsumowanie na koniec kwartału.
+
+5
+00:00:12,033 --> 00:00:16,306
+W połowie prezentacji projektor przestał wyświetlać kolory i
+
+6
+00:00:16,306 --> 00:00:18,340
+prezentował w skali szarości.
+
+7
+00:00:18,340 --> 00:00:20,480
+Czy jest to problem wart rozwiązania?
+
+8
+00:00:20,480 --> 00:00:23,567
+Nie, chociaż jest to niedoskonała sytuacja,
+
+9
+00:00:23,567 --> 00:00:26,440
+nie prowadzi ona do negatywnych konsekwencji.
+
+10
+00:00:26,440 --> 00:00:29,940
+Więc ten problem nie jest wart rozwiązywania.
+
+11
+00:00:29,940 --> 00:00:33,840
+Więc jak można dowiedzieć się, czy problem jest wart rozwiązywania?
+
+12
+00:00:33,840 --> 00:00:38,828
+Zobaczmy jak, świetnym sposobem na ustalenie, czy problem jest wart rozwiązywania jest
+
+13
+00:00:38,828 --> 00:00:41,940
+po prostu zadać tę serię pytań.
+
+14
+00:00:41,940 --> 00:00:46,435
+Spójrzmy teraz na problem Georgii, który jest wart rozwiązywania, stosując serię
+
+15
+00:00:46,435 --> 00:00:47,181
+pytań.

@@ -1,0 +1,690 @@
+1
+00:00:00,500 --> 00:00:05,000
+Welcome, and thank you for registering for
+The Business Model Canvas, a tool for
+
+2
+00:00:05,000 --> 00:00:07,490
+entrepreneurs and innovators.
+
+3
+00:00:07,490 --> 00:00:09,300
+Again, this is Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+We met in the introductory video.
+
+5
+00:00:11,870 --> 00:00:15,120
+I had the pleasure and
+the privilege to be a lead instructor.
+
+6
+00:00:16,280 --> 00:00:19,670
+As we discussed,
+this program is a corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Project based learning course.
+
+8
+00:00:21,900 --> 00:00:26,850
+So what that means is together,
+we'll be both learning and doing.
+
+9
+00:00:26,850 --> 00:00:27,580
+So let's get to work.
+
+10
+00:00:30,700 --> 00:00:34,320
+The starting point of any good discussion
+on business model development is to
+
+11
+00:00:34,320 --> 00:00:37,389
+have a shared understanding
+of what a business model is.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder and Yves Pigneur,
+authors of the best selling book
+
+13
+00:00:42,880 --> 00:00:47,800
+the Business Model Generation define
+a business model as the rationale
+
+14
+00:00:47,800 --> 00:00:52,450
+of how an organization creates,
+delivers and captures value.
+
+15
+00:00:52,450 --> 00:00:54,920
+Let me repeat that.
+
+16
+00:00:54,920 --> 00:00:59,810
+A business model is the rationale
+of how an organization creates,
+
+17
+00:00:59,810 --> 00:01:01,550
+delivers, and captures value.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex and e's believe a business model
+can best be described through nine
+
+19
+00:01:08,750 --> 00:01:11,660
+basic building blocks that show
+
+20
+00:01:11,660 --> 00:01:15,940
+the logic of how a company intends
+to win customers and make money.
+
+21
+00:01:15,940 --> 00:01:19,520
+So that's why they invented
+the business model canvas.
+
+22
+00:01:20,550 --> 00:01:26,230
+In this module, we'll begin with a program
+overview and the project deliverables.
+
+23
+00:01:26,230 --> 00:01:29,810
+Then we'll talk briefly about
+the nine building blocks, and
+
+24
+00:01:29,810 --> 00:01:32,870
+we'll end with an explanation
+of your application assignments.
+
+25
+00:01:35,170 --> 00:01:37,760
+So let's begin with the end in mind.
+
+26
+00:01:37,760 --> 00:01:40,510
+Let's talk about the project deliverables.
+
+27
+00:01:40,510 --> 00:01:45,230
+By the end of this program, you will have
+the knowledge and skills to complete a one
+
+28
+00:01:45,230 --> 00:01:50,260
+page business model canvas which is
+a requirement of this Coursera program.
+
+29
+00:01:51,280 --> 00:01:57,660
+And also, a ten minute video presentation
+that explains your new business model.
+
+30
+00:01:57,660 --> 00:02:01,680
+This second project deliverable is
+optional, but highly recommended.
+
+31
+00:02:01,680 --> 00:02:04,940
+And we'll talk about these deliverables
+more throughout the program.
+
+32
+00:02:08,720 --> 00:02:13,700
+Next, let's look at the process we'll use
+to get the project deliverables done.
+
+33
+00:02:15,170 --> 00:02:18,110
+Before we even start step 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+we'll need to identify the challenge
+that we want to solve or address.
+
+35
+00:02:23,070 --> 00:02:27,880
+With that challenge in mind,
+step 1 will be to select the idea
+
+36
+00:02:27,880 --> 00:02:31,460
+that has the best chance to address
+the challenge or solve the problem.
+
+37
+00:02:31,460 --> 00:02:35,550
+But the purpose of this program
+will use our experience and
+
+38
+00:02:35,550 --> 00:02:37,110
+intuition to select the idea.
+
+39
+00:02:38,250 --> 00:02:41,340
+And please remember,
+that it will be hundreds or
+
+40
+00:02:41,340 --> 00:02:44,510
+thousands of people going
+to this program to too.
+
+41
+00:02:44,510 --> 00:02:46,990
+If you want to keep
+your idea confidential,
+
+42
+00:02:46,990 --> 00:02:51,970
+you may want to choose a practice
+idea to use during the course.
+
+43
+00:02:51,970 --> 00:02:52,870
+We'll leave that decision up to you.
+
+44
+00:02:54,608 --> 00:02:57,746
+In step 2, together we'll build the model,
+
+45
+00:02:57,746 --> 00:03:03,630
+using the business model canvas and
+its nine building blocks as our guide.
+
+46
+00:03:03,630 --> 00:03:09,100
+As mentioned earlier,
+this is your primary project deliverable.
+
+47
+00:03:09,100 --> 00:03:13,590
+Lastly, in step 3,
+we'll use the business model canvas to
+
+48
+00:03:13,590 --> 00:03:18,180
+tell the story of why
+our idea is important.
+
+49
+00:03:18,180 --> 00:03:20,790
+How the idea will be implemented.
+
+50
+00:03:20,790 --> 00:03:26,750
+And what resources we'll need to transform
+our new idea into a profitable business.
+
+51
+00:03:29,350 --> 00:03:31,930
+Okay, let's briefly highlight
+the nine building blocks.
+
+52
+00:03:36,050 --> 00:03:41,200
+Business model experts recommend that
+we start with customer segments.
+
+53
+00:03:41,200 --> 00:03:45,220
+So together, we'll identify and
+lift the customer segments.
+
+54
+00:03:45,220 --> 00:03:48,710
+Typically, they range between five and
+seven segments.
+
+55
+00:03:48,710 --> 00:03:50,750
+However, for this program's purpose,
+
+56
+00:03:50,750 --> 00:03:53,930
+I recommend that you pick
+just one customer segment.
+
+57
+00:03:53,930 --> 00:03:56,450
+That we'll use for
+the business model canvas project.
+
+58
+00:03:58,160 --> 00:04:01,720
+Building block number 2,
+value propositions.
+
+59
+00:04:01,720 --> 00:04:05,220
+It's best to complete
+this building block next.
+
+60
+00:04:05,220 --> 00:04:09,180
+We'll need to determine what
+value can we create to deliver
+
+61
+00:04:09,180 --> 00:04:12,590
+that will be most important to
+the customer segment that we chose.
+
+62
+00:04:14,360 --> 00:04:15,670
+Channels.
+
+63
+00:04:15,670 --> 00:04:18,560
+We'll need to determine how
+we will communicate, and
+
+64
+00:04:18,560 --> 00:04:21,469
+deliver the value propositions
+to the customer segment.
+
+65
+00:04:24,050 --> 00:04:27,980
+Building block number 4,
+customer relationships.
+
+66
+00:04:27,980 --> 00:04:29,750
+These are critical.
+
+67
+00:04:29,750 --> 00:04:33,480
+How can we best build authentic
+relationships with customers and
+
+68
+00:04:33,480 --> 00:04:37,020
+strategic partners that lead to
+deep trust and deep loyalty.
+
+69
+00:04:39,200 --> 00:04:41,270
+Revenue streams.
+
+70
+00:04:41,270 --> 00:04:45,560
+This is what's meant by capturing
+the value that we create and deliver.
+
+71
+00:04:45,560 --> 00:04:48,460
+How do we make a reasonable
+amount of money for our efforts?
+
+72
+00:04:50,040 --> 00:04:52,830
+Building block number 6, Key Resources.
+
+73
+00:04:53,830 --> 00:04:57,010
+This building block focuses
+on the assets we will need
+
+74
+00:04:57,010 --> 00:04:59,880
+to deliver the value propositions.
+
+75
+00:04:59,880 --> 00:05:03,300
+Key resources typically
+fall into four categories,
+
+76
+00:05:03,300 --> 00:05:07,099
+physical, human, intellectual,
+and financial resources.
+
+77
+00:05:09,810 --> 00:05:12,200
+Next is key activities.
+
+78
+00:05:12,200 --> 00:05:17,680
+These are the most important actions that
+company takes to operate successfully.
+
+79
+00:05:17,680 --> 00:05:21,900
+Activities typically include operations,
+production, sales and
+
+80
+00:05:21,900 --> 00:05:24,340
+marketing, and finance administration.
+
+81
+00:05:28,480 --> 00:05:30,240
+Key partnerships.
+
+82
+00:05:30,240 --> 00:05:33,030
+This building block is very important.
+
+83
+00:05:33,030 --> 00:05:38,270
+Partnerships in many ways have become
+the cornerstone of most business models.
+
+84
+00:05:38,270 --> 00:05:42,059
+Partnerships typically include strategic
+alliances between non competitive,
+
+85
+00:05:43,090 --> 00:05:48,420
+joint ventures, or most recently the
+co-creation of value with your customers.
+
+86
+00:05:51,010 --> 00:05:54,900
+And last but not certainly
+not least the cost structure.
+
+87
+00:05:54,900 --> 00:05:59,190
+We'll need to identify all of the costs
+that will be involved with creating and
+
+88
+00:05:59,190 --> 00:06:03,880
+delivering the customer value proposition,
+that we promise in our business model.
+
+89
+00:06:06,793 --> 00:06:11,641
+Okay, now let's talk about the assignments
+you will need to complete as
+
+90
+00:06:11,641 --> 00:06:12,921
+part of module 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+First, in the discussion area,
+you'll be asked to answer the question,
+
+92
+00:06:17,710 --> 00:06:22,575
+what is the most important thing I
+learned while watching the animated video
+
+93
+00:06:22,575 --> 00:06:25,100
+from Business Idea to Business Model?
+
+94
+00:06:26,140 --> 00:06:30,410
+Again, that video is called
+From Business Idea to Business Model.
+
+95
+00:06:30,410 --> 00:06:36,850
+In this video, like the others in the
+series of six was produced by the company
+
+96
+00:06:36,850 --> 00:06:41,800
+and made available to us through
+the of the Copemen foundation.
+
+97
+00:06:41,800 --> 00:06:44,650
+You may have completed
+this assignment already.
+
+98
+00:06:44,650 --> 00:06:48,120
+If not go back one step and
+watch that video and
+
+99
+00:06:48,120 --> 00:06:49,500
+answer the question what did I learn.
+
+100
+00:06:50,870 --> 00:06:57,110
+Next your job is to tackle what
+I call application assignments.
+
+101
+00:06:57,110 --> 00:07:00,810
+Assignment number 1 is to
+identify your challenge.
+
+102
+00:07:00,810 --> 00:07:03,260
+What challenge or
+problem do you want to address?
+
+103
+00:07:04,390 --> 00:07:08,840
+And it's important to remember
+that research tells us
+
+104
+00:07:08,840 --> 00:07:11,460
+that the world's most
+successful entrepreneurs and
+
+105
+00:07:11,460 --> 00:07:16,870
+innovators, typically choose a challenge
+that they have a deep passion about.
+
+106
+00:07:16,870 --> 00:07:19,710
+So you might want to think about
+this at this stage, perhaps even
+
+107
+00:07:19,710 --> 00:07:24,180
+hit the pause button and think for a few
+minutes what do you truly believe in?
+
+108
+00:07:24,180 --> 00:07:26,280
+What challenge are you
+really passionate about?
+
+109
+00:07:29,010 --> 00:07:31,310
+Once you're done with that assignment.
+
+110
+00:07:31,310 --> 00:07:35,260
+Assignment number 2 is to
+write the challenge statement.
+
+111
+00:07:36,710 --> 00:07:42,130
+Your responsibility is to write a succinct
+one sentence challenge statement
+
+112
+00:07:42,130 --> 00:07:45,210
+that will guide you as you construct
+the business model canvas.
+
+113
+00:07:46,540 --> 00:07:49,269
+As I recommended before for
+the purpose of this course.
+
+114
+00:07:50,410 --> 00:07:53,930
+I would recommend that you phrase
+the challenge statement as a question,
+
+115
+00:07:53,930 --> 00:07:54,950
+such as how can we?
+
+116
+00:07:54,950 --> 00:07:58,420
+And I'll give you an example
+in the next slide.
+
+117
+00:08:00,490 --> 00:08:04,420
+And then assignment number 3
+is to identify your idea or
+
+118
+00:08:04,420 --> 00:08:05,500
+your prototype solution.
+
+119
+00:08:05,500 --> 00:08:09,900
+For the purpose of this course,
+now please use your experience and
+
+120
+00:08:09,900 --> 00:08:12,619
+intuition to select a preliminary idea or
+a solution.
+
+121
+00:08:13,830 --> 00:08:17,970
+However, as most entrepreneurs know,
+in the real world, typically you'd spend
+
+122
+00:08:17,970 --> 00:08:22,750
+a lot of time doing deep discovery
+work before you pick your idea.
+
+123
+00:08:22,750 --> 00:08:24,220
+But for the purpose of this course,
+
+124
+00:08:24,220 --> 00:08:26,630
+you'll just choose an idea
+that you think will work best.
+
+125
+00:08:33,360 --> 00:08:37,855
+Since you're required to complete
+a project as part of this coursera course,
+
+126
+00:08:37,855 --> 00:08:41,340
+I thought it would be only fair
+that I complete a project too.
+
+127
+00:08:42,980 --> 00:08:46,190
+As I mentioned in the introductory video,
+
+128
+00:08:46,190 --> 00:08:51,210
+Kennesaw State University where
+I work has 34,000 students and
+
+129
+00:08:51,210 --> 00:08:54,470
+we're one of the fastest growing
+universities in the United States.
+
+130
+00:08:56,350 --> 00:08:58,520
+What are we passionate about?
+
+131
+00:08:58,520 --> 00:09:04,120
+We're passionate about providing students
+with practical job-ready knowledge and
+
+132
+00:09:04,120 --> 00:09:04,930
+skills.
+
+133
+00:09:06,790 --> 00:09:07,720
+What is our challenge?
+
+134
+00:09:08,980 --> 00:09:13,729
+With so many students and a limited number
+of career planning advisors on campus,
+
+135
+00:09:15,020 --> 00:09:20,190
+how can we effectively help
+34,000 students each and
+
+136
+00:09:20,190 --> 00:09:23,220
+every year find a job and
+careers of their dreams?
+
+137
+00:09:26,420 --> 00:09:28,410
+What is our preliminary idea?
+
+138
+00:09:29,800 --> 00:09:34,990
+There is a team of us who want to develop
+a Career Readiness program that delivers
+
+139
+00:09:34,990 --> 00:09:40,190
+research validated career planning
+knowledge and skills using an innovative
+
+140
+00:09:40,190 --> 00:09:46,070
+gamification platform that also
+includes access to career coaches.
+
+141
+00:09:46,070 --> 00:09:47,400
+That is our preliminary idea.
+
+142
+00:09:49,960 --> 00:09:52,560
+Okay, now it's your turn.
+
+143
+00:09:52,560 --> 00:09:56,550
+In the next section called the peer
+review, your assignment is to
+
+144
+00:09:56,550 --> 00:10:00,850
+write your challenge statement, and
+remember, as part of this program,
+
+145
+00:10:00,850 --> 00:10:03,440
+your challenge statement will
+be available for peer review.
+
+146
+00:10:04,570 --> 00:10:09,235
+So good luck, and we'll get together
+again at the beginning of module 2.

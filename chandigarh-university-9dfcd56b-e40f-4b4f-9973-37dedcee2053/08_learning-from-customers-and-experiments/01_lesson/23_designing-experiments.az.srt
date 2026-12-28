@@ -1,0 +1,315 @@
+1
+00:00:01,680 --> 00:00:05,370
+Müxtəlif MVP Nəqliyyat vasitələrinin müş
+
+2
+00:00:05,370 --> 00:00:07,150
+ahidə dərinliyi və
+
+3
+00:00:07,150 --> 00:00:10,960
+tələb fərziyyəniz haqqında sizə verə biləcəkləri nəticənin miqdarı baxımından necə fəaliyyət göstərdiyinə baxdıq.
+
+4
+00:00:10,960 --> 00:00:16,180
+Buna baxmağın başqa bir yaxşı yolu odur
+
+5
+00:00:16,180 --> 00:00:18,560
+ki, bu vəziyyətdə niyə keyfiyyətli sübutlara ehtiyacımız olduğunu və məsə
+
+6
+00:00:18,560 --> 00:00:21,290
+lən, konsyerj MVP yaxşı uyğun olduğunu öyrənməyimizdir.
+
+7
+00:00:21,290 --> 00:00:25,720
+Yoxsa həqiqətən istifadəçinin hansı davranışları nümayiş etdirdiyini görmək istəy
+
+8
+00:00:25,720 --> 00:00:30,660
+irik ki, bu vəziyyətdə nədən daha çox ardınca olduğumuzu,
+
+9
+00:00:30,660 --> 00:00:33,020
+xüsusən də nəyi axtarmaq istədiyimizi xüsusi bilsək.
+
+10
+00:00:34,770 --> 00:00:39,592
+Tələbələr çıxdıqda məsləhətçilər çölə çıxırlar və mən və onlar bir müsahibə oğlan yaratdıq.
+
+11
+00:00:39,592 --> 00:00:43,970
+Ümid edirəm ki, əvvəlcə problemləri və ya görüləcək
+
+12
+00:00:43,970 --> 00:00:45,150
+iş fərziyyəsi üzərində işləyəcəklər.
+
+13
+00:00:45,150 --> 00:00:46,790
+Mövzularla müsahibə apar
+
+14
+00:00:46,790 --> 00:00:50,160
+ırlar və insanların çoxu yalnız mövzunu soruşmaq cazibəsinə müqavimət göstərə bilmir.
+
+15
+00:00:50,160 --> 00:00:51,667
+Hey, hazırlamağa çalışdığım bu şeyi almaq istəyirsən? Və bun@@
+
+16
+00:00:51,667 --> 00:00:53,774
+un səh
+
+17
+00:00:53,774 --> 00:00:57,267
+v bir şey yoxdur, amma reallıq budur ki, istifadəçilər gələcək davranışlarını proqnozlaşdırmaq
+
+18
+00:00:57,267 --> 00:00:59,660
+da yaxşı deyillər və eşitmək istədiklərinizi də sizə söyləyəcəklər.
+
+19
+00:00:59,660 --> 00:01:07,060
+Sony-nin Sarı və Qara Walkmanların olduğu bir fokus qrupu saxladığı Sarı Walkman haqqında bu möhtəşəm hekayə var.
+
+20
+00:01:07,060 --> 00:01:09,150
+Bu yeni Sarı Walkmanı hazırlamağı düşünürdülər və ya onu
+
+21
+00:01:09,150 --> 00:01:11,040
+necə satıracaqlarını düşünürdülər və mövzul
+
+22
+00:01:11,040 --> 00:01:13,660
+ardan soruşdular hansını sarı və ya qara rəngə üstünlük verərdiniz?
+
+23
+00:01:13,660 --> 00:01:16,510
+Hamı dedi ki, sarı əla görünür.
+
+24
+00:01:16,510 --> 00:01:18,150
+Və sonra əlavə olaraq çıxış yolu ilə
+
+25
+00:01:18,150 --> 00:01:20,180
+bu fokus qrupda olmaq üçün onlara pul ödəməli idim.
+
+26
+00:01:20,180 --> 00:01:21,030
+Hey dedilər, nə bilirsən?
+
+27
+00:01:21,030 --> 00:01:23,260
+Walkmana sahib ola bilərsiniz, sarı və ya qara birinə sahib ola bilərsiniz. Hər kəs qar@@
+
+28
+00:01:23,260 --> 00:01:32,520
+anı götürdü və bunun nəticəsi budur ki, istifadəçilər
+
+29
+00:01:32,520 --> 00:01:35,060
+bu cür araşdırma apararkən demək olar ki, həmişə olduğu gəlirlərinin yöndəmsiz vəziyyətində olduqları təqdirdə eşitmək istədiklərinizi söyləyəcəklər və həqiq
+
+30
+00:01:35,060 --> 00:01:37,400
+ətən Lean Startup-ın alətlərinə ehtiyacımız olduğunu söyləyəcəklər.
+
+31
+00:01:37,400 --> 00:01:42,400
+Tələbimiz və ya dəyər
+
+32
+00:01:42,400 --> 00:01:47,290
+fərziyyəmiz haqqında həqiqətən hər cür faydalı nəticə çıxarmaq üçün dəyər mübadiləsi olan bir növ dəlillərə ehtiyacımız var.
+
+33
+00:01:47,290 --> 00:01:48,670
+Əslində bunu necə edirik?
+
+34
+00:01:48,670 --> 00:01:51,570
+Burada bir təcrübə şablonunu nəzərdən keçirəcəyik.
+
+35
+00:01:51,570 --> 00:01:54,890
+Və bu, həqiqətən, bu
+
+36
+00:01:54,890 --> 00:01:58,230
+təcrübələrdən birini necə həyata keçirəcəyinizi düşünmək üçün ümumi bir yoxlama siyahısıdır.
+
+37
+00:01:59,730 --> 00:02:01,842
+Əvvəlcə bu testin hansı fərziyyəsini müəyyən etmək istəyirsiniz. V@@
+
+38
+00:02:01,842 --> 00:02:06,917
+ə bunların
+
+39
+00:02:06,917 --> 00:02:11,854
+HVAC -dən nə ola biləcəyini tələsiklə nəzərdən keçirdik, aktivləşdirilmiş
+
+40
+00:02:11,854 --> 00:02:17,340
+viktorina nümunələri nümunələri, lakin bunlar şəklindədir ki, əg
+
+41
+00:02:17,340 --> 00:02:22,294
+ər biz X etsək, y müştəri Z işini edəcək.
+
+42
+00:02:22,294 --> 00:02:25,340
+Beləliklə, biz istəyirik ki, bunun həmişə format olması lazım deyil.
+
+43
+00:02:25,340 --> 00:02:29,330
+Ancaq səbəb və nəticə haqqında fikrinizin nə olmasının və
+
+44
+00:02:29,330 --> 00:02:32,880
+bunu kimin üçün edəcəyinizin aydın olduğundan əmin olmaq istəyirsiniz və fər
+
+45
+00:02:32,880 --> 00:02:34,360
+ziyyədə burada təsvir edin.
+
+46
+00:02:34,360 --> 00:02:37,950
+Əks təqdirdə, başqa bir uğursuzluq
+
+47
+00:02:37,950 --> 00:02:40,850
+rejimində təfərrüatları nəzərdən keçirdiyiniz üçün ağaclar vasitəsilə meşəni itirmək asandır.
+
+48
+00:02:40,850 --> 00:02:45,990
+Çox şeyi görürəm ki, bu testlərdə istədiyiniz mövzunu aydın şəkildə ekranlaşdırırsınızsa?
+
+49
+00:02:45,990 --> 00:02:51,236
+Nəticələriniz çox ziddiyyətli olacaq, çünki orta məktəb şagirdinə və ya
+
+50
+00:02:51,236 --> 00:02:56,762
+hər gecə evdə oturan bir nənə və ya
+
+51
+00:02:56,762 --> 00:03:02,780
+hər gecə nahar yeməyinə çıxan bir şəxsə qarşı bir nənə üçün test keçirsəniz çox vacibdir.
+
+52
+00:03:02,780 --> 00:03:12,033
+Və burada testin necə işləyəcəyi barədə bəzi ümumi qeydlər etmək üçün bir yer var və sonra müəyyən edilmiş bəzi əsas ölçülərin olduğundan əmin olmaq istəyirsiniz.
+
+53
+00:03:12,033 --> 00:03:16,196
+Və bu, müsbət və ya
+
+54
+00:03:16,196 --> 00:03:19,655
+mənfi olub olmadığı barədə qərar vermək üçün bu şeyə daxil edəcəyiniz hər hansı müşahidə
+
+55
+00:03:19,655 --> 00:03:21,910
+dir və burada növbəti şey budur.
+
+56
+00:03:23,410 --> 00:03:26,130
+Həqiqi və düşmə üçün həddi nədir?
+
+57
+00:03:26,130 --> 00:03:31,000
+Məsələn, deyək ki, sadəcə bir AdWords testi keçirir
+
+58
+00:03:31,000 --> 00:03:34,410
+siniz və əvvəlcədən uğursuzluğa qarşı uğur
+
+59
+00:03:34,410 --> 00:03:39,070
+suzluğun nə olduğunu tapa biləcəyiniz quma və onların müqayisə edilə bilən bir xətt qoymaq yaxşıdır.
+
+60
+00:03:39,070 --> 00:03:41,830
+Müsbət olmasan
+
+61
+00:03:41,830 --> 00:03:45,410
+ız belə, praktik tapıntı budur ki, qum növündə bir xəttiniz yoxdursa metrik. Bu
+
+62
+00:03:45,410 --> 00:03:48,380
+şəkildə qərar qəbul etmək vərdişinə sahib olmaq çox çətindir.
+
+63
+00:03:48,380 --> 00:03:51,130
+Həmişə onları yenidən qiymətləndirə bilərsiniz, ancaq iş həddi olmaq yaxşıdır.
+
+64
+00:03:51,130 --> 00:03:55,450
+Məsələn, yaxşı deyə bilərik
+
+65
+00:03:55,450 --> 00:03:58,425
+ki, bu kampaniya üçün saytımıza ən azı beş faiz tıklama nisbətini görmək istəyirik.
+
+66
+00:03:58,425 --> 00:04:03,096
+Əks təqdirdə, təkrarlayacağımız və başqa bir şey edəcəyimiz uğursuzluqdur.
+
+67
+00:04:03,096 --> 00:04:05,460
+Nəticələr doğru və yalan olarsa nə edəcəksiniz? B@@
+
+68
+00:04:05,460 --> 00:04:07,486
+unu bilmək həqiqətən vacibdir
+
+69
+00:04:07,486 --> 00:04:11,920
+ki, məhsul boru kəmərimizdə aşağıya doğru hərəkət edə bilərik və bundan sonra nə ol
+
+70
+00:04:11,920 --> 00:04:16,477
+acağını düşünə bilərik və əgər bu nəticənin hərəkət qabiliyyətini bilmirik, onda
+
+71
+00:04:16,477 --> 00:04:20,278
+Agile Analytics-
+
+72
+00:04:20,278 --> 00:04:23,929
+in yaxşı qərarlar vermək və getmək istədiyimiz yerə doğru düşünmək qabiliyyətimizdə həqiqətən çətin olacaq.
+
+73
+00:04:25,529 --> 00:04:27,930
+Və nəhayət bunun nə qədər pul vaxtı alacağına dair bəzi qeydlər var?
+
+74
+00:04:27,930 --> 00:04:29,705
+İşləmək nə qədər vaxt aparacaq?
+
+75
+00:04:29,705 --> 00:04:34,500
+Və bunlar həm planlaşdırma, həm də bəlkə də bunlardan
+
+76
+00:04:34,500 --> 00:04:37,970
+bir neçəsini eskiz hazırlamaq və həqiqətən hansını işləmək istədiyinizi düşünmək üçün yaxşı şeylərdir.
+
+77
+00:04:37,970 --> 00:04:41,270
+Tam
+
+78
+00:04:41,270 --> 00:04:45,190
+am, növbəti videoda, bunun xüsusi bir nümunəsini nəzərdən keçirəcəyik ki,
+
+79
+00:04:45,190 --> 00:04:47,040
+tələb fərziyyənizi sınamaq üçün bu yanaşmanı necə tətbiq edə biləcəyinizi düşünməyə başlaya biləsiniz.

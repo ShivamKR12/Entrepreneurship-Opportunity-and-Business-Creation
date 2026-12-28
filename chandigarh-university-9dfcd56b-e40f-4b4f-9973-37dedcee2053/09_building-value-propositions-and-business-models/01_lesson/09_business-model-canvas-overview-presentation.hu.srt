@@ -1,0 +1,579 @@
+1
+00:00:00,500 --> 00:00:05,000
+Üdvözöljük, és köszönjük, hogy regisztrált a The Business Model Canvasra, amely a vállalkozók
+
+2
+00:00:05,000 --> 00:00:07,490
+és innovátorok eszközére.
+
+3
+00:00:07,490 --> 00:00:09,300
+Ismét itt Dan Studs. A
+
+4
+00:00:09,300 --> 00:00:11,870
+bevezető videóban találkoztunk.
+
+5
+00:00:11,870 --> 00:00:15,120
+Örömmel és kiváltságom volt, hogy vezető oktató lehetek.
+
+6
+00:00:16,280 --> 00:00:19,670
+Mint megbeszéltük, ez a program egy corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Projektalapú tanulási tanfolyam.
+
+8
+00:00:21,900 --> 00:00:26,850
+Tehát ez azt jelenti, hogy együtt fogunk tanulni és csinálni.
+
+9
+00:00:26,850 --> 00:00:27,580
+Tehát kezdjünk dolgozni.
+
+10
+00:00:30,700 --> 00:00:34,320
+Az üzleti modellfejlesztésről szóló minden jó vita kiindulópontja az, hogy
+
+11
+00:00:34,320 --> 00:00:37,389
+közös megértést kapjunk arról, hogy mi az üzleti modell.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder és Yves Pigneur, az
+
+13
+00:00:42,880 --> 00:00:47,800
+Business Model Generation legkeresettebb könyv szerzői egy üzleti modellt határozzák meg annak indoklását, hogy egy
+
+14
+00:00:47,800 --> 00:00:52,450
+szervezet hogyan hozza létre, szállít és megragadja az értéket.
+
+15
+00:00:52,450 --> 00:00:54,920
+Hadd ismételjem meg.
+
+16
+00:00:54,920 --> 00:00:59,810
+Az üzleti modell annak indoklása, hogy egy szervezet hogyan hoz létre, szállít
+
+17
+00:00:59,810 --> 00:01:01,550
+és rögzíti az értéket.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex és e úgy vélik,
+
+19
+00:01:08,750 --> 00:01:11,660
+hogy az üzleti modellt legjobban kilenc alapvető építőelem segítségével lehet leírni, amelyek megmutatják annak
+
+20
+00:01:11,660 --> 00:01:15,940
+logikáját, hogy egy vállalat hogyan kíván ügyfeleket nyerni és pénzt keresni.
+
+21
+00:01:15,940 --> 00:01:19,520
+Ezért találták ki az üzleti modell vászonját.
+
+22
+00:01:20,550 --> 00:01:26,230
+Ebben a modulban a program áttekintésével és a projekt eredményeivel kezdjük.
+
+23
+00:01:26,230 --> 00:01:29,810
+Ezután röviden beszélünk a kilenc építőelemről, és be
+
+24
+00:01:29,810 --> 00:01:32,870
+fejezzük az alkalmazási feladatok magyarázatával.
+
+25
+00:01:35,170 --> 00:01:37,760
+Kezdjük tehát a véget szem előtt tartva.
+
+26
+00:01:37,760 --> 00:01:40,510
+Beszéljünk a projekt eredményeiről.
+
+27
+00:01:40,510 --> 00:01:45,230
+A program végére megvan a tudással és készségekkel egy egy
+
+28
+00:01:45,230 --> 00:01:50,260
+oldalas üzleti modell vászon elkészítéséhez, amely ennek a Coursera programnak a követelménye.
+
+29
+00:01:51,280 --> 00:01:57,660
+És egy tíz perces videó bemutató, amely elmagyarázza az új üzleti modellt.
+
+30
+00:01:57,660 --> 00:02:01,680
+Ez a második projekt megvalósítható opcionális, de erősen ajánlott.
+
+31
+00:02:01,680 --> 00:02:04,940
+És ezekről a eredményekről többet fogunk beszélni a program során.
+
+32
+00:02:08,720 --> 00:02:13,700
+Ezután nézzük meg azt a folyamatot, amelyet a projekt eredményeinek elkészítéséhez használunk.
+
+33
+00:02:15,170 --> 00:02:18,110
+Mielőtt elkezdenénk az 1. lépést,
+
+34
+00:02:18,110 --> 00:02:21,750
+meg kell határoznunk azt a kihívást, amelyet meg akarunk oldani vagy kezelni akarunk.
+
+35
+00:02:23,070 --> 00:02:27,880
+Ezt a kihívást szem előtt tartva az 1. lépés annak az ötletnek a kiválasztása,
+
+36
+00:02:27,880 --> 00:02:31,460
+amelynek a legjobb esélye van a kihívás kezelésére vagy a probléma megoldására.
+
+37
+00:02:31,460 --> 00:02:35,550
+De ennek a programnak a célja tapasztalatainkat és
+
+38
+00:02:35,550 --> 00:02:37,110
+intuíciónkat fogja felhasználni az ötlet kiválasztásához.
+
+39
+00:02:38,250 --> 00:02:41,340
+És kérjük, ne feledje, hogy több száz vagy
+
+40
+00:02:41,340 --> 00:02:44,510
+ezer ember is részt vesz erre a programra.
+
+41
+00:02:44,510 --> 00:02:46,990
+Ha bizalmasan szeretné tartani ötletét,
+
+42
+00:02:46,990 --> 00:02:51,970
+érdemes választani egy gyakorlati ötletet, amelyet a tanfolyam során használ.
+
+43
+00:02:51,970 --> 00:02:52,870
+Ezt a döntést magára hagyjuk. A
+
+44
+00:02:54,608 --> 00:02:57,746
+2. lépésben együtt készítjük el a modellt,
+
+45
+00:02:57,746 --> 00:03:03,630
+útmutatóként az üzleti modell vászonját és annak kilenc építőkövét használva.
+
+46
+00:03:03,630 --> 00:03:09,100
+Mint korábban említettük, ez az elsődleges projekt megvalósítható.
+
+47
+00:03:09,100 --> 00:03:13,590
+Végül, a 3. lépésben az üzleti modell vászonját használjuk, hogy el
+
+48
+00:03:13,590 --> 00:03:18,180
+mondjuk, miért fontos ötletünk.
+
+49
+00:03:18,180 --> 00:03:20,790
+Hogyan valósul meg az ötlet?
+
+50
+00:03:20,790 --> 00:03:26,750
+És milyen erőforrásokra lesz szükségünk ahhoz, hogy új ötletünket nyereséges vállalkozássá alakítsuk.
+
+51
+00:03:29,350 --> 00:03:31,930
+Oké, röviden emeljük ki a kilenc építőelemet.
+
+52
+00:03:36,050 --> 00:03:41,200
+Az üzleti modell szakértői azt javasolják, hogy kezdjünk az ügyfélszegmensekkel.
+
+53
+00:03:41,200 --> 00:03:45,220
+Tehát együtt azonosítjuk és felemeljük az ügyfélszegmenseket.
+
+54
+00:03:45,220 --> 00:03:48,710
+Általában öt és hét szegmens között mozognak.
+
+55
+00:03:48,710 --> 00:03:50,750
+Ennek a programnak a céljából azonban azt
+
+56
+00:03:50,750 --> 00:03:53,930
+javaslom, hogy csak egy ügyfélszegmenst válasszon.
+
+57
+00:03:53,930 --> 00:03:56,450
+Ezt az üzleti modell vászonprojekthez fogjuk használni.
+
+58
+00:03:58,160 --> 00:04:01,720
+2. építőelem, értékjavaslatok.
+
+59
+00:04:01,720 --> 00:04:05,220
+A legjobb, ha ezt az építőelemet legközelebb kitölti.
+
+60
+00:04:05,220 --> 00:04:09,180
+Meg kell határoznunk, hogy milyen értéket hozhatunk létre ahhoz,
+
+61
+00:04:09,180 --> 00:04:12,590
+hogy olyan szolgáltatást nyújtsunk, amely a legfontosabb az általunk választott ügyfélszegmens számára.
+
+62
+00:04:14,360 --> 00:04:15,670
+Csatornák. Meg
+
+63
+00:04:15,670 --> 00:04:18,560
+kell határoznunk, hogyan fogunk kommunikálni, és el kell juttatn
+
+64
+00:04:18,560 --> 00:04:21,469
+unk az értékjavaslatokat az ügyfélszegmensnek.
+
+65
+00:04:24,050 --> 00:04:27,980
+4. építőelem, ügyfélkapcsolatok.
+
+66
+00:04:27,980 --> 00:04:29,750
+Ezek kritikusak.
+
+67
+00:04:29,750 --> 00:04:33,480
+Hogyan építhetünk ki a legjobban hiteles kapcsolatokat ügyfelekkel és
+
+68
+00:04:33,480 --> 00:04:37,020
+stratégiai partnerekkel, amelyek mély bizalomhoz és mély hűséghez vezetnek?
+
+69
+00:04:39,200 --> 00:04:41,270
+Bevételi források.
+
+70
+00:04:41,270 --> 00:04:45,560
+Ezt értjük azzal, hogy megragadjuk az általunk létrehozott és nyújtott értéket.
+
+71
+00:04:45,560 --> 00:04:48,460
+Hogyan keresünk ésszerű összeget az erőfeszítéseinkért?
+
+72
+00:04:50,040 --> 00:04:52,830
+6. építőelem, Kulcsfontosságú források.
+
+73
+00:04:53,830 --> 00:04:57,010
+Ez az építőelem azokra az eszközökre összpontosít, amelyekre szükségünk
+
+74
+00:04:57,010 --> 00:04:59,880
+lesz az értékjavaslatok teljesítéséhez. A
+
+75
+00:04:59,880 --> 00:05:03,300
+kulcsfontosságú erőforrások általában négy kategóriába sor
+
+76
+00:05:03,300 --> 00:05:07,099
+olhatók: fizikai, emberi, szellemi és pénzügyi erőforrások. A
+
+77
+00:05:09,810 --> 00:05:12,200
+következő kulcsfontosságú tevékenységek.
+
+78
+00:05:12,200 --> 00:05:17,680
+Ezek a legfontosabb intézkedések, amelyeket a vállalat megtesz a sikeres működéshez. A
+
+79
+00:05:17,680 --> 00:05:21,900
+tevékenységek jellemzően magukban foglalják a műveleteket, a termelést, az értékes
+
+80
+00:05:21,900 --> 00:05:24,340
+ítést és a marketing, valamint a pénzügyi adminisztrációt.
+
+81
+00:05:28,480 --> 00:05:30,240
+Kulcsfontosságú partnerségek.
+
+82
+00:05:30,240 --> 00:05:33,030
+Ez az építőelem nagyon fontos.
+
+83
+00:05:33,030 --> 00:05:38,270
+A partnerségek sok szempontból a legtöbb üzleti modell sarokkövévé váltak. A
+
+84
+00:05:38,270 --> 00:05:42,059
+partnerségek jellemzően magukban foglalják a nem versenyképes,
+
+85
+00:05:43,090 --> 00:05:48,420
+közös vállalkozások közötti stratégiai szövetségeket, vagy legutóbb az ügyfelekkel való közös érték létrehozását.
+
+86
+00:05:51,010 --> 00:05:54,900
+És végül, de nem biztosan nem utolsósorban a költségszerkezet.
+
+87
+00:05:54,900 --> 00:05:59,190
+Meg kell határoznunk az összes költséget
+
+88
+00:05:59,190 --> 00:06:03,880
+, amely az üzleti modellünkben megígérett ügyfélérték-ajánlat létrehozásával és teljesítésével kapcsolatos költségeket.
+
+89
+00:06:06,793 --> 00:06:11,641
+Oké, most beszéljünk azokról a feladatokról, amelyeket el kell végez
+
+90
+00:06:11,641 --> 00:06:12,921
+nie az 1. modul részeként.
+
+91
+00:06:12,921 --> 00:06:17,710
+Először
+
+92
+00:06:17,710 --> 00:06:22,575
+is, a vitaterületen felkérjük, hogy válaszoljon arra a kérdésre, hogy mi a legfontosabb dolog, amit megtanultam az
+
+93
+00:06:22,575 --> 00:06:25,100
+üzleti ötlet és az üzleti modell közötti animációs videó megtekintése közben?
+
+94
+00:06:26,140 --> 00:06:30,410
+Ezt a videót ismét az üzleti ötlettől az üzleti modellhez hívják.
+
+95
+00:06:30,410 --> 00:06:36,850
+Ebben a videóban, mint a hatos sorozat többi részét, a cég készítette,
+
+96
+00:06:36,850 --> 00:06:41,800
+és a Copemen alapítvány révén elérhetővé tette számunkra.
+
+97
+00:06:41,800 --> 00:06:44,650
+Lehet, hogy már befejezte ezt a feladatot.
+
+98
+00:06:44,650 --> 00:06:48,120
+Ha nem, menj vissza egy lépéssel, nézd meg azt a videót, és
+
+99
+00:06:48,120 --> 00:06:49,500
+válaszolj arra a kérdésre, mit tanultam. A
+
+100
+00:06:50,870 --> 00:06:57,110
+következő feladata az, hogy foglalkozzon azzal, amit pályázati feladatoknak nevezek.
+
+101
+00:06:57,110 --> 00:07:00,810
+Az 1. feladat a kihívás azonosítása.
+
+102
+00:07:00,810 --> 00:07:03,260
+Milyen kihívást vagy problémát szeretne foglalkozni?
+
+103
+00:07:04,390 --> 00:07:08,840
+Fontos megjegyezni, hogy a kutatás azt mondja nekünk,
+
+104
+00:07:08,840 --> 00:07:11,460
+hogy a világ legsikeresebb vállalkozói és
+
+105
+00:07:11,460 --> 00:07:16,870
+innovátorai általában olyan kihívást választanak, amely iránt mély szenvedélyük van.
+
+106
+00:07:16,870 --> 00:07:19,710
+Tehát érdemes ezen gondolkodni ebben a szakaszban, talán még megnyomja
+
+107
+00:07:19,710 --> 00:07:24,180
+a szünet gombot, és néhány percig gondolja el, miben hiszel valójában?
+
+108
+00:07:24,180 --> 00:07:26,280
+Milyen kihívás iránt szenvedélyes?
+
+109
+00:07:29,010 --> 00:07:31,310
+Ha befejezted a feladatot. A
+
+110
+00:07:31,310 --> 00:07:35,260
+2. feladat a kihívási nyilatkozat megírása.
+
+111
+00:07:36,710 --> 00:07:42,130
+Az Ön felelőssége,
+
+112
+00:07:42,130 --> 00:07:45,210
+hogy tömör, egymondatos kihívás-nyilatkozatot írjon, amely útmutatást nyújt Önnek az üzleti modell vászon elkészítésében.
+
+113
+00:07:46,540 --> 00:07:49,269
+Ahogy azt korábban javasoltam a tanfolyam céljából.
+
+114
+00:07:50,410 --> 00:07:53,930
+Azt javaslom, hogy kérdésként fogalmazza meg a kihívást,
+
+115
+00:07:53,930 --> 00:07:54,950
+például hogyan tehetnénk?
+
+116
+00:07:54,950 --> 00:07:58,420
+És adok egy példát a következő diában.
+
+117
+00:08:00,490 --> 00:08:04,420
+Ezután a 3. hozzárendelés az ötlet vagy a
+
+118
+00:08:04,420 --> 00:08:05,500
+prototípus megoldás azonosítása.
+
+119
+00:08:05,500 --> 00:08:09,900
+A
+
+120
+00:08:09,900 --> 00:08:12,619
+tanfolyam céljából kérjük, használja tapasztalatait és intuícióját egy előzetes ötlet vagy megoldás kiválasztásához.
+
+121
+00:08:13,830 --> 00:08:17,970
+Azonban, amint a legtöbb vállalkozó tudja, a való világban általában
+
+122
+00:08:17,970 --> 00:08:22,750
+sok időt töltenek mély felfedezési munkával, mielőtt eldöntené az ötletét.
+
+123
+00:08:22,750 --> 00:08:24,220
+De ennek a tanfolyamnak a céljára
+
+124
+00:08:24,220 --> 00:08:26,630
+csak olyan ötletet választhat, amely szerinted a legjobban fog működni.
+
+125
+00:08:33,360 --> 00:08:37,855
+Mivel a coursera tanfolyam részeként be kell fejeznie egy projektet, úgy
+
+126
+00:08:37,855 --> 00:08:41,340
+gondoltam, igazságos lenne, ha én is befejezzek egy projektet. A@@
+
+127
+00:08:42,980 --> 00:08:46,190
+mint azt a bevezető videóban említettem, a
+
+128
+00:08:46,190 --> 00:08:51,210
+Kennesaw Állami Egyetemen, ahol dolgozom, 34 000 hallgató van, és mi
+
+129
+00:08:51,210 --> 00:08:54,470
+vagyunk az egyik leggyorsabban növekvő egyetem az Egyesült Államokban.
+
+130
+00:08:56,350 --> 00:08:58,520
+Mi miatt szenvedélyesek vagyunk?
+
+131
+00:09:04,120 --> 00:09:04,930
+Szenvedélyesen dolgozunk arra, hogy gyakorlati munkára kész ismereteket és készségeket biztosítsunk a hallgatóknak.
+
+132
+00:09:06,790 --> 00:09:07,720
+Mi a kihívásunk?
+
+133
+00:09:08,980 --> 00:09:13,729
+Annyi hallgatóval és korlátozott számú karriertervezési tanácsadóval az egyetemen
+
+134
+00:09:15,020 --> 00:09:20,190
+hogyan tudunk hatékonyan segíteni évente 34 000 hallgatónak abban, hogy
+
+135
+00:09:20,190 --> 00:09:23,220
+megtalálják álmaik állását és karrierjét?
+
+136
+00:09:26,420 --> 00:09:28,410
+Mi az előzetes ötletünk?
+
+137
+00:09:29,800 --> 00:09:34,990
+Van egy csapatunk, aki olyan karrierkészségi programot szeretne kidolgozni, amely
+
+138
+00:09:34,990 --> 00:09:40,190
+kutatással validált karriertervezési ismereteket és készségeket biztosít egy innovatív
+
+139
+00:09:40,190 --> 00:09:46,070
+gamification platform segítségével, amely magában foglalja a karrier-edzőkhöz való hozzáférést is.
+
+140
+00:09:46,070 --> 00:09:47,400
+Ez az előzetes ötletünk.
+
+141
+00:09:49,960 --> 00:09:52,560
+Oké, most rajtad a sor.
+
+142
+00:09:52,560 --> 00:09:56,550
+A szakértői értékelésnek nevezett következő részben az a feladat, hogy
+
+143
+00:09:56,550 --> 00:10:00,850
+írja meg a kihívásnyilatkozatot, és ne feledje, hogy a program részeként a
+
+144
+00:10:00,850 --> 00:10:03,440
+kihívásnyilatkozat elérhető lesz szakértői értékelésre.
+
+145
+00:10:04,570 --> 00:10:09,235
+Sok szerencsét, és újra összejövünk a 2. modul elején.

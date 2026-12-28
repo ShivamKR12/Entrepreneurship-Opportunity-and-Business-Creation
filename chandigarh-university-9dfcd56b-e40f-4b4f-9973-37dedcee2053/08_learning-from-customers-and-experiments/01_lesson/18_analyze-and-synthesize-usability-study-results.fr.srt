@@ -1,0 +1,139 @@
+1
+00:00:01,250 --> 00:00:02,420
+Bon retour.
+
+2
+00:00:02,420 --> 00:00:06,130
+Nous sommes en train de suivre les étapes d'une étude de recherche UX.
+
+3
+00:00:06,130 --> 00:00:11,260
+Jusqu'à présent, nous avons couvert les deux premières étapes : planifier l'étude et mener la recherche.
+
+4
+00:00:11,260 --> 00:00:15,000
+Il est maintenant temps de passer à la troisième étape d'une étude de recherche UX :
+
+5
+00:00:15,000 --> 00:00:20,190
+analyser et synthétiser les données que vous avez recueillies lors de votre étude d'utilisabilité.
+
+6
+00:00:20,190 --> 00:00:21,910
+Commençons notre revue.
+
+7
+00:00:21,910 --> 00:00:24,860
+Maintenant que vous avez soigneusement planifié votre étude de recherche UX et que vous
+
+8
+00:00:24,860 --> 00:00:28,945
+l'avez menée avec les participants, vous êtes prêt à transformer les observations
+
+9
+00:00:28,945 --> 00:00:31,830
+issues de la recherche en informations exploitables.
+
+10
+00:00:31,830 --> 00:00:35,749
+N'oubliez pas qu'un renseignement est une observation qui vous aide à comprendre l'utilisateur ou
+
+11
+00:00:35,749 --> 00:00:37,630
+ses besoins sous un nouvel angle. Les
+
+12
+00:00:38,670 --> 00:00:41,750
+informations aident à expliquer ce que signifient les données et ce qu'il faut en faire.
+
+13
+00:00:42,940 --> 00:00:43,960
+En quatre étapes seulement,
+
+14
+00:00:43,960 --> 00:00:48,400
+nous pouvons transformer les observations de nos recherches en informations exploitables.
+
+15
+00:00:48,400 --> 00:00:53,200
+Tout d'abord, nous rassemblons toutes les données de notre étude d'utilisabilité en un seul endroit.
+
+16
+00:00:53,200 --> 00:00:55,231
+Cela inclut toutes les notes et griffonnages que vous et
+
+17
+00:00:55,231 --> 00:00:57,170
+les autres observateurs avez pris au cours de l'étude.
+
+18
+00:00:58,580 --> 00:01:03,660
+Ensuite, nous organisons les données. C'est à vous de décider de la façon dont vous l'organisez.
+
+19
+00:01:03,660 --> 00:01:07,740
+Deux méthodes que nous avons explorées étaient la création de diagrammes d'audience d'affinité et la prise de notes sur une feuille de calcul.
+
+20
+00:01:08,750 --> 00:01:12,200
+Quelle que soit la méthode que vous choisissez, soyez cohérent tout au long de l'étude.
+
+21
+00:01:12,200 --> 00:01:14,300
+Troisièmement, nous trouvons des thèmes dans les données.
+
+22
+00:01:15,310 --> 00:01:18,517
+L'un des objectifs clés de la recherche sur les utilisateurs est d'identifier des thèmes ou
+
+23
+00:01:18,517 --> 00:01:21,960
+des modèles communs aux participants.
+
+24
+00:01:21,960 --> 00:01:23,418
+Une fois que vous avez identifié les thèmes,
+
+25
+00:01:23,418 --> 00:01:26,280
+il est plus facile de transformer les commentaires en éléments exploitables.
+
+26
+00:01:27,370 --> 00:01:31,200
+Enfin, nous créons une liste d'idées en fonction des thèmes.
+
+27
+00:01:31,200 --> 00:01:33,158
+Des informations solides sont fondées sur des données réelles et
+
+28
+00:01:33,158 --> 00:01:36,870
+répondent aux questions de recherche énoncées dans votre plan.
+
+29
+00:01:36,870 --> 00:01:40,550
+Les informations doivent être faciles à comprendre et renforcer l'empathie pour l'expérience utilisateur.
+
+30
+00:01:41,650 --> 00:01:43,876
+Et les meilleures informations inspirent une action directe et
+
+31
+00:01:43,876 --> 00:01:45,790
+aident l'équipe de conception à améliorer le produit.
+
+32
+00:01:47,000 --> 00:01:49,634
+Maintenant que vous disposez d'une liste des informations issues de votre étude d'utilisabilité
+
+33
+00:01:49,634 --> 00:01:52,570
+, vous êtes prêt à apporter des améliorations à votre conception.
+
+34
+00:01:52,570 --> 00:01:54,500
+C'est ce que nous aborderons dans la prochaine vidéo : L'
+
+35
+00:01:54,500 --> 00:01:57,150
+itération de vos designs en haute fidélité. Je vous y retrouverai.

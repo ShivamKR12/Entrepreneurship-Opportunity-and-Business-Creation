@@ -1,0 +1,527 @@
+1
+00:00:00,000 --> 00:00:01,920
+Bayangkan sebuah skenario di mana Anda
+
+2
+00:00:01,920 --> 00:00:04,260
+memecahkan masalah pipa bocor
+
+3
+00:00:04,260 --> 00:00:06,720
+dengan mengirimkan pel lantai robot untuk
+
+4
+00:00:06,720 --> 00:00:09,860
+menyingkirkan lantai basah dengan cepat, hampir seketika.
+
+5
+00:00:09,860 --> 00:00:13,220
+Lantainya kering dan Anda menganggap masalahnya sudah diperbaiki.
+
+6
+00:00:13,220 --> 00:00:15,560
+Tapi apakah Anda sampai ke akar masalahnya?
+
+7
+00:00:15,560 --> 00:00:17,480
+Tidak. Anda tidak pernah mengatasi
+
+8
+00:00:17,480 --> 00:00:19,300
+masalah sebenarnya dari pipa bocor.
+
+9
+00:00:19,300 --> 00:00:20,940
+Itu masih bocor air.
+
+10
+00:00:20,940 --> 00:00:23,140
+Pernah menemukan diri Anda dalam situasi
+
+11
+00:00:23,140 --> 00:00:25,520
+di mana Anda berurusan dengan masalah yang berulang dan
+
+12
+00:00:25,520 --> 00:00:27,340
+rasanya seperti Anda hanya
+
+13
+00:00:27,340 --> 00:00:30,195
+mengatasi gejala tanpa benar-benar sampai ke masalah inti?
+
+14
+00:00:30,195 --> 00:00:32,705
+Dalam dunia pemecahan masalah yang penuh tekanan,
+
+15
+00:00:32,705 --> 00:00:34,960
+mudah untuk terjebak dalam mengobati
+
+16
+00:00:34,960 --> 00:00:38,270
+gejala daripada mengatasi akar masalah.
+
+17
+00:00:38,270 --> 00:00:41,370
+Tetapi ketika Anda mencoba memecahkan masalah yang kompleks,
+
+18
+00:00:41,370 --> 00:00:44,980
+pahami mengapa di balik apa yang penting.
+
+19
+00:00:44,980 --> 00:00:46,560
+Dalam video ini, Anda akan
+
+20
+00:00:46,560 --> 00:00:49,420
+menjelajahi proses analisis akar penyebab,
+
+21
+00:00:49,420 --> 00:00:52,080
+dan salah satu teknik identifikasi masalah,
+
+22
+00:00:52,080 --> 00:00:53,650
+lima mengapa.
+
+23
+00:00:53,650 --> 00:00:55,760
+Anda akan menemukan bagaimana mereka dapat membantu Anda
+
+24
+00:00:55,760 --> 00:00:58,280
+mengungkap lapisan masalah yang lebih dalam dan
+
+25
+00:00:58,280 --> 00:01:00,580
+melampaui perbaikan tingkat permukaan untuk
+
+26
+00:01:00,580 --> 00:01:03,600
+memberikan solusi yang lebih efektif dan tahan lama.
+
+27
+00:01:03,600 --> 00:01:06,060
+Mari kita lihat contoh kehidupan nyata dari
+
+28
+00:01:06,060 --> 00:01:07,880
+perusahaan kecil tapi berkembang
+
+29
+00:01:07,880 --> 00:01:10,000
+yang menghadapi tantangan sulit.
+
+30
+00:01:10,000 --> 00:01:11,860
+Penjualan mereka berkurang.
+
+31
+00:01:11,860 --> 00:01:15,380
+Tim penjualan bekerja tanpa lelah untuk memenuhi target.
+
+32
+00:01:15,380 --> 00:01:17,700
+Mereka ditawari bonus tambahan,
+
+33
+00:01:17,700 --> 00:01:21,260
+pelatihan penjualan tambahan, dan pembicaraan motivasi harian.
+
+34
+00:01:21,260 --> 00:01:24,735
+Namun angka penjualan terus merosot.
+
+35
+00:01:24,735 --> 00:01:28,730
+Manajemen bingung dan kepanikan mulai muncul.
+
+36
+00:01:28,730 --> 00:01:32,250
+Dalam pertemuan darurat, Jane, CEO,
+
+37
+00:01:32,250 --> 00:01:34,230
+memutuskan bahwa daripada
+
+38
+00:01:34,230 --> 00:01:36,430
+mencoba menebak apa masalahnya,
+
+39
+00:01:36,430 --> 00:01:38,090
+akan lebih baik menggunakan
+
+40
+00:01:38,090 --> 00:01:41,130
+teknik analisis akar penyebab yang telah dicoba dan tepercaya
+
+41
+00:01:41,130 --> 00:01:43,970
+untuk menggali alasan di balik penurunan penjualan.
+
+42
+00:01:43,970 --> 00:01:46,330
+Sebelum memeriksa apa yang dilakukan Jane selanjutnya,
+
+43
+00:01:46,330 --> 00:01:48,090
+mari kita pahami esensi
+
+44
+00:01:48,090 --> 00:01:50,565
+analisis akar penyebab atau RCA.
+
+45
+00:01:50,565 --> 00:01:54,730
+Pada intinya, RCA adalah metode terstruktur yang digunakan untuk menemukan
+
+46
+00:01:54,730 --> 00:01:56,030
+penyebab
+
+47
+00:01:56,030 --> 00:01:59,205
+masalah yang mendasari daripada hanya melihat gejalanya.
+
+48
+00:01:59,205 --> 00:02:02,500
+Ini melibatkan mengupas lapisan masalah,
+
+49
+00:02:02,500 --> 00:02:04,640
+mengidentifikasi faktor-faktor yang berkontribusi,
+
+50
+00:02:04,640 --> 00:02:06,380
+dan sampai ke akar penyebab,
+
+51
+00:02:06,380 --> 00:02:09,365
+alasan mendasar mengapa masalah itu ada.
+
+52
+00:02:09,365 --> 00:02:11,360
+Mari kita kembali ke cerita Jane.
+
+53
+00:02:11,360 --> 00:02:14,300
+Jane mengumpulkan tim orang yang beragam untuk
+
+54
+00:02:14,300 --> 00:02:17,520
+memberikan wawasan menggunakan staf dari penjualan,
+
+55
+00:02:17,520 --> 00:02:21,000
+pemasaran, layanan pelanggan, dan pengembangan produk.
+
+56
+00:02:21,000 --> 00:02:24,405
+Setiap anggota membawa perspektif unik ke meja.
+
+57
+00:02:24,405 --> 00:02:26,785
+Berbekal papan tulis, catatan tempel,
+
+58
+00:02:26,785 --> 00:02:29,010
+dan tekad untuk memecahkan kasus ini,
+
+59
+00:02:29,010 --> 00:02:32,190
+mereka memulai perjalanan analisis akar penyebab mereka.
+
+60
+00:02:32,190 --> 00:02:33,790
+Tim mulai dengan
+
+61
+00:02:33,790 --> 00:02:36,510
+mendefinisikan masalah dengan jelas; penurunan penjualan.
+
+62
+00:02:36,510 --> 00:02:38,590
+Namun, mereka menahan diri untuk tidak mengambil kes
+
+63
+00:02:38,590 --> 00:02:40,930
+impulan tentang penyebabnya.
+
+64
+00:02:40,930 --> 00:02:42,650
+Sebaliknya, mereka fokus
+
+65
+00:02:42,650 --> 00:02:44,730
+mengumpulkan fakta dan wawasan dari
+
+66
+00:02:44,730 --> 00:02:46,950
+berbagai sumber dan mulai
+
+67
+00:02:46,950 --> 00:02:50,160
+mengajukan lima pertanyaan mengapa yang terkenal.
+
+68
+00:02:50,160 --> 00:02:52,065
+Mengapa penjualan menurun?
+
+69
+00:02:52,065 --> 00:02:54,950
+Karena pelanggan membeli lebih sedikit dari sebelumnya.
+
+70
+00:02:54,950 --> 00:02:57,270
+Mengapa pelanggan membeli lebih sedikit?
+
+71
+00:02:57,270 --> 00:03:00,195
+Karena kualitas produk telah menurun.
+
+72
+00:03:00,195 --> 00:03:02,020
+Mengapa kualitas produk
+
+73
+00:03:02,020 --> 00:03:05,220
+menurun karena perubahan bahan?
+
+74
+00:03:05,220 --> 00:03:07,440
+Mengapa materialnya berubah?
+
+75
+00:03:07,440 --> 00:03:11,265
+Karena harga naik tajam dalam enam bulan terakhir.
+
+76
+00:03:11,265 --> 00:03:14,070
+Mengapa harga material naik?
+
+77
+00:03:14,070 --> 00:03:17,740
+Karena kami memperpanjang syarat pembayaran kami hingga 90 hari.
+
+78
+00:03:17,740 --> 00:03:19,920
+Dengan berulang kali bertanya mengapa
+
+79
+00:03:19,920 --> 00:03:22,840
+tim menemukan masalah mendasar:
+
+80
+00:03:22,840 --> 00:03:25,420
+Perubahan baru-baru ini dalam bahan manufaktur
+
+81
+00:03:25,420 --> 00:03:28,200
+telah berdampak buruk pada kualitas produk.
+
+82
+00:03:28,200 --> 00:03:30,340
+Tim lebih lanjut mengeksplorasi
+
+83
+00:03:30,340 --> 00:03:32,490
+dampak perubahan bahan manufaktur.
+
+84
+00:03:32,490 --> 00:03:34,880
+Mereka menemukan bahwa bahan baru,
+
+85
+00:03:34,880 --> 00:03:38,400
+meskipun hemat biaya, tidak memenuhi standar kualitas yang
+
+86
+00:03:38,400 --> 00:03:40,480
+diharapkan oleh pelanggan setia mereka.
+
+87
+00:03:40,480 --> 00:03:43,520
+Itu adalah faktor yang berkontribusi terhadap penurunan penjualan.
+
+88
+00:03:43,520 --> 00:03:45,540
+Tetapi melalui penyelidikan lebih jauh,
+
+89
+00:03:45,540 --> 00:03:47,380
+mereka menemukan penyebab di balik
+
+90
+00:03:47,380 --> 00:03:49,610
+penyebabnya. Efek domino.
+
+91
+00:03:49,610 --> 00:03:51,720
+Negosiasi persyaratan pembayaran
+
+92
+00:03:51,720 --> 00:03:54,280
+yang lebih lama menyebabkan kenaikan tajam harga bahan,
+
+93
+00:03:54,280 --> 00:03:55,760
+yang menyebabkan perubahan
+
+94
+00:03:55,760 --> 00:03:58,520
+bahan produk untuk mempertahankan margin keuntungan,
+
+95
+00:03:58,520 --> 00:04:01,040
+yang menyebabkan penurunan kualitas produk,
+
+96
+00:04:01,040 --> 00:04:03,100
+yang menyebabkan penurunan penjualan.
+
+97
+00:04:03,100 --> 00:04:05,600
+Penerapan analisis biaya akar melalui
+
+98
+00:04:05,600 --> 00:04:07,220
+teknik lima mengapa menemukan
+
+99
+00:04:07,220 --> 00:04:10,620
+alasan sebenarnya di balik penurunan penjualan mereka.
+
+100
+00:04:10,620 --> 00:04:12,800
+Itu bukan kurangnya upaya pemasaran
+
+101
+00:04:12,800 --> 00:04:15,085
+atau perubahan tiba-tiba dalam preferensi konsumen,
+
+102
+00:04:15,085 --> 00:04:16,620
+itu adalah masalah nyata dalam
+
+103
+00:04:16,620 --> 00:04:19,550
+proses manufaktur yang mempengaruhi kualitas produk.
+
+104
+00:04:19,550 --> 00:04:21,820
+Setelah mengidentifikasi akar penyebab
+
+105
+00:04:21,820 --> 00:04:24,060
+masalah dan faktor-faktor yang berkontribusi,
+
+106
+00:04:24,060 --> 00:04:27,220
+tim juga dapat merekomendasikan solusi praktis.
+
+107
+00:04:27,220 --> 00:04:30,560
+Untuk kembali ke bahan manufaktur sebelumnya dan mendapatkan
+
+108
+00:04:30,560 --> 00:04:32,820
+diskon untuk jangka waktu pembayaran yang lebih pendek
+
+109
+00:04:32,820 --> 00:04:35,100
+atau mencari pemasok alternatif.
+
+110
+00:04:35,100 --> 00:04:37,980
+Akibatnya, kualitas produk akan meningkat,
+
+111
+00:04:37,980 --> 00:04:40,060
+kepuasan pelanggan akan meningkat,
+
+112
+00:04:40,060 --> 00:04:43,410
+dan penjualan produk akan mulai naik sekali lagi.
+
+113
+00:04:43,410 --> 00:04:46,500
+Apa pelajaran utama dari cerita Jane?
+
+114
+00:04:46,500 --> 00:04:48,620
+Alih-alih berfokus pada gejala,
+
+115
+00:04:48,620 --> 00:04:51,160
+analisis akar penyebab memberday
+
+116
+00:04:51,160 --> 00:04:54,570
+akan tim untuk mengidentifikasi dan mengatasi akar penyebab masalah. Kol@@
+
+117
+00:04:54,570 --> 00:04:57,400
+aborasi lintas fungsi memungkinkan
+
+118
+00:04:57,400 --> 00:04:58,800
+mereka untuk memeriksa masalah
+
+119
+00:04:58,800 --> 00:05:00,440
+dari berbagai perspektif
+
+120
+00:05:00,440 --> 00:05:03,140
+dan memastikan bahwa tidak ada yang diabaikan.
+
+121
+00:05:03,140 --> 00:05:05,880
+Alih-alih mengandalkan asumsi dan dug
+
+122
+00:05:05,880 --> 00:05:07,960
+aan, tim mengumpulkan data penting
+
+123
+00:05:07,960 --> 00:05:10,280
+tentang perubahan bahan manufaktur,
+
+124
+00:05:10,280 --> 00:05:11,760
+yang sangat penting
+
+125
+00:05:11,760 --> 00:05:14,370
+dalam menentukan akar penyebab masalah.
+
+126
+00:05:14,370 --> 00:05:17,860
+Kisah penurunan penjualan menunjukkan kepada kita
+
+127
+00:05:17,860 --> 00:05:21,520
+kekuatan analisis akar penyebab dan teknik lima mengapa.
+
+128
+00:05:21,520 --> 00:05:24,640
+Dalam kehidupan kita sendiri, baik secara pribadi maupun profesional,
+
+129
+00:05:24,640 --> 00:05:26,460
+memahami mengapa di balik
+
+130
+00:05:26,460 --> 00:05:28,820
+tantangan kita dapat menjadi kunci untuk sampai
+
+131
+00:05:28,820 --> 00:05:30,480
+ke dasar cerita dan
+
+132
+00:05:30,480 --> 00:05:33,900
+membuka solusi yang efektif dan langgeng.

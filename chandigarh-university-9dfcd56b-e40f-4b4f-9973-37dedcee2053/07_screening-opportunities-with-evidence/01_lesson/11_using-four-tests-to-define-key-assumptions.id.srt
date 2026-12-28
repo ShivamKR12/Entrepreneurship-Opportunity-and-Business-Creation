@@ -1,0 +1,455 @@
+1
+00:00:00,000 --> 00:00:03,900
+Langkah pertama di jalan ini adalah
+
+2
+00:00:03,900 --> 00:00:05,640
+mengidentifikasi dan mengartikulasikan
+
+3
+00:00:05,640 --> 00:00:08,355
+asumsi yang mendasari konsep Anda.
+
+4
+00:00:08,355 --> 00:00:10,860
+Saat kami melakukan ini, pengujian asumsi
+
+5
+00:00:10,860 --> 00:00:12,585
+berfokus pada mengidentifikasi apa yang
+
+6
+00:00:12,585 --> 00:00:16,770
+kami sebut elemen make or break dari konsep Anda.
+
+7
+00:00:16,770 --> 00:00:18,110
+Ini tidak mudah.
+
+8
+00:00:18,110 --> 00:00:21,435
+Ini melibatkan melihat dengan
+
+9
+00:00:21,435 --> 00:00:23,700
+seksama kerentanan utama.
+
+10
+00:00:23,700 --> 00:00:25,740
+Sekarang tentu saja, sebagai inovator,
+
+11
+00:00:25,740 --> 00:00:28,590
+kami tidak ingin fokus pada berita buruk tetapi
+
+12
+00:00:28,590 --> 00:00:32,235
+semakin cepat Anda dapat menemukan cacat fatal dalam konsep baru,
+
+13
+00:00:32,235 --> 00:00:34,530
+semakin cepat Anda dapat memperbaikinya dengan
+
+14
+00:00:34,530 --> 00:00:36,920
+daya cipta Anda atau
+
+15
+00:00:36,920 --> 00:00:39,335
+beralih ke konsep yang lebih menjanjikan.
+
+16
+00:00:39,335 --> 00:00:41,810
+Mari kita mulai menelusuri
+
+17
+00:00:41,810 --> 00:00:43,700
+asumsi inti yang menjadi dasar
+
+18
+00:00:43,700 --> 00:00:46,985
+keberhasilan konsep yang Anda usulkan.
+
+19
+00:00:46,985 --> 00:00:50,510
+Untuk melakukan itu, kami telah menyediakan template di buku lapangan Anda.
+
+20
+00:00:50,510 --> 00:00:52,405
+Mari kita lihat itu sekarang.
+
+21
+00:00:52,405 --> 00:00:53,990
+Di kolom sebelah kiri,
+
+22
+00:00:53,990 --> 00:00:57,770
+Anda akan melihat bahwa kami telah mengidentifikasi empat tes utama yang
+
+23
+00:00:59,390 --> 00:01:02,425
+harus dilewati oleh konsep baru yang layak agar berhasil.
+
+24
+00:01:02,425 --> 00:01:06,860
+Yang pertama dan paling penting tentu saja adalah tes pengguna.
+
+25
+00:01:06,860 --> 00:01:09,880
+Kami menyebutnya tes nilai.
+
+26
+00:01:09,880 --> 00:01:12,500
+Ini adalah asumsi yang Anda buat tentang mengapa
+
+27
+00:01:12,500 --> 00:01:15,275
+pengguna menginginkan ide baru ini.
+
+28
+00:01:15,275 --> 00:01:18,785
+Ada juga seperangkat asumsi tentang mengapa mitra
+
+29
+00:01:18,785 --> 00:01:20,405
+yang bantuannya kami butuhkan
+
+30
+00:01:20,405 --> 00:01:22,990
+juga akan menemukan nilai dalam konsep baru Anda.
+
+31
+00:01:22,990 --> 00:01:25,010
+Kami menemukan bahwa sebagian besar ide,
+
+32
+00:01:25,010 --> 00:01:26,610
+ketika mereka baru gagal
+
+33
+00:01:26,610 --> 00:01:30,170
+dalam uji nilai dan itulah mengapa sangat penting untuk memberikan
+
+34
+00:01:30,170 --> 00:01:32,270
+pemikiran yang sangat hati-hati terhadap
+
+35
+00:01:32,270 --> 00:01:34,310
+asumsi yang Anda buat tentang
+
+36
+00:01:34,310 --> 00:01:36,035
+mengapa pengguna menginginkan
+
+37
+00:01:36,035 --> 00:01:39,325
+hal indah apa pun yang Anda buat.
+
+38
+00:01:39,325 --> 00:01:43,950
+Jelas kita juga harus memikirkan eksekusi.
+
+39
+00:01:44,180 --> 00:01:46,730
+Untuk benar-benar mengirimkan
+
+40
+00:01:46,730 --> 00:01:49,430
+produk kepada pengguna yang diharapkan tertarik ini,
+
+41
+00:01:49,430 --> 00:01:51,350
+organisasi Anda
+
+42
+00:01:51,350 --> 00:01:53,230
+harus dapat
+
+43
+00:01:55,280 --> 00:01:57,380
+memproduksinya, yang berarti itu harus dapat diproduksi dalam serangkaian kemampuan yang
+
+44
+00:01:57,380 --> 00:02:01,640
+telah Anda bangun sebagai organisasi atau Anda perlu
+
+45
+00:02:01,640 --> 00:02:04,340
+melakukan pemikiran keras tentang siapa
+
+46
+00:02:04,340 --> 00:02:06,290
+mitra yang akan membantu
+
+47
+00:02:06,290 --> 00:02:08,990
+Anda mengisi set kemampuan Anda yang hilang.
+
+48
+00:02:08,990 --> 00:02:11,875
+Berikutnya adalah tes skala.
+
+49
+00:02:11,875 --> 00:02:14,690
+Salah satu pesan besar kami di sini
+
+50
+00:02:14,690 --> 00:02:16,810
+adalah bahwa besar
+
+51
+00:02:16,810 --> 00:02:18,800
+itu tidak indah dan sangat masuk akal untuk memulai dari yang
+
+52
+00:02:18,800 --> 00:02:22,115
+kecil ketika kami mencari ide bisnis baru.
+
+53
+00:02:22,115 --> 00:02:24,259
+Tetapi hanya karena kita memulai dari yang
+
+54
+00:02:24,259 --> 00:02:27,160
+kecil bukan berarti kita ingin tetap seperti itu.
+
+55
+00:02:27,160 --> 00:02:30,215
+Sebagian besar dari Anda bekerja di organisasi besar dan
+
+56
+00:02:30,215 --> 00:02:33,620
+agar sebuah ide benar-benar menarik,
+
+57
+00:02:33,620 --> 00:02:35,720
+ia harus dapat tumbuh
+
+58
+00:02:35,720 --> 00:02:38,675
+menjadi cukup besar untuk menarik minat organisasi.
+
+59
+00:02:38,675 --> 00:02:41,240
+Sekarang, kita tidak akan khawatir
+
+60
+00:02:41,240 --> 00:02:44,060
+banyak tentang melakukan tes skala pada saat ini.
+
+61
+00:02:44,060 --> 00:02:46,425
+Tetapi kita ingin memulai sudah
+
+62
+00:02:46,425 --> 00:02:49,235
+untuk memulai proses berpikir tentang,
+
+63
+00:02:49,235 --> 00:02:54,220
+apakah ide ini dapat diskalakan dan jika tidak, apa yang menghalangi.
+
+64
+00:02:54,220 --> 00:02:56,600
+Kemudian akhirnya, tes terakhir yang kami
+
+65
+00:02:56,600 --> 00:02:59,690
+miliki disebut uji keberlanjutan.
+
+66
+00:02:59,690 --> 00:03:02,420
+Tes ini paling jelas jika Anda melakukan
+
+67
+00:03:02,420 --> 00:03:04,490
+proyek pertumbuhan bisnis di mana cukup
+
+68
+00:03:04,490 --> 00:03:06,860
+jelas bahwa ada serangkaian pesaing di luar sana
+
+69
+00:03:06,860 --> 00:03:10,240
+dan kami perlu melindungi keuntungan kami dari mereka.
+
+70
+00:03:10,240 --> 00:03:12,740
+Ide-ide yang mudah
+
+71
+00:03:12,740 --> 00:03:14,870
+ditiru oleh pesaing atau mudah bagi pesaing untuk
+
+72
+00:03:14,870 --> 00:03:17,570
+menghalangi tidak
+
+73
+00:03:17,570 --> 00:03:21,605
+semenarik ide yang lebih dapat dipertahankan.
+
+74
+00:03:21,605 --> 00:03:23,600
+Tetapi bahkan jika Anda bekerja
+
+75
+00:03:23,600 --> 00:03:26,255
+di sektor sosial atau melakukan proyek internal,
+
+76
+00:03:26,255 --> 00:03:28,520
+saya menyarankan Anda untuk meluangkan waktu
+
+77
+00:03:28,520 --> 00:03:30,920
+memikirkan tes keberlanjutan.
+
+78
+00:03:30,920 --> 00:03:33,500
+Karena apa yang Anda lawan adalah
+
+79
+00:03:33,500 --> 00:03:37,280
+biaya peluang lain yang terkait dengan waktu orang.
+
+80
+00:03:37,280 --> 00:03:39,365
+Jika Anda membawa proses baru,
+
+81
+00:03:39,365 --> 00:03:42,170
+Anda meminta orang untuk menghentikan apa yang mereka lakukan,
+
+82
+00:03:42,170 --> 00:03:44,450
+berhenti mengejar alternatif lain,
+
+83
+00:03:44,450 --> 00:03:46,400
+dan membuat komitmen untuk mengubah
+
+84
+00:03:46,400 --> 00:03:49,660
+perilaku mereka untuk mengejar proses baru Anda.
+
+85
+00:03:49,660 --> 00:03:53,950
+Tes keberlanjutan membantu Anda memikirkannya.
+
+86
+00:03:53,950 --> 00:03:56,840
+Ini juga menegaskan bahwa Anda memikirkan
+
+87
+00:03:56,840 --> 00:03:59,000
+keberlanjutan pendanaan Anda
+
+88
+00:03:59,000 --> 00:04:01,655
+di mana pun dana itu berasal.
+
+89
+00:04:01,655 --> 00:04:04,850
+Setelah Anda mengidentifikasi asumsi kunci yang
+
+90
+00:04:04,850 --> 00:04:06,995
+Anda buat di masing-masing kategori ini,
+
+91
+00:04:06,995 --> 00:04:08,180
+Anda kemudian dapat memikirkan
+
+92
+00:04:08,180 --> 00:04:12,100
+pendekatan pengujian apa yang paling masuk akal.
+
+93
+00:04:12,100 --> 00:04:14,420
+Kemungkinannya
+
+94
+00:04:14,420 --> 00:04:16,160
+adalah bahwa tes nilai akan memerlukan beberapa percakapan dengan
+
+95
+00:04:16,160 --> 00:04:18,170
+pengguna dan akhirnya bahkan
+
+96
+00:04:18,170 --> 00:04:21,340
+beberapa eksperimen dunia nyata yang sebenarnya.
+
+97
+00:04:21,340 --> 00:04:23,810
+Di sisi lain, Anda mungkin
+
+98
+00:04:23,810 --> 00:04:25,850
+sudah memiliki banyak data bagus untuk memberi tahu Anda
+
+99
+00:04:25,850 --> 00:04:28,010
+bahwa Anda yakin bahwa asumsi di balik
+
+100
+00:04:28,010 --> 00:04:30,910
+tes eksekusi Anda benar.
+
+101
+00:04:30,910 --> 00:04:33,515
+Mungkin jika kita mengandalkan mitra,
+
+102
+00:04:33,515 --> 00:04:35,300
+sebagai bagian dari tes eksekusi, kita
+
+103
+00:04:35,300 --> 00:04:37,280
+perlu meluangkan sedikit waktu untuk
+
+104
+00:04:37,280 --> 00:04:39,770
+bercakap-cakap dengan mereka tentang
+
+105
+00:04:39,770 --> 00:04:43,485
+apakah ide baru ini benar-benar menciptakan nilai bagi mereka.
+
+106
+00:04:43,485 --> 00:04:46,670
+Itu saja, kita akan memperhatikan
+
+107
+00:04:46,670 --> 00:04:50,630
+empat tes utama yang harus dilalui oleh konsep baru apa pun.
+
+108
+00:04:50,630 --> 00:04:54,305
+Kami akan menjelaskan secara eksplisit mungkin
+
+109
+00:04:54,305 --> 00:04:58,915
+asumsi kami tentang mengapa konsep kami lulus tes tersebut.
+
+110
+00:04:58,915 --> 00:05:02,089
+Kemudian kita akan memikirkan eksperimen terbaik yang
+
+111
+00:05:02,089 --> 00:05:03,965
+harus dilakukan untuk melakukan itu.
+
+112
+00:05:03,965 --> 00:05:08,435
+Berpikir, berharga, bisa dilakukan, terukur, dan berkelanjutan.
+
+113
+00:05:08,435 --> 00:05:11,630
+Ini adalah masalah inti yang terlibat dalam mengidentifikasi
+
+114
+00:05:11,630 --> 00:05:15,690
+dan menguji daya tarik konsep baru apa pun.

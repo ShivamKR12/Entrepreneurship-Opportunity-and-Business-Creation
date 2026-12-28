@@ -1,0 +1,295 @@
+1
+00:00:00,000 --> 00:00:02,520
+Chúng ta hãy xem cách chúng ta phác thảo bộ ba
+
+2
+00:00:02,520 --> 00:00:04,920
+công việc cần thực hiện, các
+
+3
+00:00:04,920 --> 00:00:07,259
+lựa chọn thay thế và
+
+4
+00:00:10,470 --> 00:00:14,025
+đề xuất giá trị để chúng ta có quan điểm tốt, chặt chẽ, tập trung vào khách hàng không liên quan và có thể kiểm tra được về những gì thực sự quan trọng đối với
+
+5
+00:00:14,025 --> 00:00:15,720
+người dùng của chúng tôi để chúng tôi đảm bảo rằng chúng tôi đang hướng tới
+
+6
+00:00:17,730 --> 00:00:19,710
+những câu chuyện người dùng có liên quan, tập trung và từ đó,
+
+7
+00:00:19,710 --> 00:00:23,115
+triển khai phần mềm tốt, vững chắc để giảm thiểu lãng phí.
+
+8
+00:00:23,115 --> 00:00:24,900
+Tôi đã trở lại đây
+
+9
+00:00:24,900 --> 00:00:29,580
+trên mẫu HDD và sẽ tiếp tục HVAC một cách vội vàng.
+
+10
+00:00:29,580 --> 00:00:33,735
+Một công việc cần hoàn thành mà họ đang xem xét là tìm
+
+11
+00:00:33,735 --> 00:00:42,130
+tài liệu HVAC để hoàn thành sửa chữa và dịch vụ.
+
+12
+00:00:42,130 --> 00:00:49,160
+Các lựa chọn thay thế hiện tại là Google cho các tài liệu này trên
+
+13
+00:00:49,160 --> 00:00:52,895
+các trang web của nhà cung cấp hoặc
+
+14
+00:00:52,895 --> 00:00:59,085
+sử dụng hệ thống tài liệu hạn chế mà chúng tôi có hiện tại. Đề
+
+15
+00:00:59,085 --> 00:01:02,200
+xuất giá trị của chúng
+
+16
+00:01:02,200 --> 00:01:04,970
+tôi, một lần nữa, tôi sẽ luôn viết những điều này như một thuyết âm lượng có thể kiểm tra được
+
+17
+00:01:04,970 --> 00:01:06,785
+để nó có thể giả mạo
+
+18
+00:01:06,785 --> 00:01:08,030
+và bạn biết những gì bạn đang tìm kiếm.
+
+19
+00:01:08,030 --> 00:01:15,995
+Nếu chúng ta xây dựng một kho lưu trữ tài liệu
+
+20
+00:01:15,995 --> 00:01:25,765
+tiêu chuẩn hóa và hợp nhất các hướng dẫn này
+
+21
+00:01:25,765 --> 00:01:28,745
+thì các văn bản chúng ta sẽ sử dụng nó,
+
+22
+00:01:28,745 --> 00:01:34,660
+nó sẽ làm giảm thời gian của chúng trên trang web.
+
+23
+00:01:34,660 --> 00:01:38,040
+Chúng ta ở đây. Đúng hay sai. Nó cụ thể.
+
+24
+00:01:38,040 --> 00:01:40,500
+Chúng tôi biết nó có liên quan đến ai theo giả thuyết
+
+25
+00:01:40,500 --> 00:01:42,905
+và chúng tôi có thể thực hiện các cuộc phỏng vấn đối tượng nếu chúng tôi
+
+26
+00:01:42,905 --> 00:01:46,130
+nhận được kết quả thú vị đầy hứa hẹn về điều này,
+
+27
+00:01:46,130 --> 00:01:49,700
+chúng tôi có thể chuyển sang thử nghiệm MVP.
+
+28
+00:01:49,700 --> 00:01:52,445
+Hãy lấy một cái khác chỉ để đo lường tốt.
+
+29
+00:01:52,445 --> 00:01:59,040
+Tôi đang chuyển các bộ phận thay thế cho a,
+
+30
+00:02:00,220 --> 00:02:02,630
+đây là một bộ phận khác mà họ đã khám phá.
+
+31
+00:02:02,630 --> 00:02:05,795
+Họ có thể gọi điện hoặc gửi tin nhắn
+
+32
+00:02:05,795 --> 00:02:12,135
+và đóng vai trò trung gian với khách hàng.
+
+33
+00:02:12,135 --> 00:02:14,800
+Điều này không tuyệt lắm.
+
+34
+00:02:15,140 --> 00:02:24,635
+Nếu chúng tôi xây dựng một ứng dụng đặt hàng phụ tùng tự phục vụ thì
+
+35
+00:02:24,635 --> 00:02:29,630
+các văn bản sẽ sử dụng nó và
+
+36
+00:02:29,630 --> 00:02:35,575
+nó sẽ giảm thời gian không thể lập hóa đơn.
+
+37
+00:02:35,575 --> 00:02:38,730
+Một lần nữa, điều này đúng, hay điều này là sai?
+
+38
+00:02:38,730 --> 00:02:40,100
+Tôi không biết ngay lập tức,
+
+39
+00:02:40,100 --> 00:02:43,205
+nhưng tôi biết rằng những điều này đủ cụ thể để chúng ta có thể đi
+
+40
+00:02:43,205 --> 00:02:45,410
+và xác nhận hoặc làm sai lệch
+
+41
+00:02:45,410 --> 00:02:47,865
+những giả thuyết này bằng các cuộc phỏng vấn đối tượng.
+
+42
+00:02:47,865 --> 00:02:51,185
+Nếu chúng ta nghĩ rằng các đề xuất có vẻ đầy hứa hẹn, thì MVP. Một
+
+43
+00:02:51,185 --> 00:02:54,020
+điều chiến thuật nhỏ khác mà bạn có thể muốn làm,
+
+44
+00:02:54,020 --> 00:02:56,810
+đôi khi tôi thấy một số điều hữu ích nếu bạn vào đây và bạn
+
+45
+00:02:56,810 --> 00:02:59,870
+đi đến Chèn dấu trang, sau
+
+46
+00:02:59,870 --> 00:03:01,040
+đó những gì bạn có thể làm là
+
+47
+00:03:01,040 --> 00:03:01,910
+bạn có thể
+
+48
+00:03:01,910 --> 00:03:03,995
+sao chép và dán nó vào
+
+49
+00:03:03,995 --> 00:03:05,510
+trong tài liệu này hoặc
+
+50
+00:03:05,510 --> 00:03:08,090
+một nơi nào đó bất cứ nơi nào bạn đang soạn thảo, ví dụ,
+
+51
+00:03:08,090 --> 00:03:09,530
+với câu chuyện người dùng của bạn hoặc
+
+52
+00:03:09,530 --> 00:03:10,670
+chỉ là một ghi chú mà bạn muốn
+
+53
+00:03:10,670 --> 00:03:12,035
+tham khảo điều này, ví dụ,
+
+54
+00:03:12,035 --> 00:03:15,290
+rất nhiều thời gian có thể sử dụng nội dung
+
+55
+00:03:15,290 --> 00:03:17,390
+này có yếu tố chỉ là
+
+56
+00:03:17,390 --> 00:03:18,620
+giữ
+
+57
+00:03:18,620 --> 00:03:19,880
+cho nó có tổ chức theo cách phù hợp với tất cả mọi người.
+
+58
+00:03:19,880 --> 00:03:21,140
+Điều đó có thể có nghĩa là những điều khác nhau
+
+59
+00:03:21,140 --> 00:03:22,370
+trong bối cảnh cụ thể của bạn,
+
+60
+00:03:22,370 --> 00:03:24,400
+nhưng đó là một lưu ý dọn phòng nhanh chóng.
+
+61
+00:03:24,400 --> 00:03:26,180
+Nói chung, tôi nghĩ điều quan trọng là những thứ
+
+62
+00:03:26,180 --> 00:03:27,970
+này có liên quan đến khách hàng.
+
+63
+00:03:27,970 --> 00:03:29,390
+Có đủ cụ thể để được xác
+
+64
+00:03:29,390 --> 00:03:31,380
+nhận hoặc làm sai lệch với
+
+65
+00:03:31,380 --> 00:03:33,080
+thử nghiệm mà bạn đã tìm
+
+66
+00:03:33,080 --> 00:03:35,630
+hiểu và họ đang bán.
+
+67
+00:03:35,630 --> 00:03:37,370
+Thật dễ dàng để làm. Bạn có thể làm điều đó trên bảng trắng.
+
+68
+00:03:37,370 --> 00:03:39,410
+Bạn thậm chí có thể làm điều đó trong cuộc trò chuyện bình thường
+
+69
+00:03:39,410 --> 00:03:41,630
+và không nhất thiết phải gõ nó hoàn toàn vào thời điểm đó.
+
+70
+00:03:41,630 --> 00:03:43,580
+Một công cụ mà bạn chỉ có thể sử dụng
+
+71
+00:03:43,580 --> 00:03:46,010
+một cách thường xuyên thay vì tạo ra một vấn đề lớn về nó.
+
+72
+00:03:46,010 --> 00:03:47,540
+Đó là điều quan trọng để
+
+73
+00:03:47,540 --> 00:03:49,250
+đảm bảo rằng chúng tôi đang xây dựng trên một
+
+74
+00:03:49,250 --> 00:03:52,860
+nền tảng tốt đẹp, vững chắc về sự hiểu biết về khách hàng.

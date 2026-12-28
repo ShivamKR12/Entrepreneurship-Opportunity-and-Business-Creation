@@ -1,0 +1,507 @@
+1
+00:00:00,740 --> 00:00:04,627
+Hemos hablado de la importancia de buenas historias de usuario,
+
+2
+00:00:04,627 --> 00:00:09,560
+tanto como proporcionar un punto de anclaje de calidad para su trabajo con un equipo ágil.
+
+3
+00:00:09,560 --> 00:00:14,134
+Y como una especie de señal para llamar la atención, cuando usted realmente no sabe lo suficiente para ir
+
+4
+00:00:14,134 --> 00:00:18,134
+fuera y construir algo y lo que necesita hacer es simplemente pasar un poco
+
+5
+00:00:18,134 --> 00:00:21,789
+de tiempo yendo y haciendo algún descubrimiento acerca de sus usuarios.
+
+6
+00:00:21,789 --> 00:00:24,141
+Y hablamos específicamente de cómo,
+
+7
+00:00:24,141 --> 00:00:28,220
+cada historia de usuario debe enhebrar de nuevo a una persona y un trabajo por hacer.
+
+8
+00:00:28,220 --> 00:00:32,775
+Cada una debería tener esta recompensa comprobable que sabemos que es importante para el cliente
+
+9
+00:00:32,775 --> 00:00:34,492
+debido a nuestra propuesta y
+
+10
+00:00:34,492 --> 00:00:38,610
+debido a la relación de nuestra propuesta con uno de sus trabajos a realizar.
+
+11
+00:00:38,610 --> 00:00:39,915
+Así que, no hay problema, ¿verdad?
+
+12
+00:00:39,915 --> 00:00:40,731
+Simplemente vaya y hágalo.
+
+13
+00:00:40,731 --> 00:00:43,941
+Bueno, la mayoría de nosotros encontramos, incluso si somos una startup unipersonal o
+
+14
+00:00:43,941 --> 00:00:48,640
+trabajamos en una empresa de 100.000 personas, que siempre es difícil encontrar tiempo para investigar.
+
+15
+00:00:48,640 --> 00:00:53,131
+Escuchará, por ejemplo, de sus partes interesadas, cosas como esta.
+
+16
+00:00:53,131 --> 00:00:55,930
+Bueno, eso sería estupendo, pero ahora no tenemos tiempo.
+
+17
+00:00:55,930 --> 00:01:00,714
+Creo que ya tenemos algunas imágenes prediseñadas y hemos hecho algunos personajes.
+
+18
+00:01:00,714 --> 00:01:02,338
+Simplemente tenemos que hacer esto.
+
+19
+00:01:02,338 --> 00:01:05,372
+No queremos hacer de esto un proyecto científico.
+
+20
+00:01:05,372 --> 00:01:08,936
+Y hay un sentimiento perfectamente legítimo detrás de esas cosas.
+
+21
+00:01:08,936 --> 00:01:13,666
+Probablemente hayan tenido malas experiencias con investigaciones que no eran muy
+
+22
+00:01:13,666 --> 00:01:18,059
+relevantes desde el punto de vista económico, que no se hicieron bien, que tal vez eran grandes investigaciones por adelantado.
+
+23
+00:01:18,059 --> 00:01:22,182
+Y son un poco tímidos con las armas, es lo que probablemente tenderá a encontrar.
+
+24
+00:01:22,182 --> 00:01:26,087
+Y sin embargo, las estadísticas no están a nuestro favor, si creemos que gran parte de
+
+25
+00:01:26,087 --> 00:01:30,090
+el desperdicio ocurre porque, no sabemos lo suficiente sobre el usuario.
+
+26
+00:01:30,090 --> 00:01:34,610
+Así que, suponiendo que nos suscribimos a esta idea de que deberíamos estar haciendo lo suficiente
+
+27
+00:01:34,610 --> 00:01:38,855
+trabajo para asegurarnos de que sabemos que algo es importante para el usuario antes de gastar
+
+28
+00:01:38,855 --> 00:01:42,500
+geométricamente más tiempo y dinero, construyéndolo en software.
+
+29
+00:01:42,500 --> 00:01:47,478
+Bueno, vamos a hablar un poco más acerca de estos métodos de investigación
+
+30
+00:01:47,478 --> 00:01:49,659
+dentro del diseño continuo.
+
+31
+00:01:49,659 --> 00:01:54,542
+Hemos hablado, hay tres principales, realmente de lo que hemos hablado hasta ahora
+
+32
+00:01:54,542 --> 00:01:58,529
+y en lo que estamos centrados en este curso en particular es esta,
+
+33
+00:01:58,529 --> 00:02:02,856
+cuestión de cómo salimos y hacemos entrevistas a sujetos donde tenemos un sujeto,
+
+34
+00:02:02,856 --> 00:02:06,340
+hacemos una criba y hacemos estas entrevistas a sujetos.
+
+35
+00:02:06,340 --> 00:02:07,880
+Les preguntamos por ejemplo,
+
+36
+00:02:07,880 --> 00:02:12,010
+¿cuáles son las tres cosas más difíciles de completar estas reparaciones de HVAC?
+
+37
+00:02:12,010 --> 00:02:13,970
+No les decimos nada más, no se lo decimos.
+
+38
+00:02:13,970 --> 00:02:16,679
+No les decimos necesariamente que estamos trabajando con un programa informático y
+
+39
+00:02:16,679 --> 00:02:19,191
+vemos lo que oímos, ese es el instrumento que están aprendiendo.
+
+40
+00:02:19,191 --> 00:02:22,911
+Ese es el instrumento que utilizamos para esto y no le damos mucha importancia.
+
+41
+00:02:22,911 --> 00:02:24,631
+Puede tomarse una tarde, puede tomarse un día.
+
+42
+00:02:24,631 --> 00:02:27,024
+No tiene por qué ser un sprint de una semana.
+
+43
+00:02:27,024 --> 00:02:29,501
+Y, sin embargo, debe tratar esto como una hipótesis.
+
+44
+00:02:29,501 --> 00:02:33,230
+No es como si hiciera una persona y fuera como poner unos cimientos de cemento.
+
+45
+00:02:33,230 --> 00:02:36,667
+Es un activo que responde a las preguntas que usted tenía en ese momento.
+
+46
+00:02:36,667 --> 00:02:41,019
+Y es perfectamente normal y perfectamente predecible que se vaya a encontrar con
+
+47
+00:02:41,019 --> 00:02:44,091
+una situación, en la que esa investigación y esos personajes que creó
+
+48
+00:02:44,091 --> 00:02:48,451
+no respondan a las preguntas que tiene en ese momento y eso está bien.
+
+49
+00:02:48,451 --> 00:02:50,680
+Es sólo una señal de que debe ir a refrescarlos.
+
+50
+00:02:50,680 --> 00:02:54,186
+Vaya a obtener esas respuestas que ahora sabe que necesita tener.
+
+51
+00:02:54,186 --> 00:02:58,072
+Aquí, vamos a recapitular rápidamente con la hipótesis de la demanda que estamos diciendo,
+
+52
+00:02:58,072 --> 00:03:00,540
+¿tenemos pruebas de que la persona quiere esto?
+
+53
+00:03:00,540 --> 00:03:03,980
+¿Cómo usamos MVPs y las herramientas de lean startup para ir a hacer eso.
+
+54
+00:03:03,980 --> 00:03:06,567
+Eso es algo a lo que dedicaremos mucho más tiempo en
+
+55
+00:03:06,567 --> 00:03:10,598
+el próximo curso en la especialización desarrollo impulsado por hipótesis, así como
+
+56
+00:03:10,598 --> 00:03:12,778
+el curso después de ese, análisis ágil.
+
+57
+00:03:12,778 --> 00:03:16,636
+Pero esencialmente lo que estamos haciendo es crear experimentos en los que
+
+58
+00:03:16,636 --> 00:03:18,318
+al usuario se le da una opción y
+
+59
+00:03:18,318 --> 00:03:22,396
+ellos toman la decisión de que están interesados en esa propuesta.
+
+60
+00:03:22,396 --> 00:03:25,182
+Le mostraré un ejemplo y un contraejemplo de eso en un segundo.
+
+61
+00:03:25,182 --> 00:03:29,803
+Y luego, por último, tenemos esta hipótesis de usabilidad en la que hacemos pruebas de usabilidad con un único
+
+62
+00:03:29,803 --> 00:03:34,370
+sujeto, no nos preocupa el problema correcto.
+
+63
+00:03:34,370 --> 00:03:35,890
+No estamos preocupados por la demanda.
+
+64
+00:03:35,890 --> 00:03:39,211
+Nos centramos específicamente en responder a la pregunta de,
+
+65
+00:03:39,211 --> 00:03:40,973
+¿puede el usuario utilizar este software.
+
+66
+00:03:40,973 --> 00:03:44,753
+Todas estas cosas a lo largo de la especialización, usted aprenderá cómo hacer
+
+67
+00:03:44,753 --> 00:03:48,473
+en una tarde y usted puede conseguir la práctica suficiente donde se puede simplemente recoger y
+
+68
+00:03:48,473 --> 00:03:51,806
+hacer la investigación suficiente para responder a las preguntas que usted tiene.
+
+69
+00:03:51,806 --> 00:03:54,767
+Y espero que se sienta cómodo con ese hábito y
+
+70
+00:03:54,767 --> 00:03:59,479
+cómodo con la idea de que una buena investigación de diseño y un buen descubrimiento del cliente,
+
+71
+00:03:59,479 --> 00:04:03,810
+no es algo que se sostenga ante cualquier pregunta posible que pueda surgir.
+
+72
+00:04:03,810 --> 00:04:07,608
+Es algo que es sólo la investigación suficiente para responder a las preguntas que te importan
+
+73
+00:04:07,608 --> 00:04:08,140
+en este momento.
+
+74
+00:04:08,140 --> 00:04:11,040
+Más es demasiado, menos es demasiado poco.
+
+75
+00:04:11,040 --> 00:04:15,483
+Aquí hay una historia realmente interesante, Phillips tenía un grupo de enfoque, creo,
+
+76
+00:04:15,483 --> 00:04:19,591
+donde tenían a gente joven y mirabas sus nuevos diseños de boombox.
+
+77
+00:04:19,591 --> 00:04:23,217
+Y tenían uno nuevo amarillo que estaban pensando en hacer preguntaron, hey,
+
+78
+00:04:23,217 --> 00:04:25,340
+¿os gusta este amarillo?
+
+79
+00:04:25,340 --> 00:04:28,285
+Y todos dijeron por supuesto que sí, suena genial.
+
+80
+00:04:28,285 --> 00:04:31,289
+Ahora tendré mis 30 dólares por participar en esto y
+
+81
+00:04:31,289 --> 00:04:35,306
+me iré a casa a ver lo que sea que los jóvenes ven en la televisión hoy en día.
+
+82
+00:04:35,306 --> 00:04:38,974
+Sin embargo, lo que encontraron fue que también les ofrecieron un boombox, podían
+
+83
+00:04:38,974 --> 00:04:42,951
+de hecho tomar uno al salir, algo interesante y ¿saben qué pasó?
+
+84
+00:04:44,340 --> 00:04:45,890
+Todos tomaron el boombox negro.
+
+85
+00:04:45,890 --> 00:04:47,215
+Entonces, ¿por qué?
+
+86
+00:04:47,215 --> 00:04:50,131
+¿Fue que ellos, por qué le mintieron a este moderador?
+
+87
+00:04:50,131 --> 00:04:55,723
+Bueno, esta es la razón por la que cuando miramos estos diferentes métodos de investigación,
+
+88
+00:04:55,723 --> 00:05:00,250
+hay una diferencia entre lo que hacemos aquí y lo que hacemos aquí.
+
+89
+00:05:00,250 --> 00:05:04,040
+Si simplemente fuéramos y realizáramos las entrevistas a los sujetos y pudiéramos preguntarle al sujeto,
+
+90
+00:05:04,040 --> 00:05:07,830
+ahora que entendemos sus problemas, ¿le gustaría comprar uno de estos y
+
+91
+00:05:07,830 --> 00:05:09,054
+obtener una respuesta fiable.
+
+92
+00:05:09,054 --> 00:05:12,230
+Eso sería mucho mejor, realmente lo sería, pero no podemos hacer eso.
+
+93
+00:05:12,230 --> 00:05:17,780
+Y entonces esta especie de historia del boombox amarillo nos muestra por qué necesitamos hacer esas cosas.
+
+94
+00:05:17,780 --> 00:05:22,717
+Y así, yo pensaría en su hipótesis de demanda como algo distinto del material
+
+95
+00:05:22,717 --> 00:05:26,073
+que está aprendiendo ahora con las entrevistas a los sujetos.
+
+96
+00:05:26,073 --> 00:05:27,932
+Más adelante, el curso se centrará en esto.
+
+97
+00:05:27,932 --> 00:05:32,223
+Pero una forma es que, siempre queremos enmarcar estas hipótesis de demanda así,
+
+98
+00:05:32,223 --> 00:05:36,271
+si hacemos algo por el sujeto entonces responderá de una determinada manera.
+
+99
+00:05:36,271 --> 00:05:39,570
+Y en lugar de preguntarles simplemente, ¿querrías esto como hipótesis?
+
+100
+00:05:39,570 --> 00:05:42,001
+Tenemos que presentarles una opción real y
+
+101
+00:05:42,001 --> 00:05:44,564
+eso podría significar poner un Google AdWords y
+
+102
+00:05:44,564 --> 00:05:48,131
+ver si alguien ahí fuera en internet hace clic en él o no.
+
+103
+00:05:48,131 --> 00:05:50,813
+Podría significar en un contexto empresarial decir, oye, bueno,
+
+104
+00:05:50,813 --> 00:05:54,180
+si crees que esto es realmente importante, ¿qué te parece pagar por adelantado por
+
+105
+00:05:54,180 --> 00:05:55,810
+un montón de licencias o algo así?
+
+106
+00:05:55,810 --> 00:05:59,762
+Pero aprenderemos más sobre eso en sus recursos al final, por supuesto, pero
+
+107
+00:05:59,762 --> 00:06:04,025
+es diferente del trabajo que hacemos aquí donde estamos hablando con sujetos también
+
+108
+00:06:04,025 --> 00:06:05,654
+diferentes del trabajo que hacemos.
+
+109
+00:06:05,654 --> 00:06:07,191
+Estamos haciendo pruebas de usabilidad,
+
+110
+00:06:07,191 --> 00:06:10,340
+de las que también aprenderás más adelante en la especialización.
+
+111
+00:06:10,340 --> 00:06:14,483
+Así que el remate es, aprenda a enfocar su investigación y responda a las preguntas que
+
+112
+00:06:14,483 --> 00:06:17,905
+tenga, reconozca que, sólo porque haya hecho alguna investigación antes,
+
+113
+00:06:17,905 --> 00:06:21,807
+eso no significa que vaya a responder a todas las preguntas que tenga y
+
+114
+00:06:21,807 --> 00:06:22,728
+eso es normal.
+
+115
+00:06:22,728 --> 00:06:24,510
+Y trate de sacar tiempo para hacerlo.
+
+116
+00:06:24,510 --> 00:06:27,483
+No necesariamente tiene que ser mucho tiempo especialmente,
+
+117
+00:06:27,483 --> 00:06:29,538
+cuando adquiera más práctica para hacer esto.
+
+118
+00:06:29,538 --> 00:06:32,057
+Y un par de recursos del curso, si se siente como,
+
+119
+00:06:32,057 --> 00:06:34,476
+quiero saber más sobre esto ahora y eso está bien.
+
+120
+00:06:34,476 --> 00:06:39,192
+Uno, puede ver un enlace aquí a una charla llamada Just Enough Research por una mujer
+
+121
+00:06:39,192 --> 00:06:40,430
+llamada Erika Hall.
+
+122
+00:06:40,430 --> 00:06:43,600
+Es una charla excelente, esencialmente sobre este mismo tema.
+
+123
+00:06:43,600 --> 00:06:47,315
+Y luego el segundo enlace es al manual de descubrimiento del cliente que he
+
+124
+00:06:47,315 --> 00:06:48,041
+publicado.
+
+125
+00:06:48,041 --> 00:06:51,600
+Que tiene una especie de trampa, un conjunto de libros de cocina sobre cómo hacer estos tres
+
+126
+00:06:51,600 --> 00:06:55,442
+diferentes tipos de investigación, dependiendo de dónde se encuentre en ese diseño continuo
+
+127
+00:06:55,442 --> 00:06:57,861
+proceso y qué preguntas tiene en ese momento.

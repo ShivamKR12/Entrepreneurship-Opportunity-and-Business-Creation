@@ -1,0 +1,431 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MUSIK]
+
+2
+00:00:06,116 --> 00:00:08,113
+Hej, jag heter Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+I nästa video kommer min kollega Martha Cotton och
+
+4
+00:00:10,778 --> 00:00:14,980
+jag att fokusera på hur vi använder designforskning för att avslöja insikter.
+
+5
+00:00:14,980 --> 00:00:19,590
+Och hur dessa insikter leder oss till att bättre utforska ett bredare utbud av idéer.
+
+6
+00:00:19,590 --> 00:00:23,440
+Vi kommer att fördjupa oss i hur man visualiserar idéer så att andra kan förstå och
+
+7
+00:00:23,440 --> 00:00:27,250
+interagera med dem och utrusta dig för att få dina idéer till liv.
+
+8
+00:00:27,250 --> 00:00:30,960
+Så låt oss gräva i designforskning och hur vi gör det.
+
+9
+00:00:30,960 --> 00:00:34,320
+Du har redan lärt dig om vikten av att gå in i sammanhang och
+
+10
+00:00:34,320 --> 00:00:36,510
+göra designforskning inom området.
+
+11
+00:00:36,510 --> 00:00:39,720
+Istället för framför din dator för att förstå riktiga människor
+
+12
+00:00:39,720 --> 00:00:41,900
+i samband med deras vardag.
+
+13
+00:00:41,900 --> 00:00:46,630
+Nu kanske du frågar är designerforskning annorlunda än marknadsundersökning?
+
+14
+00:00:46,630 --> 00:00:50,560
+Designforskning bygger på små urvalsstorlekar som kontextualiserar den mänskliga
+
+15
+00:00:50,560 --> 00:00:54,530
+upplevelsen, vilket ofta belyser oartikulerade behov.
+
+16
+00:00:54,530 --> 00:00:57,160
+Det är kvalitativt, inte kvantitativt.
+
+17
+00:00:57,160 --> 00:01:02,070
+Marknadsundersökningar å andra sidan förlitar sig ofta på big data som syftar till att isolera
+
+18
+00:01:02,070 --> 00:01:06,880
+beteende, validera och eller bevisa med statistiska medel.
+
+19
+00:01:06,880 --> 00:01:09,580
+På grund av det ökande trycket på industrin att förnya sig,
+
+20
+00:01:09,580 --> 00:01:14,160
+designforskning har fått fart som ett sätt att avslöja rikare insikter
+
+21
+00:01:14,160 --> 00:01:18,570
+som leder till mer meningsfulla produkter, tjänster, och system.
+
+22
+00:01:18,570 --> 00:01:22,140
+Förstå att vi inte hävdar att designforskning är bättre
+
+23
+00:01:22,140 --> 00:01:23,480
+än marknadsundersökningar.
+
+24
+00:01:23,480 --> 00:01:25,710
+De tjänar båda olika syften.
+
+25
+00:01:25,710 --> 00:01:29,450
+Och, i slutändan, arbeta tillsammans för att informera beslutsfattandet.
+
+26
+00:01:29,450 --> 00:01:34,380
+I de tidigare videorna utsattes du för idén om forskning som inspiration.
+
+27
+00:01:34,380 --> 00:01:37,790
+En hopppunkt för att avslöja möjligheter.
+
+28
+00:01:37,790 --> 00:01:42,300
+Det är viktigt att komma ihåg att syftet med designforskning är förståelse.
+
+29
+00:01:42,300 --> 00:01:46,570
+Det är en process av lärande, inte att bevisa eller motivera.
+
+30
+00:01:46,570 --> 00:01:50,430
+Designinnovatörer är avsedda att förstå verklig mänsklig erfarenhet och
+
+31
+00:01:50,430 --> 00:01:53,910
+öppna för att lära sig om människor och deras liv.
+
+32
+00:01:53,910 --> 00:01:56,460
+Innovation och lärande går hand i hand.
+
+33
+00:01:56,460 --> 00:02:00,530
+Genom att anmäla dig till den här kursen omfamnar du denna ledarskapsegenskap.
+
+34
+00:02:00,530 --> 00:02:02,830
+Exempel på två av de tekniker vi använder för
+
+35
+00:02:02,830 --> 00:02:07,680
+designforskning är immersiv observation och strukturerade intervjuer.
+
+36
+00:02:07,680 --> 00:02:12,420
+Immersiv observation, som är forskning som bedrivs i sammanhang där produkter eller
+
+37
+00:02:12,420 --> 00:02:14,440
+tjänster faktiskt upplevs,
+
+38
+00:02:14,440 --> 00:02:19,430
+kan användas för att både identifiera möjligheter och utforska idéer.
+
+39
+00:02:19,430 --> 00:02:25,370
+Kontext erbjuder rika ledtrådar långt utöver vad som kan ses i en mer anonym miljö.
+
+40
+00:02:25,370 --> 00:02:28,380
+Strukturerade intervjuer är guidade samtal som hjälper till att
+
+41
+00:02:28,380 --> 00:02:32,260
+bygga vår förståelse för en användare och hans eller hennes behov.
+
+42
+00:02:32,260 --> 00:02:35,400
+För att göra detta måste vi få användaren att känna sig bekväm.
+
+43
+00:02:35,400 --> 00:02:39,020
+Ge honom eller henne möjlighet att berätta sina historier.
+
+44
+00:02:39,020 --> 00:02:43,630
+Det är genom dessa metoder som ouppfyllda och oartikulerade behov avslöjas.
+
+45
+00:02:43,630 --> 00:02:46,530
+Ge designinnovatören ett empatiskt perspektiv
+
+46
+00:02:46,530 --> 00:02:49,030
+som informerar beslutsprocessen
+
+47
+00:02:49,030 --> 00:02:52,960
+samtidigt som det hjälper till att belysa ett framtida tillstånd om vad som kan vara möjligt.
+
+48
+00:02:52,960 --> 00:02:55,860
+Designforskning lär oss att aldrig anta att vi redan
+
+49
+00:02:55,860 --> 00:03:00,890
+vet hur människors upplevelser är innan vi ser dem själva.
+
+50
+00:03:00,890 --> 00:03:05,050
+Processen med att göra designforskning öppnar dig för att lära dig och
+
+51
+00:03:05,050 --> 00:03:06,450
+bli förvånad.
+
+52
+00:03:06,450 --> 00:03:10,510
+Även om de arbetar handlar du om något så till synes vardagligt och
+
+53
+00:03:10,510 --> 00:03:13,770
+vanligt som att studera hur människor köper mat.
+
+54
+00:03:13,770 --> 00:03:18,980
+Så du kanske undrar, vilken typ av resultat är resultatet av designforskning?
+
+55
+00:03:18,980 --> 00:03:21,620
+Hur ser forskningen om infångningsdesign ut?
+
+56
+00:03:21,620 --> 00:03:26,550
+Här är ett exempel på vad ett designteam fångar genom att bedriva designforskning.
+
+57
+00:03:26,550 --> 00:03:29,640
+Projektet undersökte konsumenternas upplevelse av att beställa och
+
+58
+00:03:29,640 --> 00:03:32,090
+hämta på en snabbserveringsrestaurang.
+
+59
+00:03:32,090 --> 00:03:35,590
+Genom uppslukande observation och strukturerade intervjuer upptäckte teamet
+
+60
+00:03:35,590 --> 00:03:38,600
+olika smärtpunkter som var både artikulerade och
+
+61
+00:03:38,600 --> 00:03:42,290
+oartikulerade som avslöjade ett antal möjligheter till innovation.
+
+62
+00:03:43,550 --> 00:03:47,110
+Låt oss nu prata om hur du skulle förbereda dig för designforskning.
+
+63
+00:03:47,110 --> 00:03:50,580
+Designforskning är mer än att umgås och ställa frågor.
+
+64
+00:03:50,580 --> 00:03:55,870
+Det måste planeras, utvecklas och noggrant genomföras.
+
+65
+00:03:55,870 --> 00:03:59,069
+Det första du behöver tänka på är dina forskningsmål.
+
+66
+00:04:00,110 --> 00:04:03,700
+Vad vill du lära dig och var vill du lära dig det från?
+
+67
+00:04:03,700 --> 00:04:06,540
+Dina forskningsmål utformas bäst när de börjar med
+
+68
+00:04:06,540 --> 00:04:08,570
+verb som förstå.
+
+69
+00:04:08,570 --> 00:04:12,160
+Så låt oss överväga utmaningen att utveckla nya produktmöjligheter för
+
+70
+00:04:12,160 --> 00:04:14,940
+familjer under det hektiska frukosttillfället.
+
+71
+00:04:14,940 --> 00:04:17,570
+Ett bra designforskningsmål kan vara att
+
+72
+00:04:17,570 --> 00:04:20,577
+förstå frukostrutinerna för upptagna familjer.
+
+73
+00:04:20,577 --> 00:04:25,020
+Omvänt skulle ett inte så bra designforskningsmål vara,
+
+74
+00:04:25,020 --> 00:04:27,060
+varför äter familjer mindre spannmål?
+
+75
+00:04:27,060 --> 00:04:31,020
+Det tidigare målet ger dig utrymme att observera en rad familjeinteraktioner,
+
+76
+00:04:31,020 --> 00:04:35,160
+aktiviteter och miljöer, medan det senare definierar ett problem som
+
+77
+00:04:35,160 --> 00:04:38,130
+kanske eller inte är det mest meningsfulla problemet att lösa.
+
+78
+00:04:38,130 --> 00:04:39,710
+När du har dina mål
+
+79
+00:04:39,710 --> 00:04:43,350
+måste du överväga vart du går för att bedriva designforskning.
+
+80
+00:04:43,350 --> 00:04:46,930
+Kom ihåg att det är viktigt att anamma att designforskning måste ske
+
+81
+00:04:46,930 --> 00:04:48,500
+utanför kontoret.
+
+82
+00:04:48,500 --> 00:04:52,820
+Observationer i kombination med djupintervjuer är grundläggande för
+
+83
+00:04:52,820 --> 00:04:56,150
+meningsfull förståelse av människor, miljöer.
+
+84
+00:04:56,150 --> 00:04:58,500
+Händelser, beteenden och interaktioner.
+
+85
+00:04:58,500 --> 00:05:01,630
+Så om din utmaning är nya produktmöjligheter för
+
+86
+00:05:01,630 --> 00:05:05,560
+familjer under det hektiska frukosttillfället, kan du överväga att göra
+
+87
+00:05:05,560 --> 00:05:09,440
+din forskning med familjen i deras hem under frukosten.
+
+88
+00:05:09,440 --> 00:05:13,580
+Om familjen äter i bilen, skulle du gå med dem i bilen.
+
+89
+00:05:13,580 --> 00:05:18,830
+Den personliga nedsänkning, så obekväm som det kan kännas först, är viktigt
+
+90
+00:05:18,830 --> 00:05:22,830
+för designinnovatören att bilda en empatisk lins att designa.
+
+91
+00:05:22,830 --> 00:05:26,500
+För att vara tydlig är empati handlingen av förståelse och
+
+92
+00:05:26,500 --> 00:05:30,860
+förmågan att dela någon annans känslor genom en upplevelse.
+
+93
+00:05:30,860 --> 00:05:34,970
+Designinnovatörer informeras inte bara bättre genom en levande upplevelse och
+
+94
+00:05:34,970 --> 00:05:38,980
+utveckling av en empatisk lins, De är också inspirerade.
+
+95
+00:05:38,980 --> 00:05:39,960
+För att utöka detta
+
+96
+00:05:39,960 --> 00:05:43,990
+rekommenderar jag att du fokuserar på extrema användare för att förstå unika
+
+97
+00:05:43,990 --> 00:05:48,100
+beteendesätt, som inte bara kan inspirera till nya möjligheter, utan
+
+98
+00:05:48,100 --> 00:05:53,190
+också debunkera myter eller vanliga sanningar om det område du designar i.
+
+99
+00:05:53,190 --> 00:05:57,150
+Det är också viktigt att komma ihåg att för denna typ av forskning
+
+100
+00:05:57,150 --> 00:06:01,510
+är dina deltagare experter och du måste behandla dem som sådana.
+
+101
+00:06:01,510 --> 00:06:04,940
+Du är läraren och en gäst i deras värld.
+
+102
+00:06:04,940 --> 00:06:07,790
+Din roll är att vara öppensinnad, tålmodig och
+
+103
+00:06:07,790 --> 00:06:11,924
+respektfull för hur användare lever sina liv och att aldrig vara dömande.
+
+104
+00:06:13,160 --> 00:06:16,040
+När du har fått dina invändningar och guide stelnade
+
+105
+00:06:16,040 --> 00:06:20,810
+måste du tänka på vilka designforskningsmetoder du vill använda inom området.
+
+106
+00:06:20,810 --> 00:06:23,454
+I nästa video kommer vi att utforska de verktyg och
+
+107
+00:06:23,454 --> 00:06:27,151
+tekniker som krävs för att genomföra effektiv designforskning.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MUSIK]

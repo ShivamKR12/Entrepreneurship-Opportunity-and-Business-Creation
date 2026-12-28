@@ -1,0 +1,693 @@
+1
+00:00:00,500 --> 00:00:05,000
+Chào mừng, và cảm ơn các bạn đã đăng ký 
+khoá học về Mô hình Kinh doanh Canvas, một công cụ
+
+2
+00:00:05,000 --> 00:00:07,490
+dành cho doanh nhân và những nhà cải cách
+
+3
+00:00:07,490 --> 00:00:09,300
+Một lần nữa, tôi là Dan Stoz,
+
+4
+00:00:09,300 --> 00:00:11,870
+Chúng ta đã gặp nhau trong video giới thiệu.
+
+5
+00:00:11,870 --> 00:00:15,120
+Tôi rất vui và vinh dự khi được là 
+người giảng viên chính.
+
+6
+00:00:16,280 --> 00:00:19,670
+Như chúng ta đã thảo luận, 
+chương trình này là
+
+7
+00:00:19,670 --> 00:00:21,900
+học qua dự án của Coursera.
+
+8
+00:00:21,900 --> 00:00:26,850
+Điều đó có nghĩa là chúng ta sẽ 
+cùng nhau học tập và thực hành.
+
+9
+00:00:26,850 --> 00:00:27,580
+Nào ta cùng bắt đầu
+
+10
+00:00:30,700 --> 00:00:34,320
+Điểm xuất phát của mọi cuộc thảo luận hay 
+về phát triển mô hình kinh doanh chính là
+
+11
+00:00:34,320 --> 00:00:37,389
+có một hiểu biết chung 
+về mô hình kinh doanh là gì
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder và Yves Pigneur, 
+ các tác giả của cuốn sách bán chạy nhất
+
+13
+00:00:42,880 --> 00:00:47,800
+"Bussiness Model Generation"(Tạo dựng mô hình kinh doanh) định nghĩa 
+một mô hình kinh doanh là một cơ sở về
+
+14
+00:00:47,800 --> 00:00:52,450
+cách thức mà một tổ thức tạo lập, 
+phân phối và nắm bắt giá trị.
+
+15
+00:00:52,450 --> 00:00:54,920
+Tôi lặp lại nhé.
+
+16
+00:00:54,920 --> 00:00:59,810
+Một mô hình kinh doanh là một cơ sở về cách thức 
+một tổ chức tạo lập,
+
+17
+00:00:59,810 --> 00:01:01,550
+phân phối và nắm bắt giá trị.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex và Yves tin rằng một mô hình kinh doanh 
+có thể được mô tả tốt nhất thông qua
+
+19
+00:01:08,750 --> 00:01:11,660
+chín khối thành tố cơ bản thể hiện
+
+20
+00:01:11,660 --> 00:01:15,940
+logic trong cách thức một công ty dự định dùng để
+có được các khách hàng và tạo ra lợi nhuận.
+
+21
+00:01:15,940 --> 00:01:19,520
+Đó là lý do vì sao họ đã phát minh ra 
+mô hình kinh doanh canvas.
+
+22
+00:01:20,550 --> 00:01:26,230
+Trong mô-đun này, chúng ta sẽ bắt đầu với 
+tổng quan về chương trình và các sản phẩm bàn giao của dự án.
+
+23
+00:01:26,230 --> 00:01:29,810
+Sau đó chúng ta sẽ nói ngắn gọn về 
+9 khối thành tố cơ bản,
+
+24
+00:01:29,810 --> 00:01:32,870
+và cuối cùng chúng ta sẽ kết thúc với 
+giải thích về các nhiệm vụ ứng dụng của bạn.
+
+25
+00:01:35,170 --> 00:01:37,760
+Vậy hãy bắt đầu với những gì 
+là mục đích cuối cùng
+
+26
+00:01:37,760 --> 00:01:40,510
+Hãy cùng thảo luận về các bài tập cần hoàn thành của dự án
+ hay còn gọi là sản phẩm bàn giao của dự án.
+
+27
+00:01:40,510 --> 00:01:45,230
+Đến cuối chương trình này, 
+bạn sẽ có được kiến thức và kỹ năng để
+
+28
+00:01:45,230 --> 00:01:50,260
+hoàn thành mô hình kinh doanh canvas trong một trang, 
+và đó là một yêu cầu của khoá học này trên Coursera.
+
+29
+00:01:51,280 --> 00:01:57,660
+Thêm vào đó, là một video 10 phút trình bày 
+về mô hình kinh doanh mới của bạn.
+
+30
+00:01:57,660 --> 00:02:01,680
+Sản phẩm bàn giao thứ hai 
+là không bắt buộc, nhưng lại rất được khuyến khích.
+
+31
+00:02:01,680 --> 00:02:04,940
+Chúng ta sẽ nói về những sản phẩm bàn giao 
+nhiều hơn trong suốt chương trình.
+
+32
+00:02:08,720 --> 00:02:13,700
+Tiếp theo hãy nhìn vào quy trình chúng ta sử dụng 
+để hoàn thành sản phẩm bàn giao của dự án.
+
+33
+00:02:15,170 --> 00:02:18,110
+Trước khi chúng ta kịp bắt đầu với bước 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+chúng ta cần phải xác định thử thách thứ 
+mà ta muốn giải quyết hay tìm ra.
+
+35
+00:02:23,070 --> 00:02:27,880
+Cùng với thách thức đó, 
+bước thứ nhất sẽ là chọn ra ý tưởng
+
+36
+00:02:27,880 --> 00:02:31,460
+có khả năng cao nhất để nhận biết thách thức 
+hay giải quyết vấn đề.
+
+37
+00:02:31,460 --> 00:02:35,550
+Nhưng mục đích của chương trình 
+sẽ sử dụng kinh nghiệm
+
+38
+00:02:35,550 --> 00:02:37,110
+và trực giác của chúng ta để lựa chọn ý tưởng.
+
+39
+00:02:38,250 --> 00:02:41,340
+Và xin hãy nhớ rằng, 
+đó sẽ có hàng trăm
+
+40
+00:02:41,340 --> 00:02:44,510
+hay hàng nghìn người 
+cùng thực hiện chương trình này.
+
+41
+00:02:44,510 --> 00:02:46,990
+Nếu như bạn muốn giữ bí mật 
+ý tưởng của mình,
+
+42
+00:02:46,990 --> 00:02:51,970
+bạn có thể muốn chọn sử dụng
+một ý tưởng thực tiễn trong suốt khoá học này.
+
+43
+00:02:51,970 --> 00:02:52,870
+Chúng tôi sẽ để các bạn ⏎quyết định điều đó.
+
+44
+00:02:54,608 --> 00:02:57,746
+Bước 2, chúng ta sẽ cùng nhau 
+xây dựng một mô hình,
+
+45
+00:02:57,746 --> 00:03:03,630
+sử dụng mô hình kinh doanh canvas và 
+9 khối thành tố của nó như là bản hướng dẫn của chúng ta.
+
+46
+00:03:03,630 --> 00:03:09,100
+Như đã đề cập ở trước, đây là 
+sản phẩm bàn giao ban đầu của dự án của bạn.
+
+47
+00:03:09,100 --> 00:03:13,590
+Cuối cùng, bước 3, chúng ta sẽ 
+sử dụng mô hình kinh doanh canvas
+
+48
+00:03:13,590 --> 00:03:18,180
+để giải thích vì sao 
+ý tưởng của bạn quan trọng.
+
+49
+00:03:18,180 --> 00:03:20,790
+Cách để thực hiện 
+ý tưởng.
+
+50
+00:03:20,790 --> 00:03:26,750
+Và chúng ta sẽ cần những nguồn lực gì để 
+chuyển đổi ý tưởng mới của chúng ta thành một công việc kinh doanh có lợi nhuận
+
+51
+00:03:29,350 --> 00:03:31,930
+Hãy cùng điểm qua 
+9 thành tố cơ bản.
+
+52
+00:03:36,050 --> 00:03:41,200
+Các chuyên gia về mô hình kinh doanh khuyên rằng 
+chúng ta nên bắt đầu với phân khúc khách hàng.
+
+53
+00:03:41,200 --> 00:03:45,220
+Vậy chúng ta hãy cùng nhau xác định 
+và liệt kê ra các phân khúc khách hàng.
+
+54
+00:03:45,220 --> 00:03:48,710
+Thông thường, có khoảng từ 5 đến 
+7 phân khúc.
+
+55
+00:03:48,710 --> 00:03:50,750
+Tuy nhiên, vì mục đích của chương trình này,
+
+56
+00:03:50,750 --> 00:03:53,930
+tôi khuyên các bạn chỉ nên 
+chọn một phân khúc khách hàng.
+
+57
+00:03:53,930 --> 00:03:56,450
+để sử dụng cho dự án 
+mô hình kinh doanh canvas.
+
+58
+00:03:58,160 --> 00:04:01,720
+Thành tố thứ hai, 
+đề xuất giá trị.
+
+59
+00:04:01,720 --> 00:04:05,220
+Tốt nhất chúng ta nên hoàn thành 
+thành tố này tiếp theo.
+
+60
+00:04:05,220 --> 00:04:09,180
+Chúng ta sẽ cần xác định xem 
+chúng ta có thể tạo ra và phân phối giá trị nào
+
+61
+00:04:09,180 --> 00:04:12,590
+là quan trọng nhất đối với 
+phân khúc khách hàng mà chúng ta lựa chọn.
+
+62
+00:04:14,360 --> 00:04:15,670
+Các kênh truyền thông và phân phối.
+
+63
+00:04:15,670 --> 00:04:18,560
+Chúng ta cần xác định xem 
+cách chúng ta truyền tải
+
+64
+00:04:18,560 --> 00:04:21,469
+và phân phối các đề xuất giá trị 
+cho phân khúc khách hàng.
+
+65
+00:04:24,050 --> 00:04:27,980
+Thành tố thứ 4, 
+quan hệ khách hàng.
+
+66
+00:04:27,980 --> 00:04:29,750
+Đây là điều rất quan trọng.
+
+67
+00:04:29,750 --> 00:04:33,480
+Làm thế nào để có thể xây dựng 
+các mối quan hệ tin cậy với khách hàng
+
+68
+00:04:33,480 --> 00:04:37,020
+và các đối tác chiến lược 
+để có được niềm tin và lòng trung thành sâu sắc.
+
+69
+00:04:39,200 --> 00:04:41,270
+Dòng doanh thu.
+
+70
+00:04:41,270 --> 00:04:45,560
+Điều này có nghĩa là nắm bắt giá trị 
+mà chúng ta tạo ra và phân phối.
+
+71
+00:04:45,560 --> 00:04:48,460
+Làm thế nào để tạo ra được một số tiền hợp lý 
+cho những nỗ lực của mình?
+
+72
+00:04:50,040 --> 00:04:52,830
+Thành tố thứ 6, nguồn lực chủ chốt.
+
+73
+00:04:53,830 --> 00:04:57,010
+Thành tố này tập trung 
+vào tài sản mà chúng ta cần
+
+74
+00:04:57,010 --> 00:04:59,880
+để mang đến các đề xuất giá trị.
+
+75
+00:04:59,880 --> 00:05:03,300
+Nguồn lực chủ chốt 
+thông thường được chia thành 4 loại,
+
+76
+00:05:03,300 --> 00:05:07,099
+nguồn lực về cơ sở vật chất, con người, trí tuệ 
+và tài chính.
+
+77
+00:05:09,810 --> 00:05:12,200
+Tiếp theo đó là hoạt động trọng yếu.
+
+78
+00:05:12,200 --> 00:05:17,680
+Đây là những hoạt động quan trọng nhất 
+mà công ty cần thực hiện để vận hành thành công.
+
+79
+00:05:17,680 --> 00:05:21,900
+Các hoạt động chủ yếu bao gồm cách vận hành, 
+sản xuất, bán hàng,
+
+80
+00:05:21,900 --> 00:05:24,340
+marketing, và quản lý tài chính.
+
+81
+00:05:28,480 --> 00:05:30,240
+Quan hệ đối tác chính.
+
+82
+00:05:30,240 --> 00:05:33,030
+Thành tố này cũng rất quan trọng.
+
+83
+00:05:33,030 --> 00:05:38,270
+Quan hệ đối tác bằng nhiều cách đã trở thành 
+nền tảng của hầu hết các mô hình kinh doanh.
+
+84
+00:05:38,270 --> 00:05:42,059
+Quan hệ đối tác bao gồm liên minh chiến lược 
+giữa các tổ chức phi cạnh tranh,
+
+85
+00:05:43,090 --> 00:05:48,420
+liên doanh hay gần đây nhất 
+là đồng sáng tạo giá trị với khách hàng của bạn.
+
+86
+00:05:51,010 --> 00:05:54,900
+Và cuối cùng nhưng không kém quan trọng chính là 
+cấu trúc chi phí.
+
+87
+00:05:54,900 --> 00:05:59,190
+Chúng ta sẽ cần xác định mọi chi phí 
+ có liên quan đến tạo lập
+
+88
+00:05:59,190 --> 00:06:03,880
+và phân phối các đề xuất giá trị cho khách hàng, 
+mà chúng ta đã cam kết trong mô hình kinh doanh của mình.
+
+89
+00:06:06,793 --> 00:06:11,641
+Và bây giờ hãy nói về các nhiệm vụ 
+mà các bạn cần hoàn thành
+
+90
+00:06:11,641 --> 00:06:12,921
+trong mô-đun 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Đầu tiên, trong phần thảo luận, 
+bạn sẽ cần trả lời câu hỏi,
+
+92
+00:06:17,710 --> 00:06:22,575
+thứ quan trọng nhất mà mình đã học được 
+khi xem video hoạt hình
+
+93
+00:06:22,575 --> 00:06:25,100
+"Từ ý tưởng kinh doanh đến mô hình kinh doanh"?
+
+94
+00:06:26,140 --> 00:06:30,410
+Video đó có tên là "Từ ý tưởng kinh doanh đến mô hình kinh doanh"
+
+95
+00:06:30,410 --> 00:06:36,850
+Trong video này, cũng giống như các video khác 
+trong chuỗi 6 video được sản xuất
+
+96
+00:06:36,850 --> 00:06:41,800
+và được cung cấp cho chúng ta 
+thông qua công ty Copemen Foundation.
+
+97
+00:06:41,800 --> 00:06:44,650
+Các bạn có thể đã hoàn thành bài tập này rồi.
+
+98
+00:06:44,650 --> 00:06:48,120
+Nếu không, hãy quay trở lại 
+và xem video, rồi trả lời
+
+99
+00:06:48,120 --> 00:06:49,500
+tôi đã học được gì.
+
+100
+00:06:50,870 --> 00:06:57,110
+Việc tiếp theo của bạn đó là 
+giải quyết các nhiệm vụ ứng dụng.
+
+101
+00:06:57,110 --> 00:07:00,810
+Bài tập số 1 là 
+xác định thách thức của bạn
+
+102
+00:07:00,810 --> 00:07:03,260
+Những thách thức hay vấn đề 
+mà bạn muốn giải quyết là gì?
+
+103
+00:07:04,390 --> 00:07:08,840
+Và quan trọng là nhớ rằng 
+nghiên cứu đó chỉ cho chúng ta
+
+104
+00:07:08,840 --> 00:07:11,460
+những doanh nhân và 
+những người đổi mới thành công nhất
+
+105
+00:07:11,460 --> 00:07:16,870
+trên thế giới, thường sẽ lựa chọn một thử thách 
+mà họ vô cùng tâm huyết với nó.
+
+106
+00:07:16,870 --> 00:07:19,710
+Vì vậy bạn có thể muốn suy nghĩ về điều này 
+ở trong giai đoạn này, thậm chí
+
+107
+00:07:19,710 --> 00:07:24,180
+có thể dừng lại một chút và suy nghĩ xem 
+mình thực sự tin vào điều gì?
+
+108
+00:07:24,180 --> 00:07:26,280
+Bạn có thực sự đam mê với 
+thách thức gì?
+
+109
+00:07:29,010 --> 00:07:31,310
+Một khi bạn đã hoàn thành xong 
+bài tập này,.
+
+110
+00:07:31,310 --> 00:07:35,260
+Bài tập thứ hai là viết ra 
+lời tuyên bố thách thức của mình.
+
+111
+00:07:36,710 --> 00:07:42,130
+Nhiệm vụ của bạn là viết ra 
+một câu tuyên bố thách thức ngắn gọn
+
+112
+00:07:42,130 --> 00:07:45,210
+cái mà sẽ dẫn dắt bạn 
+khi xây dựng mô hình kinh doanh canvas.
+
+113
+00:07:46,540 --> 00:07:49,269
+Như tôi đã đề nghị trước đó 
+về mục đích của khoá học này.
+
+114
+00:07:50,410 --> 00:07:53,930
+Tôi khuyên rằng các bạn nên 
+đưa câu tuyên bố thách thức là một câu hỏi,
+
+115
+00:07:53,930 --> 00:07:54,950
+ví dụ như câu hỏi làm thế nào chúng ta có thể?
+
+116
+00:07:54,950 --> 00:07:58,420
+Và tôi sẽ đưa cho các bạn 
+ví dụ ở slide tiếp theo.
+
+117
+00:08:00,490 --> 00:08:04,420
+Và bài tập thứ 3 
+là xác định ý tưởng
+
+118
+00:08:04,420 --> 00:08:05,500
+hay giải pháp nguyên mẫu của bạn.
+
+119
+00:08:05,500 --> 00:08:09,900
+Với mục đích của khoá học này, 
+hãy sử dụng kinh nghiệm
+
+120
+00:08:09,900 --> 00:08:12,619
+và trực giác của bạn để lựa chọn 
+một ý tưởng hay giải pháp sơ bộ.
+
+121
+00:08:13,830 --> 00:08:17,970
+Tuy nhiên, như hầu hết các doanh nhân đều biết, 
+trong thế giới thực, thường thì bạn sẽ dành
+
+122
+00:08:17,970 --> 00:08:22,750
+rất nhiều thời gian để nghiên cứu sâu 
+trước khi lựa chọn ý tưởng.
+
+123
+00:08:22,750 --> 00:08:24,220
+Nhưng với mục đích của khoá học này,
+
+124
+00:08:24,220 --> 00:08:26,630
+bạn sẽ chỉ cần chọn một ý tưởng 
+mà bạn cho rằng sẽ hiệu quả nhất.
+
+125
+00:08:33,360 --> 00:08:37,855
+Bởi vì các bạn được yêu cầu hoàn thành 
+một dự án như là một phần của khoá học,
+
+126
+00:08:37,855 --> 00:08:41,340
+Tôi nghĩ để công bằng thì 
+tôi cũng nên hoàn thành một dự án.
+
+127
+00:08:42,980 --> 00:08:46,190
+Như đã đề cập ở đoạn video giới thiệu,
+
+128
+00:08:46,190 --> 00:08:51,210
+trường Đại học Tiểu bang Kennesaw nơi 
+tôi làm việc, có khoảng 34,000 sinh viên
+
+129
+00:08:51,210 --> 00:08:54,470
+và chúng tôi là một trong những tường đại học 
+phát triển nhanh nhất ở Mỹ.
+
+130
+00:08:56,350 --> 00:08:58,520
+Chúng tôi đam mê với điều gì?
+
+131
+00:08:58,520 --> 00:09:04,120
+Chúng tôi tâm huyết với việc cung cấp 
+cho sinh viên những kiến thức và các kỹ năng
+
+132
+00:09:04,120 --> 00:09:04,930
+thực tế sẵn sàng cho công việc sau này.
+
+133
+00:09:06,790 --> 00:09:07,720
+Thách thức của chúng tôi là gì?
+
+134
+00:09:08,980 --> 00:09:13,729
+Với vô số sinh viên và số người cố vấn 
+về hoạch định nghề nghiệp bị hạn chế trong trường,
+
+135
+00:09:15,020 --> 00:09:20,190
+làm thế nào để chúng tôi có thể 
+giúp đỡ từng người trong số 34,000 sinh viên một cách hiệu quả
+
+136
+00:09:20,190 --> 00:09:23,220
+và giúp họ tìm thấy công việc 
+hay nghề nghiệp mà họ mơ ước mỗi năm?
+
+137
+00:09:26,420 --> 00:09:28,410
+Ý tưởng ban đầu của chúng tôi là gì?
+
+138
+00:09:29,800 --> 00:09:34,990
+Có một nhóm của chúng tôi muốn phát triển 
+một Chương trình kỹ năng nghề nghiệp
+
+139
+00:09:34,990 --> 00:09:40,190
+để cung cấp những kiến thức và kỹ năng hoạch định nghề nghiệp 
+đã được chứng minh qua nghiên cứu
+
+140
+00:09:40,190 --> 00:09:46,070
+sử dụng một nền tảng ứng dụng trò chơi được cải tiến 
+bao gồm quyền truy cập tới người hướng dẫn nghề nghiệp.
+
+141
+00:09:46,070 --> 00:09:47,400
+Đó là ý tưởng ban đầu của chúng tôi.
+
+142
+00:09:49,960 --> 00:09:52,560
+Và bây giờ đến lượt các bạn.
+
+143
+00:09:52,560 --> 00:09:56,550
+Trong phần tiếp theo được gọi là chấm bài chéo, 
+nhiệm vụ của các bạn là hãy viết ra
+
+144
+00:09:56,550 --> 00:10:00,850
+câu tuyên bố thách thức, 
+và nhớ rằng, là như một phần của chương trình này
+
+145
+00:10:00,850 --> 00:10:03,440
+tuyên bố thách thức của bạn 
+phải có thể được chấm chéo
+
+146
+00:10:04,570 --> 00:10:09,235
+Chúc các bạn may mắn, 
+và chúng ta sẽ cùng trở lại ở đầu mô- đun 2

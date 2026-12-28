@@ -1,0 +1,343 @@
+1
+00:00:00,290 --> 00:00:03,420
+Jetzt ist es an der Zeit,
+
+2
+00:00:03,420 --> 00:00:05,565
+die spezifischen Annahmen darzulegen, die Sie
+
+3
+00:00:05,565 --> 00:00:08,040
+darüber treffen, warum dieses
+
+4
+00:00:08,040 --> 00:00:10,590
+spezielle Konzept jeden dieser Tests besteht.
+
+5
+00:00:10,590 --> 00:00:12,870
+Vielleicht ist dies ein guter Zeitpunkt, um zu
+
+6
+00:00:12,870 --> 00:00:15,645
+Ihrem Design-Briefing und Ihren Designkriterien zurückzukehren.
+
+7
+00:00:15,645 --> 00:00:17,880
+Das Design-Briefing sollte Sie an
+
+8
+00:00:17,880 --> 00:00:20,670
+die strategischen Unternehmensziele erinnern, die
+
+9
+00:00:20,670 --> 00:00:22,080
+Sie zu
+
+10
+00:00:22,080 --> 00:00:24,150
+Beginn dieser Innovationsreise erreichen wollten.
+
+11
+00:00:24,150 --> 00:00:27,840
+Die Entwurfskriterien enthalten die wesentlichen Elemente
+
+12
+00:00:27,840 --> 00:00:29,580
+, die das Konzept erfüllen muss, um
+
+13
+00:00:29,580 --> 00:00:31,650
+einen Mehrwert für Ihre Benutzer zu schaffen.
+
+14
+00:00:31,650 --> 00:00:33,570
+Dies basiert auf Ihrer Entdeckungsarbeit,
+
+15
+00:00:33,570 --> 00:00:35,475
+erinnern Sie sich daran, während dem, was ist.
+
+16
+00:00:35,475 --> 00:00:38,405
+Sie möchten sicherstellen, dass Ihre Annahmen in Bezug auf
+
+17
+00:00:38,405 --> 00:00:41,330
+jeden einzelnen Test, die Wert-,
+
+18
+00:00:41,330 --> 00:00:44,420
+Ausführungs-, Skalierbarkeits- und
+
+19
+00:00:44,420 --> 00:00:49,225
+Verteidigbarkeitstests so explizit und testbar sind, wie Sie sie machen können.
+
+20
+00:00:49,225 --> 00:00:52,130
+Denken Sie daran, dass sich diese Annahmen
+
+21
+00:00:52,130 --> 00:00:55,555
+auf einer Reihe fundierter Vermutungen beziehen, die Sie gemacht haben.
+
+22
+00:00:55,555 --> 00:00:59,220
+Angesichts der Unsicherheit können wir nur raten,
+
+23
+00:00:59,220 --> 00:01:02,690
+und Sie haben Ihre wichtigsten Stakeholder und
+
+24
+00:01:02,690 --> 00:01:04,580
+Kunden erraten und wissen, warum
+
+25
+00:01:04,580 --> 00:01:07,435
+dieses Konzept Ihrer Meinung nach einen überragenden Mehrwert für sie schaffen wird.
+
+26
+00:01:07,435 --> 00:01:09,710
+Sie haben einige fundierte Vermutungen über
+
+27
+00:01:09,710 --> 00:01:11,240
+Ihr Unternehmen gemacht und darüber
+
+28
+00:01:11,240 --> 00:01:13,310
+, wie Sie diesen Wert schaffen
+
+29
+00:01:13,310 --> 00:01:15,200
+und bereitstellen
+
+30
+00:01:15,200 --> 00:01:18,160
+werden und welche Partner und Fähigkeiten Sie nutzen müssen.
+
+31
+00:01:18,160 --> 00:01:20,990
+Sie haben einige fundiertere Vermutungen
+
+32
+00:01:20,990 --> 00:01:22,370
+darüber angestellt, welchen Vorteil
+
+33
+00:01:22,370 --> 00:01:24,110
+Ihr neues Konzept gegenüber
+
+34
+00:01:24,110 --> 00:01:26,930
+den anderen Alternativen hat, die Benutzern zur Verfügung stehen.
+
+35
+00:01:26,930 --> 00:01:29,390
+Welche anderen Organisationen sind wahrscheinlich
+
+36
+00:01:29,390 --> 00:01:32,080
+betroffen und wie werden sie reagieren?
+
+37
+00:01:32,080 --> 00:01:35,120
+Sind sie in der Lage, Ihre Ideen schnell zu kopieren
+
+38
+00:01:35,120 --> 00:01:38,015
+oder auf andere Weise zu stören?
+
+39
+00:01:38,015 --> 00:01:40,550
+Zu diesem Zeitpunkt haben Sie wahrscheinlich
+
+40
+00:01:40,550 --> 00:01:43,415
+viel mehr Annahmen getroffen, als Sie möglicherweise testen können.
+
+41
+00:01:43,415 --> 00:01:46,850
+Jetzt ist es wichtig, die Handvoll der
+
+42
+00:01:46,850 --> 00:01:51,415
+Annahmen, die hinter Ihrer Idee stehen, hervorzuheben, die wirklich entscheidend sind oder nicht.
+
+43
+00:01:51,415 --> 00:01:54,530
+Es ist von entscheidender Bedeutung
+
+44
+00:01:54,530 --> 00:01:56,425
+, das Timing bei all dem zu berücksichtigen.
+
+45
+00:01:56,425 --> 00:01:58,580
+Im Allgemeinen sind die beiden Tests
+
+46
+00:01:58,580 --> 00:02:00,560
+, die in den frühen
+
+47
+00:02:00,560 --> 00:02:04,610
+Innovationsphasen am wichtigsten sind, der Werttest und der Ausführungstest.
+
+48
+00:02:04,610 --> 00:02:07,370
+Skalierung und Nachhaltigkeit
+
+49
+00:02:07,370 --> 00:02:10,600
+kommen fast immer später, wenn Sie mehr über das neue Angebot erfahren.
+
+50
+00:02:10,600 --> 00:02:12,215
+Wie ich bereits sagte, bestehen die
+
+51
+00:02:12,215 --> 00:02:15,295
+meisten neuen Konzepte den Wertetest nicht.
+
+52
+00:02:15,295 --> 00:02:16,760
+Deshalb
+
+53
+00:02:16,760 --> 00:02:19,915
+empfehlen wir Ihnen, Ihre ersten Experimente darauf zu konzentrieren.
+
+54
+00:02:19,915 --> 00:02:22,490
+Nachdem Sie Ihre Annahmen
+
+55
+00:02:22,490 --> 00:02:24,635
+jetzt zum Testen auf eine überschaubare Zahl eingegrenzt
+
+56
+00:02:24,635 --> 00:02:26,420
+haben, müssen Sie herausfinden,
+
+57
+00:02:26,420 --> 00:02:29,030
+welche Daten Sie benötigen, um sie zu testen,
+
+58
+00:02:29,030 --> 00:02:31,640
+und wo Sie diese Daten finden.
+
+59
+00:02:31,640 --> 00:02:34,250
+Zu Beginn ist es wichtig, sich darüber Gedanken zu machen
+
+60
+00:02:34,250 --> 00:02:36,560
+, wie die Daten aussehen, die
+
+61
+00:02:36,560 --> 00:02:41,665
+Ihre Hypothese entweder bestätigen oder widerlegen würden.
+
+62
+00:02:41,665 --> 00:02:45,755
+Angesichts der Tatsache, wie besessen von Daten viele von uns sind,
+
+63
+00:02:45,755 --> 00:02:49,490
+könnte man meinen, das alles würde ein Kinderspiel werden.
+
+64
+00:02:49,490 --> 00:02:51,830
+Nun, ich muss dich warnen.
+
+65
+00:02:51,830 --> 00:02:53,945
+Diese Aufgabe erweist sich als
+
+66
+00:02:53,945 --> 00:02:57,195
+überraschend schwierig. Warum ist das so?
+
+67
+00:02:57,195 --> 00:03:00,470
+Nun, das liegt daran, dass den meisten von uns beigebracht wurde,
+
+68
+00:03:00,470 --> 00:03:04,225
+die Informationen, die uns jemand gibt, zu nehmen und damit zu arbeiten.
+
+69
+00:03:04,225 --> 00:03:06,380
+Aber jetzt bitten wir Sie,
+
+70
+00:03:06,380 --> 00:03:08,765
+hypothesengetrieben zu handeln,
+
+71
+00:03:08,765 --> 00:03:11,645
+was bedeutet, dass wir genau das Gegenteil tun.
+
+72
+00:03:11,645 --> 00:03:14,600
+Wir identifizieren zuerst die Informationen, die wir benötigen,
+
+73
+00:03:14,600 --> 00:03:17,290
+und dann finden wir heraus, wo wir sie bekommen können.
+
+74
+00:03:17,290 --> 00:03:20,675
+Dies erfordert Geduld
+
+75
+00:03:20,675 --> 00:03:24,665
+und Übung sowie ein Team mit unterschiedlichen Perspektiven.
+
+76
+00:03:24,665 --> 00:03:27,710
+Hier sind die ausgewiesenen Zweifler
+
+77
+00:03:27,710 --> 00:03:30,655
+, über die wir gesprochen haben, sehr nützlich.
+
+78
+00:03:30,655 --> 00:03:34,445
+Die Skeptiker sind geschickt darin, nach Logikfehlern zu suchen,
+
+79
+00:03:34,445 --> 00:03:36,185
+während
+
+80
+00:03:36,185 --> 00:03:39,215
+wir als Innovationsführer dazu neigen, hoffnungslose Optimisten zu sein.
+
+81
+00:03:39,215 --> 00:03:40,925
+Aber Sie brauchen beide Eigenschaften,
+
+82
+00:03:40,925 --> 00:03:46,320
+Skepsis und Optimismus, um Innovationen zu finden und umzusetzen.
+
+83
+00:03:46,320 --> 00:03:48,680
+Hier finden Sie heraus, wie Sie diese
+
+84
+00:03:48,680 --> 00:03:50,840
+Zweifler, diese Skeptiker,
+
+85
+00:03:50,840 --> 00:03:54,230
+in Ihr Team holen können, damit sie ihre Bedenken auf
+
+86
+00:03:54,230 --> 00:03:59,100
+produktive Weise teilen und Ihnen helfen können, bessere Experimente zu entwerfen.

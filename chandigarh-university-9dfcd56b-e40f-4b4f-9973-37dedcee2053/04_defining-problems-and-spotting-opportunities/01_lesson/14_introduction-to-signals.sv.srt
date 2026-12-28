@@ -1,0 +1,607 @@
+1
+00:00:07,070 --> 00:00:09,855
+Välkommen tillbaka. Den här veckan
+
+2
+00:00:09,855 --> 00:00:11,475
+kommer du att lära dig att arbeta med
+
+3
+00:00:11,475 --> 00:00:13,035
+den grundläggande byggstenen för
+
+4
+00:00:13,035 --> 00:00:16,035
+all framtida tänkande, signalen.
+
+5
+00:00:16,035 --> 00:00:19,950
+Signaler är futurister vad ord är för författare,
+
+6
+00:00:19,950 --> 00:00:21,720
+eller färg är för målare,
+
+7
+00:00:21,720 --> 00:00:23,385
+eller mat är för kockar,
+
+8
+00:00:23,385 --> 00:00:26,130
+eller datorkod är för programmerare.
+
+9
+00:00:26,130 --> 00:00:30,280
+Signaler är det grundläggande mediet som funktioner fungerar i.
+
+10
+00:00:30,280 --> 00:00:32,040
+Signaler är vad vi bygger
+
+11
+00:00:32,040 --> 00:00:34,699
+nya saker ur, och personligen
+
+12
+00:00:34,699 --> 00:00:36,575
+gillar jag att tänka på signaler som
+
+13
+00:00:36,575 --> 00:00:40,240
+ett verktyg för att hjälpa oss att se i mörkret.
+
+14
+00:00:40,240 --> 00:00:41,825
+Låt mig visa dig vad jag menar.
+
+15
+00:00:43,790 --> 00:00:45,440
+Den avlidne stora brittiska författaren
+
+16
+00:00:45,440 --> 00:00:47,030
+Virginia Woolf skrev en gång,
+
+17
+00:00:47,030 --> 00:00:49,220
+”Framtiden är mörk,
+
+18
+00:00:49,220 --> 00:00:51,140
+vilket är det bästa framtiden kan vara,
+
+19
+00:00:51,140 --> 00:00:53,500
+tror jag,” Hon menade inte att mörkt inte är
+
+20
+00:00:53,500 --> 00:00:56,175
+deprimerande eller fullt av fruktansvärda saker,
+
+21
+00:00:56,175 --> 00:00:59,340
+hon menade mörkt som i osynliga, okända, och jag håller med.
+
+22
+00:00:59,340 --> 00:01:01,925
+En mörk osynlig framtid är
+
+23
+00:01:01,925 --> 00:01:03,680
+en underbar gåva, för om vi
+
+24
+00:01:03,680 --> 00:01:06,230
+inte kan se exakt vad framtiden kommer att bli,
+
+25
+00:01:06,230 --> 00:01:08,165
+kan vi fortfarande ändra den,
+
+26
+00:01:08,165 --> 00:01:11,135
+forma den, göra den till vad vi kan föreställa oss.
+
+27
+00:01:11,135 --> 00:01:14,014
+Men om vi ville forma framtiden
+
+28
+00:01:14,014 --> 00:01:17,165
+måste vi kunna på något,
+
+29
+00:01:17,165 --> 00:01:20,905
+vi kan inte bara blindt vifta med händerna i mörkret.
+
+30
+00:01:20,905 --> 00:01:24,550
+För futurister, det vi tar tag i, den
+
+31
+00:01:24,550 --> 00:01:26,900
+saken som vi försökte forma och
+
+32
+00:01:26,900 --> 00:01:29,480
+forma nästan som en modelleringslera,
+
+33
+00:01:29,480 --> 00:01:31,430
+det är en signal.
+
+34
+00:01:31,430 --> 00:01:33,725
+Så låt mig ge dig ett exempel på en signal,
+
+35
+00:01:33,725 --> 00:01:35,975
+och sedan tittar vi på några definitioner.
+
+36
+00:01:35,975 --> 00:01:38,870
+Jag var i en lokal park häromdagen och jag såg
+
+37
+00:01:38,870 --> 00:01:41,705
+denna skylt, INGEN DRONE ZONE ZONE.
+
+38
+00:01:41,705 --> 00:01:43,880
+Det var första gången jag någonsin såg ett tecken som detta.
+
+39
+00:01:43,880 --> 00:01:45,290
+Det fångade min uppmärksamhet,
+
+40
+00:01:45,290 --> 00:01:48,015
+Det fick mig att säga, det är nytt,
+
+41
+00:01:48,015 --> 00:01:49,760
+det är konstigt, och det fick
+
+42
+00:01:49,760 --> 00:01:51,620
+mig att undra vad som ligger bakom skylten,
+
+43
+00:01:51,620 --> 00:01:53,315
+vad som ligger bakom denna regel.
+
+44
+00:01:53,315 --> 00:01:55,105
+Så jag började tänka på det.
+
+45
+00:01:55,105 --> 00:01:57,480
+Är detta ett bullerproblem?
+
+46
+00:01:57,480 --> 00:01:59,150
+Eller kanske något om
+
+47
+00:01:59,150 --> 00:02:01,250
+att vilja gå till en park och titta upp och se
+
+48
+00:02:01,250 --> 00:02:03,980
+blå himmel och jag började föreställa mig hur
+
+49
+00:02:03,980 --> 00:02:05,240
+framtiden kan se ut
+
+50
+00:02:05,240 --> 00:02:06,980
+om den här killen var full av drönare,
+
+51
+00:02:06,980 --> 00:02:09,350
+ständigt surrar i bakgrunden
+
+52
+00:02:09,350 --> 00:02:11,750
+och döljer vår syn på molnen.
+
+53
+00:02:11,750 --> 00:02:14,810
+Sedan undrade jag väl kanske det är en säkerhetsfråga.
+
+54
+00:02:14,810 --> 00:02:19,250
+Det har förekommit nya fall av attacker med drönare.
+
+55
+00:02:19,250 --> 00:02:21,980
+Till exempel attackerades den venezuelanska presidenten
+
+56
+00:02:21,980 --> 00:02:25,550
+under ett offentligt tal vid en militärparad av en drönare.
+
+57
+00:02:25,550 --> 00:02:27,910
+Sedan började jag undra väl,
+
+58
+00:02:27,910 --> 00:02:29,240
+hur ska de genomdriva
+
+59
+00:02:29,240 --> 00:02:30,935
+denna regel eftersom drönare är
+
+60
+00:02:30,935 --> 00:02:34,845
+långväga föremål och nyligen
+
+61
+00:02:34,845 --> 00:02:36,350
+när det fanns en flygplats i
+
+62
+00:02:36,350 --> 00:02:38,375
+London som stängdes eftersom det
+
+63
+00:02:38,375 --> 00:02:40,160
+rapporterades om att drönare
+
+64
+00:02:40,160 --> 00:02:42,425
+citerades som kan störa flygplanet,
+
+65
+00:02:42,425 --> 00:02:44,210
+ingen kunde ta reda på vem som
+
+66
+00:02:44,210 --> 00:02:46,160
+flög drönarna är var kommer de ifrån.
+
+67
+00:02:46,160 --> 00:02:49,070
+Så hur exakt ska vi genomdriva en regel som denna,
+
+68
+00:02:49,070 --> 00:02:51,740
+och biljettera dem, eller straffa dem.
+
+69
+00:02:51,740 --> 00:02:55,760
+Jag började också undra vad med polisens användning av drönare,
+
+70
+00:02:55,760 --> 00:02:57,980
+för det blir allt populärare.
+
+71
+00:02:57,980 --> 00:02:59,900
+Börjar se många nyheter
+
+72
+00:02:59,900 --> 00:03:01,670
+om polisen sätter kameror på
+
+73
+00:03:01,670 --> 00:03:05,510
+drönare och flyger dem till rapporterade brottsplatser,
+
+74
+00:03:05,510 --> 00:03:09,060
+att ta bilder innan polisen faktiskt kan komma dit,
+
+75
+00:03:09,060 --> 00:03:12,870
+och kommer INGEN DRONE ZONE ZONE att vara öppen för polisdrönare,
+
+76
+00:03:12,870 --> 00:03:14,715
+men inte alla andra.
+
+77
+00:03:14,715 --> 00:03:16,940
+Vad alla dessa idéer och
+
+78
+00:03:16,940 --> 00:03:19,820
+frågor började formas till
+
+79
+00:03:19,820 --> 00:03:22,205
+är insikten att vi går in i
+
+80
+00:03:22,205 --> 00:03:25,010
+en riktigt rörig och okänd period.
+
+81
+00:03:25,010 --> 00:03:27,860
+En värld, där det finns massor av drönare och vi
+
+82
+00:03:27,860 --> 00:03:31,145
+fortfarande räknar ut hur vi vill att den världen ska se ut.
+
+83
+00:03:31,145 --> 00:03:33,860
+Vi räknar fortfarande ut integritetsproblem,
+
+84
+00:03:33,860 --> 00:03:35,915
+vi räknar ut säkerhetsproblem,
+
+85
+00:03:35,915 --> 00:03:38,630
+livskvalitet och psykiska problem,
+
+86
+00:03:38,630 --> 00:03:40,160
+och det var det som gjorde
+
+87
+00:03:40,160 --> 00:03:43,760
+detta tecken till en signal till mig om framtiden.
+
+88
+00:03:43,760 --> 00:03:46,010
+Det kan stoppas och bli
+
+89
+00:03:46,010 --> 00:03:48,230
+medveten om en förändring som pågår och det
+
+90
+00:03:48,230 --> 00:03:49,610
+hjälpte mig att tänka igenom
+
+91
+00:03:49,610 --> 00:03:53,075
+vad verkligheten i den förändringen kan vara.
+
+92
+00:03:53,075 --> 00:03:55,010
+Nu när du har ett exempel på
+
+93
+00:03:55,010 --> 00:03:57,760
+en signal, låt oss prata definitioner.
+
+94
+00:03:57,760 --> 00:04:00,665
+Den första definitionen av en signal kommer från
+
+95
+00:04:00,665 --> 00:04:02,030
+vår verkställande direktör här på
+
+96
+00:04:02,030 --> 00:04:03,740
+institutet Marina Gorbis.
+
+97
+00:04:03,740 --> 00:04:05,810
+Hon säger: ”En signal är
+
+98
+00:04:05,810 --> 00:04:09,340
+ett specifikt exempel på framtiden i nuet.”
+
+99
+00:04:09,340 --> 00:04:13,325
+Detta pekar på en riktigt viktig aspekt av signaler.
+
+100
+00:04:13,325 --> 00:04:15,875
+De är verkliga och konkreta.
+
+101
+00:04:15,875 --> 00:04:18,650
+De finns redan, du kan gå och titta på dem,
+
+102
+00:04:18,650 --> 00:04:19,910
+du kan uppleva dem,
+
+103
+00:04:19,910 --> 00:04:21,245
+du kan prata med dem.
+
+104
+00:04:21,245 --> 00:04:23,754
+Det här är saker som redan händer,
+
+105
+00:04:23,754 --> 00:04:27,145
+de finns nu, de är verkliga.
+
+106
+00:04:27,145 --> 00:04:30,590
+Den andra definitionen som vi använder mycket för att prata om
+
+107
+00:04:30,590 --> 00:04:31,970
+signaler kommer från
+
+108
+00:04:31,970 --> 00:04:34,429
+science fiction-författaren William Gibson,
+
+109
+00:04:34,429 --> 00:04:38,555
+sa han berömt, ”Framtiden är redan här.
+
+110
+00:04:38,555 --> 00:04:41,205
+Det är bara inte jämnt fördelat.”
+
+111
+00:04:41,205 --> 00:04:44,570
+Detta pekar också på en annan viktig aspekt av signaler.
+
+112
+00:04:44,570 --> 00:04:48,410
+De är intressanta eftersom de pekar på
+
+113
+00:04:48,410 --> 00:04:52,340
+en framtid där de kan bli mer distribuerade,
+
+114
+00:04:52,340 --> 00:04:55,420
+de kan vara vanligare och mer utbredda.
+
+115
+00:04:55,420 --> 00:04:58,010
+Det som gör signaler intressanta är
+
+116
+00:04:58,010 --> 00:05:00,245
+att de är precis som toppen av isberget.
+
+117
+00:05:00,245 --> 00:05:02,330
+När vi börjar föreställa oss hur
+
+118
+00:05:02,330 --> 00:05:04,880
+framtiden kan utvecklas och hur världen kan se ut,
+
+119
+00:05:04,880 --> 00:05:07,340
+signaler är som ett litet tips av
+
+120
+00:05:07,340 --> 00:05:10,430
+människor som experimenterar med nya saker och de kan
+
+121
+00:05:10,430 --> 00:05:12,680
+hjälpa oss att föreställa oss hur världen skulle
+
+122
+00:05:12,680 --> 00:05:16,390
+se ut om de var jämnt fördelade.
+
+123
+00:05:16,390 --> 00:05:19,010
+Den sista definitionen kommer för mig.
+
+124
+00:05:19,010 --> 00:05:22,280
+Jag gillar att säga att en signal är en ledtråd om att
+
+125
+00:05:22,280 --> 00:05:26,250
+saker snart kan bli annorlunda, och annorlunda, på vilket sätt?
+
+126
+00:05:26,250 --> 00:05:29,900
+Det är den riktigt roliga och fascinerande delen av signaler.
+
+127
+00:05:29,900 --> 00:05:34,085
+De stoppar och säger ha eller aha,
+
+128
+00:05:34,085 --> 00:05:37,710
+eftersom de visar oss en förändring, lite
+
+129
+00:05:37,710 --> 00:05:40,515
+skift, några störningar.
+
+130
+00:05:40,515 --> 00:05:43,640
+Det är min favoritaspekt av signaler att leka med,
+
+131
+00:05:43,640 --> 00:05:46,250
+att försöka lista ut vad som är
+
+132
+00:05:46,250 --> 00:05:47,510
+förändringens natur, vad är en sådan riktningsförändring,
+
+133
+00:05:47,510 --> 00:05:49,110
+vad är orsaken till förändring,
+
+134
+00:05:49,110 --> 00:05:51,680
+och genom att titta på den förändringsriktningen
+
+135
+00:05:51,680 --> 00:05:55,220
+får vi en mycket tydligare bild av vart vi alla är på väg.
+
+136
+00:05:55,220 --> 00:05:57,590
+Nu är signaler ofta
+
+137
+00:05:57,590 --> 00:06:01,250
+en ny teknik eller ett nytt vetenskapligt genombrott,
+
+138
+00:06:01,250 --> 00:06:02,675
+men de behöver inte vara det.
+
+139
+00:06:02,675 --> 00:06:06,735
+Signaler kan också vara en ny affärsmodell,
+
+140
+00:06:06,735 --> 00:06:08,804
+det kan vara ett regeringsprojekt,
+
+141
+00:06:08,804 --> 00:06:11,565
+det kan vara en förändring i demografin,
+
+142
+00:06:11,565 --> 00:06:14,330
+det kan till och med bara vara något konstigt beteende
+
+143
+00:06:14,330 --> 00:06:15,680
+som människor gör som
+
+144
+00:06:15,680 --> 00:06:17,740
+vi aldrig har sett dem göra förut.
+
+145
+00:06:17,740 --> 00:06:20,700
+Ofta är signaler nya lagar,
+
+146
+00:06:20,700 --> 00:06:22,640
+eller policyer eller förordningar,
+
+147
+00:06:22,640 --> 00:06:24,200
+och vi ska i
+
+148
+00:06:24,200 --> 00:06:25,865
+nästa video titta på
+
+149
+00:06:25,865 --> 00:06:27,740
+alla dessa olika typer av signaler.
+
+150
+00:06:27,740 --> 00:06:30,590
+Sedan, vi ska prata om den riktigt roliga delen,
+
+151
+00:06:30,590 --> 00:06:32,000
+vilket är vad gör du med
+
+152
+00:06:32,000 --> 00:06:34,840
+den här signalen, när du fångar en.

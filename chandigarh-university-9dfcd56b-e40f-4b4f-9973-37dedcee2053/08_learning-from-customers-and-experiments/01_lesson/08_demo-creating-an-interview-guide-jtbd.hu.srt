@@ -1,0 +1,359 @@
+1
+00:00:00,408 --> 00:00:04,116
+Folytassuk ezt az interjúútmutatót itt,
+
+2
+00:00:04,116 --> 00:00:08,031
+néhány kérdést fogunk megvizsgálni, amelyek kifejezetten az elvégzendő feladatunkhoz kapcsolódnak, hipotézissel.
+
+3
+00:00:08,031 --> 00:00:12,618
+Most, ahogy említettem, rendben van, ha van némi redundancia ezekkel a kérdésekkel,
+
+4
+00:00:12,618 --> 00:00:14,985
+különösen, ha logikus redundanciáról van szó.
+
+5
+00:00:14,985 --> 00:00:19,367
+Egy alany pontosan ugyanarra, lényegében ugyanarra a kérdésre,
+
+6
+00:00:19,367 --> 00:00:21,567
+másképp válaszolhat egy interjú során.
+
+7
+00:00:21,567 --> 00:00:23,552
+Mert különböző dolgokon gondolkodnak,
+
+8
+00:00:23,552 --> 00:00:26,205
+talán egy kicsit jobban megértik, mit keresel.
+
+9
+00:00:26,205 --> 00:00:31,039
+Hasonlóképpen, logikusan hasonló, kissé másképp feltett kérdés
+
+10
+00:00:31,039 --> 00:00:33,578
+néha jobb válaszokat ad. B@@
+
+11
+00:00:33,578 --> 00:00:36,017
+eszéljünk egy kicsit pontosabban
+
+12
+00:00:36,017 --> 00:00:39,818
+arról, hogyan működhet ez az itt található néhány kérdésformával.
+
+13
+00:00:39,818 --> 00:00:43,023
+Tehát itt van egy általános cél, egyfajta általános keretezési kérdés a siet
+
+14
+00:00:43,023 --> 00:00:43,971
+ős H-back számára.
+
+15
+00:00:43,971 --> 00:00:49,888
+Talán, ha Trenttel, a technikussal beszél
+
+16
+00:00:49,888 --> 00:00:54,646
+ünk, megkérdezhetjük, meséljen a folyamatáról,
+
+17
+00:00:54,646 --> 00:00:59,417
+amikor elindul egy javításra, hogyan kezelsz?
+
+18
+00:00:59,417 --> 00:01:03,633
+És akkor megkérdezhetnénk, ha nem hallunk a cserealkatrészekről,
+
+19
+00:01:03,633 --> 00:01:05,858
+de erről szeretnénk hallani tőlük.
+
+20
+00:01:05,858 --> 00:01:09,112
+Kérdezhetnénk valamit arról,
+
+21
+00:01:09,112 --> 00:01:14,881
+hogyan kell kezelni a pótalkatrészek beszerzésének szükségességét?
+
+22
+00:01:14,881 --> 00:01:19,345
+De mindig jobb valami általánosabbbal kezdeni, és szűkíteni a
+
+23
+00:01:19,345 --> 00:01:24,591
+konkrétabb dolgokra, hogy minimalizáljuk a téma vezetését, és ideális esetben elkerüljük azt.
+
+24
+00:01:24,591 --> 00:01:29,579
+A következő kérdés az, hogy próbáljuk elérni a feszültséget hipotetikusan a vel
+
+25
+00:01:29,579 --> 00:01:34,589
+ük azonosult elvégzendő munkák és a meglévő alternatívák között.
+
+26
+00:01:34,589 --> 00:01:41,560
+Tehát megkérdezhetjük tőlük, mi a nehéz egy munka elvégzésében?
+
+27
+00:01:41,560 --> 00:01:47,848
+Valószínűleg a legáltalánosabb kérdés, amit feltehetnénk,
+
+28
+00:01:47,848 --> 00:01:54,529
+mi nehéz abban, hogy az ügyfél elégedett, el
+
+29
+00:01:54,529 --> 00:02:01,480
+égedett legyen, mi nehéz a küldeményekkel való munkavégzésben?
+
+30
+00:02:01,480 --> 00:02:06,136
+Lehet, hogy nem kell ezeket a kérdéseket minden egyes interjúban felhasználnia, és
+
+31
+00:02:06,136 --> 00:02:07,863
+ez teljesen normális.
+
+32
+00:02:07,863 --> 00:02:11,626
+Tehát egyes témák nagyon beszédesek, és sokat adnak neked,
+
+33
+00:02:11,626 --> 00:02:14,304
+néhány témát pedig valahogy folytatni kell őket.
+
+34
+00:02:14,304 --> 00:02:16,997
+Egyre több ilyen kérdéssel, hogy
+
+35
+00:02:16,997 --> 00:02:20,962
+segítsen nekik kicsomagolni azt, amit elkezdtek mondani neked.
+
+36
+00:02:20,962 --> 00:02:24,847
+Ez az öt legnehezebb dolog is, ezt kihagyhatod, ha van val
+
+37
+00:02:24,847 --> 00:02:28,255
+aki, aki csak önkéntesül erre a fajta információra,
+
+38
+00:02:28,255 --> 00:02:30,972
+én így csinálom, de ez a rész nagyon nehéz.
+
+39
+00:02:30,972 --> 00:02:37,768
+De itt megint szűkületünk, egyre pontosabbak leszünk,
+
+40
+00:02:37,768 --> 00:02:41,957
+és itt egy kérdés lehet, nos, oké, mon
+
+41
+00:02:41,957 --> 00:02:48,661
+dd el, mi az öt legnehezebb dolog a javítás befejezéséhez?
+
+42
+00:02:48,661 --> 00:02:52,278
+Mi az öt legnehezebb dolog a diszpécserrel való együttműködésben,
+
+43
+00:02:52,278 --> 00:02:53,966
+az ügyfél kielégítésében?
+
+44
+00:02:53,966 --> 00:02:57,800
+Ha megkérdeznénk őket, és ők egy általános választ adnak nekünk, nos, nem tudom,
+
+45
+00:02:57,800 --> 00:03:01,595
+csak néha teherautójuk van, nincs olyan jól rögzítve, mint szeretném, vagy ilyesmi. Az@@
+
+46
+00:03:01,595 --> 00:03:03,900
+tán felteheti tőlük ezt az öt legfontosabb dolgot,
+
+47
+00:03:03,900 --> 00:03:08,011
+hogy megkapja az ötletet, hogy egy csomó különböző dolgot akarsz adni nekik, és ismét,
+
+48
+00:03:08,011 --> 00:03:10,715
+néha a megfelelő kérdés nincs rajta ezen a listán.
+
+49
+00:03:10,715 --> 00:03:13,522
+Lehet, hogy hallhat tőlük valamit, és megkérheti őket, hogy mondjanak
+
+50
+00:03:13,522 --> 00:03:14,724
+el többet, szóval a fontos az, hogy ez.
+
+51
+00:03:14,724 --> 00:03:19,200
+Ez az interjúútmutató segít az interjú körvonalazásában, és nem hagyni ki
+
+52
+00:03:19,200 --> 00:03:22,619
+a dolgokat, és valahogy kiválaszthatja a legjobb kérdéseket egy adott téma feltevéséhez.
+
+53
+00:03:22,619 --> 00:03:26,215
+Hogy ne legyen valami ilyesmi, ügyelnie kell arra, hogy
+
+54
+00:03:26,215 --> 00:03:30,125
+ezeket a kérdéseket mindig sorrendben tegye fel, és így vannak összehasonlító adatai vagy ilyesmi.
+
+55
+00:03:30,125 --> 00:03:35,899
+Itt ismét teljesen kihagyhatja ezt a kérdést,
+
+56
+00:03:35,899 --> 00:03:40,197
+de mi az az öt legfontosabb dolog, amit jobban
+
+57
+00:03:40,197 --> 00:03:45,175
+szeretnél csinálni ebben az évben a javításokkal?
+
+58
+00:03:45,175 --> 00:03:48,632
+Ez megint a fajta feszültségükhöz, törekvéseikhez,
+
+59
+00:03:48,632 --> 00:03:52,592
+feszültséghez vezet a dolgok között, hogy milyen szeretik, ha nem vezetnék őket.
+
+60
+00:03:52,592 --> 00:03:56,654
+És ha meglepődsz,
+
+61
+00:03:59,129 --> 00:04:02,771
+hogy nem hallottál egy bizonyos dolgot, megkérdezheted, miért nincs ilyen és ilyen dolog a listáján, ezt hallottam már más témáktól is, ez vezető kérdés?
+
+62
+00:04:02,771 --> 00:04:04,653
+Igen, nagyon vezető, de rendben van,
+
+63
+00:04:04,653 --> 00:04:06,692
+mert az interjú útmutatójának végén van.
+
+64
+00:04:06,692 --> 00:04:12,209
+Tehát ez nem más elfogultságot jelent, már hallottál erről a témáról, szóval
+
+65
+00:04:12,209 --> 00:04:17,365
+ezek néhány ötlet a valódi témákkal kapcsolatos interjúútmutató elkészítéséről és használatáról.
+
+66
+00:04:17,365 --> 00:04:20,138
+Egy másik dolog az, hogy hogyan készít jegyzeteket,
+
+67
+00:04:20,138 --> 00:04:21,792
+hol csinálod ezt személyesen?
+
+68
+00:04:21,792 --> 00:04:24,716
+Szeretek egyszerűen gyorsan írni, sok helyesírást teszek, majd később kit
+
+69
+00:04:24,716 --> 00:04:26,837
+akarítom az átiratot.
+
+70
+00:04:26,837 --> 00:04:30,530
+A téma végül nem bánja, ha begépelsz, a legtöbb esetben rendben van,
+
+71
+00:04:30,530 --> 00:04:32,591
+egyesek rögzítik az interjúkat.
+
+72
+00:04:32,591 --> 00:04:36,144
+Azt tapasztalom, hogy mi történik ott a gyakorlatban, annak ellenére, hogy ezeket a
+
+73
+00:04:36,144 --> 00:04:40,116
+dolgokat elküldheti többnyire automatizált átírási szolgáltatásoknak, és átírhatja őket. Úgy
+
+74
+00:04:40,116 --> 00:04:43,169
+tűnik, hogy senkinek, akivel valaha is dolgoztam, soha nincs ideje visszamenni és bár
+
+75
+00:04:43,169 --> 00:04:45,164
+mit csinálni ezekkel az átiratokkal. Sz@@
+
+76
+00:04:45,164 --> 00:04:48,199
+óval személyesen szeretem egy kicsit rendetlennek írni, utána azonnal kit
+
+77
+00:04:48,199 --> 00:04:50,326
+akarítani őket, és
+
+78
+00:04:50,326 --> 00:04:54,250
+különösen elkülöníteni azokat a részeket, amelyek szerintem akkoriban igazán fókuszosak.
+
+79
+00:04:54,250 --> 00:04:58,094
+Bár fontos, hogy jó alapos átirat legyen a közelben,
+
+80
+00:04:58,094 --> 00:05:02,067
+visszatérhet hozzá, amikor megváltozik a fontos szemléleted.
+
+81
+00:05:02,067 --> 00:05:05,935
+Végül, ha van egy második ember, aki veletek jár és jegyzeteket készít,
+
+82
+00:05:05,935 --> 00:05:07,976
+ez fantasztikus dolog, amit meg lehet tenni.
+
+83
+00:05:07,976 --> 00:05:09,972
+De még egyszer meggyőződnék, hogy konvergensek azzal a személlyel, meggyőződjek róla,
+
+84
+00:05:09,972 --> 00:05:11,181
+hogy megértsétek a jegyzeteiket.
+
+85
+00:05:11,181 --> 00:05:14,916
+Ha te vagy az, aki megteszi a következő lépéseket a személyiség megtervezéséhez,
+
+86
+00:05:14,916 --> 00:05:15,902
+az elvégzendő munkákhoz.
+
+87
+00:05:15,902 --> 00:05:20,442
+Rendben, szóval fontolja meg, hogy kimenjen és beszéljen néhány témával, szer
+
+88
+00:05:20,442 --> 00:05:23,709
+intem érdekes módon fogsz meglepődni.
+
+89
+00:05:23,709 --> 00:05:28,121
+És mindegy, sok szerencsét a jobb személyiség létrehozásával kapcsolatos munkájához,
+
+90
+00:05:28,121 --> 00:05:30,044
+és elvégzendő hipotézisekhez.

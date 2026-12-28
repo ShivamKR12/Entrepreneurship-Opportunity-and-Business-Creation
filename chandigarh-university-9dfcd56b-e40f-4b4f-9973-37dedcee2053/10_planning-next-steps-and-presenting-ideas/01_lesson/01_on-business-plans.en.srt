@@ -1,0 +1,900 @@
+1
+00:00:04,070 --> 00:00:09,090
+Remember that we defined a
+startup as did Steve Blank.
+
+2
+00:00:09,090 --> 00:00:12,735
+A startup is a
+temporary organization
+
+3
+00:00:12,735 --> 00:00:15,705
+used to search for a repeatable,
+
+4
+00:00:15,705 --> 00:00:18,045
+and scalable business model.
+
+5
+00:00:18,045 --> 00:00:20,490
+In previous videos, we first
+
+6
+00:00:20,490 --> 00:00:23,370
+talked about what a
+business model really is.
+
+7
+00:00:23,370 --> 00:00:26,160
+It was the starting point
+because it is important to
+
+8
+00:00:26,160 --> 00:00:29,175
+know what we are
+really searching for.
+
+9
+00:00:29,175 --> 00:00:31,535
+Second, we talked about
+
+10
+00:00:31,535 --> 00:00:35,390
+methods such as design
+thinking, effectuation,
+
+11
+00:00:35,390 --> 00:00:38,765
+and the lean startup
+as various ways that
+
+12
+00:00:38,765 --> 00:00:43,005
+entrepreneurs search while
+also managing the risk,
+
+13
+00:00:43,005 --> 00:00:45,505
+and cost of error.
+
+14
+00:00:45,505 --> 00:00:48,050
+Hopefully, you have by now
+
+15
+00:00:48,050 --> 00:00:51,260
+understood what it is
+that you need to do when
+
+16
+00:00:51,260 --> 00:00:55,190
+you need to develop ideas or
+where you are in the process
+
+17
+00:00:55,190 --> 00:01:00,445
+of turning those ideas into
+opportunities, and reality.
+
+18
+00:01:00,445 --> 00:01:03,860
+You have probably
+wondered however,
+
+19
+00:01:03,860 --> 00:01:06,185
+when we were going to
+start speaking about
+
+20
+00:01:06,185 --> 00:01:08,840
+the role of a business plan.
+
+21
+00:01:08,840 --> 00:01:11,260
+Isn't that what
+entrepreneurs do?
+
+22
+00:01:11,260 --> 00:01:12,650
+Develop and write up
+
+23
+00:01:12,650 --> 00:01:15,235
+a business plan in
+order to raise money,
+
+24
+00:01:15,235 --> 00:01:18,475
+in order to develop
+their business idea?
+
+25
+00:01:18,475 --> 00:01:21,005
+However, you should have now
+
+26
+00:01:21,005 --> 00:01:23,000
+understood that ideas are not
+
+27
+00:01:23,000 --> 00:01:25,450
+necessarily the starting
+point of entrepreneurship,
+
+28
+00:01:25,450 --> 00:01:27,800
+and that the
+entrepreneurial process is
+
+29
+00:01:27,800 --> 00:01:31,745
+an iterative process that
+goes through ideation,
+
+30
+00:01:31,745 --> 00:01:35,765
+execution, hypothesis
+testing, and adaptation,
+
+31
+00:01:35,765 --> 00:01:39,055
+or pivots in several rounds.
+
+32
+00:01:39,055 --> 00:01:41,525
+If this is the case,
+
+33
+00:01:41,525 --> 00:01:45,215
+then how can you really
+develop a precise plan,
+
+34
+00:01:45,215 --> 00:01:48,860
+and execute it or
+raise money with it?
+
+35
+00:01:48,860 --> 00:01:51,665
+In order to answer
+that question,
+
+36
+00:01:51,665 --> 00:01:53,600
+let's first start to look at
+
+37
+00:01:53,600 --> 00:01:55,700
+what we know about the role of
+
+38
+00:01:55,700 --> 00:02:00,155
+business plans in explaining
+entrepreneurial performance.
+
+39
+00:02:00,155 --> 00:02:03,815
+The question is important
+because studies have shown that
+
+40
+00:02:03,815 --> 00:02:06,380
+many entrepreneurs
+never actually
+
+41
+00:02:06,380 --> 00:02:08,185
+write a formal business plan.
+
+42
+00:02:08,185 --> 00:02:12,745
+A study by Amar Bhide
+in 2000 showed that,
+
+43
+00:02:12,745 --> 00:02:15,305
+among a large sample
+of entrepreneurs,
+
+44
+00:02:15,305 --> 00:02:18,980
+40 percent had never written
+any business plan at
+
+45
+00:02:18,980 --> 00:02:25,050
+all,26 percent had some
+back of the envelope plan,
+
+46
+00:02:25,050 --> 00:02:29,325
+and only 28 percent
+had a formal plan.
+
+47
+00:02:29,325 --> 00:02:31,970
+The question then
+becomes however,
+
+48
+00:02:31,970 --> 00:02:35,210
+whether or not writing
+a business plan
+
+49
+00:02:35,210 --> 00:02:37,160
+leads to superior performance
+
+50
+00:02:37,160 --> 00:02:39,154
+for entrepreneurial ventures.
+
+51
+00:02:39,154 --> 00:02:43,580
+Would it be that a 28 percent
+of entrepreneurs that write
+
+52
+00:02:43,580 --> 00:02:45,530
+a formal plan are also
+
+53
+00:02:45,530 --> 00:02:48,025
+the ones that have
+superior performance?
+
+54
+00:02:48,025 --> 00:02:50,360
+This question has intrigued
+
+55
+00:02:50,360 --> 00:02:51,950
+many research teams in
+
+56
+00:02:51,950 --> 00:02:55,130
+the past few years
+and increasingly so.
+
+57
+00:02:55,130 --> 00:02:57,530
+Surprisingly, there is
+
+58
+00:02:57,530 --> 00:03:00,970
+no real clear answer
+to this question.
+
+59
+00:03:00,970 --> 00:03:03,730
+Amar Bhide, for
+example, found that,
+
+60
+00:03:03,730 --> 00:03:06,650
+among the 500 most
+successful founders
+
+61
+00:03:06,650 --> 00:03:09,245
+in the Inc 500 list,
+
+62
+00:03:09,245 --> 00:03:11,390
+only 40 percent had
+
+63
+00:03:11,390 --> 00:03:14,065
+written a business
+plan at some point,
+
+64
+00:03:14,065 --> 00:03:18,590
+and 65 percent of
+those 40 percent had
+
+65
+00:03:18,590 --> 00:03:20,765
+done something
+completely different
+
+66
+00:03:20,765 --> 00:03:23,425
+than what was in
+their business plan.
+
+67
+00:03:23,425 --> 00:03:26,915
+More recent studies
+this time in Germany,
+
+68
+00:03:26,915 --> 00:03:28,430
+have shown that when
+
+69
+00:03:28,430 --> 00:03:31,010
+entrepreneurs engage
+in business planning,
+
+70
+00:03:31,010 --> 00:03:34,235
+their performance
+actually becomes worse,
+
+71
+00:03:34,235 --> 00:03:36,775
+how can this be the case?
+
+72
+00:03:36,775 --> 00:03:38,810
+One more finding shed
+
+73
+00:03:38,810 --> 00:03:41,840
+some more light on these
+surprising findings.
+
+74
+00:03:41,840 --> 00:03:45,710
+It seems that the impact
+of business planning on
+
+75
+00:03:45,710 --> 00:03:51,375
+performance is worst in
+situations of high uncertainty,
+
+76
+00:03:51,375 --> 00:03:53,150
+and when the
+entrepreneurial team
+
+77
+00:03:53,150 --> 00:03:55,975
+has very little experience.
+
+78
+00:03:55,975 --> 00:03:59,445
+In other words, the
+more uncertain,
+
+79
+00:03:59,445 --> 00:04:01,970
+and the less skilled
+the entrepreneur,
+
+80
+00:04:01,970 --> 00:04:03,890
+the better it is to avoid
+
+81
+00:04:03,890 --> 00:04:07,500
+relying on a formal
+business plan.
+
+82
+00:04:07,700 --> 00:04:11,475
+This is a remarkable finding,
+
+83
+00:04:11,475 --> 00:04:14,945
+isn't it so that
+investors, banks,
+
+84
+00:04:14,945 --> 00:04:17,120
+venture competitions,
+
+85
+00:04:17,120 --> 00:04:20,375
+all ask you to write
+business plans,
+
+86
+00:04:20,375 --> 00:04:22,130
+yet, even there,
+
+87
+00:04:22,130 --> 00:04:25,000
+the answer seems to be complex.
+
+88
+00:04:25,000 --> 00:04:27,050
+Investors often say that
+
+89
+00:04:27,050 --> 00:04:29,150
+they want entrepreneurs
+to develop,
+
+90
+00:04:29,150 --> 00:04:31,100
+and present business plans,
+
+91
+00:04:31,100 --> 00:04:33,560
+but many understand
+that this should not be
+
+92
+00:04:33,560 --> 00:04:38,275
+confused with predictions
+of the future.
+
+93
+00:04:38,275 --> 00:04:41,325
+How can you make
+sense of all this,
+
+94
+00:04:41,325 --> 00:04:44,415
+and especially what
+should you do now?
+
+95
+00:04:44,415 --> 00:04:47,840
+The answer is hidden in
+something that we have
+
+96
+00:04:47,840 --> 00:04:49,670
+learned that is fundamental
+
+97
+00:04:49,670 --> 00:04:51,320
+to the entrepreneurial approach.
+
+98
+00:04:51,320 --> 00:04:53,675
+You should consider
+a business plan
+
+99
+00:04:53,675 --> 00:04:56,869
+not as a tool to
+predict the future,
+
+100
+00:04:56,869 --> 00:04:59,480
+but rather to keep
+track of what you
+
+101
+00:04:59,480 --> 00:05:02,835
+are learning about
+your business model.
+
+102
+00:05:02,835 --> 00:05:07,465
+Whatever happens, the odds
+of your business surviving
+
+103
+00:05:07,465 --> 00:05:12,055
+depends on you having a
+business model that works.
+
+104
+00:05:12,055 --> 00:05:15,490
+In order to have a
+business model that works,
+
+105
+00:05:15,490 --> 00:05:18,025
+the way you create
+value should be
+
+106
+00:05:18,025 --> 00:05:21,610
+aligned with the way
+you deliver that value,
+
+107
+00:05:21,610 --> 00:05:24,670
+and your longer-term
+survival will depend on how
+
+108
+00:05:24,670 --> 00:05:28,390
+you will be able to
+capture that value.
+
+109
+00:05:28,390 --> 00:05:31,315
+Instead of seeing
+a business plan
+
+110
+00:05:31,315 --> 00:05:34,150
+as a tool to predict the future,
+
+111
+00:05:34,150 --> 00:05:38,005
+it seems to work better when
+you see it as a tool to
+
+112
+00:05:38,005 --> 00:05:43,060
+understand the present and
+to imagine the future.
+
+113
+00:05:43,060 --> 00:05:45,505
+It is your homework,
+
+114
+00:05:45,505 --> 00:05:48,010
+your journal that tracks
+
+115
+00:05:48,010 --> 00:05:50,500
+the evidence you collect
+about your opportunity,
+
+116
+00:05:50,500 --> 00:05:53,410
+and the next steps that you
+
+117
+00:05:53,410 --> 00:05:56,905
+have to take in order to
+understand it better.
+
+118
+00:05:56,905 --> 00:05:59,800
+In other words, given
+that entrepreneurship is
+
+119
+00:05:59,800 --> 00:06:02,229
+a search process
+that may require
+
+120
+00:06:02,229 --> 00:06:04,765
+you to change
+direction or pivot,
+
+121
+00:06:04,765 --> 00:06:07,600
+you should never consider
+your business plan as
+
+122
+00:06:07,600 --> 00:06:09,580
+the plan that you have to
+
+123
+00:06:09,580 --> 00:06:13,105
+write and then
+execute rigorously.
+
+124
+00:06:13,105 --> 00:06:18,070
+Rather, the business plan is
+continuously rewritten by
+
+125
+00:06:18,070 --> 00:06:20,065
+the actions you undertake to
+
+126
+00:06:20,065 --> 00:06:23,755
+understand the present
+and imagine the future.
+
+127
+00:06:23,755 --> 00:06:26,005
+It is maybe therefore,
+
+128
+00:06:26,005 --> 00:06:28,900
+that many people have started
+to move away from using
+
+129
+00:06:28,900 --> 00:06:31,750
+the term business plan
+
+130
+00:06:31,750 --> 00:06:35,020
+and speak about their
+business model,
+
+131
+00:06:35,020 --> 00:06:37,045
+their pitch deck, or
+
+132
+00:06:37,045 --> 00:06:41,840
+other terms so as to
+void the term plan.
+
+133
+00:06:42,270 --> 00:06:44,860
+You may ask yourself then,
+
+134
+00:06:44,860 --> 00:06:48,340
+okay, if it's not called
+the business plan,
+
+135
+00:06:48,340 --> 00:06:51,370
+but business model
+or pitch deck,
+
+136
+00:06:51,370 --> 00:06:54,025
+what do I put in that thing?
+
+137
+00:06:54,025 --> 00:06:57,100
+The answer is something
+we've already discussed.
+
+138
+00:06:57,100 --> 00:06:58,840
+They are the answers
+that help you
+
+139
+00:06:58,840 --> 00:07:01,585
+define your business model.
+
+140
+00:07:01,585 --> 00:07:06,700
+In short, a typical pitch
+deck looks as follows.
+
+141
+00:07:06,700 --> 00:07:11,785
+First, you describe your
+understanding of the need,
+
+142
+00:07:11,785 --> 00:07:15,550
+the desire, or the problem
+that you're addressing,
+
+143
+00:07:15,550 --> 00:07:18,610
+and for which type of customer.
+
+144
+00:07:18,610 --> 00:07:23,170
+What is particularly
+important here is to describe
+
+145
+00:07:23,170 --> 00:07:27,595
+the evidence you have for
+the existence of this need.
+
+146
+00:07:27,595 --> 00:07:31,540
+Not just high-level
+macro trends only,
+
+147
+00:07:31,540 --> 00:07:34,690
+but especially detailed evidence
+
+148
+00:07:34,690 --> 00:07:38,005
+of real people and
+organizations.
+
+149
+00:07:38,005 --> 00:07:43,180
+Use interviews or experiences
+of real people here,
+
+150
+00:07:43,180 --> 00:07:45,835
+and you also want to
+say something about
+
+151
+00:07:45,835 --> 00:07:47,440
+how many people or
+
+152
+00:07:47,440 --> 00:07:51,205
+organizations are
+experiencing that problem.
+
+153
+00:07:51,205 --> 00:07:54,850
+Second, what our
+customers currently
+
+154
+00:07:54,850 --> 00:07:58,345
+doing to address this
+need, desire, or problem?
+
+155
+00:07:58,345 --> 00:08:02,545
+Why are the current
+solutions unsatisfactory?
+
+156
+00:08:02,545 --> 00:08:06,430
+Then you describe what is
+
+157
+00:08:06,430 --> 00:08:09,820
+the solution that your
+company is going to offer,
+
+158
+00:08:09,820 --> 00:08:11,530
+how it is better,
+
+159
+00:08:11,530 --> 00:08:16,180
+and why it is a great time to
+develop this solution now?
+
+160
+00:08:16,180 --> 00:08:19,615
+Such a description
+requires you also to
+
+161
+00:08:19,615 --> 00:08:22,690
+understand and explain
+the competition
+
+162
+00:08:22,690 --> 00:08:25,615
+that is operating in your space.
+
+163
+00:08:25,615 --> 00:08:28,870
+Next step is to explain how
+
+164
+00:08:28,870 --> 00:08:31,675
+you plan to deliver
+the solution.
+
+165
+00:08:31,675 --> 00:08:34,840
+Think the product
+or your service,
+
+166
+00:08:34,840 --> 00:08:37,000
+what are your capabilities,
+
+167
+00:08:37,000 --> 00:08:40,555
+resources, or partners
+that you need?
+
+168
+00:08:40,555 --> 00:08:43,690
+An important part
+of this is to also
+
+169
+00:08:43,690 --> 00:08:46,870
+describe who is in your team.
+
+170
+00:08:46,870 --> 00:08:51,010
+Sometimes a description of
+who is in your team will be
+
+171
+00:08:51,010 --> 00:08:52,645
+the first thing that
+
+172
+00:08:52,645 --> 00:08:55,975
+investors would like to
+know about the venture.
+
+173
+00:08:55,975 --> 00:08:59,110
+Finally, you want to share
+
+174
+00:08:59,110 --> 00:09:03,325
+some insights about how
+you plan on making money.
+
+175
+00:09:03,325 --> 00:09:08,210
+How you balance your revenue
+and your cost models.
+
+176
+00:09:08,370 --> 00:09:11,770
+Whether it is for yourself or
+
+177
+00:09:11,770 --> 00:09:14,800
+for outside stakeholders,
+like investors,
+
+178
+00:09:14,800 --> 00:09:18,610
+you should always end a
+business plan, pitch deck,
+
+179
+00:09:18,610 --> 00:09:20,110
+or business model with
+
+180
+00:09:20,110 --> 00:09:23,095
+the description of what
+you still don't know.
+
+181
+00:09:23,095 --> 00:09:26,350
+What you're remaining
+hypotheses are and
+
+182
+00:09:26,350 --> 00:09:30,310
+what you will be doing
+next to address them.
+
+183
+00:09:30,310 --> 00:09:34,900
+Once again, a business plan
+is a living document that
+
+184
+00:09:34,900 --> 00:09:39,880
+wants to be rewritten with
+new insights all the time.
+
+185
+00:09:39,880 --> 00:09:42,550
+Knowing what you don't know
+
+186
+00:09:42,550 --> 00:09:45,520
+yet and what you will
+be doing about it
+
+187
+00:09:45,520 --> 00:09:49,750
+is perhaps the most
+important planning element
+
+188
+00:09:49,750 --> 00:09:52,165
+in the business plan.
+
+189
+00:09:52,165 --> 00:09:56,830
+Together, these questions
+are not rocket science,
+
+190
+00:09:56,830 --> 00:09:59,050
+but finding answers
+to them can be
+
+191
+00:09:59,050 --> 00:10:01,405
+extremely hard and painful,
+
+192
+00:10:01,405 --> 00:10:05,460
+it requires the iterative
+process of search
+
+193
+00:10:05,460 --> 00:10:10,890
+using some of the questions
+just mentioned. Good luck.

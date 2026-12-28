@@ -1,0 +1,111 @@
+What is a demand hypothesis? Where does it fit into this larger picture of
+operating a pipeline with hypothesis-driven
+development?How does doing this work improve the health of your pipeline
+and your outcomes? Let's take a look at that. Now,
+if you're just coming off, if you're doing the
+specialization, you're just coming off the hypothesis-driven
+development course, this will be a little
+bit of review, but then we're going
+to get into some nice new examples and some deeper explanation
+of practice. We have our product pipeline. We are in this area of continuous design,
+and we're asking, how do we improve the portion of features that we release that
+are valuable to the user, that sea level of engagement at or above our target,
+our intention? Often, instead of going through this whole pipeline and building much stuff and releasing it, we're trying to
+figure out how we can short circuit this
+to minimize waste. That's what we're after with testing demand hypothesis
+and the body of work around this comes from a book
+by Eric Ries called Lean Startup and now many
+other practitioners as well, it's really changed the way that we do innovation, do startups. Going into a little
+more detail here. The idea is that we have tested and define even before that a right
+problem hypothesis. We have a very specific
+user in mind that we can screen for with a screening
+question like Trent, the technician, and we have
+a job to be done hypothesis, a view of what is
+on Trent A list, and where's the tension between his existing jobs to be
+done that are important to him and the current
+alternatives, which is something
+that we can ascertain with qualitative interviews, but where we asked
+non-leading questions and we see what we tend to hear. Here, we transitioned into
+this idea of demand testing. We're asking, do we have a proposition that's
+better enough than the current
+alternatives at doing this job where we're going to get action on
+the part of the user. And the great thing
+about Lean Startup as it gives us some ways to do that without going through and building a whole
+big entire product. Now, one way to look at this, which I think is useful, is with BJ Fogg's Curve. BJ Fogg is a faculty member
+at Stanford Business School, and he has this curve that basically says there's
+a relationship between motivation or really framing
+it as demand and ability, which is just the
+opposite of usability. Ability is how
+easy is something, usability on a curve
+is how hard is it? Imagine a point up here. This is a cure for cancer, very difficult to deal with, but you're highly
+motivated to get it, and this is a stick of gum, and what this is
+telling us is that these two things are interrelated,
+but they're different. What is useful about
+that is thinking about how do we separate
+these things out so we don't confuse the
+issue while acknowledging that when we see out in the wild and our analytics
+field analytics, let's say users do
+or not do something. It's going to be
+a combination of demand or motivation
+and ability. However, in practice I will say teams tend to under test
+here and over test here, that's the practical results. With demand testing in this way, we're basically saying, okay, well we have an idea which is a, in our case that's a
+validated problem hypothesis, and we have a demand hypothesis which is just in simple terms of if we offer
+this app to Trent, the Technician, let's
+say, then he will use it and use it to
+order most of his parts. It's that simple, but just
+declaring that intention in that testable
+forum will take you a long way towards
+this practice, and then this is the
+interesting part, the MVP minimum viable product which you
+may have heard of, and is the idea is
+it's a vehicle to test demand, not 1.0. That's a big difference.
+[inaudible] is one thing. 1.0 and MVP are not
+the same thing in a way they're opposites because the whole idea with an MVP is, how do we test demand
+and validate or invalidate it without
+building a bunch of software. That's truly the practice, good practice that
+we're after with this. Here are a few archetypes
+of these MVPs. This isn't all the
+types of MVPs they are, and if you use other terms for something that sounds
+similar, it's fine. Words are faulty instruments, but these are worth doing. Smoke tests is your classic MVP. If we're thinking of making a car wash in app
+toss, California, we might run ads for
+users doing searches for car wash in that area and see if people click
+through on our car wash, and that allows us to test whether or not they're
+looking for an alternative. That gives us pretty
+good actionable evidence to take to the next step. I would say the inference
+value there is pretty high. The depth of observation, however, it's pretty low. Why someone clicked on that? Why someone didn't
+click on that? Really don't know a lot about. We know very little
+about that user. There's someone out
+there on the Internet. We don't really know much. This next pattern gives us
+a lot more observations. This is where we can create
+the user experience. At HVAC in a Hurry, this would be something like following the technicians around with a cell phone
+and just saying, Hey, if you need a part ordered, I'll just step out of the
+way and handle it for you. Get you the answer, get
+you the order done, and we just see what
+that experience is like. When do they need us to do that? What else are they
+doing at that time? What other questions
+come up in that process? This is a way of learning about the customer experience before
+we go off and build stuff, a very good idea, and it gives us excellent
+depth on observation. However, the inference
+valid is pretty low. This is really an
+improved a lot about demand because here we
+are with this person. If we ask them, Hey, would you like us
+to do this for you, then they'll probably
+just tell it yes, to avoid the
+awkwardness of unknown, we get a false positive. Finally, Wizard of Oz is
+a pattern where we build an interface that looks
+like a real thing, but then we're faking the
+interaction behind it. Form example, if we said, Hey, we're going to try to
+Text-based interface so technicians could text a bot, but it's really a real person. That's the wizard, and
+they're texting back. Technicians can take
+questions like, how much is this part and when can we get it and the text bot, the real person will
+text back to them. It's like demonstrating that
+in a concierge is we're presenting something
+to the user that looks like a real product. But it's not actually working as a wizard behind the
+scenes doing the work, and that's another good
+way to test for demand, or just at least understand the customer journey before we go out and
+actually build stuff. Those are the basics of what
+we mean by demand testing. How it fits into
+the larger picture of hypothesis-driven development when we need it and what good practice
+actually it looks like. Now, we're going
+to take a look at some specific examples of how to unpack that and actually run
+some of these experiments.

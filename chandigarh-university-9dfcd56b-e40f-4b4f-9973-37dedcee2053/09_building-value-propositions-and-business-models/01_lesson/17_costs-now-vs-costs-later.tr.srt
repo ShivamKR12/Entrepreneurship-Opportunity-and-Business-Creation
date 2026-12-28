@@ -1,0 +1,407 @@
+1
+00:00:01,170 --> 00:00:05,330
+Canvas maliyet yapısının bu son unsurunu ele alacağız.
+
+2
+00:00:05,330 --> 00:00:08,810
+Ve işte Testi Etkinleştir için nasıl görünebileceği.
+
+3
+00:00:08,810 --> 00:00:13,471
+Sınavları oluşturma konusunda bu değerlendirme gelişimine sahipler.
+
+4
+00:00:13,471 --> 00:00:16,969
+Ve bu ürün geliştirme
+
+5
+00:00:16,969 --> 00:00:19,090
+, kullanıcıların onları çalıştırmak için kullandıkları platformu oluşturuyor ve bunları yönetmek için kullanıyorlar.
+
+6
+00:00:19,090 --> 00:00:22,810
+Bunların her ikisi de sabit maliyetler olarak adlandırılır.
+
+7
+00:00:22,810 --> 00:00:27,650
+Yani nispeten sabittirler, yani başka bir müşteri
+
+8
+00:00:27,650 --> 00:00:29,890
+eklediklerinde, burada gerçekten çok fazla ek maliyete maruz kalmazlar.
+
+9
+00:00:31,310 --> 00:00:35,010
+Değişken bir maliyet, promosyon gibi,
+
+10
+00:00:35,010 --> 00:00:37,280
+özellikle ücretli medya kullanıyorlarsa,
+
+11
+00:00:37,280 --> 00:00:40,840
+özellikle tıklama başına ödeme ortamı kullanıyorlarsa, bu oldukça değişkendir.
+
+12
+00:00:40,840 --> 00:00:44,270
+Yani iki dolar daha harcayacağız, bir müşteri daha alacağız.
+
+13
+00:00:44,270 --> 00:00:46,370
+2 dolar daha harcıyoruz, bir müşteri daha alıyoruz.
+
+14
+00:00:46,370 --> 00:00:46,950
+Değişkendir.
+
+15
+00:00:46,950 --> 00:00:49,170
+Ürün geliştirme, biz inşa ettik,
+
+16
+00:00:49,170 --> 00:00:52,200
+şimdi mümkün olduğunca çok insan satmaya çalışalım.
+
+17
+00:00:52,200 --> 00:00:55,940
+Bu, maliyetlerinizle ilgili düşünülmesi gereken bariz bir temel şeydir.
+
+18
+00:00:57,420 --> 00:01:00,890
+Bu genel ve idari genellikle sabit maliyetlerdir.
+
+19
+00:01:00,890 --> 00:01:03,348
+Bu muhasebe ve İK gibidir,
+
+20
+00:01:03,348 --> 00:01:07,359
+bunun gibi şeyler bir şirketi yönetmenin bir parçasıdır.
+
+21
+00:01:07,359 --> 00:01:09,718
+Demek istediğim, şirketinizin ne kadar büyük olduğu konusunda biraz
+
+22
+00:01:09,718 --> 00:01:10,870
+değişkenler, ancak nispeten sabitler.
+
+23
+00:01:12,020 --> 00:01:16,059
+Destek, buraya koymadığım başka bir şey.
+
+24
+00:01:16,059 --> 00:01:20,996
+Ve belki danışmanlık veya herhangi bir işe alım, elle yaptıkları şeyler.
+
+25
+00:01:20,996 --> 00:01:21,700
+Ne olduklarını düşünüyorsun?
+
+26
+00:01:23,090 --> 00:01:26,990
+Değişken diyebilirim çünkü kaç
+
+27
+00:01:26,990 --> 00:01:27,900
+müşteriye sahip oldukları ile oldukça doğrudan ilişkilidirler.
+
+28
+00:01:27,900 --> 00:01:29,290
+Daha fazla müşteri, daha fazla destek,
+
+29
+00:01:29,290 --> 00:01:32,010
+daha fazla işe alım yardımı, daha az müşteri ve daha az müşteri.
+
+30
+00:01:32,010 --> 00:01:36,200
+Yani bunu ve bunların gelirle nasıl ilişkili olduğunu düşünmek istiyorsunuz.
+
+31
+00:01:36,200 --> 00:01:38,500
+Asıl önemli olan da bu.
+
+32
+00:01:40,383 --> 00:01:44,713
+Bunun için geri dönmek için iyi bir lens, bu üç tür temel büyüme motoru olabilir.
+
+33
+00:01:44,713 --> 00:01:47,774
+Bu nedenle,
+
+34
+00:01:47,774 --> 00:01:50,910
+gelirlerimizin maliyetlerimizle eşleşmesi için nasıl ihtiyacımız olduğunu düşünmenin iyi bir yolu.
+
+35
+00:01:50,910 --> 00:01:57,430
+Ödenmişse, o zaman gerçekten
+
+36
+00:01:57,430 --> 00:02:02,470
+ana gelir kaynağı olan promosyon ve abonelik gelirini artırma arasındaki ilişkiye bakıyoruz.
+
+37
+00:02:02,470 --> 00:02:05,380
+Platformlarında
+
+38
+00:02:05,380 --> 00:02:08,040
+başka şeyler veya reklamlar satarlarsa belki de tavsiye ücreti alabileceklerini varsaydılar.
+
+39
+00:02:08,040 --> 00:02:10,600
+Ancak bu şu anda odaklandıkları bir şey değil
+
+40
+00:02:10,600 --> 00:02:13,380
+çünkü temel ürün pazarına uygun olmasıyla hiçbir ilgisi yok.
+
+41
+00:02:13,380 --> 00:02:17,040
+Ve iş modelleriyle ilgisi olduğu bile belli değil.
+
+42
+00:02:17,040 --> 00:02:18,750
+Ücretli motor, gerçekten,
+
+43
+00:02:18,750 --> 00:02:21,640
+bu iki şey arasındaki ilişkiye bakıyoruz.
+
+44
+00:02:21,640 --> 00:02:25,370
+Yeni bir müşteri edinme maliyetimiz,
+
+45
+00:02:25,370 --> 00:02:28,570
+o müşteriden ne kadar kazandığımızın yaşam boyu değerinden daha mı düşük?
+
+46
+00:02:30,130 --> 00:02:35,384
+Motor yapışkansa, gerçekten baktığımız şey bu ömür boyu değer ve işleri ele alış
+
+47
+00:02:35,384 --> 00:02:38,875
+şeklimizle nasıl ilişkili olduğudur.
+
+48
+00:02:38,875 --> 00:02:42,593
+Müşteri yolculuğunda meydana
+
+49
+00:02:42,593 --> 00:02:46,144
+gelen ve desteğe fazladan para harcamak zorunda kalabileceğimiz,
+
+50
+00:02:46,144 --> 00:02:51,560
+hatta bir tür proaktif danışmanlık ve bunun gibi değişken olan şeyler gibi.
+
+51
+00:02:51,560 --> 00:02:54,294
+Ve bu gerçekten işe yarıyor mu?
+
+52
+00:02:54,294 --> 00:02:57,893
+Etkin olmadığını gördüğümüz bir müşteriyi arar ve onlara sevgiyi gösterir ve
+
+53
+00:02:57,893 --> 00:03:01,553
+onlara sorarsak, hey, platformu kullanmanıza yardımcı olabilir miyiz, neler oluyor,
+
+54
+00:03:01,553 --> 00:03:04,440
+onlara onları rahatsız eden bir e-posta göndermek yerine.
+
+55
+00:03:04,440 --> 00:03:08,540
+Bu daha fazla aktiviteye ve daha büyük bir yaşam boyu değere yol açar mı, değil mi?
+
+56
+00:03:08,540 --> 00:03:13,198
+Bunlar test etmek ve testlerimize odaklanmak isteyebileceğimiz türden şeyler.
+
+57
+00:03:13,198 --> 00:03:17,640
+Ve viral, bu müşteri yolculuğuna gerçekten bakıyoruz ve
+
+58
+00:03:17,640 --> 00:03:20,740
+tanıtım çalışmalarımız biraz daha sabit olacak.
+
+59
+00:03:20,740 --> 00:03:24,300
+Çünkü yapmaya çalıştığımız şey, müşteri yolculuğunu muhtemelen
+
+60
+00:03:24,300 --> 00:03:29,810
+çevrimiçi olarak organize etmektir, böylece müşteriler,
+
+61
+00:03:29,810 --> 00:03:34,450
+platformları organik olarak paylaşma ve konuşma ve gelir sağlama eğilimlerini artıran deneyler yapıyoruz.
+
+62
+00:03:34,450 --> 00:03:38,810
+Bu nedenle,
+
+63
+00:03:38,810 --> 00:03:42,490
+temelde bir altyapı şirketi olduğumuz ve
+
+64
+00:03:42,490 --> 00:03:46,030
+en azından Enable Quizzes'in durumunda, bunu güçlendirmeye çalışan nispeten sabit bir müşteri yolculuğumuz olduğu için belki daha fazla sabit maliyete sahip olacağız.
+
+65
+00:03:46,030 --> 00:03:50,356
+Maliyetler hakkında düşündüğünüz gibi, dikkate
+
+66
+00:03:50,356 --> 00:03:55,196
+alacağım başka bir şey de, ve maliyetlerin kontrolden çıktığı bir yer, özellikle olgun şirketlerde,
+
+67
+00:03:55,196 --> 00:03:59,621
+yeni bir şey inşa ediyorsak ve bunun yenilikçi olduğunu bilmiyorsak.
+
+68
+00:03:59,621 --> 00:04:02,070
+Yani tanım gereği, işe yarayıp yaramayacağını bilmiyoruz.
+
+69
+00:04:02,070 --> 00:04:07,230
+Maliyetleri çevrelerindeki belirsizliği en aza indirecek şekilde mi düşünüyoruz?
+
+70
+00:04:07,230 --> 00:04:12,290
+Örneğin, konuşan bir bisiklet pusulası inşa edeceksek,
+
+71
+00:04:12,290 --> 00:04:16,940
+buna ölçek dostu miras diyeceğim, bunu nasıl yapacağımıza dair, uzun bir plan
+
+72
+00:04:16,940 --> 00:04:21,880
+yazıyoruz, ona bütçe ayırıyoruz, maliyetleri olabildiğince düşük alıyoruz.
+
+73
+00:04:21,880 --> 00:04:26,890
+Paketliyoruz ve büyük ölçüde ölçeklenebilir dağıtım konusunda endişeleniyoruz.
+
+74
+00:04:26,890 --> 00:04:28,810
+Belki odak gruplarımız vardır.
+
+75
+00:04:28,810 --> 00:04:32,190
+Ve sonra, başarılı olmasını umuyoruz.
+
+76
+00:04:32,190 --> 00:04:36,740
+Ancak, özellikle günümüzün aşırı rekabetçi hızlı hareket eden ortamında herhangi bir yeni ürün, bireysel olarak
+
+77
+00:04:36,740 --> 00:04:40,360
+yalnızca ılımlı bir başarı oranına sahiptir.
+
+78
+00:04:40,360 --> 00:04:44,400
+Oysa daha inovasyon dostu yaklaşım, dışarı çıkıp
+
+79
+00:04:44,400 --> 00:04:47,970
+kişileri ve sorun senaryolarını gözlemliyoruz, ve bundan yeni başlıyoruz.
+
+80
+00:04:47,970 --> 00:04:49,396
+Bu şeyleri öğreniyoruz.
+
+81
+00:04:49,396 --> 00:04:51,738
+A listelerinde gerçekte ne olduğunu ve
+
+82
+00:04:51,738 --> 00:04:55,050
+zayıf bir alternatifi olan önemli bir sorun görüp görmediğimizi öğreniyoruz.
+
+83
+00:04:55,050 --> 00:04:56,093
+Bu durumda,
+
+84
+00:04:56,093 --> 00:05:00,930
+müşterinin gerçekten meşgul olup olmadığını test etmek için bir ürün proxy'si kullanırız.
+
+85
+00:05:00,930 --> 00:05:06,080
+Örneğin, konuşan bisiklet pusulasıyla, belki telefon
+
+86
+00:05:06,080 --> 00:05:10,065
+görüşmesi yaptığımız bir telefonu veririz ve konum takibini açarız, bir bisikletçiye.
+
+87
+00:05:10,065 --> 00:05:14,190
+Ve onları takip edebiliriz ve ihtiyaç duyduklarında onlara sözlü rehberlik ederiz,
+
+88
+00:05:14,190 --> 00:05:15,130
+seyahate çıkarken.
+
+89
+00:05:15,130 --> 00:05:17,940
+Ve bunu beğenip beğenmediklerini görüyoruz, umursuyorlar.
+
+90
+00:05:17,940 --> 00:05:21,761
+Çılgınca pratik değil, hiç ölçeklenebilir değil, herhangi bir şekilde, ama
+
+91
+00:05:21,761 --> 00:05:23,472
+çok yenilik dostu.
+
+92
+00:05:23,472 --> 00:05:27,017
+çünkü potansiyel olarak tüm
+
+93
+00:05:27,017 --> 00:05:29,690
+bunları yapmak ve satmayan bir şey elde etmek için çok fazla para harcamamamıza yardımcı oluyor.
+
+94
+00:05:30,940 --> 00:05:35,730
+Ve sonra inovasyon dostu ortamda,
+
+95
+00:05:35,730 --> 00:05:39,850
+müşteriden gördüğümüz kanıtlara dayanarak bu şeyin gelişimimizi yinelemeli olarak ölçeklendiriyoruz.
+
+96
+00:05:39,850 --> 00:05:43,740
+Ve bu,
+
+97
+00:05:43,740 --> 00:05:45,350
+maliyetleri en aza indirmenize yardımcı olacak bir tür makroskopik yaklaşım sorunudur.
+
+98
+00:05:45,350 --> 00:05:48,180
+Ve eğer
+
+99
+00:05:48,180 --> 00:05:52,950
+iş modeli inovasyon projeniz dışarı çıkıp
+
+100
+00:05:52,950 --> 00:05:56,850
+yeni bir şey yapmak ve işi bu şekilde yeniden düşünmekle ilgiliyse bunu düşüneceğimden emin olurum.
+
+101
+00:05:56,850 --> 00:06:00,177
+Yani bunlar maliyetler, nereye odaklanacağınız, nelere dikkat etmeniz gerektiği,
+
+102
+00:06:00,177 --> 00:06:01,493
+kendinize sormanız gereken sorular hakkında bazı fikirler.

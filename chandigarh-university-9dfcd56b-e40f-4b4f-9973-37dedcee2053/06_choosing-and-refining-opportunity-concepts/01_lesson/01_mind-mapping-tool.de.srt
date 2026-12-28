@@ -1,0 +1,801 @@
+1
+00:00:02,170 --> 00:00:06,120
+Wir haben ein weiteres Video über die Mind-Mapping Technik. 
+
+2
+00:00:06,120 --> 00:00:10,300
+Es wurde von unserer Darton Professorin Marian Moore für Euch vorbereitet.
+
+3
+00:00:10,300 --> 00:00:11,910
+ Lasst uns kurz eine Minute Zeit nehmen um es anzuschauen. 
+
+4
+00:00:19,340 --> 00:00:21,290
+Hi. Ich bin Marian Moore.
+
+5
+00:00:21,290 --> 00:00:23,902
+Ich bin eine Marketing-Professorin hier in Darton and eine Kollegin von Jean.
+
+6
+00:00:23,902 --> 00:00:24,080
+(unhörbar)
+
+7
+00:00:24,080 --> 00:00:26,490
+Ich werden heute mit Euch über 
+
+8
+00:00:26,490 --> 00:00:29,620
+ein Design-Tool namens Mind-Mapping sprechen.
+
+9
+00:00:29,620 --> 00:00:33,264
+Mind-Mapping ist eines der mächtigsten Werkzeuge im Werkzeugkasten eines Design Thinkers.
+
+10
+00:00:33,264 --> 00:00:34,480
+Es wird verwendet, um nach Mustern zu suchen, es wird genutzt 
+
+11
+00:00:35,700 --> 00:00:39,970
+um Erkenntnisse zu erhalten, die zu einer kreativeren Lösung für Eure Design-Aufgabe führen. 
+
+12
+00:00:39,970 --> 00:00:42,400
+In der ersten Phase des Design-Thinking-Prozesses
+
+13
+00:00:42,400 --> 00:00:44,420
+werfen wir einen Blick auf die aktuelle Gegebenheit.
+
+14
+00:00:44,420 --> 00:00:45,940
+Auf das, was ist.
+
+15
+00:00:45,940 --> 00:00:49,080
+Dabei sammeln wir eine große Menge an Daten
+
+16
+00:00:49,080 --> 00:00:52,490
+Bevor wir in die nächste ("Was-wäre-wenn"-)Phase übergehen,
+
+17
+00:00:52,490 --> 00:00:56,890
+müssen wir all diese Daten in Information und Erkenntnisse zusammenfassen, die einfach kommuniziert werden können.
+
+18
+00:00:57,910 --> 00:00:59,910
+Genau das ist es, was Mind-Mapping so gut hinbekommt.
+
+19
+00:01:01,570 --> 00:01:03,110
+In Darton verwenden wir Mind-Mapping mit 
+
+20
+00:01:03,110 --> 00:01:07,535
+leitenden Angestellten, Studenten, Stahl-Herstellern, Pädagogen, Vertriebspersonen, dies sind
+
+21
+00:01:07,535 --> 00:01:10,960
+Non-Profit-Unternehmen, staatliche Agenturen, Verbrauchsgüter-Unternehmen, 
+
+22
+00:01:10,960 --> 00:01:13,440
+und alle werden die Macht des Mind-Mapping bestätigen.
+
+23
+00:01:15,000 --> 00:01:16,200
+Hier ist die formale Definition:
+
+24
+00:01:17,230 --> 00:01:20,980
+Mind-Mapping ist die Suche nach Mustern and Erkenntnissen in einer großen Menge an Daten, 
+
+25
+00:01:20,980 --> 00:01:22,460
+an Daten, die Du während der Exploration der aktuellen Gegebenheit 
+
+26
+00:01:22,460 --> 00:01:25,650
+gesammelt hast.
+
+27
+00:01:25,650 --> 00:01:30,090
+Das Ziel ist es Kriterien zu für die "Was-wäre-wenn-"Phase zur Ideen Generierung zu erstellen.
+
+28
+00:01:30,090 --> 00:01:31,440
+Welche als nächstes kommt.
+
+29
+00:01:31,440 --> 00:01:35,520
+Diese Phase ist entscheidend im Design-Thinking-Prozess.
+
+30
+00:01:35,520 --> 00:01:38,460
+Mind-Mapping bietet ein Segway vom "Was ist" zum "Was-wäre-wenn".
+
+31
+00:01:39,490 --> 00:01:40,070
+Mind-Mapping
+
+32
+00:01:40,070 --> 00:01:43,590
+ist eine charmante Alternative zu dem gewaltigen Report, den wir andernfalls 
+
+33
+00:01:43,590 --> 00:01:47,259
+geschrieben hätten, um zusammenzufassen und in Prosa, Diagrammen und Tabellen zu kommunizieren.
+
+34
+00:01:48,280 --> 00:01:49,410
+Alles was Euer Team aufdedeckt hat.
+
+35
+00:01:51,050 --> 00:01:54,320
+Und wir müssten hoffen, dass irgendwer den gigantischen Report liest, den wir generiert haben.
+
+36
+00:01:55,450 --> 00:01:58,080
+Mind-Mapping ist viel intuitiver. Es ist kreativer.
+
+37
+00:01:58,080 --> 00:01:59,940
+Es ist viel visueller und wesentlich charmanter.
+
+38
+00:02:02,230 --> 00:02:04,730
+David Kelley, der Gründer von IDEO hat gesagt: Wenn ich 
+
+39
+00:02:04,730 --> 00:02:07,340
+etwas analytisches machen möchte, dann mache ich eine Liste.
+
+40
+00:02:07,340 --> 00:02:11,590
+Wenn ich versuche etwas kreatives zu machen, dann erstelle ich eine Mind-Map.
+
+41
+00:02:11,590 --> 00:02:13,280
+Vor diesem Hintergrund, lasst uns klarstellen was wir 
+
+42
+00:02:13,280 --> 00:02:15,905
+nicht meinen in Bezug auf Mind-Mapping und den Design-Thinking-Prozess.
+
+43
+00:02:17,820 --> 00:02:19,730
+Ihr seid vermutlich vertraut mit einer Mind-Map.
+
+44
+00:02:19,730 --> 00:02:22,000
+Ihr seid vermutlich vertraut mit einer, die so ähnlich aussieht wie diese hier.
+
+45
+00:02:23,430 --> 00:02:24,800
+Dies ist eine, die Ich gezeichnet habe 
+
+46
+00:02:24,800 --> 00:02:27,584
+um meinen Kollegen an der Fakultät zu zeigen, wie die Marketing Konzepte und Arbeitsrahmen
+
+47
+00:02:27,584 --> 00:02:31,390
+bei der Abdeckung des Weiterbildungsprogramms für leitende Angestellte zusammenpassen.
+
+48
+00:02:31,390 --> 00:02:34,030
+Sie zeigt, welche Konzepte am wichtigsten sind.
+
+49
+00:02:34,030 --> 00:02:36,870
+Welche Konzepte mit welchen verbunden sind.
+
+50
+00:02:36,870 --> 00:02:37,680
+Es ist sehr bildlich.
+
+51
+00:02:38,750 --> 00:02:41,610
+Nimm aber bitte zur Kenntniss, dass dies eine Repräsentation meiner Gedanken ist,
+
+52
+00:02:41,610 --> 00:02:43,770
+nur ich war am Prozess der Erstellung beteiligt.
+
+53
+00:02:46,440 --> 00:02:49,130
+Im Design-Thinking nutzen wir den Mind-Mapping-Prozess
+
+54
+00:02:49,130 --> 00:02:52,210
+um die Gedanken unserer Kunden zu erfassen und abzubilden.
+
+55
+00:02:52,210 --> 00:02:55,390
+Das sind die Gedanken unserer Kunden.
+
+56
+00:02:55,390 --> 00:02:57,570
+Wir beziehen unsere Kollegen mit ein, um
+die Entwicklung einer gemeinsamen
+
+57
+00:02:57,570 --> 00:03:01,090
+Gedankenwelt unter ihnen in Bezug auf die aktuelle
+ Realität einer Design-Herausforderung zu befördern.
+
+58
+00:03:02,810 --> 00:03:05,350
+Durch die Gedanken-Kartierung extrahieren wir Bedeutung
+aus Daten
+
+59
+00:03:05,350 --> 00:03:08,340
+auf eine Weise, die Muster und Einsichten auftauchen läßt.
+
+60
+00:03:08,340 --> 00:03:12,270
+Muster und Einsichten, die wir sonst verpasst hätten, wenn wir Einzelstücke
+
+61
+00:03:12,270 --> 00:03:14,590
+aus den Daten ausgewählt hätten, um diesen Bericht zu generieren, den ich erwähnt habe.
+
+62
+00:03:16,030 --> 00:03:19,420
+Das Endergebnis wird ähnlich aussehen wie die
+Gedankenkarte auf der vorherigen Folie.
+
+63
+00:03:19,420 --> 00:03:22,000
+Aber der Design-Thinking-Prozess, der
+
+64
+00:03:22,000 --> 00:03:25,739
+diese Karte erzeugt, wendet sich bewusst an viele Betroffene.
+
+65
+00:03:28,470 --> 00:03:32,880
+Jetzt lassen Sie uns den kreativen und intuitiven Verarbeitungsprozess von Mind-Mapping anschauen.
+
+66
+00:03:32,880 --> 00:03:34,960
+Denken Sie aber daran, dass wir nicht an dieser Stelle noch nicht auf der Suche nach einer
+Antwort auf
+
+67
+00:03:34,960 --> 00:03:38,270
+unsere Designaufgabe oder auch
+auf mögliche Antworten sind.
+
+68
+00:03:38,270 --> 00:03:39,460
+Wir sind noch in der Phase, "was ist".
+
+69
+00:03:40,550 --> 00:03:45,370
+Der Übergang von dem, "was ist", zu "was wäre, wenn", sind
+Designkriterien, kein Design.
+
+70
+00:03:47,210 --> 00:03:49,870
+In ihrem Buch "Designing for Growth"
+ haben Jeanne Liedtka und Tim
+
+71
+00:03:49,870 --> 00:03:53,490
+Ogilvie den Mind-Mapping-Prozess Schritt für Schritt beschrieben.
+
+72
+00:03:53,490 --> 00:03:58,220
+Sie benutzten die Metapher eines Hofverkaufs oder
+einer Kunstgalerie für die ersten Schritte.
+
+73
+00:03:58,220 --> 00:03:59,670
+Die Idee ist, dass Sie eine Menge von
+
+74
+00:03:59,670 --> 00:04:02,310
+Sachen haben, und dass Sie diese anderen Leuten präsentieren wollen.
+
+75
+00:04:02,310 --> 00:04:05,680
+Und ein Hofverkauf oder eine Kunstgalerie sind ein
+tolle Art und Weise, dies zu tun.
+
+76
+00:04:05,680 --> 00:04:06,450
+Trauen Sie ihnen.
+
+77
+00:04:06,450 --> 00:04:07,770
+Es funktioniert.
+
+78
+00:04:07,770 --> 00:04:11,130
+Ich werde die Schritte schnell identifizieren, und dann
+ werden wir einige davon näher behandeln.
+
+79
+00:04:12,510 --> 00:04:14,510
+Schritt eins ist zu entscheiden, den Hofverkauf abzuhalten.
+
+80
+00:04:15,570 --> 00:04:18,600
+Dann laden Sie einige Einkäufer oder
+Galeriebesucher dazu ein, am Verkauf teilzunehmen oder
+
+81
+00:04:18,600 --> 00:04:19,770
+sich die Galerie anzuschauen.
+
+82
+00:04:19,770 --> 00:04:21,610
+Sie bieten Führungen durch den Verkauf oder
+die Galerie an,
+
+83
+00:04:21,610 --> 00:04:24,040
+lassen Sie Ihre Gäste in ihrem eigenen Tempo herumwandern.
+
+84
+00:04:24,040 --> 00:04:26,020
+Sie suchen sich das aus, was Sie anspricht.
+
+85
+00:04:26,020 --> 00:04:27,930
+Ihre Gäste können sich in Teams zusammenfinden, um zu diskutieren, was
+
+86
+00:04:27,930 --> 00:04:29,830
+sie angesprochen hat, und ähnliche Artikel zusammenzustellen.
+
+87
+00:04:31,160 --> 00:04:34,760
+Dann identifiziert das Team die erhaltenen Einsichten, um sie in Designkriterien zu übersetzen.
+
+88
+00:04:37,440 --> 00:04:40,660
+Also habe ich viele Artikel für Ihren Hofverkauf
+oder Ihre Galerie.
+
+89
+00:04:40,660 --> 00:04:43,040
+Sie haben Informationen, die Ihr Team aus vielen Quellen gesammelt hat,
+
+90
+00:04:43,040 --> 00:04:46,350
+um die aktuelle Realität ans Licht zu bringen.
+
+91
+00:04:46,350 --> 00:04:48,365
+Vielleicht haben Sie ein paar Kundentagebücher,
+
+92
+00:04:48,365 --> 00:04:51,240
+vielleicht haben Sie ein paar Ergebnisse von ethnografischen Interviews.
+
+93
+00:04:52,470 --> 00:04:54,760
+Vielleicht haben Sie einige formale quantitative Daten, tatsächlich werden Sie
+
+94
+00:04:54,760 --> 00:04:59,010
+wahrscheinlich sehr viele formale quantitative Daten, Diagramme, Grafiken usw. haben.
+
+95
+00:04:59,010 --> 00:05:02,510
+Vielleicht haben Sie sogar ein paar wirklich kreative
+Ergebnisse, die Ihre Verbraucher erzeugt haben,
+
+96
+00:05:02,510 --> 00:05:03,900
+indem sie diese Projektionstechniken benutzt haben.
+
+97
+00:05:06,070 --> 00:05:08,650
+Finden Sie einen Raum, einen Konferenzraum, einen Saal,
+
+98
+00:05:08,650 --> 00:05:12,340
+eine Cafeteria, irgendeinen Raum, der es Menschen erlaubt, gemütlich herumzuwandern.
+
+99
+00:05:13,470 --> 00:05:17,630
+Machen Sie große Plakate, vergrößern Sie die Bilder,
+breiten Sie das Zeug aus, so
+
+100
+00:05:17,630 --> 00:05:20,050
+dass die Leute alles ansehen können, wenn sie durch die Galerie gehen.
+
+101
+00:05:21,690 --> 00:05:22,980
+Sie können die
+
+102
+00:05:22,980 --> 00:05:25,600
+Stücke systematisch sortieren oder auch nicht, wenn Sie die Galerie aufstellen, was wirklich eine
+
+103
+00:05:25,600 --> 00:05:27,720
+tolle Übung für Sie und Ihr Team ist, wenn Sie
+
+104
+00:05:27,720 --> 00:05:29,859
+die riesige Masse von Daten systematisch sortieren, die
+Sie haben.
+
+105
+00:05:32,740 --> 00:05:36,130
+Dann versammeln Sie eine Gruppe von Einkäufern oder
+Galeriegängern.
+
+106
+00:05:36,130 --> 00:05:38,700
+Das sollten Menschen sein, die Stakeholder sind, Personen, die
+
+107
+00:05:38,700 --> 00:05:42,390
+Interesse an der Designaufgabe oder
+dem Problem haben, das Sie lösen wollen.
+
+108
+00:05:43,620 --> 00:05:46,920
+Sagen Sie ihnen, dass Sie ihre Intuition für eine
+Tag oder auch nur einen Nachmittag brauchen.
+
+109
+00:05:48,200 --> 00:05:49,780
+Sie sollten mindestens zehn Personen haben, aber
+Sie können
+
+110
+00:05:49,780 --> 00:05:52,000
+bis zu 50 nehmen, je nachdem, wieviel Platz
+Sie haben.
+
+111
+00:05:53,250 --> 00:05:55,010
+Übrigens: Mind Mapping ist eine großartige
+
+112
+00:05:55,010 --> 00:05:58,330
+Methode, um die Organisation hin zu einem gemeinsamen Verständnis
+
+113
+00:05:58,330 --> 00:05:59,990
+der aktuellen Realität zu führen.
+
+114
+00:05:59,990 --> 00:06:02,778
+Dies kann eine große Hilfe sein, wenn Sie voranschreiten
+im Designprozess.
+
+115
+00:06:02,778 --> 00:06:09,330
+Rüsten Sie jeden Galeriebesucher mit einer Schreibunterlage aus,
+ einem dicken Markierstift
+
+116
+00:06:09,330 --> 00:06:12,140
+und einem Packen mittelgroßer selbstklebender Notizzettel.
+
+117
+00:06:12,140 --> 00:06:13,600
+Bitten Sie sie, auf eigene Faust in der Galerie herumzustöbern
+
+118
+00:06:13,600 --> 00:06:16,450
+dabei miteinander zu reden
+ oder auch nicht miteinander zu reden.
+
+119
+00:06:16,450 --> 00:06:18,140
+Bitten Sie sie, die guten Sachen auszuwählen.
+
+120
+00:06:19,540 --> 00:06:23,440
+Das heißt, bitten Sie sie, auf einem separaten
+selbstklebenden Notizzettel jeden Gegenstand zu notieren, von dem sie
+
+121
+00:06:23,440 --> 00:06:25,410
+glauben, dass er neue Ideen hervorbringen könnte.
+
+122
+00:06:26,820 --> 00:06:29,220
+Stellen Sie jetzt sicher, dass Sie sie an die Design-Herausforderung erinnert haben,
+
+123
+00:06:29,220 --> 00:06:31,590
+so dass sie an diese denken, wenn sie sich umschauen.
+
+124
+00:06:32,990 --> 00:06:36,730
+Bitten Sie sie, zu notieren, was passt, ebenso wie das, was nicht passt.
+
+125
+00:06:36,730 --> 00:06:39,350
+Manchmal ist das gute Zeug das, was wie ein Ausreißer zu sein scheint.
+
+126
+00:06:41,150 --> 00:06:42,810
+Planen Sie mindestens 30 Minuten für diesen Schritt ein.
+
+127
+00:06:44,570 --> 00:06:46,560
+Nachdem die Teilnehmer sich die Galerie angeschaut haben,
+
+128
+00:06:46,560 --> 00:06:48,960
+bitten Sie sie, in den Werkstattraum zurückzukehren,
+
+129
+00:06:48,960 --> 00:06:52,060
+und sich an Tischen in Gruppen von je fünf bis sechs Teilnehmern aufzuteilen.
+
+130
+00:06:53,510 --> 00:06:56,630
+Bevor sie anfangen, ihre guten Dinge zu teilen, geben Sie ihnen etwa zehn Minuten,
+
+131
+00:06:56,630 --> 00:06:58,190
+um ihre eigenen selbstklebenden Notizzettel durchzusehen und sie in
+
+132
+00:06:58,190 --> 00:07:00,290
+themenzentrierte Cluster auf ihren
+Klemmbrettern zu regroupieren.
+
+133
+00:07:01,800 --> 00:07:03,480
+Dann beginnt das Teilen.
+
+134
+00:07:03,480 --> 00:07:05,740
+Lassen Sie ein Mitglied des Teams mit dem Teilen des Themas anfangen,
+
+135
+00:07:05,740 --> 00:07:08,990
+indem es seine oder ihre selbstklebenden Notizzettel betreffend dieses Themas vorstellt.
+
+136
+00:07:08,990 --> 00:07:11,690
+Hängen Sie diese auf ein großes Schaumkernbrett, an die Mauer
+
+137
+00:07:11,690 --> 00:07:15,050
+oder wohin auch immer, damit das ganze Team sie sehen kann.
+
+138
+00:07:15,050 --> 00:07:19,750
+Dann fügt ein anderes Teammitglied seine selbstklebenden Notizzettel hinzu, die mit diesem gleichen Thema verbunden sind.
+
+139
+00:07:19,750 --> 00:07:22,390
+Das nächste Teammitglied tut das Gleiche.
+
+140
+00:07:22,390 --> 00:07:25,080
+Dann soll ein zweites Teammitglied ein anderes Thema vorschlagen, und
+
+141
+00:07:25,080 --> 00:07:28,270
+so weiter, bis alle selbstklebenden Notizzettel an dem Anschlagsbrett sind.
+
+142
+00:07:28,270 --> 00:07:30,250
+Ja.
+Auch die Ausreißer werden an das Brett gehängt
+
+143
+00:07:30,250 --> 00:07:33,250
+Kleben Sie diese an den Rand.
+Sie können sich später weiter hinein einarbeiten.
+
+144
+00:07:33,250 --> 00:07:37,090
+Und sie könnten als Inspiration auf eine Weise wirken, wie Sie dies nicht erwartet haben.
+
+145
+00:07:37,090 --> 00:07:38,439
+Ignorieren Sie die Ausreißer nicht.
+
+146
+00:07:40,810 --> 00:07:42,780
+Jetzt kommt der große Gewinn.
+
+147
+00:07:42,780 --> 00:07:46,160
+Die Identifizierung der Einsichten, die jeder Cluster aufzeigt.
+
+148
+00:07:47,230 --> 00:07:49,650
+Dies ist auch einer der härtesten Teile des Prozesses.
+
+149
+00:07:51,170 --> 00:07:55,750
+Ihre Teilnehmer müssen von einem
+Thema, das wohl mehr wie
+
+150
+00:07:55,750 --> 00:08:01,180
+ein Etikett gewirkt hat, zum Beispiel Schuld oder keine Zeit,
+was leicht zu finden ist,
+
+151
+00:08:01,180 --> 00:08:03,080
+zu einer Aussage über eine Einsicht kommen.
+
+152
+00:08:03,080 --> 00:08:05,080
+Eine Aussage über eine Einsicht ist mehr als nur ein Wort.
+
+153
+00:08:07,030 --> 00:08:09,160
+Ihre Teilnehmer haben Beobachtungen gemacht.
+
+154
+00:08:09,160 --> 00:08:11,760
+Jetzt müssen sie diese Beobachtungen in
+Einsichten umwandeln.
+
+155
+00:08:11,760 --> 00:08:15,240
+Sie müssen aufdecken, was diese
+Beobachtungen bedeuten.
+
+156
+00:08:17,150 --> 00:08:20,170
+Eine gute Möglichkeit, dies zu beginnen, ist zu fragen,
+"Na und?".
+
+157
+00:08:20,170 --> 00:08:21,839
+Vielleicht müssen Sie "na und?" mehrmals fragen.
+
+158
+00:08:22,870 --> 00:08:25,830
+Machen Sie damit weiter, bis aussagekräftige Aussagen über Einsichten entstehen.
+
+159
+00:08:28,190 --> 00:08:33,070
+Zum Beispiel, wird aus Schuld, dass Menschen das Nachdenken über ihre Gesundheit vermeiden, weil
+
+160
+00:08:33,070 --> 00:08:35,910
+es sie ungut fühlen lässt, die Realisierung, dass sie wirklich in der Verantwortung sind.
+
+161
+00:08:37,010 --> 00:08:39,410
+Keine Zeit wird dazu, dass die Leute nicht erkennen können,
+
+162
+00:08:39,410 --> 00:08:41,599
+wie sie eine Übungsroutine in ihr Alltagsleben integrieren können.
+
+163
+00:08:42,860 --> 00:08:45,090
+Schreiben Sie die Aussagen über Einsichten auf große
+selbstklebende Notizzettel, und
+
+164
+00:08:45,090 --> 00:08:48,520
+hängen Sie sie an entsprechende Stelle über den Clustern der selbstklebenden Notizzettel.
+
+165
+00:08:48,520 --> 00:08:51,580
+Dann lassen Sie die Teilnehmer die
+Verbindungen zwischen diesen Zetteln und
+
+166
+00:08:51,580 --> 00:08:54,629
+den Clustern ziehen, um eine noch besser
+Darstellung dessen, was ist, zu erreichen.
+
+167
+00:08:57,750 --> 00:09:00,160
+An dieser Stelle ist die Mind-Karte technisch
+vollständig.
+
+168
+00:09:01,710 --> 00:09:05,310
+Das Design Thinking Mind Mapping-Prozess ist allerdings noch nicht vollständig.
+
+169
+00:09:06,760 --> 00:09:09,590
+Der Dreh-und Angelpunkt zwischen dem, "was ist" und dem, "was wäre, wenn",
+
+170
+00:09:09,590 --> 00:09:12,670
+ist die Formulierung einer Aussage über das Gestaltungskriterium.
+
+171
+00:09:14,290 --> 00:09:16,710
+Das Thema der Gestaltungskriterien, einer wichtigen
+Hilfe für das Projektmanagement,
+
+172
+00:09:16,710 --> 00:09:19,790
+werden wir woanders weiter vertiefen.
+
+173
+00:09:19,790 --> 00:09:22,840
+Aber vorerst, nehmen Sie nur zur Kenntnis, dass Gestaltungskriterien die
+
+174
+00:09:22,840 --> 00:09:26,600
+Bedingungen sind, die Ihre Designlösung erfüllen muss,
+
+175
+00:09:26,600 --> 00:09:28,570
+um das Problem Ihres Kunden zu lösen.
+
+176
+00:09:30,630 --> 00:09:32,800
+Dieses sind Bedingungen, die auf den Erkenntnissen beruhen, die Sie
+
+177
+00:09:32,800 --> 00:09:35,260
+durch Ihr tiefes Verständnis über "Was ist" aufgedeckt haben.
+
+178
+00:09:36,750 --> 00:09:40,370
+Zum Beispiel wird Ihre Lösung für das Übungsproblem eine sein,
+
+179
+00:09:40,370 --> 00:09:42,920
+die der Benutzer leicht in seinen Tagesablauf einfügen kann.
+
+180
+00:09:45,540 --> 00:09:50,724
+Nun ein überzeugender Weg, Gestaltungskriterien zu generieren Kriterien, ist, sich zu fragen, ob etwas überhaupt möglich wäre,
+
+181
+00:09:50,724 --> 00:09:56,019
+und wenn es möglich wäre, welche Kriterien müsste unser neues Design erfüllen?
+
+182
+00:09:58,330 --> 00:10:00,810
+Sobald Sie Ihre Designkriterien bei der Hand haben, werden Sie bereit sein,
+
+183
+00:10:00,810 --> 00:10:04,470
+weiter zu gehen und über mögliche
+Lösungen für Ihre Designaufgabe nachzudenken.
+
+184
+00:10:06,820 --> 00:10:09,150
+Gestaltungskriterien sind die Grundlage für das "Was wäre, wenn?".
+
+185
+00:10:11,180 --> 00:10:15,040
+Ihr Team wird eine Einigung darüber herbeiführen, wie man entscheidet, ob eine Lösung gut ist,
+
+186
+00:10:15,040 --> 00:10:20,090
+aber Sie werden keine Lösung im Kopf haben. Bei "Was wäre, wenn" werden Sie sich auf Möglichkeiten konzentrieren.
+
+187
+00:10:20,090 --> 00:10:25,009
+Ich hoffe, Sie können sehen, wie grundlegend Mind Mapping für den Design Thinking Prozess ist.
+
+188
+00:10:25,009 --> 00:10:29,039
+Und wie es die Kreativität und
+Intuition herauslocken kann, die Ihnen
+
+189
+00:10:29,039 --> 00:10:38,540
+im weiteren Verlauf des Prozesses gute Dienste leisten werden.
+Und Mind Mapping
+
+190
+00:10:38,540 --> 00:10:47,049
+kann viel Spaß machen.

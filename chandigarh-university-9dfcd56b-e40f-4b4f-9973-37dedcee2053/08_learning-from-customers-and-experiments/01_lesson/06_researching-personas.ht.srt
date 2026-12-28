@@ -1,0 +1,675 @@
+1
+00:00:00,337 --> 00:00:04,644
+Nan videyo ki sot pase a, nou te pale sou panse nan personas ou ak senaryo pw
+
+2
+00:00:04,644 --> 00:00:07,775
+oblèm ou kòm zòn ipotèz. Se konsa, sa
+
+3
+00:00:07,775 --> 00:00:11,803
+yo pa janm bagay yo te pral yo dwe 100% dwat sou men
+
+4
+00:00:11,803 --> 00:00:16,591
+si nou kontinye eseye ak amelyore yo, nou ap ale nan dwe fè anpil pi bon
+
+5
+00:00:16,591 --> 00:00:20,400
+pase altènatif la oswa pwobableman pi fò nan konpetitè nou yo. Se
+
+6
+00:00:20,400 --> 00:00:24,470
+konsa, isit la nou ap ale nan gade nan espesyalman persona a ak ki
+
+7
+00:00:24,470 --> 00:00:28,452
+jan yo ale deyò epi pale ak itilizatè reyèl ak kli
+
+8
+00:00:28,452 --> 00:00:33,710
+yan reyèl epi man
+
+9
+00:00:33,710 --> 00:00:38,836
+de yo kesyon ki byen vit ak efektivman jwenn ou repons kote ou ka fè yon pi bon travay nan konprann sa k ap pral gen anpil valè yo.
+
+10
+00:00:38,836 --> 00:00:43,507
+Si ou sonje, nou gen sa a panse wè si ou pral fè ke nou itilize detay soti ak
+
+11
+00:00:43,507 --> 00:00:46,667
+operationalize persona nou an nan zòn nou an nan enterè.
+
+12
+00:00:46,667 --> 00:00:53,845
+Ak sa nou ap konsantre sou se lide sa a ke nou ap panse a yon persona espesifik.
+
+13
+00:00:53,845 --> 00:00:56,177
+Nou vle pou nou kapab reponn kesyon sa yo pa egzanp,
+
+14
+00:00:56,177 --> 00:00:57,176
+èske nou konnen ki moun yo ye?
+
+15
+00:00:57,176 --> 00:00:58,579
+Èske nou ka idantifye yo?
+
+16
+00:00:58,579 --> 00:01:03,437
+Apre sa, nou pral fil sa a atravè rès la nan ipotèz nou yo
+
+17
+00:01:03,437 --> 00:01:08,155
+ke nou ap ale nan jete lank tèt nou asire w ke sa nou ap fè se gen anpil valè.
+
+18
+00:01:08,155 --> 00:01:12,397
+Kesyon sa yo ke w ap wè isit la koresponn ak gid la entèv
+
+19
+00:01:12,397 --> 00:01:17,236
+you modèl ki nan sou modèl la doc google ki pral gade nan yon ti tan.
+
+20
+00:01:17,236 --> 00:01:21,457
+Ak bagay la kle sou fè entèvyou sa yo se kòmanse ak kesyon tr
+
+21
+00:01:21,457 --> 00:01:26,263
+è jeneral ak etwat nan direksyon pou kesyon plis espesifik. Ak rezon
+
+22
+00:01:26,263 --> 00:01:30,055
+ki fè sa a enpòtan se, se pou
+
+23
+00:01:30,055 --> 00:01:35,051
+yo sèvi ak lòt egzanp nou an pou yon dezyèm pèmèt kwiz. I@@
+
+24
+00:01:35,051 --> 00:01:40,068
+potèz pwoblèm nou la, yon sèl direktè lekòl nou se ke entèvyou
+
+25
+00:01:40,068 --> 00:01:45,586
+talan teknik enpòtan pou Helen men ap resevwa tès depistaj fè, èske kan
+
+26
+00:01:45,586 --> 00:01:51,622
+dida sa a gen ladrès teknik ke pozisyon sa a mande pou yo okòmansman?
+
+27
+00:01:51,622 --> 00:01:54,518
+Sa difisil pou li e sa enpòtan pou li.
+
+28
+00:01:54,518 --> 00:01:58,956
+Se konsa, si nou mande l ', hey Helen, se li difisil ekran kandida jeni asire w ke
+
+29
+00:01:58,956 --> 00:02:00,466
+yo gen ladrès yo dwa?
+
+30
+00:02:00,466 --> 00:02:04,445
+Ki sa ou panse ke li pral anjeneral pwobableman di yon sijè nan zòn sa a?
+
+31
+00:02:04,445 --> 00:02:08,919
+Li prèske sètènman di wi, paske se jis sa ki sijè ap toujou fè
+
+32
+00:02:08,919 --> 00:02:11,043
+lè ou mande yo yon kesyon dirijan.
+
+33
+00:02:11,043 --> 00:02:15,131
+Men, si nou mande l ', hey Helen, sa ki nan difisil sou entèvyou ak tès depist
+
+34
+00:02:15,131 --> 00:02:17,471
+aj kandida jeni. Ak
+
+35
+00:02:17,471 --> 00:02:21,464
+Lè sa a, li
+
+36
+00:02:21,464 --> 00:02:25,335
+di nou, byen, youn nan bagay sa yo ke mwen panse a
+
+37
+00:02:25,335 --> 00:02:29,341
+premye nan tout yo di ou isit la se li vrèman difisil figi konnen si mwen gen kouche yo konpetans dwa ak si wi ou non mwen ta dwe deplase yo en pale ak manadjè a fonksyonèl. Oke
+
+38
+00:02:29,341 --> 00:02:34,021
+, moun ki de egzanp, factually yo sòt de gen menm repons lan men yon
+
+39
+00:02:34,021 --> 00:02:37,515
+sèl gen valè masi
+
+40
+00:02:37,515 --> 00:02:41,103
+v evidentiary ak se reyèlman bon pou nou an tèm de konnen sa ki nan valè nan sijè sa a.
+
+41
+00:02:41,103 --> 00:02:44,761
+Ak yon sèl la lòt se pwobableman jis nou mande yo yon bagay,
+
+42
+00:02:44,761 --> 00:02:47,929
+yo di wi soti nan politeness ak konvenyans.
+
+43
+00:02:47,929 --> 00:02:49,703
+Se konsa, menm jan nou deplase nan sa yo,
+
+44
+00:02:49,703 --> 00:02:53,406
+ou pral wè ke nou jeneralman nou deplase soti nan jeneral nan espesifik.
+
+45
+00:02:53,406 --> 00:02:58,468
+Se konsa,, kounye a kite a chanje sou nan egzanp antrepriz nou an HVAC nan yon prese.
+
+46
+00:02:58,468 --> 00:03:01,865
+Gid entèvyou sa a kreye pou teknisyen Trenton.
+
+47
+00:03:01,865 --> 00:03:05,679
+Se konsa, hey nou ap
+
+48
+00:03:05,679 --> 00:03:07,880
+jis ale nan mande l 'kesyon sa a ultra jeneral premye nan, ki sa ki nan li tankou yo dwe yon teknisyen HVAC?
+
+49
+00:03:07,880 --> 00:03:09,469
+Epi ki jan ou te deside fè sa?
+
+50
+00:03:09,469 --> 00:03:12,001
+Ki sa ou pi renmen ak pi piti sou travay la?
+
+51
+00:03:12,001 --> 00:03:15,220
+Apre sa, nou vle tande sa ki tèt nan tèt nan tèt pou yo.
+
+52
+00:03:15,220 --> 00:03:18,759
+Apre sa, nou vle tou jis jwenn yo pale nan pwen sa a.
+
+53
+00:03:18,759 --> 00:03:21,680
+Koulye a, isit la
+
+54
+00:03:21,680 --> 00:03:25,739
+jan nou deplase nan blòk yo dwa, kounye a ou te gen yon ti kras plis mennen kesyon ke ou ka itilize si ou santi ou bezwen li.
+
+55
+00:03:25,739 --> 00:03:28,516
+Se konsa, kèk sijè yo, li nan jis difisil yo ka resevwa yo pale.
+
+56
+00:03:28,516 --> 00:03:32,149
+Se konsa, petèt ou mete yon bagay deyò tankou, hey,
+
+57
+00:03:32,149 --> 00:03:37,030
+mwen te tande expeches yon pwoblèm reyèl gwo ak travay jou a jou ou.
+
+58
+00:03:37,030 --> 00:03:37,986
+Èske sa aplike pou ou?
+
+59
+00:03:37,986 --> 00:03:39,347
+Èske ou panse sa?
+
+60
+00:03:39,347 --> 00:03:41,446
+Ak pa volontè yon ti kras,
+
+61
+00:03:41,446 --> 00:03:46,386
+ti jan pafwa ki pral jwenn sijè mwens pale ou pale plis.
+
+62
+00:03:46,386 --> 00:03:50,141
+Lè sa a, oke, nou kalite deplase sou bagay la ki gen rapò isit la nan, byen, di
+
+63
+00:03:50,141 --> 00:03:53,080
+m 'sou travay ou yo te yon teknisyen HVAC.
+
+64
+00:03:53,080 --> 00:03:57,184
+Koulye a, ou ka panse byen lojikman yon anpil nan kesyon sa yo kalite yo sipèpoze.
+
+65
+00:03:57,184 --> 00:04:00,216
+Yo vle di menm bagay la e sa se absoliman vre.
+
+66
+00:04:00,216 --> 00:04:04,806
+Men, souvan yon kesyon mande nan diferan fason pral elicit repons diferan
+
+67
+00:04:04,806 --> 00:04:06,746
+soti nan matyè yo.
+
+68
+00:04:06,746 --> 00:04:09,959
+Ak oftentimes li nan yon bon lide yo tounen nan yon bagay ou mande yo anvan
+
+69
+00:04:09,959 --> 00:04:14,308
+paske moun yo pa òdinatè, yo pa yon motè rechèch.
+
+70
+00:04:14,308 --> 00:04:18,087
+Yo pa pral otomatikman son
+
+71
+00:04:18,087 --> 00:04:20,652
+je touswit tout bagay ke yo ta ka concevably di ou sa a ki en
+
+72
+00:04:20,652 --> 00:04:24,310
+pòtan paske sa a, se jis pa fason moun reyèl opere.
+
+73
+00:04:24,310 --> 00:04:26,733
+Yo pral trè souvan vle tounen nan yon bagay.
+
+74
+00:04:26,733 --> 00:04:29,945
+Y
+
+75
+00:04:29,945 --> 00:04:34,252
+o pral sonje yon bagay ki enpòtan nan yon bagay ou te
+
+76
+00:04:34,252 --> 00:04:39,217
+mande yo anvan paske swa li jis raple pita pou yo oswa petèt yo pa te byen konprann kesyon an fason ou te panse yo ta.
+
+77
+00:04:39,217 --> 00:04:41,875
+Se konsa, yon ti kras nan repetisyon se oke.
+
+78
+00:04:41,875 --> 00:04:44,041
+Men, isit la nou ap deplase yon ti kras plis nan direksyon pou tankou,
+
+79
+00:04:44,041 --> 00:04:45,370
+hey ki sa ou espesyalman fè?
+
+80
+00:04:45,370 --> 00:04:49,755
+Ki sa ou ta di se zòn espesifik ou ke w ap vrè
+
+81
+00:04:49,755 --> 00:04:52,577
+man bon nan kòm yon teknisyen HVAC, di m 'sou dènye travay la ou te fè.
+
+82
+00:04:52,577 --> 00:04:56,945
+Ak ap resevwa nan egzanp sa yo espesifik se reyèlman, reyèlman enpòtan.
+
+83
+00:04:56,945 --> 00:04:58,191
+Epi li ka difisil.
+
+84
+00:04:58,191 --> 00:05:01,259
+Sou yon bò, sijè yo pral souvan di ou, byen,
+
+85
+00:05:01,259 --> 00:05:04,195
+ki dènye yon sèl pase Madi pa t 'reyèlman tipik,
+
+86
+00:05:04,195 --> 00:05:08,350
+mwen panse ke tout bagay se pa tipik, ou ta dwe jis di yo ale pi devan.
+
+87
+00:05:08,350 --> 00:05:12,237
+Ak an menm tan an yo panse ou vle kèk kalite mwayèn soti repons jener
+
+88
+00:05:12,237 --> 00:05:14,740
+alize, ki se absoliman pa sa ou vle.
+
+89
+00:05:14,740 --> 00:05:16,550
+Nou vle jwenn spesifik ak Lè sa a,
+
+90
+00:05:16,550 --> 00:05:21,906
+wè ki jan nou ka sòt de jeneralize moun nan bagay jeneralman ki gen anpil valè.
+
+91
+00:05:21,906 --> 00:05:24,166
+Se konsa, ankouraje yo panse a yon egzanp,
+
+92
+00:05:24,166 --> 00:05:27,332
+menm si yo panse
+
+93
+00:05:27,332 --> 00:05:31,219
+li pa parfe reprezantan epi montre yo ke ou vle tande sou detay yo, ki se pa nòmal.
+
+94
+00:05:31,219 --> 00:05:33,217
+Men, yon fwa yo wè ke ou renmen sa,
+
+95
+00:05:33,217 --> 00:05:36,704
+yo pral kontan di ou pi sijè de tout fason tout sou li.
+
+96
+00:05:36,704 --> 00:05:39,296
+Di m 'sou dènye travay ou te fè a? Men,
+
+97
+00:05:39,296 --> 00:05:42,928
+si yo tankou gee mwen pa konnen, yo tout kalite tankou menm bagay la tou, ale nan
+
+98
+00:05:42,928 --> 00:05:45,899
+yon bagay tankou, di m 'sa ou te fè madi pase a.
+
+99
+00:05:45,899 --> 00:05:49,590
+Koulye a, menm jan nou avanse pou pi devan isit la kounye a nou jwenn nan panse jaden an fè bagay.
+
+100
+00:05:49,590 --> 00:05:54,356
+Se konsa, jan nou te diskite pi bonè, pati nan panse se reyèlman sou tansyon ki genyen ant ki jan
+
+101
+00:05:54,356 --> 00:05:57,130
+bagay yo ye ak ki jan yo ta dwe depreferans dwe fè.
+
+102
+00:05:57,130 --> 00:06:02,505
+Se konsa, isit la ou wè yon kalite kesyon nan ansanm liy sa yo ak kèk swiv ups.
+
+103
+00:06:02,505 --> 00:06:07,520
+Koulye a, sa a, sonje sa a se yon gid entèvyou, li ede ou sonje bagay,
+
+104
+00:06:07,520 --> 00:06:11,521
+li ede ou panse sou fòmilasyon kesyon ki travay byen.
+
+105
+00:06:11,521 --> 00:06:15,756
+Ou ta dwe absoliman dwe koreksyon li jan ou ale ansanm epi
+
+106
+00:06:15,756 --> 00:06:21,510
+ou aprann sa ap travay ak sa a, Hallmark la nan yon bon chèchè itilizatè.
+
+107
+00:06:21,510 --> 00:06:24,567
+Epi li nan oke si ou pa bwa nan li egzakteman paske ou santi ou tankou ou
+
+108
+00:06:24,567 --> 00:06:25,296
+te kouvri bagay sa yo.
+
+109
+00:06:25,296 --> 00:06:30,067
+Ou pa ap eseye jwenn done statistikman konparab oswa jwenn tout moun yo re
+
+110
+00:06:30,067 --> 00:06:34,838
+ponn yon kesyon nan egzakteman menm fason an, w ap eseye gen kòm nòmal yon konvèsasyon jan ou
+
+111
+00:06:34,838 --> 00:06:39,359
+kapab ak moun sa yo pandan y ap toujou ap resevwa nan zòn sa yo ki gen enpòtans.
+
+112
+00:06:39,359 --> 00:06:40,651
+Ki sa ou wè nan zòn sa a?
+
+113
+00:06:40,651 --> 00:06:45,407
+Se konsa, isit la nou ap mande sou sa ki enfliyanse pwen espesifik yo de vi sou
+
+114
+00:06:45,407 --> 00:06:45,993
+bagay sa yo.
+
+115
+00:06:45,993 --> 00:06:47,695
+Ki kote yo tande sou bagay sa yo?
+
+116
+00:06:47,695 --> 00:06:49,085
+Se konsa, se sa kesyon sa a ye. Apre sa,
+
+117
+00:06:49,085 --> 00:06:51,884
+Lè sa a, sa a se yon yon sèl reyèlman bon, hey, ki moun ou panse ke ap fè li dwa?
+
+118
+00:06:51,884 --> 00:06:53,495
+Nan zòn patikilye ou a,
+
+119
+00:06:53,495 --> 00:06:57,531
+ki moun ou panse se teknisyen ki pi efikas HVAC deyò?
+
+120
+00:06:57,531 --> 00:07:01,801
+Oswa ki moun ou panse ki te vrèman te entelijan sou ki jan yo te jere karyè yo ak ki
+
+121
+00:07:01,801 --> 00:07:03,151
+jan ou gen rapò ak sa?
+
+122
+00:07:03,151 --> 00:07:08,003
+Sa se yon bon fason pou jwenn nan moun ki sòt de wè aspè yo.
+
+123
+00:07:08,003 --> 00:07:09,166
+Ki jan ou santi ou kounye a?
+
+124
+00:07:09,166 --> 00:07:12,182
+Yon sèl sa a se pwobableman youn nan yo menm ki pi rèd ak moun ki weirder.
+
+125
+00:07:12,182 --> 00:07:16,593
+Ou definitivman vle fè sa kont background nan nan yon egzanp espesifik.
+
+126
+00:07:16,593 --> 00:07:20,802
+Se konsa, li nan
+
+127
+00:07:20,802 --> 00:07:24,363
+parfe oke yo kòmanse inter kite sa a nan ak peryòd sa a moute isit la kote petèt ou te kòmanse pale ak yo sou yon egzanp espesifik,
+
+128
+00:07:24,363 --> 00:07:27,232
+ou jwenn plis konfòtab ak sa jan ou pratike.
+
+129
+00:07:27,232 --> 00:07:31,543
+Se konsa, yon fason trè tipik yo ka resevwa bon enfòmasyon isit
+
+130
+00:07:31,543 --> 00:07:36,388
+la se mande yo sou, di m 'sou dènye fwa a ak Lè sa a, mande yo, ak Lè sa a, tankou sa ki te tankou?
+
+131
+00:07:36,388 --> 00:07:37,912
+Ki jan ou te santi ou?
+
+132
+00:07:37,912 --> 00:07:42,011
+Epi ke yo pral pwobableman di ou, espesyalman si ou te
+
+133
+00:07:42,011 --> 00:07:43,343
+pale pou di dis a 20 minit.
+
+134
+00:07:43,343 --> 00:07:47,584
+Apre sa, lè sa a, sa a se yon lòt yon sèl bon, yon ti kras plis
+
+135
+00:07:47,584 --> 00:07:49,715
+dirijan men tou jwenn sa ki motive ou?
+
+136
+00:07:49,715 --> 00:07:51,894
+Ki pati nan travay la ki pi rekonpanse?
+
+137
+00:07:51,894 --> 00:07:54,896
+Se konsa, isit
+
+138
+00:07:54,896 --> 00:07:59,337
+la yo pral pale sou motivasyon yo ki se youn nan bagay ki pi enpòtan pou nou liy moute sa ki nan valè yo.
+
+139
+00:07:59,337 --> 00:08:01,595
+Ak Lè sa a, finalman, nou jwenn nan bagay sa yo faktyèl.
+
+140
+00:08:01,595 --> 00:08:04,869
+Se konsa, nan ka nou nou vle konnen
+
+141
+00:08:04,869 --> 00:08:08,572
+konbyen travay yo fè yon semèn, konbyen tan vwayaj ou genyen, konbyen lajan ou fini kondwi?
+
+142
+00:08:08,572 --> 00:08:10,091
+Lè sa a, ki ekipman ou itilize?
+
+143
+00:08:10,091 --> 00:08:13,984
+Depi nou ap enterese nan ba yo lojisyèl ke yo ap ale nan itilize,
+
+144
+00:08:13,984 --> 00:08:15,227
+nou vle chèche konnen isit la.
+
+145
+00:08:15,227 --> 00:08:18,141
+Nou konnen ke konpayi an ba yo sè
+
+146
+00:08:18,141 --> 00:08:22,771
+ten bagay, men yo yon manyèl lè yo mache soti pòt la oswa gen konpayi sa a bay grenn.
+
+147
+00:08:22,771 --> 00:08:24,102
+Men, ki sa yo reyèlman fè? Ak
+
+148
+00:08:24,102 --> 00:08:28,914
+sa a se yon bagay kote ap resevwa nan sa yo detay, yo ka panse lefèt
+
+149
+00:08:28,914 --> 00:08:33,316
+ke yo gen tandans gade moute manyèl machann pou ekipman HVAC sou iPhone pèsonèl yo se pa gen
+
+150
+00:08:33,316 --> 00:08:37,759
+anyen ou ta pran swen sou oswa petèt menm yo pa ap sipoze fè sa.
+
+151
+00:08:37,759 --> 00:08:39,549
+Se konsa, yo pa ta imedyatman di ou.
+
+152
+00:08:39,549 --> 00:08:43,235
+Men, li nan sa yo ti detay ki vrèman ale nan ede ou kon
+
+153
+00:08:43,235 --> 00:08:45,844
+dwi nan solisyon reflechi valab.
+
+154
+00:08:45,844 --> 00:08:49,268
+Apre sa, ou pral aprann jwenn soti moun ki gen yon ti kr
+
+155
+00:08:49,268 --> 00:08:53,325
+as nan pratik ak ki montre sijè a ke w ap enterese nan sa yo detay komik ti kras.
+
+156
+00:08:53,325 --> 00:08:55,783
+Yon fwa yo jwenn sans ke ou vle sa,
+
+157
+00:08:55,783 --> 00:08:58,801
+yo pral jeneralman volontè yo bèl lib.
+
+158
+00:08:58,801 --> 00:09:03,679
+Kòm ou wè isit la, premye kolòn sa a gen sòt la de fòm jenerik nan kesyon an ak dezy
+
+159
+00:09:03,679 --> 00:09:06,408
+èm kolòn nan gen kèk egzanp espesifik
+
+160
+00:09:06,408 --> 00:09:09,441
+ke ou ka itilize fòmile kesyon pwòp ou yo.
+
+161
+00:09:09,441 --> 00:09:14,127
+Lè ou jwenn nan doc la google, ou ka jwenn ke ou vle pran tout bagay sa yo ak rantre
+
+162
+00:09:14,127 --> 00:09:16,044
+li nan yon kolòn sèl ak
+
+163
+00:09:16,044 --> 00:09:19,184
+Lè sa a, sèvi ak espas sa a ranpli nan gid entèvyou ou.
+
+164
+00:09:19,184 --> 00:09:21,926
+Fè tou sa ou panse fè sans, Li pa,
+
+165
+00:09:21,926 --> 00:09:26,391
+bagay sa a se sèlman isit la ede ou panse sou sa ou vle mande sijè a.
+
+166
+00:09:26,391 --> 00:09:30,769
+Ak nan videyo kap vini an nou ap ale nan gade nan ki jan yo sipleman gid la entèvyou
+
+167
+00:09:30,769 --> 00:09:32,637
+jwenn nan senaryo yo pwoblèm.
+
+168
+00:09:32,637 --> 00:09:36,955
+Ak ansanm bagay sa yo pral fòme gid entèvyou ou ke ou vle pran soti nan entè
+
+169
+00:09:36,955 --> 00:09:38,576
+vyou sijè ou.

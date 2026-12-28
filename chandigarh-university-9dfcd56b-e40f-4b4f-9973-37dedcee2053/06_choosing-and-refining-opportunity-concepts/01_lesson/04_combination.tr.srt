@@ -1,0 +1,503 @@
+1
+00:00:18,690 --> 00:00:22,335
+Sorunla ilgili olabilecek yeni bilgileri hatırlamanın üçüncü bir yolu, kombinasyonlar oluşturmaktır.
+
+2
+00:00:22,335 --> 00:00:24,420
+Yürüyen merdiven aslında bunun
+
+3
+00:00:24,420 --> 00:00:27,135
+en sevdiğim örneklerinden biri.
+
+4
+00:00:27,135 --> 00:00:31,920
+Asansörler uzun süredir kullanılıyordu ve
+
+5
+00:00:31,920 --> 00:00:37,050
+görünüşe göre 1850'lerde ticari olarak yaygındı.
+
+6
+00:00:40,470 --> 00:00:44,310
+1850'lerde asansörünüz olduğu için uzun kulelerin inşa edildiğini görmeye başladınız.
+
+7
+00:00:46,280 --> 00:00:48,725
+Asansörün yürüyen merdiven olmasına neden olan bir kombinasyon var mı?
+
+8
+00:00:48,725 --> 00:00:51,050
+Evet. İçgörü buydu.
+
+9
+00:00:51,050 --> 00:00:54,310
+Merdivenler için bir asansördü.
+
+10
+00:00:54,310 --> 00:00:57,770
+Bu buluşa yol açan kombinasyon buydu.
+
+11
+00:00:57,770 --> 00:00:59,150
+Bir platformu yükseltmek yerine,
+
+12
+00:00:59,150 --> 00:01:01,100
+merdiveni
+
+13
+00:01:01,100 --> 00:01:03,725
+asansörü kaldırmak için kullandığımız teknolojiyle birleştirebilir misiniz?
+
+14
+00:01:03,725 --> 00:01:06,485
+Evet, bir de yürüyen merdivenin var.
+
+15
+00:01:06,485 --> 00:01:11,075
+Ama bu 50 yıl sonra yaklaşık 1900'deydi.
+
+16
+00:01:11,075 --> 00:01:13,310
+Hala dünyada mevcut.
+
+17
+00:01:13,310 --> 00:01:15,050
+Asansör, yürüyen merdiven,
+
+18
+00:01:15,050 --> 00:01:17,215
+kulağa biraz benziyorlar. Fark nedir?
+
+19
+00:01:17,215 --> 00:01:20,030
+Merdivenler
+
+20
+00:01:20,030 --> 00:01:23,045
+Almanca bir kelimedir ve Latince formunu seçtiler,
+
+21
+00:01:23,045 --> 00:01:28,470
+scala, yani yürüyen merdiven, asansör.
+
+22
+00:01:28,750 --> 00:01:31,430
+Daha fazla Alman ve İtalyan insan
+
+23
+00:01:31,430 --> 00:01:33,845
+işbirliği yapabilir, bize bunu mu söylüyorsunuz?
+
+24
+00:01:33,845 --> 00:01:37,025
+Doğru.
+
+25
+00:01:37,025 --> 00:01:38,870
+Daha sonra bir
+
+26
+00:01:38,870 --> 00:01:41,305
+buluşa, yürüyen merdivene dönüşen bir fikir oluşturmak için bir kombinasyon oluşturun.
+
+27
+00:01:41,305 --> 00:01:43,220
+Bir kombinasyonun rolü,
+
+28
+00:01:43,220 --> 00:01:44,989
+bilgiyi perspektife getirmek ve
+
+29
+00:01:44,989 --> 00:01:46,415
+daha sonra
+
+30
+00:01:48,050 --> 00:01:49,640
+farklı bir şey üretmek ve
+
+31
+00:01:49,640 --> 00:01:52,120
+böylece hikayenin gidişatını değiştirmek için zaten orada olanlarla etkileşime girebilecek perspektife getirmektir.
+
+32
+00:01:52,120 --> 00:01:54,325
+İnkübatörlere ne dersiniz?
+
+33
+00:01:54,325 --> 00:01:56,030
+Evet, bu,
+
+34
+00:01:56,030 --> 00:01:57,380
+kombinasyonların
+
+35
+00:01:57,380 --> 00:02:00,395
+yaratıcılığı ileriye taşımada gerçekten büyük bir rol oynadığı ilginç bir hikaye.
+
+36
+00:02:00,395 --> 00:02:03,950
+Buradaki asıl sorun, gelişmekte olan ülkelerde
+
+37
+00:02:03,950 --> 00:02:06,380
+bebek ölümleriyle ilgili bir sorun olduğuydu.
+
+38
+00:02:09,590 --> 00:02:10,880
+Ama
+
+39
+00:02:10,880 --> 00:02:12,245
+oraya sadece 40.000 dolarlık bir inkübatör göndermek, kırılana kadar sadece bir süre işe yarıyor. O zaman ne yapıyorsun?
+
+40
+00:02:17,090 --> 00:02:19,070
+Bu karmaşık makine parçasını onarmak için kullanabileceğiniz karmaşık bir parça envanteri yoktur.
+
+41
+00:02:21,590 --> 00:02:23,895
+Bunu yapmak için tüm bu eğitime sahip sofistike tamir görevlisi.
+
+42
+00:02:23,895 --> 00:02:26,775
+Ne yapıyorsun? İnkübatörleriniz yok mu?
+
+43
+00:02:26,775 --> 00:02:29,175
+İyi, bu muhtemelen iyi bir fikir değil.
+
+44
+00:02:29,175 --> 00:02:31,170
+Aslında ne yaptılar?
+
+45
+00:02:31,170 --> 00:02:33,180
+Duyduğum hikaye
+
+46
+00:02:33,180 --> 00:02:35,630
+farkına varmakla ilgiliydi, bir dakika bekleyin,
+
+47
+00:02:40,010 --> 00:02:42,995
+burada işe yarayan ve tamir edilen bir sürü mekanik şey var, yani arabalar.
+
+48
+00:02:42,995 --> 00:02:46,725
+İnkübatörün sepet kısmını
+
+49
+00:02:46,725 --> 00:02:48,395
+tutabiliriz, ancak arabanın
+
+50
+00:02:51,290 --> 00:02:53,570
+makinelerinden çıkan bir ısınma fonksiyonuna nasıl sahip olabiliriz.
+
+51
+00:02:53,570 --> 00:02:57,365
+Bu araba parçası kuluçka makinesi kombinasyonuna sahipsiniz
+
+52
+00:02:57,365 --> 00:03:02,180
+ve bu Frankenstein canavarlarının hibrit makinesini yapıyorsunuz.
+
+53
+00:03:02,180 --> 00:03:05,240
+Ama çalışıyorlar ve sadece mevcut parçalar değil,
+
+54
+00:03:05,240 --> 00:03:07,250
+aynı zamanda
+
+55
+00:03:07,250 --> 00:03:09,640
+bu arabaları tamir edebilecek birçok uzman var.
+
+56
+00:03:09,640 --> 00:03:12,840
+Sanırım sıcaklık için bir fardı ve
+
+57
+00:03:12,840 --> 00:03:15,840
+sonra fanın her yeri havaya uçurması.
+
+58
+00:03:15,840 --> 00:03:17,460
+Çalışmaya devam etmek için pil gücü.
+
+59
+00:03:17,460 --> 00:03:18,015
+Araba aküsü.
+
+60
+00:03:18,015 --> 00:03:18,855
+İşte oradalar.
+
+61
+00:03:18,855 --> 00:03:20,420
+Şimdi bir kuluçka makineniz var ve
+
+62
+00:03:20,420 --> 00:03:22,460
+çok daha sağlıklı bebeklerimiz var.
+
+63
+00:03:22,460 --> 00:03:24,845
+Üç farklı kombinasyon türü vardır.
+
+64
+00:03:24,845 --> 00:03:26,420
+Bir kombinasyon,
+
+65
+00:03:26,420 --> 00:03:28,820
+aynı anda iki fikri akla getirmekten daha fazlasıdır.
+
+66
+00:03:28,820 --> 00:03:32,330
+Örneğin, Ed Wisnsky'den basit bir örnek kullanmak gerekirse,
+
+67
+00:03:34,280 --> 00:03:36,470
+kamyon sabunu kombinasyonlarında yoğun bir şekilde çalışan akademisyenlerden biri, kamyonları yıkamak için sabun
+
+68
+00:03:36,470 --> 00:03:38,285
+anlamına gelebilir.
+
+69
+00:03:38,285 --> 00:03:40,520
+Bu,
+
+70
+00:03:40,520 --> 00:03:43,415
+iki kavramı birbirine bağlayan bazı senaryoların olduğu bir tür kombinasyondur.
+
+71
+00:03:43,415 --> 00:03:45,500
+Kamyon sabunları daha sonra
+
+72
+00:03:45,500 --> 00:03:47,890
+bulaşık sabunu veya el sabunu ile karşılaştırılabilir.
+
+73
+00:03:47,890 --> 00:03:49,655
+Kamyon sabunu aynı zamanda
+
+74
+00:03:49,655 --> 00:03:51,680
+kamyon şeklindeki sabun anlamına da gelebilir.
+
+75
+00:03:51,680 --> 00:03:54,050
+Bu tür bir kombinasyon, bir
+
+76
+00:03:54,050 --> 00:03:56,540
+öğeden bir özellik alır ve onu diğer öğeye eşler.
+
+77
+00:03:56,540 --> 00:03:59,930
+Kamyonlar bu duyuyu açar, örneğin kabuk sabunu,
+
+78
+00:03:59,930 --> 00:04:04,505
+kabuk şeklinde sabun veya zebra sabunu şeklinde sabun ile tezat oluşturabilir.
+
+79
+00:04:04,505 --> 00:04:06,470
+Son olarak,
+
+80
+00:04:08,945 --> 00:04:10,940
+araba parçası inkübatörleri gibi her iki öğenin yönlerini karmaşık şekillerde entegre eden karışımlar vardır.
+
+81
+00:04:10,940 --> 00:04:12,915
+Kombinasyonları nasıl bulduk?
+
+82
+00:04:12,915 --> 00:04:14,510
+Ne yazık ki,
+
+83
+00:04:18,455 --> 00:04:20,850
+analizimize rehberlik etmek ve size önerilerde bulunmak için bilimsel araştırmalardan yararlandığımız bu modülde tartıştığımız diğer her şeyden farklı olarak,
+
+84
+00:04:20,850 --> 00:04:23,510
+aslında
+
+85
+00:04:23,510 --> 00:04:26,420
+umut verici kombinasyonların nasıl oluşturulacağına veya tanımlanacağına dair bilimsel bir araştırma yok.
+
+86
+00:04:28,670 --> 00:04:31,205
+Popüler basında kombinasyon oluşturma konusunda pek çok öneri var,
+
+87
+00:04:31,205 --> 00:04:32,630
+ancak gerçekte
+
+88
+00:04:32,630 --> 00:04:35,135
+ne kadar etkili olduklarından emin değiliz.
+
+89
+00:04:35,135 --> 00:04:37,910
+Örneğin,
+
+90
+00:04:37,910 --> 00:04:39,935
+rastgele kelimeler veya resim oluşturucular kullanmak veya
+
+91
+00:04:39,935 --> 00:04:41,545
+sözlükler arasında gezinmek için birçok öneri vardır.
+
+92
+00:04:41,545 --> 00:04:42,885
+Yine de oldukça şüpheliyiz,
+
+93
+00:04:42,885 --> 00:04:44,690
+bu yaklaşımın etkinliği.
+
+94
+00:04:44,690 --> 00:04:46,850
+Diğer
+
+95
+00:04:46,850 --> 00:04:49,250
+bir yaygın fikir, satırlar ve
+
+96
+00:04:49,250 --> 00:04:52,190
+sütunlar için farklı türde şeyler içeren bir tablo yapmak ve daha sonra belki de
+
+97
+00:04:52,190 --> 00:04:53,690
+önde gelen ürünleri ve
+
+98
+00:04:53,690 --> 00:04:55,655
+tüketici türlerini veya teknoloji türlerini söylemektir.
+
+99
+00:04:55,655 --> 00:04:57,710
+Sonra sadece
+
+100
+00:04:57,710 --> 00:04:58,940
+tablodaki kavşaklara bakarsınız ve
+
+101
+00:04:58,940 --> 00:05:00,320
+kulağa umut verici gelen boş hücreler olup olmadıklarına bakarsınız.
+
+102
+00:05:00,320 --> 00:05:01,790
+En azından sistematik.
+
+103
+00:05:01,790 --> 00:05:03,800
+Ancak elimizde olan en iyi kanıt, karşıtların
+
+104
+00:05:03,800 --> 00:05:06,140
+göründüğünü düşünmektir.
+
+105
+00:05:06,140 --> 00:05:08,810
+Belki uygun fiyatlı lüks veya
+
+106
+00:05:08,810 --> 00:05:10,520
+sağlam lüks, bunun gibi bir şey.
+
+107
+00:05:11,810 --> 00:05:14,000
+Bu tür muhalefet kombinasyonlarının yaratıcı fikirler
+
+108
+00:05:15,665 --> 00:05:17,550
+üretmek için özellikle verimli olma eğiliminde olduğuna dair bazı kanıtlar var.
+
+109
+00:05:17,550 --> 00:05:20,150
+Muhalefetleri göz önünde bulundurmanın
+
+110
+00:05:20,150 --> 00:05:23,300
+genellikle yaratıcı fikir üretimini teşvik etme eğiliminde olduğuna dair bazı kanıtlar vardır.
+
+111
+00:05:24,920 --> 00:05:26,740
+Yeniden sınıflandırmayı düşündüğümüzde zıtlardan bahsettik.
+
+112
+00:05:26,740 --> 00:05:28,580
+Karşıtları düşünmek ve sonra
+
+113
+00:05:28,580 --> 00:05:30,350
+onları bir araya getirmeye çalışmak, ilginç kombinasyonlar oluşturmak için
+
+114
+00:05:30,350 --> 00:05:31,370
+yararlı bir
+
+115
+00:05:31,370 --> 00:05:33,965
+yaklaşım olabilir. Kombinasyonların
+
+116
+00:05:37,400 --> 00:05:39,440
+yeni yorumlar üretmenin bir yolu olduğuna dair o kadar çok kanıt var ki,
+
+117
+00:05:39,440 --> 00:05:41,689
+onu yaratıcılık için bir araç olarak görmezden gelemeyiz,
+
+118
+00:05:41,689 --> 00:05:44,090
+çünkü araştırma literatürü bize henüz
+
+119
+00:05:44,090 --> 00:05:46,940
+iyi kombinasyonun nasıl oluşturulacağına dair net bir model
+
+120
+00:05:46,940 --> 00:05:48,350
+vermedi,
+
+121
+00:05:48,350 --> 00:05:51,000
+bunu olası bir araç olarak düşünmemizi engellememelidir.
+
+122
+00:06:11,800 --> 00:06:15,290
+Kombinasyon genellikle yaratıcılığa giden bir yol olarak tartışılır,
+
+123
+00:06:15,290 --> 00:06:17,510
+ancak gerçekten iyi anlaşılmamıştır.
+
+124
+00:06:17,510 --> 00:06:19,580
+Yine de, karşıtların
+
+125
+00:06:19,580 --> 00:06:21,530
+yeni karışımlar elde etmek için nasıl birleşebileceğini düşünmek,
+
+126
+00:06:23,240 --> 00:06:26,160
+bakış açımızı değiştirmek veya yenilerini inşa etmek için açıkça bir yoldur.

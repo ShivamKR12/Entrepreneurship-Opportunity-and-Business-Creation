@@ -1,0 +1,519 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MUSIC]
+
+2
+00:00:06,116 --> 00:00:08,113
+Hello, I'm Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+In the next videos my
+colleague Martha Cotton and
+
+4
+00:00:10,778 --> 00:00:14,980
+I are going to focus on how we use
+design research to uncover insights.
+
+5
+00:00:14,980 --> 00:00:19,590
+And how these insights lead us to
+better explore a wider range of ideas.
+
+6
+00:00:19,590 --> 00:00:23,440
+We will delve into how to visualize
+ideas so others can understand and
+
+7
+00:00:23,440 --> 00:00:27,250
+interact with them and
+equip you to bring your ideas to life.
+
+8
+00:00:27,250 --> 00:00:30,960
+So let's dig into design research,
+and how we do it.
+
+9
+00:00:30,960 --> 00:00:34,320
+You've already learned about
+the importance of going into context and
+
+10
+00:00:34,320 --> 00:00:36,510
+doing design research in the field.
+
+11
+00:00:36,510 --> 00:00:39,720
+Instead of in front of your computer
+to understand real people in
+
+12
+00:00:39,720 --> 00:00:41,900
+the context of their everyday lives.
+
+13
+00:00:41,900 --> 00:00:46,630
+Now you may be asking is designer
+research different then market research?
+
+14
+00:00:46,630 --> 00:00:50,560
+Design research relies on small sample
+sizes that contextualize the human
+
+15
+00:00:50,560 --> 00:00:54,530
+experience, often bringing to
+light unarticulated needs.
+
+16
+00:00:54,530 --> 00:00:57,160
+It's qualitative, not quantitative.
+
+17
+00:00:57,160 --> 00:01:02,070
+Market research on the other hand often
+relies on big data aiming to isolate
+
+18
+00:01:02,070 --> 00:01:06,880
+behavior, validate and or
+prove through statistical means.
+
+19
+00:01:06,880 --> 00:01:09,580
+Due to the mounting pressures
+on industry to innovate,
+
+20
+00:01:09,580 --> 00:01:14,160
+design research has gained momentum as
+a way of uncovering richer insights
+
+21
+00:01:14,160 --> 00:01:18,570
+which lead to more meaningful products,
+services, and systems.
+
+22
+00:01:18,570 --> 00:01:22,140
+Please understand we are not asserting
+that design research is better
+
+23
+00:01:22,140 --> 00:01:23,480
+than market research.
+
+24
+00:01:23,480 --> 00:01:25,710
+They both serve different purposes.
+
+25
+00:01:25,710 --> 00:01:29,450
+And, in the end,
+work together to inform decision making.
+
+26
+00:01:29,450 --> 00:01:34,380
+In the previous videos, you were exposed
+to the idea of research as an inspiration.
+
+27
+00:01:34,380 --> 00:01:37,790
+A jumping off point for
+uncovering opportunities.
+
+28
+00:01:37,790 --> 00:01:42,300
+It's important to remember that the aim
+of design research is understanding.
+
+29
+00:01:42,300 --> 00:01:46,570
+It's a process of learning,
+not of proving or justifying.
+
+30
+00:01:46,570 --> 00:01:50,430
+Design innovators are intent on
+understanding real human experience and
+
+31
+00:01:50,430 --> 00:01:53,910
+open to learning about people and
+their lives.
+
+32
+00:01:53,910 --> 00:01:56,460
+Learning and innovation go hand in hand.
+
+33
+00:01:56,460 --> 00:02:00,530
+By enrolling in this course you are
+embracing this leadership characteristic.
+
+34
+00:02:00,530 --> 00:02:02,830
+Examples of two of
+the techniques we use for
+
+35
+00:02:02,830 --> 00:02:07,680
+design research are immersive
+observation and structured interviews.
+
+36
+00:02:07,680 --> 00:02:12,420
+Immersive observation, which is research
+conducted in context where products or
+
+37
+00:02:12,420 --> 00:02:14,440
+services are actually experienced,
+
+38
+00:02:14,440 --> 00:02:19,430
+can be used to both identify
+opportunities and explore ideas.
+
+39
+00:02:19,430 --> 00:02:25,370
+Context offers rich clues far beyond what
+can be seen in a more anonymous setting.
+
+40
+00:02:25,370 --> 00:02:28,380
+Structured interviews are guided
+conversations that help
+
+41
+00:02:28,380 --> 00:02:32,260
+build our understanding of a user and
+his or her needs.
+
+42
+00:02:32,260 --> 00:02:35,400
+To do this,
+we need to make the user feel comfortable.
+
+43
+00:02:35,400 --> 00:02:39,020
+Empowering him or
+her to tell their stories.
+
+44
+00:02:39,020 --> 00:02:43,630
+It is through these methods that unmet and
+unarticulated needs are revealed.
+
+45
+00:02:43,630 --> 00:02:46,530
+Giving the design innovator
+an empathic perspective
+
+46
+00:02:46,530 --> 00:02:49,030
+that informs the decision-making process
+
+47
+00:02:49,030 --> 00:02:52,960
+while helping to illuminate a future
+state of what could be possible.
+
+48
+00:02:52,960 --> 00:02:55,860
+Design research teaches us
+never to assume that we already
+
+49
+00:02:55,860 --> 00:03:00,890
+know what people's experiences are like
+before we see them for ourselves.
+
+50
+00:03:00,890 --> 00:03:05,050
+The process of doing design research
+is opening yourself up to learn and
+
+51
+00:03:05,050 --> 00:03:06,450
+to be surprised.
+
+52
+00:03:06,450 --> 00:03:10,510
+Even if they work you're doing is about
+something as seemingly mundane and
+
+53
+00:03:10,510 --> 00:03:13,770
+ordinary as studying how
+people purchase food.
+
+54
+00:03:13,770 --> 00:03:18,980
+So you might be wondering, what sort of
+outcomes result from design research?
+
+55
+00:03:18,980 --> 00:03:21,620
+What does the capture
+design research look like?
+
+56
+00:03:21,620 --> 00:03:26,550
+Here's an example of what a design team
+capture by conducting design research.
+
+57
+00:03:26,550 --> 00:03:29,640
+The project was exploring the consumer
+experience of ordering and
+
+58
+00:03:29,640 --> 00:03:32,090
+pick up at a quick serve restaurant.
+
+59
+00:03:32,090 --> 00:03:35,590
+Through immersive observation and
+structured interviews the team discovered
+
+60
+00:03:35,590 --> 00:03:38,600
+variety of pain points that
+were both articulated and
+
+61
+00:03:38,600 --> 00:03:42,290
+unarticulated that revealed a number
+of opportunities for innovation.
+
+62
+00:03:43,550 --> 00:03:47,110
+Now let's talk about how you would
+prepare for design research.
+
+63
+00:03:47,110 --> 00:03:50,580
+Design research is more than
+hanging out and asking questions.
+
+64
+00:03:50,580 --> 00:03:55,870
+It needs to be thoughtfully planned,
+developed and rigorously executed.
+
+65
+00:03:55,870 --> 00:03:59,069
+The first thing you need to think
+about is your research objectives.
+
+66
+00:04:00,110 --> 00:04:03,700
+What do you want to learn and
+where do you want to learn it from?
+
+67
+00:04:03,700 --> 00:04:06,540
+Your research objectives are best
+crafted when they start with
+
+68
+00:04:06,540 --> 00:04:08,570
+verbs like understand.
+
+69
+00:04:08,570 --> 00:04:12,160
+So let's consider the challenge of
+developing new product opportunities for
+
+70
+00:04:12,160 --> 00:04:14,940
+families during the hectic
+breakfast occasion.
+
+71
+00:04:14,940 --> 00:04:17,570
+A good design research objective might be
+
+72
+00:04:17,570 --> 00:04:20,577
+understand the breakfast
+routines of busy families.
+
+73
+00:04:20,577 --> 00:04:25,020
+Conversely, a not-so-good design
+research objective would be,
+
+74
+00:04:25,020 --> 00:04:27,060
+why do families eat less cereal?
+
+75
+00:04:27,060 --> 00:04:31,020
+The former objective gives you room to
+observe a range of family interactions,
+
+76
+00:04:31,020 --> 00:04:35,160
+activities and environments, while
+the latter defines a problem that may or
+
+77
+00:04:35,160 --> 00:04:38,130
+may not be the most
+meaningful problem to solve.
+
+78
+00:04:38,130 --> 00:04:39,710
+After you have your objectives,
+
+79
+00:04:39,710 --> 00:04:43,350
+you need to consider where you
+go to conduct design research.
+
+80
+00:04:43,350 --> 00:04:46,930
+Remember, it's important to embrace
+that design research needs to happen
+
+81
+00:04:46,930 --> 00:04:48,500
+outside the office.
+
+82
+00:04:48,500 --> 00:04:52,820
+Observations coupled with in depth
+interviews are fundamental to
+
+83
+00:04:52,820 --> 00:04:56,150
+the meaningful understanding of people,
+environments.
+
+84
+00:04:56,150 --> 00:04:58,500
+Events, behaviors and interactions.
+
+85
+00:04:58,500 --> 00:05:01,630
+So if your challenge is new
+product opportunities for
+
+86
+00:05:01,630 --> 00:05:05,560
+families during the hectic breakfast
+occasion, you could consider conducting
+
+87
+00:05:05,560 --> 00:05:09,440
+your research with the family
+in their home during breakfast.
+
+88
+00:05:09,440 --> 00:05:13,580
+If that family eats in the car,
+you would go with them in the car.
+
+89
+00:05:13,580 --> 00:05:18,830
+That personal immersion, as uncomfortable
+as that may feel at first, Is important
+
+90
+00:05:18,830 --> 00:05:22,830
+for the design innovator to form
+an empathic lens from which to design.
+
+91
+00:05:22,830 --> 00:05:26,500
+To be clear,
+empathy is the action of understanding and
+
+92
+00:05:26,500 --> 00:05:30,860
+the ability to share someone else's
+feelings through an experience.
+
+93
+00:05:30,860 --> 00:05:34,970
+Design innovators are not only better
+informed through a lived experience and
+
+94
+00:05:34,970 --> 00:05:38,980
+development of an empathic lens,
+They are also inspired.
+
+95
+00:05:38,980 --> 00:05:39,960
+To expand on this,
+
+96
+00:05:39,960 --> 00:05:43,990
+I would recommend focusing on extreme
+users in order to understand unique
+
+97
+00:05:43,990 --> 00:05:48,100
+modes of behavior, which could not
+only inspire new possibilities, but
+
+98
+00:05:48,100 --> 00:05:53,190
+also debunk myths or commonly held truths
+about the area you are designing in.
+
+99
+00:05:53,190 --> 00:05:57,150
+It is also important to bear in
+mind that for this kind of research
+
+100
+00:05:57,150 --> 00:06:01,510
+your participants are experts and
+you need to treat them as such.
+
+101
+00:06:01,510 --> 00:06:04,940
+You are the learner and
+a guest in their world.
+
+102
+00:06:04,940 --> 00:06:07,790
+Your role is to be open minded,
+patient and
+
+103
+00:06:07,790 --> 00:06:11,924
+respectful of how users live their
+lives and to never be judgmental.
+
+104
+00:06:13,160 --> 00:06:16,040
+Once you have your objections and
+guide solidified you'll
+
+105
+00:06:16,040 --> 00:06:20,810
+need to think about which design research
+methods you'll want to use in the field.
+
+106
+00:06:20,810 --> 00:06:23,454
+In the next video we will
+explore the tools and
+
+107
+00:06:23,454 --> 00:06:27,151
+techniques necessary to conduct
+effective design research.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MUSIC]

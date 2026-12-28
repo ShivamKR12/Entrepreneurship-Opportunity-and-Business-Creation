@@ -1,0 +1,243 @@
+1
+00:00:04,700 --> 00:00:08,960
+Selamat datang kembali, ini adalah modul lima.
+
+2
+00:00:08,960 --> 00:00:13,490
+Sejauh ini, kita telah membuat keputusan mengenai segmen pelanggan,
+
+3
+00:00:14,830 --> 00:00:19,116
+proposisi nilai, saluran, dan hubungan pelanggan.
+
+4
+00:00:19,116 --> 00:00:21,357
+Sekarang, kita beralih ke blok bangunan nomor lima dan enam.
+
+5
+00:00:26,282 --> 00:00:31,836
+Aliran Pendapatan dan Sumber Daya Utama.
+
+6
+00:00:31,836 --> 00:00:38,020
+Pada tingkat dasar, blok bangunan aliran pendapatan mencoba menjawab pertanyaan, untuk nilai atau harga apa yang akan dibayar oleh segmen pelanggan?
+
+7
+00:00:38,020 --> 00:00:43,468
+Teknik-teknik umum untuk menentukan strategi penetapan harga adalah penetapan harga daftar tetap,
+
+8
+00:00:43,468 --> 00:00:47,468
+penetapan harga diskon, di situlah Anda biasanya memulai dengan harga tinggi.
+
+9
+00:00:47,468 --> 00:00:52,300
+Dan mungkin, tawarkan diskon yang signifikan untuk menarik pelanggan awal.
+
+10
+00:00:52,300 --> 00:00:56,030
+Penetapan harga yang bergantung pada volume dan penetapan harga yang bergantung pada pasar.
+
+11
+00:00:57,230 --> 00:01:02,460
+Dua kategori utama aliran pendapatan meliputi pendapatan transaksional,
+
+12
+00:01:02,460 --> 00:01:09,610
+seperti saat Anda membeli mobil atau barang di amazon.com dan pendapatan yang berulang.
+
+13
+00:01:09,610 --> 00:01:14,790
+Contoh yang baik adalah biaya berlangganan, biaya penggunaan dan biaya lisensi.
+
+14
+00:01:17,380 --> 00:01:21,740
+Selanjutnya, kita perlu menentukan sumber daya utama yang diperlukan untuk menciptakan dan
+
+15
+00:01:21,740 --> 00:01:23,510
+memberikan proposisi nilai kita.
+
+16
+00:01:25,910 --> 00:01:30,250
+Jenis utama sumber daya utama termasuk sumber daya fisik.
+
+17
+00:01:31,400 --> 00:01:35,930
+Kategori ini mencakup aset fisik seperti mesin, pabrik,
+
+18
+00:01:35,930 --> 00:01:41,270
+gudang, kendaraan, atau sistem penjualan untuk menyebutkan beberapa di antaranya.
+
+19
+00:01:43,720 --> 00:01:46,740
+Kategori berikutnya adalah manusia dan intelektual.
+
+20
+00:01:48,380 --> 00:01:52,560
+Hampir setiap bisnis saat ini membutuhkan sumber daya manusia dan
+
+21
+00:01:52,560 --> 00:01:56,510
+mereka sangat penting di pasar baru kita yang padat pengetahuan.
+
+22
+00:01:58,320 --> 00:02:03,936
+Sumber daya intelektual sering kali mencakup branding Anda, pengetahuan hak milik,
+
+23
+00:02:03,936 --> 00:02:07,770
+yang terkadang juga disebut modal intelektual.
+
+24
+00:02:07,770 --> 00:02:11,116
+Contoh lain dari sumber daya intelektual adalah paten.
+
+25
+00:02:11,116 --> 00:02:13,430
+Dan tentu saja, basis data pelanggan Anda.
+
+26
+00:02:15,042 --> 00:02:19,358
+Dan yang tak kalah pentingnya, sumber daya keuangan.
+
+27
+00:02:19,358 --> 00:02:24,958
+Mayoritas model bisnis membutuhkan sumber daya keuangan yang signifikan yang berasal
+
+28
+00:02:24,958 --> 00:02:30,158
+dari kombinasi berbagai sumber termasuk uang tunai, jalur kredit dari bank, dan
+
+29
+00:02:30,158 --> 00:02:34,399
+mungkin menawarkan opsi saham sebagai imbalan atas investasi.
+
+30
+00:02:34,399 --> 00:02:39,190
+Dan untuk banyak bisnis baru, sumber daya keuangan biasanya berasal dari
+
+31
+00:02:39,190 --> 00:02:42,277
+aset Anda sendiri dan terkadang dari keluarga dan teman.
+
+32
+00:02:47,318 --> 00:02:49,935
+Untuk proyek kampus model bisnis saya,
+
+33
+00:02:49,935 --> 00:02:55,020
+Saya berpikir bahwa aliran pendapatan akan berasal dari dua sumber utama.
+
+34
+00:02:56,120 --> 00:03:01,440
+Pertama, biaya per transaksi per orang di mana orang tua akan membeli
+
+35
+00:03:01,440 --> 00:03:05,340
+program pembelajaran mobile kesiapan karir untuk putra atau putri mereka.
+
+36
+00:03:06,890 --> 00:03:12,004
+Program gamifikasi online akan menawarkan sekitar 15 jam pelatihan mendalam
+
+37
+00:03:12,004 --> 00:03:16,947
+tentang cara mengembangkan dan mengimplementasikan rencana karir yang sukses.
+
+38
+00:03:26,746 --> 00:03:32,636
+Kami berpikir bahwa harga daftar tetap akan berkisar antara $195 dan $395 per orang.
+
+39
+00:03:32,636 --> 00:03:38,334
+Sumber pendapatan kedua mungkin dari sponsor perusahaan.
+
+40
+00:03:38,334 --> 00:03:42,441
+Jika kami dapat menarik sponsor perusahaan yang juga sangat percaya pada kebutuhan akan program perencanaan karier berkualitas tinggi bagi kaum muda,
+
+41
+00:03:42,441 --> 00:03:46,906
+maka biaya per orang akan mendekati $195 per orang.
+
+42
+00:03:46,906 --> 00:03:49,239
+Jika kami tidak dapat menarik sponsor perusahaan,
+
+43
+00:03:49,239 --> 00:03:51,970
+maka biaya per orang mungkin akan mendekati 395 dolar.
+
+44
+00:03:51,970 --> 00:03:57,551
+Dengan sumber daya utama, saya memperkirakan bahwa kami akan
+
+45
+00:03:57,551 --> 00:04:03,915
+terutama sumber daya manusia dan intelektual.
+
+46
+00:04:08,754 --> 00:04:13,592
+Sumber daya intelektual akan melibatkan akses ke platform pembelajaran mobile
+
+47
+00:04:13,592 --> 00:04:14,758
+berkualitas tinggi yang dirancang dengan menggunakan praktik terbaik dalam gamifikasi dan
+
+48
+00:04:17,797 --> 00:04:22,510
+pembelajaran online.
+
+49
+00:04:22,510 --> 00:04:24,695
+Sumber daya manusia adalah tim profesional yang disediakan oleh universitas untuk proyek ini.
+
+50
+00:04:24,695 --> 00:04:30,010
+Selain itu, merekrut pelatih perencanaan karier bersertifikat untuk bergabung dengan proyek ini.
+
+51
+00:04:34,238 --> 00:04:36,095
+Sekarang, giliran Anda.
+
+52
+00:04:36,095 --> 00:04:40,274
+Tugas modul lima Anda adalah seperti yang Anda ingat,
+
+53
+00:04:40,274 --> 00:04:45,424
+tugas Anda adalah untuk berpartisipasi dalam kelompok diskusi dengan menjawab
+
+54
+00:04:45,424 --> 00:04:50,088
+pertanyaan, apa hal terpenting yang saya pelajari
+
+55
+00:04:50,088 --> 00:04:54,579
+saat menonton video animasi berjudul Proving It?
+
+56
+00:04:54,579 --> 00:04:57,060
+Selanjutnya, ada dua tugas aplikasi.
+
+57
+00:04:58,290 --> 00:05:01,000
+Dengan ide yang Anda miliki, identifikasi dan
+
+58
+00:05:01,000 --> 00:05:05,430
+jelaskan aliran pendapatan dan sumber daya utama Anda.
+
+59
+00:05:06,590 --> 00:05:12,010
+Kemudian seperti yang saya lakukan, tambahkan keputusan Anda ke kanvas model bisnis Anda.
+
+60
+00:05:12,010 --> 00:05:15,880
+Dan omong-omong, selamat, Anda sudah lebih dari separuh jalan dalam program ini.
+
+61
+00:05:17,040 --> 00:05:21,040
+Baiklah, kita akan bertemu lagi di awal modul enam.

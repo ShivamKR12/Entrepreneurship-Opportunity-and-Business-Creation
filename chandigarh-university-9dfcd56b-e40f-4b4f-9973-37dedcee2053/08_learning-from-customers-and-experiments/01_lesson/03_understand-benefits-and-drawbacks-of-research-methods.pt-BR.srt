@@ -1,0 +1,239 @@
+1
+00:00:01,445 --> 00:00:02,652
+Oi de novo.
+
+2
+00:00:02,652 --> 00:00:05,533
+Agora você conheceu os métodos de pesquisa
+
+3
+00:00:05,533 --> 00:00:08,470
+que são comumente usados no campo da UX.
+
+4
+00:00:08,470 --> 00:00:11,017
+Com muitos métodos diferentes para escolher,
+
+5
+00:00:11,017 --> 00:00:13,800
+pode ser difícil saber qual método usar.
+
+6
+00:00:13,800 --> 00:00:15,450
+Nós temos tudo o que você precisa.
+
+7
+00:00:15,450 --> 00:00:19,745
+A seguir, abordaremos as vantagens e desvantagens dos métodos de pesquisa,
+
+8
+00:00:19,745 --> 00:00:24,590
+como pesquisa secundária, entrevistas, pesquisas e estudos de usabilidade.
+
+9
+00:00:24,590 --> 00:00:28,050
+Também discutiremos por que você escolheria um método em vez de outro.
+
+10
+00:00:29,190 --> 00:00:31,170
+Lembra do que mencionamos anteriormente?
+
+11
+00:00:31,170 --> 00:00:35,720
+O método de pesquisa que escolhemos depende da pergunta que estamos tentando responder.
+
+12
+00:00:35,720 --> 00:00:40,366
+Se estamos apenas começando com um projeto, podemos usar uma pesquisa secundária
+
+13
+00:00:40,366 --> 00:00:45,370
+para conhecer as estatísticas, fatos e números que já existem sobre nossos usuários.
+
+14
+00:00:45,370 --> 00:00:49,100
+Por exemplo, imagine que você está criando um aplicativo de orçamento.
+
+15
+00:00:49,100 --> 00:00:53,590
+Talvez você queira analisar as tendências históricas de gastos de pessoas na faixa dos 20 anos.
+
+16
+00:00:53,590 --> 00:00:58,440
+Ou talvez você queira saber em que esses jovens adultos realmente gastam seu dinheiro.
+
+17
+00:00:58,440 --> 00:01:02,470
+Provavelmente, um estudo confiável sobre isso já existe.
+
+18
+00:01:02,470 --> 00:01:06,120
+Encontrar um pode economizar tempo e dinheiro para sua equipe.
+
+19
+00:01:06,120 --> 00:01:09,960
+Além disso, por que refazer um trabalho que já foi feito?
+
+20
+00:01:10,080 --> 00:01:13,601
+Outra coisa interessante sobre a pesquisa secundária é que ela é imediatamente
+
+21
+00:01:13,601 --> 00:01:15,030
+acessível.
+
+22
+00:01:15,030 --> 00:01:18,400
+Normalmente, tudo o que você precisa é de uma boa conexão com a Internet.
+
+23
+00:01:18,400 --> 00:01:24,280
+Por último, a pesquisa secundária pode ser usada para apoiar sua própria pesquisa primária.
+
+24
+00:01:24,280 --> 00:01:26,825
+Se os usuários mencionaram algo durante as entrevistas,
+
+25
+00:01:26,825 --> 00:01:30,490
+talvez você queira encontrar uma pesquisa secundária para comprovar isso.
+
+26
+00:01:30,490 --> 00:01:34,190
+Mas também há desvantagens na pesquisa secundária. A
+
+27
+00:01:34,190 --> 00:01:38,368
+pesquisa secundária não permite que você observe os usuários interagindo com seu aplicativo
+
+28
+00:01:38,368 --> 00:01:40,020
+de orçamento.
+
+29
+00:01:40,020 --> 00:01:44,950
+Portanto, você não terá feedback sobre como os usuários se sentem em relação ao seu produto.
+
+30
+00:01:44,950 --> 00:01:47,730
+A seguir, vamos falar sobre entrevistas.
+
+31
+00:01:47,730 --> 00:01:51,200
+As entrevistas permitem que você entenda o que os usuários pensam e por quê.
+
+32
+00:01:52,210 --> 00:01:56,640
+Durante as entrevistas, também há a oportunidade de fazer perguntas complementares e
+
+33
+00:01:56,640 --> 00:01:59,790
+realmente entender a experiência do usuário.
+
+34
+00:01:59,790 --> 00:02:03,890
+A principal desvantagem é que as entrevistas consomem muito tempo e dinheiro.
+
+35
+00:02:03,890 --> 00:02:06,541
+Isso significa que você acabará com uma amostra pequena,
+
+36
+00:02:06,541 --> 00:02:09,390
+o que pode ser arriscado ao lançar um produto totalmente novo.
+
+37
+00:02:10,620 --> 00:02:12,960
+Um compromisso são as pesquisas.
+
+38
+00:02:12,960 --> 00:02:14,415
+Como aprendemos anteriormente,
+
+39
+00:02:14,415 --> 00:02:19,320
+as pesquisas nos permitem obter feedback de uma amostra maior de usuários.
+
+40
+00:02:19,320 --> 00:02:23,860
+Outros benefícios das pesquisas são que elas são rápidas e baratas.
+
+41
+00:02:23,860 --> 00:02:26,780
+Você pode ouvir as perspectivas de muitos usuários muito rapidamente.
+
+42
+00:02:27,860 --> 00:02:32,890
+Uma grande desvantagem de usar pesquisas é que o feedback dos usuários é limitado.
+
+43
+00:02:32,890 --> 00:02:35,630
+As perguntas da pesquisa não permitem um feedback aprofundado.
+
+44
+00:02:36,820 --> 00:02:40,720
+Por último, mas não menos importante, vamos pensar nos estudos de usabilidade.
+
+45
+00:02:40,720 --> 00:02:45,370
+Os estudos de usabilidade nos permitem observar em primeira mão a interação do usuário
+
+46
+00:02:45,370 --> 00:02:46,750
+com nosso produto.
+
+47
+00:02:46,750 --> 00:02:50,860
+Nossos designs fazem sentido para nós porque fomos nós que os criamos.
+
+48
+00:02:50,860 --> 00:02:54,640
+Mas isso não garante que eles façam sentido para todos os usuários.
+
+49
+00:02:54,640 --> 00:02:58,741
+Os estudos de usabilidade evitam que nossas suposições atrapalhem o reconhecimento da experiência real
+
+50
+00:02:58,741 --> 00:03:01,190
+do usuário.
+
+51
+00:03:01,190 --> 00:03:05,270
+Além disso, os estudos de usabilidade permitem que o usuário forneça um feedback detalhado.
+
+52
+00:03:06,280 --> 00:03:10,781
+A desvantagem dos estudos de usabilidade é que eles medem apenas uma coisa:
+
+53
+00:03:10,781 --> 00:03:13,580
+a facilidade de uso do produto.
+
+54
+00:03:13,580 --> 00:03:17,183
+Outra desvantagem dos estudos de usabilidade é que eles são caros,
+
+55
+00:03:17,183 --> 00:03:22,230
+porque você precisa levar os usuários ao laboratório e reembolsá-los pelo tempo gasto.
+
+56
+00:03:22,230 --> 00:03:26,550
+Por fim, a forma como um usuário interage com seu produto em um ambiente de laboratório
+
+57
+00:03:26,550 --> 00:03:30,260
+é diferente de como ele realmente o usará na vida real.
+
+58
+00:03:30,260 --> 00:03:34,066
+Tudo bem, agora você tem uma compreensão básica das vantagens e
+
+59
+00:03:34,066 --> 00:03:37,630
+desvantagens de quatro métodos comuns de pesquisa de usuários.
+
+60
+00:03:37,630 --> 00:03:41,690
+Em seguida, mudaremos de marcha e identificaremos preconceitos na pesquisa de UX.

@@ -1,0 +1,694 @@
+1
+00:00:04,130 --> 00:00:06,720
+Hey there. Welcome to
+
+2
+00:00:06,720 --> 00:00:09,660
+the second week of our
+innovation management course.
+
+3
+00:00:09,660 --> 00:00:12,690
+In the first week, we
+introduced some key concepts,
+
+4
+00:00:12,690 --> 00:00:14,610
+discussed the difference
+between incremental,
+
+5
+00:00:14,610 --> 00:00:16,560
+radical innovation,
+and introduced
+
+6
+00:00:16,560 --> 00:00:18,209
+the idea that uncertainty
+
+7
+00:00:18,209 --> 00:00:19,860
+matters for innovation
+management.
+
+8
+00:00:19,860 --> 00:00:23,600
+In this module, we'll take
+a deeper look at how we
+
+9
+00:00:23,600 --> 00:00:26,330
+can manage incremental
+innovation projects.
+
+10
+00:00:26,330 --> 00:00:27,610
+Let's get to it.
+
+11
+00:00:27,610 --> 00:00:29,210
+Incremental innovation is,
+
+12
+00:00:29,210 --> 00:00:30,890
+in many senses, the bread
+
+13
+00:00:30,890 --> 00:00:32,720
+and butter of
+innovation management.
+
+14
+00:00:32,720 --> 00:00:34,280
+It is the main activity of
+
+15
+00:00:34,280 --> 00:00:36,620
+R&D departments in
+larger organizations,
+
+16
+00:00:36,620 --> 00:00:38,210
+and it's responsible for most of
+
+17
+00:00:38,210 --> 00:00:40,810
+the data work of
+innovation managers.
+
+18
+00:00:40,810 --> 00:00:43,220
+However, we rarely
+read about it in
+
+19
+00:00:43,220 --> 00:00:44,960
+the tech news and is not often
+
+20
+00:00:44,960 --> 00:00:47,225
+discussed when they
+talk about innovation.
+
+21
+00:00:47,225 --> 00:00:51,845
+Sure, the new 2023 model
+of a General Motors car
+
+22
+00:00:51,845 --> 00:00:53,810
+may not be as exciting as
+
+23
+00:00:53,810 --> 00:00:56,825
+the self-driving electric
+vehicles they're working on.
+
+24
+00:00:56,825 --> 00:00:58,070
+But for the company,
+
+25
+00:00:58,070 --> 00:00:59,515
+it is just as important.
+
+26
+00:00:59,515 --> 00:01:02,550
+Let's begin, let's
+dispel in some myths.
+
+27
+00:01:02,550 --> 00:01:05,430
+Incremental does
+not mean low tech.
+
+28
+00:01:05,430 --> 00:01:07,230
+There is, as we have seen,
+
+29
+00:01:07,230 --> 00:01:10,160
+more technology involved
+in developing a new state
+
+30
+00:01:10,160 --> 00:01:13,300
+of the art smartphone than
+in creating the post it.
+
+31
+00:01:13,300 --> 00:01:15,920
+A lot of technological
+progress takes
+
+32
+00:01:15,920 --> 00:01:18,425
+place and is used for
+incremental innovation.
+
+33
+00:01:18,425 --> 00:01:20,870
+Second, incremental
+innovation is what
+
+34
+00:01:20,870 --> 00:01:23,330
+pays the bills while investing
+
+35
+00:01:23,330 --> 00:01:27,380
+highly uncertain 10-year long
+radical innovation projects
+
+36
+00:01:27,380 --> 00:01:31,040
+is important for the long-term
+survival of the company,
+
+37
+00:01:31,040 --> 00:01:32,810
+it won't generate the money that
+
+38
+00:01:32,810 --> 00:01:34,930
+it needs in the short run.
+
+39
+00:01:34,930 --> 00:01:37,290
+Remaining competitive,
+and updating
+
+40
+00:01:37,290 --> 00:01:39,765
+its products will do just that.
+
+41
+00:01:39,765 --> 00:01:42,740
+This is why incremental
+innovation matters so much.
+
+42
+00:01:42,740 --> 00:01:44,630
+It is the main way
+companies use to
+
+43
+00:01:44,630 --> 00:01:47,645
+increase or at least
+maintain their cash flows.
+
+44
+00:01:47,645 --> 00:01:50,635
+Third, incremental
+innovation's abundant.
+
+45
+00:01:50,635 --> 00:01:52,730
+It outnumbers radical
+innovations in
+
+46
+00:01:52,730 --> 00:01:54,960
+every larger organization
+that I know of.
+
+47
+00:01:54,960 --> 00:01:56,465
+To give you a number,
+
+48
+00:01:56,465 --> 00:01:59,390
+I will study the large
+Brazilian organization in
+
+49
+00:01:59,390 --> 00:02:01,730
+the petrochemical
+sector that is highly
+
+50
+00:02:01,730 --> 00:02:04,490
+innovative and has a
+huge R&D department.
+
+51
+00:02:04,490 --> 00:02:06,410
+At the time, they were managing
+
+52
+00:02:06,410 --> 00:02:08,780
+around 400 incremental
+
+53
+00:02:08,780 --> 00:02:11,270
+innovation projects
+simultaneously,
+
+54
+00:02:11,270 --> 00:02:14,630
+and they're around five
+radical innovation projects.
+
+55
+00:02:14,630 --> 00:02:17,735
+Incremental innovation
+may not be that flashy,
+
+56
+00:02:17,735 --> 00:02:19,640
+but it is responsible for
+
+57
+00:02:19,640 --> 00:02:22,850
+around 90-95 percent of
+
+58
+00:02:22,850 --> 00:02:25,010
+the innovation
+efforts of companies.
+
+59
+00:02:25,010 --> 00:02:27,085
+This is true for a good reason.
+
+60
+00:02:27,085 --> 00:02:29,630
+It makes sense that
+companies that are
+
+61
+00:02:29,630 --> 00:02:32,345
+competing markets need to create
+
+62
+00:02:32,345 --> 00:02:34,820
+the short-term profits
+that can later be
+
+63
+00:02:34,820 --> 00:02:37,640
+reinvested in the radical
+innovation projects,
+
+64
+00:02:37,640 --> 00:02:39,835
+which usually take a long time.
+
+65
+00:02:39,835 --> 00:02:41,545
+By now I think,
+
+66
+00:02:41,545 --> 00:02:43,420
+a formal definition is in order.
+
+67
+00:02:43,420 --> 00:02:46,040
+We can define incremental
+innovation as
+
+68
+00:02:46,040 --> 00:02:47,570
+a series of small
+improvements/product
+
+69
+00:02:47,570 --> 00:02:49,629
+, service, or process.
+
+70
+00:02:49,629 --> 00:02:51,800
+Often, it is related
+to increasing
+
+71
+00:02:51,800 --> 00:02:53,600
+some technical attribute or
+
+72
+00:02:53,600 --> 00:02:55,570
+decreasing the cost
+of production.
+
+73
+00:02:55,570 --> 00:02:57,800
+It is intuitive to think about
+
+74
+00:02:57,800 --> 00:02:59,200
+the smartphone market which
+
+75
+00:02:59,200 --> 00:03:01,190
+excels at this type
+of innovation.
+
+76
+00:03:01,190 --> 00:03:03,200
+Every year, small improvements
+
+77
+00:03:03,200 --> 00:03:05,320
+are made to the new
+lines of projects.
+
+78
+00:03:05,320 --> 00:03:07,310
+Eventually, these improvements
+
+79
+00:03:07,310 --> 00:03:08,945
+accumulate over time though,
+
+80
+00:03:08,945 --> 00:03:10,700
+and while there is little
+difference between
+
+81
+00:03:10,700 --> 00:03:14,000
+a 2010 phone and at 2011 model,
+
+82
+00:03:14,000 --> 00:03:16,850
+there's a lot of difference
+in technical attributes for
+
+83
+00:03:16,850 --> 00:03:20,860
+a 2021 model when
+compared to for 2011 one.
+
+84
+00:03:20,860 --> 00:03:23,600
+As we have seen, companies
+need to manage a lot
+
+85
+00:03:23,600 --> 00:03:26,450
+of incremental innovation
+projects simultaneously.
+
+86
+00:03:26,450 --> 00:03:30,425
+Therefore, this requires a
+well-structured process.
+
+87
+00:03:30,425 --> 00:03:33,605
+If you have 400
+projects to manage,
+
+88
+00:03:33,605 --> 00:03:36,160
+you'll have to standardize
+how they're managed.
+
+89
+00:03:36,160 --> 00:03:39,065
+This is exactly what
+happens in real life.
+
+90
+00:03:39,065 --> 00:03:41,630
+Managing incremental
+innovation is
+
+91
+00:03:41,630 --> 00:03:43,900
+what large companies
+are the best at.
+
+92
+00:03:43,900 --> 00:03:45,530
+They do it following very
+
+93
+00:03:45,530 --> 00:03:48,290
+strict project
+management protocols.
+
+94
+00:03:48,290 --> 00:03:50,330
+While there are
+differences in the way
+
+95
+00:03:50,330 --> 00:03:52,475
+organizations manage
+their projects,
+
+96
+00:03:52,475 --> 00:03:54,305
+most, if not all,
+
+97
+00:03:54,305 --> 00:03:55,975
+follow a similar structure.
+
+98
+00:03:55,975 --> 00:03:57,390
+This is known as
+
+99
+00:03:57,390 --> 00:04:00,155
+the Stage-Gate model for
+innovation management.
+
+100
+00:04:00,155 --> 00:04:03,100
+In this figure, you can
+see the Stage-Gate model.
+
+101
+00:04:03,100 --> 00:04:05,060
+It was first described by
+
+102
+00:04:05,060 --> 00:04:08,780
+Professor Cooper in the
+1980s after he conducted
+
+103
+00:04:08,780 --> 00:04:12,530
+a rigorous research for the
+world's most innovative firms
+
+104
+00:04:12,530 --> 00:04:14,810
+whose objective was
+to understand how
+
+105
+00:04:14,810 --> 00:04:17,120
+they actually managed
+their innovation projects.
+
+106
+00:04:17,120 --> 00:04:19,220
+He then consolidated all of
+
+107
+00:04:19,220 --> 00:04:21,140
+that information
+into a simple to
+
+108
+00:04:21,140 --> 00:04:23,860
+understand project
+management model.
+
+109
+00:04:23,860 --> 00:04:26,260
+This model, or similar ones
+
+110
+00:04:26,260 --> 00:04:28,150
+such as the Innovation
+Funnel approach,
+
+111
+00:04:28,150 --> 00:04:30,445
+follow a very simple logic.
+
+112
+00:04:30,445 --> 00:04:34,075
+Innovation management
+must be standardized.
+
+113
+00:04:34,075 --> 00:04:37,355
+All projects must
+follow the same steps.
+
+114
+00:04:37,355 --> 00:04:40,270
+Managers must make
+decisions on whether
+
+115
+00:04:40,270 --> 00:04:43,430
+to kill the project or
+not, between each stage.
+
+116
+00:04:43,430 --> 00:04:45,925
+There are stages
+where work gets done,
+
+117
+00:04:45,925 --> 00:04:47,560
+usually developing a report on
+
+118
+00:04:47,560 --> 00:04:49,585
+the quality and
+viability of the idea,
+
+119
+00:04:49,585 --> 00:04:51,775
+gathering data on
+consumer preferences
+
+120
+00:04:51,775 --> 00:04:53,470
+and estimated future cash flows.
+
+121
+00:04:53,470 --> 00:04:56,380
+Then there are also
+gates where managers
+
+122
+00:04:56,380 --> 00:04:57,820
+make decisions to continue with
+
+123
+00:04:57,820 --> 00:04:59,850
+the project or abandon it.
+
+124
+00:04:59,850 --> 00:05:03,345
+The problem is, to do
+so, you need data.
+
+125
+00:05:03,345 --> 00:05:05,985
+To create a good
+financial projection
+
+126
+00:05:05,985 --> 00:05:08,290
+about the viability
+of an innovation,
+
+127
+00:05:08,290 --> 00:05:09,890
+your company needs to know how
+
+128
+00:05:09,890 --> 00:05:11,875
+much of the market
+share to capture,
+
+129
+00:05:11,875 --> 00:05:14,840
+what would be the cost of
+production, and so on.
+
+130
+00:05:14,840 --> 00:05:16,640
+So it works great for managing
+
+131
+00:05:16,640 --> 00:05:19,250
+incremental innovations
+where there are some risk,
+
+132
+00:05:19,250 --> 00:05:20,765
+there is little uncertainty.
+
+133
+00:05:20,765 --> 00:05:22,865
+Managing primitive innovation is
+
+134
+00:05:22,865 --> 00:05:24,815
+at its core, managing risk.
+
+135
+00:05:24,815 --> 00:05:27,230
+We can and should calculate
+
+136
+00:05:27,230 --> 00:05:28,670
+the upside of the new version
+
+137
+00:05:28,670 --> 00:05:30,260
+of this product, for example.
+
+138
+00:05:30,260 --> 00:05:32,420
+We can also estimate the risks,
+
+139
+00:05:32,420 --> 00:05:35,290
+technological and
+market-related that were faced.
+
+140
+00:05:35,290 --> 00:05:37,490
+The more incremental
+innovation is,
+
+141
+00:05:37,490 --> 00:05:38,510
+the more we can rely on
+
+142
+00:05:38,510 --> 00:05:41,255
+financial projections
+to guide our decisions.
+
+143
+00:05:41,255 --> 00:05:44,095
+This is what the Stage-Gate
+model is all about.
+
+144
+00:05:44,095 --> 00:05:46,880
+Gathering data and
+using it to help us
+
+145
+00:05:46,880 --> 00:05:48,650
+understand how
+viable the project
+
+146
+00:05:48,650 --> 00:05:50,630
+is from the financial
+perspective.
+
+147
+00:05:50,630 --> 00:05:52,040
+In the next lesson,
+
+148
+00:05:52,040 --> 00:05:53,450
+we will discuss how we could use
+
+149
+00:05:53,450 --> 00:05:55,310
+a risk management approach and
+
+150
+00:05:55,310 --> 00:05:57,655
+apply it to incremental
+innovation projects.
+
+151
+00:05:57,655 --> 00:05:59,650
+Let's get to it.

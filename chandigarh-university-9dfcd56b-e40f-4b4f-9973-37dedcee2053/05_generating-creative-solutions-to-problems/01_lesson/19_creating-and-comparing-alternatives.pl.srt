@@ -1,0 +1,474 @@
+1
+00:00:01,275 --> 00:00:06,307
+W tym wideo chciałbym omówić zalety tworzenia i porównywania wariantów.
+
+2
+00:00:06,307 --> 00:00:08,723
+W tym celu podzielę się z wami pewnym badaniem
+
+3
+00:00:08,723 --> 00:00:13,572
+jakie robiliśmy ze Stevenem Dow na postdoktoracie na Stanfordzie.
+
+4
+00:00:14,741 --> 00:00:18,340
+Kiedy zaczynasz projektować, czy lepiej jest stawiać na jakość
+
+5
+00:00:18,340 --> 00:00:21,940
+i szukać najlepszego możliwego projektu?
+
+6
+00:00:21,940 --> 00:00:29,131
+A może lepiej postawić na ilość i spróbować zrozumieć projekt?
+
+7
+00:00:29,131 --> 00:00:34,967
+Jest taka historia Baylesa i Orlanda, o nauczycielu plastyki, który dzieli klasę na pół
+
+8
+00:00:34,967 --> 00:00:37,046
+i pierwszej połowie mówi:
+
+9
+00:00:37,046 --> 00:00:42,779
+"Ocenię wyłącznie jakość najlepszej spośród waszych prac."
+
+10
+00:00:42,779 --> 00:00:44,557
+A drugiej połowie klasy mówi:
+
+11
+00:00:44,557 --> 00:00:48,281
+"Ocenię was na podstawie ilości dostarczonych prac,
+
+12
+00:00:48,281 --> 00:00:52,446
+niezależnie od ich jakości. Liczy się tylko ilość."
+
+13
+00:00:52,446 --> 00:00:57,799
+Nauczyciel zaobserwował, że grupa stawiająca na ilość produkowała mnóstwo prac
+
+14
+00:00:57,799 --> 00:00:59,842
+i uczyła się na własnych błędach.
+
+15
+00:00:59,842 --> 00:01:02,613
+Tymczasem grupa jakościowa siedziała i rozmyślała. Na koniec
+
+16
+00:01:02,613 --> 00:01:07,705
+mieli do pokazania głównie wybujałe teorie i stertę gliny.
+
+17
+00:01:07,705 --> 00:01:14,096
+Daje nam to obraz jakie są zalety szybkiego produkowania wariantów.
+
+18
+00:01:14,096 --> 00:01:19,095
+Żeby to zbadać, Steven i ja kazaliśmy ludziom robić 'ochraniacze' dla jajek.
+
+19
+00:01:19,095 --> 00:01:21,096
+Może robiliście takie rzeczy w szkole.
+
+20
+00:01:21,096 --> 00:01:23,898
+Jeśli nie, to polecam, bo to świetna zabawa.
+
+21
+00:01:23,898 --> 00:01:25,708
+Chodzi w tym przede wszystkim o to,
+
+22
+00:01:25,708 --> 00:01:30,286
+żeby skonstruować coś, co ochroni spadające jajko przed stłuczeniem.
+
+23
+00:01:30,286 --> 00:01:36,432
+Tu wyrzucamy jajko z mojego biura na 3 piętrze.
+I, cud nad cudy, jajko jest całe.
+
+24
+00:01:36,432 --> 00:01:42,083
+Zadaliśmy taką pracę sporej grupie osób, a oni powymyślali przerozmaite urządzenia.
+
+25
+00:01:42,083 --> 00:01:47,588
+Wpadali na dobre pomysły, złe pomysły, tworzyli kreatywne rozwiązania i nudne schematy.
+
+26
+00:01:47,588 --> 00:01:50,460
+Ale szczególnie interesujące jest tutaj
+
+27
+00:01:50,460 --> 00:01:58,479
+że w ogóle ludzie często podchwytują jakiś pomysł i trzymają się go uporczywie.
+
+28
+00:01:58,479 --> 00:02:02,582
+Tu mamy kilku uczestników badania mówiących o tym doświadczeniu.
+
+29
+00:02:02,582 --> 00:02:07,395
+(No... nie wiem, z jakiegoś powodu ten pomysł wydawał mi się najlepszy,
+
+30
+00:02:07,395 --> 00:02:12,163
+że trzeba zrobić platformę amortyzującą, taką jaką się da, z dostępnych materiałów.
+
+31
+00:02:12,163 --> 00:02:14,286
+Nie widzę innego sposobu.
+
+32
+00:02:14,286 --> 00:02:18,331
+>>Nie jestem szczególnie dobry w myśleniu poza schematem,
+
+33
+00:02:18,331 --> 00:02:21,977
+więc kiedy wpadłem na jakiś pomysł, to chciałem zrobić tak, żeby zadziałał.
+
+34
+00:02:21,977 --> 00:02:27,512
+>>Ja poszłam w pomysł ze spadochronem, z tym co miałam od początku.
+
+35
+00:02:27,512 --> 00:02:33,249
+>>To najlepsze podejście do tego projektu.
+
+36
+00:02:34,172 --> 00:02:38,970
+Widzimy tu przykład czegoś, co Karl Duncker nazwał "fiksacją funkcjonalną".
+
+37
+00:02:38,970 --> 00:02:44,585
+W eksperymentach, które prowadził w latach 40., dawał ludziom np. takie zadania:
+
+38
+00:02:44,585 --> 00:02:50,103
+"Przymocuj świeczkę do ściany tak, żeby wosk nie kapał na stół."
+
+39
+00:02:50,103 --> 00:02:53,352
+Rozwiązanie znalazło 10, może 20% osób.
+
+40
+00:02:53,352 --> 00:03:03,245
+Zastanówcie się, czy umiecie rozwiązać to zadanie.
+
+41
+00:03:03,245 --> 00:03:07,665
+Rozwiązaniem, na które pewnie wpadło kilkoro z was, ale nie większość,
+
+42
+00:03:07,665 --> 00:03:13,495
+jest wzięcie pudełka w którym są pinezki i wykorzystanie go jako podstawki pod świeczkę.
+
+43
+00:03:13,495 --> 00:03:16,619
+To skutecznie ochroni stół przed kapiącym woskiem.
+
+44
+00:03:16,619 --> 00:03:24,239
+Ciekawe jest tutaj to, że przez pinezki w pudełku
+nie zauważamy samego pudełka.
+
+45
+00:03:24,239 --> 00:03:29,640
+Jeśli dać ludziom dokładnie to samo zadanie,
+ale z pinezkami wysypanymi z pudełka,
+
+46
+00:03:29,640 --> 00:03:33,851
+pudełko z miejsca staje się oczywistym rekwizytem
+
+47
+00:03:33,851 --> 00:03:37,074
+I prawie wszyscy rozwiązują zadanie w ten sam sposób.
+
+48
+00:03:37,074 --> 00:03:39,463
+Steven i ja postanowiliśmy sprawdzić,
+
+49
+00:03:39,463 --> 00:03:44,788
+czy możemy poprawić proces projektowy tak,
+żeby ludzie tworzyli więcej wariantów.
+
+50
+00:03:44,788 --> 00:03:49,533
+Jedną z rzeczy, które zrobiliśmy,
+było zmuszenie ludzi do alternatywnych rozwiązań.
+
+51
+00:03:49,533 --> 00:03:52,162
+Nazwaliśmy to prototypowaniem równoległym.
+
+52
+00:03:52,162 --> 00:03:58,653
+W tym przypadku kazaliśmy ludziom opracować graficzne reklamy internetowe.
+
+53
+00:03:58,653 --> 00:04:01,509
+Postawiliśmy więc ludzi w dwóch sytuacjach:
+
+54
+00:04:01,509 --> 00:04:07,824
+Mogli pracować serią, iteracyjne przechodząc rzez sześć wariantów tego samego projektu;
+
+55
+00:04:07,824 --> 00:04:13,635
+albo projektować równolegle, zrobić 3 warianty, zebrać feedback, zrobić 2 warianty,
+
+56
+00:04:13,635 --> 00:04:16,080
+Znów feedback, i wreszcie wariant końcowy.
+
+57
+00:04:16,080 --> 00:04:20,834
+Powinienem wspomnieć, że czas przeznaczony na oba zadania był taki sam,
+
+58
+00:04:20,834 --> 00:04:24,506
+oba przypadki przewidywały też tyle samo na komentarze.
+
+59
+00:04:24,506 --> 00:04:27,631
+Jedyna różnica to kiedy i jak dotarli do końca projektu.
+
+60
+00:04:29,354 --> 00:04:33,709
+I znowu, ludzie wpadali na różne pomysły. Twórcze lub mierne,
+
+61
+00:04:33,709 --> 00:04:41,923
+dobrze lub źle wykonane. Dzięki analizie webowej mogliśmy sprawdzić
+
+62
+00:04:41,923 --> 00:04:46,617
+Jak często ludzie klikali na te reklamy.
+
+63
+00:04:46,617 --> 00:04:52,580
+Tym sposobem w ciągu kilku lat sprawdziliśmy miliony reklam internetowych.
+
+64
+00:04:52,580 --> 00:04:57,868
+Zauważyliśmy, że uczestnicy, którzy projektowali równolegle—
+
+65
+00:04:57,868 --> 00:05:02,806
+których zmusiliśmy do tworzenia alternatywnych wariantów—mieli znacznie więcej kliknięć:
+
+66
+00:05:02,806 --> 00:05:07,168
+Na ich reklamy klikano częściej niż na te z projektów seryjnych.
+
+67
+00:05:07,168 --> 00:05:13,247
+Co więcej, ludzie którzy klikali na te reklamy później spędzali
+
+68
+00:05:13,247 --> 00:05:16,329
+więcej czasu na danej stronie.
+
+69
+00:05:16,329 --> 00:05:21,500
+To mówi nam, że nasze reklamy trafiły do właściwych ludzi.
+
+70
+00:05:22,039 --> 00:05:27,799
+Poprosiliśmy też ekspertów—specjalistów od reklamy i klientów danej strony—
+
+71
+00:05:27,799 --> 00:05:34,171
+żeby ocenili jakość tych reklam, i okazało się,
+że eksperci oceniali wyżej projekty równoległe.
+
+72
+00:05:34,171 --> 00:05:38,720
+Na koniec wielu internautów oceniło reklamy pod kątem różnorodności.
+
+73
+00:05:38,720 --> 00:05:42,592
+Widzimy więc, że reklamy z projektów równoległych były też bardziej urozmaicone.
+
+74
+00:05:44,330 --> 00:05:48,625
+Dlaczego więc podejście równoległe daje lepsze rezultaty?
+
+75
+00:05:49,379 --> 00:05:53,754
+Myślę, że jedną z najważniejszych rzeczy w tej metodzie
+
+76
+00:05:53,754 --> 00:05:56,904
+jest oddzielenie swojego ego od tego co robisz.
+
+77
+00:05:56,904 --> 00:06:02,655
+Jeśli mam tylko jeden pomysł, a ty go skrytykujesz,
+to potraktuję to jako krytykowanie mnie.
+
+78
+00:06:02,655 --> 00:06:06,412
+Tymczasem, jeśli mam wiele pomysłów, które zostaną skrytykowane,
+
+79
+00:06:06,412 --> 00:06:12,150
+To lepiej widzę, że krytyka dotyczy tego co robię, a nie mojej osoby.
+
+80
+00:06:12,150 --> 00:06:18,083
+Poza tym, kiedy ludzie robią więcej, to ich zachęca do porównywania swoich prac z innymi,
+
+81
+00:06:18,083 --> 00:06:23,213
+I przenoszenia tego, czego się nauczyli, na swoje przyszłe prace.
+
+82
+00:06:24,029 --> 00:06:27,173
+Takie przenoszenie widzimy w wielu różnych dziedzinach.
+
+83
+00:06:27,173 --> 00:06:30,847
+Przykładowo, w badaniu Dedre Gentner na negocjacjach biznesowych
+
+84
+00:06:30,847 --> 00:06:34,524
+kazano uczestnikom czytać zadania ze szkół biznesowych.
+
+85
+00:06:34,524 --> 00:06:40,286
+Czytali albo pojedynczo, rozpatrując każdy przypadek z osobna,
+
+86
+00:06:40,286 --> 00:06:44,555
+albo po dwa na raz, i mieli je potem porównać.
+
+87
+00:06:44,555 --> 00:06:49,219
+Okazało się, że kazanie ludziom porównywać —
+
+88
+00:06:49,219 --> 00:06:53,057
+zauważyć różnice i podobieństwa—
+
+89
+00:06:53,057 --> 00:06:58,804
+trzykrotnie zwiększyło ilość informacji zapamiętanych po przeczytaniu
+
+90
+00:06:58,804 --> 00:07:04,506
+tych zadań i przeniesieniu tej wiedzy na nowe zadanie.
+
+91
+00:07:04,506 --> 00:07:10,410
+Więc, możemy chyba wnioskować, że są namacalne korzyści z tworzenia wielu wariantów,
+
+92
+00:07:10,410 --> 00:07:13,980
+szczególnie w zespole projektowym, a nie tylko projekcie indywidualnym.
+
+93
+00:07:13,980 --> 00:07:18,925
+Nasz kolejny eksperyment dotyczył dzielenia się wariantami.
+
+94
+00:07:20,064 --> 00:07:23,846
+Założenie to samo—tym razem dla innego klienta.
+
+95
+00:07:23,846 --> 00:07:27,048
+Kazaliśmy ludziom stworzyć różne warianty i się nimi dzielić,
+
+96
+00:07:27,048 --> 00:07:29,423
+tworzyć wiele i dzielić się najlepszymi,
+
+97
+00:07:29,423 --> 00:07:32,319
+albo zrobić i dzielić się tylko jednym projektem.
+
+98
+00:07:32,319 --> 00:07:35,758
+Uczestnicy stworzyli wiele różnych projektów.
+
+99
+00:07:35,758 --> 00:07:37,781
+I wyraźnie widać,
+
+100
+00:07:37,781 --> 00:07:42,327
+że dzielenie się wieloma wariantami przebija dwie pozostałe opcje.
+
+101
+00:07:42,327 --> 00:07:48,257
+Tak więc umiejętność tworzenia i dzielenia się wariantami
+jest szczególnie korzystna dla zespołów.
+
+102
+00:07:48,257 --> 00:07:50,826
+I jest po temu wiele powodów.
+
+103
+00:07:50,826 --> 00:07:55,117
+Chciałbym wskazać szczególnie na jeden: dobre relacje.
+
+104
+00:07:55,117 --> 00:07:59,745
+Kiedy pytaliśmy ludzi o ich stosunek do kolegów, przed jak i po zadaniu,
+
+105
+00:07:59,745 --> 00:08:06,784
+przy pojedynczej propozycji stosunek do członków zespołu się pogarszał—
+
+106
+00:08:06,784 --> 00:08:13,907
+mogło nawet dochodzić do wrogości między nimi—
+
+107
+00:08:13,907 --> 00:08:19,404
+tymczasem, w przypadku dzielenia się wieloma propozycjami,
+ludzie lepiej postrzegali swoich współpracowników.
+
+108
+00:08:20,465 --> 00:08:25,290
+Kolejną zaletą dzielenia się wieloma rozwiązaniami,
+zarówno dla projektantów jak i użytkowników,
+
+109
+00:08:25,290 --> 00:08:30,898
+jest wspólny język, którego dostarczają, co umożliwia dyskusję o dostępnych opcjach.
+
+110
+00:08:30,898 --> 00:08:35,072
+Jak wykazała Tohidi z zespołem, jest to szczególnie przydatne dla użytkowników,
+
+111
+00:08:35,072 --> 00:08:38,220
+bo zwykle nie wiedzą, jaki jest potencjalny zakres projektu.
+
+112
+00:08:38,220 --> 00:08:42,407
+Wprowadzenie różnych wariantów daje temu wyraz.
+
+113
+00:08:43,268 --> 00:08:46,559
+Mam nadzieję, że dzisiejszy wykład pozwolił wam zrozumieć
+
+114
+00:08:46,559 --> 00:08:49,490
+dlaczego warto tworzyć alternatywne wersje projektu.
+
+115
+00:08:49,490 --> 00:08:53,302
+I mam nadzieję, że będzie to wiedza
+użyteczna w waszym procesie projektowym.
+
+116
+00:08:53,302 --> 00:08:56,640
+Do zobaczenia.

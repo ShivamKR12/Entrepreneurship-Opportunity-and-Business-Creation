@@ -1,0 +1,503 @@
+1
+00:00:00,000 --> 00:00:01,920
+Stellen Sie sich ein Szenario vor, in dem Sie
+
+2
+00:00:01,920 --> 00:00:04,260
+das Problem eines undichten Rohrs lösen, indem Sie
+
+3
+00:00:04,260 --> 00:00:06,720
+einen Roboter-Bodenwischer liefern,
+
+4
+00:00:06,720 --> 00:00:09,860
+der den nassen Boden schnell und fast augenblicklich entfernt.
+
+5
+00:00:09,860 --> 00:00:13,220
+Der Boden ist trocken und Sie betrachten das Problem als behoben.
+
+6
+00:00:13,220 --> 00:00:15,560
+Aber sind Sie dem Problem auf den Grund gegangen?
+
+7
+00:00:15,560 --> 00:00:17,480
+Nein. Sie haben
+
+8
+00:00:17,480 --> 00:00:19,300
+das eigentliche Problem der undichten Leitung nie in Angriff genommen.
+
+9
+00:00:19,300 --> 00:00:20,940
+Es läuft immer noch Wasser aus.
+
+10
+00:00:20,940 --> 00:00:23,140
+Befinden Sie sich jemals in einer
+
+11
+00:00:23,140 --> 00:00:25,520
+Situation, in der Sie mit einem wiederkehrenden Problem zu tun haben und
+
+12
+00:00:25,520 --> 00:00:27,340
+es sich so anfühlt, als würden Sie nur
+
+13
+00:00:27,340 --> 00:00:30,195
+die Symptome angehen, ohne wirklich zum Kernproblem zu gelangen?
+
+14
+00:00:30,195 --> 00:00:32,705
+In der stressigen Welt der Problemlösung
+
+15
+00:00:32,705 --> 00:00:34,960
+ist es leicht, sich mit der Behandlung von
+
+16
+00:00:34,960 --> 00:00:38,270
+Symptomen zu beschäftigen, anstatt die eigentlichen Probleme anzugehen.
+
+17
+00:00:38,270 --> 00:00:41,370
+Aber wenn Sie versuchen, ein komplexes Problem zu lösen,
+
+18
+00:00:41,370 --> 00:00:44,980
+ist es entscheidend, das Warum hinter dem Was zu verstehen.
+
+19
+00:00:44,980 --> 00:00:46,560
+In diesem Video werden Sie den
+
+20
+00:00:46,560 --> 00:00:49,420
+Prozess der Ursachenanalyse
+
+21
+00:00:49,420 --> 00:00:52,080
+und eine der Techniken zur Problemidentifizierung,
+
+22
+00:00:52,080 --> 00:00:53,650
+die fünf Warum-Fragen, kennenlernen.
+
+23
+00:00:53,650 --> 00:00:55,760
+Sie werden herausfinden, wie sie Ihnen helfen können,
+
+24
+00:00:55,760 --> 00:00:58,280
+die tieferen Schichten eines Problems aufzudecken und
+
+25
+00:00:58,280 --> 00:01:00,580
+über oberflächliche Lösungen hinauszugehen, um
+
+26
+00:01:00,580 --> 00:01:03,600
+eine effektivere und nachhaltigere Lösung zu finden.
+
+27
+00:01:03,600 --> 00:01:06,060
+Schauen wir uns ein Beispiel aus der Praxis für
+
+28
+00:01:06,060 --> 00:01:07,880
+ein kleines, aber florierendes Unternehmen an
+
+29
+00:01:07,880 --> 00:01:10,000
+, das vor einer schwierigen Herausforderung stand.
+
+30
+00:01:10,000 --> 00:01:11,860
+Ihre Verkäufe schrumpften.
+
+31
+00:01:11,860 --> 00:01:15,380
+Das Verkaufsteam arbeitete unermüdlich daran, die Ziele zu erreichen.
+
+32
+00:01:15,380 --> 00:01:17,700
+Ihnen wurden zusätzliche Boni,
+
+33
+00:01:17,700 --> 00:01:21,260
+zusätzliche Verkaufstrainings und tägliche Motivationsgespräche angeboten.
+
+34
+00:01:21,260 --> 00:01:24,735
+Die Verkaufszahlen gingen jedoch weiter zurück.
+
+35
+00:01:24,735 --> 00:01:28,730
+Das Management war ratlos und Panik machte sich breit.
+
+36
+00:01:28,730 --> 00:01:32,250
+In einer
+
+37
+00:01:38,090 --> 00:01:41,130
+Krisensitzung entschied Jane, die CEO, dass es besser wäre, die bewährte Technik der Ursachenanalyse zu verwenden, um die
+
+38
+00:01:41,130 --> 00:01:43,970
+Gründe für den Umsatzrückgang herauszufinden, anstatt zu erraten, wo das Problem liegt.
+
+39
+00:01:43,970 --> 00:01:46,330
+Bevor wir überprüfen, was Jane als Nächstes tut,
+
+40
+00:01:46,330 --> 00:01:48,090
+wollen wir die Essenz der
+
+41
+00:01:48,090 --> 00:01:50,565
+Ursachenanalyse oder RCA verstehen.
+
+42
+00:01:50,565 --> 00:01:54,730
+Im Kern ist RCA eine strukturierte Methode, die verwendet wird, um
+
+43
+00:01:54,730 --> 00:01:56,030
+die zugrunde liegenden Ursachen
+
+44
+00:01:56,030 --> 00:01:59,205
+eines Problems zu finden, anstatt nur die Symptome zu untersuchen.
+
+45
+00:01:59,205 --> 00:02:02,500
+Es geht darum, die Ebenen eines Problems zurückzuziehen, die
+
+46
+00:02:02,500 --> 00:02:04,640
+beitragenden Faktoren
+
+47
+00:02:04,640 --> 00:02:06,380
+zu identifizieren und die Grundursache,
+
+48
+00:02:06,380 --> 00:02:09,365
+den grundlegenden Grund, warum das Problem besteht, zu finden.
+
+49
+00:02:09,365 --> 00:02:11,360
+Kehren wir zu Janes Geschichte zurück.
+
+50
+00:02:11,360 --> 00:02:14,300
+Jane stellte ein vielseitiges Team von
+
+51
+00:02:14,300 --> 00:02:17,520
+Mitarbeitern aus Vertrieb,
+
+52
+00:02:17,520 --> 00:02:21,000
+Marketing, Kundenservice und Produktentwicklung zusammen, um Einblicke zu geben.
+
+53
+00:02:21,000 --> 00:02:24,405
+Jedes Mitglied brachte eine einzigartige Perspektive ein.
+
+54
+00:02:24,405 --> 00:02:26,785
+Bewaffnet mit Whiteboards, Haftnotizen
+
+55
+00:02:26,785 --> 00:02:29,010
+und der Entschlossenheit, den Fall zu lösen, machten
+
+56
+00:02:29,010 --> 00:02:32,190
+sie sich auf den Weg zur Ursachenanalyse.
+
+57
+00:02:32,190 --> 00:02:33,790
+Das Team begann damit,
+
+58
+00:02:33,790 --> 00:02:36,510
+das Problem klar zu definieren: sinkende Umsätze.
+
+59
+00:02:36,510 --> 00:02:38,590
+Sie verzichteten jedoch darauf,
+
+60
+00:02:38,590 --> 00:02:40,930
+voreilige Schlüsse über die Ursachen zu ziehen.
+
+61
+00:02:40,930 --> 00:02:42,650
+Stattdessen konzentrierten sie sich darauf,
+
+62
+00:02:42,650 --> 00:02:44,730
+Fakten und Erkenntnisse aus
+
+63
+00:02:44,730 --> 00:02:46,950
+vielen verschiedenen Quellen zu sammeln, und begannen,
+
+64
+00:02:46,950 --> 00:02:50,160
+die berühmten fünf Warum-Fragen zu stellen.
+
+65
+00:02:50,160 --> 00:02:52,065
+Warum sind die Verkäufe rückläufig?
+
+66
+00:02:52,065 --> 00:02:54,950
+Weil die Kunden weniger kaufen als zuvor.
+
+67
+00:02:54,950 --> 00:02:57,270
+Warum kaufen Kunden weniger?
+
+68
+00:02:57,270 --> 00:03:00,195
+Weil die Produktqualität abgenommen hat.
+
+69
+00:03:00,195 --> 00:03:02,020
+Warum hat die Produktqualität
+
+70
+00:03:02,020 --> 00:03:05,220
+aufgrund eines Materialwechsels abgenommen?
+
+71
+00:03:05,220 --> 00:03:07,440
+Warum haben sich die Materialien geändert?
+
+72
+00:03:07,440 --> 00:03:11,265
+Weil die Preise in den letzten sechs Monaten stark gestiegen sind.
+
+73
+00:03:11,265 --> 00:03:14,070
+Warum sind die Materialpreise gestiegen?
+
+74
+00:03:14,070 --> 00:03:17,740
+Weil wir unsere Zahlungsbedingungen auf 90 Tage verlängert haben.
+
+75
+00:03:17,740 --> 00:03:19,920
+Durch die wiederholte Frage, warum
+
+76
+00:03:19,920 --> 00:03:22,840
+das Team ein grundlegendes Problem aufgedeckt hat:
+
+77
+00:03:22,840 --> 00:03:25,420
+Eine kürzlich erfolgte Änderung der Herstellungsmaterialien
+
+78
+00:03:25,420 --> 00:03:28,200
+hat sich negativ auf die Produktqualität ausgewirkt.
+
+79
+00:03:28,200 --> 00:03:30,340
+Das Team untersuchte weiter die Auswirkungen
+
+80
+00:03:30,340 --> 00:03:32,490
+der Änderung der Herstellungsmaterialien.
+
+81
+00:03:32,490 --> 00:03:34,880
+Sie stellten fest, dass die neuen Materialien
+
+82
+00:03:34,880 --> 00:03:38,400
+zwar kostengünstig waren, aber nicht den Qualitätsstandards entsprachen, die
+
+83
+00:03:38,400 --> 00:03:40,480
+von ihren treuen Kunden erwartet wurden.
+
+84
+00:03:40,480 --> 00:03:43,520
+Dies trug zum Umsatzrückgang bei.
+
+85
+00:03:43,520 --> 00:03:45,540
+Aber durch noch eingehendere Untersuchungen
+
+86
+00:03:45,540 --> 00:03:47,380
+fanden sie die Ursache hinter
+
+87
+00:03:47,380 --> 00:03:49,610
+der Ursache heraus. Ein Dominoeffekt. Die
+
+88
+00:03:49,610 --> 00:03:51,720
+Aushandlung längerer Zahlungsbedingungen
+
+89
+00:03:54,280 --> 00:03:55,760
+führte zu einem starken Anstieg der Materialpreise, was zu einer Änderung der
+
+90
+00:03:55,760 --> 00:03:58,520
+Produktmaterialien
+
+91
+00:03:58,520 --> 00:04:01,040
+führte, um die Gewinnmargen aufrechtzuerhalten, was zu einem Rückgang der Produktqualität
+
+92
+00:04:01,040 --> 00:04:03,100
+führte, was zu einem Umsatzrückgang führte.
+
+93
+00:04:03,100 --> 00:04:05,600
+Durch die Anwendung der Kostenanalyse nach
+
+94
+00:04:05,600 --> 00:04:07,220
+dem Fünf-Warum-Verfahren wurde
+
+95
+00:04:07,220 --> 00:04:10,620
+der wahre Grund für den Umsatzrückgang aufgedeckt.
+
+96
+00:04:10,620 --> 00:04:12,800
+Es war kein Mangel an Marketingmaßnahmen
+
+97
+00:04:12,800 --> 00:04:15,085
+oder eine plötzliche Änderung der Verbraucherpräferenzen,
+
+98
+00:04:15,085 --> 00:04:16,620
+es war das greifbare Problem im
+
+99
+00:04:16,620 --> 00:04:19,550
+Herstellungsprozess, das sich auf die Produktqualität auswirkte.
+
+100
+00:04:19,550 --> 00:04:21,820
+Nachdem das
+
+101
+00:04:24,060 --> 00:04:27,220
+Team die Ursache des Problems und die dazu beitragenden Faktoren identifiziert hatte, konnte es auch eine praktische Lösung empfehlen.
+
+102
+00:04:27,220 --> 00:04:30,560
+Um zum vorherigen Herstellungsmaterial zurückzukehren und
+
+103
+00:04:30,560 --> 00:04:32,820
+Rabatte für kürzere Zahlungsbedingungen zu erhalten
+
+104
+00:04:32,820 --> 00:04:35,100
+oder nach alternativen Lieferanten zu suchen.
+
+105
+00:04:35,100 --> 00:04:37,980
+Infolgedessen würde sich die Produktqualität verbessern, die
+
+106
+00:04:37,980 --> 00:04:40,060
+Kundenzufriedenheit würde steigen
+
+107
+00:04:40,060 --> 00:04:43,410
+und die Produktverkäufe würden wieder steigen.
+
+108
+00:04:43,410 --> 00:04:46,500
+Was sind die wichtigsten Erkenntnisse aus Janes Geschichte?
+
+109
+00:04:46,500 --> 00:04:48,620
+Anstatt sich auf die Symptome zu konzentrieren, ermöglichte die
+
+110
+00:04:48,620 --> 00:04:51,160
+Ursachenanalyse dem Team
+
+111
+00:04:51,160 --> 00:04:54,570
+, die Grundursache des Problems zu identifizieren und zu beheben.
+
+112
+00:04:54,570 --> 00:04:57,400
+Die funktionsübergreifende Zusammenarbeit ermöglichte es
+
+113
+00:04:57,400 --> 00:04:58,800
+ihnen, das Thema
+
+114
+00:04:58,800 --> 00:05:00,440
+aus vielen verschiedenen Perspektiven zu untersuchen
+
+115
+00:05:00,440 --> 00:05:03,140
+und sicherzustellen, dass nichts übersehen wurde.
+
+116
+00:05:03,140 --> 00:05:05,880
+Anstatt sich auf Annahmen und Vermutungen zu verlassen,
+
+117
+00:05:05,880 --> 00:05:07,960
+sammelte das Team wichtige Daten
+
+118
+00:05:07,960 --> 00:05:10,280
+über die Änderung der Herstellungsmaterialien,
+
+119
+00:05:10,280 --> 00:05:11,760
+die für die Identifizierung
+
+120
+00:05:11,760 --> 00:05:14,370
+der Grundursache des Problems von entscheidender Bedeutung waren.
+
+121
+00:05:14,370 --> 00:05:17,860
+Die Geschichte rückläufiger Umsätze hat uns gezeigt, wie wirksam die
+
+122
+00:05:17,860 --> 00:05:21,520
+Ursachenanalyse und die Fünf-Warum-Technik sind.
+
+123
+00:05:21,520 --> 00:05:24,640
+In unserem eigenen Leben, sowohl privat als auch beruflich,
+
+124
+00:05:26,460 --> 00:05:28,820
+kann es der Schlüssel sein, die Gründe hinter unseren Herausforderungen zu verstehen,
+
+125
+00:05:28,820 --> 00:05:30,480
+um der Geschichte auf den Grund zu gehen und
+
+126
+00:05:30,480 --> 00:05:33,900
+effektive und dauerhafte Lösungen zu finden.

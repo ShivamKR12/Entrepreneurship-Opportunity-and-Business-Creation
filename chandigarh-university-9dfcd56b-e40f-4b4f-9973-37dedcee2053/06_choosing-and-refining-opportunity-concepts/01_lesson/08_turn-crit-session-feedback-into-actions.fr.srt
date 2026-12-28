@@ -1,0 +1,575 @@
+1
+00:00:00,410 --> 00:00:03,960
+Bon retour. Vous venez de regarder une partie
+
+2
+00:00:03,960 --> 00:00:07,120
+d'une session de critique de la conception. Qu'en pensais-tu ?
+
+3
+00:00:07,120 --> 00:00:09,675
+J'espère que vous pourrez découvrir comment les designers UX
+
+4
+00:00:09,675 --> 00:00:12,660
+comme moi présentent leur travail et recevoir des commentaires.
+
+5
+00:00:12,660 --> 00:00:15,240
+Vous avez également eu l'occasion d'observer comment les évaluateurs
+
+6
+00:00:15,240 --> 00:00:18,315
+fournissent leurs commentaires dans le cadre de ce format de session critique.
+
+7
+00:00:18,315 --> 00:00:20,850
+Dans cette vidéo, nous allons discuter de ce qui
+
+8
+00:00:20,850 --> 00:00:23,325
+se passe après une session de critique de la conception.
+
+9
+00:00:23,325 --> 00:00:25,770
+Si vous êtes le présentateur, comme je l'étais
+
+10
+00:00:25,770 --> 00:00:29,505
+, il est temps de traiter tous les commentaires des évaluateurs.
+
+11
+00:00:29,505 --> 00:00:31,005
+L'objectif est de décider
+
+12
+00:00:31,005 --> 00:00:33,510
+quelles suggestions intégrer ou non,
+
+13
+00:00:33,510 --> 00:00:36,015
+et de travailler à la génération de mesures à prendre.
+
+14
+00:00:36,015 --> 00:00:38,490
+Commencez par passer en revue les notes que vous ou l'
+
+15
+00:00:38,490 --> 00:00:41,475
+un des preneurs de notes avez prises pendant la session de critique.
+
+16
+00:00:41,475 --> 00:00:43,280
+Lorsque vous révisez les notes,
+
+17
+00:00:43,280 --> 00:00:45,200
+il est également utile de prendre le temps de
+
+18
+00:00:45,200 --> 00:00:47,360
+bien réfléchir aux commentaires que vous avez reçus.
+
+19
+00:00:47,360 --> 00:00:49,550
+Demandez-vous comment puis-je
+
+20
+00:00:49,550 --> 00:00:52,615
+synthétiser les commentaires issus de la session de critique de la conception ?
+
+21
+00:00:52,615 --> 00:00:55,370
+Ensuite, quels sont les commentaires que je souhaite
+
+22
+00:00:55,370 --> 00:00:58,640
+prendre en compte pour améliorer mes designs ou l'expérience utilisateur ?
+
+23
+00:00:58,640 --> 00:01:01,805
+Nous allons donc évaluer les commentaires que j'ai reçus
+
+24
+00:01:01,805 --> 00:01:03,440
+et identifier les mesures
+
+25
+00:01:03,440 --> 00:01:05,635
+que je pourrais prendre pour améliorer mon travail.
+
+26
+00:01:05,635 --> 00:01:09,110
+Au fur et à mesure, je pourrais également penser à quelques
+
+27
+00:01:09,110 --> 00:01:10,490
+questions complémentaires à poser aux évaluateurs afin de
+
+28
+00:01:10,490 --> 00:01:12,440
+clarifier les commentaires qu'ils ont fournis.
+
+29
+00:01:12,440 --> 00:01:14,570
+Je vais retrouver les designs que j'ai présentés à
+
+30
+00:01:14,570 --> 00:01:16,670
+Shabi et Salvador sur le calendrier
+
+31
+00:01:16,670 --> 00:01:18,595
+d'un parcours utilisateur de promeneurs de chiens.
+
+32
+00:01:18,595 --> 00:01:20,990
+Je vais également revoir mes notes pour
+
+33
+00:01:20,990 --> 00:01:23,480
+me souvenir des commentaires qu'ils ont fournis.
+
+34
+00:01:23,480 --> 00:01:25,700
+Une chose à garder à l'esprit,
+
+35
+00:01:25,700 --> 00:01:27,815
+étant donné qu'il n'y avait que deux évaluateurs
+
+36
+00:01:27,815 --> 00:01:29,075
+lors de cette session de critique,
+
+37
+00:01:29,075 --> 00:01:31,730
+il y a moins de synthèse que je n'ai besoin de faire. Vous vous
+
+38
+00:01:31,730 --> 00:01:34,685
+souvenez quand vous avez synthétisé les commentaires des participants
+
+39
+00:01:34,685 --> 00:01:37,895
+issus de l'étude d'utilisabilité lors d'un cours précédent avec Jason ?
+
+40
+00:01:37,895 --> 00:01:39,950
+De la même manière, si
+
+41
+00:01:39,950 --> 00:01:42,845
+plusieurs réviseurs participent à une grande session de critique de la conception,
+
+42
+00:01:42,845 --> 00:01:44,570
+vous devrez probablement synthétiser ces
+
+43
+00:01:44,570 --> 00:01:47,045
+commentaires et identifier des thèmes.
+
+44
+00:01:47,045 --> 00:01:50,330
+Dans ce cas, comme je n'ai que deux évaluateurs,
+
+45
+00:01:50,330 --> 00:01:52,990
+je vais commencer par la première note que j'ai prise.
+
+46
+00:01:52,990 --> 00:01:56,220
+Ah oui, je me souviens de celui-ci.
+
+47
+00:01:56,220 --> 00:01:59,225
+Shabi a recommandé de modifier le libellé de
+
+48
+00:01:59,225 --> 00:02:02,555
+la question posée à l'utilisateur lors du choix du chien qui sera promené.
+
+49
+00:02:02,555 --> 00:02:05,090
+Ces commentaires de Shabi n'étaient étayés
+
+50
+00:02:05,090 --> 00:02:07,285
+par aucun principe de conception spécifique.
+
+51
+00:02:07,285 --> 00:02:08,810
+Shabi n'a pas non plus
+
+52
+00:02:08,810 --> 00:02:10,700
+expliqué en quoi la modification de cette question aurait
+
+53
+00:02:10,700 --> 00:02:12,395
+un impact sur l'expérience utilisateur
+
+54
+00:02:12,395 --> 00:02:14,495
+ou les fonctionnalités de l'application.
+
+55
+00:02:14,495 --> 00:02:17,360
+Dans cet esprit, je vais interpréter
+
+56
+00:02:17,360 --> 00:02:18,710
+ces commentaires comme
+
+57
+00:02:18,710 --> 00:02:20,525
+une suggestion agréable à avoir,
+
+58
+00:02:20,525 --> 00:02:22,580
+mais pas quelque chose que je dois corriger.
+
+59
+00:02:22,580 --> 00:02:24,305
+Donc, pour ce commentaire,
+
+60
+00:02:24,305 --> 00:02:26,840
+je dirais qu'aucune action n'est nécessaire.
+
+61
+00:02:26,840 --> 00:02:28,910
+Passons maintenant
+
+62
+00:02:28,910 --> 00:02:31,040
+aux commentaires suivants de mes notes.
+
+63
+00:02:31,040 --> 00:02:32,615
+Celui-ci vient de Salvador, à
+
+64
+00:02:32,615 --> 00:02:34,835
+peu près la même partie du dessin.
+
+65
+00:02:34,835 --> 00:02:38,330
+Salvador a partagé un point de vue utile sur les utilisateurs qui ont
+
+66
+00:02:38,330 --> 00:02:40,235
+des chiens avec des horaires
+
+67
+00:02:40,235 --> 00:02:42,350
+de marche différents ou qui doivent se promener seuls.
+
+68
+00:02:42,350 --> 00:02:45,260
+Pour savoir si je dois mettre en œuvre cette suggestion,
+
+69
+00:02:45,260 --> 00:02:47,000
+je dois parler au chef de produit
+
+70
+00:02:47,000 --> 00:02:48,785
+et à mon coéquipier des opérations.
+
+71
+00:02:48,785 --> 00:02:51,230
+Leurs informations sur la faisabilité de cette option
+
+72
+00:02:51,230 --> 00:02:55,045
+aideront à orienter toute itération de la conception.
+
+73
+00:02:55,045 --> 00:02:56,930
+Gardez à l'esprit que cela se produit
+
+74
+00:02:56,930 --> 00:02:58,655
+souvent lors des sessions de critique.
+
+75
+00:02:58,655 --> 00:02:59,960
+Vous pourriez recevoir des commentaires qui
+
+76
+00:02:59,960 --> 00:03:01,955
+ne se limitent pas à la conception.
+
+77
+00:03:01,955 --> 00:03:04,235
+La solution consiste donc à
+
+78
+00:03:04,235 --> 00:03:06,800
+envoyer un e-mail au chef de produit avec lequel je travaille afin d'
+
+79
+00:03:06,800 --> 00:03:09,230
+organiser une réunion et de déterminer s'il s'agit d'un changement
+
+80
+00:03:09,230 --> 00:03:12,395
+que nous voulons mettre en œuvre. Passons à la suivante.
+
+81
+00:03:12,395 --> 00:03:14,810
+Salvador a demandé ce que l'expérience
+
+82
+00:03:14,810 --> 00:03:17,620
+impliquerait si l'utilisateur n'avait qu'un seul chien.
+
+83
+00:03:17,620 --> 00:03:20,330
+La question de Salvador est utile car elle est
+
+84
+00:03:20,330 --> 00:03:21,890
+centrée sur l'utilisateur et vise à
+
+85
+00:03:21,890 --> 00:03:24,500
+créer des options pour une solution possible.
+
+86
+00:03:24,500 --> 00:03:28,595
+Nous nous attendons à ce que l'application prenne en charge les utilisateurs possédant un ou plusieurs chiens.
+
+87
+00:03:28,595 --> 00:03:30,890
+Je dois donc probablement créer plus d'écrans
+
+88
+00:03:30,890 --> 00:03:34,025
+pour comprendre le parcours utilisateur des propriétaires de chiens célibataires.
+
+89
+00:03:34,025 --> 00:03:36,680
+Je vais prendre une mesure pour créer plus d'écrans
+
+90
+00:03:36,680 --> 00:03:39,690
+pour la partie du parcours utilisateur consacrée à la sélection des chiens.
+
+91
+00:03:39,940 --> 00:03:42,350
+Passons au point suivant que j'ai
+
+92
+00:03:42,350 --> 00:03:44,620
+enregistré lors de la session de critique.
+
+93
+00:03:44,620 --> 00:03:47,285
+Salvador a posé des questions sur les différentes tailles
+
+94
+00:03:47,285 --> 00:03:49,300
+des boutons d'appel à l'action.
+
+95
+00:03:49,300 --> 00:03:51,890
+J'en profiterai pour vérifier
+
+96
+00:03:51,890 --> 00:03:55,010
+les spécifications de taille de mes maquettes dans Figma.
+
+97
+00:03:55,010 --> 00:03:58,295
+Dans ce cas, je dois prendre deux mesures.
+
+98
+00:03:58,295 --> 00:04:00,620
+Tout d'abord, je veux vérifier toutes
+
+99
+00:04:00,620 --> 00:04:01,670
+mes maquettes pour m'assurer que
+
+100
+00:04:01,670 --> 00:04:03,880
+les boutons ont la même hauteur et la même largeur.
+
+101
+00:04:03,880 --> 00:04:06,500
+Ensuite, je vais revoir l'emplacement
+
+102
+00:04:06,500 --> 00:04:09,770
+des boutons sur tous les écrans que j'ai créés.
+
+103
+00:04:09,770 --> 00:04:12,635
+Passons aux commentaires suivants.
+
+104
+00:04:12,635 --> 00:04:15,275
+Shabi a fait deux commentaires.
+
+105
+00:04:15,275 --> 00:04:17,360
+Pour répondre à ces commentaires,
+
+106
+00:04:17,360 --> 00:04:18,635
+je vais devoir passer un certain temps
+
+107
+00:04:18,635 --> 00:04:20,270
+à modifier la conception des icônes et
+
+108
+00:04:20,270 --> 00:04:21,740
+les libellés de texte correspondants qui
+
+109
+00:04:21,740 --> 00:04:24,065
+s'affichent en haut de l'écran.
+
+110
+00:04:24,065 --> 00:04:26,780
+C'est également un endroit où j'ai une question complémentaire à poser à
+
+111
+00:04:26,780 --> 00:04:29,480
+Shabi afin de clarifier les commentaires qu'elle a fournis.
+
+112
+00:04:29,480 --> 00:04:32,150
+Je voudrais lui demander si elle voulait dire simplifier les couleurs des
+
+113
+00:04:32,150 --> 00:04:36,445
+icônes ou les étiquettes de texte situées sous les icônes ou les deux.
+
+114
+00:04:36,445 --> 00:04:38,360
+Les commentaires suivants que j'ai écrits
+
+115
+00:04:38,360 --> 00:04:40,160
+provenaient également de Shabi.
+
+116
+00:04:40,160 --> 00:04:42,050
+C'était à peu près la teinte orange que j'ai
+
+117
+00:04:42,050 --> 00:04:44,095
+utilisée pour les boutons d'appel à l'action.
+
+118
+00:04:44,095 --> 00:04:47,075
+Elle demande si la couleur est accessible ou non.
+
+119
+00:04:47,075 --> 00:04:49,325
+Ce sont des commentaires vraiment importants.
+
+120
+00:04:49,325 --> 00:04:51,470
+Je dois m'assurer que mes designs fonctionnent
+
+121
+00:04:51,470 --> 00:04:53,555
+pour tous les utilisateurs ayant des capacités différentes.
+
+122
+00:04:53,555 --> 00:04:54,980
+Sur la base de ces commentaires,
+
+123
+00:04:54,980 --> 00:04:56,840
+je dois vérifier si le contraste des couleurs répond
+
+124
+00:04:56,840 --> 00:04:58,909
+aux normes d'accessibilité.
+
+125
+00:04:58,909 --> 00:05:02,225
+Si l'orange sur fond blanc n'est pas accessible,
+
+126
+00:05:02,225 --> 00:05:04,400
+je devrai changer la couleur des boutons et des
+
+127
+00:05:04,400 --> 00:05:07,475
+icônes que j'ai utilisés tout au long du processus de réservation.
+
+128
+00:05:07,475 --> 00:05:09,590
+Par exemple, il se peut que je
+
+129
+00:05:09,590 --> 00:05:11,855
+doive passer à une teinte orange plus foncée.
+
+130
+00:05:11,855 --> 00:05:13,820
+Très bien, ce sont toutes
+
+131
+00:05:13,820 --> 00:05:16,375
+les notes que j'ai prises lors de la session de critique de la conception.
+
+132
+00:05:16,375 --> 00:05:19,190
+Ce ne sont là que quelques exemples des nombreux types d'
+
+133
+00:05:19,190 --> 00:05:21,050
+interactions qui peuvent se produire entre les
+
+134
+00:05:21,050 --> 00:05:23,455
+évaluateurs et le concepteur qui faisait la présentation.
+
+135
+00:05:23,455 --> 00:05:25,040
+Au fil du temps, vous aurez de
+
+136
+00:05:25,040 --> 00:05:26,360
+plus en plus confiance
+
+137
+00:05:26,360 --> 00:05:28,940
+dans le processus de réception ou de transmission de commentaires.
+
+138
+00:05:28,940 --> 00:05:31,790
+Vous développerez également d'autres stratégies sur la manière de recueillir des
+
+139
+00:05:31,790 --> 00:05:33,590
+commentaires utiles et de générer des
+
+140
+00:05:33,590 --> 00:05:35,990
+actions pour continuer à améliorer votre conception. Nous
+
+141
+00:05:35,990 --> 00:05:37,820
+aborderons prochainement
+
+142
+00:05:37,820 --> 00:05:39,500
+certaines des étapes nécessaires à l'intégration de
+
+143
+00:05:39,500 --> 00:05:40,640
+ces actions dans
+
+144
+00:05:40,640 --> 00:05:43,680
+vos maquettes dans Figma. Je vous y retrouverai.

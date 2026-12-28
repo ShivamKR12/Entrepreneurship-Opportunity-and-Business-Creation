@@ -1,0 +1,255 @@
+1
+00:00:01,140 --> 00:00:02,440
+Hai lagi.
+
+2
+00:00:02,440 --> 00:00:06,880
+Sebelumnya, kami menjelaskan mengapa penting untuk mengeksplorasi beberapa ide
+
+3
+00:00:06,880 --> 00:00:08,840
+sebelum menetapkan satu solusi.
+
+4
+00:00:08,840 --> 00:00:12,940
+Menggunakan wawasan dari audit kompetitif adalah salah satu cara untuk membuat ide.
+
+5
+00:00:12,940 --> 00:00:18,006
+Sekarang, mari kita jelajahi cara lain untuk mendekati proses memuncul
+
+6
+00:00:18,006 --> 00:00:19,550
+kan ide, yang dikenal sebagai “Bagaimana Kita?” latihan.
+
+7
+00:00:19,550 --> 00:00:24,453
+How Might We adalah kegiatan pemikiran desain yang digunakan untuk menerjemahkan masalah menjadi
+
+8
+00:00:24,453 --> 00:00:28,840
+peluang untuk desain. Mari kita pecahkan itu.
+
+9
+00:00:28,840 --> 00:00:31,689
+Kata “bagaimana” mendorong kita untuk mengeksplorasi banyak
+
+10
+00:00:31,689 --> 00:00:37,240
+ide alih-alih bergerak maju dengan hanya satu ide untuk solusinya.
+
+11
+00:00:37,240 --> 00:00:41,040
+Kata “bagaimana” menunjukkan bahwa kita belum memiliki jawaban.
+
+12
+00:00:41,040 --> 00:00:45,764
+Kata “mungkin” menekankan bahwa ide-ide kita adalah solusi yang mungkin,
+
+13
+00:00:45,764 --> 00:00:48,140
+bukan satu-satunya solusi.
+
+14
+00:00:48,140 --> 00:00:51,796
+Akhirnya, kata “kami” menunjukkan upaya kolaboratif.
+
+15
+00:00:51,796 --> 00:00:54,651
+Memunculkan ide membutuhkan kerja tim.
+
+16
+00:00:55,740 --> 00:00:58,240
+Pikirkan kembali contoh kita dari sebelumnya.
+
+17
+00:00:58,240 --> 00:01:03,030
+Olivia adalah orang tua yang membutuhkan cara untuk mengendarai sepedanya dengan Luca yang berusia 2 tahun karena
+
+18
+00:01:03,030 --> 00:01:05,040
+dia tidak bisa mengendarai sepedanya sendiri.
+
+19
+00:01:05,040 --> 00:01:09,040
+Kami menemukan banyak solusi potensial untuk kebutuhan Olivia.
+
+20
+00:01:09,040 --> 00:01:14,440
+Mari kita coba menghasilkan beberapa ide lagi menggunakan latihan How Might We.
+
+21
+00:01:14,440 --> 00:01:20,240
+Misalnya, Bagaimana kita bisa merancang kursi untuk anak mengendarai sepeda bersama orang dewasa?
+
+22
+00:01:20,240 --> 00:01:22,940
+Nah, itu pertanyaan yang cukup luas.
+
+23
+00:01:22,940 --> 00:01:23,770
+Bagaimana dengan:
+
+24
+00:01:23,770 --> 00:01:29,567
+Bagaimana kita merancang kursi yang aman menghadap ke depan yang menempel pada sepeda orang dewasa,
+
+25
+00:01:29,567 --> 00:01:35,340
+sehingga seorang anak dapat memilih untuk naik atau tidur sementara orang dewasa naik di jalur gunung?
+
+26
+00:01:35,340 --> 00:01:37,740
+Oke, itu terlalu spesifik.
+
+27
+00:01:37,740 --> 00:01:39,240
+Coba ini sebagai gantinya.
+
+28
+00:01:39,240 --> 00:01:42,572
+Bagaimana kita bisa merancang kursi yang aman dan nyaman bagi
+
+29
+00:01:42,572 --> 00:01:45,740
+anak untuk mengendarai sepeda bersama orang dewasa?
+
+30
+00:01:45,740 --> 00:01:49,346
+Ungkapan dari pertanyaan terakhir itu adalah apa yang kita cari
+
+31
+00:01:49,346 --> 00:01:51,740
+selama bagaimana kita bisa berolahraga.
+
+32
+00:01:51,740 --> 00:01:55,602
+Pertanyaannya harus spesifik dalam menggambarkan kebutuhan pengguna, tetapi
+
+33
+00:01:55,602 --> 00:01:59,030
+masih memiliki ruang untuk inovasi dalam produk akhir.
+
+34
+00:01:59,030 --> 00:02:02,650
+Ini berarti pertanyaannya cukup luas untuk meninggalkan ruang bagi solusi
+
+35
+00:02:02,650 --> 00:02:04,090
+yang mungkin belum terbukti.
+
+36
+00:02:05,090 --> 00:02:09,560
+Seperti yang kita ketahui, selama fase proses memunculkan ide, kita ingin menghasilkan banyak ide.
+
+37
+00:02:09,560 --> 00:02:11,233
+Jadi untuk latihan ini,
+
+38
+00:02:11,233 --> 00:02:14,897
+kami ingin mengajukan banyak pertanyaan How Might We, bukan hanya satu.
+
+39
+00:02:15,897 --> 00:02:19,883
+Memunculkan pertanyaan How Might We bisa jadi rumit.
+
+40
+00:02:19,883 --> 00:02:24,824
+Untuk membantu, Sekolah Desain di Universitas Stanford menguraikan banyak cara
+
+41
+00:02:24,824 --> 00:02:27,020
+untuk membuat frasa How Might We.
+
+42
+00:02:27,020 --> 00:02:30,440
+Beberapa di antaranya termasuk: memperkuat yang baik.
+
+43
+00:02:30,440 --> 00:02:34,932
+Misalnya, Bagaimana kita bisa menciptakan pengalaman bepergian bagi orang tua dan
+
+44
+00:02:34,932 --> 00:02:37,510
+anak untuk dinikmati bersama?
+
+45
+00:02:37,510 --> 00:02:39,340
+Jelajahi yang sebaliknya.
+
+46
+00:02:39,340 --> 00:02:43,216
+Bagaimana kita bisa merancang sepeda untuk anak berusia 2 tahun untuk dikendarai bersama orang dewasa, alih-
+
+47
+00:02:43,216 --> 00:02:48,120
+alih bingkai asli kita dari orang dewasa yang ingin mengendarai sepeda dengan anak berusia 2 tahun?
+
+48
+00:02:48,120 --> 00:02:50,040
+Perubahan status quo.
+
+49
+00:02:50,040 --> 00:02:55,028
+Bagaimana kita bisa meningkatkan pilihan transportasi umum di kampung halaman Olivia
+
+50
+00:02:55,028 --> 00:03:00,640
+sehingga dia memiliki pilihan selain bersepeda? Dan pecahkan sudut pandang menjadi beberapa bagian.
+
+51
+00:03:00,640 --> 00:03:03,350
+Bagaimana kita bisa membuat anak berusia 2 tahun nyaman di sepeda?
+
+52
+00:03:03,350 --> 00:03:07,540
+Bagaimana kita bisa dengan mudah melakukan perjalanan dari titik A ke titik B?
+
+53
+00:03:07,540 --> 00:03:12,000
+Ada lebih banyak cara untuk membingkai ulang masalah yang tercakup dalam bacaan kursus juga.
+
+54
+00:03:12,000 --> 00:03:14,000
+Bertanya “Bagaimana mungkin kita?” pertanyaan
+
+55
+00:03:14,000 --> 00:03:17,750
+hanyalah salah satu cara untuk membuat ide dan mendekati masalah desain.
+
+56
+00:03:17,750 --> 00:03:20,786
+Ini mungkin sangat membantu Anda dan tim Anda,
+
+57
+00:03:20,786 --> 00:03:24,440
+atau Anda mungkin menemukan latihan lain yang bekerja lebih baik.
+
+58
+00:03:24,440 --> 00:03:29,419
+Apa pun itu, membingkai ulang kebutuhan pengguna sebagai pertanyaan dapat membantu Anda memikirkan pengguna Anda
+
+59
+00:03:29,419 --> 00:03:31,040
+dan kebutuhan mereka dengan cara baru.
+
+60
+00:03:34,990 --> 00:03:36,140
+Selanjutnya, kita akan berbicara tentang proses memunculkan ide lain: Sketsa.
+
+61
+00:03:36,140 --> 00:03:38,600
+Membuat sketsa adalah seperti apa kedengarannya:
+
+62
+00:03:38,600 --> 00:03:42,362
+Menggambar solusi potensial Anda untuk masalah desain. Selanjutnya,
+
+63
+00:03:42,362 --> 00:03:46,870
+kita akan membahas cara populer dan berguna untuk membuat sketsa yang disebut Crazy Eghts.
+
+64
+00:03:46,870 --> 00:03:47,761
+Bergembiralah!

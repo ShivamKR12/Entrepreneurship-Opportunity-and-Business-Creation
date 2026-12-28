@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+Wir werden jetzt über Lean Startup sprechen. Wie bereits erwähnt,
+
+2
+00:00:10,343 --> 00:00:17,517
+unterscheiden sich die Methoden zur Verwaltung eines Unternehmens, das sein Geschäftsmodell bereits kennt, von denen, von denen wir jetzt
+
+3
+00:00:17,517 --> 00:00:26,526
+festgestellt haben, dass sie besser sind, wenn wir ein Unternehmertum oder ein Start-up betreiben. Und eine Methode, die
+
+4
+00:00:26,559 --> 00:00:35,101
+das Denken von Unternehmern dominiert hat und die sie angewendet haben. sehr erfolgreiche Unternehmer.
+
+5
+00:00:35,201 --> 00:00:45,145
+Es war dieser namens Lean Startup. Lean Startup ist eine Methode, die
+
+6
+00:00:45,245 --> 00:00:52,819
+auf vielen Konzepten basiert, mit denen wir in den 80er Jahren mit Lean Manufacturing, Riemenherstellern, zusammengearbeitet haben. Und
+
+7
+00:00:52,852 --> 00:00:59,859
+es gab eine Figur, den Autor des Buches... die übrigens in der empfohlenen Lektüre
+
+8
+00:00:59,893 --> 00:01:06,399
+dieses Kurses enthalten ist, genau die über Lean Startup, geschrieben von Eric Ries, der
+
+9
+00:01:06,733 --> 00:01:12,405
+uns zeigt, wie man diese Methode verwendet, um die Methodik an ein Start-up
+
+10
+00:01:12,439 --> 00:01:19,345
+und nicht an ein Unternehmen anpassen zu können. Und das ist Versuch und Irrtum. Wir müssen also das Konzept der
+
+11
+00:01:19,379 --> 00:01:25,385
+Iterationen und des Pivotierens verstehen. Es geht darum, mit dem Markt zu gehen, daraus zu lernen, zu korrigieren, was
+
+12
+00:01:25,552 --> 00:01:34,394
+ich geglaubt habe, zurückzugehen. Und das auf sehr schlanke Art und Weise, in der ich in der Lage war,
+
+13
+00:01:34,694 --> 00:01:40,233
+die ersten Ideen oder die ursprünglichen Hypothesen, mit denen ich glaubte, dass mein Unternehmen
+
+14
+00:01:40,266 --> 00:01:49,342
+erfolgreich sein würde, lernen und modifizieren zu können. Lean Startup kann als drei Methoden
+
+15
+00:01:49,375 --> 00:01:57,317
+innerhalb des Lean konzipiert werden. Eine davon ist eine von Steve Blank bereitgestellte Methode, bei der es sich um
+
+16
+00:01:57,350 --> 00:02:05,592
+die Entwicklung des Kunden oder die Entdeckung des Kunden handelt. Er sagt uns, dass wir zuerst einen Kunden finden
+
+17
+00:02:05,625 --> 00:02:11,264
+und validieren müssen. Hier
+
+18
+00:02:11,297 --> 00:02:17,504
+kommt der Suchprozess des Unternehmers ins Spiel, das Experimentieren des Unternehmers. Ein Unternehmen aufzubauen, das die Ausführung ist, ein Unternehmen zu haben, zu verkaufen, zu verkaufen
+
+19
+00:02:17,537 --> 00:02:24,677
+und zu verkaufen, um auf dem Weg zu einem Unternehmen zu sein. Ein Teil des Lean Startup besteht auch
+
+20
+00:02:24,677 --> 00:02:29,549
+darin, agiles Engineering durchzuführen. Agiles Engineering bedeutet, ein Produkt zu haben, aber nicht das
+
+21
+00:02:29,582 --> 00:02:35,588
+Endprodukt zu haben, um es verkaufen zu können, sondern zu lernen, ein praktikables Mindestprodukt herzustellen. Und mit
+
+22
+00:02:35,622 --> 00:02:40,360
+diesem brauchbaren Produkt bringen Sie es auf den Markt und bitten Sie um Feedback und kommen wieder zurück, um
+
+23
+00:02:40,527 --> 00:02:47,200
+Änderungen vorzunehmen und somit einen Prozess des Gehens und Kommens, einen Pivot, eine Iteration,
+
+24
+00:02:47,267 --> 00:02:55,108
+um wirklich genauer wissen zu können, wonach ein Kunde von einem Produkt sucht. Und schließlich
+
+25
+00:02:55,141 --> 00:03:04,684
+ist das Tool, das all diese Methoden zusammenführt, das Business Model
+
+26
+00:03:04,717 --> 00:03:10,723
+Canvas, über das wir im vorherigen Abschnitt von Osterwalder gesprochen haben.
+
+27
+00:03:10,757 --> 00:03:18,565
+Wenn wir Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Startup verwenden, wollen wir zuerst eine Validierung durchführen, um ein Problem zu finden, das ein Problem mit einer Lösung verkörpert. Das nennen wir den Problemlösungsfeed, den Feed der Problemlösung.
+
+29
+00:03:23,836 --> 00:03:30,643
+Und es gibt ein Problem, das die Leute haben, das Ihr Kunde hat, und das relevant ist und das
+
+30
+00:03:30,710 --> 00:03:35,315
+für viele Menschen wichtig ist. Und das ist der erste Schritt. Bevor wir über Technologie
+
+31
+00:03:35,348 --> 00:03:41,454
+nachdenken, bevor wir über ein physisches Produkt oder eine Dienstleistung nachdenken, werden wir uns
+
+32
+00:03:41,621 --> 00:03:50,029
+zuerst in das Problem verlieben. Und dafür müssen wir das Gebäude verlassen und mit vielen meiner Kunden sprechen, von denen ich glaube,
+
+33
+00:03:50,029 --> 00:03:58,271
+dass sie dieses Problem oder diesen Bedarf haben. Und ich habe die Lösung, um dieses Problem zu lösen. Und hier gehen wir in
+
+34
+00:03:58,338 --> 00:04:00,106
+Innovation ein. Es gibt Innovationen.
+
+35
+00:04:04,244 --> 00:04:09,249
+etwas, das die derzeitige Lösung dieses Problems verbessern kann. Und das ist die
+
+36
+00:04:09,249 --> 00:04:14,320
+erste Phase des Lean-Learning-Prozesses. Um überprüfen zu können, ob ein Problem vorliegt
+
+37
+00:04:14,387 --> 00:04:18,925
+und ob ich die Lösung habe, die dieses Problem löst. Sobald dies bestätigt ist, gehen wir auf den
+
+38
+00:04:18,992 --> 00:04:26,666
+Markt, um zu prüfen, ob ein Produkt auf Lager ist. Das wage ich zu sagen... Aber zuerst muss das
+
+39
+00:04:26,699 --> 00:04:34,307
+Problem validiert werden. Zweitens traue ich mich, ein Produkt oder eine Dienstleistung zu entwickeln, um es dem
+
+40
+00:04:34,340 --> 00:04:39,812
+Kunden präsentieren und daraus lernen zu können. Und das nennt man Produktmarkttauglichkeit.
+
+41
+00:04:39,846 --> 00:04:48,688
+Kann ich ein Produkt oder eine Dienstleistung entwickeln, die das Problem wirklich löst und
+
+42
+00:04:48,721 --> 00:04:56,262
+diesem Kundensegment ein Wertangebot unterbreitet? Und ich muss es mit dem Konzept eines brauchbaren
+
+43
+00:04:56,296 --> 00:05:08,641
+Produkts machen. Ich baue etwas, das eine Abkürzung ist, um schneller und billiger zu erfahren, was ein Kunde
+
+44
+00:05:08,775 --> 00:05:16,316
+will. Mit dieser Methode passt der Produktmarkt also dazu, das brauchbare Mindestprodukt einzubeziehen,
+
+45
+00:05:16,349 --> 00:05:23,289
+das nicht mehr als ein einfaches Produkt ist, das einen Wertvorschlag hat und das ich
+
+46
+00:05:23,289 --> 00:05:29,395
+dem Kunden präsentiere, damit wir von dort aus beginnen können, es zu verbessern und das gewünschte Produkt oder die Dienstleistung zu finden
+
+47
+00:05:29,429 --> 00:05:35,702
+, die er möchte. Das ist der zweite Teil der Methodik. Später, sobald ich das Produkt habe
+
+48
+00:05:35,735 --> 00:05:40,406
+und die Kunden mir sagen, wo es ist, wo ich es kaufen möchte,
+
+49
+00:05:41,874 --> 00:05:47,647
+kann ich, wenn ich es bereits habe, mit der endgültigen Validierung des Geschäftsmodells beginnen. Wenn es ein
+
+50
+00:05:47,647 --> 00:05:57,156
+passendes Geschäftsmodell gibt, mit anderen Worten, wenn ich Geld verdienen und rechtzeitig ein nachhaltiges Geschäft aufbauen kann.
+
+51
+00:05:59,192 --> 00:06:05,398
+Und diesen Teil nennen wir Business Model Fit. Und wie machen wir das alles? Wir haben, es ist nicht
+
+52
+00:06:05,431 --> 00:06:09,635
+mit Google-Suchanfragen fertig, es ist nicht mit Internetsuchen fertig. Es wurde außerhalb des Gebäudes gemacht.
+
+53
+00:06:09,669 --> 00:06:16,008
+Ich muss in jeder Phase, außerhalb des Gebäudes, mit Leuten sprechen, mit Kundensegmenten, mit Menschen,
+
+54
+00:06:16,042 --> 00:06:23,950
+mit Menschen, sowohl um mein Problem zu validieren, um zu überprüfen, ob ich die Lösung habe,
+
+55
+00:06:24,384 --> 00:06:31,991
+um zu überprüfen, wann ich ein praktikables Mindestprodukt baue, ob es die Eigenschaften hat, die ein Kunde
+
+56
+00:06:32,058 --> 00:06:38,364
+verlangt, um zu überprüfen, ob es einen Markt gibt. Und schließlich um zu überprüfen, ob ich
+
+57
+00:06:38,531 --> 00:06:43,069
+mit dieser Geschäftsidee Geld verdienen werde. Das sind also die drei Stufen. Denken Sie daran, dass
+
+58
+00:06:43,102 --> 00:06:51,077
+das Marktprodukt, die Problemlösung und das Geschäftsmodell passen. Wie mache ich das? das Gebäude verlassen,
+
+59
+00:06:51,110 --> 00:06:56,582
+Interviews führen. Und Sie müssen auch eine Struktur haben, um diese Interviews zu führen. Planen Sie
+
+60
+00:06:56,582 --> 00:07:02,321
+das Interview, organisieren Sie das Interview, führen Sie das Interview durch. Sobald Sie Daten haben, kehren Sie
+
+61
+00:07:02,388 --> 00:07:08,594
+zum Gebäude zurück, interpretieren es und beginnen, die ursprünglichen Hypothesen, die Sie hatten, zu modifizieren. Wo
+
+62
+00:07:08,628 --> 00:07:18,438
+hast du sie schreiben lassen? In Ihrem Business Model Canvas. Das ist also eine Zusammenfassung darüber, wie wir Lean Startups leben.
+
+63
+00:07:18,671 --> 00:07:24,377
+und was wir herausgefunden haben, ist, dass wir mit dieser Methode die
+
+64
+00:07:24,377 --> 00:07:25,244
+Wahrscheinlichkeit eines Scheiterns verringern.

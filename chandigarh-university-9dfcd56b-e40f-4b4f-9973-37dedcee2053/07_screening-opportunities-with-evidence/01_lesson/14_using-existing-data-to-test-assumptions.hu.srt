@@ -1,0 +1,263 @@
+1
+00:00:00,000 --> 00:00:04,472
+itt kezdődik a szórakozás, valószínű, hogy
+
+2
+00:00:04,472 --> 00:00:07,660
+különböző forrásokból kell összeállítania néhány adatot.
+
+3
+00:00:07,660 --> 00:00:08,963
+Tapasztalataink szerint. A
+
+4
+00:00:08,963 --> 00:00:12,691
+belső számviteli rendszerek ritkán tartalmazzák az adatokat. Hipo@@
+
+5
+00:00:12,691 --> 00:00:15,576
+tézistesztet kell elvégeznie.
+
+6
+00:00:15,576 --> 00:00:20,000
+Most a számok összeállításának adatainak felépítésének ötl
+
+7
+00:00:20,000 --> 00:00:24,716
+ete sokkolónak tűnhet számodra, de hidd el nekem, ez nem új.
+
+8
+00:00:24,716 --> 00:00:29,485
+Általában csak a különböző adatok részeinek és darabjainak felvételéről szól.
+
+9
+00:00:29,485 --> 00:00:33,049
+Van néhány kulcsfontosságú hiányzó darab, és mindez
+
+10
+00:00:42,931 --> 00:00:47,640
+t összevetve valamilyen erős stratégiai logikával a tapasztalataim szerint, gyakran ezért a stratégiai tanácsadók bérelt szervezetek sajnos nem engedik meg saját alkalmazottaik számára, hogy adatokat építsenek.
+
+11
+00:00:47,640 --> 00:00:50,985
+Csak a magas árú kívülállók kapják ezt a szabadságot.
+
+12
+00:00:50,985 --> 00:00:57,179
+Nos, ezt meg fogjuk változtatni, miközben gondolatkísérleteit tervezzük,
+
+13
+00:00:57,179 --> 00:01:02,230
+különös figyelmet fordítsunk azokra az adatokra, amelyek bizonyíthatják, hogy tévedsz.
+
+14
+00:01:02,230 --> 00:01:06,880
+Semmit sem tehet annak érdekében, hogy csökkentse az
+
+15
+00:01:06,880 --> 00:01:10,879
+innovációval járó kockázatot, amely erősebb, mint
+
+16
+00:01:10,879 --> 00:01:15,450
+figyelmet fordítani azokra a jelekre, amelyek szerint feltételezései tévesek lehetnek.
+
+17
+00:01:15,450 --> 00:01:20,754
+Minél egyértelműbb lehet arról, hogy ezek a jelek hogyan fognak kinézni, annál
+
+18
+00:01:20,754 --> 00:01:26,708
+nagyobb az esélye annak, hogy a tagadási mechanizmuson keresztül jutnak el.
+
+19
+00:01:26,708 --> 00:01:30,798
+Ne feled
+
+20
+00:01:30,798 --> 00:01:36,168
+je, hogy a jövővel kapcsolatos elképzelések teszteléséhez képzett találgatásokat kell tennünk arról,
+
+21
+00:01:36,168 --> 00:01:41,472
+hogy szerintünk mi lehet az adott probléma optimális megoldása az ilyen típusú jövőre vonatkozó előírások.
+
+22
+00:01:41,472 --> 00:01:46,004
+Azonban soha nem lehet bizonyítani, hogy igaz a jelenben.
+
+23
+00:01:46,004 --> 00:01:51,131
+A valódi tudományos elvek, mint például a gravitáció, a
+
+24
+00:01:51,131 --> 00:01:56,256
+legjobb, ha olyan bizonyítékokat tesztelünk, amelyek
+
+25
+00:01:56,256 --> 00:02:01,286
+elég meggyőző
+
+26
+00:02:05,735 --> 00:02:10,763
+en tesztelik érvelésünket, hogy fontos érdekeltek úgy vélik, hogy a jövőről szóló történetünket érdemes folytatni, annak ellenére, hogy a jövőre összpontosítunk, az egyetlen hely, ahol
+
+27
+00:02:10,763 --> 00:02:16,595
+bizonyítékokat kereshetünk a jövőről szóló sejtéseink alátámasztására.
+
+28
+00:02:16,595 --> 00:02:19,963
+Tehát amíg nem végezünk terep
+
+29
+00:02:19,963 --> 00:02:24,730
+i kísérletet, csak a múltból származó adatokat használhatjuk a jövőre gondolni,
+
+30
+00:02:24,730 --> 00:02:29,685
+és egy bizonyos ponton a múltbeli adatok egyszerűen nem lesznek elég jók, és terepi
+
+31
+00:02:29,685 --> 00:02:33,258
+kísérletekbe kell lépnünk.
+
+32
+00:02:33,258 --> 00:02:36,213
+Tekintsük az orvosi gyakorlattal való párhuzamokat.
+
+33
+00:02:36,213 --> 00:02:42,881
+Az orvos látja a beteget, aki a tünetek alapján különböző tüneteket mutat.
+
+34
+00:02:42,881 --> 00:02:48,774
+Az orvos kidolgozza a diagnózist vagy a probléma meghatározását
+
+35
+00:02:48,774 --> 00:02:53,752
+arról, hogy mely mögöttes betegségek okozzák ezeket a tüneteket,
+
+36
+00:02:53,752 --> 00:02:59,847
+bizonyos vizsgálatok alapján, hogy a meglévő adatok megerősítik vagy
+
+37
+00:02:59,847 --> 00:03:02,507
+cáfolják diagnózisát.
+
+38
+00:03:02,507 --> 00:03:06,109
+Az orvos ajánlást dolgoz ki.
+
+39
+00:03:06,109 --> 00:03:11,127
+Ez az ajánlás hipotetikus megoldás a
+
+40
+00:03:11,127 --> 00:03:16,504
+betegség kezelésének legjobb módjáról, de valójában amíg az orvos cselekvésre nem lép, és
+
+41
+00:03:16,504 --> 00:03:21,970
+ténylegesen nem kezeli a betegséget, nem fogjuk tudni,
+
+42
+00:03:21,970 --> 00:03:26,643
+hogy helyes-e a probléma meghatározása és a vele járó megoldás.
+
+43
+00:03:26,643 --> 00:03:31,047
+Ezt a megközelítést más szakemberek,
+
+44
+00:03:31,047 --> 00:03:34,459
+például pszichoanalitikusok, építészek és nyomozók munkájában is megtaláljuk.
+
+45
+00:03:34,459 --> 00:03:39,712
+Érdemes megjegyezni azt az érdekes pontot, hogy e
+
+46
+00:03:39,712 --> 00:03:44,679
+szakmák két leghíresebb alkotója, Sir Arthur, Conan Doyle és
+
+47
+00:03:44,679 --> 00:03:49,647
+Sigmund Freud egyaránt képzett orvosok voltak, akik úgy vélték, hogy
+
+48
+00:03:49,647 --> 00:03:54,327
+Sherlock Holmes esetében látszólag triviális nyomok és
+
+49
+00:03:54,327 --> 00:03:59,389
+tünetek, Freud esetében rejtett igazságo
+
+50
+00:03:59,389 --> 00:04:04,483
+kat tárhatnak fel, amelyek csak gondos közvetett megfigyeléssel érhetők el.
+
+51
+00:04:04,483 --> 00:04:11,571
+Tehát lépjünk vissza most, és tekintsük át a gondolkodási kísérlet elvégzésének lépéseit.
+
+52
+00:04:11,571 --> 00:04:15,667
+Először kezdje a tesztel
+
+53
+00:04:21,715 --> 00:04:26,118
+ni kívánt hipotézissel, győződjön meg arról, hogy kellően specifikus és értékes ahhoz, hogy érdemes tesztelni, és hogy az adatok alátámaszthatók-e vagy cáfolható-e.
+
+54
+00:04:26,118 --> 00:04:28,402
+Másodszor, azonosítsa az adatokat.
+
+55
+00:04:28,402 --> 00:04:33,257
+Tesztelnie kell, különös figyelmet kell fordítania a lemezre,
+
+56
+00:04:33,257 --> 00:04:38,640
+az adatok kibontására és kitalálnia, hol találja meg ma ezeket az adatokat.
+
+57
+00:04:38,640 --> 00:04:42,671
+3. Menj, szerezd meg, gyűjtsd össze az adataidat.
+
+58
+00:04:42,671 --> 00:04:46,489
+Negyedszer, nézze meg, milyen mértékben vannak összegyűjtött adatok.
+
+59
+00:04:46,489 --> 00:04:50,521
+Vagy támogassa vagy cáfolja hipotézis
+
+60
+00:04:50,521 --> 00:04:57,743
+ét, majd folytatja hipotézisének finomítását a tanultak alapján.
+
+61
+00:04:57,743 --> 00:05:01,871
+Most visszalépünk, és megkérdezzük magunknak, elégedettek
+
+62
+00:05:01,871 --> 00:05:06,195
+-e, vagy meg kell próbálnunk találni néhány további meglévő adatot?
+
+63
+00:05:06,195 --> 00:05:10,386
+Vagy abban a szakaszban vagyunk, amikor valójában ki kell mennünk és
+
+64
+00:05:10,386 --> 00:05:13,313
+tényleges terepi kísérletet kell végrehajtanunk?
+
+65
+00:05:13,313 --> 00:05:15,109
+Csak ennyi volt benne.
+
+66
+00:05:15,109 --> 00:05:20,860
+Tehát ideje dolgozni, és elkezdeni a saját belső Sherlock Holmes csatornázását

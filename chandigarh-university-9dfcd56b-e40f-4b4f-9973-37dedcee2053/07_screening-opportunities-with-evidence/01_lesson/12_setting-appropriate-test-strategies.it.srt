@@ -1,0 +1,335 @@
+1
+00:00:00,290 --> 00:00:03,420
+Ora è il momento di
+
+2
+00:00:03,420 --> 00:00:05,565
+esporre le ipotesi specifiche che stai facendo
+
+3
+00:00:05,565 --> 00:00:08,040
+sul motivo per cui questo particolare concetto
+
+4
+00:00:08,040 --> 00:00:10,590
+supera ciascuno di questi test.
+
+5
+00:00:10,590 --> 00:00:12,870
+Potresti trovare questo un buon momento per tornare al
+
+6
+00:00:12,870 --> 00:00:15,645
+tuo brief di progettazione e ai tuoi criteri di progettazione.
+
+7
+00:00:15,645 --> 00:00:17,880
+Il brief di progettazione dovrebbe ricordarti
+
+8
+00:00:17,880 --> 00:00:20,670
+gli obiettivi organizzativi strategici che
+
+9
+00:00:20,670 --> 00:00:22,080
+volevi raggiungere all'
+
+10
+00:00:22,080 --> 00:00:24,150
+inizio di questo percorso di innovazione.
+
+11
+00:00:24,150 --> 00:00:27,840
+I criteri di progettazione contengono gli elementi essenziali
+
+12
+00:00:27,840 --> 00:00:29,580
+che il concetto deve soddisfare per
+
+13
+00:00:29,580 --> 00:00:31,650
+creare valore per gli utenti.
+
+14
+00:00:31,650 --> 00:00:33,570
+Questo si basa sul vostro lavoro di scoperta,
+
+15
+00:00:33,570 --> 00:00:35,475
+richiamate durante ciò che è.
+
+16
+00:00:35,475 --> 00:00:38,405
+Volete assicurarvi che le vostre ipotesi relative a
+
+17
+00:00:38,405 --> 00:00:41,330
+ogni singolo test, al valore, all'
+
+18
+00:00:41,330 --> 00:00:44,420
+esecuzione, alla scalabilità e ai
+
+19
+00:00:44,420 --> 00:00:49,225
+test di difensibilità siano il più possibile esplicite e verificabili.
+
+20
+00:00:49,225 --> 00:00:52,130
+Ora, ricorda che questi presupposti ruotano
+
+21
+00:00:52,130 --> 00:00:55,555
+attorno a una serie di ipotesi plausibili che hai fatto.
+
+22
+00:00:55,555 --> 00:00:59,220
+Nell'incertezza, tutto ciò che possiamo fare è indovinare,
+
+23
+00:00:59,220 --> 00:01:02,690
+quindi avete indovinato quali sono i vostri principali stakeholder e
+
+24
+00:01:02,690 --> 00:01:04,580
+clienti e perché pensate che
+
+25
+00:01:04,580 --> 00:01:07,435
+questo concetto creerà un valore superiore per loro.
+
+26
+00:01:07,435 --> 00:01:09,710
+Avete formulato alcune ipotesi plausibili sulla
+
+27
+00:01:09,710 --> 00:01:11,240
+vostra organizzazione, su come
+
+28
+00:01:11,240 --> 00:01:13,310
+creare e fornire questo valore, e su
+
+29
+00:01:13,310 --> 00:01:15,200
+quali partner e
+
+30
+00:01:15,200 --> 00:01:18,160
+capacità dovrete sfruttare.
+
+31
+00:01:20,990 --> 00:01:22,370
+Hai formulato alcune ipotesi più plausibili
+
+32
+00:01:22,370 --> 00:01:24,110
+sul vantaggio di cui
+
+33
+00:01:24,110 --> 00:01:26,930
+gode la tua nuova idea rispetto alle altre alternative disponibili per gli utenti.
+
+34
+00:01:26,930 --> 00:01:29,390
+Quali altre organizzazioni potrebbero essere
+
+35
+00:01:29,390 --> 00:01:32,080
+interessate e come reagiranno?
+
+36
+00:01:32,080 --> 00:01:35,120
+Sono in grado di copiare rapidamente le vostre idee
+
+37
+00:01:35,120 --> 00:01:38,015
+o di interferire con esse in altri modi?
+
+38
+00:01:38,015 --> 00:01:40,550
+A questo punto, probabilmente avete creato molte
+
+39
+00:01:40,550 --> 00:01:43,415
+più ipotesi di quante ne possiate verificare.
+
+40
+00:01:43,415 --> 00:01:46,850
+Ora è importante evidenziare alcuni di quei
+
+41
+00:01:46,850 --> 00:01:51,415
+presupposti davvero determinanti alla base della vostra idea. La
+
+42
+00:01:51,415 --> 00:01:54,530
+tempistica è di fondamentale importanza
+
+43
+00:01:54,530 --> 00:01:56,425
+da considerare in tutto questo.
+
+44
+00:01:56,425 --> 00:01:58,580
+In genere, i due test
+
+45
+00:01:58,580 --> 00:02:00,560
+che contano di più nelle prime fasi
+
+46
+00:02:00,560 --> 00:02:04,610
+dell'innovazione sono il test del valore e il test di esecuzione. La
+
+47
+00:02:04,610 --> 00:02:07,370
+scalabilità e la sostenibilità
+
+48
+00:02:07,370 --> 00:02:10,600
+arrivano quasi sempre dopo, man mano che si acquisiscono ulteriori informazioni sulla nuova offerta.
+
+49
+00:02:10,600 --> 00:02:12,215
+Come ho detto prima, la
+
+50
+00:02:12,215 --> 00:02:15,295
+maggior parte dei nuovi concetti non supera il test del valore,
+
+51
+00:02:15,295 --> 00:02:16,760
+quindi è su questo che
+
+52
+00:02:16,760 --> 00:02:19,915
+ti suggeriamo di concentrare i tuoi primi esperimenti.
+
+53
+00:02:19,915 --> 00:02:22,490
+Dopo aver ridotto le ipotesi a
+
+54
+00:02:22,490 --> 00:02:24,635
+un numero gestibile da testare, ora
+
+55
+00:02:24,635 --> 00:02:26,420
+dovete capire
+
+56
+00:02:26,420 --> 00:02:29,030
+quali sono i dati necessari per testarle
+
+57
+00:02:29,030 --> 00:02:31,640
+e dove trovarli.
+
+58
+00:02:31,640 --> 00:02:34,250
+All'inizio, è fondamentale
+
+59
+00:02:34,250 --> 00:02:36,560
+riflettere sull'aspetto dei dati che
+
+60
+00:02:36,560 --> 00:02:41,665
+confermerebbero o confuterebbero la tua ipotesi.
+
+61
+00:02:41,665 --> 00:02:45,755
+Ora, visto quanto molti di noi siano ossessionati dai dati,
+
+62
+00:02:45,755 --> 00:02:49,490
+si potrebbe pensare che tutto questo sia un gioco da ragazzi.
+
+63
+00:02:49,490 --> 00:02:51,830
+Bene, devo avvertirti.
+
+64
+00:02:51,830 --> 00:02:53,945
+Questo compito si rivela
+
+65
+00:02:53,945 --> 00:02:57,195
+sorprendentemente difficile. Perché è così?
+
+66
+00:02:57,195 --> 00:03:00,470
+Beh, è perché alla maggior parte di noi è stato insegnato a prendere
+
+67
+00:03:00,470 --> 00:03:04,225
+le informazioni che qualcuno ci dà e a lavorarci sopra.
+
+68
+00:03:04,225 --> 00:03:06,380
+Ma ora vi chiediamo di
+
+69
+00:03:06,380 --> 00:03:08,765
+agire in modo basato su ipotesi, il
+
+70
+00:03:08,765 --> 00:03:11,645
+che significa che stiamo facendo l'esatto contrario.
+
+71
+00:03:11,645 --> 00:03:14,600
+Prima identifichiamo le informazioni di cui abbiamo bisogno
+
+72
+00:03:14,600 --> 00:03:17,290
+e poi cerchiamo di capire dove trovarle.
+
+73
+00:03:17,290 --> 00:03:20,675
+Ciò richiede pazienza e pratica
+
+74
+00:03:20,675 --> 00:03:24,665
+e richiede un team con una serie di prospettive.
+
+75
+00:03:24,665 --> 00:03:27,710
+È qui
+
+76
+00:03:27,710 --> 00:03:30,655
+che i dubbiosi designati di cui abbiamo parlato tornano davvero utili.
+
+77
+00:03:30,655 --> 00:03:34,445
+Gli scettici sono bravi a cercare i difetti nella logica,
+
+78
+00:03:34,445 --> 00:03:36,185
+mentre in quanto leader dell'innovazione,
+
+79
+00:03:36,185 --> 00:03:39,215
+beh, tendiamo ad essere ottimisti senza speranza.
+
+80
+00:03:40,925 --> 00:03:46,320
+Ma servono entrambe le qualità,
+
+81
+00:03:46,320 --> 00:03:48,680
+lo scetticismo e l'ottimismo per trovare e realizzare l'innovazione,
+
+82
+00:03:48,680 --> 00:03:50,840
+ed è qui che capisci come
+
+83
+00:03:50,840 --> 00:03:54,230
+coinvolgere nel
+
+84
+00:03:54,230 --> 00:03:59,100
+tuo team quei dubbiosi, quegli scettici, in modo che possano condividere le loro preoccupazioni in modo produttivo e aiutarti a progettare esperimenti migliori.

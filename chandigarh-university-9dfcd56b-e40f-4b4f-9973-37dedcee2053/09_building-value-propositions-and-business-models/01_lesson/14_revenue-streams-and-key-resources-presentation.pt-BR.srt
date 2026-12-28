@@ -1,0 +1,315 @@
+1
+00:00:00,730 --> 00:00:02,940
+Bem-vindo de volta, este é o módulo 5.
+
+2
+00:00:04,700 --> 00:00:08,960
+Até agora, fizemos decisões
+sobre o segmento de clientes.
+
+3
+00:00:08,960 --> 00:00:13,490
+As propostas de valor, canais e
+ralações com clientes.
+
+4
+00:00:14,830 --> 00:00:19,116
+Agora nós estaremos realizando os módulos
+número quatro e cinco.
+
+5
+00:00:19,116 --> 00:00:21,357
+Fluxo de receita, e recursos chave.
+
+6
+00:00:26,282 --> 00:00:31,836
+No nível básico, os recursos de receita
+constroem blocos para tentar responder
+
+7
+00:00:31,836 --> 00:00:38,020
+a questão para qual valor ou preço,
+o cliente está disposto a pagar?
+
+8
+00:00:38,020 --> 00:00:43,468
+Essa técnica comum para determinar sua
+estratégia de precificação,está fixada na lista de preços,
+
+9
+00:00:43,468 --> 00:00:47,468
+preço de desconto, que é onde você
+geralmente começa algo.
+
+10
+00:00:47,468 --> 00:00:52,300
+E talvez, ofereça descontos significativos
+ para atrair novos clientes.
+
+11
+00:00:52,300 --> 00:00:56,030
+Preços dependem do volume,
+e mercado dependem de preço.
+
+12
+00:00:57,230 --> 00:01:02,460
+Duas principais categorias de receita corrente,
+incluindo transações correntes
+
+13
+00:01:02,460 --> 00:01:09,610
+como quando você compra um carro ou
+alguma coisa na Amazon.com e receita recorrente.
+
+14
+00:01:09,610 --> 00:01:14,790
+Um bom exemplo disso, é a taxa de inscrição
+, taxas de uso, e taxas de licenciamento.
+
+15
+00:01:17,380 --> 00:01:21,740
+Em seguida, precisamos determinar
+a chave de recursos que precisamos para criar
+
+16
+00:01:21,740 --> 00:01:23,510
+e entregar nossa proposição de valor.
+
+17
+00:01:25,910 --> 00:01:30,250
+O principal tipo para chave de recursos
+inclui recursos físicos.
+
+18
+00:01:31,400 --> 00:01:35,930
+Esta categoria inclui ativos físicos
+ como máquinas, plantas,
+
+19
+00:01:35,930 --> 00:01:41,270
+armazéns, veículos ou
+ sistemas de pontos de venda para citar apenas alguns.
+
+20
+00:01:43,720 --> 00:01:46,740
+A próxima categoria, é a humana e intelectual.
+
+21
+00:01:48,380 --> 00:01:52,560
+Quase todos os negócios hoje,
+precisam de recursos humanos e
+
+22
+00:01:52,560 --> 00:01:56,510
+eles são os mais críticos em nosso novo
+intendo mercado de conhecimento
+
+23
+00:01:58,320 --> 00:02:03,936
+Recursos intelectuais oferecem inclusive
+suas marcas de propriedade de conhecimento,
+
+24
+00:02:03,936 --> 00:02:07,770
+que também é as vezes
+chamada de capital intelectual.
+
+25
+00:02:07,770 --> 00:02:11,116
+Outro exemplo de recurso
+intelectual são as patentes.
+
+26
+00:02:11,116 --> 00:02:13,430
+E claro, sua base de clientes.
+
+27
+00:02:15,042 --> 00:02:19,358
+E por último mas certamente não 
+menos importante, recursos financeiros.
+
+28
+00:02:19,358 --> 00:02:24,958
+A maioria dos modelos de negócios exigem 
+ recursos financeiros significativos que vêm
+
+29
+00:02:24,958 --> 00:02:30,158
+de uma combinação de fontes, incluindo
+ dinheiro, linhas de crédito de um banco e
+
+30
+00:02:30,158 --> 00:02:34,399
+Talvez, oferecendo opções de 
+ações em troca de investimentos.
+
+31
+00:02:34,399 --> 00:02:39,190
+E para muitos novos negócios, os recursos 
+financeiros normalmente vem do seu
+
+32
+00:02:39,190 --> 00:02:42,277
+possuir bens e, às vezes 
+com família e amigos.
+
+33
+00:02:47,318 --> 00:02:49,935
+Para meu projeto de cnvas 
+de modelo de negócio,
+
+34
+00:02:49,935 --> 00:02:55,020
+Estou a pensar que os fluxos de
+ receitas possam vir de duas fontes primárias.
+
+35
+00:02:56,120 --> 00:03:01,440
+Primeira, taxa por transações de pessoa 
+onde os pais comprarão
+
+36
+00:03:01,440 --> 00:03:05,340
+o programa de aprendizagem móvel 
+ de carreira para o seu filho ou filha.
+
+37
+00:03:06,890 --> 00:03:12,004
+O programa gamificado on-line 
+oferecerá cerca de 15 horas de profundo
+
+38
+00:03:12,004 --> 00:03:16,947
+treinamento sobre como desenvolver 
+e implementar um plano de carreira vencedora.
+
+39
+00:03:16,947 --> 00:03:22,095
+Estamos pensando que o preço poderia ser fixado
+
+40
+00:03:22,095 --> 00:03:26,746
+entre US $195 e US $395 por pessoa.
+
+41
+00:03:26,746 --> 00:03:32,636
+A segunda fonte de receita pode 
+ser patrocínios empresariais.
+
+42
+00:03:32,636 --> 00:03:38,334
+Se somos capazes de atrair patrocinadores 
+corporativos que também acreditam 
+profundamente na necessidade de
+
+43
+00:03:38,334 --> 00:03:42,441
+Programas de planejamento de carreira 
+de alta qualidade para jovens,
+
+44
+00:03:42,441 --> 00:03:46,906
+Então a taxa por pessoa seria mais 
+perto de US $195 por pessoa.
+
+45
+00:03:46,906 --> 00:03:49,239
+Se nós não podemos atrair 
+patrocinadores corporativos,
+
+46
+00:03:49,239 --> 00:03:51,970
+Então a taxa por pessoa 
+pode estar mais perto de 395.
+
+47
+00:03:51,970 --> 00:03:57,551
+Com recursos-chave, prevejo que iremos...
+
+48
+00:03:57,551 --> 00:04:03,915
+seja principalmente de 
+natureza humana e intelectual.
+
+49
+00:04:03,915 --> 00:04:08,754
+O recurso intelectual implicaria ter
+ acesso a alta qualidade móvel
+
+50
+00:04:08,754 --> 00:04:13,592
+plataformas de aprendizagem que são
+ projetadas usando as melhores 
+práticas em gamificação e
+
+51
+00:04:13,592 --> 00:04:14,758
+aprendizagem on-line.
+
+52
+00:04:17,797 --> 00:04:22,510
+Os recursos humanos serão as equipes
+ de profissionais que a Universidade
+
+53
+00:04:22,510 --> 00:04:24,695
+disponibiliza para o projeto.
+
+54
+00:04:24,695 --> 00:04:30,010
+Além disso, apara recrutar treinadores 
+de planejamento em carreira c
+ertificados para se juntar à causa.
+
+55
+00:04:34,238 --> 00:04:36,095
+Agora é a sua vez.
+
+56
+00:04:36,095 --> 00:04:40,274
+Suas atribuições de cinco 
+módulo são como você se lembra,
+
+57
+00:04:40,274 --> 00:04:45,424
+seu trabalho é participar do grupo 
+de discussão respondendo
+
+58
+00:04:45,424 --> 00:04:50,088
+a pergunta, qual é a coisa mais
+ importante que eu aprendi
+
+59
+00:04:50,088 --> 00:04:54,579
+enquanto assistia a animação 
+vídeo intitulado Provando Isso?
+
+60
+00:04:54,579 --> 00:04:57,060
+Em seguida, há duas 
+atribuições de aplicação
+
+61
+00:04:58,290 --> 00:05:01,000
+Com sua ideia em mente, identifique e
+
+62
+00:05:01,000 --> 00:05:05,430
+Descreva seus fluxos de receita e 
+seus principais recursos.
+
+63
+00:05:06,590 --> 00:05:12,010
+Então, como eu fiz, adicione suas
+ decisões a seu canvas de modelo de negócio.
+
+64
+00:05:12,010 --> 00:05:15,880
+E a propósito, parabéns, você já 
+avançou mas que a metade do caminho
+
+65
+00:05:17,040 --> 00:05:21,040
+Bem, nos vemos novamente 
+no início do módulo 6.

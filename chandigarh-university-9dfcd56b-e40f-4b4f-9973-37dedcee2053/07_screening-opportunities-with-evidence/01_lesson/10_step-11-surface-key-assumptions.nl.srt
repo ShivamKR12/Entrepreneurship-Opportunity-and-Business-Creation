@@ -1,0 +1,475 @@
+1
+00:00:04,040 --> 00:00:07,560
+Zo, nu bent u klaar om de stap te zetten van
+
+2
+00:00:07,560 --> 00:00:09,690
+ideeën genereren naar
+
+3
+00:00:09,690 --> 00:00:12,345
+uw project testen. Spannend werk.
+
+4
+00:00:12,345 --> 00:00:14,430
+We onderzochten de laatste twee vragen
+
+5
+00:00:14,430 --> 00:00:16,275
+die we in deze cursus gaan bekijken,
+
+6
+00:00:16,275 --> 00:00:19,830
+wat leuk is en wat werkt aan de hand van het verhaal van
+
+7
+00:00:19,830 --> 00:00:24,060
+IBM's werk om hun beurservaring opnieuw te ontwerpen.
+
+8
+00:00:24,060 --> 00:00:26,585
+We keken naar hoe hun front-end onderzoek
+
+9
+00:00:26,585 --> 00:00:28,760
+naar menselijke interactie en leren,
+
+10
+00:00:28,760 --> 00:00:30,950
+vertaald werd in een reeks
+
+11
+00:00:30,950 --> 00:00:35,200
+prototypes die vervolgens samenkwamen in een leerlancering.
+
+12
+00:00:35,200 --> 00:00:38,690
+Nu, in stap 11 gaan we uw
+
+13
+00:00:38,690 --> 00:00:42,625
+pitches één voor één nemen en hetzelfde proces uitvoeren.
+
+14
+00:00:42,625 --> 00:00:44,540
+We beginnen met te onderzoeken
+
+15
+00:00:44,540 --> 00:00:47,360
+waarom u denkt dat uw nieuwe concept goed is.
+
+16
+00:00:47,360 --> 00:00:49,370
+Met andere woorden, u gaat de belangrijkste aannames
+
+17
+00:00:49,370 --> 00:00:51,860
+die ten grondslag liggen aan de aantrekkelijkheid van
+
+18
+00:00:51,860 --> 00:00:54,410
+elk van uw nieuwe bedrijfsconcepten
+
+19
+00:00:54,410 --> 00:00:56,935
+aan de oppervlakte brengen.
+
+20
+00:00:56,935 --> 00:01:00,800
+Denk vervolgens na over hoe u gegevens kunt verzamelen om
+
+21
+00:01:00,800 --> 00:01:02,600
+deze aannames
+
+22
+00:01:02,600 --> 00:01:05,600
+te testen en
+
+23
+00:01:05,600 --> 00:01:08,990
+de waarschijnlijkheid te beoordelen dat ze echt waar zijn.
+
+24
+00:01:08,990 --> 00:01:11,735
+Een andere manier om na te denken over wat we gaan doen,
+
+25
+00:01:11,735 --> 00:01:16,840
+is na te denken over wat wetenschappers doen.
+
+26
+00:01:16,840 --> 00:01:19,820
+Wanneer we willen proberen onze hypothese actief te ontkrachten.
+
+27
+00:01:19,820 --> 00:01:23,530
+Dat wil zeggen, we besteden bijzondere aandacht
+
+28
+00:01:23,530 --> 00:01:25,985
+aan waarom onze veronderstellingen misschien niet waar zijn.
+
+29
+00:01:25,985 --> 00:01:28,870
+Nu, als managers hopen we natuurlijk altijd
+
+30
+00:01:28,870 --> 00:01:31,910
+dat onze ideeën goed zijn.
+
+31
+00:01:31,910 --> 00:01:35,750
+Maar als het in feite de sleutel tot succes is om
+
+32
+00:01:35,750 --> 00:01:38,875
+snel en efficiënt de slechte ideeën eruit te halen,
+
+33
+00:01:38,875 --> 00:01:40,760
+dan moeten we aan de nulhypothese denken.
+
+34
+00:01:40,760 --> 00:01:43,280
+Denk terug aan onze discussies over
+
+35
+00:01:43,280 --> 00:01:44,390
+venture capitalists en zij hebben 10 projecten
+
+36
+00:01:44,390 --> 00:01:47,675
+waarvan ze weten dat
+
+37
+00:01:47,675 --> 00:01:50,945
+minder dan twee goed zullen blijken te zijn.
+
+38
+00:01:50,945 --> 00:01:55,040
+Het probleem is dat ze niet van tevoren kunnen weten welke twee het zijn.
+
+39
+00:01:55,040 --> 00:01:59,320
+Dus hun aandacht richten op het uitzoeken welke acht ze
+
+40
+00:01:59,320 --> 00:02:01,280
+moeten stoppen met onderzoeken is net zo belangrijk.
+
+41
+00:02:01,280 --> 00:02:04,220
+Misschien nog wel belangrijker,
+
+42
+00:02:04,220 --> 00:02:08,305
+om risico's te beperken en
+
+43
+00:02:08,305 --> 00:02:11,205
+investering te maximaliseren dan uitzoeken welke twee de winnaars zijn.
+
+44
+00:02:11,205 --> 00:02:13,560
+Als u snel en goedkoop wilt falen,
+
+45
+00:02:13,560 --> 00:02:16,010
+dat oude motto van Silicon Valley,
+
+46
+00:02:16,010 --> 00:02:19,085
+dan kunnen de gegevens die u bevestigen dat uw veronderstellingen onjuist zijn,
+
+47
+00:02:19,085 --> 00:02:23,990
+de meest waardevolle gegevens van allemaal blijken te zijn.
+
+48
+00:02:23,990 --> 00:02:27,200
+Nu moeten verschillende veronderstellingen getest worden met verschillende benaderingen.
+
+49
+00:02:27,200 --> 00:02:29,570
+Met andere woorden, er zijn verschillende soorten
+
+50
+00:02:29,570 --> 00:02:32,090
+experimenten die we ons kunnen voorstellen.
+
+51
+00:02:32,090 --> 00:02:34,735
+Voor sommige aannames bijvoorbeeld,
+
+52
+00:02:34,735 --> 00:02:37,565
+hebt u misschien al bruikbare gegevens.
+
+53
+00:02:37,565 --> 00:02:39,895
+Oke, en die willen we dan gebruiken.
+
+54
+00:02:39,895 --> 00:02:42,235
+Als u daarmee
+
+55
+00:02:42,235 --> 00:02:44,330
+gedachte-experimenten kunt uitvoeren, gebruik die dan.
+
+56
+00:02:44,330 --> 00:02:47,155
+Dit zijn het soort experimenten die
+
+57
+00:02:47,155 --> 00:02:49,340
+strategieadviseurs traditioneel doen.
+
+58
+00:02:49,340 --> 00:02:51,965
+Het soort traditionele analyse helpt ons daarbij.
+
+59
+00:02:51,965 --> 00:02:55,295
+Dat maakt gebruik van bestaande gegevens
+
+60
+00:02:55,295 --> 00:02:57,440
+om oordelen te vellen over de toekomst.
+
+61
+00:02:57,440 --> 00:02:59,905
+We beginnen altijd met dit soort
+
+62
+00:02:59,905 --> 00:03:02,960
+experimenten omdat ze het minst duur,
+
+63
+00:03:02,960 --> 00:03:06,140
+en het minst ingrijpend zijn om te doen.
+
+64
+00:03:06,140 --> 00:03:10,315
+Maar als we die relatieve gegevens niet hebben,
+
+65
+00:03:10,315 --> 00:03:13,535
+dan moeten we overgaan op veldexperimenten.
+
+66
+00:03:13,535 --> 00:03:16,445
+Dat wil zeggen, experimenten waarbij
+
+67
+00:03:16,445 --> 00:03:18,170
+we het veld in gaan,
+
+68
+00:03:18,170 --> 00:03:20,300
+uit de veiligheid van
+
+69
+00:03:20,300 --> 00:03:21,830
+uw kantoor en uw Excel-spreadsheets
+
+70
+00:03:21,830 --> 00:03:23,915
+komen om met echte klanten
+
+71
+00:03:23,915 --> 00:03:26,375
+of andere belangrijke stakeholders te communiceren.
+
+72
+00:03:26,375 --> 00:03:28,565
+De eenvoudigste vorm van deze andere experimenten is het
+
+73
+00:03:28,565 --> 00:03:32,450
+simuleren van de markt door
+
+74
+00:03:32,450 --> 00:03:34,550
+gesprekken met klanten te voeren,
+
+75
+00:03:34,550 --> 00:03:37,025
+met low-fidelity prototypes
+
+76
+00:03:37,025 --> 00:03:39,920
+om hen te helpen u accurate feedback te geven,
+
+77
+00:03:39,920 --> 00:03:42,070
+en we gaan in stap
+
+78
+00:03:42,070 --> 00:03:43,790
+12 meer over deze prototypes praten.
+
+79
+00:03:43,790 --> 00:03:46,370
+De meest accurate experimenten van allemaal,
+
+80
+00:03:46,370 --> 00:03:50,780
+zijn in de derde categorie.
+
+81
+00:03:50,780 --> 00:03:52,710
+Dit zijn experimenten die worden
+
+82
+00:03:52,710 --> 00:03:54,895
+uitgevoerd
+
+83
+00:03:54,895 --> 00:03:57,040
+op de echte markt door
+
+84
+00:03:57,040 --> 00:04:02,000
+hogere getrouwheidsprototypes te koop aan te bieden, indien mogelijk.
+
+85
+00:04:02,000 --> 00:04:04,990
+Voor sommige aannames, vooral die
+
+86
+00:04:04,990 --> 00:04:08,035
+gebaseerd zijn op stakeholders consumentengedrag,
+
+87
+00:04:08,035 --> 00:04:12,365
+zijn deze essentieel om een nauwkeurige test te krijgen.
+
+88
+00:04:12,365 --> 00:04:14,890
+Het zijn echter ook de meest
+
+89
+00:04:14,890 --> 00:04:17,290
+uitgavenbare en tijdrovende
+
+90
+00:04:17,290 --> 00:04:18,835
+soort experimenten om uit te voeren.
+
+91
+00:04:18,835 --> 00:04:20,845
+Dus we willen ze bewaren voor
+
+92
+00:04:20,845 --> 00:04:25,015
+onze sterkste nieuwe concepten en de eerste twee soorten,
+
+93
+00:04:25,015 --> 00:04:28,715
+de Gedachte- en Simulatie-experimenten eerst,
+
+94
+00:04:28,715 --> 00:04:31,880
+om te proberen de minder succesvolle ideeën eruit te halen.
+
+95
+00:04:31,880 --> 00:04:35,265
+We willen altijd de goedkoopste,
+
+96
+00:04:35,265 --> 00:04:38,275
+meest riskante benadering kiezen om de klus te klaren,
+
+97
+00:04:38,275 --> 00:04:40,955
+en we willen ook altijd beginnen
+
+98
+00:04:40,955 --> 00:04:44,790
+met uw meest kritische aannames.
+
+99
+00:04:45,430 --> 00:04:48,965
+Al deze experimenten beginnen met de vooronderstelling dat
+
+100
+00:04:48,965 --> 00:04:51,140
+elk nieuw concept dat u hebt ontwikkeld
+
+101
+00:04:51,140 --> 00:04:53,750
+eigenlijk een hypothese is,
+
+102
+00:04:53,750 --> 00:04:56,750
+een goed geïnformeerde gok over
+
+103
+00:04:56,750 --> 00:05:00,215
+wat uw stakeholders willen en wat ze zullen waarderen.
+
+104
+00:05:00,215 --> 00:05:04,010
+Net als elke hypothese is een nieuw concept gebaseerd op
+
+105
+00:05:04,010 --> 00:05:09,020
+een aantal veronderstellingen over wat een idee aantrekkelijk maakt.
+
+106
+00:05:09,020 --> 00:05:11,735
+Wanneer innovatieprojecten mislukken,
+
+107
+00:05:11,735 --> 00:05:14,180
+is dat altijd omdat
+
+108
+00:05:14,180 --> 00:05:15,770
+de werkelijkheid
+
+109
+00:05:15,770 --> 00:05:18,160
+anders blijkt te zijn dan u had gedacht.
+
+110
+00:05:18,160 --> 00:05:21,890
+Misschien willen klanten een nieuw aanbod niet of
+
+111
+00:05:21,890 --> 00:05:23,870
+leren belanghebbenden het nieuwe proces
+
+112
+00:05:23,870 --> 00:05:25,790
+geheel negeren of ondermijnen.
+
+113
+00:05:25,790 --> 00:05:28,580
+Misschien kan uw organisatie het niet uitvoeren,
+
+114
+00:05:28,580 --> 00:05:30,530
+of vinden belangrijke partners het niet leuk
+
+115
+00:05:30,530 --> 00:05:33,115
+of kopiëren concurrenten het snel.
+
+116
+00:05:33,115 --> 00:05:36,685
+Het lanceren van nieuwe concepten om te zien of ze verkopen,
+
+117
+00:05:36,685 --> 00:05:37,970
+is een riskante en
+
+118
+00:05:37,970 --> 00:05:40,580
+potentieel zeer dure aanpak die u
+
+119
+00:05:40,580 --> 00:05:45,610
+allemaal wilt vermijden, behalve voor de meest aantrekkelijke concepten.

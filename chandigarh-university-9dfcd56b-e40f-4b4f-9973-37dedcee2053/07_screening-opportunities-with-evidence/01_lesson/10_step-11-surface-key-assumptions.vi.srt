@@ -1,0 +1,471 @@
+1
+00:00:04,040 --> 00:00:07,560
+Vì vậy, bây giờ bạn đã sẵn sàng để chuyển từ tạo
+
+2
+00:00:07,560 --> 00:00:09,690
+ý tưởng sang thử nghiệm với
+
+3
+00:00:09,690 --> 00:00:12,345
+dự án của mình. Công việc thú vị.
+
+4
+00:00:12,345 --> 00:00:14,430
+Chúng tôi đã khám phá hai câu hỏi cuối cùng
+
+5
+00:00:14,430 --> 00:00:16,275
+mà chúng tôi sẽ xem xét trong khóa học này, những gì gây ấn tượng
+
+6
+00:00:16,275 --> 00:00:19,830
+và điều gì hiệu quả thông qua câu chuyện về
+
+7
+00:00:19,830 --> 00:00:24,060
+công việc của IBM để thiết kế lại trải nghiệm triển lãm thương mại của họ.
+
+8
+00:00:24,060 --> 00:00:26,585
+Chúng tôi đã xem xét cách nghiên cứu đầu cuối của họ
+
+9
+00:00:26,585 --> 00:00:28,760
+về tương tác và học tập của con người,
+
+10
+00:00:28,760 --> 00:00:30,950
+được chuyển thành một loạt các
+
+11
+00:00:30,950 --> 00:00:35,200
+nguyên mẫu sau đó kết hợp với nhau trong một lần ra mắt học tập.
+
+12
+00:00:35,200 --> 00:00:38,690
+Bây giờ, ở bước 11, chúng ta sẽ lấy từng miếng khăn
+
+13
+00:00:38,690 --> 00:00:42,625
+ăn của bạn một và thực hiện quy trình tương tự.
+
+14
+00:00:42,625 --> 00:00:44,540
+Chúng tôi sẽ bắt đầu bằng cách kiểm tra
+
+15
+00:00:44,540 --> 00:00:47,360
+lý do tại sao bạn nghĩ rằng khái niệm mới của bạn là một khái niệm tốt.
+
+16
+00:00:47,360 --> 00:00:49,370
+Nói cách khác, bạn sẽ đưa ra những
+
+17
+00:00:49,370 --> 00:00:51,860
+giả định chính làm
+
+18
+00:00:51,860 --> 00:00:54,410
+cơ sở cho sự hấp dẫn
+
+19
+00:00:54,410 --> 00:00:56,935
+của mỗi khái niệm kinh doanh mới của bạn.
+
+20
+00:00:56,935 --> 00:01:00,800
+Sau đó, hãy suy nghĩ về cách thu thập dữ liệu để kiểm tra
+
+21
+00:01:00,800 --> 00:01:02,600
+các giả định này và đánh giá
+
+22
+00:01:02,600 --> 00:01:05,600
+khả năng chúng thực sự đúng.
+
+23
+00:01:05,600 --> 00:01:08,990
+Một cách khác để suy nghĩ về những gì chúng ta sẽ làm,
+
+24
+00:01:08,990 --> 00:01:11,735
+là nghĩ về những gì các nhà khoa học làm.
+
+25
+00:01:11,735 --> 00:01:16,840
+Khi chúng ta muốn cố gắng và chủ động vô hiệu hóa giả thuyết của mình.
+
+26
+00:01:16,840 --> 00:01:19,820
+Đó là, chúng tôi đặc biệt chú ý đến
+
+27
+00:01:19,820 --> 00:01:23,530
+lý do tại sao các giả định của chúng tôi có thể không đúng.
+
+28
+00:01:23,530 --> 00:01:25,985
+Bây giờ, với tư cách là nhà quản lý, tất nhiên,
+
+29
+00:01:25,985 --> 00:01:28,870
+chúng tôi luôn hy vọng rằng ý tưởng của chúng tôi là những ý tưởng tốt.
+
+30
+00:01:28,870 --> 00:01:31,910
+Nhưng nếu trên thực tế, chìa khóa thành công là loại
+
+31
+00:01:31,910 --> 00:01:35,750
+bỏ nhanh chóng và hiệu quả những ý tưởng tồi,
+
+32
+00:01:35,750 --> 00:01:38,875
+thì chúng ta phải nghĩ đến giả thuyết vô hiệu.
+
+33
+00:01:38,875 --> 00:01:40,760
+Hãy nghĩ lại các cuộc thảo luận của chúng tôi
+
+34
+00:01:40,760 --> 00:01:43,280
+về các nhà đầu tư mạo hiểm và
+
+35
+00:01:43,280 --> 00:01:44,390
+họ
+
+36
+00:01:44,390 --> 00:01:47,675
+là 10 dự án mà họ biết rằng ít hơn hai dự án sẽ trở thành những dự án tốt.
+
+37
+00:01:47,675 --> 00:01:50,945
+Vấn đề là họ không thể biết trước hai cái nào.
+
+38
+00:01:50,945 --> 00:01:55,040
+Vì vậy, chuyển sự chú ý của họ sang tìm ra tám người nào để
+
+39
+00:01:55,040 --> 00:01:59,320
+dừng điều tra cũng quan trọng không kém.
+
+40
+00:01:59,320 --> 00:02:01,280
+Có lẽ còn hơn thế,
+
+41
+00:02:01,280 --> 00:02:04,220
+để giảm thiểu rủi ro và tối đa hóa
+
+42
+00:02:04,220 --> 00:02:08,305
+đầu tư hơn là tìm ra hai người chiến thắng.
+
+43
+00:02:08,305 --> 00:02:11,205
+Nếu bạn muốn thất bại nhanh chóng và rẻ tiền,
+
+44
+00:02:11,205 --> 00:02:13,560
+phương châm cũ của Thung lũng Silicon,
+
+45
+00:02:13,560 --> 00:02:16,010
+thì dữ liệu không xác nhận
+
+46
+00:02:16,010 --> 00:02:19,085
+cho bạn biết rằng giả định của bạn là sai,
+
+47
+00:02:19,085 --> 00:02:23,990
+có thể trở thành dữ liệu có giá trị nhất trong tất cả.
+
+48
+00:02:23,990 --> 00:02:27,200
+Bây giờ, các giả định khác nhau
+
+49
+00:02:27,200 --> 00:02:29,570
+cần được kiểm tra bằng cách sử dụng các cách tiếp cận khác nhau.
+
+50
+00:02:29,570 --> 00:02:32,090
+Nói cách khác, có nhiều loại
+
+51
+00:02:32,090 --> 00:02:34,735
+thí nghiệm khác nhau mà chúng ta có thể tưởng tượng.
+
+52
+00:02:34,735 --> 00:02:37,565
+Ví dụ, đối với một số giả định,
+
+53
+00:02:37,565 --> 00:02:39,895
+bạn có thể đã có dữ liệu hữu ích.
+
+54
+00:02:39,895 --> 00:02:42,235
+Được rồi, và vì vậy chúng tôi muốn sử dụng nó.
+
+55
+00:02:42,235 --> 00:02:44,330
+Nếu điều đó cho phép bạn tiến hành các
+
+56
+00:02:44,330 --> 00:02:47,155
+thí nghiệm suy nghĩ, hãy sử dụng nó.
+
+57
+00:02:47,155 --> 00:02:49,340
+Đây là những loại thí nghiệm mà các chuyên
+
+58
+00:02:49,340 --> 00:02:51,965
+gia tư vấn chiến lược thường làm.
+
+59
+00:02:51,965 --> 00:02:55,295
+Phân tích truyền thống giúp chúng tôi.
+
+60
+00:02:55,295 --> 00:02:57,440
+Điều đó sử dụng dữ liệu hiện có
+
+61
+00:02:57,440 --> 00:02:59,905
+để đưa ra đánh giá về tương lai.
+
+62
+00:02:59,905 --> 00:03:02,960
+Chúng tôi luôn bắt đầu với những loại
+
+63
+00:03:02,960 --> 00:03:06,140
+thí nghiệm này vì chúng là
+
+64
+00:03:06,140 --> 00:03:10,315
+loại thí nghiệm ít tốn kém nhất và ít xâm nhập nhất để thực hiện.
+
+65
+00:03:10,315 --> 00:03:13,535
+Nhưng nếu chúng ta không có dữ liệu tương đối
+
+66
+00:03:13,535 --> 00:03:16,445
+đó, thì chúng ta cần chuyển sang các thí nghiệm thực địa.
+
+67
+00:03:16,445 --> 00:03:18,170
+Đó là, các thử nghiệm
+
+68
+00:03:18,170 --> 00:03:20,300
+liên quan đến việc ra ngoài hiện trường, thoát
+
+69
+00:03:20,300 --> 00:03:21,830
+khỏi sự an toàn của
+
+70
+00:03:21,830 --> 00:03:23,915
+văn phòng và bảng tính Excel của bạn
+
+71
+00:03:23,915 --> 00:03:26,375
+để tương tác với khách hàng thực sự
+
+72
+00:03:26,375 --> 00:03:28,565
+hoặc các bên liên quan chính khác.
+
+73
+00:03:28,565 --> 00:03:32,450
+Hình thức đơn giản nhất của các thử nghiệm khác này là
+
+74
+00:03:32,450 --> 00:03:34,550
+mô phỏng thị trường bằng cách
+
+75
+00:03:34,550 --> 00:03:37,025
+trò chuyện với khách hàng,
+
+76
+00:03:37,025 --> 00:03:39,920
+sử dụng các nguyên mẫu có độ trung thực thấp
+
+77
+00:03:39,920 --> 00:03:42,070
+để giúp họ cung cấp cho bạn phản hồi chính xác
+
+78
+00:03:42,070 --> 00:03:43,790
+và chúng tôi sẽ nói thêm ở bước
+
+79
+00:03:43,790 --> 00:03:46,370
+12 về các nguyên mẫu này.
+
+80
+00:03:46,370 --> 00:03:50,780
+Tuy nhiên, loại thí nghiệm chính xác nhất trong tất cả,
+
+81
+00:03:50,780 --> 00:03:52,710
+nằm trong danh mục thứ ba.
+
+82
+00:03:52,710 --> 00:03:54,895
+Đây là những thí nghiệm được thực hiện trên
+
+83
+00:03:54,895 --> 00:03:57,040
+thị trường thực tế bằng cách
+
+84
+00:03:57,040 --> 00:04:02,000
+cung cấp các nguyên mẫu có độ trung thực cao hơn để bán nếu có thể.
+
+85
+00:04:02,000 --> 00:04:04,990
+Đối với một số giả định, đặc biệt là những giả định
+
+86
+00:04:04,990 --> 00:04:08,035
+dựa trên hành vi của người tiêu dùng của
+
+87
+00:04:08,035 --> 00:04:12,365
+các bên liên quan, đây là điều cần thiết để có được một bài kiểm tra chính xác.
+
+88
+00:04:12,365 --> 00:04:14,890
+Tuy nhiên, chúng cũng là
+
+89
+00:04:17,290 --> 00:04:18,835
+loại thí nghiệm đắt nhất và tốn thời gian nhất để làm.
+
+90
+00:04:18,835 --> 00:04:20,845
+Vì vậy, chúng tôi muốn dành
+
+91
+00:04:20,845 --> 00:04:25,015
+chúng cho những khái niệm mới mạnh nhất của chúng tôi và sử dụng hai loại đầu tiên,
+
+92
+00:04:25,015 --> 00:04:28,715
+thí nghiệm Tư tưởng và Mô phỏng trước tiên,
+
+93
+00:04:28,715 --> 00:04:31,880
+để cố gắng loại bỏ những ý tưởng kém thành công hơn.
+
+94
+00:04:31,880 --> 00:04:35,265
+Chúng tôi luôn muốn chọn
+
+95
+00:04:35,265 --> 00:04:38,275
+cách tiếp cận chi phí thấp nhất, rủi ro thấp nhất để hoàn thành công việc
+
+96
+00:04:38,275 --> 00:04:40,955
+và chúng tôi cũng luôn muốn bắt đầu
+
+97
+00:04:40,955 --> 00:04:44,790
+với các giả định quan trọng nhất của bạn.
+
+98
+00:04:45,430 --> 00:04:48,965
+Tất cả các thí nghiệm này bắt đầu với tiền đề rằng
+
+99
+00:04:48,965 --> 00:04:51,140
+bất kỳ khái niệm mới nào bạn đã phát triển
+
+100
+00:04:51,140 --> 00:04:53,750
+thực sự là một giả thuyết,
+
+101
+00:04:53,750 --> 00:04:56,750
+một phỏng đoán đầy đủ về những
+
+102
+00:04:56,750 --> 00:05:00,215
+gì các bên liên quan của bạn mong muốn và những gì họ sẽ coi trọng.
+
+103
+00:05:00,215 --> 00:05:04,010
+Giống như bất kỳ giả thuyết nào, một khái niệm mới được xây dựng dựa trên
+
+104
+00:05:04,010 --> 00:05:09,020
+một số giả định về những gì làm cho một ý tưởng trở nên hấp dẫn.
+
+105
+00:05:09,020 --> 00:05:11,735
+Khi các dự án đổi mới thất bại,
+
+106
+00:05:11,735 --> 00:05:14,180
+đó luôn là vì
+
+107
+00:05:14,180 --> 00:05:15,770
+thực tế hóa ra lại
+
+108
+00:05:15,770 --> 00:05:18,160
+khác với bạn nghĩ.
+
+109
+00:05:18,160 --> 00:05:21,890
+Có thể khách hàng không muốn một sản phẩm mới hoặc các bên
+
+110
+00:05:21,890 --> 00:05:23,870
+liên quan bỏ qua quy trình mới
+
+111
+00:05:23,870 --> 00:05:25,790
+hoàn toàn hoặc lật đổ nó.
+
+112
+00:05:25,790 --> 00:05:28,580
+Có thể tổ chức của bạn có thể thực hiện nó,
+
+113
+00:05:28,580 --> 00:05:30,530
+hoặc các đối tác quan trọng không thích nó
+
+114
+00:05:30,530 --> 00:05:33,115
+hoặc các đối thủ cạnh tranh sao chép nó một cách nhanh chóng.
+
+115
+00:05:33,115 --> 00:05:36,685
+Tung ra các khái niệm mới để xem liệu họ có bán được
+
+116
+00:05:36,685 --> 00:05:37,970
+hay không, là một
+
+117
+00:05:37,970 --> 00:05:40,580
+cách tiếp cận rủi ro và có khả năng rất tốn kém mà bạn
+
+118
+00:05:40,580 --> 00:05:45,610
+muốn tránh đối với tất cả trừ những thứ hấp dẫn nhất.

@@ -1,0 +1,431 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MÜZİK]
+
+2
+00:00:06,116 --> 00:00:08,113
+Merhaba, ben Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+Bundan sonraki videolarda meslektaşım Martha Cotton ve
+
+4
+00:00:10,778 --> 00:00:14,980
+ben, içgörüleri ortaya çıkarmak için tasarım araştırmasını nasıl kullandığımıza odaklanacağız.
+
+5
+00:00:14,980 --> 00:00:19,590
+Ve bu içgörülerin bizi nasıl daha geniş bir fikir yelpazesini daha iyi keşfetmeye yönlendirdiğine.
+
+6
+00:00:19,590 --> 00:00:23,440
+Başkalarının anlayabilmesi ve
+
+7
+00:00:23,440 --> 00:00:27,250
+onlarla etkileşime girebilmesi için fikirleri nasıl görselleştireceğimizi inceleyeceğiz ve fikirlerinizi hayata geçirmeniz için sizi donatacağız.
+
+8
+00:00:27,250 --> 00:00:30,960
+Hadi tasarım araştırmasına ve bunu nasıl yaptığımıza bakalım.
+
+9
+00:00:30,960 --> 00:00:34,320
+Bağlamın içine girmenin ve
+
+10
+00:00:34,320 --> 00:00:36,510
+tasarım araştırmasını sahada yapmanın önemini zaten öğrendiniz.
+
+11
+00:00:36,510 --> 00:00:39,720
+Gerçek insanları günlük yaşamlarının bağlamında anlamak için bilgisayarınızın
+
+12
+00:00:39,720 --> 00:00:41,900
+önünde olmak yerine.
+
+13
+00:00:41,900 --> 00:00:46,630
+Şimdi tasarım araştırmasının pazar araştırmasından farklı olup olmadığını soruyor olabilirsiniz.
+
+14
+00:00:46,630 --> 00:00:50,560
+Tasarım araştırması, insan
+
+15
+00:00:50,560 --> 00:00:54,530
+deneyimini bağlamsallaştıran ve genellikle ifade edilmemiş ihtiyaçları ortaya çıkaran küçük örneklem boyutlarına dayanır.
+
+16
+00:00:54,530 --> 00:00:57,160
+Nitelikseldir, niceliksel değildir.
+
+17
+00:00:57,160 --> 00:01:02,070
+Pazar araştırması ise genellikle
+
+18
+00:01:02,070 --> 00:01:06,880
+davranışları izole etmeyi, istatistiksel yollarla doğrulamayı veya kanıtlamayı amaçlayan büyük verilere dayanır.
+
+19
+00:01:06,880 --> 00:01:09,580
+Sanayi üzerindeki yenilik yapma baskısının artması nedeniyle,
+
+20
+00:01:09,580 --> 00:01:14,160
+tasarım araştırması, daha anlamlı ürünlere, hizmetlere ve sistemlere yol açan daha zengin içgörüler
+
+21
+00:01:14,160 --> 00:01:18,570
+ortaya çıkarmanın bir yolu olarak ivme kazanmıştır.
+
+22
+00:01:18,570 --> 00:01:22,140
+Lütfen tasarım araştırmasının pazar araştırmasından daha iyi
+
+23
+00:01:22,140 --> 00:01:23,480
+olduğunu iddia etmediğimizi anlayın.
+
+24
+00:01:23,480 --> 00:01:25,710
+Her ikisi de farklı amaçlara hizmet eder.
+
+25
+00:01:25,710 --> 00:01:29,450
+Ve nihayetinde karar verme sürecini bilgilendirmek için birlikte çalışırlar.
+
+26
+00:01:29,450 --> 00:01:34,380
+Önceki videolarda, araştırmanın bir ilham kaynağı
+
+27
+00:01:34,380 --> 00:01:37,790
+olduğu fikrine maruz kaldınız.
+
+28
+00:01:37,790 --> 00:01:42,300
+Fırsatları ortaya çıkarmak için bir sıçrama noktası.
+
+29
+00:01:42,300 --> 00:01:46,570
+Tasarım araştırmasının amacının anlamak olduğunu unutmamak önemlidir.
+
+30
+00:01:46,570 --> 00:01:50,430
+Bu bir öğrenme sürecidir, kanıtlama veya gerekçelendirme değil.
+
+31
+00:01:50,430 --> 00:01:53,910
+Tasarım yenilikçileri gerçek insan deneyimini anlamaya niyetlidir ve
+
+32
+00:01:53,910 --> 00:01:56,460
+insanlar ve yaşamları hakkında öğrenmeye açıktır.
+
+33
+00:01:56,460 --> 00:02:00,530
+Öğrenme ve yenilikçilik el ele gider.
+
+34
+00:02:00,530 --> 00:02:02,830
+Bu kursa kaydolarak bu liderlik özelliğini benimsemiş olursunuz.
+
+35
+00:02:02,830 --> 00:02:07,680
+Tasarım araştırması için kullandığımız tekniklerden ikisine örnek olarak sürükleyici gözlem ve yapılandırılmış görüşmeler verilebilir.
+
+36
+00:02:07,680 --> 00:02:12,420
+Ürünlerin veya
+
+37
+00:02:12,420 --> 00:02:14,440
+hizmetlerin gerçekten deneyimlendiği bağlamlarda yapılan bir araştırma olan
+
+38
+00:02:14,440 --> 00:02:19,430
+sarmalayıcı gözlem,
+
+39
+00:02:19,430 --> 00:02:25,370
+hem fırsatları belirlemek hem de fikirleri keşfetmek için kullanılabilir.
+
+40
+00:02:25,370 --> 00:02:28,380
+Bağlam, daha anonim bir ortamda görülebileceklerin çok ötesinde zengin ipuçları sunar.
+
+41
+00:02:28,380 --> 00:02:32,260
+Yapılandırılmış görüşmeler, bir kullanıcıyı ve ihtiyaçlarını anlamamıza
+
+42
+00:02:32,260 --> 00:02:35,400
+yardımcı olan rehberli konuşmalardır.
+
+43
+00:02:35,400 --> 00:02:39,020
+Bunu yapmak için, kullanıcıyı rahat hissettirmemiz gerekir.
+
+44
+00:02:39,020 --> 00:02:43,630
+Onu hikayelerini anlatması için güçlendirmek.
+
+45
+00:02:43,630 --> 00:02:46,530
+Bu yöntemler sayesinde, karşılanmamış ve ifade edilmemiş ihtiyaçlar ortaya çıkar.
+
+46
+00:02:46,530 --> 00:02:49,030
+Tasarım yenilikçisine, karar verme sürecini bilgilendiren empatik bir bakış açısı
+
+47
+00:02:49,030 --> 00:02:52,960
+kazandırırken
+
+48
+00:02:52,960 --> 00:02:55,860
+gelecekte nelerin mümkün olabileceğine dair bir durumu aydınlatmaya yardımcı olur.
+
+49
+00:02:55,860 --> 00:03:00,890
+Tasarım araştırması bize, kendimiz görmeden önce insanların deneyimlerinin nasıl olduğunu zaten
+
+50
+00:03:00,890 --> 00:03:05,050
+bildiğimizi varsaymamayı öğretir.
+
+51
+00:03:05,050 --> 00:03:06,450
+Tasarım araştırması yapma süreci, kendinizi öğrenmeye ve
+
+52
+00:03:06,450 --> 00:03:10,510
+şaşırmaya açmaktır.
+
+53
+00:03:10,510 --> 00:03:13,770
+Yaptığınız iş, insanların nasıl yiyecek satın aldığını incelemek gibi sıradan ve
+
+54
+00:03:13,770 --> 00:03:18,980
+sıradan görünen bir şeyle ilgili olsa bile.
+
+55
+00:03:18,980 --> 00:03:21,620
+Peki merak ediyor olabilirsiniz, tasarım araştırmasından ne tür sonuçlar elde edilir?
+
+56
+00:03:21,620 --> 00:03:26,550
+Yakalanan tasarım araştırması neye benziyor?"
+
+57
+00:03:26,550 --> 00:03:29,640
+İşte bir tasarım ekibinin tasarım araştırması yaparak yakaladıklarına bir örnek.
+
+58
+00:03:29,640 --> 00:03:32,090
+Proje, hızlı servis yapan bir restoranda sipariş verme ve
+
+59
+00:03:32,090 --> 00:03:35,590
+teslim alma konusundaki tüketici deneyimini araştırıyordu.
+
+60
+00:03:35,590 --> 00:03:38,600
+Ekip, kapsamlı gözlem ve yapılandırılmış görüşmeler yoluyla, hem ifade edilen hem de
+
+61
+00:03:38,600 --> 00:03:42,290
+ifade edilmeyen çeşitli sorun noktaları keşfetti ve bu da bir dizi yenilik fırsatını ortaya çıkardı.
+
+62
+00:03:43,550 --> 00:03:47,110
+Şimdi tasarım araştırmasına nasıl hazırlanacağınızdan bahsedelim.
+
+63
+00:03:47,110 --> 00:03:50,580
+Tasarım araştırması, dışarıda takılıp soru sormaktan daha fazlasıdır.
+
+64
+00:03:50,580 --> 00:03:55,870
+Düşünceli bir şekilde planlanması, geliştirilmesi ve titizlikle uygulanması gerekir.
+
+65
+00:03:55,870 --> 00:03:59,069
+Düşünmeniz gereken ilk şey araştırma hedeflerinizdir.
+
+66
+00:04:00,110 --> 00:04:03,700
+Neyi öğrenmek istiyorsunuz ve bunu nereden öğrenmek istiyorsunuz?
+
+67
+00:04:03,700 --> 00:04:06,540
+Araştırma hedefleriniz
+
+68
+00:04:06,540 --> 00:04:08,570
+anlamak gibi
+
+69
+00:04:08,570 --> 00:04:12,160
+sözlerle başladığında en iyi şekilde hazırlanır.
+
+70
+00:04:12,160 --> 00:04:14,940
+Öyleyse, kahvaltı telaşındaki
+
+71
+00:04:14,940 --> 00:04:17,570
+aileler için yeni ürün fırsatları geliştirmenin zorluğunu düşünelim.
+
+72
+00:04:17,570 --> 00:04:20,577
+İyi bir tasarım araştırması hedefi
+
+73
+00:04:20,577 --> 00:04:25,020
+yoğun ailelerin kahvaltı rutinlerini anlamak olabilir.
+
+74
+00:04:25,020 --> 00:04:27,060
+Tersine, o kadar da iyi olmayan bir tasarım araştırması hedefi,
+
+75
+00:04:27,060 --> 00:04:31,020
+aileler neden daha az mısır gevreği yiyor?
+
+76
+00:04:31,020 --> 00:04:35,160
+İlk hedef size bir dizi aile etkileşimini,
+
+77
+00:04:35,160 --> 00:04:38,130
+aktiviteyi ve ortamı gözlemleme imkanı verirken, ikincisi çözülmesi en anlamlı sorun olabilecek ya da
+
+78
+00:04:38,130 --> 00:04:39,710
+olmayabilecek bir sorunu tanımlar.
+
+79
+00:04:39,710 --> 00:04:43,350
+Hedeflerinizi belirledikten sonra,
+
+80
+00:04:43,350 --> 00:04:46,930
+tasarım araştırmasını nerede yapacağınızı düşünmeniz gerekir.
+
+81
+00:04:46,930 --> 00:04:48,500
+Hatırlayın, tasarım araştırmasının ofis dışında
+
+82
+00:04:48,500 --> 00:04:52,820
+gerçekleşmesi gerektiğini benimsemek önemlidir.
+
+83
+00:04:52,820 --> 00:04:56,150
+İnsanları, ortamları, olayları, davranışları ve etkileşimleri anlamlı bir şekilde anlamak için
+
+84
+00:04:56,150 --> 00:04:58,500
+gözlemler ve derinlemesine mülakatlar çok önemlidir.
+
+85
+00:04:58,500 --> 00:05:01,630
+Bu nedenle, karşılaştığınız zorluk
+
+86
+00:05:01,630 --> 00:05:05,560
+kahvaltı telaşı içindeki aileler için yeni ürün fırsatlarıysa, araştırmanızı
+
+87
+00:05:05,560 --> 00:05:09,440
+kahvaltı sırasında aileyle birlikte evlerinde yapmayı düşünebilirsiniz.
+
+88
+00:05:09,440 --> 00:05:13,580
+Eğer aile arabada yemek yiyorsa, onlarla birlikte arabaya gidersiniz.
+
+89
+00:05:13,580 --> 00:05:18,830
+Bu kişisel daldırma, ilk başta ne kadar rahatsız edici gelse de, tasarım yenilikçisinin tasarlayacağı empatik bir mercek oluşturması
+
+90
+00:05:18,830 --> 00:05:22,830
+için önemlidir.
+
+91
+00:05:22,830 --> 00:05:26,500
+Açık olmak gerekirse, empati bir anlama eylemidir ve
+
+92
+00:05:26,500 --> 00:05:30,860
+bir deneyim yoluyla başkasının duygularını paylaşma yeteneğidir.
+
+93
+00:05:30,860 --> 00:05:34,970
+Tasarım yenilikçileri yalnızca yaşanmış bir deneyim ve
+
+94
+00:05:34,970 --> 00:05:38,980
+empatik bir merceğin geliştirilmesi yoluyla daha iyi bilgilendirilmekle kalmaz, aynı zamanda ilham da alırlar.
+
+95
+00:05:38,980 --> 00:05:39,960
+Bunu biraz daha açacak olursak,
+
+96
+00:05:39,960 --> 00:05:43,990
+sadece yeni olasılıklara ilham vermekle kalmayıp
+
+97
+00:05:43,990 --> 00:05:48,100
+aynı zamanda tasarım yaptığınız alanla ilgili mitleri ya da yaygın olarak kabul edilen doğruları çürüten benzersiz
+
+98
+00:05:48,100 --> 00:05:53,190
+davranış biçimlerini anlamak için uç kullanıcılara odaklanmanızı tavsiye ederim.
+
+99
+00:05:53,190 --> 00:05:57,150
+Bu tür bir araştırma için
+
+100
+00:05:57,150 --> 00:06:01,510
+katılımcılarınızın uzman olduğunu ve onlara bu şekilde davranmanız gerektiğini unutmamak da önemlidir.
+
+101
+00:06:01,510 --> 00:06:04,940
+Siz öğrenen kişisiniz ve onların dünyasında bir misafirsiniz.
+
+102
+00:06:04,940 --> 00:06:07,790
+Sizin rolünüz açık fikirli, sabırlı ve
+
+103
+00:06:07,790 --> 00:06:11,924
+kullanıcıların hayatlarını nasıl yaşadıklarına saygılı olmak ve asla yargılayıcı olmamaktır.
+
+104
+00:06:13,160 --> 00:06:16,040
+İtirazlarınızı ve rehberinizi sağlamlaştırdıktan sonra
+
+105
+00:06:16,040 --> 00:06:20,810
+sahada hangi tasarım araştırması yöntemlerini kullanmak isteyeceğinizi düşünmeniz gerekecektir.
+
+106
+00:06:20,810 --> 00:06:23,454
+Bir sonraki videoda etkili bir tasarım araştırması yürütmek için gerekli araçları ve
+
+107
+00:06:23,454 --> 00:06:27,151
+teknikleri keşfedeceğiz.
+
+108
+00:06:27,151 --> 00:06:33,619
+[MÜZİK]

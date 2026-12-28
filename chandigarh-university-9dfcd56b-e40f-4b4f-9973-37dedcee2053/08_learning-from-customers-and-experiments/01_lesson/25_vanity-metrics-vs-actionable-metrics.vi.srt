@@ -1,0 +1,307 @@
+1
+00:00:07,960 --> 00:00:12,520
+Sau khi xem video này, bạn sẽ có thể xác định những hạn chế của số liệu phù phiếm,
+
+2
+00:00:12,520 --> 00:00:14,721
+mô tả giá trị của các số liệu có thể hành động và
+
+3
+00:00:14,721 --> 00:00:18,240
+liệt kê các ví dụ về số liệu có thể thực hiện được.
+
+4
+00:00:18,240 --> 00:00:20,910
+Coi chừng số liệu phù phiếm.
+
+5
+00:00:20,910 --> 00:00:24,660
+Chỉ số phù phiếm tốt cho cảm giác tuyệt vời, nhưng không tốt cho hành động.
+
+6
+00:00:24,660 --> 00:00:28,000
+Ví dụ, hãy xem xét số liệu “lượt truy cập” cho một trang web.
+
+7
+00:00:28,000 --> 00:00:31,730
+Bạn có thể tuyên bố, “Điều này thật tuyệt vời, chúng tôi đã có 10.000 lượt truy cập vào trang web của chúng tôi!”
+
+8
+00:00:31,730 --> 00:00:34,120
+Nhưng... một hit có nghĩa là gì?
+
+9
+00:00:34,120 --> 00:00:36,060
+Một cú hit đại diện cho điều gì?
+
+10
+00:00:36,060 --> 00:00:38,890
+Có phải một người lo lắng nhấp 10.000 lần không?
+
+11
+00:00:38,890 --> 00:00:42,230
+Có phải 10.000 người nhấp một lần và biến mất?
+
+12
+00:00:42,230 --> 00:00:43,640
+Anh không biết.
+
+13
+00:00:43,640 --> 00:00:47,080
+Bạn không biết bạn nên thực hiện hành động nào tiếp theo vì bạn không biết hành động nào đã thúc
+
+14
+00:00:47,080 --> 00:00:51,929
+đẩy khách truy cập vào trang web của bạn ngay từ đầu và vì vậy, bạn không biết
+
+15
+00:00:51,929 --> 00:00:54,010
+hành động nào cần thực hiện tiếp theo.
+
+16
+00:00:54,010 --> 00:00:57,300
+Chỉ riêng số lần nhấp chuột không phải là một số liệu có thể thực hiện được.
+
+17
+00:00:57,300 --> 00:01:01,420
+Nó chỉ ra hoạt động, nhưng bạn không biết đó là hoạt động tốt hay hoạt động xấu.
+
+18
+00:01:01,420 --> 00:01:05,830
+Trong hầu hết các trường hợp, nó không phải là một số liệu rất hữu ích.
+
+19
+00:01:05,830 --> 00:01:10,230
+Thay vào đó, bạn muốn sử dụng các số liệu có thể hành động. Hãy
+
+20
+00:01:10,230 --> 00:01:14,530
+xem xét điều này: hãy tưởng tượng bạn thêm một tính năng mới vào trang web của mình và ban đầu bạn giới thiệu
+
+21
+00:01:14,530 --> 00:01:20,180
+nó bằng cách sử dụng A/B split testing trong đó 50% khách hàng trong nhóm B nhìn thấy tính năng mới
+
+22
+00:01:20,180 --> 00:01:22,920
+và 50% còn lại trong nhóm A thì không. V
+
+23
+00:01:22,920 --> 00:01:28,170
+ài ngày sau, bạn so sánh doanh thu bạn đã kiếm được từ mỗi nhóm khách hàng,
+
+24
+00:01:28,170 --> 00:01:33,380
+nhận thấy rằng nhóm B có doanh thu trên mỗi khách hàng cao hơn 20%.
+
+25
+00:01:33,380 --> 00:01:35,500
+Hãy nghĩ về tất cả các quyết định bạn có thể đưa ra. R@@
+
+26
+00:01:35,500 --> 00:01:39,939
+õ ràng, bạn sẽ muốn triển khai tính năng đó cho 100% khách hàng của mình để bắt đầu
+
+27
+00:01:39,939 --> 00:01:42,189
+tăng doanh thu từ tất cả họ.
+
+28
+00:01:42,189 --> 00:01:45,549
+Bạn có thể tiếp tục thử nghiệm với nhiều tính năng như thế này.
+
+29
+00:01:45,549 --> 00:01:48,000
+Bây giờ bạn có một nguyên nhân và kết quả.
+
+30
+00:01:48,000 --> 00:01:53,730
+Bạn biết những gì bạn đã làm và bạn có thể hành động để có được ít nhiều kết quả mong muốn tương tự.
+
+31
+00:01:53,730 --> 00:01:57,799
+Nhận ra rằng bạn cũng có thể đã phát hiện ra một cái gì đó đặc biệt có giá trị đối với
+
+32
+00:01:57,799 --> 00:01:59,009
+khách hàng của bạn.
+
+33
+00:01:59,009 --> 00:02:04,340
+Đây là sức mạnh của các số liệu có thể thực hiện được; vì vậy, hãy đảm bảo các chỉ số của bạn có thể thực hiện được.
+
+34
+00:02:04,340 --> 00:02:07,189
+Dưới đây là một số ví dụ về số liệu có thể thực hiện được.
+
+35
+00:02:07,189 --> 00:02:11,170
+Những điều này đến từ Eric Ries, tác giả của The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Giảm thời gian đưa ra thị trường cho các tính năng mới.
+
+37
+00:02:13,010 --> 00:02:16,980
+Điều rất quan trọng là có thể đưa ra các tính năng mới để làm hài lòng khách hàng của bạn càng
+
+38
+00:02:16,980 --> 00:02:19,560
+nhanh càng tốt.
+
+39
+00:02:19,560 --> 00:02:21,750
+Tăng tính khả dụng tổng thể của sản phẩm.
+
+40
+00:02:21,750 --> 00:02:25,300
+Bạn giới thiệu những tính năng mới nào không quan trọng nếu sản phẩm không có sẵn
+
+41
+00:02:25,300 --> 00:02:27,840
+cho khách hàng của bạn sử dụng chúng.
+
+42
+00:02:27,840 --> 00:02:30,440
+Giảm thời gian cần thiết để triển khai bản phát hành phần mềm.
+
+43
+00:02:30,440 --> 00:02:34,866
+Đây là một phần của số liệu đầu tiên nhưng tập trung vào việc triển khai khi bản phát hành đã sẵn sàng để xuất
+
+44
+00:02:34,866 --> 00:02:35,866
+xưởng.
+
+45
+00:02:36,173 --> 00:02:40,640
+Tăng tỷ lệ lỗi được phát hiện trong thử nghiệm trước khi sản xuất.
+
+46
+00:02:40,640 --> 00:02:44,630
+Điều rất quan trọng là phát hiện các khuyết tật càng sớm càng tốt.
+
+47
+00:02:44,630 --> 00:02:49,340
+Một cách khác để xem xét điều này là giảm các khiếm khuyết ở cấp độ sản xuất.
+
+48
+00:02:49,340 --> 00:02:52,120
+Sử dụng hiệu quả hơn cơ sở hạ tầng phần cứng.
+
+49
+00:02:52,120 --> 00:02:54,390
+Điều này ảnh hưởng trực tiếp đến chi phí hàng hóa bán của bạn.
+
+50
+00:02:54,390 --> 00:02:59,200
+Nếu bạn giảm chi phí, điều đó có nghĩa là lợi nhuận nhiều hơn, vì vậy sử dụng hiệu quả các nguồn lực bạn
+
+51
+00:02:59,200 --> 00:03:02,690
+đã có là điều bạn có thể đo lường và hành động.
+
+52
+00:03:02,690 --> 00:03:06,690
+Và cung cấp hiệu suất và phản hồi của người dùng cho người quản lý sản phẩm một cách nhanh chóng.
+
+53
+00:03:06,690 --> 00:03:11,416
+Có thông tin khi nó quan trọng là rất quan trọng để đưa ra quyết định sáng suốt.
+
+54
+00:03:12,546 --> 00:03:18,530
+Trong bài nói chuyện năm 2017 của mình có tựa đề “Tools Won't Fix Your Broken DevOps”, Nicole Forsgren đã
+
+55
+00:03:18,530 --> 00:03:22,470
+xác định những gì cô coi là bốn chỉ số có thể hành động hàng đầu.
+
+56
+00:03:22,470 --> 00:03:24,660
+Đầu tiên là thời gian giao hàng trung bình.
+
+57
+00:03:24,660 --> 00:03:28,300
+Mất bao lâu để một ý tưởng được đưa vào sản xuất?
+
+58
+00:03:28,300 --> 00:03:32,290
+Kể từ thời điểm các bên liên quan của bạn yêu cầu tính năng mới, tính năng đó mất bao lâu
+
+59
+00:03:32,290 --> 00:03:34,710
+để có được trong tay họ?
+
+60
+00:03:34,710 --> 00:03:36,500
+Thứ hai là tần số phát hành.
+
+61
+00:03:36,500 --> 00:03:38,420
+Bạn có thể giải phóng mọi thứ nhanh như thế nào?
+
+62
+00:03:38,420 --> 00:03:41,500
+Hy vọng, nhanh như bạn cần và không sớm hơn.
+
+63
+00:03:41,500 --> 00:03:46,640
+Bạn không muốn bị làm gián đoạn bởi một đối thủ cạnh tranh và mất nhiều thời gian để trả lời.
+
+64
+00:03:46,640 --> 00:03:49,070
+Thứ ba là tỷ lệ thất bại thay đổi.
+
+65
+00:03:49,070 --> 00:03:52,120
+Khi bạn đẩy mọi thứ ra ngoài, bao lâu thì chúng thất bại?
+
+66
+00:03:52,120 --> 00:03:56,900
+Bạn muốn đảm bảo rằng, trong khi bạn có thể phát hành nhanh hơn, các thay đổi sẽ không thất bại
+
+67
+00:03:56,900 --> 00:03:58,240
+khi chúng được triển khai.
+
+68
+00:03:58,240 --> 00:04:02,570
+Tốc độ là vô nghĩa nếu nó làm mất ổn định hệ thống.
+
+69
+00:04:02,570 --> 00:04:04,870
+Thứ tư, thời gian trung bình để phục hồi.
+
+70
+00:04:04,870 --> 00:04:08,460
+Mất bao lâu khi một cái gì đó không phục hồi sau thất bại?
+
+71
+00:04:08,460 --> 00:04:13,330
+Thay vì quan tâm đến thời gian thất bại trung bình, bạn muốn kiên cường để thất bại
+
+72
+00:04:13,330 --> 00:04:16,250
+và phục hồi nhanh chóng khi nó xảy ra.
+
+73
+00:04:16,250 --> 00:04:20,910
+Trong video này, bạn đã học được rằng các chỉ số phù phiếm có thể hấp dẫn ngay từ cái nhìn đầu tiên nhưng cung cấp thông tin chi tiết
+
+74
+00:04:20,910 --> 00:04:23,323
+có thể thực hiện được hạn chế.
+
+75
+00:04:23,323 --> 00:04:28,800
+Các số liệu có thể thực hiện được cung cấp những cách có ý nghĩa để đo lường quy trình của bạn và hướng tới mục tiêu. Các số liệu
+
+76
+00:04:28,800 --> 00:04:34,889
+DevOps có thể thực hiện được bao gồm thời gian giao hàng trung bình, tần suất phát hành, tỷ lệ thất bại thay đổi
+
+77
+00:04:34,889 --> 00:04:36,868
+và thời gian trung bình để phục hồi.

@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+Pisanie oświadczenia o problemie pomaga
+
+2
+00:00:02,400 --> 00:00:04,740
+zebrać kluczowe fakty problemu
+
+3
+00:00:04,740 --> 00:00:06,074
+i zapewnić zwięzły,
+
+4
+00:00:06,074 --> 00:00:08,175
+dokładny opis problemu.
+
+5
+00:00:08,175 --> 00:00:09,780
+Aby napisać oświadczenie o problemie,
+
+6
+00:00:09,780 --> 00:00:12,840
+należy podać kluczowe informacje o tym, kto
+
+7
+00:00:12,840 --> 00:00:15,705
+, kiedy, gdzie i co z sytuacją
+
+8
+00:00:15,705 --> 00:00:18,420
+oraz pominąć przyczyny sytuacji,
+
+9
+00:00:18,420 --> 00:00:20,235
+takie jak dlaczego i jak, a
+
+10
+00:00:20,235 --> 00:00:22,980
+nie przewidywać rozwiązań, ponieważ jest zbyt wcześnie w
+
+11
+00:00:22,980 --> 00:00:26,130
+procesie, aby rozpocząć identyfikację potencjalnych rozwiązań.
+
+12
+00:00:26,130 --> 00:00:28,260
+Ta technika Agile pomaga
+
+13
+00:00:28,260 --> 00:00:30,975
+jasno wyrazić, co chcesz osiągnąć.
+
+14
+00:00:30,975 --> 00:00:34,120
+Spójrzmy na niektóre stwierdzenia problemów.

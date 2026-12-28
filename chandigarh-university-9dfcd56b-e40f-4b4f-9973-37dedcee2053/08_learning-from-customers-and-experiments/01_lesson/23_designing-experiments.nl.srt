@@ -1,0 +1,327 @@
+1
+00:00:01,680 --> 00:00:05,370
+We hebben gekeken hoe verschillende MVP-voertuigen presteren wat betreft de diepte van de
+
+2
+00:00:05,370 --> 00:00:07,150
+waarneming en
+
+3
+00:00:07,150 --> 00:00:10,960
+de hoeveelheid conclusies die ze u kunnen geven over uw vraaghypothese.
+
+4
+00:00:10,960 --> 00:00:16,180
+Een andere goede manier om daar naar te kijken is of we naar het waarom gaan,
+
+5
+00:00:16,180 --> 00:00:18,560
+in welk geval we kwalitatief bewijs nodig hebben en dan
+
+6
+00:00:18,560 --> 00:00:21,290
+past bijvoorbeeld de MVP van de conciërge daar goed bij.
+
+7
+00:00:21,290 --> 00:00:25,720
+Of willen we echt gewoon zien welk gedrag de gebruiker
+
+8
+00:00:25,720 --> 00:00:30,660
+vertoont, in welk geval we meer op het wat uit zijn,
+
+9
+00:00:30,660 --> 00:00:33,020
+vooral als we specifiek weten waar we naar op zoek zijn.
+
+10
+00:00:34,770 --> 00:00:39,592
+Als studenten uitgaan, gaan adviseurs naar buiten en ik en ze hebben een interviewman gemaakt.
+
+11
+00:00:39,592 --> 00:00:43,970
+Ze gaan hopelijk eerst aan hun persoonlijkheid werken, hun probleem
+
+12
+00:00:43,970 --> 00:00:45,150
+of hun hypothese.
+
+13
+00:00:45,150 --> 00:00:46,790
+Ze interviewen proefpersonen en
+
+14
+00:00:46,790 --> 00:00:50,160
+de meeste mensen kunnen de verleiding niet weerstaan om het gewoon aan de proefpersoon te vragen.
+
+15
+00:00:50,160 --> 00:00:51,667
+Hé, wil je dit ding kopen dat ik probeer te maken?
+
+16
+00:00:51,667 --> 00:00:53,774
+En dat daar niets mis mee is, maar
+
+17
+00:00:53,774 --> 00:00:57,267
+de realiteit is dat gebruikers niet goed zijn in het voorspellen van hun toekomstige gedrag, en
+
+18
+00:00:57,267 --> 00:00:59,660
+ze zullen je ook vertellen wat je wilt horen.
+
+19
+00:00:59,660 --> 00:01:03,790
+Er is een geweldig verhaal over de Yellow Walkman waar
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony een focusgroep hield, er waren gele en zwarte Walkmans.
+
+21
+00:01:07,060 --> 00:01:09,150
+Ze waren aan het denken om deze nieuwe Yellow Walkman te maken of
+
+22
+00:01:09,150 --> 00:01:11,040
+na te denken over hoe ze hem op de markt zouden brengen en
+
+23
+00:01:11,040 --> 00:01:13,660
+ze vroegen de proefpersonen welke volgens jou de gele of de zwarte zou zijn?
+
+24
+00:01:13,660 --> 00:01:16,510
+Iedereen zei dat het geel er geweldig uitziet.
+
+25
+00:01:16,510 --> 00:01:18,150
+En op weg naar buiten
+
+26
+00:01:18,150 --> 00:01:20,180
+moest ik ze bovendien betalen om deel uit te maken van deze focusgroep.
+
+27
+00:01:20,180 --> 00:01:21,030
+Ze zeiden hey, weet je wat?
+
+28
+00:01:21,030 --> 00:01:23,260
+Je kunt een Walkman hebben, je kunt een gele of een zwarte hebben.
+
+29
+00:01:23,260 --> 00:01:28,560
+Iedereen heeft de zwarte genomen en de conclusie is dat gebruikers je zullen vertellen
+
+30
+00:01:28,560 --> 00:01:32,520
+wat je wilt horen, vooral als hun inkomen lastig is,
+
+31
+00:01:32,520 --> 00:01:35,060
+wat ze bijna altijd zijn als je dit soort onderzoek doet en
+
+32
+00:01:35,060 --> 00:01:37,400
+dat we de tools van Lean Startup echt nodig hebben.
+
+33
+00:01:37,400 --> 00:01:42,400
+We hebben een soort bewijs nodig dat een uitwisseling van waarde is om echt
+
+34
+00:01:42,400 --> 00:01:47,290
+bruikbare conclusies te kunnen trekken over onze vraag- of waardehypothese.
+
+35
+00:01:47,290 --> 00:01:48,670
+Hoe doen we dat eigenlijk?
+
+36
+00:01:48,670 --> 00:01:51,570
+We gaan hier een experimentsjabloon doornemen.
+
+37
+00:01:51,570 --> 00:01:54,890
+En dit is eigenlijk gewoon een algemene checklist om
+
+38
+00:01:54,890 --> 00:01:58,230
+na te denken over hoe je een van deze experimenten gaat uitvoeren.
+
+39
+00:01:59,730 --> 00:02:01,842
+Eerst en vooral wil je identificeren welke hypothese deze test is.
+
+40
+00:02:01,842 --> 00:02:06,917
+En we hebben gekeken naar wat dit zou kunnen zijn uit
+
+41
+00:02:06,917 --> 00:02:11,854
+de HVAC-voorbeelden die haastig
+
+42
+00:02:11,854 --> 00:02:17,340
+zijn, de ingeschakelde quizvoorbeelden, maar deze dingen hebben de vorm
+
+43
+00:02:17,340 --> 00:02:22,294
+van als we X doen, dan doet y klant het Z-ding.
+
+44
+00:02:22,294 --> 00:02:25,340
+We willen dus dat dit niet altijd het formaat hoeft te zijn.
+
+45
+00:02:25,340 --> 00:02:29,330
+Maar je wilt er wel zeker van zijn dat wat je idee is over oorzaak en gevolg en
+
+46
+00:02:29,330 --> 00:02:32,880
+voor wie je dit gaat doen, dat duidelijk is en dat dit
+
+47
+00:02:32,880 --> 00:02:34,360
+hier in de hypothese wordt afgebakend.
+
+48
+00:02:34,360 --> 00:02:37,950
+Anders is het makkelijk om door de bomen het bos een beetje kwijt te raken terwijl je
+
+49
+00:02:37,950 --> 00:02:40,850
+de details hier doorneemt, een andere storingsmodus.
+
+50
+00:02:40,850 --> 00:02:45,990
+Ik zie veel van of je duidelijk screent op het onderwerp dat je wilt bij deze tests?
+
+51
+00:02:45,990 --> 00:02:51,236
+Je resultaten zijn waarschijnlijk erg inconsistent, omdat het veel uitmaakt
+
+52
+00:02:51,236 --> 00:02:56,762
+of je een test doet voor een grootouder versus een middelbare scholier of
+
+53
+00:02:56,762 --> 00:03:02,780
+iemand die elke avond thuis zit of elke avond uit eten gaat.
+
+54
+00:03:02,780 --> 00:03:07,365
+En er is hier ruimte om wat algemene aantekeningen te maken over hoe de test zal
+
+55
+00:03:07,365 --> 00:03:12,033
+werken en dan wil je er zeker van zijn dat je een aantal cruciale statistieken hebt geïdentificeerd.
+
+56
+00:03:12,033 --> 00:03:16,196
+En dit is elke observatie die je in dit ding gaat gebruiken
+
+57
+00:03:16,196 --> 00:03:19,655
+om een beslissing te nemen over of het positief of negatief is en
+
+58
+00:03:19,655 --> 00:03:21,910
+dat is het volgende wat hier is.
+
+59
+00:03:23,410 --> 00:03:26,130
+Wat is de drempel voor een echte versus een daling?
+
+60
+00:03:26,130 --> 00:03:31,000
+Laten we bijvoorbeeld zeggen dat u gewoon een eenvoudige AdWords-test uitvoert en
+
+61
+00:03:31,000 --> 00:03:34,410
+u het is goed om een streep in het zand te zetten en de bijbehorende vergelijkbare tests uit te voeren, zodat u van
+
+62
+00:03:34,410 --> 00:03:39,070
+tevoren kunt achterhalen wat een mislukking versus een succes is.
+
+63
+00:03:39,070 --> 00:03:41,830
+Zelfs als je er niet zeker van bent,
+
+64
+00:03:41,830 --> 00:03:45,410
+is de praktische bevinding dat als je geen lijn in het zand hebt, een soort metriek is.
+
+65
+00:03:45,410 --> 00:03:48,380
+Je zult het heel moeilijk vinden om er een gewoonte van te maken om op deze manier beslissingen te nemen.
+
+66
+00:03:48,380 --> 00:03:51,130
+Je kunt ze altijd opnieuw evalueren, maar het is goed om een werkdrempel te hebben. We zouden
+
+67
+00:03:51,130 --> 00:03:55,450
+bijvoorbeeld kunnen zeggen dat we voor deze campagne
+
+68
+00:03:55,450 --> 00:03:58,425
+een klikfrequentie van minstens vijf procent naar onze site willen zien.
+
+69
+00:03:58,425 --> 00:04:03,096
+Anders is het een mislukking, we gaan het herhalen en iets anders doen.
+
+70
+00:04:03,096 --> 00:04:05,460
+Wat ga je doen als de resultaten waar of onwaar zijn?
+
+71
+00:04:05,460 --> 00:04:07,486
+Het is erg belangrijk om dit te weten,
+
+72
+00:04:07,486 --> 00:04:11,920
+zodat we stroomafwaarts kunnen gaan in onze productpijplijn en kunnen nadenken over wat de toekomst biedt.
+
+73
+00:04:11,920 --> 00:04:16,477
+Als we niet weten wat de uitvoerbaarheid van dit resultaat is, dan wordt het heel moeilijk
+
+74
+00:04:16,477 --> 00:04:20,278
+voor het bedrijf om doelgerichte iteratie van Agile Analytics mogelijk te
+
+75
+00:04:20,278 --> 00:04:23,929
+maken in ons vermogen om goede beslissingen te nemen en vooruit te denken naar de plek waar we heen willen.
+
+76
+00:04:25,529 --> 00:04:27,930
+En tot slot zijn er enkele aantekeningen over hoeveel geld en tijd dit zal kosten?
+
+77
+00:04:27,930 --> 00:04:29,705
+Hoe lang duurt het om te rennen?
+
+78
+00:04:29,705 --> 00:04:34,500
+En dit zijn goede dingen om te plannen, maar ook om er misschien
+
+79
+00:04:34,500 --> 00:04:37,970
+een paar te schetsen en na te denken over welke je daadwerkelijk wilt gaan lopen.
+
+80
+00:04:37,970 --> 00:04:41,270
+Oké, in de volgende video gaan we een specifiek voorbeeld hiervan bespreken, zodat
+
+81
+00:04:41,270 --> 00:04:45,190
+je kunt beginnen na te denken over hoe je deze aanpak zou kunnen toepassen om
+
+82
+00:04:45,190 --> 00:04:47,040
+je vraaghypothese te testen.

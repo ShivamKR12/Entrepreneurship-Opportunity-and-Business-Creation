@@ -1,0 +1,387 @@
+1
+00:00:04,040 --> 00:00:07,560
+Artık
+
+2
+00:00:07,560 --> 00:00:09,690
+fikir üretmekten
+
+3
+00:00:09,690 --> 00:00:12,345
+projenizle test etmeye geçmeye hazırsınız. Heyecan verici bir çalışma.
+
+4
+00:00:14,430 --> 00:00:16,275
+Bu kursta bakacağımız son iki soruyu,
+
+5
+00:00:19,830 --> 00:00:24,060
+IBM'in ticari fuar deneyimlerini yeniden tasarlama çalışmalarının hikayesinde neyin büyülediğini ve neyin işe yaradığını araştırdık.
+
+6
+00:00:26,585 --> 00:00:28,760
+İnsan etkileşimi ve öğrenimi konusundaki ön uç araştırmalarının,
+
+7
+00:00:30,950 --> 00:00:35,200
+daha sonra bir öğrenme lansmanında bir araya gelen bir dizi prototipe nasıl çevrildiğine baktık.
+
+8
+00:00:35,200 --> 00:00:38,690
+Şimdi, 11. adımda peçete
+
+9
+00:00:38,690 --> 00:00:42,625
+sahalarınızı birer birer alacağız ve aynı işlemi yapacağız.
+
+10
+00:00:44,540 --> 00:00:47,360
+Yeni konseptinizin neden iyi olduğunu düşündüğünüzü inceleyerek başlayacağız.
+
+11
+00:00:47,360 --> 00:00:49,370
+Başka bir deyişle,
+
+12
+00:00:54,410 --> 00:00:56,935
+yeni iş konseptlerinizin her birinin çekiciliğinin altında yatan temel varsayımları ortaya çıkaracaksınız.
+
+13
+00:00:56,935 --> 00:01:00,800
+Ardından,
+
+14
+00:01:00,800 --> 00:01:02,600
+bu varsayımları test etmek ve bunların
+
+15
+00:01:02,600 --> 00:01:05,600
+gerçekte doğru olma olasılığını değerlendirmek için nasıl veri toplayacağınızı düşünün.
+
+16
+00:01:05,600 --> 00:01:08,990
+Ne yapacağımızı düşünmenin bir başka yolu da
+
+17
+00:01:08,990 --> 00:01:11,735
+bilim adamlarının ne yaptığını düşünmektir.
+
+18
+00:01:11,735 --> 00:01:16,840
+Hipotezimizi aktif olarak geçersiz kılmak istediğimizde.
+
+19
+00:01:16,840 --> 00:01:19,820
+Yani,
+
+20
+00:01:19,820 --> 00:01:23,530
+varsayımlarımızın neden doğru olmayabileceğine özellikle dikkat ediyoruz.
+
+21
+00:01:23,530 --> 00:01:25,985
+Şimdi, elbette yöneticiler olarak,
+
+22
+00:01:25,985 --> 00:01:28,870
+fikirlerimizin her zaman iyi olduğunu umuyoruz.
+
+23
+00:01:28,870 --> 00:01:31,910
+Ama aslında başarının anahtarı
+
+24
+00:01:31,910 --> 00:01:35,750
+kötü fikirleri hızlı ve verimli bir şekilde ayıklamaksa,
+
+25
+00:01:35,750 --> 00:01:38,875
+o zaman boş hipotezi düşünmeliyiz.
+
+26
+00:01:40,760 --> 00:01:43,280
+Girişim kapitalistleri hakkındaki tartışmalarımıza geri dönün ve
+
+27
+00:01:44,390 --> 00:01:47,675
+onlar ikiden azının iyi olacağını bildikleri 10 proje.
+
+28
+00:01:47,675 --> 00:01:50,945
+Sorun şu ki, hangi ikisini önceden bilemiyorlar.
+
+29
+00:01:50,945 --> 00:01:55,040
+Bu yüzden dikkatlerini hangi sekizin
+
+30
+00:01:55,040 --> 00:01:59,320
+araştırmayı durduracağını bulmaya çevirmek de aynı derecede önemlidir..
+
+31
+00:01:59,320 --> 00:02:01,280
+Belki daha da fazlası, hangi
+
+32
+00:02:01,280 --> 00:02:04,220
+ikisinin kazanan
+
+33
+00:02:04,220 --> 00:02:08,305
+olduğunu bulmaktan ziyade riski azaltmak ve yatırımı en üst düzeye çıkarmak.
+
+34
+00:02:08,305 --> 00:02:11,205
+Hızlı ve ucuz başarısız olmak istiyorsanız,
+
+35
+00:02:11,205 --> 00:02:13,560
+o eski Silikon Vadisi sloganı,
+
+36
+00:02:13,560 --> 00:02:16,010
+daha sonra
+
+37
+00:02:16,010 --> 00:02:19,085
+varsayımlarınızın yanlış olduğunu söyleyen verileri
+
+38
+00:02:19,085 --> 00:02:23,990
+onaylamamak, hepsinin en değerli verileri olabilir.
+
+39
+00:02:23,990 --> 00:02:27,200
+Şimdi, farklı varsayımların
+
+40
+00:02:27,200 --> 00:02:29,570
+farklı yaklaşımlar kullanılarak test edilmesi gerekiyor.
+
+41
+00:02:29,570 --> 00:02:32,090
+Başka bir deyişle,
+
+42
+00:02:32,090 --> 00:02:34,735
+hayal edebileceğimiz farklı deney türleri vardır.
+
+43
+00:02:34,735 --> 00:02:37,565
+Örneğin bazı varsayımlar için,
+
+44
+00:02:37,565 --> 00:02:39,895
+zaten yararlı verileriniz olabilir.
+
+45
+00:02:39,895 --> 00:02:42,235
+Pekala, onu kullanmak istiyoruz.
+
+46
+00:02:42,235 --> 00:02:44,330
+Bu,
+
+47
+00:02:44,330 --> 00:02:47,155
+düşünce deneyleri yapmanıza izin veriyorsa, kullanın.
+
+48
+00:02:47,155 --> 00:02:49,340
+Bunlar
+
+49
+00:02:49,340 --> 00:02:51,965
+strateji danışmanlarının geleneksel olarak yaptığı türden deneylerdir.
+
+50
+00:02:51,965 --> 00:02:55,295
+Geleneksel analizin bize yardımcı olduğu türden.
+
+51
+00:02:55,295 --> 00:02:57,440
+Bu, gelecek
+
+52
+00:02:57,440 --> 00:02:59,905
+hakkında yargılarda bulunmak için mevcut verileri kullanır.
+
+53
+00:02:59,905 --> 00:03:02,960
+Her zaman bu tür
+
+54
+00:03:02,960 --> 00:03:06,140
+deneylerle başlarız çünkü bunlar yapılacak en ucuz
+
+55
+00:03:06,140 --> 00:03:10,315
+ve en az müdahaleci deneylerdir.
+
+56
+00:03:10,315 --> 00:03:13,535
+Ancak bu göreceli verilere sahip
+
+57
+00:03:13,535 --> 00:03:16,445
+değilsek, saha deneylerine geçmemiz gerekir.
+
+58
+00:03:16,445 --> 00:03:18,170
+Yani,
+
+59
+00:03:23,915 --> 00:03:26,375
+gerçek müşterilerle
+
+60
+00:03:26,375 --> 00:03:28,565
+veya diğer önemli paydaşlarla etkileşim kurmak için sahaya çıkmayı, ofisinizin ve Excel elektronik tablolarınızın güvenliğinden çıkmayı içeren deneyler.
+
+61
+00:03:32,450 --> 00:03:34,550
+Bu diğer deneylerin en basit şekli
+
+62
+00:03:37,025 --> 00:03:39,920
+, müşterilerle sohbet ederek,
+
+63
+00:03:42,070 --> 00:03:43,790
+size doğru geri bildirim vermelerine yardımcı olmak için düşük kaliteli prototipler kullanarak pazarı simüle
+
+64
+00:03:43,790 --> 00:03:46,370
+etmektir ve 12. adımda bu prototipler hakkında daha fazla konuşacağız.
+
+65
+00:03:46,370 --> 00:03:50,780
+Yine de en doğru deney türü,
+
+66
+00:03:50,780 --> 00:03:52,710
+üçüncü kategoride.
+
+67
+00:03:52,710 --> 00:03:54,895
+Bunlar, mümkünse satışa
+
+68
+00:03:57,040 --> 00:04:02,000
+daha yüksek sadakat prototipleri sunarak gerçek pazarda yürütülen deneylerdir.
+
+69
+00:04:02,000 --> 00:04:04,990
+Bazı varsayımlar için, özellikle
+
+70
+00:04:04,990 --> 00:04:08,035
+paydaşların tüketici davranışına dayalı olanlar için,
+
+71
+00:04:08,035 --> 00:04:12,365
+bunlar doğru bir test elde etmek için gereklidir.
+
+72
+00:04:12,365 --> 00:04:14,890
+Bununla birlikte, aynı zamanda
+
+73
+00:04:17,290 --> 00:04:18,835
+yapılacak en pahalı ve en çok zaman alan deney türüdür.
+
+74
+00:04:18,835 --> 00:04:20,845
+Bu yüzden onları
+
+75
+00:04:20,845 --> 00:04:25,015
+en güçlü yeni konseptlerimiz için saklamak ve
+
+76
+00:04:28,715 --> 00:04:31,880
+daha az başarılı fikirleri ayıklamak için ilk iki türü, önce Düşünce ve Simülasyon deneylerini kullanmak istiyoruz.
+
+77
+00:04:35,265 --> 00:04:38,275
+İşi bitirmek için her zaman en düşük maliyeti, en düşük riskli yaklaşımı seçmek
+
+78
+00:04:38,275 --> 00:04:40,955
+istiyoruz ve ayrıca her zaman
+
+79
+00:04:40,955 --> 00:04:44,790
+en kritik varsayımlarınızla başlamak istiyoruz.
+
+80
+00:04:45,430 --> 00:04:48,965
+Tüm bu deneyler,
+
+81
+00:04:48,965 --> 00:04:51,140
+geliştirdiğiniz herhangi bir yeni kavramın
+
+82
+00:04:51,140 --> 00:04:53,750
+aslında bir hipotez olduğu,
+
+83
+00:04:56,750 --> 00:05:00,215
+paydaşlarınızın neyi arzuladığı ve neye değer verecekleri hakkında iyi bilgilendirilmiş bir tahmin olduğu öncülüyle başlar.
+
+84
+00:05:00,215 --> 00:05:04,010
+Herhangi bir hipotez gibi, yeni bir kavram,
+
+85
+00:05:04,010 --> 00:05:09,020
+bir fikri neyin çekici kıldığına dair bazı varsayımlar üzerine inşa edilmiştir.
+
+86
+00:05:09,020 --> 00:05:11,735
+İnovasyon projeleri başarısız olduğunda,
+
+87
+00:05:11,735 --> 00:05:14,180
+bunun nedeni her zaman
+
+88
+00:05:14,180 --> 00:05:15,770
+gerçekliğin
+
+89
+00:05:15,770 --> 00:05:18,160
+düşündüğünüzden farklı olduğu ortaya çıkmasıdır.
+
+90
+00:05:18,160 --> 00:05:21,890
+Belki müşteriler yeni bir teklif istemiyor veya
+
+91
+00:05:21,890 --> 00:05:23,870
+paydaşlar yeni süreci
+
+92
+00:05:23,870 --> 00:05:25,790
+tamamen görmezden geliyor ya da alt alt ediyor.
+
+93
+00:05:25,790 --> 00:05:28,580
+Belki kuruluşunuz bunu uygulayabilir
+
+94
+00:05:28,580 --> 00:05:30,530
+veya önemli ortaklar bundan hoşlanmaz
+
+95
+00:05:30,530 --> 00:05:33,115
+veya rakipler hızlı bir şekilde kopyalar.
+
+96
+00:05:33,115 --> 00:05:36,685
+Satıp satmadıklarını görmek için yeni konseptler başlatmak,
+
+97
+00:05:40,580 --> 00:05:45,610
+en çekici olanlar dışında herkes için kaçınmak istediğiniz riskli ve potansiyel olarak çok pahalı bir yaklaşımdır.

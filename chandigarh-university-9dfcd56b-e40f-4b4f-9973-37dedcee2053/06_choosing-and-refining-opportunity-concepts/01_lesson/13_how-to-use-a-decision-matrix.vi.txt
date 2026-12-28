@@ -1,0 +1,40 @@
+Trong video này, bạn sẽ học cách sử dụng một ma trận quyết định để lựa chọn ý tưởng hứa hẹn nhất
+cho dự án khóa học của bạn. Đối với phần này,
+bạn sẽ cần một bản sao của một ma trận quyết định mà
+bạn có thể làm việc trong thực tế. Vậy, đây là bước một. Liệt kê tất cả các lựa chọn
+mà bạn nghĩ ra, như là bảng chỉ đường
+ở cột đầu tiên của bảng. Tiếp theo, liệt kê các yếu tố bạn cần như các tiêu đề cột trên đầu bảng của bạn. Những yếu tố này có thể là
+nguyên tắc thiết kế blockchain, ví dụ như sự chính trực hoặc không đáng tin cậy. Các yếu tố khác có thể là khả năng phân tán liên kết khuyến khích, bảo mật, quyền riêng tư của cá nhân,
+quyền bảo toàn tài sản hoặc tính bao trùm. Hoặc chúng có thể là
+các yếu tố kỹ thuật điển hình khác, như khả năng mở rộng, độ chậm trễ,
+năng lượng tiêu thụ, kích thước, kích thước của cơ sở cài đặt, phí giao dịch, khả năng tương tác,
+giao thức mã nguồn mở, riêng tư so với mạng được cấp phép, v.v. Được rồi, tốt. Bây giờ là bước hai. Ta hãy đi xuống
+từng cột trong bảng của bạn. Trong mỗi lựa chọn
+cho điểm từ 0 đến 5 cho mỗi yếu tố
+trong quyết định của bạn. Giả sử số 0 là
+kém và 5 là xuất sắc. Bạn không cần phải cho
+điểm khác nhau cho mỗi lựa chọn. Chúng ta không xếp hạng
+các tùy chọn ở đây, chúng ta chỉ đơn thuần ghi điểm chúng. Vì vậy, nếu tất cả các tùy chọn của bạn, là tốt về một yếu tố cụ thể, thì bạn có thể cho điểm
+chẳng hạn như 3. Bây giờ chúng ta hãy chuyển sang bước ba. Đây, bạn sẽ làm về tầm quan trọng tương đối của tất cả các yếu tố trong quyết định của bạn. Một số yếu tố quan trọng hơn những cái khác cho đối tượng mục tiêu của bạn. Cho điểm chúng, từ 0 đến 5, trong đó 0 có nghĩa là
+yếu tố này không quan trọng trong
+quyết định cuối cùng của bạn, và 5 nghĩa là nó có
+tầm quan trọng cốt yếu, cần phải có. Bạn có thể đánh các yếu tố
+cùng trọng số. Một lần nữa, đây không phải là
+một bài tập xếp hạng. Ví dụ
+yếu tố bảo mật và quyền riêng tư của dữ liệu cá nhân có thể là đều cần thiết cho
+thị trường mục tiêu của bạn, nhưng tính minh bạch của hoạt động trên mạng có thể không. Được rồi, bây giờ cho bước bốn, tại đây, nhân mỗi điểm của bạn từ bước hai với các giá trị tính ở bước ba, đối với sản phẩm, sự quan trọng liên quan của các yếu tố. Điều này cho bạn điểm số có trọng số cho từng lựa chọn theo từng yếu tố. Tôi sẽ nói lại lần nữa, nhân điểm cho mỗi lựa chọn với điểm cho mỗi yếu tố quyết định trong mỗi ô. Chúng ta kết thúc với bước năm. Thêm điểm số có trọng số trên các hàng cho
+mỗi lựa chọn của bạn. Lựa chọn có
+điểm cao nhất cũng có thể có thể là lựa chọn tốt nhất của bạn. Nhưng đây là một mẹo chuyên nghiệp, có lẽ bản năng của bạn đang nói với bạn tùy chọn điểm cao nhất không phải là
+thực sự là điểm tốt nhất, và điều đó không sao, bởi vì
+đây là một quá trình để giúp bạn xác định điều gì là
+quan trọng và điều gì không. Nghĩ về số điểm bạn đã cho
+trên mỗi hàng, nghĩ về các trọng số
+mà bạn đã cho ở mỗi cột. Bản năng của bạn có thể mách bảo rằng
+một số yếu tố thực sự quan trọng đối với bạn hơn
+bạn nghĩ lúc đầu. Ngoài ra, hãy tự hỏi
+liệu một tùy chọn với điểm thấp trên hệ số
+có thực sự thuộc về danh sách của bạn. Vì vậy, tóm lại,
+ma trận quyết định, giúp bạn quyết định trong
+một số lựa chọn bạn cần cân nhắc
+một số yếu tố khác nhau. Nếu có câu hỏi nào?
+Hãy tới diễn đàn thảo luận, chúng ta có thể nói chuyện.

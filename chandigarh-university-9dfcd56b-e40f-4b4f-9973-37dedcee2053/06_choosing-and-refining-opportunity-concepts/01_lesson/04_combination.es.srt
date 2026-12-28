@@ -1,0 +1,587 @@
+1
+00:00:14,690 --> 00:00:18,690
+Una tercera forma de recordar nueva información que podría
+
+2
+00:00:18,690 --> 00:00:22,335
+ser relevante para el problema es formar combinaciones.
+
+3
+00:00:22,335 --> 00:00:24,420
+La escalera mecánica es en realidad uno de
+
+4
+00:00:24,420 --> 00:00:27,135
+mis ejemplos favoritos de esto.
+
+5
+00:00:27,135 --> 00:00:31,920
+Los ascensores se usaron durante mucho tiempo y,
+
+6
+00:00:31,920 --> 00:00:37,050
+al parecer, se generalizaron comercialmente alrededor de la década de 1850.
+
+7
+00:00:37,050 --> 00:00:40,470
+Empezaste a ver cómo se construían torres altas porque en la década de 1850 ya
+
+8
+00:00:40,470 --> 00:00:44,310
+tenías ascensores.
+
+9
+00:00:44,310 --> 00:00:46,280
+¿Existe alguna combinación que haya hecho que
+
+10
+00:00:46,280 --> 00:00:48,725
+el ascensor se convirtiera en la escalera mecánica?
+
+11
+00:00:48,725 --> 00:00:51,050
+¿Sí?. Esa fue la idea.
+
+12
+00:00:51,050 --> 00:00:54,310
+Era un elevador para subir escaleras.
+
+13
+00:00:54,310 --> 00:00:57,770
+Esa fue la combinación que llevó a ese invento.
+
+14
+00:00:57,770 --> 00:00:59,150
+En lugar de elevar una plataforma,
+
+15
+00:00:59,150 --> 00:01:01,100
+¿se puede combinar la escalera con
+
+16
+00:01:01,100 --> 00:01:03,725
+la tecnología que utilizamos para levantar el ascensor?
+
+17
+00:01:03,725 --> 00:01:06,485
+Sí, y tienes una escalera mecánica.
+
+18
+00:01:06,485 --> 00:01:11,075
+Pero eso fue 50 años después, alrededor de 1900.
+
+19
+00:01:11,075 --> 00:01:13,310
+Sigue presente en el mundo.
+
+20
+00:01:13,310 --> 00:01:15,050
+Ascensor, escalera mecánica,
+
+21
+00:01:15,050 --> 00:01:17,215
+suenan un poco parecidos. ¿Cuál es la diferencia?
+
+22
+00:01:17,215 --> 00:01:20,030
+Bueno, escalera es
+
+23
+00:01:20,030 --> 00:01:23,045
+una palabra alemana y eligieron la forma latina
+
+24
+00:01:23,045 --> 00:01:28,470
+scala, así que escalera mecánica, ascensor.
+
+25
+00:01:28,750 --> 00:01:31,430
+Más alemanes e italianos podrían
+
+26
+00:01:31,430 --> 00:01:33,845
+colaborar, ¿es eso lo que nos estás diciendo?
+
+27
+00:01:33,845 --> 00:01:37,025
+¿Cierto?. Forme una combinación para generar
+
+28
+00:01:37,025 --> 00:01:38,870
+una idea que luego se
+
+29
+00:01:38,870 --> 00:01:41,305
+convierta en un invento, en una escalera mecánica.
+
+30
+00:01:41,305 --> 00:01:43,220
+La función de una combinación es poner
+
+31
+00:01:43,220 --> 00:01:44,989
+la información en una perspectiva
+
+32
+00:01:44,989 --> 00:01:46,415
+que luego pueda interactuar con lo
+
+33
+00:01:48,050 --> 00:01:49,640
+que ya existe para producir algo diferente y
+
+34
+00:01:49,640 --> 00:01:52,120
+cambiar así el curso de la historia.
+
+35
+00:01:52,120 --> 00:01:54,325
+¿Qué hay de las incubadoras?
+
+36
+00:01:54,325 --> 00:01:56,030
+Sí, es una historia interesante
+
+37
+00:01:56,030 --> 00:01:57,380
+en la que las combinaciones
+
+38
+00:01:57,380 --> 00:02:00,395
+desempeñaron un papel muy importante a la hora de impulsar la creatividad.
+
+39
+00:02:00,395 --> 00:02:03,950
+El verdadero problema era que en los países en desarrollo
+
+40
+00:02:03,950 --> 00:02:06,380
+había un problema con la mortalidad infantil.
+
+41
+00:02:06,380 --> 00:02:09,590
+Pero el simple hecho de enviar
+
+42
+00:02:09,590 --> 00:02:10,880
+allí una incubadora de 40.000 dólares solo funciona durante un tiempo
+
+43
+00:02:10,880 --> 00:02:12,245
+hasta que se estropea. Entonces, ¿qué haces?
+
+44
+00:02:12,245 --> 00:02:15,590
+No existe un inventario sofisticado de
+
+45
+00:02:15,590 --> 00:02:17,090
+piezas que pueda utilizar para reparar
+
+46
+00:02:17,090 --> 00:02:19,070
+esta compleja pieza de maquinaria.
+
+47
+00:02:19,070 --> 00:02:21,590
+El reparador sofisticado
+
+48
+00:02:21,590 --> 00:02:23,895
+con toda la capacitación para hacerlo.
+
+49
+00:02:23,895 --> 00:02:26,775
+¿Qué haces? ¿No tienes incubadoras?
+
+50
+00:02:26,775 --> 00:02:29,175
+Bueno, probablemente no sea una buena idea.
+
+51
+00:02:29,175 --> 00:02:31,170
+¿Qué es lo que acabaron haciendo en realidad?
+
+52
+00:02:31,170 --> 00:02:33,180
+La historia que escuché fue
+
+53
+00:02:33,180 --> 00:02:35,630
+sobre darme cuenta, espera un momento, de que
+
+54
+00:02:35,630 --> 00:02:37,505
+hay un montón de cosas mecánicas que
+
+55
+00:02:37,505 --> 00:02:40,010
+parecen funcionar
+
+56
+00:02:40,010 --> 00:02:42,995
+y que se reparan por aquí, a saber, los coches.
+
+57
+00:02:42,995 --> 00:02:46,725
+Podemos mantener la cesta como parte de la incubadora,
+
+58
+00:02:46,725 --> 00:02:48,395
+pero ¿cómo podemos tener
+
+59
+00:02:48,395 --> 00:02:51,290
+una función de calentamiento que
+
+60
+00:02:51,290 --> 00:02:53,570
+funcione con la maquinaria del automóvil?
+
+61
+00:02:53,570 --> 00:02:57,365
+Tienes esta combinación de piezas de coche e incubadora
+
+62
+00:02:57,365 --> 00:03:02,180
+y haces que estos monstruos de Frankenstein sean máquinas híbridas.
+
+63
+00:03:02,180 --> 00:03:05,240
+Pero funcionan, y no solo están disponibles las piezas,
+
+64
+00:03:05,240 --> 00:03:07,250
+sino que hay muchos expertos que
+
+65
+00:03:07,250 --> 00:03:09,640
+pueden reparar esos coches.
+
+66
+00:03:09,640 --> 00:03:12,840
+Creo que era un faro para el calor y
+
+67
+00:03:12,840 --> 00:03:15,840
+luego un ventilador que lo soplaba por todas partes.
+
+68
+00:03:15,840 --> 00:03:17,460
+La energía de la batería para mantenerlo en funcionamiento.
+
+69
+00:03:17,460 --> 00:03:18,015
+La batería del coche.
+
+70
+00:03:18,015 --> 00:03:18,855
+Ahí estás.
+
+71
+00:03:18,855 --> 00:03:20,420
+Ahora tienes una incubadora y tenemos
+
+72
+00:03:20,420 --> 00:03:22,460
+muchos más bebés sanos.
+
+73
+00:03:22,460 --> 00:03:24,845
+Hay tres tipos diferentes de combinaciones.
+
+74
+00:03:24,845 --> 00:03:26,420
+Una combinación es más que
+
+75
+00:03:26,420 --> 00:03:28,820
+traer dos ideas a la mente al mismo tiempo.
+
+76
+00:03:28,820 --> 00:03:32,330
+Por ejemplo, para usar un ejemplo sencillo de Ed Wisnsky,
+
+77
+00:03:32,330 --> 00:03:34,280
+uno de los académicos que trabajó extensamente en
+
+78
+00:03:34,280 --> 00:03:36,470
+combinaciones, jabón para camiones podría
+
+79
+00:03:36,470 --> 00:03:38,285
+significar jabón para lavar camiones.
+
+80
+00:03:38,285 --> 00:03:40,520
+Este es un tipo de combinación en la que hay
+
+81
+00:03:40,520 --> 00:03:43,415
+algún escenario que vincula los dos conceptos.
+
+82
+00:03:43,415 --> 00:03:45,500
+Los jabones para camiones podrían entonces contrastarse
+
+83
+00:03:45,500 --> 00:03:47,890
+con el jabón para platos o el jabón para manos.
+
+84
+00:03:47,890 --> 00:03:49,655
+El jabón para camiones también puede referirse al
+
+85
+00:03:49,655 --> 00:03:51,680
+jabón que tiene la forma de un camión.
+
+86
+00:03:51,680 --> 00:03:54,050
+Este tipo de combinación toma una propiedad de
+
+87
+00:03:54,050 --> 00:03:56,540
+un elemento y la asigna al otro elemento.
+
+88
+00:03:56,540 --> 00:03:59,930
+Los camiones abiertos en este sentido pueden contrastarse, por ejemplo, con el
+
+89
+00:03:59,930 --> 00:04:04,505
+jabón de concha, el jabón con forma de concha o el jabón de cebra.
+
+90
+00:04:04,505 --> 00:04:06,470
+Por último, hay mezclas que integran
+
+91
+00:04:06,470 --> 00:04:08,945
+aspectos de ambos elementos de formas complejas,
+
+92
+00:04:08,945 --> 00:04:10,940
+como las incubadoras de piezas de automóviles.
+
+93
+00:04:10,940 --> 00:04:12,915
+¿Cómo encontramos las combinaciones?
+
+94
+00:04:12,915 --> 00:04:14,510
+Lamentablemente, a diferencia de todo lo
+
+95
+00:04:14,510 --> 00:04:16,160
+demás que analizamos en este módulo,
+
+96
+00:04:16,160 --> 00:04:18,455
+en el que nos basamos en investigaciones científicas para
+
+97
+00:04:18,455 --> 00:04:20,850
+guiar nuestros análisis y haceros recomendaciones, en
+
+98
+00:04:20,850 --> 00:04:23,510
+realidad no hay ninguna investigación científica sobre
+
+99
+00:04:23,510 --> 00:04:26,420
+cómo generar o identificar combinaciones prometedoras.
+
+100
+00:04:26,420 --> 00:04:28,670
+Hay muchísimas sugerencias en
+
+101
+00:04:28,670 --> 00:04:31,205
+la prensa popular sobre la generación de combinaciones,
+
+102
+00:04:31,205 --> 00:04:32,630
+pero
+
+103
+00:04:32,630 --> 00:04:35,135
+no estamos seguros de su eficacia real.
+
+104
+00:04:35,135 --> 00:04:37,910
+Por ejemplo, hay muchas recomendaciones para usar
+
+105
+00:04:37,910 --> 00:04:39,935
+palabras aleatorias o un generador de imágenes
+
+106
+00:04:39,935 --> 00:04:41,545
+o para hojear diccionarios.
+
+107
+00:04:41,545 --> 00:04:42,885
+Sin embargo, somos bastante escépticos sobre
+
+108
+00:04:42,885 --> 00:04:44,690
+la eficacia de ese enfoque.
+
+109
+00:04:44,690 --> 00:04:46,850
+Otra idea común es crear
+
+110
+00:04:46,850 --> 00:04:49,250
+una tabla con diferentes tipos de elementos para las filas y las
+
+111
+00:04:49,250 --> 00:04:52,190
+columnas y, luego, decir
+
+112
+00:04:52,190 --> 00:04:53,690
+productos líderes y tipos de
+
+113
+00:04:53,690 --> 00:04:55,655
+consumidores o tipos de tecnologías.
+
+114
+00:04:55,655 --> 00:04:57,710
+A continuación, basta con observar las intersecciones de
+
+115
+00:04:57,710 --> 00:04:58,940
+la tabla y ver si son
+
+116
+00:04:58,940 --> 00:05:00,320
+celdas vacías que parezcan prometedoras.
+
+117
+00:05:00,320 --> 00:05:01,790
+Al menos es sistemático.
+
+118
+00:05:01,790 --> 00:05:03,800
+Pero la mejor evidencia que tenemos
+
+119
+00:05:03,800 --> 00:05:06,140
+es considerar los opuestos aparentes.
+
+120
+00:05:06,140 --> 00:05:08,810
+Tal vez un lujo asequible o un
+
+121
+00:05:08,810 --> 00:05:10,520
+lujo robusto, algo así.
+
+122
+00:05:10,520 --> 00:05:11,810
+Hay alguna evidencia de que
+
+123
+00:05:11,810 --> 00:05:14,000
+este tipo de combinaciones de oposiciones
+
+124
+00:05:14,000 --> 00:05:15,665
+tienden a ser particularmente fructíferas
+
+125
+00:05:15,665 --> 00:05:17,550
+para generar ideas creativas.
+
+126
+00:05:17,550 --> 00:05:20,150
+Existe cierta evidencia de que considerar las oposiciones
+
+127
+00:05:20,150 --> 00:05:23,300
+generalmente tiende a fomentar la generación de ideas creativas.
+
+128
+00:05:23,300 --> 00:05:24,920
+Ya hablamos de los opuestos
+
+129
+00:05:24,920 --> 00:05:26,740
+cuando pensamos en la recategorización.
+
+130
+00:05:26,740 --> 00:05:28,580
+Considerar los opuestos aparentes y luego
+
+131
+00:05:28,580 --> 00:05:30,350
+tratar de combinarlos podría
+
+132
+00:05:30,350 --> 00:05:31,370
+ser un enfoque útil
+
+133
+00:05:31,370 --> 00:05:33,965
+para generar combinaciones interesantes.
+
+134
+00:05:33,965 --> 00:05:35,690
+Hay tantas pruebas de
+
+135
+00:05:35,690 --> 00:05:37,400
+que las combinaciones son una forma de generar
+
+136
+00:05:37,400 --> 00:05:39,440
+nuevas interpretaciones que no podemos
+
+137
+00:05:39,440 --> 00:05:41,689
+limitarnos a ignorarlas como una herramienta para fomentar la creatividad.
+
+138
+00:05:41,689 --> 00:05:44,090
+El hecho de que la literatura de investigación aún no nos haya dado
+
+139
+00:05:44,090 --> 00:05:46,940
+un patrón claro sobre cómo generar una buena combinación
+
+140
+00:05:46,940 --> 00:05:48,350
+no debería impedirnos
+
+141
+00:05:48,350 --> 00:05:51,000
+pensar en ellas como una posible herramienta.
+
+142
+00:06:11,800 --> 00:06:15,290
+A menudo se habla de la combinación como una vía hacia la creatividad,
+
+143
+00:06:15,290 --> 00:06:17,510
+pero no se entiende muy bien.
+
+144
+00:06:17,510 --> 00:06:19,580
+Sin embargo, considerar cómo las oposiciones
+
+145
+00:06:19,580 --> 00:06:21,530
+pueden combinarse para producir nuevas combinaciones
+
+146
+00:06:21,530 --> 00:06:23,240
+es claramente una vía para cambiar
+
+147
+00:06:23,240 --> 00:06:26,160
+nuestras perspectivas o crear otras nuevas.

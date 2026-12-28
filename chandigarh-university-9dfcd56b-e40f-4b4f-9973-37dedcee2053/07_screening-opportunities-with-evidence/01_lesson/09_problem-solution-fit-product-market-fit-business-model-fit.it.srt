@@ -1,0 +1,251 @@
+1
+00:00:03,303 --> 00:00:10,310
+Parleremo ora di Lean Startup. Come abbiamo già detto, le metodologie
+
+2
+00:00:10,343 --> 00:00:17,517
+per gestire un'azienda che conosce già il suo modello di business sono diverse da quelle che ora abbiamo
+
+3
+00:00:17,517 --> 00:00:26,526
+scoperto essere migliori quando facciamo un'imprenditorialità o una start-up. E una metodologia che ha dominato
+
+4
+00:00:26,559 --> 00:00:35,101
+il pensiero degli imprenditori ed è quella che hanno utilizzato. Imprenditori di grande successo.
+
+5
+00:00:35,201 --> 00:00:45,145
+È stato questo chiamato Lean Startup. Il Lean Startup è una metodologia che si basa
+
+6
+00:00:45,245 --> 00:00:52,819
+su molti concetti con cui negli anni '80 abbiamo lavorato con i produttori di Lean Manufacturing, Belt. E
+
+7
+00:00:52,852 --> 00:00:59,859
+c'era un personaggio, l'autore del libro... che tra l'altro è nella lettura consigliata
+
+8
+00:00:59,893 --> 00:01:06,399
+di questo corso, è proprio quello su Lean Startup, scritto da Eric Ries, che
+
+9
+00:01:06,733 --> 00:01:12,405
+ci spiega come usare questa metodologia per poter adattare la metodologia a una start-up
+
+10
+00:01:12,439 --> 00:01:19,345
+e non a un'azienda. E questo è un tentativo ed errore. Quindi dovremo capire il concetto
+
+11
+00:01:19,379 --> 00:01:25,385
+di iterazione e rotazione. È seguire il mercato, imparare da esso, correggere ciò in
+
+12
+00:01:25,552 --> 00:01:34,394
+cui credevo, tornare indietro.
+
+13
+00:01:34,694 --> 00:01:40,233
+E in modo molto snello, potendo apprendere e modificare
+
+14
+00:01:40,266 --> 00:01:49,342
+le idee iniziali o le ipotesi iniziali con cui credevo che la mia attività avrebbe avuto successo. Il Lean Startup può essere concettualizzato come tre metodologie
+
+15
+00:01:49,375 --> 00:01:57,317
+all'interno del Lean. Una è una metodologia fornita da Steve Blank, che è lo sviluppo
+
+16
+00:01:57,350 --> 00:02:05,592
+del cliente o la scoperta del cliente. Ci dice che dobbiamo prima scoprire un cliente
+
+17
+00:02:05,625 --> 00:02:11,264
+e convalidarlo. È qui che
+
+18
+00:02:11,297 --> 00:02:17,504
+entra in gioco il processo di ricerca dell'imprenditore, la sperimentazione dell'imprenditore. Costruire un'azienda che è l'esecuzione, avere un'azienda, vendere, vendere
+
+19
+00:02:17,537 --> 00:02:24,677
+e vendere per essere sulla buona strada per avere un'azienda. Inoltre, parte del Lean Startup è
+
+20
+00:02:24,677 --> 00:02:29,549
+fare ingegneria agile. L'ingegneria agile è avere un prodotto, ma non avere il
+
+21
+00:02:29,582 --> 00:02:35,588
+prodotto finale per poterlo vendere, ma imparare a creare un prodotto minimo praticabile. E con
+
+22
+00:02:35,622 --> 00:02:40,360
+questo prodotto fattibile, portalo sul mercato e chiedi feedback e torna di nuovo per
+
+23
+00:02:40,527 --> 00:02:47,200
+apportare modifiche e quindi un processo di andata e ritorno, un perno, un'iterazione per essere in grado di
+
+24
+00:02:47,267 --> 00:02:55,108
+sapere davvero con più precisione cosa cerca un cliente in un prodotto. Infine, lo
+
+25
+00:02:55,141 --> 00:03:04,684
+strumento che riunisce tutte queste due metodologie è il business model
+
+26
+00:03:04,717 --> 00:03:10,723
+canvas di cui abbiamo parlato nella sezione precedente di Osterwalder.
+
+27
+00:03:10,757 --> 00:03:18,565
+Quando usiamo Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Saturtup, vogliamo prima fare una convalida, per trovare un problema che incarni un problema con una soluzione. Questo è ciò che chiamiamo il feed della soluzione del problema, il feed della soluzione del problema.
+
+29
+00:03:23,836 --> 00:03:30,643
+E c'è un problema che hanno le persone, che ha il tuo cliente, e che è rilevante e che
+
+30
+00:03:30,710 --> 00:03:35,315
+conta per molte persone. E questo è il primo passo. Prima di pensare alla tecnologia, prima
+
+31
+00:03:35,348 --> 00:03:41,454
+di pensare a un prodotto o servizio fisico, ci innamoreremo
+
+32
+00:03:41,621 --> 00:03:50,029
+prima del problema. E per questo dobbiamo lasciare l'edificio e parlare con molti dei miei clienti che penso
+
+33
+00:03:50,029 --> 00:03:58,271
+abbiano quel problema o bisogno. E ho la soluzione per risolvere il problema. E qui entriamo nell'
+
+34
+00:03:58,338 --> 00:04:00,106
+innovazione. C'è innovazione.
+
+35
+00:04:04,244 --> 00:04:09,249
+qualcosa che può migliorare il modo in cui questo problema viene attualmente risolto. E questa è la
+
+36
+00:04:09,249 --> 00:04:14,320
+prima fase del processo di lean learning. Per essere in grado di convalidare se c'è un problema
+
+37
+00:04:14,387 --> 00:04:18,925
+e se ho la soluzione che lo risolve. Una volta convalidato, andiamo sul
+
+38
+00:04:18,992 --> 00:04:26,666
+mercato per vedere se c'è un prodotto in magazzino. Oserei dire che... Ma prima, convalidare
+
+39
+00:04:26,699 --> 00:04:34,307
+il problema. In secondo luogo, oso creare un prodotto o un servizio per poterlo presentare al
+
+40
+00:04:34,340 --> 00:04:39,812
+cliente e imparare da esso. E questo si chiama product market fit.
+
+41
+00:04:39,846 --> 00:04:48,688
+Posso creare un prodotto o un servizio che risolva davvero il problema e offra una
+
+42
+00:04:48,721 --> 00:04:56,262
+proposta di valore a quel segmento di clienti? E devo farlo con il concetto di
+
+43
+00:04:56,296 --> 00:05:08,641
+prodotto valido. Creo qualcosa che sia una scorciatoia per imparare in modo più rapido ed economico su ciò che un cliente
+
+44
+00:05:08,775 --> 00:05:16,316
+desidera. Quindi, con questa metodologia, il Product Market si adatta a incorporare il prodotto minimo praticabile,
+
+45
+00:05:16,349 --> 00:05:23,289
+che non è altro che un semplice prodotto che ha una proposta di valore e che presento
+
+46
+00:05:23,289 --> 00:05:29,395
+al cliente in modo che da lì possiamo iniziare a migliorarlo e trovare il prodotto o il servizio
+
+47
+00:05:29,429 --> 00:05:35,702
+che desidera. Questa è la seconda parte della metodologia. Successivamente, una volta che ho
+
+48
+00:05:35,735 --> 00:05:40,406
+il prodotto e i clienti mi dicono dov'è, dove voglio acquistarlo, quando lo ho già,
+
+49
+00:05:41,874 --> 00:05:47,647
+posso iniziare a fare la convalida finale del modello di business. Se esiste un
+
+50
+00:05:47,647 --> 00:05:57,156
+modello di business adatto, in altre parole, se posso guadagnare denaro e fare un business sostenibile in tempo.
+
+51
+00:05:59,192 --> 00:06:05,398
+E chiamiamo questa parte il modello di business fit. E come facciamo tutto questo? Abbiamo, non si
+
+52
+00:06:05,431 --> 00:06:09,635
+fa con le ricerche su Google, non si fa con le ricerche su Internet. È fatto all'esterno dell'edificio.
+
+53
+00:06:16,042 --> 00:06:23,950
+Devo uscire in ogni fase, all'esterno dell'edificio, per parlare con le persone, con i segmenti di clienti,
+
+54
+00:06:24,384 --> 00:06:31,991
+con gli umani, sia per convalidare il mio problema, per convalidare se ho la soluzione,
+
+55
+00:06:32,058 --> 00:06:38,364
+per convalidare quando costruisco un prodotto minimo praticabile, se ha le caratteristiche
+
+56
+00:06:38,531 --> 00:06:43,069
+richieste da un cliente, per convalidare se c'è un mercato. e infine per convalidare se ho intenzione di guadagnare con questa idea imprenditoriale. Quindi queste sono le tre fasi. Ricorda che il prodotto di mercato
+
+57
+00:06:43,102 --> 00:06:51,077
+è adatto al problema, alla soluzione e al modello di business adatto. Come posso farlo? lasciare l'edificio,
+
+58
+00:06:51,110 --> 00:06:56,582
+condurre interviste. E devi anche avere una struttura per fare queste interviste. Pianifica
+
+59
+00:06:56,582 --> 00:07:02,321
+l'intervista, ottieni l'intervista, conduci l'intervista e, una volta che hai i dati, torni
+
+60
+00:07:02,388 --> 00:07:08,594
+all'edificio, li interpreti e inizi a modificare le ipotesi iniziali che avevi. Dove
+
+61
+00:07:08,628 --> 00:07:18,438
+li hai scritti? Nel tuo modello di business canvas. Quindi questo è un riassunto di come viviamo le Lean Startup.
+
+62
+00:07:18,671 --> 00:07:24,377
+e quello che abbiamo scoperto è che con questa metodologia riduciamo la
+
+63
+00:07:24,377 --> 00:07:25,244
+probabilità di fallimento.

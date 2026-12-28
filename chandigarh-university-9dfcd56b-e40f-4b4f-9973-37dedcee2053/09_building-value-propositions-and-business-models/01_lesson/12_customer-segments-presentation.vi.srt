@@ -1,0 +1,487 @@
+1
+00:00:00,680 --> 00:00:03,675
+Chào mừng các bạn đến với phần học 2.
+
+2
+00:00:03,675 --> 00:00:09,420
+Trước khi bắt đầu, hãy ôn tập lại thật nhanh những kiến thức chúng ta đã thu được ở phần học 1.
+
+3
+00:00:09,420 --> 00:00:12,920
+Trước hết, chúng ta đã chọn một thách thức đổi mới,
+
+4
+00:00:12,920 --> 00:00:15,060
+một vấn đề mà chúng ta cực kỳ quan tâm,
+
+5
+00:00:15,060 --> 00:00:18,010
+ở đó chúng ta có thể tạo ra một sản phẩm mới
+
+6
+00:00:18,010 --> 00:00:22,195
+hay dịch vụ mới mà nó có thể thu hút nhiều khách hàng và người ủng hộ
+
+7
+00:00:22,195 --> 00:00:24,310
+Sau đó chúng ta đã viết ra một điểm khác biệt,
+
+8
+00:00:24,310 --> 00:00:29,960
+một tuyên bố thách thức dài một trang rõ ràng mô tả được những thách thức hiện tại.
+
+9
+00:00:29,960 --> 00:00:34,780
+Sau đó, chúng ta lựa chọn một ý tưởng hay giải pháp sơ bộ dựa trên
+
+10
+00:00:34,780 --> 00:00:40,445
+trải nghiệm và trực giác sẽ chỉ dẫn cho chúng ta khi chúng ta xây dựng mô hình kinh doanh Canvas,
+
+11
+00:00:40,445 --> 00:00:43,240
+dự án có thể chuyển giao mà chúng ta sẽ cần
+
+12
+00:00:43,240 --> 00:00:46,450
+hoàn thành như một phần của chương trình Coursera này.
+
+13
+00:00:46,450 --> 00:00:49,330
+Chúng ta cũng đã theo dõi các video hoạt hình,
+
+14
+00:00:49,330 --> 00:00:51,760
+"Từ ý tưởng kinh doanh đến mô hình kinh doanh".
+
+15
+00:00:51,760 --> 00:00:55,350
+Nó miêu tả những câu chuyện của Beth và Carl
+
+16
+00:00:55,350 --> 00:01:00,700
+ý tưởng cho một đại lý du lịch mới của họ mà phục vụ cho những thế hệ trước.
+
+17
+00:01:00,700 --> 00:01:06,085
+Chúng ta đã tìm hiểu được rằng mặc dù việc xây dựng một mô hình kinh doanh không dễ nhưn việc đi dạ trong công viên
+
+18
+00:01:06,085 --> 00:01:09,105
+nhưng tất cả những gì chúng ta cần là sự sáng tạo của mình,
+
+19
+00:01:09,105 --> 00:01:13,360
+sự sẵn sàng làm việc và niềm đam mê với ý tưởng của mình.
+
+20
+00:01:13,360 --> 00:01:18,230
+Hãy ghi nhớ những kiến thức mình đã học ở trong phần học 1,
+
+21
+00:01:18,230 --> 00:01:23,230
+hãy cùng đào sâu vào thành tố thứ nhất, các phân khúc khách hàng.
+
+22
+00:01:27,530 --> 00:01:29,955
+Ở mức cơ bản,
+
+23
+00:01:29,955 --> 00:01:33,360
+các phân khúc khách hàng đại diện cho các nhóm người khác nhau,
+
+24
+00:01:33,360 --> 00:01:36,415
+hoặc các doanh nghiệp hoặc tổ chức khác nhau,
+
+25
+00:01:36,415 --> 00:01:39,280
+mà bạn mong muốn có được và phục vụ họ.
+
+26
+00:01:39,280 --> 00:01:42,579
+Quan trọng là chúng ta phải nhớ đó là những khách hàng
+
+27
+00:01:42,579 --> 00:01:46,270
+khách hàng chính là trọng tâm của bất kỳ mô hình kinh doanh nào.
+
+28
+00:01:46,270 --> 00:01:48,970
+Như nhiều nhà kinh doanh đều biết,
+
+29
+00:01:48,970 --> 00:01:52,080
+không phải tất cả các khách hàng đều là khách hàng tốt.
+
+30
+00:01:52,080 --> 00:01:54,860
+Để làm hài lòng các khách hàng một cách tốt nhất,
+
+31
+00:01:54,860 --> 00:01:58,270
+tốt nhất là nhóm họ thành các phân khúc riêng biệt
+
+32
+00:01:58,270 --> 00:02:02,485
+dựa trên những nhu cầu, vấn đề, hoặc hành vi chung.
+
+33
+00:02:02,485 --> 00:02:07,510
+Những nhà kinh doanh và những nhà đổi mới thành công và sáng tạo họ đưa ra những quyết định có chủ đích
+
+34
+00:02:07,510 --> 00:02:12,665
+về phân khúc khách hàng mà họ phục vụ, và phân khúc khách hàng mà họ không quan tâm đến.
+
+35
+00:02:12,665 --> 00:02:19,085
+Theo Jim Collins, một chuyên gia và tác giả nổi tiếng thế giớ về chuyên đề khả năng lãnh đạo, ông ấy nói rằng,
+
+36
+00:02:19,085 --> 00:02:22,945
+"Nói chung cái mà nhà lãnh đạo xuất sắc có là khả năng khởi đầu"
+
+37
+00:02:22,945 --> 00:02:28,210
+mỗi ngày hãy viết ra danh sách công việc cần làm của mình và điều cũng khá quan trọng là,
+
+38
+00:02:28,210 --> 00:02:30,660
+viết ra danh sách những việc không nên làm. "
+
+39
+00:02:30,660 --> 00:02:33,820
+Đây là lý do tại sao nó đã được đề xuất nhiều cho việc lựa chọn
+
+40
+00:02:33,820 --> 00:02:40,820
+một phân khúc khách hàng cũng như một điểm khởi đầu cho một doanh nghiệp mới hay một sự cải tiến mới mẻ.
+
+41
+00:02:43,460 --> 00:02:48,130
+Các phân khúc khách hàng thường được chia làm 3 loại.
+
+42
+00:02:48,130 --> 00:02:51,995
+Đầu tiên là cái được gọi là thị trường đại chúng.
+
+43
+00:02:51,995 --> 00:02:57,830
+Đây là nơi chúng ta sẽ tập trung vào một nhóm người lớn mà có những nhu cầu tương đương nhau.
+
+44
+00:02:57,830 --> 00:03:01,010
+Tiếp theo là các thị trường ngách.
+
+45
+00:03:01,010 --> 00:03:04,040
+Đôi khi điều tốt hơn là phục vụ cho nhu cầu của
+
+46
+00:03:04,040 --> 00:03:08,415
+một nhóm rất cụ thể với những nhu cầu rất cụ thể.
+
+47
+00:03:08,415 --> 00:03:11,725
+Cuối cùng là thị trường được phân khúc.
+
+48
+00:03:11,725 --> 00:03:15,635
+Thị trường này nằm ở giữa thị trường ngách và thị trường đại chúng.
+
+49
+00:03:15,635 --> 00:03:21,000
+Đây là nơi chúng ta phân biệt giữa các nhóm với các nhu cầu khác nhau rất nhẹ.
+
+50
+00:03:22,310 --> 00:03:25,670
+Như tôi đã đề cập ở phần học 1,
+
+51
+00:03:25,670 --> 00:03:30,350
+tôi cũng nghĩ rằng sẽ hợp lý nếu bạn phải hoàn thành một dự án mà tôi cũng nên làm.
+
+52
+00:03:30,350 --> 00:03:34,400
+Ở trường đại học bang Kennesaw nơi tôi làm việc,
+
+53
+00:03:34,400 --> 00:03:39,170
+chúng tôi khá tâm huyết với việc cung cấp cho sinh viên những kiến thức về công việc thực tế.
+
+54
+00:03:39,170 --> 00:03:45,500
+Thách thức của chúng tôi là gì?
+
+55
+00:03:45,500 --> 00:03:51,745
+Với vô số sinh viên và số lượng hạn chế các nhà cố vấn hoạch định nghề nghiệp tại trường,
+
+56
+00:03:51,745 --> 00:03:56,020
+làm thế nào chúng tôi hỗ trợ được 34.000 sinh viên một cách hiệu quả
+
+57
+00:03:56,020 --> 00:04:02,450
+từng năm từng năm một tìm kiếm việc làm và sự nghiệp trong những giấc mơ của họ?
+
+58
+00:04:02,450 --> 00:04:04,710
+Ý tưởng của chúng tôi là gì?
+
+59
+00:04:04,710 --> 00:04:09,925
+Chúng tôi có một nhóm những người muốn trở thành các nhà đổi mới và các nhà kinh doanh.
+
+60
+00:04:09,925 --> 00:04:14,455
+Nhân tiện thì bạn cũng là một nhà kinh doanhkhi bạn cố gắng trở thành một nhà kinh doanh
+
+61
+00:04:14,455 --> 00:04:20,605
+ở bên trong một tổ chức mà thuộc về một người khác.
+
+62
+00:04:20,605 --> 00:04:23,040
+Kiran Pinshaw III,
+
+63
+00:04:23,040 --> 00:04:29,125
+người đã sáng tạo ra từ "entrepreneur" (nhà kinh doanh) đã mô tả rằng nhà kinh doanh giống như những kẻ mộng mơ thực hiện ước mơ của mình.
+
+64
+00:04:29,125 --> 00:04:35,935
+Là một nhóm những nhà đổi mới và các nhà kinh doanh thuộc một trường đại học rất lớn,
+
+65
+00:04:35,935 --> 00:04:41,635
+chúng ta cần phát triển chương trình học tập trên điện thoại về kỹ năng nghề nghiệp,
+
+66
+00:04:41,635 --> 00:04:44,590
+mà truyền đạt những kiến thức và kỹ năng hoạch định nghề nghiệp được hợp thức hóa bởi nghiên cứu,
+
+67
+00:04:44,590 --> 00:04:50,310
+bằng việc sử dụng nền tảng ứng dụng game sáng tạo trực tuyến.
+
+68
+00:04:53,580 --> 00:04:57,540
+Được rồi, với ý tưởng này trong đầu,
+
+69
+00:04:57,540 --> 00:04:59,860
+thì các phân khúc khách hàng của chúng ta sẽ là những ai?
+
+70
+00:04:59,860 --> 00:05:05,130
+Chúng tôi đã tạm thời xác định được 7 phân khúc khách hàng.
+
+71
+00:05:05,130 --> 00:05:11,365
+Đầu tiên là những học sinh cuối cấp và trung cấp của trường cấp 3.
+
+72
+00:05:11,365 --> 00:05:14,310
+Ý tưởng đó là có lẽ chúng ta cần phải
+
+73
+00:05:14,310 --> 00:05:17,520
+bắt đầu quá trình hoạch định nghề nghiệp ở cấp trung học.
+
+74
+00:05:17,520 --> 00:05:21,645
+Ý tưởng đó là nếu việc hoạch định nghiệp được thực hiện vào thời điểm này,
+
+75
+00:05:21,645 --> 00:05:27,705
+những người trẻ sẽ có tỷ lệ lựa chọn đúng trường đại học đúng chuyên ngành cho bản thân mình cao hơn
+
+76
+00:05:27,705 --> 00:05:30,315
+Phân khúc khách hàng số 2,
+
+77
+00:05:30,315 --> 00:05:35,430
+sinh viên năm nhất và năm 2 các trường đại học là một phân khúc khách hàng khả thi khác,
+
+78
+00:05:35,430 --> 00:05:39,390
+cũng như học sinh cuối cấp và trung cấp của trường phổ thông
+
+79
+00:05:39,390 --> 00:05:47,400
+Có lẽ, đó là ở giai đoạn này một người trẻ tuổi lại cởi mở nhất đối với những người tư vấn cho việc hoạch định nghiệp.
+
+80
+00:05:47,400 --> 00:05:49,405
+Phân khúc khách hàng thứ tư.
+
+81
+00:05:49,405 --> 00:05:51,750
+cha mẹ của các học sinh trung học.
+
+82
+00:05:51,750 --> 00:05:55,425
+Suy nghĩ ở đây là có thể các phụ huynh học sinh,
+
+83
+00:05:55,425 --> 00:05:57,450
+thay vì chính bản thân các học sinh,
+
+84
+00:05:57,450 --> 00:05:59,430
+có thể là một phân khúc khách hàng
+
+85
+00:05:59,430 --> 00:06:02,265
+mà mang lại được nhiều lượi nhuận hơn và được thúc đẩy nhiều hơn.
+
+86
+00:06:02,265 --> 00:06:07,810
+Do đó, phụ huynh của sinh viên đại học cũng có thể là phân khúc khách hàng thứ năm.
+
+87
+00:06:09,320 --> 00:06:13,650
+Phân khúc khách hàng quan trọng thứ sáu
+
+88
+00:06:13,650 --> 00:06:17,400
+thì cung cấp dịch vụ hoạch định nghề nghiệp cho các cựu chiến binh quân sự
+
+89
+00:06:17,400 --> 00:06:20,955
+những người mà quay trở về với cuộc sống đời thường sau nhiều năm hoạt động trong quân đội
+
+90
+00:06:20,955 --> 00:06:26,020
+và có thể họ cần giúp đỡ tìm kiếm một công việc phụ hoặc nghề nghiệp mơ ước của họ.
+
+91
+00:06:27,240 --> 00:06:31,735
+Cuối cùng, phân khúc khách hàng thứ 7 có thể là
+
+92
+00:06:31,735 --> 00:06:36,860
+các trường cao đẳng và các trường đại học mà đang vật lộn với những thách thức tương tự như chúng ta.
+
+93
+00:06:37,230 --> 00:06:41,620
+Được rồi, thật là cám dỗ để đưa ra quyết định.
+
+94
+00:06:41,620 --> 00:06:44,715
+Hãy cố gắng đạt được và đáp ứng được tất cả những phân khúc khách hàng này.
+
+95
+00:06:44,715 --> 00:06:49,130
+Họ đều quan trọng và tất cả bọn họ đều cần giúp đỡ trong việc hoạch định nghề nghiệp.
+
+96
+00:06:49,130 --> 00:06:51,140
+Tuy nhiên, như chúng ta đã biết,
+
+97
+00:06:51,140 --> 00:06:55,315
+cách tốt nhất là chọn ra chỉ một phân khúc khách hàng.
+
+98
+00:06:55,315 --> 00:06:58,840
+Nếu chúng ta thành công, và thì sau đó,
+
+99
+00:06:58,840 --> 00:07:03,910
+chúng ta sẽ xem xét việc mở rộng kinh doanh và tiếp cận với các phân khúc khác.
+
+100
+00:07:05,060 --> 00:07:08,715
+Được rồi, đối với dự án mô hình kinh doanh Canvas của mình,
+
+101
+00:07:08,715 --> 00:07:14,410
+Tôi quyết định chọn phân khúc khách hàng thứ 5,
+
+102
+00:07:14,410 --> 00:07:17,105
+phụ huynh của các sinh viên học cao đẳng.
+
+103
+00:07:17,105 --> 00:07:20,040
+Tôi nghĩ rằng họ sẽ là những người quan tâm nhiều nhất đến việc
+
+104
+00:07:20,040 --> 00:07:23,675
+đặt mua chương trình học tập trên điện thoại về kỹ năng nghề nghiệp
+
+105
+00:07:23,675 --> 00:07:28,920
+Nói chung cái mà phân khúc khách hàng này có là một sự yêu thương sâu nặng dành cho con cái của họ,
+
+106
+00:07:28,920 --> 00:07:33,270
+và một sự khao khát mạnh mẽ có thể giúp chúng tìm được một sự nghiệp phù hợp
+
+107
+00:07:33,270 --> 00:07:35,730
+và một sự quan tâm sâu rộng trong việc có được một bước chuyển mình đúng đắn
+
+108
+00:07:35,730 --> 00:07:39,610
+trong việc họ đầu tư vào nền giáo dục đại học của con em họ.
+
+109
+00:07:39,950 --> 00:07:42,475
+Do các yếu tố này,
+
+110
+00:07:42,475 --> 00:07:46,170
+phân khúc khách hàng này có thể là phân khúc được thúc đẩy nhất
+
+111
+00:07:46,170 --> 00:07:51,280
+có thể chi trả được một số tiền hợp lý cho một chương trình hoạch định nghiệp chất lượng cao.
+
+112
+00:07:54,250 --> 00:07:57,970
+Tiếp theo, hãy nói về các nhiệm vụ trong phần học 2 của các bạn.
+
+113
+00:07:57,970 --> 00:08:03,020
+Đầu tiên, hãy đảm bảo rằng bạn có tham gia vào thảo luận và trả lời các câu hỏi.
+
+114
+00:08:03,020 --> 00:08:09,025
+kiến thức quan trọng nhất mà mình đã học được khi xem video hoạt hình
+
+115
+00:08:09,025 --> 00:08:12,320
+Hình dung mô hình kinh doanh của bạn?
+
+116
+00:08:13,430 --> 00:08:17,460
+Thứ hai, ta có hai nhiệm vụ ứng dụng.
+
+117
+00:08:17,460 --> 00:08:20,270
+Với những ý tưởng của mình,
+
+118
+00:08:20,270 --> 00:08:23,660
+đến lượt bạn xác định các phân khúc khách hàng
+
+119
+00:08:23,660 --> 00:08:27,110
+những người mà quan tâm nhất đến ý tưởng của bạn và
+
+120
+00:08:27,110 --> 00:08:29,930
+sau đó đưa ra quyết định quan trọng cho việc lựa chọn
+
+121
+00:08:29,930 --> 00:08:34,985
+một phân khúc khách hàng mà bạn cho là quan trọng nhất.
+
+122
+00:08:34,985 --> 00:08:40,890
+Chúc các bạn may mắn, và chúng ta sẽ cùng trở lại ở phần đầu của phần học 3.

@@ -1,0 +1,1795 @@
+1
+00:00:10,040 --> 00:00:12,450
+Welkom bij module 4 van
+
+2
+00:00:12,450 --> 00:00:14,805
+Ondernemerschap, de basis leggen.
+
+3
+00:00:14,805 --> 00:00:16,620
+In les 1 ga ik het hebben over het klantontdekkingsproces.
+
+4
+00:00:16,620 --> 00:00:19,035
+Ik heb klantontdekking
+
+5
+00:00:19,035 --> 00:00:20,820
+in een paar van onze vorige lessen genoemd,
+
+6
+00:00:20,820 --> 00:00:22,500
+maar nu ga ik dieper op het onderwerp in.
+
+7
+00:00:22,500 --> 00:00:24,660
+Het ontdekken van de klant is essentieel omdat
+
+8
+00:00:24,660 --> 00:00:27,210
+het de beste manier is voor ondernemers om te bepalen
+
+9
+00:00:27,210 --> 00:00:29,789
+of ze in staat zullen zijn om de productmarkt
+
+10
+00:00:29,789 --> 00:00:31,800
+geschikt te maken en of hun bedrijfsmodel potentieel
+
+11
+00:00:31,800 --> 00:00:34,820
+levensvatbaar is, voordat ze
+
+12
+00:00:34,820 --> 00:00:37,190
+veel geld moeten gaan uitgeven om het product
+
+13
+00:00:37,190 --> 00:00:38,765
+te bouwen en het bedrijf
+
+14
+00:00:38,765 --> 00:00:40,505
+te lanceren.
+
+15
+00:00:40,505 --> 00:00:44,000
+Hier is onze woordenwolk voor deze klantontdekkingsles.
+
+16
+00:00:44,000 --> 00:00:46,130
+Zoals u kunt zien, gaat het proces over
+
+17
+00:00:46,130 --> 00:00:48,350
+aannames doen over de oplossing die
+
+18
+00:00:48,350 --> 00:00:50,855
+klanten nodig hebben en dan proberen te bevestigen
+
+19
+00:00:50,855 --> 00:00:53,725
+dat die aannames juist zijn door het hen te vragen.
+
+20
+00:00:53,725 --> 00:00:55,260
+Nog niet zo lang geleden
+
+21
+00:00:55,260 --> 00:00:57,230
+leek de conventionele wijsheid te zijn dat
+
+22
+00:00:57,230 --> 00:00:59,150
+de beste manier om een startupbedrijf te lanceren
+
+23
+00:00:59,150 --> 00:01:00,785
+was door u in uw garage te vestigen,
+
+24
+00:01:00,785 --> 00:01:03,155
+een prototype te bouwen terwijl u in de sluipmodus zat,
+
+25
+00:01:03,155 --> 00:01:06,170
+en dan uw voltooide oplossing op de markt te introduceren.
+
+26
+00:01:06,170 --> 00:01:07,910
+Het ontdekken van klanten is eigenlijk
+
+27
+00:01:07,910 --> 00:01:09,425
+het tegenovergestelde van die aanpak.
+
+28
+00:01:09,425 --> 00:01:11,510
+Het draait allemaal om het praten met klanten
+
+29
+00:01:11,510 --> 00:01:13,865
+zoveel als je kunt om er zeker van te zijn dat je hun behoeften
+
+30
+00:01:13,865 --> 00:01:16,370
+begrijpt en de oplossingen die ze
+
+31
+00:01:16,370 --> 00:01:19,775
+bereid zijn te kopen voordat je iets gaat bouwen.
+
+32
+00:01:19,775 --> 00:01:21,620
+Als u erachter komt dat de meeste
+
+33
+00:01:21,620 --> 00:01:22,970
+aannames van uw businessmodel
+
+34
+00:01:22,970 --> 00:01:24,620
+juist zijn, dan is dat geweldig.
+
+35
+00:01:24,620 --> 00:01:26,090
+Uw kansen om een succesvol bedrijf
+
+36
+00:01:26,090 --> 00:01:29,125
+te starten zijn veel groter dan ze waren.
+
+37
+00:01:29,125 --> 00:01:30,860
+Als u erachter komt dat de meeste
+
+38
+00:01:30,860 --> 00:01:32,270
+aannames onjuist zijn,
+
+39
+00:01:32,270 --> 00:01:33,500
+bent u nog steeds beter af.
+
+40
+00:01:33,500 --> 00:01:36,080
+Het is nog niet te laat om uw product,
+
+41
+00:01:36,080 --> 00:01:38,150
+uw inkomstenmodel, of een ander deel van
+
+42
+00:01:38,150 --> 00:01:41,060
+het bedrijfsmodel te veranderen en het proces opnieuw te beginnen.
+
+43
+00:01:41,060 --> 00:01:43,130
+U moet nu allemaal
+
+44
+00:01:43,130 --> 00:01:45,470
+begrijpen dat een startup geen bedrijf is.
+
+45
+00:01:45,470 --> 00:01:47,720
+Het is een groep mensen die op zoek zijn
+
+46
+00:01:47,720 --> 00:01:50,120
+naar een levensvatbaar en schaalbaar bedrijfsmodel.
+
+47
+00:01:50,120 --> 00:01:52,145
+Dit is het fundamentele concept
+
+48
+00:01:52,145 --> 00:01:54,815
+achter de lean startup benadering van ondernemerschap.
+
+49
+00:01:54,815 --> 00:01:58,085
+Bij het prille begin hebt u heel weinig feiten.
+
+50
+00:01:58,085 --> 00:02:00,320
+Alles wat u hebt zijn uw ideeën en
+
+51
+00:02:00,320 --> 00:02:01,970
+de veronderstellingen die u hebt gemaakt over hoe u
+
+52
+00:02:01,970 --> 00:02:04,295
+ze kunt omzetten in een levensvatbaar bedrijf.
+
+53
+00:02:04,295 --> 00:02:07,100
+Customer discovery is gebaseerd op de vooronderstelling dat
+
+54
+00:02:07,100 --> 00:02:09,785
+in plaats van alleen maar veronderstellingen te maken en ermee door te gaan,
+
+55
+00:02:09,785 --> 00:02:11,780
+ze eerst uitgedaagd moeten worden voordat u
+
+56
+00:02:11,780 --> 00:02:14,225
+echt klaar bent om u te verbinden aan een bedrijfsmodel.
+
+57
+00:02:14,225 --> 00:02:17,195
+Als uw veronderstellingen gevalideerd worden, is dat geweldig,
+
+58
+00:02:17,195 --> 00:02:19,010
+als bewezen wordt dat ze fout zijn, moet u
+
+59
+00:02:19,010 --> 00:02:21,380
+het businessmodel veranderen en het opnieuw proberen.
+
+60
+00:02:21,380 --> 00:02:23,600
+De manier waarop u uw veronderstellingen valideert of ontkracht
+
+61
+00:02:23,600 --> 00:02:26,464
+is door met echte klanten te praten,
+
+62
+00:02:26,464 --> 00:02:28,400
+u luistert naar hun reacties,
+
+63
+00:02:28,400 --> 00:02:30,345
+en u observeert hun gedrag.
+
+64
+00:02:30,345 --> 00:02:33,080
+U kunt experimenten uitvoeren door te meten hoe
+
+65
+00:02:33,080 --> 00:02:34,100
+ze reageren op verschillende
+
+66
+00:02:34,100 --> 00:02:36,545
+strategieën die u overweegt.
+
+67
+00:02:36,545 --> 00:02:39,925
+De veronderstellingen die u test zijn behoorlijk belangrijk.
+
+68
+00:02:39,925 --> 00:02:41,420
+Zij omvatten veronderstellingen over
+
+69
+00:02:41,420 --> 00:02:44,810
+de echte waardepropositie die klanten zoeken,
+
+70
+00:02:44,810 --> 00:02:47,915
+het klantsegment dat een oplossing nodig heeft,
+
+71
+00:02:47,915 --> 00:02:50,090
+de kanalen die voor u beschikbaar zijn,
+
+72
+00:02:50,090 --> 00:02:51,740
+de aard van de relatie
+
+73
+00:02:51,740 --> 00:02:53,255
+die u met uw klanten zou moeten hebben,
+
+74
+00:02:53,255 --> 00:02:54,860
+en het verdienmodel dat
+
+75
+00:02:54,860 --> 00:02:57,275
+de meeste waarde voor uw bedrijf zal opleveren.
+
+76
+00:02:57,275 --> 00:02:59,090
+Diegenen onder u die bekend zijn met
+
+77
+00:02:59,090 --> 00:03:01,729
+Alex Osterwalders business model Canvas,
+
+78
+00:03:01,729 --> 00:03:03,260
+zullen herkennen dat al
+
+79
+00:03:03,260 --> 00:03:05,435
+deze items aan de rechterkant van het Canvas staan,
+
+80
+00:03:05,435 --> 00:03:07,475
+de klantgerichte kant.
+
+81
+00:03:07,475 --> 00:03:09,410
+Nu maakt u ook
+
+82
+00:03:09,410 --> 00:03:11,720
+aannames over de linkerkant van het Canvas.
+
+83
+00:03:11,720 --> 00:03:12,830
+Maar de manier waarop u
+
+84
+00:03:12,830 --> 00:03:15,065
+die aannames moet testen, is door met partners,
+
+85
+00:03:15,065 --> 00:03:18,245
+leveranciers en anderen te praten in plaats van met klanten.
+
+86
+00:03:18,245 --> 00:03:21,680
+Ik gebruik het woord aannames veel in deze les,
+
+87
+00:03:21,680 --> 00:03:24,440
+als u wilt, kunt u ze hypothesen noemen.
+
+88
+00:03:24,440 --> 00:03:26,780
+De wetenschappelijke methode draait om het maken van
+
+89
+00:03:26,780 --> 00:03:28,490
+een hypothese en dan
+
+90
+00:03:28,490 --> 00:03:31,405
+een experiment uitvoeren om te zien of het bevestigd kan worden.
+
+91
+00:03:31,405 --> 00:03:34,210
+Dat is in wezen wat we hier ook doen.
+
+92
+00:03:34,210 --> 00:03:37,220
+Net als bij een hypothese kunt u
+
+93
+00:03:37,220 --> 00:03:38,450
+het beste een veronderstelling maken in de vorm van
+
+94
+00:03:38,450 --> 00:03:40,610
+een verklaring, geen vraag.
+
+95
+00:03:40,610 --> 00:03:43,115
+Een vraag kan niet bewezen of weerlegd worden,
+
+96
+00:03:43,115 --> 00:03:44,480
+maar van een bewering kan
+
+97
+00:03:44,480 --> 00:03:46,855
+worden vastgesteld of ze waar of onwaar is.
+
+98
+00:03:46,855 --> 00:03:49,265
+Welke veronderstellingen heb ik het over?
+
+99
+00:03:49,265 --> 00:03:50,930
+Ik zal u om te beginnen een lijst geven.
+
+100
+00:03:50,930 --> 00:03:52,700
+Ik denk dat u het met me eens zult zijn dat dit
+
+101
+00:03:52,700 --> 00:03:54,620
+prettig belangrijke veronderstellingen zijn,
+
+102
+00:03:54,620 --> 00:03:56,405
+als
+
+103
+00:03:56,405 --> 00:03:58,655
+één ervan onwaar blijkt te zijn,
+
+104
+00:03:58,655 --> 00:04:01,155
+is uw hele bedrijfsmodel in gevaar.
+
+105
+00:04:01,155 --> 00:04:02,980
+U kunt de lege plekken zelf invullen.
+
+106
+00:04:02,980 --> 00:04:04,779
+Eén van de eerste veronderstellingen is
+
+107
+00:04:04,779 --> 00:04:09,130
+over uw doelklanten.
+
+108
+00:04:09,130 --> 00:04:11,830
+De beste doelklanten van mijn oplossing zijn blanco.
+
+109
+00:04:11,830 --> 00:04:14,080
+U moet de lege plek invullen met zoveel mogelijk details
+
+110
+00:04:14,080 --> 00:04:16,975
+over wie u denkt dat ze zijn,
+
+111
+00:04:16,975 --> 00:04:20,395
+wat ze gemeen hebben, enzovoort.
+
+112
+00:04:20,395 --> 00:04:22,960
+Mijn doelklanten hebben een oplossing nodig voor blanco.
+
+113
+00:04:22,960 --> 00:04:24,490
+Dit zou een beschrijving zijn van de behoefte of het probleem,
+
+114
+00:04:24,490 --> 00:04:27,145
+hoe belangrijk het is en
+
+115
+00:04:27,145 --> 00:04:32,160
+waarom ze zouden betalen voor een oplossing ervoor.
+
+116
+00:04:32,160 --> 00:04:33,820
+Andere oplossingen zijn niet bevredigend omdat blanco.
+
+117
+00:04:33,820 --> 00:04:35,290
+Hier kunt u aangeven waarom u denkt
+
+118
+00:04:35,290 --> 00:04:36,910
+dat uw oplossing door
+
+119
+00:04:36,910 --> 00:04:39,325
+uw klanten zal worden geaccepteerd en waarom u denkt
+
+120
+00:04:39,325 --> 00:04:43,815
+dat u een concurrentievoordeel hebt.
+
+121
+00:04:43,815 --> 00:04:46,430
+Klanten zullen mijn oplossing kopen als deze blanco bevat.
+
+122
+00:04:46,430 --> 00:04:47,690
+Dit omvat de belangrijkste voordelen die u moet
+
+123
+00:04:47,690 --> 00:04:50,465
+leveren en de belangrijkste
+
+124
+00:04:50,465 --> 00:04:52,970
+kenmerken die de oplossing moet bevatten.
+
+125
+00:04:52,970 --> 00:04:54,140
+Hier zijn er nog een paar. Dit zijn onder andere
+
+126
+00:04:54,140 --> 00:04:56,050
+de aannames die u maakt over
+
+127
+00:04:56,050 --> 00:04:58,290
+de marketing- en distributiekanalen
+
+128
+00:04:58,290 --> 00:05:00,770
+die effectief zullen zijn in het bereiken van uw klanten,
+
+129
+00:05:00,770 --> 00:05:03,800
+de prijsstrategie die voor u zal werken,
+
+130
+00:05:03,800 --> 00:05:04,940
+de aard van het verdienmodel dat u moet implementeren,
+
+131
+00:05:04,940 --> 00:05:07,415
+en de risico's die u moet
+
+132
+00:05:07,415 --> 00:05:11,210
+aanpakken om het bedrijf te laten slagen.
+
+133
+00:05:11,210 --> 00:05:14,900
+Hier is het manifest van Steve Blank over klantontdekking.
+
+134
+00:05:14,900 --> 00:05:18,200
+Er zijn geen feiten in uw gebouw, dus ga naar buiten.
+
+135
+00:05:18,200 --> 00:05:21,425
+U hebt feiten nodig om uw veronderstelling te bewijzen of te weerleggen.
+
+136
+00:05:21,425 --> 00:05:23,690
+Veel van die feiten bevinden zich bij uw klanten.
+
+137
+00:05:23,690 --> 00:05:26,775
+U moet het gebouw uit en met
+
+138
+00:05:26,775 --> 00:05:30,295
+die klanten praten om die feiten te verkrijgen.
+
+139
+00:05:30,295 --> 00:05:31,570
+Klantonderzoek is een proces dat beheerd moet worden.
+
+140
+00:05:31,570 --> 00:05:32,965
+U interviewt
+
+141
+00:05:32,965 --> 00:05:34,600
+klanten niet zomaar.
+
+142
+00:05:34,600 --> 00:05:37,615
+U moet doelen stellen voor
+
+143
+00:05:37,615 --> 00:05:39,625
+het proces en u daarop blijven richten.
+
+144
+00:05:39,625 --> 00:05:41,230
+Eén van uw belangrijkste doelen
+
+145
+00:05:41,230 --> 00:05:42,550
+is het bevestigen of ontkrachten
+
+146
+00:05:42,550 --> 00:05:44,725
+van uw veronderstellingen over wat er nodig is
+
+147
+00:05:44,725 --> 00:05:47,020
+om product market fit te bereiken.
+
+148
+00:05:47,020 --> 00:05:49,690
+U moet de juiste vragen stellen aan
+
+149
+00:05:49,690 --> 00:05:52,480
+de juiste klanten om dit doel te bereiken.
+
+150
+00:05:52,480 --> 00:05:53,800
+Een ander doel is om de belangrijkste
+
+151
+00:05:53,800 --> 00:05:55,585
+kenmerken te begrijpen die u in
+
+152
+00:05:55,585 --> 00:05:58,045
+uw product moet hebben om het acceptabel te maken.
+
+153
+00:05:58,045 --> 00:05:59,920
+U zult hiervoor verschillende vragen stellen.
+
+154
+00:05:59,920 --> 00:06:01,870
+Er zijn nog veel meer doelen
+
+155
+00:06:01,870 --> 00:06:03,400
+gerelateerd aan uw go-to-market strategie.
+
+156
+00:06:03,400 --> 00:06:04,690
+Zulke doelen zijn onder andere het bevestigen of
+
+157
+00:06:04,690 --> 00:06:06,445
+ontkrachten van uw veronderstellingen over
+
+158
+00:06:06,445 --> 00:06:08,935
+de beste manieren om uw producten en diensten op de markt te brengen
+
+159
+00:06:08,935 --> 00:06:12,145
+prijzen
+
+160
+00:06:12,145 --> 00:06:14,395
+en verkopen.
+
+161
+00:06:14,395 --> 00:06:16,510
+Klanten ontdekken is geen verkoop.
+
+162
+00:06:16,510 --> 00:06:18,130
+Uw doel is om de feiten te krijgen die u nodig hebt,
+
+163
+00:06:18,130 --> 00:06:20,185
+niet om op dit punt verkoop te doen.
+
+164
+00:06:20,185 --> 00:06:21,640
+Het is belangrijk dat u de behoeften van uw klant volledig
+
+165
+00:06:21,640 --> 00:06:24,415
+begrijpt
+
+166
+00:06:24,415 --> 00:06:26,620
+voordat u ze vraagt
+
+167
+00:06:26,620 --> 00:06:29,200
+naar hun reacties op uw producten of diensten.
+
+168
+00:06:29,200 --> 00:06:31,720
+Het proces begint met het identificeren
+
+169
+00:06:31,720 --> 00:06:33,340
+van de belangrijkste veronderstellingen die u moet valideren.
+
+170
+00:06:33,340 --> 00:06:35,125
+Laten we ons eerst richten op het klantsegment.
+
+171
+00:06:35,125 --> 00:06:38,305
+Schrijf de veronderstellingen op die u
+
+172
+00:06:38,305 --> 00:06:40,150
+maakt over uw doelklanten.
+
+173
+00:06:40,150 --> 00:06:42,040
+Dit zijn onder andere: wie de doelklanten zijn,
+
+174
+00:06:42,040 --> 00:06:44,590
+hoeveel het er zijn,
+
+175
+00:06:44,590 --> 00:06:46,450
+welke van hen het meest waarschijnlijk
+
+176
+00:06:46,450 --> 00:06:48,775
+early adopters zijn, enzovoort.
+
+177
+00:06:48,775 --> 00:06:50,560
+Welke veronderstellingen maakt u over
+
+178
+00:06:50,560 --> 00:06:52,420
+het belang of de omvang van het probleem?
+
+179
+00:06:52,420 --> 00:06:54,850
+Is het echt belangrijk voor hen?
+
+180
+00:06:54,850 --> 00:06:57,790
+Denkt u dat zij het als een haaienbeet of een muggenbeet beschouwen?
+
+181
+00:06:57,790 --> 00:07:01,075
+Denkt u dat zij uw product als een noodzakelijke of een leuke oplossing beschouwen?
+
+182
+00:07:01,075 --> 00:07:02,830
+Hoeveel waarde denkt u dat ze
+
+183
+00:07:02,830 --> 00:07:05,125
+aan uw oplossing zouden hechten?
+
+184
+00:07:05,125 --> 00:07:07,660
+Ook hier geldt weer: documenteer uw aannames
+
+185
+00:07:07,660 --> 00:07:08,935
+zodat u ze kunt testen.
+
+186
+00:07:08,935 --> 00:07:10,990
+Zij omvatten waarschijnlijk aannames over
+
+187
+00:07:10,990 --> 00:07:14,770
+hoe klaar of gretig klanten zijn om een nieuwe oplossing te kopen,
+
+188
+00:07:14,770 --> 00:07:17,095
+de functies die ze moeten bevatten,
+
+189
+00:07:17,095 --> 00:07:19,060
+de kanalen die voor u het beste zouden werken om
+
+190
+00:07:19,060 --> 00:07:20,935
+vraag op te bouwen, verkopen te sluiten,
+
+191
+00:07:20,935 --> 00:07:23,079
+en uw producten en diensten te leveren,
+
+192
+00:07:23,079 --> 00:07:24,910
+en hoe aankoopbeslissingen
+
+193
+00:07:24,910 --> 00:07:27,145
+gemaakt zullen worden en wie ze beïnvloedt.
+
+194
+00:07:27,145 --> 00:07:29,335
+Gebaseerd op deze belangrijke veronderstellingen,
+
+195
+00:07:29,335 --> 00:07:31,390
+kunt u beginnen met het samenstellen van de lijst met vragen
+
+196
+00:07:31,390 --> 00:07:34,195
+die u in klantinterviews wilt stellen.
+
+197
+00:07:34,195 --> 00:07:37,360
+Nu moet u klanten met u laten praten.
+
+198
+00:07:37,360 --> 00:07:39,565
+Zoals we in een eerdere les hebben besproken,
+
+199
+00:07:39,565 --> 00:07:41,320
+kent u waarschijnlijk al
+
+200
+00:07:41,320 --> 00:07:43,995
+mensen die geïnteresseerd zouden zijn in uw oplossing.
+
+201
+00:07:43,995 --> 00:07:45,540
+Dat komt omdat uw ervaring in
+
+202
+00:07:45,540 --> 00:07:47,310
+uw branche en uw begrip van
+
+203
+00:07:47,310 --> 00:07:49,020
+het probleem u geholpen kunnen hebben
+
+204
+00:07:49,020 --> 00:07:51,350
+om überhaupt op uw idee voor een startup te komen.
+
+205
+00:07:51,350 --> 00:07:53,410
+Het is echter geen goed idee
+
+206
+00:07:53,410 --> 00:07:54,910
+om met te veel mensen te praten die
+
+207
+00:07:54,910 --> 00:07:56,410
+u al kent wanneer u
+
+208
+00:07:56,410 --> 00:07:58,330
+klantonderzoeksgesprekken voert.
+
+209
+00:07:58,330 --> 00:08:00,610
+U kunt zeker niet veel waarde hechten aan
+
+210
+00:08:00,610 --> 00:08:01,930
+gesprekken met mensen die
+
+211
+00:08:01,930 --> 00:08:03,550
+u als goede vrienden beschouwt.
+
+212
+00:08:03,550 --> 00:08:05,440
+Het is te waarschijnlijk dat het antwoord dat u
+
+213
+00:08:05,440 --> 00:08:08,095
+krijgt zal zijn wat zij denken dat u wilt horen.
+
+214
+00:08:08,095 --> 00:08:10,120
+Om echt objectieve antwoorden te krijgen,
+
+215
+00:08:10,120 --> 00:08:12,700
+moet u praten met mensen die u niet kennen.
+
+216
+00:08:12,700 --> 00:08:16,600
+Vraag uw vrienden en goede contacten om verwijzingen.
+
+217
+00:08:16,600 --> 00:08:18,640
+Zij kunnen u waarschijnlijk in contact brengen met mensen in
+
+218
+00:08:18,640 --> 00:08:21,010
+de branche die u nog niet kent.
+
+219
+00:08:21,010 --> 00:08:23,410
+U moet gaan naar waar uw klanten zijn.
+
+220
+00:08:23,410 --> 00:08:25,600
+Er kunnen conferenties, beurzen,
+
+221
+00:08:25,600 --> 00:08:28,210
+en zelfs branchebijeenkomsten zijn waar u veel mensen tegelijk kunt
+
+222
+00:08:28,210 --> 00:08:31,285
+vinden om te interviewen.
+
+223
+00:08:31,285 --> 00:08:33,220
+De beursvloer zelf is misschien
+
+224
+00:08:33,220 --> 00:08:35,245
+niet de beste plek om een interview af te nemen,
+
+225
+00:08:35,245 --> 00:08:36,730
+maar u kunt wel een afspraak maken voor
+
+226
+00:08:36,730 --> 00:08:39,115
+een één-op-één interview op een later tijdstip.
+
+227
+00:08:39,115 --> 00:08:43,314
+Als u een consumenten- of B2C-bedrijf begint,
+
+228
+00:08:43,314 --> 00:08:45,280
+zijn er waarschijnlijk veel plaatsen bij u in de buurt
+
+229
+00:08:45,280 --> 00:08:47,770
+waar u potentiële klanten kunt vinden.
+
+230
+00:08:47,770 --> 00:08:50,755
+U wilt misschien een zogenaamde hinderlaag opzetten voor vreemden.
+
+231
+00:08:50,755 --> 00:08:52,720
+Dat houdt in dat u mensen benadert als ze in
+
+232
+00:08:52,720 --> 00:08:56,065
+situaties zijn die erop wijzen dat ze klanten zouden kunnen zijn.
+
+233
+00:08:56,065 --> 00:08:57,670
+Dit kan bijvoorbeeld inhouden dat u zich
+
+234
+00:08:57,670 --> 00:08:58,990
+voorstelt terwijl u in de rij staat
+
+235
+00:08:58,990 --> 00:09:00,370
+in de coffeeshop en
+
+236
+00:09:00,370 --> 00:09:02,020
+een paar minuten van hun tijd vraagt.
+
+237
+00:09:02,020 --> 00:09:04,300
+Het is misschien beter om uzelf aan mensen voor te stellen
+
+238
+00:09:04,300 --> 00:09:06,580
+als ze op de parkeerplaats van een bouwmarkt staan,
+
+239
+00:09:06,580 --> 00:09:08,830
+of zelfs als ze in de winkel naar
+
+240
+00:09:08,830 --> 00:09:11,665
+de producten van uw concurrenten in de schappen kijken.
+
+241
+00:09:11,665 --> 00:09:13,780
+U zult verbaasd zijn hoe behulpzaam
+
+242
+00:09:13,780 --> 00:09:16,345
+sommige mensen zullen zijn als u ze om advies vraagt.
+
+243
+00:09:16,345 --> 00:09:19,375
+Wat mensen niet leuk vinden is een ongevraagd verkooppraatje,
+
+244
+00:09:19,375 --> 00:09:21,835
+dus vergeet niet dat u nog niets probeert te verkopen.
+
+245
+00:09:21,835 --> 00:09:23,890
+Vraag alleen om hun advies
+
+246
+00:09:23,890 --> 00:09:25,360
+en de kans is groter dat ze met u willen praten.
+
+247
+00:09:25,360 --> 00:09:27,160
+Als u een student bent,
+
+248
+00:09:27,160 --> 00:09:28,765
+zoals iedereen die deze cursus volgt zeker is,
+
+249
+00:09:28,765 --> 00:09:31,180
+hebt u nog een extra troef die u kunt uitspelen.
+
+250
+00:09:31,180 --> 00:09:33,085
+Laat ze weten dat u een student bent
+
+251
+00:09:33,085 --> 00:09:34,420
+die aan een project voor de klas werkt.
+
+252
+00:09:34,420 --> 00:09:35,830
+Mensen geven graag advies aan studenten.
+
+253
+00:09:35,830 --> 00:09:38,380
+Gebruik de netwerken die u tot uw beschikking hebt om potentiële gesprekspartners te vinden,
+
+254
+00:09:38,380 --> 00:09:40,810
+inclusief het alumninetwerk van uw school,
+
+255
+00:09:40,810 --> 00:09:42,805
+als u een student of een alumnus bent.
+
+256
+00:09:42,805 --> 00:09:44,815
+LinkedIn, Facebook en andere sociale media
+
+257
+00:09:44,815 --> 00:09:47,005
+groepen kunnen ook voor u werken.
+
+258
+00:09:47,005 --> 00:09:49,510
+Als u een B2B-bedrijf lanceert
+
+259
+00:09:49,510 --> 00:09:51,010
+en u moet met leidinggevenden praten,
+
+260
+00:09:51,010 --> 00:09:53,200
+krijgt u waarschijnlijk te maken met
+
+261
+00:09:53,200 --> 00:09:54,925
+poortwachters binnen veel bedrijven.
+
+262
+00:09:54,925 --> 00:09:56,410
+De poortwachter kan een executive assistant zijn
+
+263
+00:09:56,410 --> 00:09:58,630
+of een planner voor de CEO of een afdelingshoofd.
+
+264
+00:09:58,630 --> 00:10:01,150
+Vraag die persoon om u in contact te brengen met de mensen die
+
+265
+00:10:01,150 --> 00:10:03,970
+verantwoordelijk zijn voor verschillende functionele
+
+266
+00:10:03,970 --> 00:10:06,700
+gebieden binnen het bedrijf,
+
+267
+00:10:06,700 --> 00:10:08,350
+als u nog niet weet wie dat zijn.
+
+268
+00:10:08,350 --> 00:10:09,625
+De kans is groter dat u uw telefoontjes terug krijgt als
+
+269
+00:10:09,625 --> 00:10:11,575
+u kunt zeggen dat de executive assistant u heeft doorverwezen.
+
+270
+00:10:11,575 --> 00:10:14,110
+Nou, hier is nog een suggestie voor u.
+
+271
+00:10:14,110 --> 00:10:16,960
+Het is zeer waarschijnlijk dat sommige mensen die u wilt
+
+272
+00:10:16,960 --> 00:10:19,255
+interviewen, u
+
+273
+00:10:19,255 --> 00:10:21,550
+horen voordat ze akkoord gaan met een ontmoeting.
+
+274
+00:10:21,550 --> 00:10:23,020
+Ze zullen me opzoeken op LinkedIn,
+
+275
+00:10:23,020 --> 00:10:25,000
+dus zorg ervoor dat uw profiel actueel is en
+
+276
+00:10:25,000 --> 00:10:26,784
+zegt wat u wilt over uw startup.
+
+277
+00:10:26,784 --> 00:10:28,630
+Daar zullen ze het echter niet bij laten.
+
+278
+00:10:28,630 --> 00:10:30,895
+Ze zullen uw bedrijfswebsite willen bekijken.
+
+279
+00:10:30,895 --> 00:10:32,425
+Dat is een goede reden om in ieder geval een
+
+280
+00:10:32,425 --> 00:10:34,810
+professioneel uitziende website of
+
+281
+00:10:34,810 --> 00:10:36,220
+landingspagina op te zetten.
+
+282
+00:10:36,220 --> 00:10:38,020
+Geef ze de URL zodat ze hem kunnen vinden.
+
+283
+00:10:38,020 --> 00:10:40,090
+Het hoeft niet te veel te zeggen,
+
+284
+00:10:40,090 --> 00:10:42,835
+maar het moet genoeg zijn om ze te laten zien dat u legitiem bent.
+
+285
+00:10:42,835 --> 00:10:44,560
+Als u eenmaal in een gesprek zit,
+
+286
+00:10:44,560 --> 00:10:47,365
+welke vragen moet u dan stellen?
+
+287
+00:10:47,365 --> 00:10:49,240
+U wilt er zeker van zijn dat
+
+288
+00:10:49,240 --> 00:10:50,845
+de feedback die u krijgt waardevol is,
+
+289
+00:10:50,845 --> 00:10:51,820
+iets waar u iets mee kunt doen.
+
+290
+00:10:51,820 --> 00:10:53,340
+Wat vindt u van mijn product is
+
+291
+00:10:53,340 --> 00:10:54,890
+geen vraag waarmee u moet beginnen.
+
+292
+00:10:54,890 --> 00:10:56,780
+De enige die erger is,
+
+293
+00:10:56,780 --> 00:10:58,595
+wat vindt u van mijn product, mam?
+
+294
+00:10:58,595 --> 00:11:00,175
+Begin met het beschrijven van het doel
+
+295
+00:11:00,175 --> 00:11:03,325
+van de vergadering of het interview,
+
+296
+00:11:03,325 --> 00:11:05,350
+en vraag hen om hun eigen woorden
+
+297
+00:11:05,350 --> 00:11:06,700
+te gebruiken om het probleem te beschrijven waarin u geïnteresseerd bent.
+
+298
+00:11:06,700 --> 00:11:08,680
+U ontdekt misschien dat er
+
+299
+00:11:08,680 --> 00:11:10,990
+een verwant probleem is waar u niet aan gedacht had.
+
+300
+00:11:10,990 --> 00:11:12,310
+Hier volgen enkele voorbeelden van open vragen.
+
+301
+00:11:12,310 --> 00:11:14,740
+Hoe beïnvloedt het probleem u of uw bedrijf?
+
+302
+00:11:14,740 --> 00:11:18,205
+Het antwoord op deze vraag kan u veel vertellen over
+
+303
+00:11:18,205 --> 00:11:21,295
+hoe belangrijk ze het vinden om een oplossing te vinden,
+
+304
+00:11:21,295 --> 00:11:23,560
+en hoeveel ze bereid zijn te betalen om het op te lossen.
+
+305
+00:11:23,560 --> 00:11:25,945
+Hoe vaak of wanneer heeft u het probleem?
+
+306
+00:11:25,945 --> 00:11:28,585
+Dit zal u enig inzicht geven in
+
+307
+00:11:28,585 --> 00:11:31,825
+wanneer en waar u ze
+
+308
+00:11:31,825 --> 00:11:33,415
+moet bereiken via uw marketingkanalen, zodat
+
+309
+00:11:33,415 --> 00:11:34,990
+u ze te pakken kunt krijgen wanneer ze klaar zijn om te kopen.
+
+310
+00:11:34,990 --> 00:11:36,940
+Hoe zou u deze oplossing
+
+311
+00:11:36,940 --> 00:11:39,790
+vergelijken
+
+312
+00:11:39,790 --> 00:11:41,980
+met andere potentiële oplossingen?
+
+313
+00:11:41,980 --> 00:11:43,570
+Dit zal u een goed idee geven over hoe u uw product
+
+314
+00:11:43,570 --> 00:11:45,610
+differentieert
+
+315
+00:11:45,610 --> 00:11:46,870
+van de producten van uw concurrenten.
+
+316
+00:11:46,870 --> 00:11:49,105
+Hoe belangrijk is het probleem?
+
+317
+00:11:49,105 --> 00:11:51,685
+Hoeveel kost het probleem uw bedrijf,
+
+318
+00:11:51,685 --> 00:11:54,145
+en hoeveel heeft u begroot voor het vinden van een oplossing?
+
+319
+00:11:54,145 --> 00:11:57,160
+Deze vragen helpen u
+
+320
+00:11:57,160 --> 00:11:58,510
+beginnen met het maken van prijsbeslissingen.
+
+321
+00:11:58,510 --> 00:12:00,655
+Welke functies zijn nodig
+
+322
+00:12:00,655 --> 00:12:02,650
+om de oplossing voor u te laten werken?
+
+323
+00:12:02,650 --> 00:12:04,345
+Het antwoord hierop helpt u te bepalen wat
+
+324
+00:12:04,345 --> 00:12:06,550
+u wel en niet in uw MVP moet hebben,
+
+325
+00:12:06,550 --> 00:12:08,905
+en in versie 1.0 van uw product.
+
+326
+00:12:08,905 --> 00:12:12,005
+Waar en hoe zou u verwachten dat
+
+327
+00:12:12,005 --> 00:12:14,490
+de oplossing voor dit probleem
+
+328
+00:12:14,490 --> 00:12:16,470
+aankoopt?
+
+329
+00:12:16,470 --> 00:12:17,670
+Dit zal u helpen bij het uitzoeken van
+
+330
+00:12:17,670 --> 00:12:18,870
+de verkoopkanalen die u moet
+
+331
+00:12:18,870 --> 00:12:20,565
+gebruiken en het verdienmodel
+
+332
+00:12:20,565 --> 00:12:22,595
+dat het meest acceptabel zou zijn.
+
+333
+00:12:22,595 --> 00:12:25,645
+Wie zou er betrokken moeten zijn bij de aankoopbeslissing?
+
+334
+00:12:25,645 --> 00:12:27,340
+Dit zal u vertellen hoe complex
+
+335
+00:12:27,340 --> 00:12:29,200
+uw verkoopproces waarschijnlijk zal zijn,
+
+336
+00:12:29,200 --> 00:12:32,650
+en of uw eindgebruiker wel echt uw klant is.
+
+337
+00:12:32,650 --> 00:12:34,810
+Wat had ik u nog meer moeten vragen?
+
+338
+00:12:34,810 --> 00:12:36,250
+Deze vraag kan belangrijke
+
+339
+00:12:36,250 --> 00:12:37,840
+kwesties aan het licht brengen waar u
+
+340
+00:12:37,840 --> 00:12:39,340
+nog
+
+341
+00:12:39,340 --> 00:12:41,140
+niet aan gedacht hebt en die zowel tot
+
+342
+00:12:41,140 --> 00:12:44,320
+problemen als kansen kunnen leiden.
+
+343
+00:12:44,320 --> 00:12:46,480
+Het zal u ook helpen bij het plannen van uw volgende interview.
+
+344
+00:12:46,480 --> 00:12:47,950
+Hier volgt wat advies over hoe u
+
+345
+00:12:47,950 --> 00:12:50,965
+het meeste uit uw sollicitatiegesprekken kunt halen.
+
+346
+00:12:50,965 --> 00:12:52,360
+Eerst zijn persoonlijke, één-op-één gesprekken het beste.
+
+347
+00:12:52,360 --> 00:12:54,370
+Virtuele gesprekken zijn beter dan
+
+348
+00:12:54,370 --> 00:12:56,170
+niets en we weten nu allemaal hoe we die moeten voeren.
+
+349
+00:12:56,170 --> 00:12:58,945
+Het is nog steeds moeilijk om
+
+350
+00:12:58,945 --> 00:13:01,390
+de lichaamstaal van de klant via de webcam te lezen.
+
+351
+00:13:01,390 --> 00:13:04,120
+Groepsvergaderingen kunnen een probleem zijn.
+
+352
+00:13:04,120 --> 00:13:05,830
+Ze maken het te gemakkelijk voor één persoon om het gesprek te domineren
+
+353
+00:13:05,830 --> 00:13:08,065
+terwijl alle anderen
+
+354
+00:13:08,065 --> 00:13:10,630
+knikken en instemmen met wat de leider heeft gezegd.
+
+355
+00:13:10,630 --> 00:13:13,585
+Dit is vooral waar als er mensen in de groep zitten die
+
+356
+00:13:13,585 --> 00:13:16,150
+voor hetzelfde bedrijf werken en één van hen de baas is.
+
+357
+00:13:16,150 --> 00:13:18,445
+Stel open vragen en vraag ze
+
+358
+00:13:18,445 --> 00:13:20,200
+verhalen te vertellen over hun ervaringen.
+
+359
+00:13:20,200 --> 00:13:21,760
+Hun antwoorden geven u
+
+360
+00:13:21,760 --> 00:13:24,205
+meer informatie dan wat u
+
+361
+00:13:24,205 --> 00:13:27,265
+met een snel ja of nee had kunnen krijgen.
+
+362
+00:13:27,265 --> 00:13:29,020
+Luister aandachtig en observeer hun lichaamstaal.
+
+363
+00:13:29,020 --> 00:13:30,640
+Als het mogelijk is, kan het
+
+364
+00:13:30,640 --> 00:13:31,990
+helpen om iemand bij u te hebben die
+
+365
+00:13:31,990 --> 00:13:34,765
+notities maakt, zodat u
+
+366
+00:13:34,765 --> 00:13:38,170
+geconcentreerd
+
+367
+00:13:38,170 --> 00:13:40,000
+blijft op uw interactie met de klant.
+
+368
+00:13:40,000 --> 00:13:43,445
+Bedenk dat klantontdekking geen verkoop is.
+
+369
+00:13:43,445 --> 00:13:45,675
+Beschrijf uw oplossing niet te
+
+370
+00:13:45,675 --> 00:13:47,760
+kort en maak van de vergadering geen verkooppraatje.
+
+371
+00:13:47,760 --> 00:13:50,550
+Neem aan het einde van de vergadering
+
+372
+00:13:50,550 --> 00:13:53,390
+in gedachten om te vragen of er nog iets is
+
+373
+00:13:53,390 --> 00:13:55,420
+dat ze willen delen waar u nog niet naar gevraagd hebt,
+
+374
+00:13:55,420 --> 00:13:57,835
+en kijk of ze u naar iemand anders kunnen doorverwijzen.
+
+375
+00:13:57,835 --> 00:13:59,110
+Ik wil nog iets zeggen
+
+376
+00:13:59,110 --> 00:14:01,240
+over uw minimum viable product of MVP.
+
+377
+00:14:01,240 --> 00:14:03,445
+Zoals ik al eerder heb gezegd,
+
+378
+00:14:03,445 --> 00:14:07,090
+is het de eenvoudigste en meest basale versie
+
+379
+00:14:07,090 --> 00:14:08,680
+van het product of de dienst die u kunt leveren.
+
+380
+00:14:08,680 --> 00:14:10,975
+Het doel is om genoeg waarde aan klanten te laten zien
+
+381
+00:14:10,975 --> 00:14:13,330
+zodat ze kunnen beslissen of ze
+
+382
+00:14:13,330 --> 00:14:14,950
+het wel of niet willen gebruiken en er hopelijk voor willen betalen.
+
+383
+00:14:14,950 --> 00:14:17,185
+Het is een manier om in een vroeg stadium feedback te krijgen van
+
+384
+00:14:17,185 --> 00:14:19,270
+klanten om u te begeleiden bij
+
+385
+00:14:19,270 --> 00:14:20,530
+de ontwikkeling van uw toekomstige producten.
+
+386
+00:14:20,530 --> 00:14:22,120
+Het is misschien helemaal geen product.
+
+387
+00:14:22,120 --> 00:14:23,500
+Het minimaal haalbare product voor
+
+388
+00:14:23,500 --> 00:14:25,795
+Dropbox was een video die mensen
+
+389
+00:14:25,795 --> 00:14:29,050
+konden bekijken en een knop waarop ze
+
+390
+00:14:29,050 --> 00:14:31,870
+klikten om aan te geven dat ze geïnteresseerd waren.
+
+391
+00:14:31,870 --> 00:14:33,820
+Terug, presenteer uw oplossing pas als u
+
+392
+00:14:33,820 --> 00:14:36,010
+begrijpt welke oplossing ze echt nodig hebben.
+
+393
+00:14:36,010 --> 00:14:38,500
+Als u eenmaal op dat punt bent,
+
+394
+00:14:38,500 --> 00:14:41,260
+kan het waardevol zijn om uw MVP
+
+395
+00:14:41,260 --> 00:14:44,695
+te gebruiken tijdens de klantontdekking om
+
+396
+00:14:44,695 --> 00:14:47,679
+de oplossing die u aan het bouwen bent te demonstreren en om de klanten
+
+397
+00:14:47,679 --> 00:14:49,390
+feedback te laten geven over wat voor hen werkt en wat niet.
+
+398
+00:14:49,390 --> 00:14:51,760
+Als een klant eenmaal begint te communiceren met uw MVP,
+
+399
+00:14:51,760 --> 00:14:53,830
+kan het moeilijk zijn om ze weer
+
+400
+00:14:53,830 --> 00:14:55,495
+te laten focussen op het probleem zelf.
+
+401
+00:14:55,495 --> 00:14:57,475
+Vertel de klant dat u wilt dat ze
+
+402
+00:14:57,475 --> 00:15:00,145
+eerlijke feedback geven.
+
+403
+00:15:00,145 --> 00:15:02,335
+Het is niet nodig dat ze beleefd zijn.
+
+404
+00:15:02,335 --> 00:15:04,150
+Als ze u vertellen dat ze uw product goed vinden,
+
+405
+00:15:04,150 --> 00:15:06,310
+neem dan niet zomaar aan dat ze bereid zijn het te kopen.
+
+406
+00:15:06,310 --> 00:15:08,200
+Er is een groot verschil tussen een product goed vinden en bereid zijn ervoor te betalen.
+
+407
+00:15:08,200 --> 00:15:10,030
+Alleen als u er vrij zeker van bent
+
+408
+00:15:10,030 --> 00:15:11,380
+dat uw oplossing aan hun behoeften voldoet,
+
+409
+00:15:11,380 --> 00:15:12,940
+moet u ze vragen of het iets is
+
+410
+00:15:12,940 --> 00:15:16,480
+waar ze bereid zijn voor te betalen.
+
+411
+00:15:16,480 --> 00:15:19,150
+Als ze nee zeggen, zorg er dan voor dat u begrijpt waarom niet.
+
+412
+00:15:19,150 --> 00:15:20,950
+Als ze ja zeggen, bent u nog niet klaar,
+
+413
+00:15:20,950 --> 00:15:23,110
+dan moet u vragen door welk proces ze
+
+414
+00:15:23,110 --> 00:15:25,914
+moeten gaan om de aankoop goedgekeurd te krijgen,
+
+415
+00:15:25,914 --> 00:15:29,120
+welk prijs- en verdienmodel acceptabel zou zijn,
+
+416
+00:15:29,120 --> 00:15:31,515
+en welke kanalen zinvol voor ze zouden zijn.
+
+417
+00:15:31,515 --> 00:15:32,820
+Als u met verschillende klanten hebt gesproken,
+
+418
+00:15:32,820 --> 00:15:34,065
+ziet u een aantal patronen
+
+419
+00:15:34,065 --> 00:15:36,570
+in de antwoorden die u krijgt.
+
+420
+00:15:36,570 --> 00:15:37,980
+Dat is goed. Dat is waar u op hoopt.
+
+421
+00:15:37,980 --> 00:15:41,195
+Zorg er alleen wel voor dat u genoeg klanten hebt gesproken om een solide conclusie te trekken.
+
+422
+00:15:41,195 --> 00:15:44,395
+Probeer minstens 5-10 klanten te interviewen,
+
+423
+00:15:44,395 --> 00:15:45,955
+beoordel dan wat u hebt geleerd.
+
+424
+00:15:45,955 --> 00:15:47,770
+Gebruik kwantificeerbare meetgegevens om te zien of u een consensus bereikt.
+
+425
+00:15:47,770 --> 00:15:49,570
+Als de duidelijke meerderheid van de mensen met wie u praat
+
+426
+00:15:49,570 --> 00:15:51,940
+een van uw belangrijkste veronderstellingen bevestigt,
+
+427
+00:15:51,940 --> 00:15:54,294
+markeer deze dan als waar en begin met het testen van andere.
+
+428
+00:15:54,294 --> 00:15:57,280
+Als een duidelijke meerderheid een van uw veronderstellingen
+
+429
+00:15:57,280 --> 00:15:58,870
+ontkracht,
+
+430
+00:15:58,870 --> 00:16:00,669
+vraag uzelf dan af welke veranderingen u in uw model
+
+431
+00:16:00,669 --> 00:16:02,530
+moet aanbrengen voordat u verder gaat.
+
+432
+00:16:02,530 --> 00:16:04,765
+Als u ergens in het midden zit,
+
+433
+00:16:04,765 --> 00:16:06,535
+verfijn dan uw vragen met wat u geleerd hebt en ga met nog 5-10 klanten praten.
+
+434
+00:16:06,535 --> 00:16:08,170
+Als u een tijdje klanten hebt geïnterviewd,
+
+435
+00:16:08,170 --> 00:16:11,275
+zou u in staat moeten zijn om te bepalen
+
+436
+00:16:11,275 --> 00:16:14,110
+wie uw early adopters zullen zijn.
+
+437
+00:16:14,110 --> 00:16:15,895
+Als u merkt dat meer dan de helft van de mensen met wie u
+
+438
+00:16:15,895 --> 00:16:18,070
+praat potentiële early adopters zijn,
+
+439
+00:16:18,070 --> 00:16:20,290
+weet u dat u op de goede weg bent.
+
+440
+00:16:20,290 --> 00:16:22,480
+U zult waarschijnlijk minstens 20 of 30 klanten
+
+441
+00:16:22,480 --> 00:16:24,460
+interviewen voordat u op dit punt komt.
+
+442
+00:16:24,460 --> 00:16:26,080
+Hier is een boek dat ik aanbeveel om u te helpen
+
+443
+00:16:26,080 --> 00:16:29,365
+begrijpen hoe u
+
+444
+00:16:29,365 --> 00:16:32,230
+goede resultaten
+
+445
+00:16:32,230 --> 00:16:33,790
+krijgt
+
+446
+00:16:33,790 --> 00:16:35,440
+uit uw klantonderzoeksinterviews.
+
+447
+00:16:35,440 --> 00:16:38,620
+Het heet Talking to Humans van Gift Constable.
+
+448
+00:16:38,620 --> 00:16:40,720
+De klanten van vroege toepassers
+
+449
+00:16:40,720 --> 00:16:43,760
+zullen in onze volgende les centraal staan.

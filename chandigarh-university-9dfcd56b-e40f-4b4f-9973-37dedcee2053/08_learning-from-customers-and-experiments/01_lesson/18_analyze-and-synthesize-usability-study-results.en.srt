@@ -1,0 +1,166 @@
+1
+00:00:01,250 --> 00:00:02,420
+Welcome back.
+
+2
+00:00:02,420 --> 00:00:06,130
+We're making our way through
+the steps in a UX research study.
+
+3
+00:00:06,130 --> 00:00:11,260
+So far, we've covered the first two steps:
+plan the study and conduct the research.
+
+4
+00:00:11,260 --> 00:00:15,000
+Now, it's time to move to step
+three of a UX research study:
+
+5
+00:00:15,000 --> 00:00:20,190
+analyze and synthesize the data you
+gathered during your usability study.
+
+6
+00:00:20,190 --> 00:00:21,910
+Let's start our review.
+
+7
+00:00:21,910 --> 00:00:24,860
+Now that you've carefully planned
+your UX research study and
+
+8
+00:00:24,860 --> 00:00:28,945
+conducted the research with participants,
+you're ready to turn your observations
+
+9
+00:00:28,945 --> 00:00:31,830
+from the research into
+actionable insights.
+
+10
+00:00:31,830 --> 00:00:35,749
+Remember, an insight is an observation
+that helps you understand the user or
+
+11
+00:00:35,749 --> 00:00:37,630
+their needs from a new perspective.
+
+12
+00:00:38,670 --> 00:00:41,750
+Insights help explain what data means and
+what to do with it.
+
+13
+00:00:42,940 --> 00:00:43,960
+In just four steps,
+
+14
+00:00:43,960 --> 00:00:48,400
+we can turn the observations from our
+research into actionable insights.
+
+15
+00:00:48,400 --> 00:00:53,200
+First, we gather all of the data from
+our usability study in one place.
+
+16
+00:00:53,200 --> 00:00:55,231
+This includes every note
+and scribble you and
+
+17
+00:00:55,231 --> 00:00:57,170
+the other observers took
+during the study.
+
+18
+00:00:58,580 --> 00:01:03,660
+Second, we organize the data.
+How you organize it is up to you.
+
+19
+00:01:03,660 --> 00:01:07,740
+Two methods we explored were affinity
+diagramming and spreadsheet note-taking.
+
+20
+00:01:08,750 --> 00:01:12,200
+Whatever method you choose,
+be consistent throughout the study.
+
+21
+00:01:12,200 --> 00:01:14,300
+Third, we find themes in the data.
+
+22
+00:01:15,310 --> 00:01:18,517
+One of the key goals of user
+research is to identify themes or
+
+23
+00:01:18,517 --> 00:01:21,960
+patterns that are common
+across participants.
+
+24
+00:01:21,960 --> 00:01:23,418
+Once you recognize the themes,
+
+25
+00:01:23,418 --> 00:01:26,280
+it's easier to turn the feedback
+into something actionable.
+
+26
+00:01:27,370 --> 00:01:31,200
+And finally, we create a list
+of insights based on the themes.
+
+27
+00:01:31,200 --> 00:01:33,158
+Strong insights are grounded
+in real data and
+
+28
+00:01:33,158 --> 00:01:36,870
+answer the research questions
+that were laid out in your plan.
+
+29
+00:01:36,870 --> 00:01:40,550
+Insights should be easy to understand and
+increase empathy for the user experience.
+
+30
+00:01:41,650 --> 00:01:43,876
+And the best insights
+inspire direct action and
+
+31
+00:01:43,876 --> 00:01:45,790
+help the design team improve the product.
+
+32
+00:01:47,000 --> 00:01:49,634
+Now that you have a list of
+insights from your usability study,
+
+33
+00:01:49,634 --> 00:01:52,570
+you're ready to make
+improvements to your design.
+
+34
+00:01:52,570 --> 00:01:54,500
+That's what we'll cover in the next video:
+
+35
+00:01:54,500 --> 00:01:57,150
+Iterating on your high-fidelity
+designs. Meet you there.

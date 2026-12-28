@@ -1,0 +1,203 @@
+1
+00:00:01,240 --> 00:00:02,320
+Selamat datang kembali.
+
+2
+00:00:02,320 --> 00:00:06,440
+Saya Michael dan Anda mungkin ingat saya dari kursus pertama program.
+
+3
+00:00:06,440 --> 00:00:09,510
+Dalam video ini, saya akan membantu instruktur Anda,
+
+4
+00:00:09,510 --> 00:00:14,140
+Jason dengan menyajikan langkah-langkah selanjutnya untuk memproses data dari studi kegunaan.
+
+5
+00:00:14,140 --> 00:00:18,667
+Anda sekarang telah belajar bagaimana mengumpulkan semua data dari penelitian Anda di satu tempat
+
+6
+00:00:18,667 --> 00:00:22,340
+dan mengaturnya sehingga mudah dimengerti.
+
+7
+00:00:22,340 --> 00:00:24,934
+Sekarang saatnya menemukan tema dalam data itu.
+
+8
+00:00:24,934 --> 00:00:28,840
+Untuk melakukan ini kita akan bertanya pada diri kita sendiri dua pertanyaan kunci.
+
+9
+00:00:28,840 --> 00:00:32,997
+Pola umum apa yang telah Anda identifikasi dalam data yang telah Anda kumpulkan
+
+10
+00:00:32,997 --> 00:00:35,551
+dan apa yang mereka katakan tentang desain produk?
+
+11
+00:00:36,740 --> 00:00:38,340
+Untuk mengidentifikasi tema?
+
+12
+00:00:38,340 --> 00:00:41,840
+Tempat terbaik untuk memulai adalah dengan diagram afinitas Anda.
+
+13
+00:00:41,840 --> 00:00:46,398
+Seperti yang telah kita bahas dalam diagram minat video sebelumnya, bantu Anda mengatur
+
+14
+00:00:46,398 --> 00:00:51,740
+data dari spreadsheet pengambilan catatan ke dalam pengelompokan atau pola yang luas.
+
+15
+00:00:51,740 --> 00:00:56,840
+Kami menggunakan catatan tempel warna-warni untuk membuat representasi visual dari pola-pola ini.
+
+16
+00:00:56,840 --> 00:01:01,495
+Setelah membuat diagram afinitas Anda, luangkan waktu untuk mengamati
+
+17
+00:01:01,495 --> 00:01:04,769
+catatan tempel mana yang telah dikelompokkan bersama ke dalam kategori.
+
+18
+00:01:04,769 --> 00:01:09,588
+Area diagram afinitas dengan beberapa catatan tempel biasanya
+
+19
+00:01:09,588 --> 00:01:12,761
+mewakili pola dan kemudian setiap pola menjadi tema.
+
+20
+00:01:14,140 --> 00:01:19,068
+Mari kita periksa diagram afinitas aplikasi dog walker yang dibuat dari studi kegunaan kami
+
+21
+00:01:19,068 --> 00:01:22,060
+, ada lima peserta yang bergabung dengan penelitian ini.
+
+22
+00:01:22,060 --> 00:01:27,440
+Jadi mencari pengelompokan tiga hingga lima catatan tempel adalah tempat yang baik untuk memulai.
+
+23
+00:01:27,440 --> 00:01:30,231
+Ada tiga catatan tempel di bagian penjadwal
+
+24
+00:01:30,231 --> 00:01:32,240
+an di sisi kiri peta.
+
+25
+00:01:32,240 --> 00:01:37,535
+Ini terkait dengan pemesanan, dog walker berulang, atau beberapa sesi.
+
+26
+00:01:37,535 --> 00:01:41,140
+Berdasarkan ini kami telah mengidentifikasi pola pertama kami.
+
+27
+00:01:41,140 --> 00:01:42,215
+Mari kita lanjutkan.
+
+28
+00:01:42,215 --> 00:01:45,819
+Sekarang kita akan memeriksa diagram afinitas untuk pemesanan
+
+29
+00:01:45,819 --> 00:01:51,040
+dan memeriksa tugas terkait di sudut kanan atas peta afinitas.
+
+30
+00:01:51,040 --> 00:01:55,162
+Tugas-tugas ini berada di akhir alur penggunaan dan di sana kami memiliki kelompok lain yang
+
+31
+00:01:55,162 --> 00:02:00,540
+terdiri dari empat catatan tempel terkait dengan frustrasi karena tidak ada halaman konfirmasi.
+
+32
+00:02:00,540 --> 00:02:03,237
+Jadi sekarang kita memiliki dua pola yang jelas,
+
+33
+00:02:03,237 --> 00:02:06,370
+bagaimana kita mengubah informasi ini menjadi tema?
+
+34
+00:02:06,370 --> 00:02:11,124
+Kita perlu memikirkan apa yang pola-pola ini memberitahu kita tentang desain produk.
+
+35
+00:02:11,124 --> 00:02:16,030
+Mulailah dengan mengambil data dari pola dan kemudian mengembangkannya.
+
+36
+00:02:16,030 --> 00:02:20,730
+Menghubungkan pola dengan pengalaman pengguna adalah cara terbaik untuk melakukan ini.
+
+37
+00:02:20,730 --> 00:02:26,540
+Misalnya, pola pertama adalah dapat memesan dog walker berulang kali.
+
+38
+00:02:26,540 --> 00:02:28,340
+Jadi tema kita mungkin.
+
+39
+00:02:28,340 --> 00:02:32,875
+Sebagian besar peserta merasa bahwa dapat membuat pemesanan yang terjadi kembali akan memberi
+
+40
+00:02:32,875 --> 00:02:34,551
+mereka lebih banyak opsi di aplikasi.
+
+41
+00:02:35,810 --> 00:02:37,340
+Mari kita coba yang lain.
+
+42
+00:02:37,340 --> 00:02:41,618
+Pola kedua yang diamati untuk empat dari lima peserta
+
+43
+00:02:41,618 --> 00:02:45,761
+terkejut tidak ada halaman konfirmasi sebelum menyelesaikan checkout.
+
+44
+00:02:46,840 --> 00:02:48,840
+Jadi tema utama kita mungkin.
+
+45
+00:02:48,840 --> 00:02:51,574
+Sebagian besar peserta ingin mengkonfirmasi detail untuk
+
+46
+00:02:51,574 --> 00:02:54,740
+sesi jalan-jalan dengan anjingnya sebelum memesan.
+
+47
+00:02:54,740 --> 00:02:58,361
+Berkat data kami yang diatur dalam diagram afinitas
+
+48
+00:02:58,361 --> 00:03:00,840
+, kami dapat dengan cepat mengidentifikasi tema.
+
+49
+00:03:00,840 --> 00:03:05,040
+Ini adalah salah satu manfaat besar dari membuat diagram minat.
+
+50
+00:03:05,040 --> 00:03:08,540
+Baiklah sekarang, Anda tahu cara menemukan tema dalam data.
+
+51
+00:03:08,540 --> 00:03:13,360
+Selanjutnya, kita akan belajar bagaimana menghasilkan wawasan berdasarkan tema yang Anda identifikasi

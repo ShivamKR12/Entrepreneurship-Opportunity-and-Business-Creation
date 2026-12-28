@@ -1,0 +1,819 @@
+1
+00:00:07,130 --> 00:00:09,615
+Sinyalleri konuşalım.
+
+2
+00:00:09,615 --> 00:00:11,280
+Gelecek Enstitüsü"nde,
+
+3
+00:00:11,280 --> 00:00:14,235
+sinyalleri toplamak için bir veritabanımız var,
+
+4
+00:00:14,235 --> 00:00:16,500
+ve ayrıca birbirimize
+
+5
+00:00:16,500 --> 00:00:19,190
+sinyallere bağlantılar içeren e-posta gönderiyoruz ve birbirimize soruyoruz,
+
+6
+00:00:19,190 --> 00:00:20,995
+“Hey, bunun hakkında ne düşünüyorsun?
+
+7
+00:00:20,995 --> 00:00:22,805
+Sence bu ne anlama geliyor?”
+
+8
+00:00:24,780 --> 00:00:26,955
+Son zamanlarda hepimizin bahsettiği bazı sinyallere bir göz atalım.
+
+9
+00:00:26,955 --> 00:00:30,590
+Bir numaralı sinyal, Çin
+
+10
+00:00:30,590 --> 00:00:34,280
+gençleri simüle edilmiş bir Mars kolonisine gönderiyor.
+
+11
+00:00:34,280 --> 00:00:36,920
+Çin'in Mangshi şehrinde,
+
+12
+00:00:36,920 --> 00:00:38,690
+iklim ve manzara, dünyadaki
+
+13
+00:00:38,690 --> 00:00:41,750
+en Mars benzeri yerlerden biridir.
+
+14
+00:00:41,750 --> 00:00:43,865
+Bu,
+
+15
+00:00:43,865 --> 00:00:47,570
+Çin'in
+
+16
+00:00:47,570 --> 00:00:50,660
+turist çekeceğini ve hatta
+
+17
+00:00:50,660 --> 00:00:54,320
+insanlığın gerçek Mars gezegenine ulaşmasına yardımcı olacağını umduğu yeni açılan bir Mars simülasyon üssü için mükemmel bir ortam haline getiriyor.
+
+18
+00:00:54,320 --> 00:00:56,060
+Üssün ziyaretçileri,
+
+19
+00:00:56,060 --> 00:00:58,220
+kendilerini
+
+20
+00:00:58,220 --> 00:00:59,900
+çevreye sokma ve
+
+21
+00:01:05,150 --> 00:01:08,500
+yiyecek temini ve güneş enerjisi üretimi için Mars'a patates dikmek gibi gerçek Mars'ta karşılaşabilecekleri sorunları çözmeye çalışma şansına sahip olacaklar.
+
+22
+00:01:08,500 --> 00:01:10,820
+Eğer üs, araştırmacılara
+
+23
+00:01:10,820 --> 00:01:13,695
+deneyleri için Mars'ın bir tahminini
+
+24
+00:01:13,695 --> 00:01:16,490
+sunarken, aynı zamanda halkı ve gençleri
+
+25
+00:01:16,490 --> 00:01:19,535
+uzay araştırmaları konusunda
+
+26
+00:01:19,535 --> 00:01:21,620
+heyecanlandırabilirse,
+
+27
+00:01:21,620 --> 00:01:24,515
+insani bilimlerin uzay yolculuğunun geleceğini şekillendirmede olumlu bir rolü olabilir.
+
+28
+00:01:24,515 --> 00:01:27,115
+Bir fütürist olarak, bu sinyal beni düşündürüyor,
+
+29
+00:01:29,000 --> 00:01:31,040
+çocukların
+
+30
+00:01:31,040 --> 00:01:34,490
+tüm hayatları boyunca dünyada yaşamayı bekleyerek büyüdüğü bir dünyadan, şimdi
+
+31
+00:01:34,490 --> 00:01:37,070
+gerçekçi bir şekilde başka bir gezegende yaşama
+
+32
+00:01:37,070 --> 00:01:40,100
+fırsatını bekleyebilecek ilk nesil gençlere sahip olmaya mı geçiyoruz?
+
+33
+00:01:40,100 --> 00:01:41,540
+Beni meraklandırıyor,
+
+34
+00:01:43,195 --> 00:01:44,805
+o nesil üzerindeki psikolojik etkiler ne olacak?
+
+35
+00:01:44,805 --> 00:01:49,305
+İki numaralı sinyal, 5G bağlantılı akıllı yakalar,
+
+36
+00:01:49,305 --> 00:01:53,900
+ineklerin robotlar tarafından sağılmak istediklerinde seçim yapmasına izin verir.
+
+37
+00:01:53,900 --> 00:01:56,325
+Geleneksel çiftliklerde, çiftçi onları sağmaya
+
+38
+00:01:56,325 --> 00:01:58,625
+karar verdiğinde inekler sağılır.
+
+39
+00:01:58,625 --> 00:01:59,720
+Ancak bu yeni
+
+40
+00:01:59,720 --> 00:02:00,980
+çiftlikte, Birleşik Krallık'ta
+
+41
+00:02:00,980 --> 00:02:02,780
+inekler sorumlu.
+
+42
+00:02:02,780 --> 00:02:05,930
+Burada
+
+43
+00:02:05,930 --> 00:02:09,980
+robotik bir sağım sistemine bağlanan WiFi bağlantılı akıllı yaka takan 50 ineğimiz var.
+
+44
+00:02:09,980 --> 00:02:11,765
+Bir inek sağılmak istediğinde
+
+45
+00:02:11,765 --> 00:02:13,430
+robota gider.
+
+46
+00:02:13,430 --> 00:02:15,170
+Robot hangi ineğin hangisi olduğunu bilir
+
+47
+00:02:15,170 --> 00:02:17,090
+ve sağım için
+
+48
+00:02:18,455 --> 00:02:21,245
+her bir ineğin emziklerine mükemmel şekilde mandallanacak şekilde kendini ayarlayabilir.
+
+49
+00:02:21,245 --> 00:02:23,510
+Sistem ineğe çiğnemek için bir muamele verir
+
+50
+00:02:23,510 --> 00:02:26,045
+ve tam zamanında sağım yapar,
+
+51
+00:02:26,045 --> 00:02:29,360
+bu çiftlikteki inekleri sağımda gecikmeyi
+
+52
+00:02:31,340 --> 00:02:33,335
+izleyebilecek acı ve olası enfeksiyon yaşamaktan kurtarır.
+
+53
+00:02:33,335 --> 00:02:35,150
+Teknoloji şirketi Cisco,
+
+54
+00:02:38,060 --> 00:02:40,130
+5G İnternet'in
+
+55
+00:02:40,130 --> 00:02:42,715
+tarım ve çiftçiliğin geleceğini nasıl dönüştürebileceğini keşfetmek için bu pilot programa liderlik ediyor.
+
+56
+00:02:42,715 --> 00:02:45,345
+Bir fütürist olarak, bu sinyal beni düşündürüyor,
+
+57
+00:02:47,330 --> 00:02:49,940
+İnsanların
+
+58
+00:02:49,940 --> 00:02:52,115
+çiftlikte yetiştirdiğimiz ve evcil hayvan olarak tuttuğumuz tüm türler için kararlar aldığı
+
+59
+00:02:52,115 --> 00:02:54,440
+bir dünyadan, hayvanların
+
+60
+00:02:54,440 --> 00:02:56,330
+robotlar ve İnternet tarafından
+
+61
+00:02:56,330 --> 00:02:59,180
+kendi arzularını ifade etmeleri ve kendi ihtiyaçlarını karşılamaları için güçlendirildiği bir dünyaya mı geçiyoruz?
+
+62
+00:02:59,180 --> 00:03:00,350
+Bu beni meraklandırıyor,
+
+63
+00:03:00,350 --> 00:03:03,155
+bu hayvanlar için daha insancıl bir gelecek olacak mı?
+
+64
+00:03:03,155 --> 00:03:04,729
+Yoksa dezavantajları var mı,
+
+65
+00:03:04,729 --> 00:03:06,955
+bu yüzden hayvanları internete bağlamak?
+
+66
+00:03:06,955 --> 00:03:09,450
+Bu özellik hakkında bizi ne şaşırtacak?
+
+67
+00:03:09,450 --> 00:03:12,205
+Üç numaralı sinyal,
+
+68
+00:03:12,205 --> 00:03:13,775
+yaşlı insanların beyinlerini zedelemek, çalışma
+
+69
+00:03:13,775 --> 00:03:16,640
+hafızalarını güçlendirir.
+
+70
+00:03:16,640 --> 00:03:18,575
+İşte bazı çığır açan bilim.
+
+71
+00:03:18,575 --> 00:03:20,750
+Yeni araştırmalar,
+
+72
+00:03:20,750 --> 00:03:23,675
+yaşlı insanların beyinlerini elektrik akımlarıyla uyarmanın, 20'li yaşlarındaki insanlar
+
+73
+00:03:23,675 --> 00:03:26,240
+kadar
+
+74
+00:03:26,240 --> 00:03:29,530
+hafıza testinde de performans göstermelerini sağladığını gösteriyor.
+
+75
+00:03:31,310 --> 00:03:33,230
+Araştırmacıların, insan hafızası söz
+
+76
+00:03:36,200 --> 00:03:39,290
+konusu olduğunda zamanın ellerini geri çevirmenin invaziv olmayan bir yolunu bulmuş olabileceğinin bir işareti olarak selamlanıyor.
+
+77
+00:03:39,290 --> 00:03:41,120
+Araştırma,
+
+78
+00:03:41,120 --> 00:03:43,610
+70'li yaşlarında
+
+79
+00:03:43,610 --> 00:03:46,580
+bilişsel yeteneklerinde zaten önemli düşüşler yaşamış olan denekleri 20'li
+
+80
+00:03:46,580 --> 00:03:48,700
+yaşlarındaki deneklerle karşılaştırdı.
+
+81
+00:03:48,700 --> 00:03:50,585
+Yaşlı yetişkinler,
+
+82
+00:03:53,240 --> 00:03:55,460
+kafa derisi elektrotları yoluyla verilen ve
+
+83
+00:03:55,460 --> 00:03:58,220
+bireysel beyin devrelerine kişiselleştirilmiş 25 dakikalık hafif stimülasyon aldıklarında,
+
+84
+00:04:00,020 --> 00:04:02,285
+iki grup arasındaki çalışma belleğindeki fark ortadan kalktı.
+
+85
+00:04:02,285 --> 00:04:05,075
+Hafıza artışı tam bir saat sürdü.
+
+86
+00:04:05,075 --> 00:04:07,260
+Deneyin sona erdiği nokta,
+
+87
+00:04:07,260 --> 00:04:10,070
+desteğin daha da uzun sürmesi mümkündür.
+
+88
+00:04:10,070 --> 00:04:11,870
+Araştırmanın arkasındaki araştırma ekibi,
+
+89
+00:04:11,870 --> 00:04:13,880
+keşfin bir gün
+
+90
+00:04:15,920 --> 00:04:18,450
+dünyanın dört bir yanındaki bilişsel bozukluklarla yaşayan milyonlarca insanın,
+
+91
+00:04:18,450 --> 00:04:21,345
+özellikle de Alzheimer hastalığı olanların tedavisine yol açacağını umuyor.
+
+92
+00:04:21,345 --> 00:04:23,625
+Bir fütürist olarak, bu beni düşündürüyor,
+
+93
+00:04:25,835 --> 00:04:29,390
+yaşlandıkça bilişsel yeteneğimizi kaçınılmaz olarak kaybettiğimiz
+
+94
+00:04:29,390 --> 00:04:30,440
+bir dünyadan,
+
+95
+00:04:32,900 --> 00:04:35,000
+günde en az birkaç saat deneyimleyebileceğimiz bir dünyaya mı geçiyoruz? gençliğimizde sahip
+
+96
+00:04:35,000 --> 00:04:37,220
+olduğumuz zihinsel netlik ve yetenekleri?
+
+97
+00:04:37,220 --> 00:04:40,460
+Bu teknolojiyi
+
+98
+00:04:40,460 --> 00:04:42,755
+sadece hafıza bozukluğu olan insanlar için değil,
+
+99
+00:04:42,755 --> 00:04:46,220
+aynı zamanda
+
+100
+00:04:46,220 --> 00:04:49,775
+okulda, sınavlarda veya işyerlerinde öğrenci performansını artırmak için nasıl kullanacağımızı merak ediyorum.
+
+101
+00:04:49,775 --> 00:04:51,590
+İstediğimiz gelecek bu mu?
+
+102
+00:04:51,590 --> 00:04:55,190
+Dört numaralı sinyal, yeni bir California eyalet
+
+103
+00:04:55,190 --> 00:04:59,480
+yasası, insan gibi davranmaktan botlar alıyor.
+
+104
+00:04:59,480 --> 00:05:03,575
+Çevrimiçi gerçek bir kişiyle mi yoksa bir botla mı konuşuyorsunuz?
+
+105
+00:05:03,575 --> 00:05:06,560
+Kaliforniya"da,
+
+106
+00:05:06,560 --> 00:05:10,190
+gerçeği bilme şansınız daha yüksek çünkü botların kendilerini tanımlamaları gerekecek.
+
+107
+00:05:10,190 --> 00:05:12,710
+Yasaya yeni imzalanan yeni bir yasa tasarısı sayesinde.
+
+108
+00:05:12,710 --> 00:05:14,990
+Yasa,
+
+109
+00:05:20,000 --> 00:05:23,330
+ticari bir işlemde mal veya hizmet alımını veya satışını teşvik etmek veya bir seçimde oylamayı
+
+110
+00:05:23,330 --> 00:05:26,560
+etkilemek için otomatik hesapların gerçek kişiler gibi davranmasını yasaklıyor.
+
+111
+00:05:26,560 --> 00:05:27,950
+Otomatik hesaplar yine
+
+112
+00:05:27,950 --> 00:05:29,380
+de kullanıcılarla etkileşime girebilecek,
+
+113
+00:05:29,380 --> 00:05:31,520
+ancak
+
+114
+00:05:31,520 --> 00:05:33,890
+aslında insan olmadıklarını ifşa etmeleri gerekecek.
+
+115
+00:05:33,890 --> 00:05:36,595
+Bir fütürist olarak, bu beni düşündürüyor,
+
+116
+00:05:36,595 --> 00:05:40,070
+çok iyi bir nedenden ötürü,
+
+117
+00:05:42,365 --> 00:05:45,725
+çevrimiçi karşılaştığımız herhangi bir şeyin doğru mu yoksa sahte mi olduğu konusunda giderek daha fazla endişe duyduğumuz
+
+118
+00:05:45,725 --> 00:05:48,380
+bir dünyadan,
+
+119
+00:05:48,380 --> 00:05:52,315
+akıllı yasaların aldatıcı teknolojiyi yasakladığını ve önlediğini görmeye
+
+120
+00:05:52,315 --> 00:05:54,200
+başlayacağımız bir dünyaya mı geçiyoruz?, böylece
+
+121
+00:05:54,200 --> 00:05:57,350
+çevrimiçi etkileşimlerimizin gerçek ve özgün olduğuna daha fazla güvenebiliriz?
+
+122
+00:05:57,350 --> 00:05:58,820
+Beni merak ediyor,
+
+123
+00:06:01,220 --> 00:06:04,805
+botların ve yapay zekanın etik riskleriyle başa çıkmak için gelecekte başka hangi yasalara ihtiyacımız olacak?
+
+124
+00:06:04,805 --> 00:06:06,790
+Beş numaralı sinyal,
+
+125
+00:06:06,790 --> 00:06:08,780
+müzik akışı tüketiminin
+
+126
+00:06:08,780 --> 00:06:11,370
+büyük çevresel maliyetleri vardır,
+
+127
+00:06:11,370 --> 00:06:14,375
+müzik tarihindeki diğer noktalardan daha fazla.
+
+128
+00:06:14,375 --> 00:06:17,690
+Yeni araştırmalar,
+
+129
+00:06:18,980 --> 00:06:21,350
+son birkaç on yılda tüketiciler için müzik dinlemenin maliyetinin düşmesine rağmen,
+
+130
+00:06:21,350 --> 00:06:24,035
+çevresel etkilerin arttığını gösteriyor.
+
+131
+00:06:24,035 --> 00:06:25,355
+Araştırmaya göre,
+
+132
+00:06:27,560 --> 00:06:30,680
+İnternete bağlı cihazlardan kaydedilmiş müzik akışına yönelik küresel geçiş, müzik
+
+133
+00:06:30,680 --> 00:06:33,919
+tarihindeki
+
+134
+00:06:33,919 --> 00:06:37,055
+herhangi bir önceki noktadan önemli ölçüde daha yüksek karbon emisyonlarına neden oldu.
+
+135
+00:06:37,055 --> 00:06:39,830
+Bunun nedeni, çevrimiçi müzik depolamak ve işlemek
+
+136
+00:06:39,830 --> 00:06:42,860
+, daha
+
+137
+00:06:44,420 --> 00:06:46,370
+önce
+
+138
+00:06:46,370 --> 00:06:48,800
+vinil kayıtlar yapmak için kullanılan plastiklerin üretiminden veya CD'lerin üretimi ve dağıtımından bile daha fazla miktarda kaynak
+
+139
+00:06:48,800 --> 00:06:50,480
+ve enerji kullanmasıdır.
+
+140
+00:06:50,480 --> 00:06:52,460
+Bugün, müzik akışı,
+
+141
+00:06:54,755 --> 00:06:56,725
+20 yıl önce CD'lerden iki kat daha fazla sera gazı eşdeğeri üretiyor.
+
+142
+00:06:56,725 --> 00:06:58,460
+Araştırmacılar,
+
+143
+00:07:02,105 --> 00:07:04,160
+gerçek fiziksel ürünlerden dijital ürünlere geçerek daha az çevresel etki yaratıyormuşuz gibi görünse bile,
+
+144
+00:07:04,160 --> 00:07:05,960
+etkileri görmek
+
+145
+00:07:05,960 --> 00:07:08,165
+ve azaltmak için daha zor olduğunu belirtti.
+
+146
+00:07:08,165 --> 00:07:10,540
+Bir fütürist olarak, bu sinyal bana düşündürüyor,
+
+147
+00:07:10,540 --> 00:07:13,685
+başka hangi çevresel etkileri hafife alıyoruz?
+
+148
+00:07:15,710 --> 00:07:17,705
+Bilmediğimiz bir dünyadan,
+
+149
+00:07:19,820 --> 00:07:22,190
+görülmesi zor çevresel etkiler hakkında daha iyi verilere sahip olabileceğimiz, böylece
+
+150
+00:07:22,190 --> 00:07:24,440
+tüm endüstrilerimizi
+
+151
+00:07:24,440 --> 00:07:26,825
+üretimde daha etkin bir şekilde dönüştürebileceğimiz bir dünyaya mı geçiyoruz?
+
+152
+00:07:26,825 --> 00:07:28,820
+Altı numaralı sinyal,
+
+153
+00:07:28,820 --> 00:07:31,955
+Birleşmiş Milletler,
+
+154
+00:07:34,280 --> 00:07:37,725
+kategori beş kasırgalara dayanabilecek yeni bir yüzen şehir için bir tasarım açıkladı.
+
+155
+00:07:40,520 --> 00:07:43,460
+Gelecek yüzyılda karşılaştığımız aşırı hava ve iklim değişikliği ne olursa olsun insanlar nasıl hayatta kalabilir?
+
+156
+00:07:43,460 --> 00:07:46,340
+Birleşmiş Milletler,
+
+157
+00:07:48,200 --> 00:07:50,525
+insanlığı daha dayanıklı hale getireceğini umdukları yüzen şehirler için tasarımlarını test etmek istiyor.
+
+158
+00:07:50,525 --> 00:07:52,220
+Tasarladıkları şehir,
+
+159
+00:07:53,600 --> 00:07:57,125
+okyanus tabanına demirlenmiş altıgen platformlardan oluşan bir koleksiyondan oluşacaktı.
+
+160
+00:07:57,125 --> 00:08:00,785
+Her platform yaklaşık 300 kişiyi tutabilir.
+
+161
+00:08:00,785 --> 00:08:04,055
+Altı bağlantılı platformdan oluşan bir grup bir köyü oluşturur.
+
+162
+00:08:04,055 --> 00:08:06,770
+Altı bağlantılı köy,
+
+163
+00:08:06,770 --> 00:08:10,940
+toplamda yaklaşık 10.000 sakini destekleyecek bir şehre katkıda bulunuyor.
+
+164
+00:08:10,940 --> 00:08:13,010
+Köyler,
+
+165
+00:08:13,010 --> 00:08:15,385
+büyük kıyı şehirlerinin bir mil yakınında demirlenecekti.
+
+166
+00:08:15,385 --> 00:08:17,660
+Platformlar ayrıca
+
+167
+00:08:17,660 --> 00:08:20,825
+bir felaket durumunda daha güvenli yerlere çekilebilir.
+
+168
+00:08:20,825 --> 00:08:23,090
+Tüm binalar
+
+169
+00:08:23,090 --> 00:08:26,735
+ahşap ve bambu gibi sürdürülebilir malzemelerle inşa edilecekti.
+
+170
+00:08:26,735 --> 00:08:29,540
+BM habitatları genel müdürü,
+
+171
+00:08:29,540 --> 00:08:32,345
+ajansın Oceanics,
+
+172
+00:08:32,345 --> 00:08:34,505
+Massachusetts Institute of Technology
+
+173
+00:08:34,505 --> 00:08:36,680
+ve Explorers Club'ın bu yıl New York'taki
+
+174
+00:08:39,380 --> 00:08:42,320
+BM genel merkezinin yakınında East River'a demirlenmiş bir şehir prototipi inşa etmek için çalışmayı planladığını söyledi.
+
+175
+00:08:42,320 --> 00:08:45,075
+Bir fütürist olarak, bu sinyal beni düşündürüyor,
+
+176
+00:08:45,075 --> 00:08:48,770
+insanların dünyanın yüzeyine adapte olduğu
+
+177
+00:08:48,770 --> 00:08:50,360
+ve toprağın
+
+178
+00:08:50,360 --> 00:08:52,879
+olduğu her yerde yaşadığı
+
+179
+00:08:52,879 --> 00:08:56,435
+bir dünyadan, Dünya'nın yüzeyini sürekli olarak yeniden tasarladığımız
+
+180
+00:08:56,435 --> 00:08:58,040
+ve istediğimiz
+
+181
+00:08:58,040 --> 00:09:00,965
+her yerde yeni topraklar yarattığımız bir dünyaya mı geçiyoruz?
+
+182
+00:09:00,965 --> 00:09:02,990
+Merak ediyorum,
+
+183
+00:09:02,990 --> 00:09:05,525
+bu yeni yüzen şehirleri kim kapsayacak?
+
+184
+00:09:05,525 --> 00:09:09,335
+Yeni hükümetlerle deney yapma şansı var mı?
+
+185
+00:09:09,335 --> 00:09:13,040
+Sınırları bile açabilir ve vatandaşlığı açabilir.
+
+186
+00:09:13,040 --> 00:09:14,990
+Şimdi bunu anlıyorsun.
+
+187
+00:09:14,990 --> 00:09:17,610
+Anlıyorsun, iyi bir sinyali ne yapar?
+
+188
+00:09:17,610 --> 00:09:21,755
+Peki bir sinyali yakaladığınızda ne yaparsınız?
+
+189
+00:09:21,755 --> 00:09:25,220
+Bakın, sinyallerle ilgili en önemli şey,
+
+190
+00:09:27,200 --> 00:09:29,720
+geleceğin size gizlice
+
+191
+00:09:33,980 --> 00:09:38,500
+yaklaşmamasını sağlamaya yardımcı olmalarıdır, geleceğini görmediğiniz ve değişimi yeterince hızlı adapte edemediğiniz bir yerde gelecekteki şoka girmezsiniz.
+
+192
+00:09:38,500 --> 00:09:40,970
+Sinyallerle, geldiğini görüyorsun.
+
+193
+00:09:42,860 --> 00:09:44,749
+Hazırlanmak, uyum sağlamak, stratejiyi değiştirmek
+
+194
+00:09:44,749 --> 00:09:46,550
+veya
+
+195
+00:09:46,550 --> 00:09:49,685
+nereye gittiğini sevmiyorsanız geleceği farklı bir yöne itmek için zamanınız var.
+
+196
+00:09:49,685 --> 00:09:53,390
+Dolayısıyla, sinyalleri takip etmekten ve
+
+197
+00:09:53,390 --> 00:09:55,655
+kendinizi sürekli olarak
+
+198
+00:09:55,655 --> 00:09:57,335
+yeni değişim sinyallerine maruz bırakmaktan başka bir şey
+
+199
+00:09:57,335 --> 00:10:01,070
+yapmazsanız
+
+200
+00:10:01,070 --> 00:10:04,310
+, profesyonel ve kişisel olarak kendiniz için gerçekten inanılmaz bir avantaj yaratacaksınız.
+
+201
+00:10:04,310 --> 00:10:07,865
+Sinyallerle bir sonraki adım, onları analiz
+
+202
+00:10:07,865 --> 00:10:09,290
+etmek, ipuçlarını işlemek,
+
+203
+00:10:10,730 --> 00:10:13,475
+ilgi çekici gelecekteki olasılıkların net bir resmini elde etmektir.
+
+204
+00:10:13,475 --> 00:10:14,960
+Bir sonraki videoda,
+
+205
+00:10:17,510 --> 00:10:21,030
+karşılaştığımız her sinyal hakkında sorduğumuz dört temel soruyu size öğreteceğim.

@@ -1,0 +1,521 @@
+1
+00:00:01,660 --> 00:00:03,440
+Bienvenido al módulo dos.
+
+2
+00:00:03,440 --> 00:00:08,650
+Antes de empezar, vamos a revisar  
+lo que hemos logrado en el módulo 1.
+
+3
+00:00:08,650 --> 00:00:13,870
+Primero, hemos escogido un reto innovador
+en el que estamos muy interesados,
+
+4
+00:00:13,870 --> 00:00:17,230
+que nos permitirá crear
+un nuevo producto
+
+5
+00:00:17,230 --> 00:00:20,619
+o servicio capaz de atraer muchos
+clientes o seguidores.
+
+6
+00:00:21,660 --> 00:00:25,360
+Luego hemos escrito una declaración
+resumida de una página que
+
+7
+00:00:25,360 --> 00:00:27,380
+describe claramente el reto.
+
+8
+00:00:28,690 --> 00:00:31,740
+Después, hemos seleccionado
+una idea o solución
+
+9
+00:00:31,740 --> 00:00:35,090
+preliminar basándonos en nuestra
+experiencia e intuición.
+
+10
+00:00:36,110 --> 00:00:40,260
+Esto nos guiará para construir un lienzo
+de modelo de negocio, que es la tarea
+
+11
+00:00:40,260 --> 00:00:43,890
+que debemos completar como parte
+de este programa de Coursera.
+
+12
+00:00:44,980 --> 00:00:49,880
+También hemos visto el vídeo animado
+"De la idea de negocio al modelo de negocio".
+
+13
+00:00:49,880 --> 00:00:53,080
+Contaba la historia de Beth y
+Carl, y su idea para
+
+14
+00:00:53,080 --> 00:00:56,840
+una nueva agencia de viajes dirigida
+a la generación del baby boom.
+
+15
+00:00:56,840 --> 00:00:59,780
+Hemos aprendido que aunque desarrollar
+un modelo de negocio no va
+
+16
+00:00:59,780 --> 00:01:01,030
+a ser un paseo por el parque,
+
+17
+00:01:02,120 --> 00:01:06,200
+todo lo que hace falta es nuestra creatividad,
+disposición a trabajar y
+
+18
+00:01:06,200 --> 00:01:07,270
+pasión por nuestra idea.
+
+19
+00:01:08,820 --> 00:01:11,650
+Así que, con lo que hemos aprendido
+en el módulo uno en mente,
+
+20
+00:01:11,650 --> 00:01:15,590
+vamos a sumergirnos en el primer bloque,
+los segmentos de clientes.
+
+21
+00:01:17,430 --> 00:01:22,000
+En el nivel básico, los segmentos de clientes
+representan los diferentes grupos de personas,
+
+22
+00:01:22,000 --> 00:01:27,150
+empresas u organizaciones a los que
+tratamos de llegar y ofrecer servicio.
+
+23
+00:01:27,150 --> 00:01:29,630
+Es importante recordar
+que los clientes rentables
+
+24
+00:01:29,630 --> 00:01:33,280
+constituyen el corazón
+de cualquier modelo de negocio.
+
+25
+00:01:33,280 --> 00:01:37,599
+Como muchos emprendedores ya saben,
+no todos los clientes son buenos.
+
+26
+00:01:39,040 --> 00:01:42,700
+Para satisfacer mejor a los clientes,
+lo mejor es agruparlos en diferentes
+
+27
+00:01:42,700 --> 00:01:46,890
+segmentos basados en necesidades,
+problemas o comportamientos comunes.
+
+28
+00:01:46,890 --> 00:01:51,550
+Los innovadores y emprendedores de éxito
+toman decisiones conscientes sobre qué
+
+29
+00:01:51,550 --> 00:01:55,090
+segmentos de clientes servir,
+y cuáles ignorar.
+
+30
+00:01:56,480 --> 00:02:00,620
+Como afirma Jim Collins, famoso
+experto y autor sobre liderago
+
+31
+00:02:00,620 --> 00:02:05,380
+lo que los grandes líderes tienen en común
+es la capacidad de empezar cada día
+
+32
+00:02:05,380 --> 00:02:10,310
+escribiendo una lista de cosas que hacer,
+y otra de cosas que no hacer.
+
+33
+00:02:11,710 --> 00:02:14,620
+Por es altamente recomendable
+escoger solo un
+
+34
+00:02:14,620 --> 00:02:18,740
+segmento de clientes como punto de partida
+para nuestro nuevo negocio o innovación.
+
+35
+00:02:20,170 --> 00:02:23,360
+Los segmentos de clientes normalmente
+corresponden a tres categorías.
+
+36
+00:02:23,360 --> 00:02:28,880
+Mercado de masas, donde no centramos
+en un grupo grande con necesidades parecidas
+
+37
+00:02:28,880 --> 00:02:33,990
+Mercados de nicho; a veces es mejor
+dirigirse a las necesidades de un grupo específico
+
+38
+00:02:33,990 --> 00:02:36,270
+con necesidades muy específicas.
+
+39
+00:02:36,270 --> 00:02:40,420
+Y el tercer segmento de clientes
+son los mercados segmentados.
+
+40
+00:02:40,420 --> 00:02:43,830
+Estos se encuentran en algún punto
+entre los mercados de masas y los de nicho.
+
+41
+00:02:43,830 --> 00:02:47,220
+Aquí distinguimos entre grupos
+con necesidades ligeramente diferentes
+
+42
+00:02:49,220 --> 00:02:53,060
+Como ya he dicho en el módulo uno,
+si tienes que completar un proyecto,
+
+43
+00:02:53,060 --> 00:02:55,870
+en mi opinión solo sería justo
+si yo también completo uno.
+
+44
+00:02:57,030 --> 00:03:01,110
+En la Kennesaw State University
+nos apasiona proporcionar a los estudiantes
+
+45
+00:03:01,110 --> 00:03:05,800
+conocimientos y capacidades prácticas
+para el mundo laboral.
+
+46
+00:03:05,800 --> 00:03:12,220
+¿Cuál es nuestro reto con tantos alumnos y pocos
+asesores de planificación de carrera?
+
+47
+00:03:12,220 --> 00:03:17,360
+¿cómo podemos ayudar de forma efectiva
+a que 34.000 alumnos encuentren
+
+48
+00:03:17,360 --> 00:03:18,670
+los trabajos y carreras de sus vidas?
+
+49
+00:03:19,770 --> 00:03:21,480
+¿Cuál es nuestra idea?
+
+50
+00:03:21,480 --> 00:03:25,770
+Un grupo de nosotros está tratando de actuar
+como innovadores e intraemprendedores.
+
+51
+00:03:26,840 --> 00:03:31,640
+Por cierto, eres un intraemprendedor
+cuando intentas ser emprendedor
+
+52
+00:03:31,640 --> 00:03:34,330
+dentro de una organización
+que pertenece a otro.
+
+53
+00:03:35,700 --> 00:03:37,620
+Gifford Pinchot III,
+
+54
+00:03:37,620 --> 00:03:42,190
+que acuñó el concepto "intraemprendedor",
+los describe como "soñadores que hacen".
+
+55
+00:03:43,430 --> 00:03:48,050
+Así que como un equipo de innovadores e
+intraemprendedores dentro de una gran
+
+56
+00:03:48,050 --> 00:03:54,090
+universidad, queremos desarrollar
+este programa sobre aptitud para carreras
+
+57
+00:03:54,090 --> 00:03:57,750
+con conocimientos contrastados
+de planificación de carrera, en
+
+58
+00:03:57,750 --> 00:04:02,701
+una innovadora plataforma
+online de gamificación.
+
+59
+00:04:04,510 --> 00:04:08,680
+Con esta idea en mente, ¿cuáles
+serán nuestros segmentos de clientes?
+
+60
+00:04:10,600 --> 00:04:13,561
+Hemos definido tentativamente
+siete segmentos de clientes.
+
+61
+00:04:16,243 --> 00:04:23,960
+Los estudiantes de secundaria serían
+un extraordinario segmento de mercado.
+
+62
+00:04:23,960 --> 00:04:26,400
+Los alumnos de último
+y penúltimo año de instituto
+
+63
+00:04:26,400 --> 00:04:31,665
+quizá necesitan empezar a planificar
+su carrera en este nivel de secundaria.
+
+64
+00:04:31,665 --> 00:04:35,595
+La idea es que, si la planificación
+se realiza en este momento,
+
+65
+00:04:35,595 --> 00:04:39,035
+tendrán mejores posibilidades de escoger
+la especialidad y universidad adecuados,
+
+66
+00:04:39,035 --> 00:04:42,525
+esto les ayudará a conseguir
+el trabajo de sus sueños.
+
+67
+00:04:43,815 --> 00:04:46,910
+En segundo lugar, pensamos en los
+universitarios de primer año
+
+68
+00:04:46,910 --> 00:04:50,690
+y de segundo año como otro
+posible segmento del mercado. 
+
+69
+00:04:50,690 --> 00:04:55,090
+Igual que los alumnos de los últimos
+años de universidad, quizá es en esta fase
+
+70
+00:04:55,090 --> 00:04:58,420
+cuando un joven está más abierto al
+asesoramiento sobre carreras.
+
+71
+00:04:59,940 --> 00:05:03,540
+Los padres de estudiantes de secundaria
+es el cuarto segmento de clientes.
+
+72
+00:05:04,540 --> 00:05:07,590
+La idea es que quizá los padres
+de los estudiantes,
+
+73
+00:05:07,590 --> 00:05:11,760
+en vez de los estudiantes en sí,
+puedan ser los más motivados
+
+74
+00:05:11,760 --> 00:05:15,070
+para comprar el nuevo programa
+móvil para carreras.
+
+75
+00:05:17,370 --> 00:05:21,220
+Por tanto, los padres de universitarios
+también serían un segmento de clientes.
+
+76
+00:05:22,780 --> 00:05:27,700
+Otro segmento, el número seis, es ofrecer
+servicios de planificación de carrera
+
+77
+00:05:27,700 --> 00:05:32,160
+a los veteranos del ejército, que vuelven
+a la vida civil después de años de servicio
+
+78
+00:05:32,160 --> 00:05:36,770
+militar, y pueden necesitar ayuda para
+encontrar el segundo trabajo de sus sueños.
+
+79
+00:05:39,220 --> 00:05:44,640
+Por último, pero no menos importante, el segmento
+número siete: quizá otras universidades
+
+80
+00:05:44,640 --> 00:05:47,790
+y escuelas que están enfrentándose
+al mismo reto que nosotros.
+
+81
+00:05:49,790 --> 00:05:54,290
+Bien, resulta tentador decidir que
+vamos a intentar llegar y
+
+82
+00:05:54,290 --> 00:05:56,650
+ofrecer servicio a estos segmentos.
+
+83
+00:05:56,650 --> 00:05:59,410
+Todos necesitan ayuda con
+la planificación de carreras.
+
+84
+00:05:59,410 --> 00:06:00,640
+Sin embargo, como hemos aprendido,
+
+85
+00:06:00,640 --> 00:06:04,920
+es mejor empezar escogiendo
+un único segmento de clientes.
+
+86
+00:06:04,920 --> 00:06:09,760
+Y, si tenemos éxito, solo entonces
+pensaremos en expandir el modelo de negocio
+
+87
+00:06:09,760 --> 00:06:12,110
+y llegar al resto de segmentos.
+
+88
+00:06:13,120 --> 00:06:17,730
+Por tanto, para mi lienzo,
+he decidido escoger el segmento
+
+89
+00:06:19,410 --> 00:06:24,470
+número cinco, los padres
+de estudiantes en edad universitaria.
+
+90
+00:06:24,470 --> 00:06:27,350
+Creo que ellos serán los más
+interesados en comprar
+
+91
+00:06:27,350 --> 00:06:29,620
+el programa móvil de aptitud para carreras.
+
+92
+00:06:30,740 --> 00:06:35,260
+Lo que este segmento tiene en común
+es un profundo amor por sus hijos,
+
+93
+00:06:35,260 --> 00:06:40,070
+un fuerte deseo de ayudarlos a encontrar
+una carrera satisfactoria, y gran interés
+
+94
+00:06:40,070 --> 00:06:44,280
+en obtener un buen retorno de su inversión
+en la educación universitaria de sus hijos.
+
+95
+00:06:45,430 --> 00:06:49,500
+Debido a estos factores, este segmento
+de clientes podría ser el más motivado
+
+96
+00:06:49,500 --> 00:06:54,510
+para pagar un precio justo por un programa
+de planificación de alta calidad.
+
+97
+00:06:55,720 --> 00:06:59,800
+Por tanto, nuestro segmento serán
+los padres de estudiantes universitarios.
+
+98
+00:07:03,040 --> 00:07:05,990
+Ahora vamos a hablar de tus dos
+tareas para el módulo.
+
+99
+00:07:05,990 --> 00:07:11,130
+Primero, asegúrate de que participas en
+la discusión y respondes a la pregunta,
+
+100
+00:07:11,130 --> 00:07:13,500
+"¿Qué es lo más importante
+que he aprendido
+
+101
+00:07:13,500 --> 00:07:17,850
+con el vídeo animado ‘Visualizando
+tu modelo de negocio’?"
+
+102
+00:07:20,860 --> 00:07:25,150
+Segundo, hay dos
+tareas de aplicación.
+
+103
+00:07:25,150 --> 00:07:29,630
+Ahora, con tu idea en mente,
+es tu turno de identificar los
+
+104
+00:07:29,630 --> 00:07:34,330
+segmentos de clientes que pueden ser
+más interesantes para tu idea.
+
+105
+00:07:34,330 --> 00:07:38,470
+Luego toma la importante decisión
+de seleccionar el segmento de clientes
+
+106
+00:07:38,470 --> 00:07:39,980
+que es más importante.
+
+107
+00:07:41,120 --> 00:07:44,430
+Buena suerte y nos encontramos de nuevo
+al principio del módulo tres.

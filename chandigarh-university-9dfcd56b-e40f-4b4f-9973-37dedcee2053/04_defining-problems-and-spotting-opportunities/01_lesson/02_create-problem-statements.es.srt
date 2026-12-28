@@ -1,0 +1,203 @@
+1
+00:00:00,110 --> 00:00:02,460
+Es el momento que estábamos esperando, redoble de
+
+2
+00:00:02,460 --> 00:00:04,815
+tambores, por favor.
+
+3
+00:00:04,815 --> 00:00:07,455
+Estamos listos para escribir un planteamiento del problema.
+
+4
+00:00:07,455 --> 00:00:10,035
+Un planteamiento del problema es una descripción clara
+
+5
+00:00:10,035 --> 00:00:12,775
+de las necesidades del usuario que deben abordarse.
+
+6
+00:00:12,775 --> 00:00:15,125
+Las declaraciones de problemas alinean al equipo
+
+7
+00:00:15,125 --> 00:00:17,405
+en función del problema del usuario en el que centrarse,
+
+8
+00:00:17,405 --> 00:00:19,540
+lo que brinda a todos un objetivo claro.
+
+9
+00:00:19,540 --> 00:00:23,010
+Un planteamiento del problema sólido está centrado en el ser humano.
+
+10
+00:00:23,010 --> 00:00:24,770
+Debe ser lo suficientemente amplio como
+
+11
+00:00:24,770 --> 00:00:26,795
+para permitir cierta libertad creativa,
+
+12
+00:00:26,795 --> 00:00:29,060
+pero lo suficientemente estrecho como para que pueda
+
+13
+00:00:29,060 --> 00:00:31,430
+resolverse con una solución de diseño.
+
+14
+00:00:31,430 --> 00:00:35,255
+Los enunciados de los problemas se pueden escribir usando una fórmula simple.
+
+15
+00:00:35,255 --> 00:00:38,200
+Empieza con el nombre del usuario.
+
+16
+00:00:38,200 --> 00:00:42,065
+Añade una breve descripción de las características del usuario.
+
+17
+00:00:42,065 --> 00:00:44,795
+Describa claramente la necesidad del usuario
+
+18
+00:00:44,795 --> 00:00:47,945
+y explique por qué el usuario tiene esa necesidad.
+
+19
+00:00:47,945 --> 00:00:50,795
+En otras palabras, una estadística sobre el usuario.
+
+20
+00:00:50,795 --> 00:00:54,980
+Por ejemplo, Amal es el nombre del usuario.
+
+21
+00:00:54,980 --> 00:00:58,325
+Su característica de usuario es que es deportista.
+
+22
+00:00:58,325 --> 00:01:00,380
+Su usuario necesita
+
+23
+00:01:00,380 --> 00:01:02,660
+apuntarse a una clase de entrenamiento,
+
+24
+00:01:02,660 --> 00:01:05,000
+y la estadística de por qué lo
+
+25
+00:01:05,000 --> 00:01:06,170
+necesita es que
+
+26
+00:01:06,170 --> 00:01:09,050
+las clases de entrenamiento se están llenando rápidamente.
+
+27
+00:01:09,050 --> 00:01:12,815
+¿Qué podemos aprender de un planteamiento del problema eficaz?
+
+28
+00:01:12,815 --> 00:01:16,890
+En primer lugar, los planteamientos de problemas nos ayudan a establecer metas.
+
+29
+00:01:16,890 --> 00:01:18,845
+Un planteamiento del problema eficaz
+
+30
+00:01:18,845 --> 00:01:21,350
+indica lo que el usuario realmente necesita.
+
+31
+00:01:21,350 --> 00:01:24,695
+Definir el objetivo de forma clara y concisa hace que
+
+32
+00:01:24,695 --> 00:01:26,015
+todos los miembros del equipo de diseño se
+
+33
+00:01:26,015 --> 00:01:28,570
+unan y se centren en lo mismo.
+
+34
+00:01:28,570 --> 00:01:30,710
+En segundo lugar, los enunciados de los problemas
+
+35
+00:01:30,710 --> 00:01:32,960
+nos ayudan a entender las restricciones.
+
+36
+00:01:32,960 --> 00:01:34,670
+Queremos saber qué es lo que impide que
+
+37
+00:01:34,670 --> 00:01:37,120
+los usuarios satisfagan sus necesidades.
+
+38
+00:01:37,120 --> 00:01:41,480
+En tercer lugar, los enunciados de problemas nos ayudan a definir los entregables.
+
+39
+00:01:41,480 --> 00:01:43,895
+Cuando por fin resolvamos el problema,
+
+40
+00:01:43,895 --> 00:01:45,680
+¿qué tendremos que demostrar?
+
+41
+00:01:45,680 --> 00:01:48,925
+Es útil saber qué producirá nuestra solución.
+
+42
+00:01:48,925 --> 00:01:51,350
+Por último, las declaraciones de problemas nos ayudan a
+
+43
+00:01:51,350 --> 00:01:53,660
+crear puntos de referencia para el éxito.
+
+44
+00:01:53,660 --> 00:01:56,150
+¿Cómo sabremos si tenemos éxito?
+
+45
+00:01:56,150 --> 00:01:59,419
+Si tu objetivo es abrir una puerta, por ejemplo,
+
+46
+00:01:59,419 --> 00:02:01,070
+sabrás que lo has conseguido cuando
+
+47
+00:02:01,070 --> 00:02:03,065
+puedas ver lo que hay detrás de la puerta.
+
+48
+00:02:03,065 --> 00:02:04,820
+La mayoría de los problemas de diseño serán
+
+49
+00:02:04,820 --> 00:02:06,980
+más complicados que abrir una puerta,
+
+50
+00:02:06,980 --> 00:02:08,180
+pero el punto de referencia para el
+
+51
+00:02:08,180 --> 00:02:11,520
+éxito debe ser igual de sencillo.

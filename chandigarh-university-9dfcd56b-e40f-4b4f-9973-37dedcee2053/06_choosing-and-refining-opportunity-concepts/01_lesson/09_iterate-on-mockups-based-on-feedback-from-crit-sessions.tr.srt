@@ -1,0 +1,391 @@
+1
+00:00:00,230 --> 00:00:03,480
+Tekrar hoşgeldin. Daha önce,
+
+2
+00:00:03,480 --> 00:00:06,015
+örnek bir tasarım eleştirisi oturumuna göz attınız.
+
+3
+00:00:06,015 --> 00:00:09,120
+Ardından,
+
+4
+00:00:09,120 --> 00:00:10,800
+geri bildirim alma ve
+
+5
+00:00:10,800 --> 00:00:13,005
+tasarımlarınızı geliştirmek için eylem öğeleri oluşturmak için nasıl kullanılacağına dair bazı stratejileri tartıştık.
+
+6
+00:00:13,005 --> 00:00:15,540
+Bu videoda, maketlerimde
+
+7
+00:00:15,540 --> 00:00:18,645
+birkaç güncelleme yapmak için tasarım eleştirisinden gelen geri bildirimleri kullanacağım.
+
+8
+00:00:18,645 --> 00:00:20,460
+Hatırlatma olarak, işte
+
+9
+00:00:20,460 --> 00:00:23,115
+harekete geçmeye karar verdiğim beş öğe:
+
+10
+00:00:24,810 --> 00:00:27,300
+Kullanıcı akışının köpek seçim kısmı için daha fazla ekran oluşturun.
+
+11
+00:00:27,300 --> 00:00:31,155
+Düğmelerin aynı yükseklik ve genişlikte olduğundan emin olun.
+
+12
+00:00:31,155 --> 00:00:34,155
+Düğmelerin yerleşimini gözden geçirin.
+
+13
+00:00:34,155 --> 00:00:39,190
+Ekranın üst kısmındaki simge tasarımlarını yineleyin.
+
+14
+00:00:39,190 --> 00:00:40,670
+Ve renk kontrastının
+
+15
+00:00:40,670 --> 00:00:42,530
+erişilebilirlik standartlarını geçip geçmediğini kontrol edin.
+
+16
+00:00:46,700 --> 00:00:48,770
+Kullanıcı akışının köpek seçim kısmı için daha fazla ekran oluşturan ilk eylem öğesiyle başlayalım.
+
+17
+00:00:48,770 --> 00:00:50,780
+Hatırlayabileceğiniz gibi Salvador,
+
+18
+00:00:50,780 --> 00:00:52,939
+kullanıcının
+
+19
+00:00:52,939 --> 00:00:55,220
+yalnızca bir köpeği varsa kullanıcı deneyiminin ne içereceğini sordu.
+
+20
+00:00:55,220 --> 00:00:59,060
+Bunu ele almak için hemen tasarımlarımı yineledim.
+
+21
+00:01:02,480 --> 00:01:05,315
+Tek köpek sahipleri için kullanıcı akışını gösteren birkaç ekranın alternatif sürümlerini oluşturdum.
+
+22
+00:01:05,315 --> 00:01:06,875
+Sana onlardan birini göstereyim.
+
+23
+00:01:06,875 --> 00:01:09,275
+Daha önce, rezervasyon randevuları ekran
+
+24
+00:01:09,275 --> 00:01:11,075
+ında, listelenen üç köpek ismi vardı
+
+25
+00:01:11,075 --> 00:01:13,475
+ve kullanıcının en az birini seçmesi gerekiyordu.
+
+26
+00:01:13,475 --> 00:01:15,995
+Şimdi,
+
+27
+00:01:15,995 --> 00:01:17,540
+bunun gibi yeni ek ekranlarım
+
+28
+00:01:17,540 --> 00:01:20,315
+sadece bir köpek adını gösteriyor ve otomatik olarak seçildi.
+
+29
+00:01:20,315 --> 00:01:22,275
+Bu, kullanıcıya zaman kazandıracaktır.
+
+30
+00:01:22,275 --> 00:01:24,995
+Şimdi, ikinci eylem öğesine: Düğ
+
+31
+00:01:24,995 --> 00:01:28,295
+melerin aynı yükseklik ve genişlikte olduğundan emin olun.
+
+32
+00:01:30,770 --> 00:01:33,560
+Figma"da köpek gezdirici kullanıcı akışı programının her düğmesinin ayrıntılı bir kontrolünü yaptım.
+
+33
+00:01:33,560 --> 00:01:35,210
+Düğmelerin neredeyse tamamı, biri
+
+34
+00:01:35,210 --> 00:01:37,295
+hariç aynı yükseklik ve genişlikteydi.
+
+35
+00:01:37,295 --> 00:01:38,995
+Bu yüzden hızlı bir ayarlama yaptım.
+
+36
+00:01:38,995 --> 00:01:40,610
+Üçüncü eylem öğesi,
+
+37
+00:01:40,610 --> 00:01:42,545
+düğmelerin yerleşimini gözden geçirmekti.
+
+38
+00:01:42,545 --> 00:01:45,245
+İyi haber şu ki,
+
+39
+00:01:45,245 --> 00:01:47,300
+“İleri” düğmesi gibi ilgili tüm düğmelerim zaten
+
+40
+00:01:47,300 --> 00:01:50,135
+ızgaranın aynı x ve y eksenindeydi.
+
+41
+00:01:50,135 --> 00:01:53,380
+Bunu nasıl kontrol ettiğimi merak ediyor olabilirsiniz.
+
+42
+00:01:53,380 --> 00:01:55,755
+Figma'daki yerleşimi kontrol etmek için,
+
+43
+00:01:55,755 --> 00:01:58,370
+“İleri” düğmesi gibi bir düğmeye tıklayabilir
+
+44
+00:01:58,370 --> 00:02:00,080
+ve ekranda nerede olduğunu görmek için sağ taraf
+
+45
+00:02:00,080 --> 00:02:02,245
+taki paneli kontrol edebilirim.
+
+46
+00:02:02,245 --> 00:02:04,100
+Düğmenin
+
+47
+00:02:08,285 --> 00:02:11,105
+ekranlarda aynı yerde olduğunu belirtmek için “İleri” düğmesinin x değeri 16 ve y değeri 8 olmalıdır.
+
+48
+00:02:11,105 --> 00:02:13,790
+Dördüncü eylem öğesi,
+
+49
+00:02:13,790 --> 00:02:16,595
+ekranın üst kısmındaki üç simge tasarımını yinelemekti.
+
+50
+00:02:16,595 --> 00:02:18,400
+Shabi
+
+51
+00:02:18,400 --> 00:02:20,825
+bu simgeleri gözden geçirmemi önerdi çünkü biraz meşgul görünüyordu.
+
+52
+00:02:20,825 --> 00:02:23,210
+Bu geri bildirimi
+
+53
+00:02:23,210 --> 00:02:26,360
+nasıl ele alacağımı bulmak için maketimin bu bölümünde birkaç tur yineleme yaptım.
+
+54
+00:02:26,360 --> 00:02:28,520
+Alabileceğiniz geri bildirimlerin bazılarının
+
+55
+00:02:28,520 --> 00:02:31,475
+tasarımlarınızda uygulanmasının zaman alabileceğini unutmayın,
+
+56
+00:02:31,475 --> 00:02:33,470
+ancak bu sürecin sadece bir parçası.
+
+57
+00:02:33,470 --> 00:02:35,570
+Tasarımımın önceki sürümünde,
+
+58
+00:02:37,010 --> 00:02:38,690
+ekranın üst kısmındaki üç simgenin her biri
+
+59
+00:02:38,690 --> 00:02:40,190
+bir daire ile çevriliydi ve
+
+60
+00:02:40,190 --> 00:02:42,150
+altında eşlik eden metin etiketleri vardı.
+
+61
+00:02:42,150 --> 00:02:44,540
+Şimdi, simge daireler olmadan
+
+62
+00:02:44,540 --> 00:02:47,405
+ve eşlik eden metin etiketleri olmadan tek başına duruyor.
+
+63
+00:02:47,405 --> 00:02:49,325
+Tasarımımın bu yeni yinelemesi daha
+
+64
+00:02:49,325 --> 00:02:51,745
+temiz ve daha az meşgul görünüyor.
+
+65
+00:02:51,745 --> 00:02:54,590
+Son olarak, beşinci eylem öğ
+
+66
+00:02:54,590 --> 00:02:56,600
+esi,
+
+67
+00:02:58,370 --> 00:03:01,495
+renk kontrastının erişilebilirlik standartlarını geçip geçmediğini görmek için tasarımımda kullanılan turuncu tonunu kontrol etmekti. Web
+
+68
+00:03:01,495 --> 00:03:05,675
+Accessibility in Mind anlamına gelen WebAIM,
+
+69
+00:03:07,580 --> 00:03:09,800
+iki renk arasındaki kontrastı kontrol etmenize ve bunları
+
+70
+00:03:09,800 --> 00:03:10,970
+WCAG veya Web
+
+71
+00:03:10,970 --> 00:03:14,465
+İçeriği Erişilebilirlik Yönergeleri standartlarıyla karşılaştırmanıza olanak tanır.
+
+72
+00:03:14,465 --> 00:03:17,690
+WebAIM'deki renk kontrastını kontrol ettikten sonra, uygulam
+
+73
+00:03:17,690 --> 00:03:19,310
+amdaki
+
+74
+00:03:19,310 --> 00:03:21,680
+renk paleti için daha koyu bir turuncu tonu kullanmaya karar verdim.
+
+75
+00:03:21,680 --> 00:03:24,815
+Bu koyu renk, AAA erişilebilirliğini geçer,
+
+76
+00:03:24,815 --> 00:03:27,775
+bu nedenle uygulama kullanıcıları için daha kapsayıcı bir seçimdir.
+
+77
+00:03:27,775 --> 00:03:30,680
+Güncellenen turuncu için önerilen altıgen değer
+
+78
+00:03:30,680 --> 00:03:34,610
+D53E0B'dir.
+
+79
+00:03:34,610 --> 00:03:36,200
+Bu değişikliği maketimin
+
+80
+00:03:36,200 --> 00:03:38,540
+tüm ekranlarındaki düğmelerde yapacağım.
+
+81
+00:03:38,540 --> 00:03:41,900
+Örneğin, bur
+
+82
+00:03:43,400 --> 00:03:45,725
+adaki düğmelerde renkteki renkteki değişimi açık turuncu tonundan daha koyu bir gölgeye görebilirsiniz.
+
+83
+00:03:50,050 --> 00:03:52,365
+Gelecekte kendime zaman kazandırmak için çıkartma sayfamdaki rengi bu koyu turuncu tonuna da değiştireceğim.
+
+84
+00:03:52,365 --> 00:03:54,395
+Düğmelerin,
+
+85
+00:03:54,395 --> 00:03:57,230
+simgelerin, inceleme yıldızlarının ve metnin rengini güncelleyeceğim.
+
+86
+00:03:57,230 --> 00:03:59,270
+İşte profesyonel bir ipucu.
+
+87
+00:03:59,270 --> 00:04:01,474
+Her düğmenin rengini ayrı ayrı değiştirmenize gerek yoktur.
+
+88
+00:04:03,590 --> 00:04:06,305
+Etiket sayfasındaki tüm düğmeleri ve simgeleri seçmek için imlecinizi basılı tutar ve sürükler
+
+89
+00:04:06,305 --> 00:04:09,410
+seniz, sağ taraftaki paneldeki rengi değiştirebilirsiniz.
+
+90
+00:04:09,410 --> 00:04:12,000
+“Seçim renkleri” adlı başlığı arayın
+
+91
+00:04:12,000 --> 00:04:13,760
+ve stil renginizi düzenleyin.
+
+92
+00:04:13,760 --> 00:04:15,620
+Tamam,
+
+93
+00:04:16,940 --> 00:04:18,880
+tasarım eleştirisi oturumu geri bildirimindeki beş eylem maddesinden geçtik.
+
+94
+00:04:18,880 --> 00:04:21,860
+Ve bununla,
+
+95
+00:04:21,860 --> 00:04:23,930
+bir tasarım eleştirisi oturumundan nasıl geri bildirim alacağınızı ve
+
+96
+00:04:23,930 --> 00:04:26,545
+Figma'daki tasarımlarınızda pratik değişiklikler yapmak için nasıl kullanacağınızı öğrendiniz.
+
+97
+00:04:26,545 --> 00:04:28,490
+Şimdi geri bildirimlere dayalı olarak
+
+98
+00:04:28,490 --> 00:04:31,170
+kendi maketlerinizi yineleme sırası sizde.

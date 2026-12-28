@@ -1,0 +1,511 @@
+1
+00:00:03,745 --> 00:00:08,252
+Trong bài học này, chúng ta sẽ tìm hiểu sâu hơn
+
+2
+00:00:08,252 --> 00:00:12,762
+về một vài bước của Lean Startup với tư duy thiết kế và hai bước chúng ta sẽ nói đến là làm thế nào để bạn xác định các
+
+3
+00:00:12,762 --> 00:00:18,190
+giả định và làm thế nào để bạn phân loại những giả định đó thành những giả định rủi ro nhất?
+
+4
+00:00:18,190 --> 00:00:22,919
+Vì vậy, những gì chúng ta đang thực sự nói đến là trong sơ đồ mà chúng ta đã nói đến,
+
+5
+00:00:22,919 --> 00:00:25,634
+về Lean Startup với tư duy thiết kế.
+
+6
+00:00:25,634 --> 00:00:27,994
+Chúng ta đang nói về hai bước này.
+
+7
+00:00:27,994 --> 00:00:31,038
+Các giả định về người dùng và giải pháp,
+
+8
+00:00:31,038 --> 00:00:35,580
+sau đó xác định các giả định rủi ro nhất về người dùng và giải pháp.
+
+9
+00:00:36,690 --> 00:00:37,870
+Vì vậy, bạn làm thế nào để làm điều đó?
+
+10
+00:00:38,970 --> 00:00:43,295
+Vì vậy, những gì bạn làm trong việc liệt kê các giả định là bạn mời tất cả
+
+11
+00:00:43,295 --> 00:00:45,089
+các nhóm đa chức năng.
+
+12
+00:00:45,089 --> 00:00:48,575
+Vì vậy, tất cả các thành viên từ nhóm đa chức năng của bạn,
+
+13
+00:00:48,575 --> 00:00:53,350
+các nhân viên kỹ thuật, nhân viên kinh doanh, các bên liên quan kinh doanh và
+
+14
+00:00:53,350 --> 00:00:57,138
+tất cả các bên liên quan khác tham gia
+
+15
+00:00:57,138 --> 00:00:59,588
+vào ý tưởng này và những người có thể cung cấp thông tin chi tiết về người dùng.
+
+16
+00:00:59,588 --> 00:01:04,450
+Trong trường hợp này, sinh viên của chúng tôi và ý tưởng về giải pháp.
+
+17
+00:01:04,450 --> 00:01:09,210
+Vì vậy, một khi bạn có nhóm đa chức năng này cùng nhau, họ sẽ hỏi về
+
+18
+00:01:09,210 --> 00:01:13,560
+những gì chúng tôi giả định về người dùng và khách hàng của chúng tôi liên quan đến giải pháp hoặc
+
+19
+00:01:13,560 --> 00:01:16,839
+ý tưởng của chúng tôi và chúng tôi giả định gì về giải pháp của chúng tôi?
+
+20
+00:01:17,890 --> 00:01:21,386
+Và sau đó một câu hỏi nữa để hỏi là điều gì phải xảy ra
+
+21
+00:01:21,386 --> 00:01:24,738
+để giải pháp của chúng tôi thành công sau khi nó được phát hành?
+
+22
+00:01:24,738 --> 00:01:27,819
+Vì vậy, bạn muốn hiểu, liệu người dùng có tham gia
+
+23
+00:01:27,819 --> 00:01:30,590
+vào hoạt động như chúng tôi mong đợi không?
+
+24
+00:01:30,590 --> 00:01:35,314
+Vì vậy, ví dụ, nếu chúng ta đang tạo một ứng dụng về một cái gì đó liên quan đến việc chạy,
+
+25
+00:01:35,314 --> 00:01:39,280
+thì chúng ta muốn xem, liệu họ có tải xuống ứng dụng này không?
+
+26
+00:01:39,280 --> 00:01:42,070
+Người dùng có nhận ra giá trị của ứng dụng này không?
+
+27
+00:01:42,070 --> 00:01:46,507
+Vì vậy, nếu họ nhìn về ứng dụng này trong cửa hàng,
+
+28
+00:01:46,507 --> 00:01:50,960
+thì họ có thích những gì chúng tôi nói về điều này không?
+
+29
+00:01:50,960 --> 00:01:53,530
+Liệu họ có nhận ra giá trị của ứng dụng này không?
+
+30
+00:01:53,530 --> 00:01:55,481
+Người dùng có thể sử dụng ứng dụng này không?
+
+31
+00:01:55,481 --> 00:02:00,150
+Vì vậy, trong khi chạy, liệu họ có thể sử dụng những gì chúng ta đang hy vọng chúng sử dụng không?
+
+32
+00:02:00,150 --> 00:02:04,275
+Và người dùng sẽ có tất cả những thứ mà họ cần để sử dụng ứng dụng này không?
+
+33
+00:02:04,275 --> 00:02:09,331
+Vì vậy, ví dụ, trong quá trình chạy, nhóm người dùng mà chúng tôi tập trung vào,
+
+34
+00:02:09,331 --> 00:02:13,130
+họ có thực sự mang theo điện thoại khi họ đang chạy không?
+
+35
+00:02:13,130 --> 00:02:16,979
+Vì vậy, họ có mọi thứ chúng tôi muốn họ có trong
+
+36
+00:02:16,979 --> 00:02:20,501
+hoạt động đó mà chúng tôi muốn họ sử dụng ứng dụng của mình không?
+
+37
+00:02:20,501 --> 00:02:25,148
+Vì vậy, một lần nữa, bạn sẽ hỏi tất cả những câu hỏi này để giúp xác định một số giả định
+
+38
+00:02:25,148 --> 00:02:30,330
+rằng nếu những giả định đó là sai, nó có thể làm mất hiệu lực ý tưởng của chúng tôi.
+
+39
+00:02:31,730 --> 00:02:34,334
+Bây giờ một khi bạn đã xác định được những giả định này,
+
+40
+00:02:34,334 --> 00:02:37,746
+thì bạn muốn nói về những giả định đó trong hai chiều.
+
+41
+00:02:37,746 --> 00:02:42,618
+Một là xác suất các giả định của chúng ta sẽ sai và
+
+42
+00:02:42,618 --> 00:02:47,201
+thứ hai là tác động đến giải pháp của chúng ta,
+
+43
+00:02:47,201 --> 00:02:50,100
+nếu giả định của chúng ta sai?
+
+44
+00:02:50,100 --> 00:02:54,654
+Vì vậy, trong hai chiều này, chúng tôi muốn nói về hoặc phân loại các giả định của chúng tôi.
+
+45
+00:02:54,654 --> 00:02:59,168
+Và bạn có thể phân loại hạt rất tốt trong đó bạn thực hiện rất nhiều
+
+46
+00:02:59,168 --> 00:03:01,760
+phân loại, rất nhiều cấp độ hoặc
+
+47
+00:03:01,760 --> 00:03:07,680
+bạn chỉ có thể tạo ra hai cấp độ thấp và cao cho mỗi chiều đó.
+
+48
+00:03:07,680 --> 00:03:09,403
+Vì vậy, điều đó sẽ cung cấp cho bạn bốn biến thể.
+
+49
+00:03:09,403 --> 00:03:12,904
+Một biến thể sẽ là xác suất thấp rằng nó sẽ sai và
+
+50
+00:03:12,904 --> 00:03:15,410
+tác động thấp đến giải pháp.
+
+51
+00:03:15,410 --> 00:03:18,815
+Thứ hai là xác suất thấp rằng giả định là sai, nhưng
+
+52
+00:03:18,815 --> 00:03:21,727
+nó sẽ có tác động cao đến giải pháp nếu nó sai.
+
+53
+00:03:21,727 --> 00:03:25,301
+Thứ ba sẽ là xác suất cao là nó sẽ sai, nhưng
+
+54
+00:03:25,301 --> 00:03:29,906
+nó sẽ có tác động thấp đến giải pháp và lần cuối cùng sẽ là xác suất cao
+
+55
+00:03:29,906 --> 00:03:33,750
+là nó sẽ sai và tác động cao đến giải pháp.
+
+56
+00:03:33,750 --> 00:03:38,221
+Vì vậy, một khi bạn phân loại tất cả các giả định của mình vào bốn nhóm này,
+
+57
+00:03:38,221 --> 00:03:42,387
+thì bạn muốn nói về nếu có nhiều giả định này,
+
+58
+00:03:42,387 --> 00:03:46,327
+thì giả định nào là xác suất cao và tác động cao và
+
+59
+00:03:46,327 --> 00:03:49,623
+bạn muốn bắt đầu với những giả định đó. Có nghĩa là,
+
+60
+00:03:49,623 --> 00:03:54,960
+trước tiên bạn muốn xác thực hoặc vô hiệu hóa các giả định trong bộ chứa đó.
+
+61
+00:03:54,960 --> 00:03:59,451
+Vì vậy, bây giờ, chúng ta hãy lấy một ví dụ và thực hiện các bước sau.
+
+62
+00:03:59,451 --> 00:04:03,870
+Vì vậy, giả sử, có một trường Cao đẳng Nghệ thuật Tự do.
+
+63
+00:04:03,870 --> 00:04:07,412
+Đó là ở khu vực nông thôn cách xa thành phố và
+
+64
+00:04:07,412 --> 00:04:11,157
+họ muốn cải thiện hình ảnh của trường đại học.
+
+65
+00:04:11,157 --> 00:04:15,610
+Và vì vậy họ thuê một CTO từ một trường Cao đẳng Khoa học và Công nghệ và
+
+66
+00:04:15,610 --> 00:04:20,325
+họ giao cho anh ta một nhiệm vụ như này, bạn có thể cải thiện hình ảnh của trường đại học của chúng tôi không?
+
+67
+00:04:20,325 --> 00:04:25,419
+Bởi vì chúng tôi muốn nâng cao chất lượng sinh viên và
+
+68
+00:04:25,419 --> 00:04:29,956
+nâng cao hình ảnh của trường đại học trong ngành.
+
+69
+00:04:29,956 --> 00:04:34,463
+Vì vậy, CTO đã thu thập nhóm của mình hoặc tổ chức nhóm của mình,
+
+70
+00:04:34,463 --> 00:04:37,090
+thuê một vài chuyên gia tư vấn.
+
+71
+00:04:37,090 --> 00:04:40,729
+Và họ nói, điều gì có thể cải thiện hình ảnh của trường đại học?
+
+72
+00:04:40,729 --> 00:04:44,160
+Và họ đã nảy ra ý tưởng số hóa các cuốn sách.
+
+73
+00:04:44,160 --> 00:04:48,948
+Vì vậy, họ muốn số hóa tất cả các cuốn sách hoặc ít nhất là tất cả các sách giáo khoa
+
+74
+00:04:48,948 --> 00:04:53,904
+mà học sinh sử dụng và sau đó họ muốn tặng một máy tính bảng cho mỗi học sinh,
+
+75
+00:04:53,904 --> 00:04:57,267
+để họ có thể đọc những cuốn sách đó trên máy tính bảng.
+
+76
+00:04:57,267 --> 00:05:02,637
+Và chi phí của tất cả các nghiên cứu này và tất cả số hóa này,
+
+77
+00:05:02,637 --> 00:05:08,446
+và chi phí của máy tính bảng sẽ được bao gồm trong học phí đại học và
+
+78
+00:05:08,446 --> 00:05:16,790
+lợi ích mà nhóm này cho biết là trải nghiệm đọc tốt hơn nhiều từ ý tưởng này.
+
+79
+00:05:16,790 --> 00:05:18,226
+Thông thường di chuyển sách, vì vậy
+
+80
+00:05:18,226 --> 00:05:20,136
+học sinh không phải mang theo sách xung quanh.
+
+81
+00:05:20,136 --> 00:05:22,682
+Nó sẽ tốt hơn cho việc ghi chú, v.v., và
+
+82
+00:05:22,682 --> 00:05:26,569
+sau đó nó sẽ làm tăng danh tiếng của trường như một trường đại học am hiểu công nghệ.
+
+83
+00:05:26,569 --> 00:05:28,472
+Vì vậy, bây giờ đối với đề
+
+84
+00:05:28,472 --> 00:05:34,660
+xuất này, một số giả định mà chúng tôi đang đưa ra để điều này thành công là gì?
+
+85
+00:05:34,660 --> 00:05:37,784
+Vì vậy, nếu bạn nhìn vào nó, một trong những giả định mà chúng tôi đang đưa ra
+
+86
+00:05:37,784 --> 00:05:40,352
+là việc học sinh mang theo sách thực sự là một vấn đề.
+
+87
+00:05:40,352 --> 00:05:44,030
+Họ có thực sự coi việc mang theo sách là một vấn đề không?
+
+88
+00:05:44,030 --> 00:05:48,385
+Một giả định khác mà chúng tôi có là máy tính bảng sẽ cung cấp trải nghiệm người dùng
+
+89
+00:05:48,385 --> 00:05:51,005
+tốt hơn hoặc trải nghiệm đọc tốt hơn cho học sinh.
+
+90
+00:05:51,005 --> 00:05:54,480
+Từ một CEO am hiểu công nghệ, đây là một điều không cần bàn cãi.
+
+91
+00:05:54,480 --> 00:05:57,650
+Bởi vì ai không thích các tiện ích?
+
+92
+00:05:57,650 --> 00:06:02,210
+Giả định thứ ba có thể là sinh viên sẽ sẵn sàng trả tiền cho
+
+93
+00:06:02,210 --> 00:06:07,715
+máy tính bảng và số hóa tất cả những cuốn sách này, và sau đó sinh viên tương lai
+
+94
+00:06:07,715 --> 00:06:13,200
+sẽ có đánh giá thuận lợi cho trường đại học nếu chúng tôi cung cấp sách số hóa.
+
+95
+00:06:13,200 --> 00:06:17,380
+Vì vậy, đó là ít nhất bốn giả định mà chúng tôi đang đưa ra cho
+
+96
+00:06:17,380 --> 00:06:20,720
+ý tưởng này hoặc đề xuất này.
+
+97
+00:06:20,720 --> 00:06:25,640
+Vì vậy, bây giờ, hãy phân loại các giả định này vào bốn thùng đó.
+
+98
+00:06:25,640 --> 00:06:30,440
+Bây giờ, việc phân loại sẽ phụ thuộc rất nhiều vào bối cảnh của nhóm
+
+99
+00:06:30,440 --> 00:06:34,112
+như họ tin vào điều gì hoặc kinh nghiệm của họ là gì?
+
+100
+00:06:34,112 --> 00:06:40,080
+Vì vậy, trong video này, tôi sẽ chỉ chia sẻ phân loại của tôi dựa trên kinh nghiệm của tôi.
+
+101
+00:06:40,080 --> 00:06:44,530
+Vì vậy, đối với lần đầu tiên, đối với tôi, tôi nghĩ đó là khả năng sai thấp.
+
+102
+00:06:44,530 --> 00:06:49,870
+Bởi vì tôi đã là một sinh viên và phải mất khá nhiều công sức
+
+103
+00:06:49,870 --> 00:06:55,860
+để mang tất cả những cuốn sách này suốt cả ngày ở các lớp học khác nhau.
+
+104
+00:06:55,860 --> 00:07:01,943
+Vì vậy, đối với tôi, tôi nghĩ rằng sinh viên có thể coi đó là một vấn đề tồn tại.
+
+105
+00:07:01,943 --> 00:07:05,101
+Nhưng tôi nghĩ nó sẽ có tác động thấp nếu nó sai,
+
+106
+00:07:05,101 --> 00:07:06,870
+nếu giả định này là sai.
+
+107
+00:07:06,870 --> 00:07:12,528
+Bởi vì nếu nó mang lại trải nghiệm đọc tốt hơn, thì tại sao không?
+
+108
+00:07:12,528 --> 00:07:15,730
+Vì vậy, giả định thứ hai là máy tính bảng sẽ cung cấp trải nghiệm đọc tốt hơn.
+
+109
+00:07:15,730 --> 00:07:18,364
+Theo tôi, nó có khả năng sai cao.
+
+110
+00:07:18,364 --> 00:07:20,127
+Bởi vì theo kinh nghiệm của tôi,
+
+111
+00:07:20,127 --> 00:07:24,480
+máy tính bảng chưa bao giờ cung cấp trải nghiệm tốt như một cuốn sách thực sự.
+
+112
+00:07:24,480 --> 00:07:29,264
+Vì vậy, đối với tôi, xác suất sai sẽ rất cao và
+
+113
+00:07:29,264 --> 00:07:34,060
+tôi nghĩ nó sẽ có tác động rất lớn đến ý tưởng nếu nó sai.
+
+114
+00:07:34,060 --> 00:07:37,713
+Giả định thứ ba đối với tôi, đó là khả năng cao là sai.
+
+115
+00:07:37,713 --> 00:07:42,336
+Bởi vì nếu tôi không coi là một trải nghiệm đọc tốt,
+
+116
+00:07:42,336 --> 00:07:47,522
+tôi không nghĩ rằng tôi sẽ sẵn sàng trả cho giải pháp như học phí của mình.
+
+117
+00:07:47,522 --> 00:07:52,211
+Vì vậy, tôi sẽ không tăng học phí, vì việc số hóa sách này và
+
+118
+00:07:52,211 --> 00:07:55,550
+nó sẽ có tác động lớn đến việc bị sai.
+
+119
+00:07:55,550 --> 00:07:59,030
+Thứ tư là sinh viên tương lai sẽ đánh giá trường cao hơn,
+
+120
+00:07:59,030 --> 00:08:01,340
+nếu chúng tôi cung cấp sách số hóa.
+
+121
+00:08:01,340 --> 00:08:04,335
+Một lần nữa, đối với tôi, tôi nghĩ đó là một khả năng cao là sai.
+
+122
+00:08:04,335 --> 00:08:09,903
+Bởi vì tôi nghĩ đó không phải là tiêu chí chính để tôi chọn một trường đại học,
+
+123
+00:08:09,903 --> 00:08:14,920
+nhưng nó sẽ có tác động thấp đến giải pháp hoặc ý tưởng.
+
+124
+00:08:14,920 --> 00:08:16,597
+Vì vậy, một lần nữa ở đây, chúng tôi phân loại nó.
+
+125
+00:08:16,597 --> 00:08:21,011
+Và vì vậy, nếu là với tôi, tôi nghĩ rằng tôi sẽ bắt đầu bằng việc xác nhận hoặc
+
+126
+00:08:21,011 --> 00:08:24,075
+vô hiệu hóa ý tưởng số hai và ba.
+
+127
+00:08:24,075 --> 00:08:26,091
+Vì vậy, tôi sẽ cố gắng xác nhận hoặc
+
+128
+00:08:26,091 --> 00:08:30,964
+vô hiệu hóa hai ý tưởng đó trước khi tôi chuyển sang các ý tưởng khác.

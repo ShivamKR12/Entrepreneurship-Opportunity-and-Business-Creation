@@ -1,0 +1,307 @@
+1
+00:00:07,960 --> 00:00:12,520
+Depois de assistir a este vídeo, você poderá identificar as limitações das métricas de vaidade,
+
+2
+00:00:12,520 --> 00:00:14,721
+descrever o valor das métricas acionáveis e
+
+3
+00:00:14,721 --> 00:00:18,240
+listar exemplos de métricas acionáveis.
+
+4
+00:00:18,240 --> 00:00:20,910
+Cuidado com as métricas de vaidade.
+
+5
+00:00:20,910 --> 00:00:24,660
+Métricas de vaidade são boas para se sentir bem, mas ruins para agir.
+
+6
+00:00:24,660 --> 00:00:28,000
+Por exemplo, considere a métrica de “acessos” a um site.
+
+7
+00:00:28,000 --> 00:00:31,730
+Você pode proclamar: “Isso é incrível, recebemos 10.000 visitas ao nosso site!”
+
+8
+00:00:31,730 --> 00:00:34,120
+Mas... o que significa um golpe?
+
+9
+00:00:34,120 --> 00:00:36,060
+O que representa um hit?
+
+10
+00:00:36,060 --> 00:00:38,890
+Uma pessoa clicou nervosamente 10.000 vezes?
+
+11
+00:00:38,890 --> 00:00:42,230
+10.000 pessoas clicaram uma vez e foram embora?
+
+12
+00:00:42,230 --> 00:00:43,640
+Você não sabe.
+
+13
+00:00:43,640 --> 00:00:47,080
+Você não sabe qual ação deve realizar a seguir porque não sabe qual ação
+
+14
+00:00:47,080 --> 00:00:51,929
+levou os visitantes ao seu site em primeiro lugar e, portanto, não sabe qual
+
+15
+00:00:51,929 --> 00:00:54,010
+ação realizar a seguir.
+
+16
+00:00:54,010 --> 00:00:57,300
+O número de cliques por si só não é uma métrica acionável.
+
+17
+00:00:57,300 --> 00:01:01,420
+Isso indica atividade, mas você não sabe se é uma atividade boa ou uma atividade ruim.
+
+18
+00:01:01,420 --> 00:01:05,830
+Na maioria dos casos, não é uma métrica muito útil.
+
+19
+00:01:05,830 --> 00:01:10,230
+Em vez disso, você quer usar métricas acionáveis.
+
+20
+00:01:10,230 --> 00:01:14,530
+Considere o seguinte: imagine que você adiciona um novo recurso ao seu site e o introduz inicialmente
+
+21
+00:01:14,530 --> 00:01:20,180
+usando o teste A/B, no qual 50% dos clientes do grupo B veem o novo recurso
+
+22
+00:01:20,180 --> 00:01:22,920
+e os outros 50% do grupo A não.
+
+23
+00:01:22,920 --> 00:01:28,170
+Alguns dias depois, você compara a receita que obteve de cada grupo de clientes,
+
+24
+00:01:28,170 --> 00:01:33,380
+observando que o grupo B tem uma receita 20% maior por cliente.
+
+25
+00:01:33,380 --> 00:01:35,500
+Pense em todas as decisões que você pode tomar.
+
+26
+00:01:35,500 --> 00:01:39,939
+Obviamente, você desejará lançar esse recurso para 100% dos seus clientes para começar a
+
+27
+00:01:39,939 --> 00:01:42,189
+aumentar a receita de todos eles.
+
+28
+00:01:42,189 --> 00:01:45,549
+Você pode continuar experimentando mais recursos como esse.
+
+29
+00:01:45,549 --> 00:01:48,000
+Agora você tem uma causa e um efeito.
+
+30
+00:01:48,000 --> 00:01:53,730
+Você sabe o que fez e pode agir para obter mais ou menos o mesmo resultado desejado.
+
+31
+00:01:53,730 --> 00:01:57,799
+Perceba que você provavelmente também descobriu algo que é particularmente valioso para
+
+32
+00:01:57,799 --> 00:01:59,009
+seus clientes.
+
+33
+00:01:59,009 --> 00:02:04,340
+Esse é o poder das métricas acionáveis; portanto, certifique-se de que suas métricas sejam acionáveis.
+
+34
+00:02:04,340 --> 00:02:07,189
+Aqui estão alguns exemplos de métricas acionáveis.
+
+35
+00:02:07,189 --> 00:02:11,170
+Eles vêm de Eric Ries, autor de The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Reduza o tempo de lançamento de novos recursos no mercado.
+
+37
+00:02:13,010 --> 00:02:16,980
+É muito importante poder lançar novos recursos para encantar seus clientes o mais
+
+38
+00:02:16,980 --> 00:02:19,560
+rápido possível.
+
+39
+00:02:19,560 --> 00:02:21,750
+Aumente a disponibilidade geral do produto.
+
+40
+00:02:21,750 --> 00:02:25,300
+Não importa quais novos recursos você introduza se o produto não estiver disponível
+
+41
+00:02:25,300 --> 00:02:27,840
+para seus clientes usarem.
+
+42
+00:02:27,840 --> 00:02:30,440
+Reduza o tempo necessário para implantar uma versão de software.
+
+43
+00:02:30,440 --> 00:02:34,866
+Isso faz parte da primeira métrica, mas se concentra na implantação quando a versão estiver pronta para ser
+
+44
+00:02:34,866 --> 00:02:35,866
+lançada.
+
+45
+00:02:36,173 --> 00:02:40,640
+Aumente a porcentagem de defeitos detectados nos testes antes da produção.
+
+46
+00:02:40,640 --> 00:02:44,630
+É muito importante detectar defeitos o mais cedo possível.
+
+47
+00:02:44,630 --> 00:02:49,340
+Outra forma de analisar isso é reduzir os defeitos no nível de produção.
+
+48
+00:02:49,340 --> 00:02:52,120
+Faça um uso mais eficiente da infraestrutura de hardware.
+
+49
+00:02:52,120 --> 00:02:54,390
+Isso afeta diretamente o custo dos produtos vendidos.
+
+50
+00:02:54,390 --> 00:02:59,200
+Se você reduzir custos, isso significa mais lucro, portanto, usar com eficiência os recursos que você já
+
+51
+00:02:59,200 --> 00:03:02,690
+tem é algo que você pode medir e aplicar.
+
+52
+00:03:02,690 --> 00:03:06,690
+E fornecendo feedback de desempenho e do usuário ao gerente de produto rapidamente.
+
+53
+00:03:06,690 --> 00:03:11,416
+Ter informações quando elas importam é importante para tomar decisões informadas.
+
+54
+00:03:12,546 --> 00:03:18,530
+Em sua palestra de 2017 intitulada “As ferramentas não consertarão seu DevOps quebrado”, Nicole Forsgren
+
+55
+00:03:18,530 --> 00:03:22,470
+identificou o que ela considera as quatro principais métricas acionáveis.
+
+56
+00:03:22,470 --> 00:03:24,660
+O primeiro é o prazo médio de entrega.
+
+57
+00:03:24,660 --> 00:03:28,300
+Quanto tempo leva para uma ideia chegar à produção?
+
+58
+00:03:28,300 --> 00:03:32,290
+A partir do momento em que sua parte interessada solicita o novo recurso, quanto tempo leva para que esse recurso
+
+59
+00:03:32,290 --> 00:03:34,710
+chegue às mãos deles?
+
+60
+00:03:34,710 --> 00:03:36,500
+A segunda é a frequência de liberação. Com que
+
+61
+00:03:36,500 --> 00:03:38,420
+rapidez você pode liberar coisas?
+
+62
+00:03:38,420 --> 00:03:41,500
+Espero que, tão rápido quanto você precisar e o mais rápido possível.
+
+63
+00:03:41,500 --> 00:03:46,640
+Você não quer ser incomodado por um concorrente e demorar muito para responder.
+
+64
+00:03:46,640 --> 00:03:49,070
+A terceira é a taxa de falha de mudança.
+
+65
+00:03:49,070 --> 00:03:52,120
+Quando você empurra coisas para fora, com que frequência elas falham?
+
+66
+00:03:52,120 --> 00:03:56,900
+Você quer ter certeza de que, embora possa lançar mais rapidamente, as alterações não falhem
+
+67
+00:03:56,900 --> 00:03:58,240
+ao serem implantadas.
+
+68
+00:03:58,240 --> 00:04:02,570
+A velocidade não tem sentido se desestabiliza o sistema.
+
+69
+00:04:02,570 --> 00:04:04,870
+O quarto, tempo médio de recuperação.
+
+70
+00:04:04,870 --> 00:04:08,460
+Quanto tempo leva quando algo não consegue se recuperar da falha?
+
+71
+00:04:08,460 --> 00:04:13,330
+Em vez de se preocupar com o tempo médio até o fracasso, você quer ser resiliente ao fracasso
+
+72
+00:04:13,330 --> 00:04:16,250
+e se recuperar rapidamente quando isso acontecer.
+
+73
+00:04:16,250 --> 00:04:20,910
+Neste vídeo, você aprendeu que métricas de vaidade podem ser atraentes à primeira vista, mas oferecem insights acionáveis
+
+74
+00:04:20,910 --> 00:04:23,323
+limitados.
+
+75
+00:04:23,323 --> 00:04:28,800
+As métricas acionáveis fornecem maneiras significativas de medir seu processo e trabalhar em direção às metas.
+
+76
+00:04:28,800 --> 00:04:34,889
+As métricas acionáveis do DevOps incluem tempo médio de entrega, frequência de lançamento, taxa de falha de alteração
+
+77
+00:04:34,889 --> 00:04:36,868
+e tempo médio de recuperação.

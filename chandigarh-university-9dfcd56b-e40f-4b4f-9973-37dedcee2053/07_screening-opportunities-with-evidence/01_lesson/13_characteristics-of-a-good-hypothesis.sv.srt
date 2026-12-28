@@ -1,0 +1,247 @@
+1
+00:00:00,470 --> 00:00:03,030
+Vi startar tankeexperiment,
+
+2
+00:00:03,030 --> 00:00:06,795
+där vi startar alla experiment med hypotesen.
+
+3
+00:00:06,795 --> 00:00:10,650
+Vad är det som gör en hypotes bra?
+
+4
+00:00:10,650 --> 00:00:13,185
+Tja, en bra hypotes har
+
+5
+00:00:13,185 --> 00:00:16,515
+en mycket tydlig uppsättning egenskaper.
+
+6
+00:00:16,515 --> 00:00:21,045
+För det första är en bra hypotes testbar.
+
+7
+00:00:21,045 --> 00:00:22,935
+Det här är den stora kahuna,
+
+8
+00:00:22,935 --> 00:00:24,465
+den som verkligen betyder något.
+
+9
+00:00:24,465 --> 00:00:28,320
+En hypotes som inte kan testas är värdelös.
+
+10
+00:00:28,320 --> 00:00:30,570
+Med andra ord, om du inte kan ta med
+
+11
+00:00:30,570 --> 00:00:33,450
+data att bära på det, fortsätt arbeta.
+
+12
+00:00:33,450 --> 00:00:35,910
+Av alla antagna hypoteser
+
+13
+00:00:35,910 --> 00:00:38,580
+som genereras av cheferna vi arbetar med
+
+14
+00:00:38,580 --> 00:00:40,490
+misslyckas 90 procent av dem
+
+15
+00:00:40,490 --> 00:00:42,545
+detta första test eftersom de är vaga,
+
+16
+00:00:42,545 --> 00:00:46,465
+de är abstrakta och de är verkligen inte hypotes.
+
+17
+00:00:46,465 --> 00:00:49,550
+Den vanligaste fallgropen vi hittar är att
+
+18
+00:00:49,550 --> 00:00:52,850
+kalla en idé för en ny produkt, en hypotes.
+
+19
+00:00:52,850 --> 00:00:55,640
+Men en ny produktidé
+
+20
+00:00:55,640 --> 00:00:58,610
+utgör aldrig en testbar hypotes.
+
+21
+00:00:58,610 --> 00:01:02,440
+Varför? Det testar bara genomförbarheten.
+
+22
+00:01:02,440 --> 00:01:04,910
+Du behöver ett värdeförslag och
+
+23
+00:01:04,910 --> 00:01:07,370
+en identifierad målmarknad för att
+
+24
+00:01:07,370 --> 00:01:10,625
+testa värdeskapande. Det är den viktiga.
+
+25
+00:01:10,625 --> 00:01:16,640
+För det andra är en bra hypotes så specifik som möjligt.
+
+26
+00:01:16,640 --> 00:01:18,335
+För att kunna testas
+
+27
+00:01:18,335 --> 00:01:21,185
+kräver ett förslag specificitet.
+
+28
+00:01:21,185 --> 00:01:25,580
+Det kräver också förmågan att bli obekräftad.
+
+29
+00:01:25,580 --> 00:01:27,820
+De två går hand i hand.
+
+30
+00:01:27,820 --> 00:01:30,230
+Utan tillräcklig information om
+
+31
+00:01:30,230 --> 00:01:32,330
+nyckelelement, som till exempel
+
+32
+00:01:32,330 --> 00:01:35,180
+den specifika kundgrupp du vill rikta in dig på,
+
+33
+00:01:35,180 --> 00:01:37,670
+kommer dina tester att ge resultat
+
+34
+00:01:37,670 --> 00:01:40,525
+lika vaga som din hypotes.
+
+35
+00:01:40,525 --> 00:01:44,285
+Beskrivare som nuvarande kunder fungerar inte heller.
+
+36
+00:01:44,285 --> 00:01:46,340
+Du kommer att frestas att ange
+
+37
+00:01:46,340 --> 00:01:49,210
+marknaden så brett som möjligt.
+
+38
+00:01:49,210 --> 00:01:51,920
+Gör det inte. Du får chansen
+
+39
+00:01:51,920 --> 00:01:53,060
+att visa att det
+
+40
+00:01:53,060 --> 00:01:56,570
+sannolikt finns en stor bred marknad för din idé senare.
+
+41
+00:01:56,570 --> 00:01:59,300
+Men för tillfället är tanken att utforma
+
+42
+00:01:59,300 --> 00:02:03,920
+så enkelt och specifikt intyg som möjligt.
+
+43
+00:02:03,920 --> 00:02:09,890
+För det tredje är en bra hypotes inte självklar.
+
+44
+00:02:09,890 --> 00:02:13,745
+Okej, den här kastar jag in bara för att spara tid.
+
+45
+00:02:13,745 --> 00:02:16,415
+Tekniskt sett kan du skapa och testa
+
+46
+00:02:16,415 --> 00:02:19,250
+ett helt uppenbart värdeförslag.
+
+47
+00:02:19,250 --> 00:02:22,190
+Men varför skulle du vilja? Tänk på det.
+
+48
+00:02:22,190 --> 00:02:25,880
+Vilken typ av hypoteser gillade Sherlock Holmes bäst?
+
+49
+00:02:25,880 --> 00:02:28,790
+Aldrig den uppenbara eftersom du inte bygger en karriär som
+
+50
+00:02:28,790 --> 00:02:30,905
+en berömd detektiv eller
+
+51
+00:02:30,905 --> 00:02:34,475
+innovationsledare genom att föreslå det uppenbara.
+
+52
+00:02:34,475 --> 00:02:36,740
+Det är bra för din hypotes att
+
+53
+00:02:36,740 --> 00:02:39,380
+se självklar ut i efterhand.
+
+54
+00:02:39,380 --> 00:02:42,745
+De bästa gör det i allmänhet, men inte på förhand.
+
+55
+00:02:42,745 --> 00:02:46,430
+Varje hypotes som är värd sitt salt
+
+56
+00:02:46,430 --> 00:02:50,825
+gör att de oinformerade kliar sig i huvudet tidigt,
+
+57
+00:02:50,825 --> 00:02:53,885
+eureka-ögonblicket kommer senare.
+
+58
+00:02:53,885 --> 00:02:59,330
+En bra hypotes är också värt besväret att testa den.
+
+59
+00:02:59,330 --> 00:03:01,745
+Det vill säga utbetalningen är
+
+60
+00:03:01,745 --> 00:03:04,645
+åtminstone potentiellt värt din ansträngning.
+
+61
+00:03:04,645 --> 00:03:07,190
+Här antar vi att du är en upptagen person
+
+62
+00:03:07,190 --> 00:03:10,470
+med begränsad tid och resurser att investera.

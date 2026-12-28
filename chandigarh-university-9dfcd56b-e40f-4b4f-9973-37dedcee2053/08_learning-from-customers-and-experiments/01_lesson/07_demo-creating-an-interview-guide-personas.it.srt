@@ -1,0 +1,411 @@
+1
+00:00:01,440 --> 00:00:02,080
+In questo video,
+
+2
+00:00:02,080 --> 00:00:05,220
+impareremo come iniziare la nostra guida al colloquio e esamineremo
+
+3
+00:00:05,220 --> 00:00:10,020
+in particolare le domande relative all'ipotesi personale.
+
+4
+00:00:10,020 --> 00:00:13,040
+Come promemoria, questa è una guida, non un questionario.
+
+5
+00:00:13,040 --> 00:00:17,146
+Quindi è per aiutarvi a porre domande migliori sull'argomento, a ricordare
+
+6
+00:00:17,146 --> 00:00:21,911
+come volete usare il vostro tempo, nel corso del tempo che avete a disposizione, ed
+
+7
+00:00:21,911 --> 00:00:25,526
+è qualcosa su cui dovreste ripetere e modificare liberamente.
+
+8
+00:00:25,526 --> 00:00:28,680
+Vorremo iniziare con domande molto generiche.
+
+9
+00:00:28,680 --> 00:00:32,870
+A proposito, avresti dovuto iniziare l'intervista sull'argomento o
+
+10
+00:00:32,870 --> 00:00:36,080
+meno, magari con la tua domanda di screening.
+
+11
+00:00:36,080 --> 00:00:40,670
+Quindi questa è una domanda semplice e concreta, che farai ai soggetti per assicurarti che
+
+12
+00:00:40,670 --> 00:00:44,140
+appartengano davvero alla persona che ti interessa.
+
+13
+00:00:44,140 --> 00:00:49,310
+In questo caso, quanti lavori HVAC avete svolto nell'ultimo mese.
+
+14
+00:00:51,470 --> 00:00:56,186
+Quindi la prima domanda che potremmo fare qui è piuttosto generica,
+
+15
+00:00:56,186 --> 00:01:00,048
+tipo, dimmi come diventare un tecnico HVAC.
+
+16
+00:01:02,999 --> 00:01:06,050
+E poi potremmo chiedere informazioni sul lavoro.
+
+17
+00:01:06,050 --> 00:01:12,930
+Cosa ti piace di più, di meno?
+
+18
+00:01:12,930 --> 00:01:18,370
+Cosa c'è di difficile, facile in questo lavoro?
+
+19
+00:01:18,370 --> 00:01:20,030
+Ancora una volta sono solo appunti.
+
+20
+00:01:20,030 --> 00:01:23,510
+Presumibilmente non leggerai questa guida alle interviste.
+
+21
+00:01:24,950 --> 00:01:29,060
+E poi, se abbiamo la sensazione di avere difficoltà a capire qualcosa dall'argomento,
+
+22
+00:01:29,060 --> 00:01:32,080
+potremmo iniziare un po' solo
+
+23
+00:01:32,080 --> 00:01:37,040
+a questo punto della sequenza con qualcosa del genere, ne ho sentito parlare così e così.
+
+24
+00:01:37,040 --> 00:01:38,443
+E questo vale per te?
+
+25
+00:01:40,945 --> 00:01:45,135
+Quindi chiederemo più specificamente com'è il loro lavoro, com'è
+
+26
+00:01:45,135 --> 00:01:50,050
+per loro una giornata nella vita mentre fanno queste riparazioni HVAC.
+
+27
+00:01:50,050 --> 00:01:55,158
+Quindi potremmo chiedere qualcosa del tipo:
+
+28
+00:01:55,158 --> 00:02:01,486
+diresti di avere una specialità, un particolare tipo di lavoro che svolgi?
+
+29
+00:02:05,353 --> 00:02:11,195
+Nel contesto HVAC o potremmo chiedere qualcosa del tipo,
+
+30
+00:02:11,195 --> 00:02:15,360
+parlami dell'ultimo lavoro che hai svolto.
+
+31
+00:02:15,360 --> 00:02:18,848
+E come abbiamo già detto, probabilmente diranno:
+
+32
+00:02:18,848 --> 00:02:22,290
+beh, mi viene in mente questo lavoro martedì scorso, ma non era tipico.
+
+33
+00:02:22,290 --> 00:02:23,050
+Questo va bene.
+
+34
+00:02:23,050 --> 00:02:28,290
+A questo punto devi solo convincerli a passare ai dettagli e
+
+35
+00:02:28,290 --> 00:02:31,330
+alle domande supplementari che potresti porre per ottenere il giusto livello di
+
+36
+00:02:31,330 --> 00:02:32,700
+dettaglio.
+
+37
+00:02:32,700 --> 00:02:38,690
+Volete dire chi altro era coinvolto?
+
+38
+00:02:38,690 --> 00:02:41,810
+La spedizione, il cliente, queste sono cose che saranno molto
+
+39
+00:02:41,810 --> 00:02:47,090
+importanti per noi, man mano che scopriremo come sviluppare un software che standardizzi
+
+40
+00:02:47,090 --> 00:02:49,720
+e automatizzi il modo in cui queste persone lavorano insieme.
+
+41
+00:02:49,720 --> 00:02:52,893
+E a questo punto potremmo chiederci:
+
+42
+00:02:52,893 --> 00:02:58,260
+cos'era difficile e facile in quel lavoro?
+
+43
+00:02:58,260 --> 00:03:01,810
+Oppure potremmo porre loro domande normative come:
+
+44
+00:03:01,810 --> 00:03:05,440
+quale parte di quel lavoro avrebbe potuto essere svolto, secondo te
+
+45
+00:03:05,440 --> 00:03:06,860
+avrebbe potuto essere fatto meglio o cosa avresti voluto fare?
+
+46
+00:03:07,970 --> 00:03:12,050
+Ora stiamo entrando nell'area del pensare, vedere, sentire e fare.
+
+47
+00:03:12,050 --> 00:03:16,720
+Quindi, con la parte del pensiero, come ricorderete, stiamo raggiungendo la tensione tra il
+
+48
+00:03:16,720 --> 00:03:19,870
+modo in cui vedono le cose ora e come vorrebbero che fossero.
+
+49
+00:03:19,870 --> 00:03:23,000
+Quando cerchiamo di capire la tensione tra come sono le cose e
+
+50
+00:03:23,000 --> 00:03:27,530
+come dovrebbero essere, qualcosa di più facile è iniziare da come dovrebbero essere idealmente.
+
+51
+00:03:27,530 --> 00:03:32,308
+Come dovrebbero essere fatte le cose idealmente?
+
+52
+00:03:32,308 --> 00:03:35,779
+E ancora una volta, speriamo di farlo sulla base degli esempi specifici
+
+53
+00:03:35,779 --> 00:03:38,530
+che abbiamo visto insieme in sequenza.
+
+54
+00:03:38,530 --> 00:03:44,790
+E poi possiamo chiedere, possiamo attirare l'attenzione chiedendoci: come vanno le cose adesso?
+
+55
+00:03:44,790 --> 00:03:45,748
+In che modo è diverso?
+
+56
+00:03:48,272 --> 00:03:49,698
+Con la parte «vedere» di think
+
+57
+00:03:49,698 --> 00:03:53,870
+, see, feel, do, cerchiamo di capire cosa influenza il loro punto di vista.
+
+58
+00:03:53,870 --> 00:03:55,350
+Perché hanno pensato quello che pensano?
+
+59
+00:03:55,350 --> 00:03:56,553
+Si tratta di discussioni con colleghi?
+
+60
+00:03:56,553 --> 00:03:58,127
+Cose che leggono.
+
+61
+00:03:58,127 --> 00:04:04,227
+Quindi potremmo chiedere loro come fai a sapere cosa c'è di nuovo, cosa sta succedendo?
+
+62
+00:04:07,594 --> 00:04:12,733
+E poi, dato che vogliamo capire quali sono le fonti più influenti,
+
+63
+00:04:12,733 --> 00:04:17,296
+potresti chiedere qualcosa del tipo, chi pensi che lo stia facendo meglio?
+
+64
+00:04:17,296 --> 00:04:22,880
+Qual è la carriera che preferiresti emulare?
+
+65
+00:04:25,260 --> 00:04:27,380
+Poi, quando arriviamo alla parte sul campo,
+
+66
+00:04:27,380 --> 00:04:32,340
+speriamo di avere molti esempi specifici di cui parlare fino a questo punto
+
+67
+00:04:32,340 --> 00:04:35,740
+, quindi non chiediamo loro solo: come ti senti quando fai questi lavori?
+
+68
+00:04:35,740 --> 00:04:37,170
+Probabilmente non funzionerà.
+
+69
+00:04:37,170 --> 00:04:42,380
+Farlo sulla base di esempi specifici è probabilmente la cosa più efficace.
+
+70
+00:04:43,720 --> 00:04:47,370
+Quindi, se non l'abbiamo già fatto, vogliamo passare a un esempio specifico qui.
+
+71
+00:04:47,370 --> 00:04:52,328
+Raccontami dell'ultima volta che hai fatto una riparazione,
+
+72
+00:04:52,328 --> 00:04:56,348
+o forse è successa una certa cosa.
+
+73
+00:04:58,929 --> 00:05:03,921
+Se pensiamo che ci siano determinati fattori scatenanti a cui si riferiscono emotivamente,
+
+74
+00:05:03,921 --> 00:05:07,432
+allora ci chiediamo qualcosa come: cosa ti motiva?
+
+75
+00:05:10,187 --> 00:05:15,045
+Quali parti del lavoro sono più gratificanti?
+
+76
+00:05:16,518 --> 00:05:20,210
+Perché vogliamo assicurarci di capire ciò che è entusiasmante del lavoro, ciò che li motiva,
+
+77
+00:05:20,210 --> 00:05:23,720
+ciò che li demotiva rispetto al lavoro.
+
+78
+00:05:25,080 --> 00:05:26,550
+Quando arriviamo alla parte da svolgere,
+
+79
+00:05:26,550 --> 00:05:30,000
+vogliamo approfondire i dettagli fattuali che ci stanno a cuore.
+
+80
+00:05:30,000 --> 00:05:34,680
+Quindi potremmo chiedere loro, quanti lavori fate a settimana?
+
+81
+00:05:36,760 --> 00:05:38,310
+Quante ore sono?
+
+82
+00:05:40,401 --> 00:05:43,992
+Quanto tempo alla guida?
+
+83
+00:05:43,992 --> 00:05:45,177
+Quanto tempo?
+
+84
+00:05:47,610 --> 00:05:53,730
+Ora basta dire che queste cose non sono individuali.
+
+85
+00:05:53,730 --> 00:05:58,730
+Vuoi assicurarti di conoscere tutto questo nel contesto di una persona olistica.
+
+86
+00:05:58,730 --> 00:06:01,010
+E poiché intervisti effettivamente i soggetti,
+
+87
+00:06:01,010 --> 00:06:05,570
+è davvero importante prendere appunti molto, molto dettagliati per un paio di motivi.
+
+88
+00:06:05,570 --> 00:06:09,760
+Primo, se pensate di avere una risposta alla domanda «do do do»,
+
+89
+00:06:09,760 --> 00:06:12,258
+beh, sappiamo già quanti lavori svolgono e così via.
+
+90
+00:06:12,258 --> 00:06:16,900
+Bene, potreste scoprire che ci sono differenze significative nei personaggi e
+
+91
+00:06:16,900 --> 00:06:21,590
+se volete esaminare la relazione tra le persone che svolgono molti lavori o
+
+92
+00:06:21,590 --> 00:06:22,810
+relativamente pochi lavori e
+
+93
+00:06:22,810 --> 00:06:25,220
+le altre cose che avete sentito dire da loro, questa è la prima ragione.
+
+94
+00:06:26,380 --> 00:06:29,804
+E probabilmente il motivo più importante, per cui vuoi assicurarti di
+
+95
+00:06:29,804 --> 00:06:32,312
+toccare almeno tutte queste cose in ogni intervista.
+
+96
+00:06:32,312 --> 00:06:37,195
+E prendete appunti molto dettagliati: cose che a
+
+97
+00:06:37,195 --> 00:06:41,840
+un certo punto non vi sembravano importanti possono rivelarsi davvero importanti man mano che la vostra prospettiva
+
+98
+00:06:41,840 --> 00:06:43,520
+sul progetto si evolve.
+
+99
+00:06:43,520 --> 00:06:46,436
+Ecco come descriveremmo queste guide per le interviste e
+
+100
+00:06:46,436 --> 00:06:49,008
+ripeto, proprio come molte altre cose che facciamo.
+
+101
+00:06:49,008 --> 00:06:52,540
+Continueremo su queste cose man mano che vedremo cosa funziona per noi.
+
+102
+00:06:52,540 --> 00:06:56,872
+Nel prossimo video, vedremo come completare la guida all'intervista con
+
+103
+00:06:56,872 --> 00:07:01,157
+alcune domande più incentrate specificamente sugli scenari problematici.

@@ -1,0 +1,507 @@
+1
+00:00:03,745 --> 00:00:08,252
+Ebben a leckében mélyebben megvizsgáljuk a Lean Startup néhány lépését a
+
+2
+00:00:08,252 --> 00:00:12,762
+design gondolkodással, és a két lépés, amelyről beszélni fogunk, az, hogyan azonosítja a
+
+3
+00:00:12,762 --> 00:00:18,190
+feltételezéseket, és hogyan kategorizálja ezeket a feltételezéseket a legkockázatosabb feltételezésekbe?
+
+4
+00:00:18,190 --> 00:00:22,919
+Tehát amiről valójában beszélünk, az ebben a diagramban, amelyről beszéltünk, a
+
+5
+00:00:22,919 --> 00:00:25,634
+Lean Startup-ról és a design gondolkodásról. Erről a
+
+6
+00:00:25,634 --> 00:00:27,994
+két lépésről beszélünk.
+
+7
+00:00:27,994 --> 00:00:31,038
+A felhasználóval és a megoldással kapcsolatos feltételezések,
+
+8
+00:00:31,038 --> 00:00:35,580
+majd a felhasználóval és a megoldással kapcsolatos legkockázatosabb feltételezések azonosítása.
+
+9
+00:00:36,690 --> 00:00:37,870
+Szóval, hogy csinálsz?
+
+10
+00:00:38,970 --> 00:00:43,295
+Tehát a feltételezések felsorolása szempontjából az, hogy meghívja az összes
+
+11
+00:00:43,295 --> 00:00:45,089
+funkcionális csapatot.
+
+12
+00:00:45,089 --> 00:00:48,575
+Tehát a többfunkciós csapat összes tagja, a
+
+13
+00:00:48,575 --> 00:00:53,350
+technikai emberek, az üzleti emberek, az üzleti érdekelt felek és az
+
+14
+00:00:53,350 --> 00:00:57,138
+összes többi érdekelt fél, akik részt vesznek ebben az ötletben, és akik betek
+
+15
+00:00:57,138 --> 00:00:59,588
+intést nyújthatnak a felhasználókba.
+
+16
+00:00:59,588 --> 00:01:04,450
+Ebben az esetben hallgatóink és ötlet a megoldásról.
+
+17
+00:01:04,450 --> 00:01:09,210
+Tehát miután összehozták ezt a többfunkciós csapatot, megkérdezik,
+
+18
+00:01:09,210 --> 00:01:13,560
+mit feltételezünk felhasználóinkkal és ügyfeleinkkel kapcsolatban a megoldásunkkal vagy az
+
+19
+00:01:13,560 --> 00:01:16,839
+ötletünkkel kapcsolatban, és mit feltételezünk megoldásunkkal kapcsolatban?
+
+20
+00:01:17,890 --> 00:01:21,386
+És akkor még egy kérdés, hogy mi kell történnie ahhoz, hogy
+
+21
+00:01:21,386 --> 00:01:24,738
+megoldásunk sikeres legyen a kiadás után?
+
+22
+00:01:24,738 --> 00:01:27,819
+Tehát meg akarja érteni, hogy a felhasználó részt vesz
+
+23
+00:01:27,819 --> 00:01:30,590
+a tevékenységben, ahogy elvárjuk tőle?
+
+24
+00:01:30,590 --> 00:01:35,314
+Tehát például, ha létrehoztunk egy alkalmazást valamiről, ami a futáshoz kapcsolódik,
+
+25
+00:01:35,314 --> 00:01:39,280
+akkor látni akarjuk, hogy le fogják-e tölteni ezt az alkalmazást?
+
+26
+00:01:39,280 --> 00:01:42,070
+Felismerik-e a felhasználók az alkalmazás értékét?
+
+27
+00:01:42,070 --> 00:01:46,507
+Tehát ha megnézik ezt az alkalmazást a boltban,
+
+28
+00:01:46,507 --> 00:01:50,960
+akkor tetszeni fog nekik, amit erről mondunk?
+
+29
+00:01:50,960 --> 00:01:53,530
+Felismerik-e ennek az alkalmazásnak az értékét?
+
+30
+00:01:53,530 --> 00:01:55,481
+Képes-e a felhasználó használni ezt az alkalmazást?
+
+31
+00:01:55,481 --> 00:02:00,150
+Tehát futás közben képesek lesznek-e használni azt, amit reméljük, hogy felhasználni fognak?
+
+32
+00:02:00,150 --> 00:02:04,275
+És vajon a felhasználóknak rendelkeznek-e minden olyan dolgot, amire szükségük van az alkalmazás használatához?
+
+33
+00:02:04,275 --> 00:02:09,331
+Tehát például a futás során a felhasználói csoport, amelyre összpontosítunk,
+
+34
+00:02:09,331 --> 00:02:13,130
+valóban hordok-e telefont futás közben?
+
+35
+00:02:13,130 --> 00:02:16,979
+Tehát megvan-e minden, amit szeretnénk,
+
+36
+00:02:16,979 --> 00:02:20,501
+hogy a tevékenység során rendelkezzenek, amelyre azt akarjuk, hogy használhassák alkalmazásunkat?
+
+37
+00:02:20,501 --> 00:02:25,148
+Tehát ismét fel fogja tenni ezeket a kérdéseket, hogy segítsen azonosítani azokat a
+
+38
+00:02:25,148 --> 00:02:30,330
+feltételezéseket, amelyek szerint ha ezek a feltételezések tévesek, érvénytelenítheti ötletünket.
+
+39
+00:02:31,730 --> 00:02:34,334
+Most, miután azonosította ezeket a feltételezéseket,
+
+40
+00:02:34,334 --> 00:02:37,746
+akkor két dimenzióban szeretne beszélni ezekről a feltételezésekről.
+
+41
+00:02:37,746 --> 00:02:42,618
+Az egyik az a valószínűsége, hogy feltételezéseink tévesek lesznek, a
+
+42
+00:02:42,618 --> 00:02:47,201
+második pedig az, hogy milyen hatással lesz a megoldásunkra,
+
+43
+00:02:47,201 --> 00:02:50,100
+ha feltételezésünk téves?
+
+44
+00:02:50,100 --> 00:02:54,654
+Tehát ebben a két dimenzióban szeretnénk beszélni vagy osztályozni a feltételezéseinket. És
+
+45
+00:02:54,654 --> 00:02:59,168
+nagyon finom szemcsés osztályozást végezhet, ahol rengeteg
+
+46
+00:02:59,168 --> 00:03:01,760
+osztályozást végez, sok szinte
+
+47
+00:03:01,760 --> 00:03:07,680
+t, vagy csak két szintet készíthet, ami mindegyik mérethez alacsony és magas.
+
+48
+00:03:07,680 --> 00:03:09,403
+Tehát ez négy variációt ad.
+
+49
+00:03:09,403 --> 00:03:12,904
+Az egyik változat az, hogy alacsony a valószínűsége annak, hogy helytelen lesz, és
+
+50
+00:03:12,904 --> 00:03:15,410
+alacsony hatással lenne a megoldásra.
+
+51
+00:03:15,410 --> 00:03:18,815
+A második az, hogy alacsony a valószínűsége annak, hogy a feltételezés téves, de
+
+52
+00:03:18,815 --> 00:03:21,727
+nagy hatással lesz a megoldásra, ha téves.
+
+53
+00:03:21,727 --> 00:03:25,301
+A harmadik nagy valószínűsége lenne, hogy rossz lesz, de kev
+
+54
+00:03:25,301 --> 00:03:29,906
+és hatással lesz a megoldásra, az utolsó pedig nagy valószínűsége lenne,
+
+55
+00:03:29,906 --> 00:03:33,750
+hogy helytelen lesz, és nagy hatással lesz a megoldásra.
+
+56
+00:03:33,750 --> 00:03:38,221
+Tehát ha az összes feltételezésedet ebbe a négy vödrbe sorolja,
+
+57
+00:03:38,221 --> 00:03:42,387
+akkor beszélni akarsz arról, hogy ha sok ilyen feltételezés létezik,
+
+58
+00:03:42,387 --> 00:03:46,327
+akkor melyek a nagy valószínűséggel és a nagy hatással, és ez
+
+59
+00:03:46,327 --> 00:03:49,623
+ekkel a feltételezésekkel akarod kezdeni. Ez azt jelenti,
+
+60
+00:03:49,623 --> 00:03:54,960
+hogy először érvényesíteni vagy érvényteleníteni szeretné a vödörben lévő feltételezéseket.
+
+61
+00:03:54,960 --> 00:03:59,451
+Tehát most vegyünk egy példát, és végezzük ezeket a lépéseket.
+
+62
+00:03:59,451 --> 00:04:03,870
+Tehát mondjuk, volt egy Szabadművészeti Főiskola.
+
+63
+00:04:03,870 --> 00:04:07,412
+A vidéki térségben van, távol a várostól, és
+
+64
+00:04:07,412 --> 00:04:11,157
+javítani akarják a főiskola imázsát.
+
+65
+00:04:11,157 --> 00:04:15,610
+És ezért felbéreltek egy CTO-t egy Tudományos és Technológiai Főiskoláról, és olyan
+
+66
+00:04:15,610 --> 00:04:20,325
+feladatot adtak neki, mint hé, javítani tudnád a főiskolánk imázsát?
+
+67
+00:04:20,325 --> 00:04:25,419
+Mert növelni akarjuk a hallgatók minőségét és
+
+68
+00:04:25,419 --> 00:04:29,956
+növelni a főiskola imázsát az iparban.
+
+69
+00:04:29,956 --> 00:04:34,463
+Tehát a CTO egyfajta összegyűjtötte a csapatát, vagy megszervezte a csapatát,
+
+70
+00:04:34,463 --> 00:04:37,090
+felvett pár tanácsadót.
+
+71
+00:04:37,090 --> 00:04:40,729
+És azt mondták, mi javíthatja a főiskola imázsát?
+
+72
+00:04:40,729 --> 00:04:44,160
+És előálltak ezzel a gondolattal, hogy digitalizálják a könyveket.
+
+73
+00:04:44,160 --> 00:04:48,948
+Tehát digitalizálni akarták az összes könyvet vagy legalábbis az összes tankönyvet,
+
+74
+00:04:48,948 --> 00:04:53,904
+amelyet a diákok használnak, majd minden hallgatónak egy táblagépet akarnak adni,
+
+75
+00:04:53,904 --> 00:04:57,267
+hogy ezeket a könyveket a táblagépen olvashatják. És
+
+76
+00:04:57,267 --> 00:05:02,637
+ennek a kutatásnak és a digitalizálásnak a költségeit, valamint
+
+77
+00:05:02,637 --> 00:05:08,446
+a táblagép költségeit belefoglalják a főiskolai díjba, és
+
+78
+00:05:08,446 --> 00:05:16,790
+az előny, amely a csapat szerint sokkal jobb olvasási élmény volt ebből az ötletből.
+
+79
+00:05:16,790 --> 00:05:18,226
+Normális a könyvek megkerülése, így a
+
+80
+00:05:18,226 --> 00:05:20,136
+diákoknak nem kell magával vinniük a könyveket.
+
+81
+00:05:20,136 --> 00:05:22,682
+Jobb lesz a jegyzetek készítéséhez stb., és ez
+
+82
+00:05:22,682 --> 00:05:26,569
+után növeli az iskola hírnevét, mint technikai hozzáértő főiskola.
+
+83
+00:05:26,569 --> 00:05:28,472
+Tehát most ehhez a javaslat
+
+84
+00:05:28,472 --> 00:05:34,660
+hoz, milyen feltételezéseket teszünk annak érdekében, hogy ez sikeres legyen?
+
+85
+00:05:34,660 --> 00:05:37,784
+Tehát ha megnézné, az egyik feltételezésünk az, hogy való
+
+86
+00:05:37,784 --> 00:05:40,352
+jában problémát jelent a diákok számára, ha könyveket hordoznak.
+
+87
+00:05:40,352 --> 00:05:44,030
+Tényleg problémának tartják a könyvek hordozását?
+
+88
+00:05:44,030 --> 00:05:48,385
+Egy másik feltételezésünk, hogy a táblagépek jobb felhasználói élményt vagy
+
+89
+00:05:48,385 --> 00:05:51,005
+jobb olvasási élményt nyújtanak a hallgatók számára.
+
+90
+00:05:51,005 --> 00:05:54,480
+Egy technikailag hozzáértő vezérigazgatótól, ez semmi értelem.
+
+91
+00:05:54,480 --> 00:05:57,650
+Mert ki nem szereti a kütyüket?
+
+92
+00:05:57,650 --> 00:06:02,210
+A harmadik feltételezés az lehet, hogy a hallgatók hajlandóak lesznek fizetni a
+
+93
+00:06:02,210 --> 00:06:07,715
+táblagépért és ezeknek a könyveknek a digitalizálásáért, majd a leendő hallgatók
+
+94
+00:06:07,715 --> 00:06:13,200
+kedvező minősítéssel rendelkeznek a főiskola számára, ha digitalizált könyveket biztosítunk.
+
+95
+00:06:13,200 --> 00:06:17,380
+Tehát ez legalább ez a négy feltételezés, amelyet ehhez az
+
+96
+00:06:17,380 --> 00:06:20,720
+ötlethez vagy ehhez a javaslathoz teszünk.
+
+97
+00:06:20,720 --> 00:06:25,640
+Tehát most kategorizáljuk ezeket a feltételezéseket ebbe a négy vödrbe.
+
+98
+00:06:25,640 --> 00:06:30,440
+Most, a kategorizálás nagymértékben függ a csapat kontextusától,
+
+99
+00:06:30,440 --> 00:06:34,112
+például miben hisznek, vagy mi a tapasztalatuk?
+
+100
+00:06:34,112 --> 00:06:40,080
+Tehát ebben a videóban csak megosztom a kategorizálásomat a tapasztalataim alapján.
+
+101
+00:06:40,080 --> 00:06:44,530
+Tehát az első esetében, számomra, azt hiszem, alacsony a valószínűsége annak, hogy tévedek.
+
+102
+00:06:44,530 --> 00:06:49,870
+Mert diák
+
+103
+00:06:49,870 --> 00:06:55,860
+voltam, és elég sok munka volt ezeket a könyveket egész nap különböző osztályokban hordozni.
+
+104
+00:06:55,860 --> 00:07:01,943
+Tehát számomra úgy gondolom, hogy a diákok ezt létező problémának tekinthetik.
+
+105
+00:07:01,943 --> 00:07:05,101
+De úgy gondolom, hogy kevés hatással lesz, ha helytelen,
+
+106
+00:07:05,101 --> 00:07:06,870
+ha ez a feltételezés helytelen.
+
+107
+00:07:06,870 --> 00:07:12,528
+Mert ha jobb olvasási élményt nyújt, akkor miért ne?
+
+108
+00:07:12,528 --> 00:07:15,730
+Tehát a második feltételezés az, hogy a tabletta jobb olvasási élményt nyújt.
+
+109
+00:07:15,730 --> 00:07:18,364
+Véleményem szerint nagy a valószínűsége annak, hogy téved. M@@
+
+110
+00:07:18,364 --> 00:07:20,127
+ert tapasztalataim szerint a
+
+111
+00:07:20,127 --> 00:07:24,480
+tablet soha nem nyújtott olyan jó élményt, mint egy igazi könyv.
+
+112
+00:07:24,480 --> 00:07:29,264
+Tehát számomra nagyon nagy a valószínűsége annak, hogy tévedek, és
+
+113
+00:07:29,264 --> 00:07:34,060
+azt hiszem, hatalmas hatással lesz az ötletre, ha téves lenne.
+
+114
+00:07:34,060 --> 00:07:37,713
+A harmadik feltételezés számomra, hogy nagy a valószínűsége annak, hogy tévedek.
+
+115
+00:07:42,336 --> 00:07:47,522
+Mert ha nem tartom jó olvasási élménynek, nem hiszem, hogy kész leszek fizetni a megoldásért tandíjaként.
+
+116
+00:07:47,522 --> 00:07:52,211
+Tehát nem fogom növelni a tandíjemet, mert ez digitalizálja a könyveket, és
+
+117
+00:07:52,211 --> 00:07:55,550
+ez nagy hatással lesz a tévedésre.
+
+118
+00:07:55,550 --> 00:07:59,030
+A negyedik az, hogy a leendő hallgatók magasabbra értékelik ezt a főiskolát,
+
+119
+00:07:59,030 --> 00:08:01,340
+ha digitalizált könyveket biztosítunk.
+
+120
+00:08:01,340 --> 00:08:04,335
+Ismét számomra azt hiszem, nagy a valószínűsége annak, hogy tévedek.
+
+121
+00:08:04,335 --> 00:08:09,903
+Mert szerintem ez nem kulcsfontosságú kritérium az egyetem kiválasztásához, de
+
+122
+00:08:09,903 --> 00:08:14,920
+kevés hatással lesz a megoldásra vagy az ötletre.
+
+123
+00:08:14,920 --> 00:08:16,597
+Tehát itt ismét besoroltuk.
+
+124
+00:08:16,597 --> 00:08:21,011
+És ha engem lenne, azt hiszem, azzal kezdem, hogy érvénytelenítjük vagy
+
+125
+00:08:21,011 --> 00:08:24,075
+érvénytelenítjük a kettes és a harmadik számú ötletet.
+
+126
+00:08:24,075 --> 00:08:26,091
+Tehát először megpróbálom érvényesíteni vagy
+
+127
+00:08:26,091 --> 00:08:30,964
+érvényteleníteni ezt a két ötletet, mielőtt továbblépnék a többi ötletre.

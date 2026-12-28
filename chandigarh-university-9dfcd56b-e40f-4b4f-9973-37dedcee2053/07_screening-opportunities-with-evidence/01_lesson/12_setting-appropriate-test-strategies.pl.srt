@@ -1,0 +1,339 @@
+1
+00:00:00,290 --> 00:00:03,420
+Nadszedł czas, aby przedstawić
+
+2
+00:00:03,420 --> 00:00:05,565
+konkretne założenia dotyczące tego,
+
+3
+00:00:05,565 --> 00:00:08,040
+dlaczego ta konkretna koncepcja
+
+4
+00:00:08,040 --> 00:00:10,590
+przechodzi każdy z tych testów.
+
+5
+00:00:10,590 --> 00:00:12,870
+Może się okazać, że jest to dobry moment,
+
+6
+00:00:12,870 --> 00:00:15,645
+aby wrócić do wytycznych projektowych i kryteriów projektowych.
+
+7
+00:00:15,645 --> 00:00:17,880
+Brief projektowy powinien przypominać o
+
+8
+00:00:17,880 --> 00:00:20,670
+strategicznych celach organizacyjnych, które
+
+9
+00:00:20,670 --> 00:00:22,080
+chciałeś osiągnąć, rozpoczynając
+
+10
+00:00:22,080 --> 00:00:24,150
+tę innowacyjną podróż.
+
+11
+00:00:24,150 --> 00:00:27,840
+Kryteria projektowe zawierają istotne elementy
+
+12
+00:00:27,840 --> 00:00:29,580
+, które musi spełniać koncepcja, aby
+
+13
+00:00:29,580 --> 00:00:31,650
+stworzyć wartość dla użytkowników.
+
+14
+00:00:31,650 --> 00:00:33,570
+Opiera się to na twojej pracy odkrywczej,
+
+15
+00:00:33,570 --> 00:00:35,475
+przypomnij sobie podczas tego, co jest.
+
+16
+00:00:35,475 --> 00:00:38,405
+Chcesz mieć pewność, że Twoje założenia dotyczące
+
+17
+00:00:38,405 --> 00:00:41,330
+każdego indywidualnego testu, wartości,
+
+18
+00:00:41,330 --> 00:00:44,420
+wykonania, skalowalności i testów obronności
+
+19
+00:00:44,420 --> 00:00:49,225
+są tak wyraźne i testowalne, jak tylko możesz je wykonać.
+
+20
+00:00:49,225 --> 00:00:52,130
+Teraz pamiętaj, te założenia obracają się
+
+21
+00:00:52,130 --> 00:00:55,555
+wokół zestawu wykształconych domysłów, które poczyniłeś.
+
+22
+00:00:55,555 --> 00:00:59,220
+Z niepewnością wszystko, co możemy zrobić, to zgadywać,
+
+23
+00:00:59,220 --> 00:01:02,690
+więc zgadłeś o swoich kluczowych interesariuszach i
+
+24
+00:01:02,690 --> 00:01:04,580
+klientach oraz o tym, dlaczego uważasz, że
+
+25
+00:01:04,580 --> 00:01:07,435
+ta koncepcja stworzy dla nich najwyższą wartość.
+
+26
+00:01:07,435 --> 00:01:09,710
+Dokonałeś pewnych zgadnięć na temat
+
+27
+00:01:09,710 --> 00:01:11,240
+swojej organizacji oraz tego, jak
+
+28
+00:01:11,240 --> 00:01:13,310
+stworzysz i dostarczysz tę wartość
+
+29
+00:01:13,310 --> 00:01:15,200
+oraz jakich partnerów i
+
+30
+00:01:15,200 --> 00:01:18,160
+możliwości będziesz potrzebować wykorzystać.
+
+31
+00:01:18,160 --> 00:01:20,990
+Dokonałeś bardziej świadomych domysłów na
+
+32
+00:01:20,990 --> 00:01:22,370
+temat przewagi, jaką ma
+
+33
+00:01:22,370 --> 00:01:24,110
+Twoja nowa koncepcja w porównaniu z
+
+34
+00:01:24,110 --> 00:01:26,930
+innymi alternatywami dostępnymi dla użytkowników.
+
+35
+00:01:26,930 --> 00:01:29,390
+Jakie inne organizacje mogą zostać
+
+36
+00:01:29,390 --> 00:01:32,080
+dotknięte i jak zareagują?
+
+37
+00:01:32,080 --> 00:01:35,120
+Czy są w stanie szybko skopiować Twoje pomysły
+
+38
+00:01:35,120 --> 00:01:38,015
+lub ingerować w nie w inny sposób?
+
+39
+00:01:38,015 --> 00:01:40,550
+W tym momencie prawdopodobnie stworzyłeś o
+
+40
+00:01:40,550 --> 00:01:43,415
+wiele więcej założeń, niż możesz przetestować.
+
+41
+00:01:43,415 --> 00:01:46,850
+Teraz ważne jest, aby podkreślić garstkę z tych, którzy
+
+42
+00:01:46,850 --> 00:01:51,415
+naprawdę tworzą lub łamią założenia stojące za Twoim pomysłem.
+
+43
+00:01:51,415 --> 00:01:54,530
+Czas jest niezwykle ważny
+
+44
+00:01:54,530 --> 00:01:56,425
+do rozważenia w tym wszystkim.
+
+45
+00:01:56,425 --> 00:01:58,580
+Ogólnie rzecz biorąc, dwa testy
+
+46
+00:01:58,580 --> 00:02:00,560
+, które mają największe znaczenie na wczesnych etapach
+
+47
+00:02:00,560 --> 00:02:04,610
+innowacji, to test wartości i test wykonania.
+
+48
+00:02:04,610 --> 00:02:07,370
+Skalowanie i zrównoważony rozwój prawie zawsze
+
+49
+00:02:07,370 --> 00:02:10,600
+pojawiają się później, gdy dowiadujesz się więcej o nowej ofercie.
+
+50
+00:02:10,600 --> 00:02:12,215
+Jak powiedziałem wcześniej,
+
+51
+00:02:12,215 --> 00:02:15,295
+większość nowych koncepcji nie spełnia testu wartości,
+
+52
+00:02:15,295 --> 00:02:16,760
+więc
+
+53
+00:02:16,760 --> 00:02:19,915
+sugerujemy skupienie się na wczesnych eksperymentach.
+
+54
+00:02:19,915 --> 00:02:22,490
+Po zawężeniu założeń do
+
+55
+00:02:22,490 --> 00:02:24,635
+możliwej do opanowania liczby do testowania,
+
+56
+00:02:24,635 --> 00:02:26,420
+musisz dowiedzieć się,
+
+57
+00:02:26,420 --> 00:02:29,030
+jakie dane będziesz potrzebować, aby je przetestować,
+
+58
+00:02:29,030 --> 00:02:31,640
+i gdzie znajdziesz te dane.
+
+59
+00:02:31,640 --> 00:02:34,250
+Na początku ważne jest, aby
+
+60
+00:02:34,250 --> 00:02:36,560
+przemyśleć, jak wyglądają dane, które
+
+61
+00:02:36,560 --> 00:02:41,665
+potwierdziłyby lub obaliłyby Twoją hipotezę.
+
+62
+00:02:41,665 --> 00:02:45,755
+Teraz, biorąc pod uwagę obsesję na punkcie danych, wielu z nas,
+
+63
+00:02:45,755 --> 00:02:49,490
+można by pomyśleć, że to wszystko będzie bułka z masłem.
+
+64
+00:02:49,490 --> 00:02:51,830
+Muszę cię ostrzec.
+
+65
+00:02:51,830 --> 00:02:53,945
+To zadanie okazuje się
+
+66
+00:02:53,945 --> 00:02:57,195
+zaskakująco trudne. Dlaczego tak jest?
+
+67
+00:02:57,195 --> 00:03:00,470
+Cóż, to dlatego, że większość z nas została nauczona, jak brać
+
+68
+00:03:00,470 --> 00:03:04,225
+informacje, które ktoś nam przekazuje i pracować z nimi.
+
+69
+00:03:04,225 --> 00:03:06,380
+Ale teraz prosimy was, abyście
+
+70
+00:03:06,380 --> 00:03:08,765
+działali w sposób oparty na hipotezach,
+
+71
+00:03:08,765 --> 00:03:11,645
+co oznacza, że robimy dokładnie odwrotnie.
+
+72
+00:03:11,645 --> 00:03:14,600
+Najpierw identyfikujemy potrzebne informacje,
+
+73
+00:03:14,600 --> 00:03:17,290
+a potem zastanawiamy się, gdzie je zdobyć.
+
+74
+00:03:17,290 --> 00:03:20,675
+Wymaga to cierpliwości
+
+75
+00:03:20,675 --> 00:03:24,665
+i praktyki, i wymaga zespołu z szeregiem perspektyw.
+
+76
+00:03:24,665 --> 00:03:27,710
+Oto, gdzie ci wyznaczeni wątpiący
+
+77
+00:03:27,710 --> 00:03:30,655
+, o których rozmawialiśmy, są naprawdę przydatni.
+
+78
+00:03:30,655 --> 00:03:34,445
+Sceptycy są biegli w poszukiwaniu wad logiki,
+
+79
+00:03:34,445 --> 00:03:36,185
+gdzie jako liderzy innowacji,
+
+80
+00:03:36,185 --> 00:03:39,215
+no cóż, jesteśmy beznadziejnymi optymistami.
+
+81
+00:03:40,925 --> 00:03:46,320
+Ale potrzebujesz obu cech,
+
+82
+00:03:46,320 --> 00:03:48,680
+sceptycyzmu i optymizmu, aby znaleźć i wprowadzić innowacje,
+
+83
+00:03:48,680 --> 00:03:50,840
+więc tutaj dowiesz się, jak wprowadzić
+
+84
+00:03:50,840 --> 00:03:54,230
+tych wątpiących, tych sceptyków, do
+
+85
+00:03:54,230 --> 00:03:59,100
+swojego zespołu, aby mogli dzielić się swoimi obawami w produktywny sposób i pomóc Ci zaprojektować lepsze eksperymenty.

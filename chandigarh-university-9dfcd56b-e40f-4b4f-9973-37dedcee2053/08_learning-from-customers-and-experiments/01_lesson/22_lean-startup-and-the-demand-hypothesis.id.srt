@@ -1,0 +1,747 @@
+1
+00:00:00,000 --> 00:00:02,475
+Apa itu hipotesis permintaan?
+
+2
+00:00:02,475 --> 00:00:03,540
+Di mana letaknya dalam
+
+3
+00:00:03,540 --> 00:00:06,195
+gambaran yang lebih besar tentang pengoperasian pipeline dengan
+
+4
+00:00:06,195 --> 00:00:09,180
+pengembangan berbasis hipotesis? Bagaimana cara melakukan
+
+5
+00:00:09,180 --> 00:00:10,650
+pekerjaan ini meningkatkan kesehatan
+
+6
+00:00:10,650 --> 00:00:12,255
+pipeline dan hasil Anda?
+
+7
+00:00:12,255 --> 00:00:14,970
+Mari kita lihat itu.
+
+8
+00:00:16,050 --> 00:00:17,460
+Sekarang, jika Anda baru saja keluar,
+
+9
+00:00:17,460 --> 00:00:18,870
+jika Anda melakukan spesialisasi,
+
+10
+00:00:18,870 --> 00:00:20,130
+Anda baru saja keluar dari kursus pengembangan berbasis hipotesis,
+
+11
+00:00:20,130 --> 00:00:21,180
+ini akan menjadi sedikit ulasan,
+
+12
+00:00:21,180 --> 00:00:22,440
+tetapi kemudian kita akan masuk ke beberapa contoh baru yang bagus dan
+
+13
+00:00:22,440 --> 00:00:25,455
+beberapa penjelasan yang lebih dalam tentang praktik.
+
+14
+00:00:25,455 --> 00:00:28,710
+Kami memiliki pipeline produk kami.
+
+15
+00:00:28,710 --> 00:00:30,330
+Kami berada di area
+
+16
+00:00:30,330 --> 00:00:32,960
+desain berkelanjutan, dan kami bertanya,
+
+17
+00:00:32,960 --> 00:00:34,790
+bagaimana cara kami meningkatkan porsi
+
+18
+00:00:34,790 --> 00:00:36,830
+fitur yang kami rilis yang berharga bagi pengguna,
+
+19
+00:00:36,830 --> 00:00:38,630
+bahwa tingkat keterlibatan di
+
+20
+00:00:38,630 --> 00:00:40,880
+atau di atas target kami, niat kami?
+
+21
+00:00:40,880 --> 00:00:42,950
+Seringkali, alih-alih melalui
+
+22
+00:00:42,950 --> 00:00:44,060
+seluruh pipa ini dan membangun
+
+23
+00:00:44,060 --> 00:00:45,335
+banyak hal dan merilisnya,
+
+24
+00:00:45,335 --> 00:00:47,030
+kami mencoba mencari tahu bagaimana kami dapat
+
+25
+00:00:47,030 --> 00:00:49,280
+korsleting untuk meminimalkan pemborosan.
+
+26
+00:00:49,280 --> 00:00:51,035
+Itulah yang kami kejar dengan
+
+27
+00:00:51,035 --> 00:00:53,480
+menguji hipotesis permintaan dan tubuh pekerjaan di sekitar
+
+28
+00:00:53,480 --> 00:00:56,180
+ini berasal dari sebuah buku oleh Eric Ries yang disebut
+
+29
+00:00:56,180 --> 00:00:59,360
+Lean Startup dan sekarang banyak praktisi lain juga,
+
+30
+00:00:59,360 --> 00:01:01,220
+ini benar-benar mengubah cara
+
+31
+00:01:01,220 --> 00:01:03,425
+kita melakukan inovasi, melakukan startup.
+
+32
+00:01:03,425 --> 00:01:05,290
+Akan dijelaskan sedikit lebih detail di sini.
+
+33
+00:01:05,290 --> 00:01:07,580
+Idenya adalah bahwa kami telah
+
+34
+00:01:07,580 --> 00:01:09,950
+menguji dan mendefinisikan bahkan
+
+35
+00:01:09,950 --> 00:01:11,490
+hipotesis masalah yang tepat.
+
+36
+00:01:11,490 --> 00:01:13,670
+Kami memiliki pengguna yang sangat spesifik yang dapat kami
+
+37
+00:01:13,670 --> 00:01:16,040
+saring dengan pertanyaan penyaringan seperti Trent,
+
+38
+00:01:16,040 --> 00:01:19,820
+teknisi, dan kami memiliki hipotesis pekerjaan yang harus dilakukan,
+
+39
+00:01:19,820 --> 00:01:22,445
+pandangan tentang apa yang ada di daftar Trent,
+
+40
+00:01:22,445 --> 00:01:24,530
+dan di mana ketegangan antara
+
+41
+00:01:24,530 --> 00:01:26,540
+pekerjaan yang harus diselesaikan yang penting bagi
+
+42
+00:01:26,540 --> 00:01:28,490
+dia dan alternatif saat ini,
+
+43
+00:01:28,490 --> 00:01:30,275
+yang merupakan sesuatu yang dapat kita pastikan
+
+44
+00:01:30,275 --> 00:01:32,240
+dengan wawancara kualitatif,
+
+45
+00:01:32,240 --> 00:01:33,980
+tetapi di mana kami mengajukan pertanyaan yang tidak mengarahkan
+
+46
+00:01:33,980 --> 00:01:36,175
+dan kami melihat apa yang cenderung kami dengar.
+
+47
+00:01:39,470 --> 00:01:41,000
+Di sini, kami beralih ke ide pengujian permintaan ini.
+
+48
+00:01:41,000 --> 00:01:43,730
+Kami bertanya, apakah kami memiliki
+
+49
+00:01:43,730 --> 00:01:45,530
+proposisi yang cukup baik daripada
+
+50
+00:01:45,530 --> 00:01:47,180
+alternatif saat ini dalam melakukan
+
+51
+00:01:47,180 --> 00:01:48,560
+pekerjaan ini di mana kami akan mendapatkan tindakan dari pihak pengguna.
+
+52
+00:01:48,560 --> 00:01:49,910
+Dan hal yang hebat tentang Lean Startup
+
+53
+00:01:49,910 --> 00:01:51,260
+karena memberi kita beberapa cara untuk melakukan
+
+54
+00:01:51,260 --> 00:01:52,745
+itu tanpa melalui
+
+55
+00:01:52,745 --> 00:01:54,725
+dan membangun keseluruhan produk yang besar.
+
+56
+00:01:54,725 --> 00:01:56,945
+Sekarang, salah satu cara untuk melihat hal ini,
+
+57
+00:01:56,945 --> 00:01:58,420
+yang menurut saya berguna,
+
+58
+00:01:58,420 --> 00:02:00,855
+adalah dengan Kurva BJ Fogg.
+
+59
+00:02:00,855 --> 00:02:04,080
+BJ Fogg adalah anggota fakultas di Stanford Business School,
+
+60
+00:02:04,080 --> 00:02:06,140
+dan dia memiliki kurva yang
+
+61
+00:02:06,140 --> 00:02:08,540
+pada dasarnya mengatakan bahwa ada hubungan antara
+
+62
+00:02:08,540 --> 00:02:13,010
+motivasi atau benar-benar membingkainya sebagai permintaan dan kemampuan,
+
+63
+00:02:13,010 --> 00:02:14,720
+yang merupakan kebalikan dari kegunaan.
+
+64
+00:02:14,720 --> 00:02:16,475
+Kemampuan adalah seberapa mudahnya sesuatu,
+
+65
+00:02:16,475 --> 00:02:19,670
+kegunaan dalam sebuah kurva adalah seberapa sulitnya?
+
+66
+00:02:19,670 --> 00:02:20,975
+Bayangkan sebuah titik di sini.
+
+67
+00:02:20,975 --> 00:02:23,360
+Ini adalah obat untuk kanker,
+
+68
+00:02:23,360 --> 00:02:24,500
+sangat sulit untuk dihadapi,
+
+69
+00:02:24,500 --> 00:02:26,515
+tetapi Anda sangat termotivasi untuk mendapatkannya,
+
+70
+00:02:26,515 --> 00:02:28,170
+dan ini adalah sebatang permen karet,
+
+71
+00:02:28,170 --> 00:02:30,275
+dan apa yang dikatakan oleh hal ini kepada kita adalah bahwa
+
+72
+00:02:30,275 --> 00:02:33,080
+kedua hal ini saling terkait, tetapi berbeda.
+
+73
+00:02:33,080 --> 00:02:35,510
+Apa yang berguna dari hal tersebut adalah berpikir
+
+74
+00:02:35,510 --> 00:02:38,030
+tentang bagaimana kita memisahkan hal-hal ini sehingga
+
+75
+00:02:38,030 --> 00:02:40,670
+kita tidak mengacaukan masalah ini sambil mengakui
+
+76
+00:02:40,670 --> 00:02:42,230
+bahwa ketika kita melihat di alam
+
+77
+00:02:42,230 --> 00:02:44,150
+liar dan analisis bidang analitik kita,
+
+78
+00:02:44,150 --> 00:02:45,950
+katakanlah pengguna melakukan atau tidak melakukan sesuatu.
+
+79
+00:02:45,950 --> 00:02:47,630
+Ini akan menjadi kombinasi dari
+
+80
+00:02:47,630 --> 00:02:49,890
+permintaan atau motivasi dan kemampuan.
+
+81
+00:02:49,890 --> 00:02:51,635
+Namun, dalam praktiknya saya akan mengatakan
+
+82
+00:02:51,635 --> 00:02:54,485
+tim cenderung kurang menguji di sini dan lebih menguji di sini,
+
+83
+00:02:54,485 --> 00:02:56,450
+itulah hasil praktisnya.
+
+84
+00:02:56,450 --> 00:02:59,195
+Dengan pengujian permintaan dengan cara ini,
+
+85
+00:02:59,195 --> 00:03:00,620
+pada dasarnya kami mengatakan, oke,
+
+86
+00:03:00,620 --> 00:03:02,525
+kami memiliki ide yang merupakan,
+
+87
+00:03:02,525 --> 00:03:07,380
+dalam kasus kami, itu adalah hipotesis masalah yang tervalidasi,
+
+88
+00:03:07,380 --> 00:03:09,200
+dan kami memiliki hipotesis permintaan
+
+89
+00:03:09,200 --> 00:03:10,590
+yang secara sederhana
+
+90
+00:03:10,590 --> 00:03:13,610
+jika kami menawarkan aplikasi ini kepada Trent,
+
+91
+00:03:13,610 --> 00:03:16,175
+Teknisi, katakanlah, maka dia akan
+
+92
+00:03:16,175 --> 00:03:18,840
+menggunakannya dan menggunakannya untuk memesan sebagian besar suku cadangnya.
+
+93
+00:03:18,840 --> 00:03:22,415
+Sesederhana itu, tetapi hanya dengan menyatakan niat tersebut
+
+94
+00:03:22,415 --> 00:03:24,275
+di forum yang dapat diuji akan membawa Anda
+
+95
+00:03:24,275 --> 00:03:26,605
+jauh menuju praktik ini,
+
+96
+00:03:26,605 --> 00:03:28,835
+dan kemudian ini adalah bagian yang menarik,
+
+97
+00:03:28,835 --> 00:03:30,860
+produk MVP minimum viable
+
+98
+00:03:30,860 --> 00:03:32,180
+yang mungkin pernah Anda dengar,
+
+99
+00:03:32,180 --> 00:03:33,770
+dan idenya adalah ini adalah sarana untuk
+
+100
+00:03:33,770 --> 00:03:36,185
+menguji permintaan, bukan 1.0.
+
+101
+00:03:36,185 --> 00:03:38,560
+Itu adalah perbedaan yang besar.
+
+102
+00:03:38,560 --> 00:03:40,910
+1.0 dan MVP bukanlah hal yang sama dalam
+
+103
+00:03:40,910 --> 00:03:42,020
+cara mereka berlawanan karena
+
+104
+00:03:42,020 --> 00:03:43,310
+seluruh ide dengan MVP adalah,
+
+105
+00:03:43,310 --> 00:03:45,830
+bagaimana kita menguji permintaan dan memvalidasi atau
+
+106
+00:03:45,830 --> 00:03:48,470
+membatalkannya tanpa membangun banyak perangkat lunak.
+
+107
+00:03:48,470 --> 00:03:50,570
+Itu benar-benar praktiknya,
+
+108
+00:03:50,570 --> 00:03:52,735
+praktik yang baik yang kami cari dengan ini.
+
+109
+00:03:52,735 --> 00:03:55,880
+Berikut adalah beberapa pola dasar dari MVP ini.
+
+110
+00:03:55,880 --> 00:03:58,130
+Ini bukan semua jenis MVP,
+
+111
+00:03:58,130 --> 00:03:59,675
+dan jika Anda menggunakan istilah lain
+
+112
+00:03:59,675 --> 00:04:01,625
+untuk sesuatu yang kedengarannya mirip, tidak apa-apa.
+
+113
+00:04:01,625 --> 00:04:02,990
+Kata-kata adalah instrumen yang salah,
+
+114
+00:04:02,990 --> 00:04:05,700
+tetapi ini layak dilakukan.
+
+115
+00:04:05,700 --> 00:04:08,145
+Tes asap adalah MVP klasik Anda.
+
+116
+00:04:08,145 --> 00:04:09,330
+Jika kita berpikir untuk membuat
+
+117
+00:04:09,330 --> 00:04:13,095
+tempat cuci mobil di aplikasi lempar, California,
+
+118
+00:04:13,095 --> 00:04:16,100
+kita mungkin menjalankan iklan untuk pengguna yang melakukan pencarian
+
+119
+00:04:16,100 --> 00:04:17,585
+untuk tempat cuci mobil di area tersebut
+
+120
+00:04:17,585 --> 00:04:19,260
+dan melihat apakah orang mengklik tempat cuci mobil kita,
+
+121
+00:04:19,260 --> 00:04:21,185
+dan itu memungkinkan kita untuk menguji
+
+122
+00:04:21,185 --> 00:04:23,520
+apakah mereka sedang mencari alternatif atau tidak.
+
+123
+00:04:23,520 --> 00:04:25,910
+Itu memberi kita bukti yang dapat ditindaklanjuti yang cukup bagus
+
+124
+00:04:25,910 --> 00:04:27,235
+untuk dibawa ke langkah berikutnya.
+
+125
+00:04:27,235 --> 00:04:30,050
+Menurut saya, nilai kesimpulan di sana cukup tinggi.
+
+126
+00:04:30,050 --> 00:04:31,490
+Kedalaman pengamatan,
+
+127
+00:04:31,490 --> 00:04:32,935
+namun, cukup rendah.
+
+128
+00:04:32,935 --> 00:04:34,210
+Mengapa seseorang mengklik itu?
+
+129
+00:04:34,210 --> 00:04:35,530
+Mengapa seseorang tidak mengklik itu?
+
+130
+00:04:35,530 --> 00:04:36,730
+Benar-benar tidak tahu banyak tentang.
+
+131
+00:04:36,730 --> 00:04:39,040
+Kami hanya tahu sedikit tentang pengguna tersebut.
+
+132
+00:04:39,040 --> 00:04:40,390
+Ada seseorang di luar sana di Internet.
+
+133
+00:04:40,390 --> 00:04:41,935
+Kami tidak benar-benar tahu banyak.
+
+134
+00:04:41,935 --> 00:04:45,780
+Pola berikutnya ini memberi kita lebih banyak pengamatan.
+
+135
+00:04:45,780 --> 00:04:47,840
+Di sinilah kita dapat menciptakan pengalaman pengguna.
+
+136
+00:04:47,840 --> 00:04:49,340
+Di HVAC in a Hurry,
+
+137
+00:04:49,340 --> 00:04:50,915
+ini akan menjadi sesuatu seperti
+
+138
+00:04:50,915 --> 00:04:52,460
+mengikuti teknisi di sekitar
+
+139
+00:04:52,460 --> 00:04:53,600
+dengan ponsel dan hanya mengatakan,
+
+140
+00:04:53,600 --> 00:04:55,115
+Hei, jika Anda membutuhkan bagian yang dipesan,
+
+141
+00:04:55,115 --> 00:04:58,020
+Saya akan menyingkir dan menanganinya untuk Anda.
+
+142
+00:04:58,020 --> 00:04:59,720
+Berikan jawabannya, selesaikan pesanannya,
+
+143
+00:04:59,720 --> 00:05:01,955
+dan kita lihat saja seperti apa pengalaman itu.
+
+144
+00:05:01,955 --> 00:05:03,245
+Kapan mereka membutuhkan kita untuk melakukan itu?
+
+145
+00:05:03,245 --> 00:05:04,970
+Apa lagi yang mereka lakukan pada saat itu?
+
+146
+00:05:04,970 --> 00:05:06,870
+Pertanyaan apa lagi yang muncul dalam proses tersebut?
+
+147
+00:05:06,870 --> 00:05:08,630
+Ini adalah cara untuk belajar tentang
+
+148
+00:05:08,630 --> 00:05:11,255
+pengalaman pelanggan sebelum kita pergi dan membuat sesuatu,
+
+149
+00:05:11,255 --> 00:05:13,000
+ide yang sangat bagus,
+
+150
+00:05:13,000 --> 00:05:15,905
+dan ini memberi kita kedalaman yang sangat baik dalam observasi.
+
+151
+00:05:15,905 --> 00:05:17,990
+Namun, kesimpulan yang valid cukup rendah.
+
+152
+00:05:17,990 --> 00:05:19,430
+Ini benar-benar meningkatkan banyak hal tentang
+
+153
+00:05:19,430 --> 00:05:21,575
+permintaan karena di sini kita bersama orang ini.
+
+154
+00:05:21,575 --> 00:05:22,790
+Jika kita bertanya kepada mereka, Hei,
+
+155
+00:05:22,790 --> 00:05:24,335
+apakah Anda ingin kami melakukan ini untuk Anda,
+
+156
+00:05:24,335 --> 00:05:25,970
+maka mereka mungkin akan mengatakan ya,
+
+157
+00:05:25,970 --> 00:05:27,710
+untuk menghindari kecanggungan yang tidak diketahui,
+
+158
+00:05:27,710 --> 00:05:29,980
+kita mendapatkan positif palsu.
+
+159
+00:05:29,980 --> 00:05:33,260
+Akhirnya, Wizard of Oz adalah pola di mana kita membangun
+
+160
+00:05:33,260 --> 00:05:35,750
+antarmuka yang terlihat seperti hal yang nyata,
+
+161
+00:05:35,750 --> 00:05:37,835
+tetapi kemudian kita memalsukan interaksi di baliknya.
+
+162
+00:05:37,835 --> 00:05:40,070
+Sebagai contoh, jika kita mengatakan, Hei,
+
+163
+00:05:40,070 --> 00:05:42,050
+kita akan mencoba antarmuka berbasis teks
+
+164
+00:05:42,050 --> 00:05:44,345
+sehingga teknisi dapat mengirim pesan kepada bot,
+
+165
+00:05:44,345 --> 00:05:45,665
+tetapi itu benar-benar orang sungguhan.
+
+166
+00:05:45,665 --> 00:05:48,270
+Itu adalah penyihirnya, dan mereka mengirim pesan balik.
+
+167
+00:05:48,270 --> 00:05:50,330
+Teknisi dapat mengajukan pertanyaan seperti,
+
+168
+00:05:50,330 --> 00:05:52,520
+berapa harga komponen ini dan kapan
+
+169
+00:05:52,520 --> 00:05:54,800
+kami bisa mendapatkannya dan bot teks,
+
+170
+00:05:54,800 --> 00:05:56,630
+orang sungguhan akan mengirim pesan balik kepada mereka.
+
+171
+00:05:56,630 --> 00:05:59,270
+Ini seperti mendemonstrasikan bahwa di concierge kami
+
+172
+00:05:59,270 --> 00:06:00,620
+menyajikan sesuatu kepada pengguna yang
+
+173
+00:06:00,620 --> 00:06:02,600
+terlihat seperti produk nyata.
+
+174
+00:06:02,600 --> 00:06:04,580
+Tapi itu tidak benar-benar berfungsi
+
+175
+00:06:04,580 --> 00:06:06,190
+sebagai penyihir di belakang layar yang melakukan pekerjaan,
+
+176
+00:06:06,190 --> 00:06:08,870
+dan itu adalah cara lain yang baik untuk menguji permintaan,
+
+177
+00:06:08,870 --> 00:06:10,010
+atau setidaknya memahami
+
+178
+00:06:10,010 --> 00:06:11,540
+perjalanan pelanggan sebelum
+
+179
+00:06:11,540 --> 00:06:13,720
+kita keluar dan benar-benar membangun sesuatu.
+
+180
+00:06:13,720 --> 00:06:17,180
+Itulah dasar-dasar dari apa yang kami maksud dengan pengujian permintaan.
+
+181
+00:06:17,180 --> 00:06:19,190
+Bagaimana hal itu cocok dengan gambaran yang lebih besar
+
+182
+00:06:19,190 --> 00:06:20,510
+dari pengembangan berbasis hipotesis
+
+183
+00:06:20,510 --> 00:06:22,040
+ketika kita membutuhkannya dan
+
+184
+00:06:22,040 --> 00:06:24,050
+praktik yang baik seperti apa.
+
+185
+00:06:24,050 --> 00:06:25,250
+Sekarang, kita akan melihat
+
+186
+00:06:25,250 --> 00:06:26,600
+beberapa contoh spesifik tentang bagaimana
+
+187
+00:06:26,600 --> 00:06:30,270
+membongkar itu dan benar-benar menjalankan beberapa eksperimen ini.

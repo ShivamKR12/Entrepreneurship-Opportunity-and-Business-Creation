@@ -1,0 +1,554 @@
+1
+00:00:04,040 --> 00:00:07,560
+So, now you're
+ready to move from
+
+2
+00:00:07,560 --> 00:00:09,690
+idea generation to testing with
+
+3
+00:00:09,690 --> 00:00:12,345
+your project. Exciting work.
+
+4
+00:00:12,345 --> 00:00:14,430
+We explored the
+last two questions
+
+5
+00:00:14,430 --> 00:00:16,275
+we're going to be looking
+at in this course,
+
+6
+00:00:16,275 --> 00:00:19,830
+what wows and what works
+through the story of
+
+7
+00:00:19,830 --> 00:00:24,060
+IBM's work to redesign their
+trade show experience.
+
+8
+00:00:24,060 --> 00:00:26,585
+We looked at how their
+front end research
+
+9
+00:00:26,585 --> 00:00:28,760
+into human interaction
+and learning,
+
+10
+00:00:28,760 --> 00:00:30,950
+translated into a series of
+
+11
+00:00:30,950 --> 00:00:35,200
+prototypes that then came
+together in a learning launch.
+
+12
+00:00:35,200 --> 00:00:38,690
+Now, in step 11 we're
+going to take your napkin
+
+13
+00:00:38,690 --> 00:00:42,625
+pitches one at a time
+and do the same process.
+
+14
+00:00:42,625 --> 00:00:44,540
+We'll start by examining
+
+15
+00:00:44,540 --> 00:00:47,360
+why you think your new
+concept is a good one.
+
+16
+00:00:47,360 --> 00:00:49,370
+In other words, you're going to
+
+17
+00:00:49,370 --> 00:00:51,860
+surface the key assumptions
+
+18
+00:00:51,860 --> 00:00:54,410
+underlying the attractiveness of
+
+19
+00:00:54,410 --> 00:00:56,935
+each of your new
+business concepts.
+
+20
+00:00:56,935 --> 00:01:00,800
+Then, think about how
+to gather data to test
+
+21
+00:01:00,800 --> 00:01:02,600
+these assumptions and assess
+
+22
+00:01:02,600 --> 00:01:05,600
+the likelihood that
+they are actually true.
+
+23
+00:01:05,600 --> 00:01:08,990
+Another way to think about
+what we're going to do,
+
+24
+00:01:08,990 --> 00:01:11,735
+is to think of what
+scientists do.
+
+25
+00:01:11,735 --> 00:01:16,840
+When we want to try and actively
+nullify our hypothesis.
+
+26
+00:01:16,840 --> 00:01:19,820
+That is, we pay
+particular attention
+
+27
+00:01:19,820 --> 00:01:23,530
+to why our assumptions
+may not be true.
+
+28
+00:01:23,530 --> 00:01:25,985
+Now, as managers of course,
+
+29
+00:01:25,985 --> 00:01:28,870
+we always hope that our
+ideas are good ones.
+
+30
+00:01:28,870 --> 00:01:31,910
+But if in fact the
+key to success is to
+
+31
+00:01:31,910 --> 00:01:35,750
+quickly and efficiently
+weed out the bad ideas,
+
+32
+00:01:35,750 --> 00:01:38,875
+then we've got to
+think null hypothesis.
+
+33
+00:01:38,875 --> 00:01:40,760
+Think back to our discussions of
+
+34
+00:01:40,760 --> 00:01:43,280
+venture capitalists and
+they're 10 projects of
+
+35
+00:01:43,280 --> 00:01:44,390
+which they know that
+
+36
+00:01:44,390 --> 00:01:47,675
+less than two are going to
+turn out to be good ones.
+
+37
+00:01:47,675 --> 00:01:50,945
+Trouble is they can't know
+which two in advance.
+
+38
+00:01:50,945 --> 00:01:55,040
+So turning their attention to
+figuring out which eight to
+
+39
+00:01:55,040 --> 00:01:59,320
+stop investigate is
+just as important.
+
+40
+00:01:59,320 --> 00:02:01,280
+Maybe even more so,
+
+41
+00:02:01,280 --> 00:02:04,220
+to mitigating risk
+and maximizing
+
+42
+00:02:04,220 --> 00:02:08,305
+investment than figuring out
+which two are the winners.
+
+43
+00:02:08,305 --> 00:02:11,205
+If you want to fail
+fast and cheap,
+
+44
+00:02:11,205 --> 00:02:13,560
+that old Silicon Valley motto,
+
+45
+00:02:13,560 --> 00:02:16,010
+then disconfirming data that
+
+46
+00:02:16,010 --> 00:02:19,085
+tells you that your
+assumptions are false,
+
+47
+00:02:19,085 --> 00:02:23,990
+may turn out to be the
+most valuable data of all.
+
+48
+00:02:23,990 --> 00:02:27,200
+Now, different assumptions need
+
+49
+00:02:27,200 --> 00:02:29,570
+to be tested using
+different approaches.
+
+50
+00:02:29,570 --> 00:02:32,090
+In other words, there
+are different kinds
+
+51
+00:02:32,090 --> 00:02:34,735
+of experiments that
+we can imagine.
+
+52
+00:02:34,735 --> 00:02:37,565
+For some assumptions
+for instance,
+
+53
+00:02:37,565 --> 00:02:39,895
+you may already
+have useful data.
+
+54
+00:02:39,895 --> 00:02:42,235
+All right, and so
+we want to use it.
+
+55
+00:02:42,235 --> 00:02:44,330
+If that allows you to conduct
+
+56
+00:02:44,330 --> 00:02:47,155
+thought experiments, use it.
+
+57
+00:02:47,155 --> 00:02:49,340
+These are the kind
+of experiments that
+
+58
+00:02:49,340 --> 00:02:51,965
+strategy consultants
+traditionally do.
+
+59
+00:02:51,965 --> 00:02:55,295
+The kind traditional
+analysis helps us with.
+
+60
+00:02:55,295 --> 00:02:57,440
+That makes use of existing data
+
+61
+00:02:57,440 --> 00:02:59,905
+to make judgments
+about the future.
+
+62
+00:02:59,905 --> 00:03:02,960
+We always start
+with these kinds of
+
+63
+00:03:02,960 --> 00:03:06,140
+experiments because they
+are the least expensive,
+
+64
+00:03:06,140 --> 00:03:10,315
+and least intrusive kind
+of experiments to do.
+
+65
+00:03:10,315 --> 00:03:13,535
+But if we don't have
+that relative data,
+
+66
+00:03:13,535 --> 00:03:16,445
+then we need to move
+to field experiments.
+
+67
+00:03:16,445 --> 00:03:18,170
+That is, experiments that
+
+68
+00:03:18,170 --> 00:03:20,300
+involve going out
+into the field,
+
+69
+00:03:20,300 --> 00:03:21,830
+getting out of the safety of
+
+70
+00:03:21,830 --> 00:03:23,915
+your office and your
+Excel spreadsheets
+
+71
+00:03:23,915 --> 00:03:26,375
+to interact with real customers
+
+72
+00:03:26,375 --> 00:03:28,565
+or other key stakeholders.
+
+73
+00:03:28,565 --> 00:03:32,450
+The simplest form of these
+other experiments is to
+
+74
+00:03:32,450 --> 00:03:34,550
+simulate the marketplace by
+
+75
+00:03:34,550 --> 00:03:37,025
+having conversations
+with customers,
+
+76
+00:03:37,025 --> 00:03:39,920
+using low fidelity prototypes
+
+77
+00:03:39,920 --> 00:03:42,070
+to help them give you
+accurate feedback,
+
+78
+00:03:42,070 --> 00:03:43,790
+and we're going to
+talk more in step
+
+79
+00:03:43,790 --> 00:03:46,370
+12 about these prototypes.
+
+80
+00:03:46,370 --> 00:03:50,780
+The most accurate kind of
+experiments of all though,
+
+81
+00:03:50,780 --> 00:03:52,710
+are in the third category.
+
+82
+00:03:52,710 --> 00:03:54,895
+These are experiments
+that are conducted
+
+83
+00:03:54,895 --> 00:03:57,040
+in the actual marketplace by
+
+84
+00:03:57,040 --> 00:04:02,000
+offering higher fidelity
+prototypes for sale if possible.
+
+85
+00:04:02,000 --> 00:04:04,990
+For some assumptions,
+especially those
+
+86
+00:04:04,990 --> 00:04:08,035
+based on stakeholders
+consumer behavior,
+
+87
+00:04:08,035 --> 00:04:12,365
+these are essential to
+obtain an accurate test.
+
+88
+00:04:12,365 --> 00:04:14,890
+However, they're also the most
+
+89
+00:04:14,890 --> 00:04:17,290
+expensive and most
+time-consuming
+
+90
+00:04:17,290 --> 00:04:18,835
+kind of experiments to do.
+
+91
+00:04:18,835 --> 00:04:20,845
+So we want to save them for
+
+92
+00:04:20,845 --> 00:04:25,015
+our strongest new concepts
+and use the first two kinds,
+
+93
+00:04:25,015 --> 00:04:28,715
+the Thought and the
+Simulation experiments first,
+
+94
+00:04:28,715 --> 00:04:31,880
+to try and weed out the
+less successful ideas.
+
+95
+00:04:31,880 --> 00:04:35,265
+We always want to
+choose the lowest cost,
+
+96
+00:04:35,265 --> 00:04:38,275
+lowest risk approach to
+getting the job done,
+
+97
+00:04:38,275 --> 00:04:40,955
+and we also always want to start
+
+98
+00:04:40,955 --> 00:04:44,790
+with your most
+critical assumptions.
+
+99
+00:04:45,430 --> 00:04:48,965
+All of these experiments
+start with the premise that
+
+100
+00:04:48,965 --> 00:04:51,140
+any new concept you've developed
+
+101
+00:04:51,140 --> 00:04:53,750
+is actually a hypothesis,
+
+102
+00:04:53,750 --> 00:04:56,750
+a well-informed guess about
+
+103
+00:04:56,750 --> 00:05:00,215
+what your stakeholders desire
+and what they'll value.
+
+104
+00:05:00,215 --> 00:05:04,010
+Like any hypothesis, a
+new concept is built on
+
+105
+00:05:04,010 --> 00:05:09,020
+some assumptions about what
+makes an idea attractive.
+
+106
+00:05:09,020 --> 00:05:11,735
+When innovation projects fail,
+
+107
+00:05:11,735 --> 00:05:14,180
+it is always because
+
+108
+00:05:14,180 --> 00:05:15,770
+reality turns out to be
+
+109
+00:05:15,770 --> 00:05:18,160
+different than you
+thought it would be.
+
+110
+00:05:18,160 --> 00:05:21,890
+Maybe customers don't
+want a new offering or
+
+111
+00:05:21,890 --> 00:05:23,870
+stakeholders ignore
+the new process
+
+112
+00:05:23,870 --> 00:05:25,790
+altogether or subvert it.
+
+113
+00:05:25,790 --> 00:05:28,580
+Maybe your organization
+can execute it,
+
+114
+00:05:28,580 --> 00:05:30,530
+or important partners
+don't like it
+
+115
+00:05:30,530 --> 00:05:33,115
+or competitors copy it quickly.
+
+116
+00:05:33,115 --> 00:05:36,685
+Launching new concepts
+to see if they sell,
+
+117
+00:05:36,685 --> 00:05:37,970
+is a risky and
+
+118
+00:05:37,970 --> 00:05:40,580
+potentially very expensive
+approach that you
+
+119
+00:05:40,580 --> 00:05:45,610
+want to avoid for all but
+the most attractive ones.

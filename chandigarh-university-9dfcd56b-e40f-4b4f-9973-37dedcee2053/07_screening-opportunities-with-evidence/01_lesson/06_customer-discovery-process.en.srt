@@ -1,0 +1,371 @@
+1
+00:00:00,000 --> 00:00:15,720
+Hello, learners. This is the fourth module in the customer value proposition. And as
+
+2
+00:00:15,720 --> 00:00:21,000
+I mentioned at the start of this second week module, the end point of this is to write
+
+3
+00:00:21,000 --> 00:00:26,000
+the customer value proposition. And to do that, one key process that you will have to
+
+4
+00:00:26,000 --> 00:00:32,479
+do is called customer discovery, which is simply about figuring out what your customers
+
+5
+00:00:32,479 --> 00:00:37,439
+need before you start writing the proposition and start developing the product or the solution
+
+6
+00:00:37,439 --> 00:00:43,560
+to serve them. So do they have an unmet need? It is quite likely in today's world that they
+
+7
+00:00:43,560 --> 00:00:49,840
+don't have a fully unmet need. It's unlikely that it has not been met in any form at all.
+
+8
+00:00:49,840 --> 00:00:55,959
+But it's very likely that the need is underserved, which means it is either inefficiently served
+
+9
+00:00:55,959 --> 00:01:02,279
+it is ineffective or it is very expensive. So there are many needs which are underserved.
+
+10
+00:01:02,279 --> 00:01:07,599
+So I urge you to focus on underserved needs. And how do you find them? You find them by
+
+11
+00:01:07,599 --> 00:01:12,279
+becoming the customer yourself. For example, I'm a customer who wears glasses. Sometimes
+
+12
+00:01:12,279 --> 00:01:19,839
+I ride a scooty. And in Mumbai, my glasses fog up. And I keep wondering if there are
+
+13
+00:01:19,839 --> 00:01:27,199
+wipers for cars, windshields, why can't there be a wiper for my glasses? But how many people
+
+14
+00:01:27,199 --> 00:01:32,319
+have this problem? I don't know. Probably it is very small. And therefore, being the
+
+15
+00:01:32,319 --> 00:01:39,319
+customer yourself and generating your own rent list, as it is called, is a decent start,
+
+16
+00:01:39,319 --> 00:01:44,360
+but it is not the best way to be. The other is to live with and observe customers. It's
+
+17
+00:01:44,360 --> 00:01:49,160
+called anthropological excursions where you live the life of a customer. I used to work
+
+18
+00:01:49,480 --> 00:01:57,120
+in a large consumer goods company where rural India was a large target for the company.
+
+19
+00:01:57,120 --> 00:02:02,319
+And therefore, anybody who joined the company had to go and live in rural India for a couple
+
+20
+00:02:02,319 --> 00:02:07,839
+of months to just understand the lives of their consumers and the challenges and the
+
+21
+00:02:07,839 --> 00:02:14,080
+happinesses and the triggers that they have. The third thing is about finding the voice
+
+22
+00:02:14,080 --> 00:02:19,139
+of the customer by talking to them and learning the voice of the customer. It is very important
+
+23
+00:02:19,139 --> 00:02:23,699
+to speak in their language. Language doesn't have to be English. Language can be any language
+
+24
+00:02:23,699 --> 00:02:28,740
+that customers speak. We also use things like customer prototypes, which are collage, which
+
+25
+00:02:28,740 --> 00:02:34,460
+is drawing or a mood board. So what we do with this is discover underserved needs that
+
+26
+00:02:34,460 --> 00:02:41,460
+customers have. How do we go about the process of customer discovery? I first give you the
+
+27
+00:02:41,460 --> 00:02:47,139
+golden rule before I even go about describing the process. The golden rule is you are going
+
+28
+00:02:47,139 --> 00:02:53,820
+to meet customers or stakeholders with the intent of learning, not with the intent of
+
+29
+00:02:53,820 --> 00:02:59,639
+selling your idea or the intent of selling your product or solution. So the golden rule,
+
+30
+00:02:59,639 --> 00:03:04,179
+you are there to learn. You are not there to sell. There will be lots of time where
+
+31
+00:03:04,179 --> 00:03:08,820
+you will be selling later. In fact, entrepreneurs constantly are selling or pitching. But in
+
+32
+00:03:08,820 --> 00:03:13,820
+the process of customer discovery, you are listening and you are learning. So three parts
+
+33
+00:03:13,899 --> 00:03:18,940
+to the process. Who do you speak to? What is it that this delivers to you? And how do
+
+34
+00:03:18,940 --> 00:03:24,139
+you go about the process? I'm going to talk about in the next slide, a role of someone
+
+35
+00:03:24,139 --> 00:03:29,779
+called an early evangelist. But suffice it to say that in the process of customer discovery,
+
+36
+00:03:29,779 --> 00:03:34,419
+you are speaking to stakeholders, you are speaking to customers. If your idea is a business
+
+37
+00:03:34,419 --> 00:03:38,740
+to business idea, you should have at least five or ten contacts that you have made with
+
+38
+00:03:38,740 --> 00:03:43,100
+stakeholders and learned from them. If you are a business to consumer idea, which is
+
+39
+00:03:43,100 --> 00:03:48,100
+that your plan is to sell finally to individual retail customers, then my number would be
+
+40
+00:03:48,100 --> 00:03:54,179
+something like 30 or 50. And I don't advise that you do a Google form or a survey form.
+
+41
+00:03:54,179 --> 00:04:00,899
+The intent is to go and meet people. You will see body language when you meet them. Surveys
+
+42
+00:04:00,899 --> 00:04:06,860
+are cold. Surveys are sometimes hampered by the kind of questions that we ask. So the
+
+43
+00:04:06,899 --> 00:04:13,300
+entire exercise of customer discovery is about being open ended, is about going and learning
+
+44
+00:04:13,300 --> 00:04:18,500
+from your customers. What are you doing in the process? You are testing hypotheses. Supposing
+
+45
+00:04:18,500 --> 00:04:24,700
+you want to launch an electric vehicle. You want to ask your hypothesis could be around
+
+46
+00:04:24,700 --> 00:04:29,619
+the problems customers have, could be around the challenges that electric vehicles could
+
+47
+00:04:29,619 --> 00:04:36,059
+face in the country, could be around which is the ideal target market for an electric
+
+48
+00:04:36,260 --> 00:04:43,260
+vehicle, is the ideal target segment a young customer, a metro customer, a boy, I mean,
+
+49
+00:04:43,260 --> 00:04:49,100
+a young man or a young woman or either. So all of these are hypotheses that you should
+
+50
+00:04:49,100 --> 00:04:55,339
+list out. For every hypothesis, you should have a success metric. If 80% of the people
+
+51
+00:04:55,339 --> 00:05:03,540
+that I meet agree with it, then my hypothesis is a yes. If under 30% don't agree with it,
+
+52
+00:05:03,540 --> 00:05:09,100
+it is a no, as in it gets invalidated. You need a decision tree between what happened
+
+53
+00:05:09,100 --> 00:05:14,859
+between the 30 and the 80. Trust me, if you get a validated hypothesis, it's a wonderful
+
+54
+00:05:14,859 --> 00:05:20,540
+way to be. If you get an invalidated hypothesis, that is also a wonderful way to be. It's in
+
+55
+00:05:20,540 --> 00:05:26,820
+this intermediate space where the customer is like, ah, maybe, kamsi kamsa, achcha hai,
+
+56
+00:05:27,820 --> 00:05:34,260
+is where the problem really lies. So we test hypotheses and using that, we build towards
+
+57
+00:05:34,260 --> 00:05:38,380
+our minimum viable product. How do you go about the process of customer discovery? In
+
+58
+00:05:38,380 --> 00:05:43,299
+fact, the worry could be, how do you just go ask a stranger some questions about their
+
+59
+00:05:43,299 --> 00:05:49,519
+lives and their emotional needs and so on. And here you don't necessarily start cold.
+
+60
+00:05:49,519 --> 00:05:54,019
+You could start with a network that you have, maybe a college network that you have, maybe
+
+61
+00:05:54,019 --> 00:06:00,380
+a relative network that you have, some uncle, some cousin, somebody will help you get started.
+
+62
+00:06:00,380 --> 00:06:06,540
+And before you know it, you will have found many references to go and talk to. This process
+
+63
+00:06:06,540 --> 00:06:13,339
+should be aided by a questionnaire. You need to have a well-formulated questionnaire. And
+
+64
+00:06:13,339 --> 00:06:19,339
+what does it have? It has the hypothesis and about three or four questions as far as each
+
+65
+00:06:19,339 --> 00:06:24,299
+hypothesis is concerned. So if I were trying to find the emotional needs that might drive
+
+66
+00:06:24,299 --> 00:06:30,700
+customers to buy electric vehicles, my questions would be along both the positives and the
+
+67
+00:06:30,700 --> 00:06:35,700
+negatives, which is about the worries that you might run out of charge of your bike,
+
+68
+00:06:35,700 --> 00:06:41,739
+or it could be along the lines of saving planet earth, or it could be about saving money by
+
+69
+00:06:41,739 --> 00:06:45,980
+not having to fill petrol. So many of these should be part of the questionnaire that you
+
+70
+00:06:45,980 --> 00:06:51,660
+build in. The last thought that I'll leave you with as far as customer discovery is concerned
+
+71
+00:06:51,660 --> 00:06:56,700
+is you should go and do the customer discovery and make sure you record the insights. And
+
+72
+00:06:56,700 --> 00:07:01,579
+by recording, I don't mean recording into your phone or into a digital device, but to actually
+
+73
+00:07:01,579 --> 00:07:06,940
+capture the insight in some form. And you can keep changing the questionnaire because these
+
+74
+00:07:07,579 --> 00:07:12,380
+interviews are adaptive in nature. Here is how an early evangelist is defined.
+
+75
+00:07:12,940 --> 00:07:19,899
+The customer or the respondent has a problem. So my glasses fog up. That's the problem.
+
+76
+00:07:20,459 --> 00:07:25,899
+The second, they are aware that they have a problem. Yeah, I know my glasses fog up. I know
+
+77
+00:07:25,899 --> 00:07:32,140
+that I have a problem. Has been actively looking for a solution. And there are even better early
+
+78
+00:07:32,140 --> 00:07:36,459
+evangelists who have not just been looking for a solution, but have been trying to put together
+
+79
+00:07:36,459 --> 00:07:41,660
+a solution. And the rule of thumb is if you find somebody who's an early evangelist,
+
+80
+00:07:41,660 --> 00:07:47,579
+start your customer discovery from there rather than starting it completely cold or naive.
+
+81
+00:07:47,579 --> 00:07:51,260
+You will learn a lot more and your questionnaire will get a lot better.
+
+82
+00:07:52,059 --> 00:07:57,820
+Some ground rules for interviews, you do explore these pains and gains with fresh ears. You are
+
+83
+00:07:57,820 --> 00:08:04,140
+not there to sell. You are there to listen. You need to listen more than you talk. And in our
+
+84
+00:08:04,140 --> 00:08:09,500
+context or in any context, body language speaks and therefore you need to look for verbal cues.
+
+85
+00:08:10,140 --> 00:08:15,980
+So we have this habit of saying yes, but shaking our head and the shake is no. And that is the
+
+86
+00:08:15,980 --> 00:08:22,220
+valid one, not the saying yes part. And you have for each question, it's good to ask a set of why's
+
+87
+00:08:22,220 --> 00:08:26,700
+because then you understand the underlying motivations and triggers. Please remember,
+
+88
+00:08:26,700 --> 00:08:31,980
+you're not there to sell. Do not jump to saying this is my solution and this is what it does.
+
+89
+00:08:32,539 --> 00:08:40,539
+In case you find that you have started the discussion, but this respondent is not right,
+
+90
+00:08:40,539 --> 00:08:46,380
+so be courteous, but you can cut short a failed interview. If there was a good interview that
+
+91
+00:08:46,380 --> 00:08:52,140
+you did, leave the door open and you will find that you will find many other names that are
+
+92
+00:08:52,140 --> 00:08:57,340
+coming from such people who enjoyed the interview or the process of customer discovery as much as
+
+93
+00:08:57,340 --> 00:09:02,219
+you did.

@@ -1,0 +1,1403 @@
+1
+00:00:00,460 --> 00:00:04,980
+Trong bài học này bạn sẽ học được ai, cái gì, ở đâu, khi
+
+2
+00:00:04,980 --> 00:00:06,710
+nào và cách mọi người làm việc.
+
+3
+00:00:07,950 --> 00:00:09,380
+Tại sao điều này lại quan trọng? Điều
+
+4
+00:00:09,380 --> 00:00:13,490
+này rất quan trọng vì chúng tôi muốn hiểu cách mọi người làm việc và
+
+5
+00:00:13,490 --> 00:00:18,570
+bối cảnh mà họ làm việc, để chúng tôi có thể thiết kế những trải nghiệm có ý nghĩa có thể
+
+6
+00:00:18,570 --> 00:00:20,920
+tiếp cận được với nhiều người nhất.
+
+7
+00:00:20,920 --> 00:00:25,100
+Vì vậy, có một vài điều cần hiểu về việc hiểu con người.
+
+8
+00:00:25,100 --> 00:00:29,260
+Một là họ có thể làm việc riêng lẻ hoặc họ có thể làm việc theo nhóm.
+
+9
+00:00:29,260 --> 00:00:32,710
+Và sau đó một giây là họ thường thực hiện các chuỗi hành động.
+
+10
+00:00:32,710 --> 00:00:36,910
+Vì vậy, họ có thể đánh răng và mỉm cười cùng một lúc.
+
+11
+00:00:36,910 --> 00:00:40,050
+Họ có thể nói chuyện trên điện thoại và viết cùng một lúc.
+
+12
+00:00:40,050 --> 00:00:42,650
+Tất cả các kinh nghiệm thiết kế liên quan đến hai điều.
+
+13
+00:00:42,650 --> 00:00:47,380
+Người đầu tiên là con người và người thứ hai là chuỗi các sự kiện.
+
+14
+00:00:47,380 --> 00:00:52,080
+Hãy để tôi cung cấp cho bạn một nghiên cứu điển hình để minh họa cách các trải nghiệm được thiết kế liên quan đến con người
+
+15
+00:00:52,080 --> 00:00:53,220
+và trình tự.
+
+16
+00:00:53,220 --> 00:00:55,690
+Hãy xem xét nghiên cứu trường hợp sau đây.
+
+17
+00:00:55,690 --> 00:00:58,150
+Điều này được dựa trên một dự án mà tôi đã làm việc.
+
+18
+00:00:58,150 --> 00:01:02,470
+Chúng tôi đang cố gắng thiết kế lại kinh nghiệm tiếp nhiên liệu tại máy bơm xăng.
+
+19
+00:01:03,550 --> 00:01:08,640
+Đó là một trải nghiệm mà chúng ta thường làm và có lẽ chúng ta không nghĩ nhiều về.
+
+20
+00:01:08,640 --> 00:01:10,870
+Và chúng ta thực sự không thích thú nhiều như vậy.
+
+21
+00:01:10,870 --> 00:01:13,990
+Đó chính là lý do tại sao chúng tôi đang cố gắng thiết kế lại trải nghiệm.
+
+22
+00:01:13,990 --> 00:01:16,520
+Để hiểu cách mọi người bơm khí,
+
+23
+00:01:16,520 --> 00:01:19,320
+chúng tôi theo một kỹ thuật gọi là đi cùng.
+
+24
+00:01:19,320 --> 00:01:23,830
+Tôi ngồi sau chiếc xe của Nick ở đây, máy quay trong tay tôi và
+
+25
+00:01:23,830 --> 00:01:28,780
+quan sát tất cả các hoạt động mà anh ấy đã làm để bơm xăng tại trạm xăng.
+
+26
+00:01:28,780 --> 00:01:32,960
+Nhưng không chỉ có tôi và Nick, ngay bên cạnh tôi là đứa con gái ba tháng tuổi của anh ta, người
+
+27
+00:01:32,960 --> 00:01:35,560
+đã có một chút cầu kỳ và không chắc chắn liệu cô ấy có sẵn sàng cho công
+
+28
+00:01:35,560 --> 00:01:36,080
+việc này hay không.
+
+29
+00:01:37,670 --> 00:01:42,420
+Thế là chúng tôi đến trạm xăng và Nick đang bơm xăng.
+
+30
+00:01:42,420 --> 00:01:44,880
+Nhưng anh ta không thể chỉ bơm khí và suy nghĩ về bất cứ điều gì.
+
+31
+00:01:44,880 --> 00:01:48,768
+Đồng thời, ông đang cố gắng để giải trí cho con gái của mình, người ngày càng trở nên
+
+32
+00:01:48,768 --> 00:01:49,396
+cầu kỳ hơn.
+
+33
+00:01:49,396 --> 00:01:53,369
+Đây là một ví dụ tuyệt vời về suy nghĩ về cách mọi người thường gắn kết với
+
+34
+00:01:53,369 --> 00:01:56,610
+nhau trong khi tương tác với một trải nghiệm.
+
+35
+00:01:56,610 --> 00:01:57,830
+Vì vậy, trong trường hợp của Nick,
+
+36
+00:01:57,830 --> 00:02:01,690
+anh ta không chỉ bơm một mình mà còn cố gắng giải trí cho con gái mình.
+
+37
+00:02:01,690 --> 00:02:03,620
+Trong khi giải trí cho con gái mình,
+
+38
+00:02:03,620 --> 00:02:07,190
+Nick phải trải qua một chuỗi các sự kiện trong khi bơm khí.
+
+39
+00:02:07,190 --> 00:02:13,180
+Đầu tiên ông phải tắt xe sau đó ông phải trả tiền vào hệ thống.
+
+40
+00:02:13,180 --> 00:02:15,803
+Ông đã phải tìm ra ông có muốn sử dụng một thẻ tín dụng hoặc
+
+41
+00:02:15,803 --> 00:02:18,796
+trả tiền bên trong như ghi chú nhỏ trên đó hướng dẫn.
+
+42
+00:02:18,796 --> 00:02:21,820
+Anh ta sẽ phải vào trong nếu anh ta muốn trả bằng tiền mặt.
+
+43
+00:02:21,820 --> 00:02:27,130
+Sau đó ông phải gõ mã zip của mình vào màn hình và
+
+44
+00:02:27,130 --> 00:02:29,370
+sau đó ông đã có thể bắt đầu bơm khí.
+
+45
+00:02:29,370 --> 00:02:34,550
+Oh, nhưng chờ trước, anh ta bỏ nắp vào thùng xăng.
+
+46
+00:02:34,550 --> 00:02:36,710
+Chẳng phải tất cả chúng ta đã làm thế cả triệu lần sao?
+
+47
+00:02:36,710 --> 00:02:38,760
+Nhưng nó có được thiết kế cho trải nghiệm đó không?
+
+48
+00:02:38,760 --> 00:02:39,880
+Không.
+
+49
+00:02:39,880 --> 00:02:44,710
+Vì vậy, sau khi ông nhặt nắp lên, ông đặt nó lên và bởi vì ông biết rằng ông sẽ
+
+50
+00:02:44,710 --> 00:02:48,550
+sớm đón con gái mình, ông đặt một ít chất khử trùng tay lên tay.
+
+51
+00:02:48,550 --> 00:02:50,670
+Một lần nữa, chú ý đến chuỗi các sự kiện.
+
+52
+00:02:50,670 --> 00:02:57,200
+Vì vậy, việc bơm khí không đơn giản bằng việc trả tiền và đưa bơm khí vào xe cho
+
+53
+00:02:57,200 --> 00:03:01,310
+Nick, có một loạt các sự kiện khác xảy ra đồng thời.
+
+54
+00:03:01,310 --> 00:03:06,480
+Điều quan trọng là chúng ta phải hiểu tất cả những mảnh ghép này để hiểu và
+
+55
+00:03:06,480 --> 00:03:10,179
+thực sự suy nghĩ cẩn thận làm thế nào chúng ta có thể làm cho trải nghiệm này dễ dàng hơn cho Nick?
+
+56
+00:03:12,190 --> 00:03:15,630
+Ở đây ông là với con gái của mình, người cuối cùng cuối cùng đã được thực hiện với nó.
+
+57
+00:03:15,630 --> 00:03:19,350
+Nick nghĩ anh ta sẽ đi mua sắm hàng tạp hóa và
+
+58
+00:03:19,350 --> 00:03:22,240
+giặt khô nhưng con gái anh ta đã đủ rồi.
+
+59
+00:03:22,240 --> 00:03:23,730
+Vì vậy, đó là kết thúc của công việc đó.
+
+60
+00:03:23,730 --> 00:03:26,070
+Đó là tổng cộng mười phút thời gian của ông và
+
+61
+00:03:26,070 --> 00:03:27,820
+đó là công việc ông đã thực hiện vào thứ Bảy.
+
+62
+00:03:28,970 --> 00:03:29,470
+Hắn đã lái xe đi.
+
+63
+00:03:31,110 --> 00:03:33,040
+Vậy chúng ta có thể học được gì bằng cách này?
+
+64
+00:03:33,040 --> 00:03:36,140
+Từ việc nhìn vào điều này và tiếp tục chuyến đi này,
+
+65
+00:03:36,140 --> 00:03:40,960
+chúng ta có thể biết rằng nó không đủ để suy nghĩ về ý nghĩa của việc bơm khí.
+
+66
+00:03:40,960 --> 00:03:43,630
+Bạn thường phải làm theo bước chân của mọi người và
+
+67
+00:03:43,630 --> 00:03:47,010
+xem tất cả các quy trình và bước khác nhau mà họ trải qua và những
+
+68
+00:03:47,010 --> 00:03:51,290
+thách thức mà họ phải đối mặt trong việc thực hiện những gì có vẻ như một nhiệm vụ rất đơn giản.
+
+69
+00:03:52,370 --> 00:03:54,390
+Chúng tôi nghĩ rằng việc tiếp nhiên liệu khí rất dễ dàng.
+
+70
+00:03:54,390 --> 00:03:56,350
+Không hoàn toàn như vậy với Nick.
+
+71
+00:03:56,350 --> 00:03:59,250
+Vậy tại sao chúng ta lại nghiên cứu thiết kế?
+
+72
+00:03:59,250 --> 00:04:00,580
+Vâng, chúng ta hãy nghĩ về nó theo cách này.
+
+73
+00:04:01,710 --> 00:04:03,330
+Đây là một con phố trong thị trấn của tôi.
+
+74
+00:04:03,330 --> 00:04:04,690
+Có hai ngân hàng trên thị trấn này.
+
+75
+00:04:06,180 --> 00:04:09,210
+Cả hai đều giữ tiền của tôi và sẽ giữ nó an toàn.
+
+76
+00:04:09,210 --> 00:04:12,460
+Nhưng khi tôi đi vào một ngân hàng, họ nhớ tên tôi và
+
+77
+00:04:12,460 --> 00:04:15,290
+họ biết tôi muốn lấy ra hàng tuần như thế nào.
+
+78
+00:04:15,290 --> 00:04:18,930
+Cho dù tôi đến ngân hàng khác, họ cũng không biết tôi là ai.
+
+79
+00:04:18,930 --> 00:04:22,600
+Một ngân hàng cung cấp cho tôi một trải nghiệm có ý nghĩa khi như một ngân hàng khác,
+
+80
+00:04:22,600 --> 00:04:25,400
+tôi chỉ là một con số khác.
+
+81
+00:04:25,400 --> 00:04:28,550
+Về mặt kỹ thuật, cả hai đều cung cấp cùng một trải nghiệm nhưng
+
+82
+00:04:28,550 --> 00:04:30,430
+tôi thích cái này hơn cái kia.
+
+83
+00:04:30,430 --> 00:04:33,370
+Lý do thứ hai chúng tôi nghiên cứu thiết kế là vì chúng tôi muốn làm cho
+
+84
+00:04:33,370 --> 00:04:35,440
+trải nghiệm dễ tiếp cận hơn với tất cả mọi người.
+
+85
+00:04:36,550 --> 00:04:37,660
+Một trong những ngân hàng này
+
+86
+00:04:38,800 --> 00:04:43,340
+có một cánh cửa tự động mở ra khi tôi đi vào với xe đẩy.
+
+87
+00:04:43,340 --> 00:04:46,640
+Vì vậy, tôi không cần phải giữ cửa và điều hướng vào.
+
+88
+00:04:46,640 --> 00:04:49,938
+Ngân hàng kia, tôi luôn phải tìm ai đó để giúp đỡ hoặc
+
+89
+00:04:49,938 --> 00:04:52,824
+lúng túng mở cánh cửa và cố gắng di chuyển vào.
+
+90
+00:04:52,824 --> 00:04:59,450
+Vâng, một ngân hàng đã làm cho nó dễ dàng hơn cho tôi để truy cập các dịch vụ của nó hơn so với ngân hàng kia.
+
+91
+00:04:59,450 --> 00:05:03,030
+Vì vậy, hai lý do để nghiên cứu thiết kế, một là tạo ra những
+
+92
+00:05:03,030 --> 00:05:07,260
+trải nghiệm có ý nghĩa hơn và thứ hai là làm cho chúng dễ tiếp cận hơn với nhiều người hơn.
+
+93
+00:05:07,260 --> 00:05:09,891
+Một khi bạn đã quyết định bạn muốn làm nghiên cứu thiết kế,
+
+94
+00:05:09,891 --> 00:05:12,409
+điều quan trọng đầu tiên là đưa ra một kế hoạch.
+
+95
+00:05:12,409 --> 00:05:15,594
+Bây giờ, tôi không biết bạn thế nào nhưng tôi thích chạy ra ngoài đó và
+
+96
+00:05:15,594 --> 00:05:18,166
+xem điều gì đang xảy ra nhưng tôi tìm thấy nếu tôi ra đó và
+
+97
+00:05:18,166 --> 00:05:21,310
+tôi không chuẩn bị với một danh sách các câu hỏi tôi thường bỏ lỡ rất nhiều.
+
+98
+00:05:22,610 --> 00:05:26,740
+Nên tôi ngồi xuống và viết ra tất cả những câu hỏi mà tôi có thể có.
+
+99
+00:05:26,740 --> 00:05:30,605
+Bây giờ, thường khi tôi bắt đầu một dự án, tôi có một lượng thông tin hợp lý nhưng
+
+100
+00:05:30,605 --> 00:05:33,360
+có rất nhiều câu hỏi tôi không biết.
+
+101
+00:05:33,360 --> 00:05:36,260
+Vì vậy, trước tiên bạn sẽ muốn tạo ra một danh sách các câu hỏi.
+
+102
+00:05:36,260 --> 00:05:40,209
+Hãy nhớ cách chúng ta bắt đầu bài học này với một ai, cái gì, ở đâu, khi nào và làm thế nào?
+
+103
+00:05:40,209 --> 00:05:42,070
+Anh sẽ muốn bắt đầu với những câu hỏi đó.
+
+104
+00:05:43,600 --> 00:05:46,520
+Đừng lo lắng ngay bây giờ về việc lặp đi lặp lại với câu hỏi của bạn,
+
+105
+00:05:46,520 --> 00:05:48,030
+chúng tôi có thể loại bỏ những câu hỏi này sau.
+
+106
+00:05:48,030 --> 00:05:50,883
+Đưa tất cả xuống giấy đi.
+
+107
+00:05:50,883 --> 00:05:54,398
+Câu hỏi đầu tiên mà anh muốn bắt đầu là ai.
+
+108
+00:05:54,398 --> 00:05:56,900
+Những người có liên quan đến ai?
+
+109
+00:05:56,900 --> 00:05:59,580
+Có một số người tham gia vào bất kỳ hệ thống nào,
+
+110
+00:05:59,580 --> 00:06:05,360
+như chúng tôi đã học được từ nghiên cứu tình huống ban đầu về Nick tiếp nhiên liệu cho xe của anh ta bằng xăng.
+
+111
+00:06:05,360 --> 00:06:07,940
+Khi chúng ta nghĩ về những người có liên quan, chúng ta muốn nghĩ về
+
+112
+00:06:07,940 --> 00:06:12,310
+cả những người có liên quan trực tiếp cũng như gián tiếp tham gia.
+
+113
+00:06:12,310 --> 00:06:16,090
+Hãy xem xét một nghiên cứu điển hình từ khi tôi đang làm việc trong ngành đồ chơi.
+
+114
+00:06:16,090 --> 00:06:19,660
+Tôi đang làm một món đồ chơi cho các cậu bé từ 5 đến 10 tuổi.
+
+115
+00:06:19,660 --> 00:06:22,899
+Vì vậy, chúng tôi bắt đầu lần đầu tiên trước khi bắt đầu nghiên cứu,
+
+116
+00:06:22,899 --> 00:06:26,840
+chúng tôi bắt đầu nghĩ rằng ai là những người tham gia vào việc này?
+
+117
+00:06:26,840 --> 00:06:30,380
+Vâng ở trung tâm là những đứa trẻ.
+
+118
+00:06:30,380 --> 00:06:33,160
+Tất nhiên, những đứa trẻ kết nối với ai?
+
+119
+00:06:33,160 --> 00:06:34,400
+Họ có mối liên hệ với cha mẹ.
+
+120
+00:06:36,000 --> 00:06:38,150
+Bọn trẻ không thích chơi một mình.
+
+121
+00:06:38,150 --> 00:06:39,650
+Họ thường thích chơi với bạn bè.
+
+122
+00:06:42,390 --> 00:06:44,816
+Chúng ta còn có thể mất tích ai nữa?
+
+123
+00:06:44,816 --> 00:06:47,710
+Trẻ em tương tác với giáo viên hàng ngày.
+
+124
+00:06:47,710 --> 00:06:49,700
+Họ có thể có gì đó để nói về món đồ chơi này.
+
+125
+00:06:51,250 --> 00:06:53,550
+Ồ, và tất nhiên là những người bán đồ chơi.
+
+126
+00:06:53,550 --> 00:06:55,144
+Hãy gọi họ là chủ cửa hàng.
+
+127
+00:06:59,207 --> 00:07:00,920
+Giờ thì tốt lắm.
+
+128
+00:07:00,920 --> 00:07:02,760
+Xem xét nhóm người này.
+
+129
+00:07:02,760 --> 00:07:07,410
+Điều tiếp theo chúng ta muốn nghĩ đến là mối quan hệ giữa chúng là gì?
+
+130
+00:07:07,410 --> 00:07:08,940
+Để xem nào.
+
+131
+00:07:08,940 --> 00:07:11,528
+Cha mẹ thường cung cấp cho trẻ em.
+
+132
+00:07:13,357 --> 00:07:15,632
+Bạn bè thường chơi với trẻ em.
+
+133
+00:07:17,848 --> 00:07:20,180
+Chủ cửa hàng muốn bán cho trẻ em.
+
+134
+00:07:21,620 --> 00:07:25,260
+Và giáo viên muốn, tốt để dạy cho trẻ em.
+
+135
+00:07:25,260 --> 00:07:28,560
+Bây giờ chúng ta đã hiểu được hệ thống bình đẳng của ai có thể liên quan đến điều này và
+
+136
+00:07:28,560 --> 00:07:30,160
+mối quan hệ giữa họ.
+
+137
+00:07:30,160 --> 00:07:32,830
+Chúng ta có thể bắt đầu tạo
+
+138
+00:07:32,830 --> 00:07:34,580
+ra một tập hợp các câu hỏi nghiên cứu thử nghiệm những mối quan hệ khác nhau này và
+
+139
+00:07:34,580 --> 00:07:38,710
+hiểu cách chúng liên quan đến trải nghiệm mới mà chúng ta sắp thiết kế.
+
+140
+00:07:38,710 --> 00:07:40,850
+Khi chúng ta đang chuẩn bị
+
+141
+00:07:40,850 --> 00:07:43,480
+những câu hỏi nghiên cứu hay tôi muốn nghĩ về từng người trong số những chủ sở hữu cổ phần để
+
+142
+00:07:43,480 --> 00:07:47,330
+chúng ta sẽ nghĩ, những đứa trẻ cần, mong muốn và mong muốn là gì?
+
+143
+00:07:47,330 --> 00:07:49,570
+Cha mẹ cần, muốn và ham muốn là gì?
+
+144
+00:07:49,570 --> 00:07:53,230
+Các giáo viên, chủ cửa hàng, các nhà sản xuất đồ chơi.
+
+145
+00:07:53,230 --> 00:07:55,240
+Chúng ta sẽ muốn suy nghĩ qua từng cái đó.
+
+146
+00:07:55,240 --> 00:07:57,880
+Nếu chúng ta chỉ nghĩ về một bên liên quan độc quyền,
+
+147
+00:07:57,880 --> 00:07:59,941
+chúng ta có thể bỏ lỡ một cơ hội để thiết kế lại.
+
+148
+00:07:59,941 --> 00:08:04,940
+Và một cơ hội để tạo ra ý nghĩa cho đại đa số các bên liên quan.
+
+149
+00:08:04,940 --> 00:08:08,010
+Sau khi chúng tôi xem xét mối quan hệ giữa các bên liên quan,
+
+150
+00:08:08,010 --> 00:08:11,940
+chúng tôi muốn suy nghĩ xem xét sâu hơn từng bên liên quan và
+
+151
+00:08:11,940 --> 00:08:15,150
+suy nghĩ về nhu cầu, mong muốn và mong muốn của họ là gì?
+
+152
+00:08:15,150 --> 00:08:19,820
+Vì vậy, khi trẻ em đang chơi với đồ chơi, chúng cần và muốn làm gì?
+
+153
+00:08:19,820 --> 00:08:21,910
+Họ có thể làm gì khác?
+
+154
+00:08:21,910 --> 00:08:25,810
+Khi cha mẹ nhìn thấy con mình chơi với đồ chơi, họ đang cần và
+
+155
+00:08:25,810 --> 00:08:27,260
+muốn làm gì?
+
+156
+00:08:27,260 --> 00:08:30,770
+Cha mẹ có thể muốn làm bữa tối trong khi trẻ em đang chơi với đồ chơi.
+
+157
+00:08:30,770 --> 00:08:34,250
+Có cách nào để thiết kế một món đồ chơi đáp ứng cả nhu cầu của cha mẹ
+
+158
+00:08:34,250 --> 00:08:35,560
+và nhu cầu của trẻ em?
+
+159
+00:08:35,560 --> 00:08:38,780
+Điều tiếp theo chúng tôi muốn làm là nghĩ về những sản phẩm cạnh tranh là gì?
+
+160
+00:08:38,780 --> 00:08:43,730
+Các sản phẩm cạnh tranh là những lựa chọn thay thế mà trẻ em có thể làm trong trường hợp này,
+
+161
+00:08:43,730 --> 00:08:45,590
+nếu chúng không chơi với đồ chơi.
+
+162
+00:08:45,590 --> 00:08:50,230
+Họ có thể đọc một cuốn sách, xem một bộ phim, có lẽ chơi đùa bên ngoài.
+
+163
+00:08:50,230 --> 00:08:52,938
+Tôi muốn nghĩ về những trải nghiệm khác mà họ
+
+164
+00:08:52,938 --> 00:08:53,611
+có thể làm là gì?
+
+165
+00:08:53,611 --> 00:08:58,460
+Một lần nữa, để hiểu bối cảnh trong đó chơi xảy ra cho những đứa trẻ này.
+
+166
+00:08:58,460 --> 00:09:01,150
+Hy vọng rằng, điều này đã cho bạn một số ý tưởng về làm thế nào để tạo ra
+
+167
+00:09:01,150 --> 00:09:02,280
+một danh sách lớn của câu hỏi?
+
+168
+00:09:02,280 --> 00:09:08,010
+Tiếp theo, những gì bạn sẽ muốn làm trước khi bạn đi vào lĩnh vực nghiên cứu là đặt
+
+169
+00:09:08,010 --> 00:09:12,740
+ra rõ ràng những gì tất cả các giả định của bạn về nhóm bạn sẽ quan sát.
+
+170
+00:09:13,880 --> 00:09:15,800
+Tại sao chúng ta muốn đặt ra các giả định?
+
+171
+00:09:15,800 --> 00:09:19,150
+Chúng tôi muốn làm điều này bởi vì nếu bạn không rõ ràng về những
+
+172
+00:09:19,150 --> 00:09:23,900
+giả định của bạn là gì, bạn có thể không nhìn thấy một cái gì đó khá rõ ràng.
+
+173
+00:09:23,900 --> 00:09:25,500
+Để tôi cho các bạn một nghiên cứu tình huống.
+
+174
+00:09:25,500 --> 00:09:28,300
+Đây là một câu chuyện xuất phát từ khi tôi đang làm việc
+
+175
+00:09:28,300 --> 00:09:32,370
+để thiết kế lại giao diện của một ứng dụng mua vé tàu.
+
+176
+00:09:33,920 --> 00:09:37,560
+Và giả định của tôi là lên tàu bạn cần phải mua vé.
+
+177
+00:09:38,710 --> 00:09:41,150
+Có vẻ như là một giả định hợp lý đối với tôi.
+
+178
+00:09:41,150 --> 00:09:46,390
+Tôi đã cố gắng mua vé nhưng khi tôi đang cố
+
+179
+00:09:46,390 --> 00:09:51,240
+gắng mua vé không thành công phiền anh, tàu đã đi xuống đường ray.
+
+180
+00:09:51,240 --> 00:09:54,830
+Tôi không có nhiều thời gian, tôi muốn lên tàu và vì vậy tôi nói,
+
+181
+00:09:54,830 --> 00:09:57,690
+hãy xem điều gì sẽ xảy ra nếu tôi không mua vé.
+
+182
+00:09:57,690 --> 00:10:03,260
+Vì vậy, tôi nhảy lên tàu và tôi đi xe 40 phút đến thành phố.
+
+183
+00:10:03,260 --> 00:10:06,284
+Và khi tôi đang trên tàu, tôi đang nghĩ, nhìn xung quanh,
+
+184
+00:10:06,284 --> 00:10:10,325
+nhìn thấy một loạt các dấu hiệu nói rằng nếu bạn không có vé bạn sẽ bị phạt.
+
+185
+00:10:10,325 --> 00:10:12,690
+Tôi không có vé và không ai phạt tôi cả.
+
+186
+00:10:12,690 --> 00:10:14,130
+Thế là tôi đi đến vị nhạc trưởng và
+
+187
+00:10:14,130 --> 00:10:17,560
+hỏi vị nhạc trưởng, điều gì sẽ xảy ra nếu tôi không có vé?
+
+188
+00:10:17,560 --> 00:10:21,239
+Và anh ấy nói với tôi với một khuôn mặt rất nghiêm túc, bạn sẽ bị phạt nặng.
+
+189
+00:10:22,900 --> 00:10:27,170
+Tôi cảm ơn anh ấy đã trả lời câu hỏi của tôi và đi và ngồi xuống.
+
+190
+00:10:27,170 --> 00:10:28,210
+Bây giờ, điều này thật thú vị với tôi.
+
+191
+00:10:28,210 --> 00:10:33,360
+Ông ấy chưa bao giờ hỏi tôi có một tấm vé mà tôi không có nhưng tôi không bị phạt nặng.
+
+192
+00:10:33,360 --> 00:10:36,280
+Vì vậy, rõ ràng một giả định rằng tôi đã có và nhiều người khác có,
+
+193
+00:10:36,280 --> 00:10:39,150
+là bạn cần một vé để đi xe lửa này.
+
+194
+00:10:39,150 --> 00:10:42,860
+À, tôi không thể làm việc kịp thời, nên dù sao tôi cũng đi xe lửa.
+
+195
+00:10:44,850 --> 00:10:48,590
+Đó là điều mà tôi không thể học được mà không thực sự đi ra ngoài.
+
+196
+00:10:48,590 --> 00:10:51,670
+Tôi sẽ luôn cho rằng anh cần một vé để đi tàu.
+
+197
+00:10:51,670 --> 00:10:56,240
+Bây giờ bạn đã đặt câu hỏi nghiên cứu của bạn,
+
+198
+00:10:56,240 --> 00:11:00,030
+đó là thời gian để chọn phương pháp nghiên cứu phù hợp nhất với câu hỏi bạn cần trả lời.
+
+199
+00:11:00,030 --> 00:11:02,510
+Đây là một phần rất thú vị đối với tôi.
+
+200
+00:11:02,510 --> 00:11:05,480
+Có hàng trăm phương pháp nghiên cứu mà bạn có thể lựa chọn.
+
+201
+00:11:05,480 --> 00:11:08,084
+Hôm nay trong bài học này, tôi sẽ giới thiệu 3 bài.
+
+202
+00:11:08,084 --> 00:11:10,996
+Tôi sẽ bắt đầu với cái mà tôi thích làm khi bắt đầu
+
+203
+00:11:10,996 --> 00:11:12,710
+mọi dự án nghiên cứu.
+
+204
+00:11:12,710 --> 00:11:14,540
+Nó được gọi là Safari.
+
+205
+00:11:14,540 --> 00:11:17,430
+Lý do nó được gọi là safari là nó có nghĩa là để
+
+206
+00:11:17,430 --> 00:11:20,770
+gợi ý rằng bạn đang đi đến một nơi kỳ lạ mà bạn chưa từng đến trước đây.
+
+207
+00:11:21,790 --> 00:11:24,830
+Vâng, đây là một ví dụ về một cuộc thám hiểm mà tôi muốn chia sẻ với các bạn.
+
+208
+00:11:24,830 --> 00:11:26,969
+Có lẽ một vài người trong số các bạn đã đi săn này trước đây.
+
+209
+00:11:28,580 --> 00:11:33,130
+Đây là safari của tôi để đi lấy một tách cà phê ở quán McDonald's drive-thru.
+
+210
+00:11:33,130 --> 00:11:37,510
+Khi tôi bắt đầu safari tôi muốn tiếp cận nó như thể tôi chưa bao giờ
+
+211
+00:11:37,510 --> 00:11:40,770
+đến một McDonald's trước đây và không bao giờ ra lệnh cho một ly cà phê.
+
+212
+00:11:40,770 --> 00:11:44,430
+Vì vậy, điều đầu tiên tôi phải làm là tìm ra cửa hàng ở đâu.
+
+213
+00:11:44,430 --> 00:11:48,090
+Tôi đã có thể xác định nó bằng những vòm vàng này.
+
+214
+00:11:48,090 --> 00:11:50,390
+Và dấu hiệu cho thấy Drive-Thru.
+
+215
+00:11:50,390 --> 00:11:54,120
+Tôi kéo xe của tôi qua bên đường và tôi tiếp cận đường lái xe.
+
+216
+00:11:55,120 --> 00:11:58,646
+Khi tôi đến gần tôi thấy một thực đơn trước mặt tôi.
+
+217
+00:11:58,646 --> 00:12:02,650
+Nó khá khó hiểu đối với một người chưa từng thấy nó trước đây.
+
+218
+00:12:02,650 --> 00:12:05,750
+Một lần nữa, tôi đã cố tưởng tượng ra nếu tôi chưa bao giờ thấy điều này trước đây.
+
+219
+00:12:05,750 --> 00:12:08,500
+Vì vậy, nhiều lựa chọn và tất cả những gì tôi muốn là một cà phê đơn giản.
+
+220
+00:12:09,880 --> 00:12:12,750
+Ngoài ra còn có một ánh sáng chói bạn sẽ nhận thấy trên màn hình vì vậy
+
+221
+00:12:12,750 --> 00:12:16,670
+nó làm cho nó đặc biệt khó khăn để xem tất cả các lựa chọn của tôi là gì.
+
+222
+00:12:16,670 --> 00:12:20,680
+Tiếp theo, tôi thấy một chuẩn bị để dấu hiệu đặt hàng tôi nghĩ kéo về phía trước và
+
+223
+00:12:20,680 --> 00:12:25,030
+tôi thấy một hộp nhỏ mà nói xác nhận thứ tự.
+
+224
+00:12:25,030 --> 00:12:29,570
+Một trò chơi hộp rất bị cắt xén ra khỏi hộp, tôi nghĩ cô ấy nói đơn đặt hàng của bạn là gì?
+
+225
+00:12:30,870 --> 00:12:34,300
+Đoán đó là những gì cô ấy nói, tôi nói, một ly cà phê, làm ơn.
+
+226
+00:12:34,300 --> 00:12:36,270
+Cô ấy đề nghị tôi một cái nhỏ hay một cái lớn.
+
+227
+00:12:36,270 --> 00:12:37,910
+Tôi trả lời với một lớn và
+
+228
+00:12:37,910 --> 00:12:41,890
+sau đó tôi tin rằng cô ấy nói với tôi rằng nó sẽ tốn $1,35, nhưng tôi không hoàn toàn chắc chắn.
+
+229
+00:12:43,120 --> 00:12:45,400
+Vì vậy, tôi kéo xung quanh góc, và
+
+230
+00:12:45,400 --> 00:12:48,060
+vào thời điểm này tôi phải đợi phía sau một vài chiếc xe.
+
+231
+00:12:48,060 --> 00:12:51,200
+Tôi đã không dự đoán rằng tôi sẽ phải chờ đợi bởi vì tôi không nhìn thấy những chiếc xe phía trước của
+
+232
+00:12:51,200 --> 00:12:51,950
+tôi trước khi có tay.
+
+233
+00:12:52,980 --> 00:12:53,990
+Khi tôi đang chờ đợi,
+
+234
+00:12:53,990 --> 00:12:57,720
+tôi tìm kiếm trong ví tiền xu của tôi để tìm những gì tôi nghĩ là số tiền tôi nợ.
+
+235
+00:12:59,360 --> 00:13:01,623
+Tôi kéo đến dấu hiệu, tôi trả tiền.
+
+236
+00:13:01,623 --> 00:13:04,697
+Nhấc tiền lên với những đồng tiền rơi ra khỏi tay tôi,
+
+237
+00:13:04,697 --> 00:13:07,480
+đến cửa sổ là về một thức ăn ở trên tôi.
+
+238
+00:13:07,480 --> 00:13:10,620
+Người phụ nữ bắt được đồng tiền ngay trước khi họ rơi khỏi tay tôi.
+
+239
+00:13:10,620 --> 00:13:15,866
+Và đổi lại, cô ấy đưa cho tôi một ly cà phê nóng bỏng với đường
+
+240
+00:13:15,866 --> 00:13:21,222
+và sữa và một que trộn bấp bênh ngồi trên đầu tôi kéo nó xuống.
+
+241
+00:13:21,222 --> 00:13:25,000
+Khi tôi kéo nó xuống, cô ấy nói, cảm ơn, khuyến khích tôi tiếp tục.
+
+242
+00:13:27,110 --> 00:13:30,960
+Rất cẩn thận, tôi đặt cà phê nóng vào bình chứa đồ uống của tôi,
+
+243
+00:13:30,960 --> 00:13:32,409
+khởi động lại xe của tôi và di chuyển về phía trước.
+
+244
+00:13:33,550 --> 00:13:36,080
+Đó là một chuyến đi đến McDonald's.
+
+245
+00:13:36,080 --> 00:13:39,050
+Một lần nữa, một cái gì đó chúng tôi nghĩ là khá đơn giản nhưng
+
+246
+00:13:39,050 --> 00:13:43,950
+khi tôi trải qua từng bước và phá vỡ nó lại khá phức tạp để điều hướng.
+
+247
+00:13:43,950 --> 00:13:48,580
+Sau khi tôi đã thực hiện một safari giúp tôi chỉ hiểu được vị trí cơ bản của đất mà
+
+248
+00:13:48,580 --> 00:13:52,790
+tôi sau đó thường chuyển sang một kỹ thuật nghiên cứu gọi là quan sát.
+
+249
+00:13:52,790 --> 00:13:57,480
+Quan sát là về việc nhìn xung quanh bạn và thực sự đắm
+
+250
+00:13:57,480 --> 00:14:00,680
+mình trong một môi trường và nhìn thấy những người khác nhau tương tác như thế nào.
+
+251
+00:14:02,360 --> 00:14:05,970
+Khi bạn đến để quan sát nếu nó là một quan sát chính thức, bạn sẽ muốn
+
+252
+00:14:05,970 --> 00:14:08,930
+giới thiệu bản thân và giải thích cho mọi người lý do tại sao bạn ở đó.
+
+253
+00:14:08,930 --> 00:14:13,360
+Hãy rất rõ ràng để giải thích rằng bạn ở đó để xem cách mọi người đang hấp dẫn bạn
+
+254
+00:14:13,360 --> 00:14:15,170
+không đánh giá họ mà
+
+255
+00:14:15,170 --> 00:14:17,529
+chỉ đơn thuần là hiểu làm thế nào để làm cho trải nghiệm tốt hơn.
+
+256
+00:14:18,710 --> 00:14:22,220
+Hãy để tôi minh họa kỹ thuật quan sát từ một
+
+257
+00:14:22,220 --> 00:14:24,250
+dự án gần đây tôi đã làm với một siêu thị.
+
+258
+00:14:24,250 --> 00:14:27,260
+Chúng tôi đã cố gắng làm cho trải nghiệm thanh toán dễ dàng hơn.
+
+259
+00:14:28,470 --> 00:14:31,590
+Ở đây tôi đang ngồi ở cuối lối đi siêu thị hàng
+
+260
+00:14:31,590 --> 00:14:34,270
+giờ xem mọi người đi qua.
+
+261
+00:14:34,270 --> 00:14:38,230
+Bây giờ bạn có thể tự nói với chính mình, những gì bạn có thể thấy trong vài giờ.
+
+262
+00:14:38,230 --> 00:14:39,950
+Những thứ hấp dẫn.
+
+263
+00:14:39,950 --> 00:14:43,520
+Tôi học được rằng một số người được cung cấp giúp đỡ với cửa hàng tạp hóa của họ và
+
+264
+00:14:43,520 --> 00:14:45,060
+một số người không.
+
+265
+00:14:45,060 --> 00:14:49,860
+Một số người thích nói chuyện với các grocers, khác không muốn nói chuyện với họ.
+
+266
+00:14:49,860 --> 00:14:53,900
+Tôi học được rằng một số người thích đẩy nhiều xe mua sắm ra ngoài và
+
+267
+00:14:53,900 --> 00:14:55,670
+những người khác không thích.
+
+268
+00:14:55,670 --> 00:15:00,290
+Vì vậy, nhiều quan sát mà không có ở đó, tôi không thể quan sát được.
+
+269
+00:15:00,290 --> 00:15:01,220
+Trong khi ở cửa hàng tạp hóa,
+
+270
+00:15:01,220 --> 00:15:04,290
+tôi đã có một số câu hỏi mà tôi muốn chắc chắn để hỏi.
+
+271
+00:15:04,290 --> 00:15:08,320
+Tôi muốn chắc chắn để biết, tất cả các bên liên quan là ai?
+
+272
+00:15:08,320 --> 00:15:12,940
+Ngôn ngữ được sử dụng giữa nhà cung cấp dịch vụ và
+
+273
+00:15:12,940 --> 00:15:14,190
+người mua quà tặng của họ là gì?
+
+274
+00:15:15,190 --> 00:15:18,200
+Khi nào thì sự tương tác thực sự thành công và diễn ra tốt đẹp?
+
+275
+00:15:18,200 --> 00:15:19,950
+Và khi nào nó thất bại?
+
+276
+00:15:19,950 --> 00:15:23,380
+Nó thường thất bại, tôi quan sát thấy khi các nhà cung cấp dịch vụ,
+
+277
+00:15:23,380 --> 00:15:27,630
+người truy cập thanh toán, cung cấp nhiều dịch vụ hơn so với người muốn.
+
+278
+00:15:27,630 --> 00:15:30,950
+Một câu hỏi khác tôi hỏi là họ định vị cơ thể của họ như thế nào?
+
+279
+00:15:30,950 --> 00:15:32,441
+Làm thế nào họ đặt bàn tay của họ?
+
+280
+00:15:32,441 --> 00:15:35,660
+Có rất nhiều thứ để quản lý khi bạn đi mua sắm tạp hóa.
+
+281
+00:15:35,660 --> 00:15:38,388
+Tôi muốn hiểu làm thế nào họ quản lý các cửa hàng tạp hóa,
+
+282
+00:15:38,388 --> 00:15:40,849
+giỏ hàng trong khi làm việc với bàn phím.
+
+283
+00:15:43,978 --> 00:15:48,752
+Cũng trong quá trình quan sát tôi đã cẩn thận để làm một cái gì đó mà tôi gọi là
+
+284
+00:15:48,752 --> 00:15:50,290
+360 độ quan sát.
+
+285
+00:15:50,290 --> 00:15:54,380
+Vì vậy, trong khi bức ảnh ban đầu tôi cho bạn thấy được chụp từ quầy thanh toán,
+
+286
+00:15:54,380 --> 00:15:58,209
+tôi đảm bảo di chuyển khắp cửa hàng, để chụp ảnh từ mọi góc độ khác nhau.
+
+287
+00:15:59,630 --> 00:16:04,890
+Khi bạn thực hiện một quan sát, bạn muốn chắc chắn làm những gì tôi gọi là
+
+288
+00:16:04,890 --> 00:16:07,560
+quan sát 360 độ, đó là chụp ảnh và
+
+289
+00:16:07,560 --> 00:16:10,440
+quan sát từ mọi góc độ có thể.
+
+290
+00:16:10,440 --> 00:16:12,500
+Đừng ngại để xin
+
+291
+00:16:12,500 --> 00:16:17,100
+phép đi vào phòng sau để xem kệ được thả như thế nào hoặc
+
+292
+00:16:17,100 --> 00:16:22,720
+để đi đến nơi các cửa hàng tạp hóa đi vào siêu thị.
+
+293
+00:16:22,720 --> 00:16:26,930
+Điều quan trọng là phải xem tất cả các phần của hệ thống, để hiểu cách chúng tương tác.
+
+294
+00:16:28,150 --> 00:16:31,790
+Điều tiếp theo bạn muốn chắc chắn làm khi bạn đang quan sát là tìm
+
+295
+00:16:31,790 --> 00:16:33,210
+cách giải quyết.
+
+296
+00:16:33,210 --> 00:16:35,040
+Tôi thích giải pháp thay thế.
+
+297
+00:16:35,040 --> 00:16:39,600
+Làm việc với tôi là những cách thông minh mà những người bình thường
+
+298
+00:16:39,600 --> 00:16:44,340
+sử dụng để vượt qua một số thất bại mà chúng tôi là những nhà thiết kế gây ra trong các sản phẩm. Ở
+
+299
+00:16:45,350 --> 00:16:49,090
+phía xa bên trái ở đây, bạn sẽ thấy một cô gái không có dây cao su tóc và
+
+300
+00:16:49,090 --> 00:16:52,370
+thay vì dây cao su tóc cô ấy đã dính một cây bút chì vào tóc để giữ nó lên và
+
+301
+00:16:52,370 --> 00:16:52,920
+ra khỏi mặt.
+
+302
+00:16:53,930 --> 00:16:58,630
+Bức ảnh tiếp theo là về một người phụ nữ tôi đã quan sát tại nhà thờ Chúa Nhật tuần trước.
+
+303
+00:16:58,630 --> 00:17:00,108
+Vì vậy, không có chỗ để mặc áo khoác của cô ấy.
+
+304
+00:17:00,108 --> 00:17:03,927
+Hôm nay là một ngày nóng nực, nên cô đặt nó lên sau xe lăn của mình.
+
+305
+00:17:03,927 --> 00:17:06,868
+Vì vậy, để giữ cho áo khoác của cô không nhăn nheo và
+
+306
+00:17:06,868 --> 00:17:10,226
+đùi của cô không nhận được quá nóng từ áo khoác.
+
+307
+00:17:10,226 --> 00:17:13,156
+Đây không phải là thiết kế dự định của thiết kế xe lăn, nhưng
+
+308
+00:17:13,156 --> 00:17:15,290
+nó hoạt động rất tốt cho cô.
+
+309
+00:17:15,290 --> 00:17:17,780
+Người cuối cùng là một điều thú vị.
+
+310
+00:17:17,780 --> 00:17:21,290
+Với sự gia tăng của điện thoại thông minh, rất nhiều là kỹ thuật số.
+
+311
+00:17:21,290 --> 00:17:25,470
+Tuy nhiên, tôi thấy rằng mọi người thường phải đấu tranh để tạo ra những ghi chú nhanh chóng
+
+312
+00:17:25,470 --> 00:17:26,990
+về những điều họ cần nhớ.
+
+313
+00:17:26,990 --> 00:17:29,640
+Đây là trường hợp một người đặt một miếng băng dính ở
+
+314
+00:17:29,640 --> 00:17:31,240
+bên ngoài vỏ điện thoại của họ.
+
+315
+00:17:31,240 --> 00:17:33,580
+Và viết một ghi chú về một cái gì đó họ muốn nhớ,
+
+316
+00:17:33,580 --> 00:17:36,810
+thay vì dành thời gian để nhập kỹ thuật số vào điện thoại của họ.
+
+317
+00:17:36,810 --> 00:17:40,620
+Ngoài ra, trong khi quan sát, bạn sẽ thực sự muốn nhìn vào ngôn ngữ cơ thể.
+
+318
+00:17:40,620 --> 00:17:44,080
+Đôi khi mọi người sẽ nói một điều nhưng cảm thấy khác.
+
+319
+00:17:44,080 --> 00:17:47,520
+Vì vậy, ví dụ, khi tôi làm điều này có vẻ hạnh phúc không?
+
+320
+00:17:47,520 --> 00:17:49,660
+Không, tôi thất vọng, tôi tức giận.
+
+321
+00:17:49,660 --> 00:17:52,310
+Khi tôi làm điều này, tôi có hạnh phúc không?
+
+322
+00:17:52,310 --> 00:17:53,240
+Yeah.
+
+323
+00:17:53,240 --> 00:17:55,230
+Vai gù của người dân.
+
+324
+00:17:55,230 --> 00:17:56,940
+Thường có nghĩa là họ không hạnh phúc.
+
+325
+00:17:56,940 --> 00:18:00,610
+Cánh tay chéo, thường đóng đầu óc, không mở đầu óc.
+
+326
+00:18:00,610 --> 00:18:04,456
+Vì vậy, trong khi bạn có thể thấy một người đóng cánh tay và nói có,
+
+327
+00:18:04,456 --> 00:18:09,120
+tôi muốn nghe ý kiến của bạn, bạn muốn tin tưởng bản năng của bạn trong việc đọc ngôn ngữ cơ thể.
+
+328
+00:18:09,120 --> 00:18:11,260
+Đó thường là những gì mọi người đang cảm thấy.
+
+329
+00:18:11,260 --> 00:18:13,880
+Cuối cùng, anh sẽ muốn tìm kiếm kích hoạt cho hành vi.
+
+330
+00:18:13,880 --> 00:18:15,190
+Vì vậy, điều này là để nói,
+
+331
+00:18:15,190 --> 00:18:18,810
+những điều khiến mọi người phải làm những điều khác đi một chút.
+
+332
+00:18:18,810 --> 00:18:21,910
+Một kích hoạt rõ ràng mà tất cả chúng ta đều trải qua là báo cháy.
+
+333
+00:18:21,910 --> 00:18:23,450
+Một báo động cháy nổ.
+
+334
+00:18:23,450 --> 00:18:26,090
+Mọi người thường đứng dậy và rời khỏi tòa nhà.
+
+335
+00:18:26,090 --> 00:18:27,920
+Đó là một kích hoạt rất rõ ràng.
+
+336
+00:18:27,920 --> 00:18:29,990
+Nhiều kích hoạt hơn thậm chí còn tinh tế hơn.
+
+337
+00:18:29,990 --> 00:18:33,090
+Khi ai đó vào phòng, mọi người có đứng lên không?
+
+338
+00:18:33,090 --> 00:18:35,580
+Họ có đứng lên vì tất cả những người vào phòng không?
+
+339
+00:18:35,580 --> 00:18:39,090
+Những kích hoạt tinh tế gợi lên một hành vi khác nhau cho mọi người là gì.
+
+340
+00:18:39,090 --> 00:18:42,090
+Lần cuối anh có thể hỏi, nếu tôi không thấy gì thì sao?
+
+341
+00:18:42,090 --> 00:18:45,690
+Vâng, tôi sẽ khuyến khích các bạn có một góc nhìn mới.
+
+342
+00:18:45,690 --> 00:18:50,046
+Vì vậy, khi bạn xem xong đoạn video này, đây là điều tôi muốn bạn làm,
+
+343
+00:18:50,046 --> 00:18:51,966
+quỳ gối xuống như thế này.
+
+344
+00:18:51,966 --> 00:18:54,060
+Giả vờ cậu mới 5 tuổi.
+
+345
+00:18:54,060 --> 00:18:57,050
+Nhìn vào thế giới xung quanh bạn, bạn thấy gì khác nhau?
+
+346
+00:18:57,050 --> 00:18:59,290
+Một số thứ dễ tiếp cận hơn, ngay trước mặt bạn.
+
+347
+00:18:59,290 --> 00:19:00,520
+Những thứ khác thì khó khăn hơn.
+
+348
+00:19:00,520 --> 00:19:01,860
+Bạn nhìn thế giới theo một cách hoàn toàn mới.
+
+349
+00:19:03,810 --> 00:19:07,050
+Vì vậy, nếu bạn cảm thấy như bạn không nhìn thấy một cái gì đó thú vị,
+
+350
+00:19:07,050 --> 00:19:08,500
+hãy nhìn một góc nhìn mới.
+
+351
+00:19:08,500 --> 00:19:09,720
+Tôi đảm bảo là anh sẽ thấy gì đó.

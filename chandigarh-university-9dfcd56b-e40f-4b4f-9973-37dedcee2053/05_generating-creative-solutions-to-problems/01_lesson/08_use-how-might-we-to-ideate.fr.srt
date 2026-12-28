@@ -1,0 +1,255 @@
+1
+00:00:01,140 --> 00:00:02,440
+Bonjour encore une fois.
+
+2
+00:00:02,440 --> 00:00:06,880
+Plus tôt, nous avons expliqué pourquoi il est important d'explorer plusieurs idées avant
+
+3
+00:00:06,880 --> 00:00:08,840
+de choisir une solution.
+
+4
+00:00:08,840 --> 00:00:12,940
+L'utilisation des informations issues des audits concurrentiels est un moyen de créer des idées.
+
+5
+00:00:12,940 --> 00:00:18,006
+Explorons maintenant une autre façon d'aborder le processus d'idéation, connue sous le nom de
+
+6
+00:00:18,006 --> 00:00:19,550
+« How Might We ? » faire de l'exercice.
+
+7
+00:00:19,550 --> 00:00:24,453
+How Might We est une activité de design thinking utilisée pour traduire les problèmes en
+
+8
+00:00:24,453 --> 00:00:28,840
+opportunités pour le design. Décomposons-le.
+
+9
+00:00:28,840 --> 00:00:31,689
+Le mot « comment » nous encourage à explorer un tas d'
+
+10
+00:00:31,689 --> 00:00:37,240
+idées au lieu d'aller de l'avant avec une seule idée de solution.
+
+11
+00:00:37,240 --> 00:00:41,040
+Le mot « comment » suggère que nous n'avons pas encore de réponse.
+
+12
+00:00:41,040 --> 00:00:45,764
+Le mot « pourrait » souligne que nos idées sont des solutions possibles, et
+
+13
+00:00:45,764 --> 00:00:48,140
+non la seule solution.
+
+14
+00:00:48,140 --> 00:00:51,796
+Enfin, le mot « nous » évoque un effort de collaboration.
+
+15
+00:00:51,796 --> 00:00:54,651
+Trouver des idées nécessite un travail d'équipe.
+
+16
+00:00:55,740 --> 00:00:58,240
+Repensez à notre exemple de tout à l'heure.
+
+17
+00:00:58,240 --> 00:01:03,030
+Olivia est une mère qui a besoin d'un moyen de faire du vélo avec Luca, son fils de 2 ans, car
+
+18
+00:01:03,030 --> 00:01:05,040
+il ne peut pas faire son propre vélo.
+
+19
+00:01:05,040 --> 00:01:09,040
+Nous avons trouvé de nombreuses solutions potentielles aux besoins d'Olivia.
+
+20
+00:01:09,040 --> 00:01:14,440
+Essayons de trouver d'autres idées à l'aide de l'exercice How Might We.
+
+21
+00:01:14,440 --> 00:01:20,240
+Par exemple, comment concevoir un siège pour qu'un enfant puisse faire du vélo avec un adulte ?
+
+22
+00:01:20,240 --> 00:01:22,940
+Eh bien, c'est une question assez large.
+
+23
+00:01:22,940 --> 00:01:23,770
+Pourquoi pas :
+
+24
+00:01:23,770 --> 00:01:29,567
+Comment concevoir un siège sûr, orienté vers l'avant, qui se fixe au vélo d'
+
+25
+00:01:29,567 --> 00:01:35,340
+un adulte, afin que l'enfant puisse choisir de rouler ou de dormir pendant qu'un adulte emprunte un sentier de montagne ?
+
+26
+00:01:35,340 --> 00:01:37,740
+OK, c'est trop précis.
+
+27
+00:01:37,740 --> 00:01:39,240
+Essayez plutôt ceci.
+
+28
+00:01:39,240 --> 00:01:42,572
+Comment concevoir un siège sûr et confortable pour
+
+29
+00:01:42,572 --> 00:01:45,740
+qu'un enfant puisse faire du vélo avec un adulte ?
+
+30
+00:01:45,740 --> 00:01:49,346
+La formulation de cette dernière question correspond à ce que nous recherchons
+
+31
+00:01:49,346 --> 00:01:51,740
+lors de la recherche sur la façon dont nous pourrions faire de l'exercice.
+
+32
+00:01:51,740 --> 00:01:55,602
+La question doit décrire de manière précise les besoins de l'utilisateur,
+
+33
+00:01:55,602 --> 00:01:59,030
+tout en laissant place à l'innovation dans le produit final.
+
+34
+00:01:59,030 --> 00:02:02,650
+Cela signifie que la question est suffisamment large pour laisser place à des solutions
+
+35
+00:02:02,650 --> 00:02:04,090
+qui ne sont peut-être pas encore évidentes.
+
+36
+00:02:05,090 --> 00:02:09,560
+Comme nous le savons, pendant la phase d'idéation, nous voulons proposer de nombreuses idées.
+
+37
+00:02:09,560 --> 00:02:11,233
+Donc, pour cet exercice,
+
+38
+00:02:11,233 --> 00:02:14,897
+nous voulons poser de nombreuses questions sur How Might We, et pas une seule.
+
+39
+00:02:15,897 --> 00:02:19,883
+Il peut être difficile de poser des questions sur How Might We.
+
+40
+00:02:19,883 --> 00:02:24,824
+Pour vous aider, la Design School de l'université de Stanford propose plusieurs méthodes
+
+41
+00:02:24,824 --> 00:02:27,020
+pour créer des phrases How Might We.
+
+42
+00:02:27,020 --> 00:02:30,440
+Certains d'entre eux incluent : amplifiez le bien.
+
+43
+00:02:30,440 --> 00:02:34,932
+Par exemple, comment pouvons-nous créer une expérience de voyage dont un parent et un
+
+44
+00:02:34,932 --> 00:02:37,510
+enfant pourront profiter ensemble ?
+
+45
+00:02:37,510 --> 00:02:39,340
+Découvrez le contraire.
+
+46
+00:02:39,340 --> 00:02:43,216
+Comment pouvons-nous concevoir un vélo pour qu'un enfant de 2 ans puisse rouler avec un adulte, au lieu
+
+47
+00:02:43,216 --> 00:02:48,120
+de notre cadre original d'un adulte qui veut faire du vélo avec un enfant de 2 ans ?
+
+48
+00:02:48,120 --> 00:02:50,040
+Modification du statu quo.
+
+49
+00:02:50,040 --> 00:02:55,028
+Comment pouvons-nous améliorer les options de transport en commun dans la ville natale d'Olivia afin
+
+50
+00:02:55,028 --> 00:03:00,640
+qu'elle ait d'autres options que le vélo ? Et découpez le point de vue en morceaux.
+
+51
+00:03:00,640 --> 00:03:03,350
+Comment mettre un enfant de 2 ans à l'aise sur un vélo ?
+
+52
+00:03:03,350 --> 00:03:07,540
+Comment pouvons-nous facilement nous déplacer d'un point A à un point B ?
+
+53
+00:03:07,540 --> 00:03:12,000
+Il existe également d'autres moyens de recadrer le problème abordé dans les lectures du cours.
+
+54
+00:03:12,000 --> 00:03:14,000
+En demandant « Comment pourrions-nous le faire ? » les questions
+
+55
+00:03:14,000 --> 00:03:17,750
+ne sont qu'une façon d'imaginer et d'aborder un problème de conception.
+
+56
+00:03:17,750 --> 00:03:20,786
+Cela pourrait être extrêmement utile pour vous et votre équipe,
+
+57
+00:03:20,786 --> 00:03:24,440
+ou vous pourriez trouver un autre exercice qui fonctionne mieux.
+
+58
+00:03:24,440 --> 00:03:29,419
+Quoi qu'il en soit, reformuler le besoin de l'utilisateur sous forme de question peut vous aider à penser à vos utilisateurs
+
+59
+00:03:29,419 --> 00:03:31,040
+et à leurs besoins d'une nouvelle façon.
+
+60
+00:03:34,990 --> 00:03:36,140
+Nous parlerons ensuite d'un autre processus d'idéation : le croquis.
+
+61
+00:03:36,140 --> 00:03:38,600
+L'esquisse est exactement ce à quoi cela ressemble :
+
+62
+00:03:38,600 --> 00:03:42,362
+dessiner vos solutions potentielles au problème de conception. À venir,
+
+63
+00:03:42,362 --> 00:03:46,870
+nous passerons en revue une méthode populaire et utile de dessiner qui s'appelle Crazy Eights.
+
+64
+00:03:46,870 --> 00:03:47,761
+Excite-toi !

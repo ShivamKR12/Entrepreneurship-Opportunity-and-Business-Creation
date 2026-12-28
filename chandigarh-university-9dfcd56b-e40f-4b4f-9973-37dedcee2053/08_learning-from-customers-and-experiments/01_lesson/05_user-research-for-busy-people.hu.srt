@@ -1,0 +1,503 @@
+1
+00:00:00,740 --> 00:00:04,627
+Beszéltünk a jó felhasználói történetek fontosságáról,
+
+2
+00:00:04,627 --> 00:00:09,560
+mindkettő minőségi rögzítőpontot biztosít az agilis csapattal végzett munkához.
+
+3
+00:00:09,560 --> 00:00:14,134
+És egyfajta jelzésként, amikor tényleg nem tudsz eleget ahhoz, hogy el
+
+4
+00:00:14,134 --> 00:00:18,134
+indulj és építs valamit, és csak egy
+
+5
+00:00:18,134 --> 00:00:21,789
+kis időt kell töltened azzal, hogy felfedezd a felhasználóidat.
+
+6
+00:00:21,789 --> 00:00:24,141
+És konkrétan arról beszéltünk, hogy
+
+7
+00:00:24,141 --> 00:00:28,220
+minden felhasználói történetnek hogyan kell visszatérnie egy személyhez és egy elvégzendő munkához.
+
+8
+00:00:28,220 --> 00:00:32,775
+Mindenkinek meg kell kapnia ezt a tesztelhető jutalmat, amelyről tudjuk, hogy fontos az ügyfél számára
+
+9
+00:00:32,775 --> 00:00:34,492
+az ajánlatunk miatt és az ajánlataink
+
+10
+00:00:34,492 --> 00:00:38,610
+kapcsolata miatt az egyik elvégzendő munkájukkal.
+
+11
+00:00:38,610 --> 00:00:39,915
+Szóval, semmi gond, ugye?
+
+12
+00:00:39,915 --> 00:00:40,731
+Csak menj el és csináld ezt.
+
+13
+00:00:40,731 --> 00:00:43,941
+Nos, a legtöbben úgy találjuk, hogy még ha egyedülálló startupok
+
+14
+00:00:43,941 --> 00:00:48,640
+vagyunk vagy 100 000 fős cégnél dolgozunk, mindig nehéz időt találni a kutatásra.
+
+15
+00:00:48,640 --> 00:00:53,131
+Ilyen dolgokat fogsz hallani például az érdekelt felektől.
+
+16
+00:00:53,131 --> 00:00:55,930
+Nos, ez nagyszerű lenne, de most nincs rá időnk.
+
+17
+00:00:55,930 --> 00:01:00,714
+Azt hiszem, már kaptunk néhány clip artunkat és készítettünk néhány személyiséget.
+
+18
+00:01:00,714 --> 00:01:02,338
+Csak meg kell csinálnunk.
+
+19
+00:01:02,338 --> 00:01:05,372
+Nem akarunk belőle tudományos projektet készíteni.
+
+20
+00:01:05,372 --> 00:01:08,936
+És ezek mögött teljesen legitim érzelmek vannak.
+
+21
+00:01:08,936 --> 00:01:13,666
+Valószínűleg rossz tapasztalataik voltak olyan kutatásokkal kapcsolatban, amelyek gazdaságilag nem voltak túl
+
+22
+00:01:13,666 --> 00:01:18,059
+relevánsak, amelyeket nem végeztek jól, ez talán nagy kutatás volt előre.
+
+23
+00:01:18,059 --> 00:01:22,182
+És egy kis pisztoly félénkek, ez az, amit valószínűleg hajlamosak lesznek találni.
+
+24
+00:01:22,182 --> 00:01:26,087
+És mégis, a statisztikák nem javunknak, ha úgy gondoljuk, hogy a
+
+25
+00:01:26,087 --> 00:01:30,090
+hulladék nagy része azért történik, mert nem tudunk eléggé a felhasználóról.
+
+26
+00:01:30,090 --> 00:01:34,610
+Tehát feltételezve, hogy elfogadjuk ezt az elképzelést, hogy elegendő
+
+27
+00:01:34,610 --> 00:01:38,855
+munkát kell végeznünk ahhoz, hogy megbizonyosodjunk arról
+
+28
+00:01:38,855 --> 00:01:42,500
+, hogy valami fontos a felhasználó számára, mielőtt geometriailag több időt és pénzt költenénk a szoftverbe építve.
+
+29
+00:01:42,500 --> 00:01:47,478
+Nos, beszéljünk egy kicsit többet ezekről a kutatási módszerekről a
+
+30
+00:01:47,478 --> 00:01:49,659
+folyamatos tervezésen belül. Beszélget@@
+
+31
+00:01:49,659 --> 00:01:54,542
+tünk, három fő dolog van, valójában amiről ed
+
+32
+00:01:54,542 --> 00:01:58,529
+dig beszéltünk, és amire koncentráltunk erre a konkrét kurzusra, az a
+
+33
+00:01:58,529 --> 00:02:02,856
+kérdés, hogy hogyan megyünk ki és csinálunk tárgyinterjúkat, ahol van egy témánk, átszűrít
+
+34
+00:02:02,856 --> 00:02:06,340
+jük és csináljuk ezeket a témájú interjúkat.
+
+35
+00:02:06,340 --> 00:02:07,880
+Megkérdeztük tőlük például,
+
+36
+00:02:07,880 --> 00:02:12,010
+mi a három legnehezebb dolog ezeknek a HVAC javításoknak a befejezésében?
+
+37
+00:02:12,010 --> 00:02:13,970
+Nem mondunk mást, nem mondjuk el nekik.
+
+38
+00:02:13,970 --> 00:02:16,679
+Nem feltétlenül mondanánk el nekik, hogy egy szoftveren dolgoz
+
+39
+00:02:16,679 --> 00:02:19,191
+unk, és azt látjuk, amit hallunk, ez az a hangszer, amiről tanulsz.
+
+40
+00:02:19,191 --> 00:02:22,911
+Ezt az eszközt használjuk ehhez, és nem csinálsz nagy dolgot vele.
+
+41
+00:02:22,911 --> 00:02:24,631
+Eltarthat egy délutánt, lehet egy napot.
+
+42
+00:02:24,631 --> 00:02:27,024
+Nem kell egy hetes sprintnek lennie.
+
+43
+00:02:27,024 --> 00:02:29,501
+És ezt hipotézisként kell kezelni.
+
+44
+00:02:29,501 --> 00:02:33,230
+Nem olyan, mintha személyiséget csinálnál, hanem olyan, mintha cementalapot fektetnénk.
+
+45
+00:02:33,230 --> 00:02:36,667
+Ez egy olyan eszköz, amely válaszol az akkoriban felmerült kérdésekre.
+
+46
+00:02:36,667 --> 00:02:41,019
+És teljesen normális és tökéletesen kiszámítható, hogy olyan
+
+47
+00:02:41,019 --> 00:02:44,091
+helyzetbe kerülsz, ahol a kutatás és azok a személyiségek, amelyeket létrehoztál,
+
+48
+00:02:44,091 --> 00:02:48,451
+nem válaszolnak a pillanatnyilag felmerülő kérdésekre, és ez rendben van.
+
+49
+00:02:48,451 --> 00:02:50,680
+Ez csak egy jel, hogy menj és frissítsd fel őket.
+
+50
+00:02:50,680 --> 00:02:54,186
+Menj, szerezd meg azokat a válaszokat, amelyekről most már tudod, hogy szükséged van.
+
+51
+00:02:54,186 --> 00:02:58,072
+Itt gyorsan összefoglaljuk azt a keresleti hipotézist, amit mondunk, van
+
+52
+00:02:58,072 --> 00:03:00,540
+-e bizonyítékunk arra, hogy a személy ezt akarja?
+
+53
+00:03:00,540 --> 00:03:03,980
+Hogyan használjuk az MVP-ket és a lean startup eszközeit ehhez.
+
+54
+00:03:03,980 --> 00:03:06,567
+Erre sokkal több időt fogunk fordítani a
+
+55
+00:03:06,567 --> 00:03:10,598
+következő kurzuson a specializációs hipotézisvezérelt fejlesztésben, valamint az
+
+56
+00:03:10,598 --> 00:03:12,778
+azt követő kurzusban, az agilis analitikában.
+
+57
+00:03:12,778 --> 00:03:16,636
+De lényegében kísérleteket készítünk, ahol
+
+58
+00:03:16,636 --> 00:03:18,318
+a felhasználó választást kap, és ők
+
+59
+00:03:18,318 --> 00:03:22,396
+döntenek arról, hogy érdekli őket ez a javaslat.
+
+60
+00:03:22,396 --> 00:03:25,182
+Mutatok egy példát és egy ellenpéldát erre egy másodperc múlva.
+
+61
+00:03:25,182 --> 00:03:29,803
+És végül megvan ez a használhatósági hipotézis, ahol egyetlen alany használ
+
+62
+00:03:29,803 --> 00:03:34,370
+hatósági teszteket végezünk, nem aggódunk a megfelelő probléma miatt.
+
+63
+00:03:34,370 --> 00:03:35,890
+Nem aggódunk a kereslet miatt.
+
+64
+00:03:35,890 --> 00:03:39,211
+Kifejezetten arra a kérdésre összpontosítunk, hogy
+
+65
+00:03:39,211 --> 00:03:40,973
+a felhasználó használja-e ezt a szoftvert.
+
+66
+00:03:40,973 --> 00:03:44,753
+Mindezek a dolgok a specializáció során
+
+67
+00:03:44,753 --> 00:03:48,473
+egy délután megtanulják, hogyan kell csinálni, és elegendő gyakorlatot szerezhet, ahol csak felveheti és annyi
+
+68
+00:03:48,473 --> 00:03:51,806
+kutatást végezhet, hogy megválaszoljon a felmerült kérdésekre.
+
+69
+00:03:51,806 --> 00:03:54,767
+És remélem, hogy elégedett lesz ezzel a szok
+
+70
+00:03:54,767 --> 00:03:59,479
+ással, és elégedett lesz azzal az elképzeléssel, hogy a jó tervezési kutatás és a jó vásár
+
+71
+00:03:59,479 --> 00:04:03,810
+lói felfedezés nem felel meg az esetleges felmerülő kérdéseknek.
+
+72
+00:04:03,810 --> 00:04:07,608
+Ez olyan dolog, ami elég kutatás ahhoz, hogy megválaszoljon azokra a kérdésekre, amelyek
+
+73
+00:04:07,608 --> 00:04:08,140
+jelenleg számítanak számodra.
+
+74
+00:04:08,140 --> 00:04:11,040
+Több túl sok, kevesebb túl kevés.
+
+75
+00:04:11,040 --> 00:04:15,483
+Itt egy igazán érdekes történet, Phillips-
+
+76
+00:04:15,483 --> 00:04:19,591
+nek volt egy fókuszcsoportja, szerintem, ahol fiatalok voltak, és megnézed az új boombox terveiket.
+
+77
+00:04:19,591 --> 00:04:23,217
+És volt egy új sárga, amit elkészíteni gondoltak, megkérdezték: Hé, tet
+
+78
+00:04:23,217 --> 00:04:25,340
+szik nektek ez a sárga?
+
+79
+00:04:25,340 --> 00:04:28,285
+És mindannyian azt mondták, hogy igen, ez remekül hangzik.
+
+80
+00:04:28,285 --> 00:04:31,289
+Most megkapom a 30 dollárt, amiért részt veszek ebben, és
+
+81
+00:04:31,289 --> 00:04:35,306
+hazamegyek, hogy megnézzem, amit a fiatalok néznek manapság a tévében.
+
+82
+00:04:35,306 --> 00:04:38,974
+De azt találták, hogy felajánlottak nekik egy boomboxot is,
+
+83
+00:04:38,974 --> 00:04:42,951
+valójában elvihettek egyet kifelé, valahogy érdekes és tudod mi történt?
+
+84
+00:04:44,340 --> 00:04:45,890
+Mindannyian elvitték a fekete boomboxot.
+
+85
+00:04:45,890 --> 00:04:47,215
+Szóval, miért van ez?
+
+86
+00:04:47,215 --> 00:04:50,131
+Vajon ők, miért hazudtak ennek a moderátornak?
+
+87
+00:04:50,131 --> 00:04:55,723
+Nos, ez az oka annak, hogy amikor ezeket a különböző kutatási módszereket vizsgáljuk,
+
+88
+00:04:55,723 --> 00:05:00,250
+különbség van az itt és az, amit itt csinálunk.
+
+89
+00:05:00,250 --> 00:05:04,040
+Ha elmennénk a tárgyinterjúkat, és megkérdezhetnénk a témát,
+
+90
+00:05:04,040 --> 00:05:07,830
+most, hogy megértjük a problémáit, szeretné-e megvásárolni ezeket, és
+
+91
+00:05:07,830 --> 00:05:09,054
+megbízható választ kapna.
+
+92
+00:05:09,054 --> 00:05:12,230
+Sokkal jobb lenne, tényleg, de ezt nem tehetjük meg.
+
+93
+00:05:12,230 --> 00:05:17,780
+És így ez a fajta sárga boombox történet megmutatja nekünk, miért kell ezeket a dolgokat tennünk.
+
+94
+00:05:17,780 --> 00:05:22,717
+Tehát a keresleti hipotézisét úgy gondolnám, hogy különbözik attól az anyagtól,
+
+95
+00:05:22,717 --> 00:05:26,073
+amelyet most tárgyinterjúkkal tanulsz.
+
+96
+00:05:26,073 --> 00:05:27,932
+Később a tanfolyam erre összpontosít.
+
+97
+00:05:27,932 --> 00:05:32,223
+De az egyik módja az, hogy ezeket a követelési hipotéziseket mindig így akarjuk megfogalmazni,
+
+98
+00:05:32,223 --> 00:05:36,271
+ha teszünk valamit a személyért, akkor bizonyos módon reagálnak.
+
+99
+00:05:36,271 --> 00:05:39,570
+És ahelyett, hogy csak megkérdezné őket, szeretnéd ezt hipotetikusként? Val@@
+
+100
+00:05:39,570 --> 00:05:42,001
+ós választást kell bemutatnunk
+
+101
+00:05:44,564 --> 00:05:48,131
+nekik, ami azt jelentheti, hogy felállítsanak egy Google AdWords-et, és megnézzük, hogy valaki az interneten kattint-e rá vagy sem.
+
+102
+00:05:48,131 --> 00:05:50,813
+Vállalati kontextusban azt jelentheti, hogy hé, nos,
+
+103
+00:05:50,813 --> 00:05:54,180
+ha szerinted ez nagyon fontos, mit gondolsz arról, hogy előre fizetsz
+
+104
+00:05:54,180 --> 00:05:55,810
+egy csomó licencért vagy ilyesmi?
+
+105
+00:05:55,810 --> 00:05:59,762
+De erről többet fogunk megtudni az erőforrásaikból a végén, de ez
+
+106
+00:05:59,762 --> 00:06:04,025
+más, mint az itt végzett munka, ahol olyan témákkal beszélünk, amelyek szintén
+
+107
+00:06:04,025 --> 00:06:05,654
+eltérőek, mint az általunk végzett munka.
+
+108
+00:06:05,654 --> 00:06:07,191
+Használhatósági tesztet végzünk,
+
+109
+00:06:07,191 --> 00:06:10,340
+amelyről később a specializáció során is megtudhatsz.
+
+110
+00:06:10,340 --> 00:06:14,483
+Tehát a lényeg az, hogy tanulja meg, hogyan kell összpontosítani kutatását
+
+111
+00:06:14,483 --> 00:06:17,905
+, és válaszolni a felmerült kérdésekre, elismerve, hogy csak azért, mert korábban végzett némi kutatást,
+
+112
+00:06:17,905 --> 00:06:21,807
+ez nem jelenti azt, hogy megválaszol minden kérdésre, ami valaha felmerül, és
+
+113
+00:06:21,807 --> 00:06:22,728
+ez normális.
+
+114
+00:06:22,728 --> 00:06:24,510
+És próbálj időt szánni erre.
+
+115
+00:06:24,510 --> 00:06:27,483
+Nem feltétlenül kell sok időnek szánnia,
+
+116
+00:06:27,483 --> 00:06:29,538
+különösen, ha többet gyakorolsz erre.
+
+117
+00:06:29,538 --> 00:06:32,057
+És persze néhány forrás, ha úgy érzi,
+
+118
+00:06:32,057 --> 00:06:34,476
+most többet szeretnék tudni erről, és ez rendben van.
+
+119
+00:06:34,476 --> 00:06:39,192
+Egy, itt láthat egy linket egy
+
+120
+00:06:39,192 --> 00:06:40,430
+Erika Hall nevű nő Just Enough Research nevű előadására.
+
+121
+00:06:40,430 --> 00:06:43,600
+Kiváló beszélgetés, lényegében éppen erről a témáról.
+
+122
+00:06:43,600 --> 00:06:47,315
+És akkor a második link az általam köz
+
+123
+00:06:47,315 --> 00:06:48,041
+zétett ügyfélfelfedezési kézikönyvhez vezet. A@@
+
+124
+00:06:48,041 --> 00:06:51,600
+melynek van egy csalási csalás, egy sor szakácsköny
+
+125
+00:06:51,600 --> 00:06:55,442
+v arról, hogyan kell elvégezni ezt a három különböző típusú vizsgálatot, attól függően, hogy hol tartózkodik ebben
+
+126
+00:06:55,442 --> 00:06:57,861
+a folyamatos tervezési folyamatban, és milyen kérdései vannak jelenleg.

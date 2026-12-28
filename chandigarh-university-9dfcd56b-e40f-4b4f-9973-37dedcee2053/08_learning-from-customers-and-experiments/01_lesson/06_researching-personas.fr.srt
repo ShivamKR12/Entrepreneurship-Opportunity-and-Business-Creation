@@ -1,0 +1,671 @@
+1
+00:00:00,337 --> 00:00:04,644
+Dans la dernière vidéo, nous avons parlé de considérer vos personas et
+
+2
+00:00:04,644 --> 00:00:07,775
+vos scénarios de problèmes comme des zones d'hypothèses.
+
+3
+00:00:07,775 --> 00:00:11,803
+Ce ne sont donc jamais des choses sur lesquelles nous aurons raison à 100 %, mais
+
+4
+00:00:11,803 --> 00:00:16,591
+si nous continuons à essayer de les améliorer, nous ferons beaucoup mieux
+
+5
+00:00:16,591 --> 00:00:20,400
+que l'autre solution ou probablement que la plupart de nos concurrents.
+
+6
+00:00:20,400 --> 00:00:24,470
+Nous allons donc nous pencher ici sur le persona et
+
+7
+00:00:24,470 --> 00:00:28,452
+sur la façon d'aller parler à de vrais utilisateurs et de vrais clients et
+
+8
+00:00:28,452 --> 00:00:33,710
+de leur poser des questions qui vous permettent d'obtenir rapidement et efficacement des réponses qui vous permettront
+
+9
+00:00:33,710 --> 00:00:38,836
+de mieux comprendre ce qui leur sera utile.
+
+10
+00:00:38,836 --> 00:00:43,507
+Si vous vous rappelez, nous avons ce think see if you'll do que nous utilisons pour détailler et
+
+11
+00:00:43,507 --> 00:00:46,667
+opérationnaliser notre persona dans notre domaine d'intérêt.
+
+12
+00:00:53,845 --> 00:00:56,177
+Nous nous concentrons sur l'idée que nous pensons à un persona spécifique.
+
+13
+00:00:56,177 --> 00:00:57,176
+Nous voulons pouvoir répondre à ces questions, par exemple :
+
+14
+00:00:57,176 --> 00:00:58,579
+Savons-nous qui ils sont ?
+
+15
+00:00:58,579 --> 00:01:03,437
+Pouvons-nous les identifier ?
+
+16
+00:01:03,437 --> 00:01:08,155
+Et nous allons l'intégrer dans le reste de notre hypothèse que nous allons ancrer pour nous assurer que ce que nous faisons a de la valeur.
+
+17
+00:01:08,155 --> 00:01:12,397
+Les questions que vous voyez ici correspondent au modèle
+
+18
+00:01:12,397 --> 00:01:17,236
+de guide d'entretien qui se trouve sur le modèle google doc que nous verrons bientôt.
+
+19
+00:01:17,236 --> 00:01:21,457
+La clé de ces entretiens est de commencer par
+
+20
+00:01:21,457 --> 00:01:26,263
+des questions très générales et d'aller vers des questions plus spécifiques.
+
+21
+00:01:26,263 --> 00:01:30,055
+La raison pour laquelle cela est important est la suivante :
+
+22
+00:01:30,055 --> 00:01:35,051
+Reprenons notre autre exemple pour un second quiz.
+
+23
+00:01:35,051 --> 00:01:40,068
+Notre hypothèse de problème, la principale, est que l'entretien avec
+
+24
+00:01:40,068 --> 00:01:45,586
+des talents techniques est important pour Helen, mais pour faire le tri, est-ce que ce
+
+25
+00:01:45,586 --> 00:01:51,622
+candidat a les compétences techniques que ce poste exige de lui au départ ?
+
+26
+00:01:51,622 --> 00:01:54,518
+C'est difficile pour elle et c'est important pour elle.
+
+27
+00:01:54,518 --> 00:01:58,956
+Donc si nous lui demandons, hey Helen, est-ce difficile de présélectionner les candidats ingénieurs pour s'assurer
+
+28
+00:01:58,956 --> 00:02:00,466
+qu'ils ont les bonnes compétences ?
+
+29
+00:02:00,466 --> 00:02:04,445
+Que pensez-vous qu'elle dira probablement un sujet dans ce domaine ?
+
+30
+00:02:04,445 --> 00:02:08,919
+Il est presque certain qu'elle répondra oui, car c'est ce que les sujets font toujours
+
+31
+00:02:08,919 --> 00:02:11,043
+lorsque vous leur posez une question suggestive.
+
+32
+00:02:11,043 --> 00:02:15,131
+Mais si nous lui demandons, hey Helen, qu'est-ce qui est difficile dans les entretiens et
+
+33
+00:02:15,131 --> 00:02:17,471
+la sélection des candidats ingénieurs.
+
+34
+00:02:17,471 --> 00:02:21,464
+Et qu'elle nous répond, eh bien, l'une des choses auxquelles je pense en premier lieu pour
+
+35
+00:02:21,464 --> 00:02:25,335
+vous le dire, c'est qu'il est vraiment difficile de déterminer si j'ai les bonnes compétences
+
+36
+00:02:25,335 --> 00:02:29,341
+et si je dois les faire passer en aval pour parler au responsable fonctionnel.
+
+37
+00:02:29,341 --> 00:02:34,021
+Eh bien, ces deux exemples, en fait, ont en quelque sorte la même réponse, mais
+
+38
+00:02:34,021 --> 00:02:37,515
+l'un a une valeur probante massive et est vraiment bon pour
+
+39
+00:02:37,515 --> 00:02:41,103
+nous en termes de connaissance de ce qui est précieux pour ce sujet.
+
+40
+00:02:41,103 --> 00:02:44,761
+Quant à l'autre, il s'agit probablement d'une simple question que nous leur posons,
+
+41
+00:02:44,761 --> 00:02:47,929
+à laquelle ils répondent par politesse et par commodité.
+
+42
+00:02:47,929 --> 00:02:49,703
+Au fur et à mesure que nous avançons,
+
+43
+00:02:49,703 --> 00:02:53,406
+vous verrez que nous passons généralement du général au spécifique.
+
+44
+00:02:53,406 --> 00:02:58,468
+Passons maintenant à notre exemple d'entreprise HVAC en toute hâte.
+
+45
+00:02:58,468 --> 00:03:01,865
+Ce guide d'entretien a été créé pour le technicien Trenton.
+
+46
+00:03:01,865 --> 00:03:05,679
+Nous allons donc lui poser une question très générale :
+
+47
+00:03:05,679 --> 00:03:07,880
+Qu'est-ce que ça fait d'être technicien HVAC ?
+
+48
+00:03:07,880 --> 00:03:09,469
+Et comment avez-vous décidé de faire ce métier ?
+
+49
+00:03:09,469 --> 00:03:12,001
+Qu'est-ce qui vous plaît le plus et le moins dans ce métier ?
+
+50
+00:03:12,001 --> 00:03:15,220
+Et nous voulons savoir ce qui est le plus important pour eux.
+
+51
+00:03:15,220 --> 00:03:18,759
+Et nous voulons également les faire parler à ce stade.
+
+52
+00:03:18,759 --> 00:03:21,680
+Maintenant, lorsque nous passons aux blocs, vous avez
+
+53
+00:03:21,680 --> 00:03:25,739
+une question un peu plus suggestive que vous pouvez utiliser si vous le jugez nécessaire.
+
+54
+00:03:25,739 --> 00:03:28,516
+Donc, sur certains sujets, il est difficile de les faire parler.
+
+55
+00:03:28,516 --> 00:03:32,149
+Alors peut-être que vous pouvez dire quelque chose comme, hey,
+
+56
+00:03:32,149 --> 00:03:37,030
+J'ai entendu dire que les répartitions étaient un vrai problème dans votre travail quotidien.
+
+57
+00:03:37,030 --> 00:03:37,986
+Est-ce que cela s'applique à vous ?
+
+58
+00:03:37,986 --> 00:03:39,347
+Pensez-vous que c'est le cas ?
+
+59
+00:03:39,347 --> 00:03:41,446
+Et en vous portant un peu volontaire,
+
+60
+00:03:41,446 --> 00:03:46,386
+parfois, cela fera parler davantage vos sujets les moins bavards.
+
+61
+00:03:46,386 --> 00:03:50,141
+Ensuite, d'accord, nous passons en quelque sorte à la question connexe :
+
+62
+00:03:50,141 --> 00:03:53,080
+Parlez-moi de votre travail en tant que technicien HVAC.
+
+63
+00:03:53,080 --> 00:03:57,184
+Vous pouvez penser que ces questions se recoupent logiquement.
+
+64
+00:03:57,184 --> 00:04:00,216
+Elles signifient la même chose et c'est tout à fait vrai.
+
+65
+00:04:00,216 --> 00:04:04,806
+Mais souvent, une question posée de différentes manières suscitera des réponses différentes
+
+66
+00:04:04,806 --> 00:04:06,746
+de la part des sujets.
+
+67
+00:04:06,746 --> 00:04:09,959
+Et souvent, il est bon de revenir sur une question que vous
+
+68
+00:04:09,959 --> 00:04:14,308
+leur avez déjà posée car les gens ne sont pas des ordinateurs, ils ne sont pas des moteurs de recherche.
+
+69
+00:04:14,308 --> 00:04:18,087
+Ils ne vont pas se souvenir automatiquement et immédiatement de tout
+
+70
+00:04:18,087 --> 00:04:20,652
+ce qu'ils pourraient vous dire de pertinent
+
+71
+00:04:20,652 --> 00:04:24,310
+parce que ce n'est tout simplement pas la façon dont les gens fonctionnent.
+
+72
+00:04:24,310 --> 00:04:26,733
+Ils voudront très souvent revenir sur quelque chose.
+
+73
+00:04:26,733 --> 00:04:29,945
+Ils se souviendront de quelque chose de pertinent par rapport à
+
+74
+00:04:29,945 --> 00:04:34,252
+ce que vous leur avez demandé auparavant, soit parce qu'ils s'en sont souvenus plus tard, soit parce que
+
+75
+00:04:34,252 --> 00:04:39,217
+ils n'avaient peut-être pas tout à fait compris la question comme vous le pensiez.
+
+76
+00:04:39,217 --> 00:04:41,875
+Un peu de répétition n'est donc pas une mauvaise chose.
+
+77
+00:04:41,875 --> 00:04:44,041
+Mais ici, nous nous dirigeons un peu plus vers la question suivante :
+
+78
+00:04:44,041 --> 00:04:45,370
+hey, que faites-vous spécifiquement ?
+
+79
+00:04:45,370 --> 00:04:49,755
+Quel est, selon vous, le domaine spécifique dans lequel vous êtes vraiment doué en tant que technicien HVAC
+
+80
+00:04:49,755 --> 00:04:52,577
+, parlez-moi du dernier travail que vous avez effectué.
+
+81
+00:04:52,577 --> 00:04:56,945
+Il est très, très important d'entrer dans ces exemples spécifiques.
+
+82
+00:04:56,945 --> 00:04:58,191
+Et cela peut s'avérer délicat.
+
+83
+00:04:58,191 --> 00:05:01,259
+D'une part, les sujets vous diront souvent que
+
+84
+00:05:01,259 --> 00:05:04,195
+le dernier travail effectué mardi dernier n'était pas vraiment typique,
+
+85
+00:05:04,195 --> 00:05:08,350
+je pense que tout n'est pas typique, vous devriez simplement leur dire de continuer.
+
+86
+00:05:08,350 --> 00:05:12,237
+Et en même temps, ils pensent que vous voulez une sorte de réponse généralisée
+
+87
+00:05:12,237 --> 00:05:14,740
+, ce qui n'est absolument pas ce que vous voulez.
+
+88
+00:05:14,740 --> 00:05:16,550
+Nous voulons obtenir des détails et
+
+89
+00:05:16,550 --> 00:05:21,906
+voir ensuite comment nous pouvons les généraliser pour en faire des choses généralement valables.
+
+90
+00:05:21,906 --> 00:05:24,166
+Encouragez-les donc à penser à un exemple,
+
+91
+00:05:24,166 --> 00:05:27,332
+même s'ils pensent qu'il n'est pas parfaitement représentatif et
+
+92
+00:05:27,332 --> 00:05:31,219
+montrez-leur que vous voulez entendre les détails, ce qui n'est pas normal.
+
+93
+00:05:31,219 --> 00:05:33,217
+Mais une fois qu'ils verront que vous aimez cela,
+
+94
+00:05:33,217 --> 00:05:36,704
+ils seront heureux de vous raconter la plupart des sujets en tout cas tout ce qu'ils ont vécu.
+
+95
+00:05:36,704 --> 00:05:39,296
+Parlez-moi du dernier travail que vous avez fait ?
+
+96
+00:05:39,296 --> 00:05:42,928
+Et s'ils vous répondent : " Je ne sais pas, ils aiment tous la même chose ",
+
+97
+00:05:42,928 --> 00:05:45,899
+passez à quelque chose comme " Dites-moi ce que vous avez fait mardi dernier ".
+
+98
+00:05:45,899 --> 00:05:49,590
+Maintenant, au fur et à mesure que nous avançons, nous entrons dans le domaine de la réflexion sur ce que fait le terrain.
+
+99
+00:05:49,590 --> 00:05:54,356
+Comme nous l'avons déjà dit, la partie "pense" concerne la tension entre la façon dont
+
+100
+00:05:54,356 --> 00:05:57,130
+les choses sont faites et la façon dont elles devraient être faites dans l'idéal.
+
+101
+00:05:57,130 --> 00:06:02,505
+Vous voyez donc ici une question qui va dans ce sens et quelques questions de suivi.
+
+102
+00:06:02,505 --> 00:06:07,520
+Maintenant, ceci, rappelez-vous que c'est un guide d'entretien, il vous aide à vous souvenir de certaines choses,
+
+103
+00:06:07,520 --> 00:06:11,521
+il vous aide à réfléchir à des formulations de questions qui fonctionnent bien.
+
+104
+00:06:11,521 --> 00:06:15,756
+Vous devez absolument le modifier au fur et à mesure et
+
+105
+00:06:15,756 --> 00:06:21,510
+vous apprenez ce qui fonctionne et c'est la marque d'un bon chercheur utilisateur.
+
+106
+00:06:21,510 --> 00:06:24,567
+Et ce n'est pas grave si vous ne vous en tenez pas exactement à ce guide parce que vous avez l'impression d'avoir
+
+107
+00:06:24,567 --> 00:06:25,296
+couvert certaines choses.
+
+108
+00:06:25,296 --> 00:06:30,067
+Vous n'essayez pas d'obtenir des données statistiquement comparables ou de faire en sorte que tout le monde réponde à
+
+109
+00:06:30,067 --> 00:06:34,838
+une question de la même manière, vous essayez d'avoir une conversation aussi normale
+
+110
+00:06:34,838 --> 00:06:39,359
+que possible avec ces personnes tout en abordant ces domaines importants.
+
+111
+00:06:39,359 --> 00:06:40,651
+Que voyez-vous dans ce domaine ?
+
+112
+00:06:40,651 --> 00:06:45,407
+Nous nous demandons donc ce qui influence leur point de vue spécifique sur
+
+113
+00:06:45,407 --> 00:06:45,993
+les choses.
+
+114
+00:06:45,993 --> 00:06:47,695
+Où entendent-ils parler de ces choses ?
+
+115
+00:06:47,695 --> 00:06:49,085
+C'est donc la question que nous posons.
+
+116
+00:06:49,085 --> 00:06:51,884
+Et voici une très bonne question : qui, selon vous, fait bien les choses ?
+
+117
+00:06:51,884 --> 00:06:53,495
+Dans votre domaine particulier,
+
+118
+00:06:53,495 --> 00:06:57,531
+qui, selon vous, est le technicien CVC le plus efficace ?
+
+119
+00:06:57,531 --> 00:07:01,801
+Ou qui, selon vous, a géré sa carrière de façon intelligente et
+
+120
+00:07:01,801 --> 00:07:03,151
+comment vous y reconnaissez-vous ?
+
+121
+00:07:03,151 --> 00:07:08,003
+C'est une excellente façon d'aborder ces aspects.
+
+122
+00:07:08,003 --> 00:07:09,166
+Comment vous sentez-vous maintenant ?
+
+123
+00:07:09,166 --> 00:07:12,182
+C'est probablement l'une des questions les plus difficiles et les plus bizarres.
+
+124
+00:07:12,182 --> 00:07:16,593
+Vous devez absolument le faire avec un exemple spécifique en toile de fond.
+
+125
+00:07:16,593 --> 00:07:20,802
+Il est donc tout à fait possible de commencer par cette période
+
+126
+00:07:20,802 --> 00:07:24,363
+où vous avez peut-être commencé à leur parler d'un exemple spécifique,
+
+127
+00:07:24,363 --> 00:07:27,232
+vous serez plus à l'aise avec cela au fur et à mesure que vous vous entraînerez.
+
+128
+00:07:27,232 --> 00:07:31,543
+Une façon très typique d'obtenir de bonnes informations ici est de leur demander,
+
+129
+00:07:31,543 --> 00:07:36,388
+parlez-moi de la dernière fois et demandez-leur ensuite, comment c'était ?
+
+130
+00:07:36,388 --> 00:07:37,912
+Comment vous êtes-vous senti ?
+
+131
+00:07:37,912 --> 00:07:42,011
+Et cela, ils vous le diront probablement, surtout si vous parlez depuis
+
+132
+00:07:42,011 --> 00:07:43,343
+dix à vingt minutes.
+
+133
+00:07:43,343 --> 00:07:47,584
+Et puis, c'est une autre bonne question, un peu plus directe, mais
+
+134
+00:07:47,584 --> 00:07:49,715
+aussi de savoir ce qui vous motive ?
+
+135
+00:07:49,715 --> 00:07:51,894
+Quelles sont les parties du travail qui sont les plus gratifiantes ?
+
+136
+00:07:51,894 --> 00:07:54,896
+Ils parleront de leurs motivations, ce qui
+
+137
+00:07:54,896 --> 00:07:59,337
+est l'une des choses les plus importantes pour nous permettre de déterminer ce qui a de la valeur pour eux.
+
+138
+00:07:59,337 --> 00:08:01,595
+Et enfin, nous abordons les faits.
+
+139
+00:08:01,595 --> 00:08:04,869
+Dans notre cas, nous voulons savoir combien de travaux ils effectuent par semaine,
+
+140
+00:08:04,869 --> 00:08:08,572
+combien de temps de déplacement vous avez, combien de temps vous passez à conduire ?
+
+141
+00:08:08,572 --> 00:08:10,091
+Et quel équipement utilisez-vous ?
+
+142
+00:08:10,091 --> 00:08:13,984
+Puisque nous voulons leur donner un logiciel qu'ils vont utiliser,
+
+143
+00:08:13,984 --> 00:08:15,227
+nous voulons le savoir.
+
+144
+00:08:15,227 --> 00:08:18,141
+Nous savons que l'entreprise leur donne certaines choses,
+
+145
+00:08:18,141 --> 00:08:22,771
+qu'elle leur donne un manuel lorsqu'ils franchissent la porte ou qu'elle leur fournit une tablette.
+
+146
+00:08:22,771 --> 00:08:24,102
+Mais que font-ils vraiment ?
+
+147
+00:08:24,102 --> 00:08:28,914
+Et c'est un point sur lequel il faut se pencher, ils peuvent penser que le fait qu'ils
+
+148
+00:08:28,914 --> 00:08:33,316
+ont tendance à consulter les manuels des fournisseurs d'équipements de chauffage, de ventilation et de climatisation sur leur iPhone personnel n'est
+
+149
+00:08:33,316 --> 00:08:37,759
+rien qui puisse vous intéresser ou peut-être même qu'ils ne sont pas censés faire cela.
+
+150
+00:08:37,759 --> 00:08:39,549
+Ils ne vous le diraient donc pas immédiatement.
+
+151
+00:08:39,549 --> 00:08:43,235
+Mais ce sont ces petits détails qui vont vraiment vous aider
+
+152
+00:08:43,235 --> 00:08:45,844
+à trouver des solutions utiles et réfléchies.
+
+153
+00:08:45,844 --> 00:08:49,268
+Vous apprendrez à les obtenir avec un peu de pratique et
+
+154
+00:08:49,268 --> 00:08:53,325
+en montrant au sujet que ces petits détails amusants vous intéressent.
+
+155
+00:08:53,325 --> 00:08:55,783
+Une fois qu'ils auront compris que vous voulez cela,
+
+156
+00:08:55,783 --> 00:08:58,801
+ils vous les donneront en général assez librement.
+
+157
+00:08:58,801 --> 00:09:03,679
+Comme vous le voyez ici, la première colonne contient la forme générique de la question et
+
+158
+00:09:03,679 --> 00:09:06,408
+la deuxième colonne contient des exemples spécifiques
+
+159
+00:09:06,408 --> 00:09:09,441
+que vous pouvez utiliser pour formuler vos propres questions.
+
+160
+00:09:09,441 --> 00:09:14,127
+Lorsque vous consulterez le document Google, vous voudrez peut-être prendre tout cela et
+
+161
+00:09:14,127 --> 00:09:16,044
+le fusionner en une seule colonne et
+
+162
+00:09:16,044 --> 00:09:19,184
+utiliser ensuite cet espace pour remplir votre guide d'entretien.
+
+163
+00:09:19,184 --> 00:09:21,926
+Faites ce qui vous semble logique, ce n'est pas le cas,
+
+164
+00:09:21,926 --> 00:09:26,391
+tout cela n'est là que pour vous aider à réfléchir à ce que vous voulez demander au sujet.
+
+165
+00:09:26,391 --> 00:09:30,769
+Dans la prochaine vidéo, nous verrons comment compléter le guide d'entretien
+
+166
+00:09:30,769 --> 00:09:32,637
+pour aborder les scénarios de problèmes.
+
+167
+00:09:32,637 --> 00:09:36,955
+Et ensemble, ces éléments formeront votre guide d'entretien que vous pourrez utiliser
+
+168
+00:09:36,955 --> 00:09:38,576
+lors de vos entretiens avec les sujets.

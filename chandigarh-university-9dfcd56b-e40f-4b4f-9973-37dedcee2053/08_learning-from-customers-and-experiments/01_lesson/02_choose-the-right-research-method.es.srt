@@ -1,0 +1,531 @@
+1
+00:00:00,470 --> 00:00:03,390
+Hola, otra vez. Ahora que sabes
+
+2
+00:00:03,390 --> 00:00:05,445
+lo que implica la investigación de usuarios,
+
+3
+00:00:05,445 --> 00:00:08,055
+hablemos de los métodos de investigación de usuarios.
+
+4
+00:00:08,055 --> 00:00:12,145
+El término métodos se refiere a la forma en que se realiza la investigación.
+
+5
+00:00:12,145 --> 00:00:14,580
+Hay muchas maneras diferentes de
+
+6
+00:00:14,580 --> 00:00:16,680
+obtener las respuestas que necesitamos de los usuarios,
+
+7
+00:00:16,680 --> 00:00:18,840
+y tú decidirás qué método de investigación
+
+8
+00:00:18,840 --> 00:00:21,855
+usar en función de las preguntas que necesitas responder.
+
+9
+00:00:21,855 --> 00:00:24,600
+Cada método tiene aspectos positivos y negativos,
+
+10
+00:00:24,600 --> 00:00:26,000
+que trataremos en otro vídeo.
+
+11
+00:00:27,000 --> 00:00:29,190
+Antes de pasar a cada método de investigación,
+
+12
+00:00:29,190 --> 00:00:30,825
+cubramos los aspectos básicos.
+
+13
+00:00:30,825 --> 00:00:34,385
+Hay dos maneras de clasificar los métodos de investigación.
+
+14
+00:00:34,385 --> 00:00:38,255
+La primera forma se basa en quién lleva a cabo la investigación.
+
+15
+00:00:38,255 --> 00:00:42,065
+La segunda forma se basa en el tipo de datos recopilados.
+
+16
+00:00:42,065 --> 00:00:45,890
+Así que primero, pensemos en quién lleva a cabo la investigación.
+
+17
+00:00:45,890 --> 00:00:49,810
+La investigación primaria es la investigación que usted mismo lleva a cabo.
+
+18
+00:00:49,810 --> 00:00:52,715
+Por ejemplo, puedes entrevistar a los usuarios,
+
+19
+00:00:52,715 --> 00:00:54,650
+encuestar a los usuarios o realizar
+
+20
+00:00:54,650 --> 00:00:57,740
+un estudio de usabilidad para escuchar a los usuarios directamente.
+
+21
+00:00:57,740 --> 00:01:00,590
+La investigación secundaria es la investigación que utiliza
+
+22
+00:01:00,590 --> 00:01:03,745
+información que otra persona ha recopilado.
+
+23
+00:01:03,745 --> 00:01:06,290
+La investigación secundaria puede ser información
+
+24
+00:01:06,290 --> 00:01:08,885
+de libros, artículos o revistas.
+
+25
+00:01:08,885 --> 00:01:11,210
+Probablemente hayas realizado una investigación secundaria
+
+26
+00:01:11,210 --> 00:01:13,205
+antes y ni siquiera te hayas dado cuenta.
+
+27
+00:01:13,205 --> 00:01:15,500
+¿Sabías que buscar las estadísticas de
+
+28
+00:01:15,500 --> 00:01:18,320
+un equipo deportivo cuenta como investigación secundaria?
+
+29
+00:01:18,320 --> 00:01:20,825
+La mayoría de las veces, la investigación secundaria
+
+30
+00:01:20,825 --> 00:01:22,535
+se realiza al principio del
+
+31
+00:01:22,535 --> 00:01:24,545
+ciclo de vida de desarrollo del producto,
+
+32
+00:01:24,545 --> 00:01:26,960
+antes de que se produzca cualquier ideación.
+
+33
+00:01:26,960 --> 00:01:29,420
+La investigación secundaria a menudo la realizan los líderes de
+
+34
+00:01:29,420 --> 00:01:31,895
+producto, no los diseñadores de UX.
+
+35
+00:01:31,895 --> 00:01:33,800
+Sin embargo, la información que comparten puede
+
+36
+00:01:33,800 --> 00:01:35,510
+ayudarlo a defender
+
+37
+00:01:35,510 --> 00:01:39,725
+sus elecciones de diseño y a generar más empatía con sus usuarios.
+
+38
+00:01:39,725 --> 00:01:42,545
+Otra forma de clasificar los métodos de investigación
+
+39
+00:01:42,545 --> 00:01:45,455
+es pensar en el tipo de datos recopilados.
+
+40
+00:01:45,455 --> 00:01:47,210
+Datos pueden recopilarse mediante
+
+41
+00:01:47,210 --> 00:01:50,065
+investigación cuantitativa o cualitativa.
+
+42
+00:01:50,065 --> 00:01:52,340
+La investigación cuantitativa se centra en
+
+43
+00:01:52,340 --> 00:01:55,445
+los datos que se pueden recopilar contando o midiendo.
+
+44
+00:01:55,445 --> 00:01:58,700
+La investigación cuantitativa a menudo se basa en encuestas a
+
+45
+00:01:58,700 --> 00:02:01,990
+grandes grupos de personas que utilizan respuestas numéricas.
+
+46
+00:02:01,990 --> 00:02:05,195
+Este tipo de investigación a menudo responde a preguntas como:
+
+47
+00:02:05,195 --> 00:02:07,685
+¿Cuántos? ¿Cuánto?
+
+48
+00:02:07,685 --> 00:02:09,770
+Si quieres saber cómo la mayoría de
+
+49
+00:02:09,770 --> 00:02:11,915
+los usuarios ven un producto,
+
+50
+00:02:11,915 --> 00:02:13,760
+deberías utilizar la investigación cuantitativa.
+
+51
+00:02:14,760 --> 00:02:17,090
+Por otro lado, la investigación
+
+52
+00:02:17,090 --> 00:02:19,360
+cualitativa se centra en las observaciones.
+
+53
+00:02:19,360 --> 00:02:22,880
+La investigación cualitativa a menudo se basa en entrevistas,
+
+54
+00:02:22,880 --> 00:02:24,770
+en las que nos centramos en un número menor de
+
+55
+00:02:24,770 --> 00:02:28,430
+usuarios y entendemos sus necesidades con mayor detalle.
+
+56
+00:02:28,430 --> 00:02:32,140
+Este tipo de investigación responde a preguntas como: ¿Por qué?
+
+57
+00:02:32,140 --> 00:02:34,095
+O, ¿cómo ocurrió esto?
+
+58
+00:02:34,095 --> 00:02:36,590
+Si quieres saber por qué los usuarios tienen
+
+59
+00:02:36,590 --> 00:02:40,130
+una mala experiencia con tu producto y cómo mejorarlo,
+
+60
+00:02:40,130 --> 00:02:42,340
+debes utilizar la investigación cualitativa.
+
+61
+00:02:42,340 --> 00:02:44,944
+Esta es una forma rápida de recordar la diferencia.
+
+62
+00:02:44,944 --> 00:02:47,350
+La investigación cuantitativa le da el «qué»
+
+63
+00:02:47,350 --> 00:02:50,545
+y la investigación cualitativa le da el «por qué».
+
+64
+00:02:50,545 --> 00:02:52,490
+Ahora que conoces los conceptos básicos de
+
+65
+00:02:52,490 --> 00:02:54,335
+cómo categorizamos la investigación,
+
+66
+00:02:54,335 --> 00:02:57,350
+es hora de profundizar en algunos métodos de investigación comunes.
+
+67
+00:02:57,350 --> 00:02:59,260
+Empecemos con las entrevistas.
+
+68
+00:02:59,260 --> 00:03:02,030
+Las entrevistas son un método de investigación que se utiliza para
+
+69
+00:03:02,030 --> 00:03:05,494
+recopilar información detallada sobre las opiniones,
+
+70
+00:03:05,494 --> 00:03:08,610
+pensamientos, experiencias y sentimientos de las personas.
+
+71
+00:03:08,610 --> 00:03:10,850
+Las entrevistas suelen realizarse en
+
+72
+00:03:10,850 --> 00:03:13,055
+persona e incluyen una serie de
+
+73
+00:03:13,055 --> 00:03:15,440
+preguntas abiertas en las que el investigador
+
+74
+00:03:15,440 --> 00:03:18,040
+pregunta al usuario sobre su experiencia.
+
+75
+00:03:18,040 --> 00:03:20,150
+Utilice las entrevistas cuando sus preguntas
+
+76
+00:03:20,150 --> 00:03:22,420
+requieran una respuesta detallada.
+
+77
+00:03:22,420 --> 00:03:24,470
+Por ejemplo, ¿puedes ver
+
+78
+00:03:24,470 --> 00:03:26,825
+la diferencia entre estas dos preguntas?
+
+79
+00:03:26,825 --> 00:03:28,894
+¿Cómo calificaría su experiencia
+
+80
+00:03:28,894 --> 00:03:31,310
+con la aplicación en una escala del 1 al 10?
+
+81
+00:03:31,310 --> 00:03:35,140
+Versus, ¿cómo fue tu experiencia con la aplicación?
+
+82
+00:03:35,140 --> 00:03:37,730
+La segunda pregunta es abierta y
+
+83
+00:03:37,730 --> 00:03:40,520
+permite al usuario compartir más sobre su experiencia.
+
+84
+00:03:41,520 --> 00:03:43,185
+A continuación, las encuestas.
+
+85
+00:03:43,185 --> 00:03:46,490
+Las encuestas son una actividad en la que a muchas personas se les hacen
+
+86
+00:03:46,490 --> 00:03:48,440
+las mismas preguntas para
+
+87
+00:03:48,440 --> 00:03:51,685
+entender lo que la mayoría de las personas piensan sobre un producto.
+
+88
+00:03:51,685 --> 00:03:53,690
+Las encuestas nos permiten escuchar a
+
+89
+00:03:53,690 --> 00:03:57,125
+un mayor número de usuarios que durante las entrevistas.
+
+90
+00:03:57,125 --> 00:03:59,020
+Las encuestas incluyen una combinación de
+
+91
+00:03:59,020 --> 00:04:01,900
+preguntas cuantitativas y cualitativas.
+
+92
+00:04:01,900 --> 00:04:04,570
+Las encuestas son más útiles una vez que
+
+93
+00:04:04,570 --> 00:04:07,030
+tienes una comprensión inicial de los
+
+94
+00:04:07,030 --> 00:04:09,070
+puntos débiles de los usuarios y deseas solidificarlos
+
+95
+00:04:09,070 --> 00:04:12,305
+encuestando a un mayor número de personas.
+
+96
+00:04:12,305 --> 00:04:15,880
+Por último, hablemos de los estudios de usabilidad.
+
+97
+00:04:15,880 --> 00:04:18,850
+Los estudios de Usabilidad son una técnica que
+
+98
+00:04:18,850 --> 00:04:22,015
+nos ayuda a evaluar un producto probándolo con los usuarios.
+
+99
+00:04:22,015 --> 00:04:25,210
+El objetivo de un estudio de usabilidad es
+
+100
+00:04:25,210 --> 00:04:26,350
+identificar los puntos débiles
+
+101
+00:04:26,350 --> 00:04:29,320
+que el usuario experimenta con los diferentes prototipos
+
+102
+00:04:29,320 --> 00:04:30,865
+, de modo que los problemas puedan
+
+103
+00:04:30,865 --> 00:04:33,115
+solucionarse antes del lanzamiento del producto final.
+
+104
+00:04:33,115 --> 00:04:35,140
+Durante un estudio de usabilidad
+
+105
+00:04:35,140 --> 00:04:37,600
+, tienes la oportunidad de ver cómo
+
+106
+00:04:37,600 --> 00:04:40,090
+interactúan los usuarios finales con tu nuevo producto o función
+
+107
+00:04:40,090 --> 00:04:41,660
+y, después, puedes
+
+108
+00:04:41,660 --> 00:04:44,630
+entrevistar a los usuarios para obtener más información sobre su experiencia.
+
+109
+00:04:44,630 --> 00:04:46,940
+Los datos del estudio de usabilidad
+
+110
+00:04:46,940 --> 00:04:49,760
+se utilizan luego para mejorar la UX del diseño.
+
+111
+00:04:49,760 --> 00:04:52,490
+Si el producto ya se lanzó,
+
+112
+00:04:52,490 --> 00:04:55,580
+un estudio de usabilidad posterior al lanzamiento podría incluir datos
+
+113
+00:04:55,580 --> 00:04:59,000
+como las métricas de éxito y los indicadores clave de rendimiento,
+
+114
+00:04:59,000 --> 00:05:01,640
+que se conocen comúnmente como KPI.
+
+115
+00:05:01,640 --> 00:05:03,590
+Los indicadores clave de desempeño son
+
+116
+00:05:03,590 --> 00:05:06,595
+medidas críticas del progreso hacia una meta final.
+
+117
+00:05:06,595 --> 00:05:08,600
+Los KPI para el
+
+118
+00:05:08,600 --> 00:05:11,210
+lanzamiento de una aplicación o un nuevo producto pueden incluir cosas
+
+119
+00:05:11,210 --> 00:05:12,890
+como el tiempo que el usuario dedicó a
+
+120
+00:05:12,890 --> 00:05:14,540
+una tarea o la cantidad de
+
+121
+00:05:14,540 --> 00:05:16,610
+clics que utilizó para realizar una compra.
+
+122
+00:05:18,110 --> 00:05:19,620
+Pronto aprenderás a realizar tu propio estudio de usabilidad.
+
+123
+00:05:20,620 --> 00:05:22,820
+Ahora que conoce todos los métodos de investigación,
+
+124
+00:05:22,820 --> 00:05:25,750
+es posible que se pregunte cómo puede elegir uno.
+
+125
+00:05:25,750 --> 00:05:29,030
+La clave que debemos recordar es que el método de investigación que
+
+126
+00:05:29,030 --> 00:05:30,800
+elegimos depende de
+
+127
+00:05:30,800 --> 00:05:33,065
+la pregunta que intentamos responder. A
+
+128
+00:05:33,065 --> 00:05:36,110
+medida que comiences a trabajar en un proyecto específico,
+
+129
+00:05:36,110 --> 00:05:37,460
+podrás definir
+
+130
+00:05:37,460 --> 00:05:40,285
+las preguntas que te llevarán al mejor método.
+
+131
+00:05:40,285 --> 00:05:43,220
+A continuación, veremos las ventajas y
+
+132
+00:05:43,220 --> 00:05:46,070
+desventajas de los métodos que acabamos de introducir:
+
+133
+00:05:46,070 --> 00:05:49,950
+entrevistas, encuestas y estudios de usabilidad.

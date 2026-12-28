@@ -1,0 +1,511 @@
+1
+00:00:00,110 --> 00:00:03,060
+Welcome back. You now know
+
+2
+00:00:03,060 --> 00:00:05,010
+a few common types of bias that
+
+3
+00:00:05,010 --> 00:00:07,410
+can come into play during
+usability studies.
+
+4
+00:00:07,410 --> 00:00:10,080
+Keep in mind that being
+aware of biases like
+
+5
+00:00:10,080 --> 00:00:12,980
+these is actually the first
+step in reducing them,
+
+6
+00:00:12,980 --> 00:00:14,910
+so we're already on our way.
+
+7
+00:00:14,910 --> 00:00:17,580
+In this video, we'll
+explore strategies for
+
+8
+00:00:17,580 --> 00:00:20,725
+reducing your own bias when
+conducting usability studies.
+
+9
+00:00:20,725 --> 00:00:23,160
+The first thing you can
+do to overcome bias is to
+
+10
+00:00:23,160 --> 00:00:26,220
+identify and admit
+your own biases.
+
+11
+00:00:26,220 --> 00:00:27,855
+As part of our work,
+
+12
+00:00:27,855 --> 00:00:30,210
+UX designers make a
+lot of assumptions,
+
+13
+00:00:30,210 --> 00:00:31,770
+but we also test them out and
+
+14
+00:00:31,770 --> 00:00:34,290
+revise them when we
+get new information.
+
+15
+00:00:34,290 --> 00:00:36,555
+By acknowledging your own biases,
+
+16
+00:00:36,555 --> 00:00:39,120
+you can be more
+objective and question
+
+17
+00:00:39,120 --> 00:00:42,085
+your assumptions as you
+conduct a usability study.
+
+18
+00:00:42,085 --> 00:00:44,240
+For example, imagine you're
+
+19
+00:00:44,240 --> 00:00:46,550
+designing a website
+that sells handbags.
+
+20
+00:00:46,550 --> 00:00:48,275
+Before we design the website,
+
+21
+00:00:48,275 --> 00:00:48,890
+let's start with
+
+22
+00:00:48,890 --> 00:00:51,365
+a little introspection
+or soul searching.
+
+23
+00:00:51,365 --> 00:00:54,470
+Make sure you have a piece
+of paper and a pen ready.
+
+24
+00:00:54,470 --> 00:00:56,915
+Pause the video if you
+need to grab supplies.
+
+25
+00:00:56,915 --> 00:01:00,110
+Think about handbags, and answer
+the following questions.
+
+26
+00:01:00,110 --> 00:01:01,700
+We'll give you ten seconds to
+
+27
+00:01:01,700 --> 00:01:03,845
+write down ideas for each one.
+
+28
+00:01:03,845 --> 00:01:06,720
+Who uses handbags?
+
+29
+00:01:15,770 --> 00:01:19,300
+How are handbags used?
+
+30
+00:01:28,120 --> 00:01:31,220
+What other thoughts
+do you have when
+
+31
+00:01:31,220 --> 00:01:34,440
+you think about
+the word handbags?
+
+32
+00:01:43,610 --> 00:01:46,785
+Let's review what
+you've written down.
+
+33
+00:01:46,785 --> 00:01:48,150
+When asked the question,
+
+34
+00:01:48,150 --> 00:01:49,670
+"Who uses handbags," did you
+
+35
+00:01:49,670 --> 00:01:52,040
+list a certain group
+of people like women?
+
+36
+00:01:52,040 --> 00:01:55,120
+Did you consider that men
+might also carry handbags?
+
+37
+00:01:55,120 --> 00:01:56,660
+If you primarily thought about
+
+38
+00:01:56,660 --> 00:01:58,550
+handbags being used by women,
+
+39
+00:01:58,550 --> 00:02:00,200
+you may have a bias that men are
+
+40
+00:02:00,200 --> 00:02:02,135
+not interested in handbags.
+
+41
+00:02:02,135 --> 00:02:04,010
+In some cultures, it's common for
+
+42
+00:02:04,010 --> 00:02:06,235
+men to use handbags every day.
+
+43
+00:02:06,235 --> 00:02:07,895
+When asked the question,
+
+44
+00:02:07,895 --> 00:02:09,455
+"How are handbags used,"
+
+45
+00:02:09,455 --> 00:02:12,005
+did you list to carry lipstick,
+
+46
+00:02:12,005 --> 00:02:13,370
+keys, or a wallet?
+
+47
+00:02:13,370 --> 00:02:15,035
+Based on what you listed,
+
+48
+00:02:15,035 --> 00:02:16,310
+you may have a bias that
+
+49
+00:02:16,310 --> 00:02:18,665
+handbags are used to
+carry certain items.
+
+50
+00:02:18,665 --> 00:02:22,115
+Sometimes handbags are used
+to carry dogs or your lunch.
+
+51
+00:02:22,115 --> 00:02:24,245
+Learning about all of your biases
+
+52
+00:02:24,245 --> 00:02:26,419
+will take a lot of
+work and reflection.
+
+53
+00:02:26,419 --> 00:02:28,805
+It might even be hard
+and uncomfortable.
+
+54
+00:02:28,805 --> 00:02:31,400
+This exercise is just
+one simple example
+
+55
+00:02:31,400 --> 00:02:34,105
+to get you thinking about
+what your biases might be.
+
+56
+00:02:34,105 --> 00:02:37,280
+Being aware of your own
+biases can help you avoid
+
+57
+00:02:37,280 --> 00:02:38,780
+forming any opinions before
+
+58
+00:02:38,780 --> 00:02:40,640
+you have results
+from your research.
+
+59
+00:02:40,640 --> 00:02:42,590
+When conducting
+usability studies,
+
+60
+00:02:42,590 --> 00:02:44,450
+be sure to phrase
+questions in a way that
+
+61
+00:02:44,450 --> 00:02:47,030
+allows for a diversity
+of responses.
+
+62
+00:02:47,030 --> 00:02:50,360
+The next thing you can do to
+reduce bias when conducting
+
+63
+00:02:50,360 --> 00:02:52,325
+usability studies is to find
+
+64
+00:02:52,325 --> 00:02:55,150
+participants from a
+representative sample.
+
+65
+00:02:55,150 --> 00:02:57,260
+The small group of
+participants you
+
+66
+00:02:57,260 --> 00:02:59,330
+conduct your usability
+study with should
+
+67
+00:02:59,330 --> 00:03:01,630
+represent your key user group as
+
+68
+00:03:01,630 --> 00:03:03,805
+well as user groups that
+are often marginalized.
+
+69
+00:03:04,805 --> 00:03:07,765
+Next, define the research
+criteria beforehand.
+
+70
+00:03:07,765 --> 00:03:09,190
+Remember, when you created
+
+71
+00:03:09,190 --> 00:03:10,930
+a plan for you usability study?
+
+72
+00:03:10,930 --> 00:03:13,090
+A couple of the key
+elements focused on
+
+73
+00:03:13,090 --> 00:03:15,429
+the research goals and
+research questions.
+
+74
+00:03:15,429 --> 00:03:17,590
+By establishing
+research goals with
+
+75
+00:03:17,590 --> 00:03:20,095
+your team before the
+usability study begins,
+
+76
+00:03:20,095 --> 00:03:21,400
+you reduce the chance of
+
+77
+00:03:21,400 --> 00:03:24,640
+designer biases leading
+you down the wrong path.
+
+78
+00:03:24,640 --> 00:03:28,290
+Also, phrase interview
+questions thoughtfully.
+
+79
+00:03:28,290 --> 00:03:29,785
+If we ask a participant,
+
+80
+00:03:29,785 --> 00:03:31,470
+Do you like the
+design experience?
+
+81
+00:03:31,470 --> 00:03:33,970
+We might not get all the
+information we need.
+
+82
+00:03:33,970 --> 00:03:35,410
+Stick to open-ended,
+
+83
+00:03:35,410 --> 00:03:38,245
+non-leading questions
+like, "how did it go?"
+
+84
+00:03:38,245 --> 00:03:40,240
+"What was your experience like,"
+
+85
+00:03:40,240 --> 00:03:43,720
+or "what worked and what
+didn't work for you and why?"
+
+86
+00:03:43,720 --> 00:03:46,100
+Remember, the goal of
+usability studies is
+
+87
+00:03:46,100 --> 00:03:48,710
+to get honest feedback
+from the participants.
+
+88
+00:03:48,710 --> 00:03:50,600
+Next, let participants express
+
+89
+00:03:50,600 --> 00:03:53,330
+themselves fully and
+in their own words.
+
+90
+00:03:53,330 --> 00:03:54,890
+During the usability study,
+
+91
+00:03:54,890 --> 00:03:56,480
+make sure you understand exactly
+
+92
+00:03:56,480 --> 00:03:58,370
+how participants feel and why.
+
+93
+00:03:58,370 --> 00:03:59,870
+As we discussed earlier,
+
+94
+00:03:59,870 --> 00:04:02,975
+if you need more clarity on
+what a participant says,
+
+95
+00:04:02,975 --> 00:04:04,820
+ask a follow-up question.
+
+96
+00:04:04,820 --> 00:04:07,925
+Finally, be mindful of
+your body language.
+
+97
+00:04:07,925 --> 00:04:09,530
+Remember the friendliness bias?
+
+98
+00:04:09,530 --> 00:04:11,920
+A lot of us are people pleasers.
+
+99
+00:04:11,920 --> 00:04:14,180
+If you react favorably
+to something when
+
+100
+00:04:14,180 --> 00:04:16,715
+you are the moderator
+by nodding or smiling,
+
+101
+00:04:16,715 --> 00:04:18,710
+this might encourage
+participants to share
+
+102
+00:04:18,710 --> 00:04:21,560
+feedback that will get
+them more nods or smiles.
+
+103
+00:04:21,560 --> 00:04:23,600
+Body language like this can bias
+
+104
+00:04:23,600 --> 00:04:26,125
+the feedback that
+participants provide.
+
+105
+00:04:26,125 --> 00:04:29,810
+Identifying your own biases
+and how your actions can
+
+106
+00:04:29,810 --> 00:04:32,030
+bias participants
+is a long process
+
+107
+00:04:32,030 --> 00:04:33,665
+that takes a lot of practice.
+
+108
+00:04:33,665 --> 00:04:36,080
+You've learned some of
+the most common biases in
+
+109
+00:04:36,080 --> 00:04:39,760
+UX research and effective
+strategies for combating bias,
+
+110
+00:04:39,760 --> 00:04:42,590
+so you're already off
+to a great start.
+
+111
+00:04:42,590 --> 00:04:44,600
+Coming up, we'll learn how to
+
+112
+00:04:44,600 --> 00:04:47,670
+take notes during
+a usability study.

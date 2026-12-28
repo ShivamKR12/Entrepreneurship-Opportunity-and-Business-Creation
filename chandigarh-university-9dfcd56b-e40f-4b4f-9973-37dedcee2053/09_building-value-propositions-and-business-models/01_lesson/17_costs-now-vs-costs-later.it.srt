@@ -1,0 +1,407 @@
+1
+00:00:01,170 --> 00:00:05,330
+Tratteremo questo ultimo elemento della struttura dei costi di Canvas.
+
+2
+00:00:05,330 --> 00:00:08,810
+Ed ecco come potrebbe apparire Enable Quiz.
+
+3
+00:00:08,810 --> 00:00:13,471
+Hanno questo sviluppo di valutazione della creazione dei quiz.
+
+4
+00:00:13,471 --> 00:00:16,969
+E questo sviluppo del prodotto consiste nella creazione della piattaforma che gli utenti usano per
+
+5
+00:00:16,969 --> 00:00:19,090
+eseguirli e usano per gestirli.
+
+6
+00:00:19,090 --> 00:00:22,810
+Entrambi sono i cosiddetti costi fissi.
+
+7
+00:00:22,810 --> 00:00:27,650
+Quindi sono relativamente fissi, il che significa che se
+
+8
+00:00:27,650 --> 00:00:29,890
+aggiungono un altro cliente, qui non devono sostenere molti costi aggiuntivi.
+
+9
+00:00:31,310 --> 00:00:35,010
+Un costo variabile, invece, è
+
+10
+00:00:37,280 --> 00:00:40,840
+molto variabile, come la promozione, soprattutto se utilizzano media a pagamento, specialmente se utilizzano supporti pay per click.
+
+11
+00:00:40,840 --> 00:00:44,270
+Quindi spendiamo altri due dollari e otteniamo un altro cliente.
+
+12
+00:00:44,270 --> 00:00:46,370
+Spendiamo altri 2 dollari, abbiamo un altro cliente.
+
+13
+00:00:46,370 --> 00:00:46,950
+È variabile.
+
+14
+00:00:46,950 --> 00:00:49,170
+Se da un lato lo sviluppo del prodotto è l'abbiamo creato noi,
+
+15
+00:00:49,170 --> 00:00:52,200
+ora cerchiamo di coinvolgere il maggior numero di persone possibile.
+
+16
+00:00:52,200 --> 00:00:55,940
+Questa è una cosa ovvia e fondamentale a cui pensare per quanto riguarda i costi.
+
+17
+00:00:57,420 --> 00:01:00,890
+Questi costi generali e amministrativi sono generalmente fissi.
+
+18
+00:01:00,890 --> 00:01:03,348
+È come la contabilità e le risorse umane,
+
+19
+00:01:03,348 --> 00:01:07,359
+cose del genere che fanno parte della gestione di un'azienda.
+
+20
+00:01:07,359 --> 00:01:09,718
+Voglio dire, sono un po' variabili a seconda delle dimensioni dell'azienda,
+
+21
+00:01:09,718 --> 00:01:10,870
+ma sono relativamente fisse.
+
+22
+00:01:12,020 --> 00:01:16,059
+Il supporto è un'altra cosa che non ho inserito qui.
+
+23
+00:01:16,059 --> 00:01:20,996
+E magari consulenze o qualsiasi tipo di onboarding, cose che fanno a mano.
+
+24
+00:01:20,996 --> 00:01:21,700
+Cosa pensi che siano?
+
+25
+00:01:23,090 --> 00:01:26,990
+Direi variabili perché sono direttamente correlate al numero di
+
+26
+00:01:26,990 --> 00:01:27,900
+clienti che hanno.
+
+27
+00:01:27,900 --> 00:01:29,290
+Più clienti, più supporto,
+
+28
+00:01:29,290 --> 00:01:32,010
+più assistenza per l'onboarding, meno clienti e meno.
+
+29
+00:01:32,010 --> 00:01:36,200
+Quindi vuoi pensare a questo e al modo in cui queste cose si relazionano alle entrate.
+
+30
+00:01:36,200 --> 00:01:38,500
+Questo è ciò che è veramente cruciale.
+
+31
+00:01:38,500 --> 00:01:40,383
+Un buon obiettivo su cui tornare a
+
+32
+00:01:40,383 --> 00:01:44,713
+questo proposito potrebbero essere questi tre tipi di motori fondamentali di crescita.
+
+33
+00:01:44,713 --> 00:01:47,774
+In quanto sono un buon modo per pensare a come abbiamo
+
+34
+00:01:47,774 --> 00:01:50,910
+bisogno che i nostri ricavi corrispondano ai nostri costi.
+
+35
+00:01:50,910 --> 00:01:57,430
+Se è a pagamento, allora stiamo davvero esaminando la relazione tra
+
+36
+00:01:57,430 --> 00:02:02,470
+promozione e aumento delle entrate derivanti dagli abbonamenti, che sono in realtà la loro principale fonte di entrate.
+
+37
+00:02:02,470 --> 00:02:05,380
+Hanno ipotizzato che forse potrebbero ricevere commissioni per segnalazione
+
+38
+00:02:05,380 --> 00:02:08,040
+se vendono altre cose o pubblicità sulla loro piattaforma.
+
+39
+00:02:08,040 --> 00:02:10,600
+Ma non è qualcosa su cui si concentrano in questo momento, perché non
+
+40
+00:02:10,600 --> 00:02:13,380
+ha nulla a che fare con l'adattamento al mercato dei loro prodotti di base.
+
+41
+00:02:13,380 --> 00:02:17,040
+E non è nemmeno chiaro che abbia a che fare con il loro modello di business.
+
+42
+00:02:17,040 --> 00:02:18,750
+Il motore a pagamento è, in realtà,
+
+43
+00:02:18,750 --> 00:02:21,640
+che stiamo esaminando la relazione tra queste due cose.
+
+44
+00:02:21,640 --> 00:02:25,370
+Il nostro costo per l'acquisizione di un nuovo cliente è inferiore
+
+45
+00:02:25,370 --> 00:02:28,570
+al valore complessivo di quanto guadagniamo con quel cliente?
+
+46
+00:02:30,130 --> 00:02:35,384
+Se il motore è appiccicoso, ciò che realmente stiamo osservando è il valore del ciclo di vita e il
+
+47
+00:02:35,384 --> 00:02:38,875
+modo in cui ciò è correlato al modo in cui gestiamo le cose.
+
+48
+00:02:38,875 --> 00:02:42,593
+Ad esempio, cose che accadono nel percorso del cliente e per le quali
+
+49
+00:02:42,593 --> 00:02:46,144
+potremmo dover spendere soldi extra per l'assistenza, o
+
+50
+00:02:46,144 --> 00:02:51,560
+anche per consulenze proattive e cose del genere, che sono variabili.
+
+51
+00:02:51,560 --> 00:02:54,294
+E funziona davvero?
+
+52
+00:02:54,294 --> 00:02:57,893
+Se chiamiamo un cliente che vediamo essere inattivo e gli mostriamo il nostro affetto e
+
+53
+00:02:57,893 --> 00:03:01,553
+gli chiediamo, ehi, possiamo aiutarti a usare la piattaforma, cosa sta succedendo,
+
+54
+00:03:01,553 --> 00:03:04,440
+invece di mandargli semplicemente un'e-mail per infastidirlo.
+
+55
+00:03:04,440 --> 00:03:08,540
+Ciò porta a una maggiore attività e a un maggiore valore per tutta la vita, oppure no?
+
+56
+00:03:08,540 --> 00:03:13,198
+Questi sono i tipi di cose che potremmo voler testare e su cui concentrare i nostri test. Inoltre
+
+57
+00:03:13,198 --> 00:03:17,640
+, stiamo davvero studiando il percorso del cliente, e
+
+58
+00:03:17,640 --> 00:03:20,740
+il nostro lavoro sulla promozione sarà un po' più mirato.
+
+59
+00:03:20,740 --> 00:03:24,300
+Perché quello che stiamo cercando di fare è organizzare il percorso del cliente, probabilmente
+
+60
+00:03:24,300 --> 00:03:29,810
+online, in modo che i clienti stiano facendo esperimenti che aumentino la loro
+
+61
+00:03:29,810 --> 00:03:34,450
+propensione a condividere e parlare della piattaforma in modo organico e ad aumentare i ricavi.
+
+62
+00:03:34,450 --> 00:03:38,810
+Quindi avremo forse più costi fissi, dato che
+
+63
+00:03:38,810 --> 00:03:42,490
+fondamentalmente siamo una società di infrastrutture e abbiamo un percorso cliente relativamente fisso nel
+
+64
+00:03:42,490 --> 00:03:46,030
+tentativo di amplificare questo aspetto, almeno nel caso di Enable Quizes.
+
+65
+00:03:46,030 --> 00:03:50,356
+Per quanto riguarda i costi, un'altra cosa che vorrei prendere in considerazione è:
+
+66
+00:03:50,356 --> 00:03:55,196
+un punto in cui i costi sfuggono al controllo, soprattutto nelle aziende mature, è
+
+67
+00:03:55,196 --> 00:03:59,621
+se stiamo costruendo qualcosa di nuovo e non sappiamo che sia innovativo.
+
+68
+00:03:59,621 --> 00:04:02,070
+Quindi, per definizione, non sappiamo se funzionerà.
+
+69
+00:04:02,070 --> 00:04:07,230
+Stiamo pensando ai costi in modo da ridurre al minimo l'incertezza che li circonda?
+
+70
+00:04:07,230 --> 00:04:12,290
+Ad esempio, se vogliamo costruire una bussola parlante da bicicletta, del tipo, che
+
+71
+00:04:12,290 --> 00:04:16,940
+definirei «scalabile», una visione tradizionale di come faremmo è scrivere un piano lungo,
+
+72
+00:04:16,940 --> 00:04:21,880
+stanziare un budget per farlo, abbassare i costi il più possibile.
+
+73
+00:04:21,880 --> 00:04:26,890
+Lo impacchettiamo e ci preoccupiamo di una distribuzione estremamente scalabile.
+
+74
+00:04:26,890 --> 00:04:28,810
+Forse teniamo dei focus group.
+
+75
+00:04:28,810 --> 00:04:32,190
+E poi, speriamo che abbia successo.
+
+76
+00:04:32,190 --> 00:04:36,740
+Ma ogni nuovo prodotto, specialmente nell'odierno ambiente ipercompetitivo e in rapida evoluzione,
+
+77
+00:04:36,740 --> 00:04:40,360
+ha solo probabilità di successo moderate, individualmente.
+
+78
+00:04:40,360 --> 00:04:44,400
+L'approccio più favorevole all'innovazione è invece quello di uscire e
+
+79
+00:04:44,400 --> 00:04:47,970
+osservare personaggi e scenari problematici, e da lì partiamo.
+
+80
+00:04:47,970 --> 00:04:49,396
+Impariamo a conoscere queste cose.
+
+81
+00:04:49,396 --> 00:04:51,738
+Scopriamo cosa c'è veramente nella loro lista A e
+
+82
+00:04:51,738 --> 00:04:55,050
+se vediamo un problema importante che ha un'alternativa debole.
+
+83
+00:04:55,050 --> 00:04:56,093
+In tal caso,
+
+84
+00:04:56,093 --> 00:05:00,930
+utilizziamo un proxy di prodotto per verificare se il cliente è realmente coinvolto.
+
+85
+00:05:00,930 --> 00:05:06,080
+Ad esempio, con la bussola parlante da bicicletta, magari diamo in mano un telefono
+
+86
+00:05:06,080 --> 00:05:10,065
+a cui abbiamo fatto una telefonata e attiviamo il tracciamento della posizione a un ciclista.
+
+87
+00:05:10,065 --> 00:05:14,190
+E possiamo tracciarli e dare loro una guida verbale quando ne hanno bisogno,
+
+88
+00:05:14,190 --> 00:05:15,130
+mentre sono in viaggio.
+
+89
+00:05:15,130 --> 00:05:17,940
+E vediamo se a loro piace o no, a loro importa.
+
+90
+00:05:17,940 --> 00:05:21,761
+Estremamente poco pratico, non scalabile affatto, in alcun modo, ma
+
+91
+00:05:21,761 --> 00:05:23,472
+molto favorevole all'innovazione.
+
+92
+00:05:23,472 --> 00:05:27,017
+perché ci aiuta a non sprecare molti soldi per fare potenzialmente tutte queste
+
+93
+00:05:27,017 --> 00:05:29,690
+cose e ottenere qualcosa che non vende.
+
+94
+00:05:30,940 --> 00:05:35,730
+E poi, in un ambiente favorevole all'innovazione, stiamo accelerando in modo iterativo
+
+95
+00:05:35,730 --> 00:05:39,850
+lo sviluppo di questo prodotto sulla base delle prove che riceviamo dal cliente.
+
+96
+00:05:39,850 --> 00:05:43,740
+Si tratta quindi di una sorta di approccio macroscopico che vi
+
+97
+00:05:43,740 --> 00:05:45,350
+aiuterà anche a minimizzare i costi.
+
+98
+00:05:45,350 --> 00:05:48,180
+E ci penserei sicuramente se
+
+99
+00:05:48,180 --> 00:05:52,950
+il vostro progetto di innovazione del modello di business avesse a che fare con l'uscire e
+
+100
+00:05:52,950 --> 00:05:56,850
+fare qualcosa di nuovo e ripensare il business in quel modo.
+
+101
+00:05:56,850 --> 00:06:00,177
+Queste sono quindi alcune idee sui costi, su dove concentrarsi, su cosa prendere in considerazione,
+
+102
+00:06:00,177 --> 00:06:01,493
+domande da porsi.

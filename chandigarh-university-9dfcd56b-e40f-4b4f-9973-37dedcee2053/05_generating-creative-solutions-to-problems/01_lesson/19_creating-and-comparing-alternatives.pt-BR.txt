@@ -1,0 +1,93 @@
+Neste vídeo, gostaria de falar sobre
+o poder de criar e comparar alternativas. E, para fazer isso, vou compartilhar com vocês
+uma pesquisa que o Steven Dow fez comigo
+como pós-doutorando na Universidade de Stanford. Quando você está projetando algo,
+faz mais sentido ir atrás de qualidade e tentar criar o melhor design possível? Ou faz mais sentido ir atrás de quantidade primeiro,
+como caminho para testar, aprender e entender? Tem uma história que o Bayles e o Orland contam sobre
+um professor de arte que divide a turma ao meio, e diz para uma metade da turma: "Você será avaliado exclusivamente
+pela qualidade do seu melhor trabalho." Ele diz para a outra metade da turma: "Vocês serão avaliados pela quantidade
+de coisas que fizerem. Não importa o quão bom seja,
+só importa quantos vocês farão." E o que esse professor descobriu foi que enquanto o grupo da quantidade estava ocupado lidando com pilhas de trabalho e aprendendo com seus erros, o grupo da qualidade sentou para discutir
+teorias, e ao final do dia eles não tinham muito para mostrar sobre seus esforços
+além de teorias pomposas e pilhas de argila sem vida. Sendo assim, nossa intuição nos diz que produzir rapidamente várias alternativas tem grande valia. E, para explorar isso mais a fundo, o Steven e eu
+pedimos pessoas para criarem dispositivos de queda para ovos. Talvez você já tenha feito isso quando estava no ensino médio. Se você não fez, é muito divertido
+e eu recomendo que você tente. E o que você pode fazer com um dispositivo
+de queda para ovos? Você vai construir uma engenhoca
+que protegerá um ovo de uma queda. Aqui nós jogamos um pela janela do meu escritório no terceiro andar
+e, surpreendentemente, o ovo sobreviveu. Nós testamos variações desse design com um monte de pessoas
+e elas inventaram todo tipo de coisas. Elas tiveram ideias boas e ruins,
+algumas soluções criativas e outras sem nenhuma criatividade. E algo muito interessante é que, no geral, as pessoas escolhem
+uma ideia no começo e ficam com ela até o fim. Aqui estão alguns participantes
+falando sobre suas experiências. "Não, não sei, por alguma razão essa parece
+ser a única ideia. Precisa ter uma plataforma
+e então, se possível, faremos o acolchoamento com os materiais. Não vejo outra alternativa." "Não sou bom em pensar fora da caixa, então eu tive uma ideia
+e ia tentar fazê-la funcionar." "Eu meio que fui na ideia do paraquedas,
+que era o que eu tinha em mente desde o começo." "Esta é a melhor abordagem
+para um projeto assim." O que vemos aqui é um exemplo do que
+Karl Duncker chamou de "fixação funcional". Em vários experimentos que ele fez nos anos 40,
+ele deu às pessoas tarefas como esta: "Prenda a vela à parede de modo que
+nenhuma cera pingue sobre a mesa." Dez, vinte por cento das pessoas descobriram como. Pare um pouco
+e veja se você consegue descobrir. A solução - como alguns de vocês descobriram,
+mas aposto que muitos não - é pegar a caixa que contém as tachas
+e usar como recipiente para a vela. Isso protegerá a mesa contra os pingos de cera. E o interessante é que, como as tachas
+estão dentro da caixa, não vemos a caixa. Se você der às pessoas as mesmas coisas,
+mas com as tachas fora da caixa, de repente a caixa vira um recurso óbvio e praticamente todo mundo
+resolve o mesmo problema. Então, o Stephen e eu começamos
+a tentar descobrir se conseguíamos melhorar o processo criativo das pessoas,
+de modo que elas explorassem mais alternativas. E uma das coisas que fizemos foi forçar as pessoas
+a criar múltiplas alternativas em paralelo. Chamamos isso de "Prototipagem Paralela". E, neste estudo em particular, pedimos para as pessoas
+criarem anúncios gráficos para a web. Então, nós vamos colocar as pessoas
+sob uma das duas condições: Ou você vai estar sob uma condição serial,
+em que criará iterativamente 6 protótipos do começo ao fim; ou sob uma condição paralela, em que criará
+três alternativas, receberá feedback,
+criará mais duas, receberá feedback, e então fará a versão final. Devo esclarecer que o tempo disponibilizado
+foi exatamente o mesmo para as duas condições, e nas duas condições as pessoas receberam
+a mesma quantidade de feedbacks. A única diferença foi quando
+e como elas receberam. E, novamente, as pessoas criaram
+vários tipos de coisas. Ideias criativas e ideias ruins, bem executadas e mal executadas, e, no geral,
+pudemos medir, usando web analytics, pela taxa de cliques
+que tivemos com aqueles anúncios. E assim, nos últimos anos,
+publicamos milhões de anúncios na web. E o que vemos é que, no geral,
+os participantes sujeitos ao método paralelo - aqueles que foram forçados a criar várias alternativas
+em paralelo - tiveram uma taxa de cliques mais alta. Os anúncios que eles criaram foram mais clicados
+que os anúncios dos que estavam sob a condição serial. E não somente isso, mas as pessoas que clicaram
+naqueles anúncios e foram para o site em seguida passaram muito mais tempo naquele site. E o que isso quer dizer é que estamos
+captando as pessoas certas por meio desses anúncios. Também tivemos especialistas - tanto profissionais
+de publicidade, quanto clientes do site - avaliando a qualidade dos anúncios. E os especialistas
+também julgaram a qualidade dos anúncios paralelos
+como sendo mais alta. E depois tivemos um público online avaliando
+os anúncios pela diversidade. E o que vemos é que os anúncios
+na condição paralela são mais diversos. E então, por que a condição paralela
+produz melhores resultados? Acho que uma coisa importante que
+a condição paralela faz é que separa seu ego da sua criação. Se eu tenho apenas uma ideia e você criticá-la,
+vou tratar isso como um feedback sobre mim. Mas, se eu tenho múltiplas ideias
+e sou criticado, posso ver que é um feedback sobre a ideia,
+e não sobre mim como pessoa. Além disso, criando múltiplas alternativas, as pessoas
+ficam automaticamente inspiradas a comparar as suas criações experimentar e transferir o que aprenderam com um
+design à medida que evoluem com ele. E vemos que isso se aplica a uma grande variedade de situações. Por exemplo, na pesquisa da Dendre Gentner
+sobre negociação empresarial, ela pediu que participantes lessem
+casos da faculdade de administração. Uns deveriam ler os casos um de cada vez
+e pensar neles individualmente, outros deveriam ler dois casos por vez
+e compará-los. E ela descobriu que quando as pessoas
+comparavam dois casos, a fim de contrastá-los e
+ver as similaridade, elas conseguiam extrair três vezes
+mais conhecimento desses casos e transferir para uma nova tarefa de negociação. Então, o que tiramos disso é que talvez
+haja grandes vantagens em se criar múltiplas alternativas, especialmente para equipes de projeto
+e não apenas para projetos individuais. Sendo assim, o próximo experimento que fizemos abordou o compartilhamento de múltiplas alternativas. Mesma ideia central,
+mas com um novo cliente agora. E nós vamos pedir às pessoas
+para: ou criarem e compartilharem vários, ou criarem vários e compartilharem o melhor, ou criarem e compartilharem apenas um. Os participantes criaram
+vários designs diferentes. E o que você pode ver é que a condição "compartilhar múltiplos" supera drasticamente as outras duas outras condições. Ou seja, ser capaz de criar e compartilhar vários designs
+tem benefícios significativos para as equipes. E há inúmeras razões para isso. Eu gostaria de pontuar uma em particular, que é o aumento da harmonia do grupo. Quando perguntamos às pessoas como elas se sentiam
+em relação aos seus colegas, tanto antes quanto depois da tarefa, na condição "criar e compartilhar um",
+as pessoas se sentiram pior em relação ao colega no final. A abordagem do design único pode criar
+inimizade e hostilidade entre colegas, ao passo que, ao criar e compartilhar múltiplos designs,
+as pessoas gostaram mais de seus colegas no final. Um benefício importante de se compartilhar múltiplos designs,
+tanto para os usuários quanto para os designers, é que alternativas oferecem um vocabulário
+para se falar sobre os possíveis designs. Como Tohidi e seus colegas mostraram,
+isso pode ser especialmente valioso para usuários, porque eles não sabem
+quantos designs possíveis existem. Dessa forma, múltiplas alternativas
+propiciam esse vocabulário. Eu espero que a aula de hoje tenha
+fornecido a vocês as ferramentas conceituais que justificam a importância de se criar
+várias alternativas diferentes. E espero que isso seja realmente útil a vocês
+ao longo dos seus projetos de design. Até a próxima.
+Tradução: Gisele Lopes | Revisão: Bárbara Darques

@@ -1,0 +1,579 @@
+1
+00:00:00,500 --> 00:00:05,000
+Benvenuto e grazie per esserti registrato a The Business Model Canvas, uno strumento per
+
+2
+00:00:05,000 --> 00:00:07,490
+imprenditori e innovatori.
+
+3
+00:00:07,490 --> 00:00:09,300
+Ancora una volta, questo è Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Ci siamo incontrati nel video introduttivo.
+
+5
+00:00:11,870 --> 00:00:15,120
+Ho avuto il piacere e il privilegio di essere un istruttore principale.
+
+6
+00:00:16,280 --> 00:00:19,670
+Come abbiamo detto, questo programma è una corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Corso di apprendimento basato su progetti.
+
+8
+00:00:21,900 --> 00:00:26,850
+Quindi ciò significa che insieme impareremo e faremo.
+
+9
+00:00:26,850 --> 00:00:27,580
+Quindi mettiamoci al lavoro.
+
+10
+00:00:30,700 --> 00:00:34,320
+Il punto di partenza di ogni buona discussione sullo sviluppo di un modello di business è
+
+11
+00:00:34,320 --> 00:00:37,389
+avere una comprensione condivisa di cosa sia un modello di business.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder e Yves Pigneur, autori del best seller Business Model
+
+13
+00:00:42,880 --> 00:00:47,800
+Generation, definiscono un modello di business come la logica alla base
+
+14
+00:00:47,800 --> 00:00:52,450
+del modo in cui un'organizzazione crea, fornisce e acquisisce valore.
+
+15
+00:00:52,450 --> 00:00:54,920
+Permettetemi di ripeterlo.
+
+16
+00:00:54,920 --> 00:00:59,810
+Un modello di business è la logica alla base del modo in cui un'organizzazione crea
+
+17
+00:00:59,810 --> 00:01:01,550
+, fornisce e acquisisce valore.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex ed e credono che un modello di business possa essere descritto al meglio attraverso nove
+
+19
+00:01:08,750 --> 00:01:11,660
+elementi costitutivi di base che mostrano
+
+20
+00:01:11,660 --> 00:01:15,940
+la logica di come un'azienda intende conquistare clienti e guadagnare.
+
+21
+00:01:15,940 --> 00:01:19,520
+Ecco perché hanno inventato il business model canvas.
+
+22
+00:01:20,550 --> 00:01:26,230
+In questo modulo, inizieremo con una panoramica del programma e i risultati del progetto.
+
+23
+00:01:26,230 --> 00:01:29,810
+Quindi parleremo brevemente dei nove elementi costitutivi e
+
+24
+00:01:29,810 --> 00:01:32,870
+termineremo con una spiegazione dei compiti assegnati alla candidatura.
+
+25
+00:01:35,170 --> 00:01:37,760
+Quindi iniziamo con la fine in mente.
+
+26
+00:01:37,760 --> 00:01:40,510
+Parliamo dei risultati del progetto.
+
+27
+00:01:40,510 --> 00:01:45,230
+Entro la fine di questo programma, avrai le conoscenze e le competenze per completare un
+
+28
+00:01:45,230 --> 00:01:50,260
+modello di business canvas di una pagina, che è un requisito di questo programma Coursera.
+
+29
+00:01:51,280 --> 00:01:57,660
+Inoltre, una presentazione video di dieci minuti che spiega il tuo nuovo modello di business.
+
+30
+00:01:57,660 --> 00:02:01,680
+Questo secondo risultato finale del progetto è facoltativo, ma altamente consigliato.
+
+31
+00:02:01,680 --> 00:02:04,940
+E parleremo più approfonditamente di questi risultati nel corso del programma.
+
+32
+00:02:08,720 --> 00:02:13,700
+Successivamente, esaminiamo il processo che utilizzeremo per portare a termine i risultati del progetto.
+
+33
+00:02:15,170 --> 00:02:18,110
+Prima ancora di iniziare la fase 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+dovremo identificare la sfida che vogliamo risolvere o affrontare.
+
+35
+00:02:23,070 --> 00:02:27,880
+Tenendo presente questa sfida, la fase 1 consisterà nel selezionare l'idea
+
+36
+00:02:27,880 --> 00:02:31,460
+che ha le migliori possibilità di affrontare la sfida o risolvere il problema.
+
+37
+00:02:31,460 --> 00:02:35,550
+Ma lo scopo di questo programma sarà quello di utilizzare la nostra esperienza e il nostro
+
+38
+00:02:35,550 --> 00:02:37,110
+intuito per selezionare l'idea.
+
+39
+00:02:38,250 --> 00:02:41,340
+E ricordate che anche centinaia o
+
+40
+00:02:41,340 --> 00:02:44,510
+migliaia di persone parteciperanno a questo programma.
+
+41
+00:02:44,510 --> 00:02:46,990
+Se vuoi mantenere riservata la tua idea,
+
+42
+00:02:46,990 --> 00:02:51,970
+potresti scegliere un'idea pratica da usare durante il corso.
+
+43
+00:02:51,970 --> 00:02:52,870
+Lasceremo che sia tu a decidere.
+
+44
+00:02:54,608 --> 00:02:57,746
+Nella fase 2, costruiremo insieme il modello,
+
+45
+00:02:57,746 --> 00:03:03,630
+utilizzando come guida il business model canvas e i suoi nove elementi costitutivi.
+
+46
+00:03:03,630 --> 00:03:09,100
+Come accennato in precedenza, questo è il risultato principale del progetto.
+
+47
+00:03:09,100 --> 00:03:13,590
+Infine, nella fase 3, utilizzeremo il business model canvas per
+
+48
+00:03:13,590 --> 00:03:18,180
+raccontare perché la nostra idea è importante.
+
+49
+00:03:18,180 --> 00:03:20,790
+Come verrà implementata l'idea.
+
+50
+00:03:20,790 --> 00:03:26,750
+E di quali risorse avremo bisogno per trasformare la nostra nuova idea in un'attività redditizia.
+
+51
+00:03:29,350 --> 00:03:31,930
+Ok, evidenziamo brevemente i nove elementi costitutivi.
+
+52
+00:03:36,050 --> 00:03:41,200
+Gli esperti di modelli di business consigliano di iniziare con i segmenti di clienti.
+
+53
+00:03:41,200 --> 00:03:45,220
+Quindi, insieme, identificheremo e miglioreremo i segmenti di clienti.
+
+54
+00:03:45,220 --> 00:03:48,710
+In genere, variano tra cinque e sette segmenti.
+
+55
+00:03:48,710 --> 00:03:50,750
+Tuttavia, ai fini di questo programma,
+
+56
+00:03:50,750 --> 00:03:53,930
+ti consiglio di scegliere un solo segmento di clienti.
+
+57
+00:03:53,930 --> 00:03:56,450
+Che useremo per il progetto Business Model Canvas.
+
+58
+00:03:58,160 --> 00:04:01,720
+Elemento costitutivo numero 2, proposte di valore.
+
+59
+00:04:01,720 --> 00:04:05,220
+Successivamente è meglio completare questo blocco costitutivo.
+
+60
+00:04:05,220 --> 00:04:09,180
+Dovremo determinare quale valore possiamo creare per offrire ciò
+
+61
+00:04:09,180 --> 00:04:12,590
+che sarà più importante per il segmento di clienti che abbiamo scelto.
+
+62
+00:04:14,360 --> 00:04:15,670
+Canali.
+
+63
+00:04:15,670 --> 00:04:18,560
+Dovremo determinare come comunicare e
+
+64
+00:04:18,560 --> 00:04:21,469
+fornire le proposte di valore al segmento di clienti.
+
+65
+00:04:24,050 --> 00:04:27,980
+Elemento costitutivo numero 4, le relazioni con i clienti.
+
+66
+00:04:27,980 --> 00:04:29,750
+Questi sono fondamentali.
+
+67
+00:04:29,750 --> 00:04:33,480
+Come possiamo costruire al meglio relazioni autentiche con clienti e
+
+68
+00:04:33,480 --> 00:04:37,020
+partner strategici che portino a una profonda fiducia e una profonda lealtà.
+
+69
+00:04:39,200 --> 00:04:41,270
+Flussi di entrate.
+
+70
+00:04:41,270 --> 00:04:45,560
+Questo è ciò che si intende per catturare il valore che creiamo e forniamo.
+
+71
+00:04:45,560 --> 00:04:48,460
+Come possiamo guadagnare una quantità ragionevole di denaro per i nostri sforzi?
+
+72
+00:04:50,040 --> 00:04:52,830
+Elemento costitutivo numero 6, Risorse chiave.
+
+73
+00:04:53,830 --> 00:04:57,010
+Questo elemento costitutivo si concentra sulle risorse di cui avremo bisogno
+
+74
+00:04:57,010 --> 00:04:59,880
+per fornire le proposte di valore.
+
+75
+00:04:59,880 --> 00:05:03,300
+Le risorse chiave rientrano in genere in quattro categorie:
+
+76
+00:05:03,300 --> 00:05:07,099
+risorse fisiche, umane, intellettuali e finanziarie.
+
+77
+00:05:09,810 --> 00:05:12,200
+Seguono le attività chiave.
+
+78
+00:05:12,200 --> 00:05:17,680
+Queste sono le azioni più importanti che l'azienda intraprende per operare con successo.
+
+79
+00:05:17,680 --> 00:05:21,900
+Le attività includono in genere operazioni, produzione, vendite e
+
+80
+00:05:21,900 --> 00:05:24,340
+marketing e amministrazione finanziaria.
+
+81
+00:05:28,480 --> 00:05:30,240
+Partnership chiave.
+
+82
+00:05:30,240 --> 00:05:33,030
+Questo elemento costitutivo è molto importante.
+
+83
+00:05:33,030 --> 00:05:38,270
+Le partnership sono diventate in molti modi la pietra angolare della maggior parte dei modelli di business.
+
+84
+00:05:38,270 --> 00:05:42,059
+Le partnership in genere includono alleanze strategiche tra
+
+85
+00:05:43,090 --> 00:05:48,420
+joint venture non competitive o, più recentemente, la co-creazione di valore con i clienti.
+
+86
+00:05:51,010 --> 00:05:54,900
+E, ultima ma non meno importante, la struttura dei costi.
+
+87
+00:05:54,900 --> 00:05:59,190
+Dovremo identificare tutti i costi associati alla creazione e alla
+
+88
+00:05:59,190 --> 00:06:03,880
+fornitura della proposta di valore per il cliente, che promettiamo nel nostro modello di business.
+
+89
+00:06:06,793 --> 00:06:11,641
+Bene, ora parliamo dei compiti che dovrai completare come
+
+90
+00:06:11,641 --> 00:06:12,921
+parte del modulo 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Innanzitutto, nell'area di discussione, ti verrà chiesto di rispondere alla domanda:
+
+92
+00:06:17,710 --> 00:06:22,575
+qual è la cosa più importante che ho imparato guardando il video animato
+
+93
+00:06:22,575 --> 00:06:25,100
+da Business Idea a Business Model?
+
+94
+00:06:26,140 --> 00:06:30,410
+Ancora una volta, quel video si chiama From Business Idea to Business Model.
+
+95
+00:06:30,410 --> 00:06:36,850
+In questo video, come gli altri della serie di sei, è stato prodotto dall'azienda
+
+96
+00:06:36,850 --> 00:06:41,800
+e reso disponibile tramite la fondazione Copemen.
+
+97
+00:06:41,800 --> 00:06:44,650
+Potresti aver già completato questo incarico.
+
+98
+00:06:44,650 --> 00:06:48,120
+Altrimenti, torna indietro di un passo e guarda il video e
+
+99
+00:06:48,120 --> 00:06:49,500
+rispondi alla domanda, cosa ho imparato.
+
+100
+00:06:50,870 --> 00:06:57,110
+Successivamente il tuo compito è affrontare quelli che chiamo incarichi di candidatura.
+
+101
+00:06:57,110 --> 00:07:00,810
+Il compito numero 1 è identificare la tua sfida.
+
+102
+00:07:00,810 --> 00:07:03,260
+Quale sfida o problema vuoi affrontare?
+
+103
+00:07:04,390 --> 00:07:08,840
+Ed è importante ricordare che la ricerca ci dice
+
+104
+00:07:08,840 --> 00:07:11,460
+che gli imprenditori e gli
+
+105
+00:07:11,460 --> 00:07:16,870
+innovatori di maggior successo al mondo di solito scelgono una sfida che li appassiona profondamente.
+
+106
+00:07:16,870 --> 00:07:19,710
+Quindi potresti pensare a questo in questa fase, magari anche
+
+107
+00:07:19,710 --> 00:07:24,180
+premere il pulsante di pausa e pensare per qualche minuto in cosa credi veramente?
+
+108
+00:07:24,180 --> 00:07:26,280
+Quale sfida ti appassiona davvero?
+
+109
+00:07:29,010 --> 00:07:31,310
+Una volta che hai finito con quell'incarico.
+
+110
+00:07:31,310 --> 00:07:35,260
+L'incarico numero 2 è scrivere la dichiarazione di sfida. La
+
+111
+00:07:36,710 --> 00:07:42,130
+tua responsabilità è scrivere una breve dichiarazione di sfida di una frase
+
+112
+00:07:42,130 --> 00:07:45,210
+che ti guiderà nella costruzione del modello di business canvas.
+
+113
+00:07:46,540 --> 00:07:49,269
+Come ho consigliato in precedenza ai fini di questo corso.
+
+114
+00:07:50,410 --> 00:07:53,930
+Ti consiglio di formulare la dichiarazione di sfida come una domanda,
+
+115
+00:07:53,930 --> 00:07:54,950
+ad esempio come possiamo?
+
+116
+00:07:54,950 --> 00:07:58,420
+E vi darò un esempio nella prossima diapositiva.
+
+117
+00:08:00,490 --> 00:08:04,420
+E poi l'incarico numero 3 consiste nell'identificare la vostra idea o la vostra soluzione
+
+118
+00:08:04,420 --> 00:08:05,500
+prototipale.
+
+119
+00:08:05,500 --> 00:08:09,900
+Ai fini di questo corso, usate ora la vostra esperienza e il vostro
+
+120
+00:08:09,900 --> 00:08:12,619
+intuito per selezionare un'idea o una soluzione preliminare.
+
+121
+00:08:13,830 --> 00:08:17,970
+Tuttavia, come la maggior parte degli imprenditori sa, nel mondo reale, in genere dedicheresti
+
+122
+00:08:17,970 --> 00:08:22,750
+molto tempo a fare scoperte approfondite prima di scegliere la tua idea.
+
+123
+00:08:22,750 --> 00:08:24,220
+Ma ai fini di questo corso,
+
+124
+00:08:24,220 --> 00:08:26,630
+dovrai solo scegliere un'idea che ritieni possa funzionare meglio.
+
+125
+00:08:33,360 --> 00:08:37,855
+Dato che ti viene richiesto di completare un progetto come parte di questo corso di coursera,
+
+126
+00:08:37,855 --> 00:08:41,340
+ho pensato che sarebbe stato giusto che anche io completassi un progetto.
+
+127
+00:08:42,980 --> 00:08:46,190
+Come ho detto nel video introduttivo, la
+
+128
+00:08:46,190 --> 00:08:51,210
+Kennesaw State University, dove lavoro, ha 34.000 studenti e
+
+129
+00:08:51,210 --> 00:08:54,470
+siamo una delle università in più rapida crescita negli Stati Uniti.
+
+130
+00:08:56,350 --> 00:08:58,520
+Cosa ci appassiona?
+
+131
+00:09:04,120 --> 00:09:04,930
+Ci appassiona fornire agli studenti conoscenze e competenze pratiche pronte per il lavoro.
+
+132
+00:09:06,790 --> 00:09:07,720
+Qual è la nostra sfida?
+
+133
+00:09:08,980 --> 00:09:13,729
+Con così tanti studenti e un numero limitato di consulenti per la pianificazione della carriera nel campus,
+
+134
+00:09:15,020 --> 00:09:20,190
+come possiamo aiutare efficacemente 34.000 studenti
+
+135
+00:09:20,190 --> 00:09:23,220
+ogni anno a trovare il lavoro e la carriera dei loro sogni?
+
+136
+00:09:26,420 --> 00:09:28,410
+Qual è la nostra idea preliminare?
+
+137
+00:09:29,800 --> 00:09:34,990
+C'è un team di noi che desidera sviluppare un programma di preparazione alla carriera che fornisca
+
+138
+00:09:34,990 --> 00:09:40,190
+conoscenze e competenze di pianificazione della carriera convalidate dalla ricerca utilizzando una
+
+139
+00:09:40,190 --> 00:09:46,070
+piattaforma di gamification innovativa che include anche l'accesso a coach di carriera.
+
+140
+00:09:46,070 --> 00:09:47,400
+Questa è la nostra idea preliminare.
+
+141
+00:09:49,960 --> 00:09:52,560
+Ok, ora è il tuo turno.
+
+142
+00:09:52,560 --> 00:09:56,550
+Nella prossima sezione chiamata revisione tra pari, il tuo compito è
+
+143
+00:09:56,550 --> 00:10:00,850
+scrivere la dichiarazione di sfida e ricorda che, come parte di questo programma, la
+
+144
+00:10:00,850 --> 00:10:03,440
+tua dichiarazione di sfida sarà disponibile per la revisione tra pari.
+
+145
+00:10:04,570 --> 00:10:09,235
+Buona fortuna, e ci riuniremo di nuovo all'inizio del modulo 2.

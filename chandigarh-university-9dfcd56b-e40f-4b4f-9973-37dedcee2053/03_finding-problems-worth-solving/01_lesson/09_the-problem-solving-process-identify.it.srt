@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+La prima fase dei processi di problem solving consiste nell'identificare il problema nel modo più
+
+2
+00:00:04,990 --> 00:00:06,574
+preciso possibile.
+
+3
+00:00:06,574 --> 00:00:09,941
+Rispondendo alle domande chi, quando, dove e cosa,
+
+4
+00:00:09,941 --> 00:00:12,940
+comprenderà meglio la situazione.
+
+5
+00:00:12,940 --> 00:00:15,969
+Questo è allineato con il principio agile di iniziare,
+
+6
+00:00:15,969 --> 00:00:18,942
+con chiarezza sul problema prima di cercare di risolverlo.
+
+7
+00:00:18,942 --> 00:00:22,080
+Dovrà poi considerare la situazione attuale e
+
+8
+00:00:22,080 --> 00:00:25,800
+valutare in che modo differisce da una situazione più desiderabile.
+
+9
+00:00:25,800 --> 00:00:29,761
+Per iniziare, dovrà trovare una descrizione concisa del problema.

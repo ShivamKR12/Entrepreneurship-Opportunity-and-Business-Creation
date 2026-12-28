@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done is een andere aanpak die je kunt
+
+2
+00:00:05,070 --> 00:00:09,315
+gebruiken in tegenstelling tot of als aanvulling op Gap Analysis.
+
+3
+00:00:09,315 --> 00:00:13,080
+Dit is een resultaatgerichte innovatiebenadering waarbij
+
+4
+00:00:13,080 --> 00:00:14,880
+belang en
+
+5
+00:00:14,880 --> 00:00:17,430
+tevredenheid worden gebruikt om kansen te kwantificeren die vergelijkbaar zijn met
+
+6
+00:00:17,430 --> 00:00:18,900
+Gap Analysis, maar dan vanuit
+
+7
+00:00:18,900 --> 00:00:20,485
+een andere invalshoek.
+
+8
+00:00:20,485 --> 00:00:22,560
+De wiskunde is
+
+9
+00:00:22,560 --> 00:00:24,690
+dat je die belangrijke score zou nemen en daar dan het
+
+10
+00:00:24,690 --> 00:00:26,250
+maximum van
+
+11
+00:00:26,250 --> 00:00:29,655
+het belang minus tevredenheid bij optelt, of 0,
+
+12
+00:00:29,655 --> 00:00:31,930
+afhankelijk van welke van die factoren hoger is,
+
+13
+00:00:31,930 --> 00:00:34,725
+en dat je een kansscore geeft.
+
+14
+00:00:34,725 --> 00:00:39,290
+Wat dit doet, is dat het je een idee geeft van een rating.
+
+15
+00:00:39,290 --> 00:00:40,970
+Je kunt
+
+16
+00:00:40,970 --> 00:00:43,130
+bijvoorbeeld 0-10 gebruiken voor elke beoordeling.
+
+17
+00:00:43,130 --> 00:00:47,105
+Van daaruit kunt u
+
+18
+00:00:47,105 --> 00:00:50,240
+met behulp van deze formule een score toekennen aan
+
+19
+00:00:50,240 --> 00:00:51,320
+de verschillende kenmerken of
+
+20
+00:00:51,320 --> 00:00:52,835
+functies die u overweegt.
+
+21
+00:00:52,835 --> 00:00:54,805
+Hogere scores zijn beter.
+
+22
+00:00:54,805 --> 00:00:56,570
+Je kunt verder
+
+23
+00:00:56,570 --> 00:00:58,730
+onderscheiden welke functies je misschien
+
+24
+00:00:58,730 --> 00:01:00,830
+prioriteit wilt geven of welke voordelen je zou willen
+
+25
+00:01:00,830 --> 00:01:03,860
+benadrukken ten opzichte van andere.
+
+26
+00:01:03,860 --> 00:01:07,145
+In deze definitie van Jobs to be Done
+
+27
+00:01:07,145 --> 00:01:10,275
+zien we hier de methodologie,
+
+28
+00:01:10,275 --> 00:01:11,970
+de manier waarop je naar klanten kunt kijken
+
+29
+00:01:11,970 --> 00:01:13,695
+en waarom ze producten kopen.
+
+30
+00:01:13,695 --> 00:01:15,120
+Wat is het doel?
+
+31
+00:01:15,120 --> 00:01:16,940
+Wat is de taak of het werk
+
+32
+00:01:16,940 --> 00:01:19,195
+dat u met dat product voor u wilt laten doen?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen heeft ook
+
+34
+00:01:21,140 --> 00:01:22,520
+wat werk op dit gebied verricht en heeft
+
+35
+00:01:22,520 --> 00:01:25,700
+deze aanpak van Jobs to be Done gepromoot.
+
+36
+00:01:25,700 --> 00:01:28,445
+Het gaat er niet alleen om, heb je een slide advancer
+
+37
+00:01:28,445 --> 00:01:31,625
+of een clicker nodig, het is goed, waarom heb je hem nodig
+
+38
+00:01:31,625 --> 00:01:33,125
+en waarvoor ga je hem gebruiken,
+
+39
+00:01:33,125 --> 00:01:35,330
+en wat is het voordeel en het doel,
+
+40
+00:01:35,330 --> 00:01:36,470
+en welke
+
+41
+00:01:36,470 --> 00:01:38,510
+functies en functies zijn daarbij belangrijk voor jou?
+
+42
+00:01:38,510 --> 00:01:41,850
+Nogmaals, het is een andere manier om na te denken over het waarom.
+
+43
+00:01:42,620 --> 00:01:47,435
+Zijn de resultaten beter dan de behoeften of voordelen van klanten?
+
+44
+00:01:47,435 --> 00:01:51,320
+Waarschijnlijk. Als je aan klanten denkt,
+
+45
+00:01:51,320 --> 00:01:53,060
+zijn ze vaak een beetje
+
+46
+00:01:53,060 --> 00:01:56,710
+dubbelzinnig of onnauwkeurig in de taal die ze kiezen,
+
+47
+00:01:56,710 --> 00:01:58,505
+en wat we
+
+48
+00:01:58,505 --> 00:02:00,710
+met ons werk in productmanagement willen erkennen,
+
+49
+00:02:00,710 --> 00:02:02,750
+is dat we moeten begrijpen hoe we ons kunnen
+
+50
+00:02:02,750 --> 00:02:05,465
+onderscheiden en ons daar een beetje moeten verdiepen.
+
+51
+00:02:05,465 --> 00:02:08,090
+Op die manier kunnen we helpen deze behoeften te definiëren
+
+52
+00:02:08,090 --> 00:02:10,405
+door de taak zelf beter te begrijpen,
+
+53
+00:02:10,405 --> 00:02:13,430
+en waarom wilt u dat doen?
+
+54
+00:02:13,660 --> 00:02:18,245
+Een kort citaat, ik zal hier samen met u lezen
+
+55
+00:02:18,245 --> 00:02:21,860
+: „Als je voor het eerst probeert een probleem op te lossen,
+
+56
+00:02:21,860 --> 00:02:25,220
+zijn de eerste oplossingen die je bedenkt erg complex,
+
+57
+00:02:25,220 --> 00:02:26,990
+en de meeste mensen stoppen daar.
+
+58
+00:02:26,990 --> 00:02:28,580
+Maar als je doorgaat
+
+59
+00:02:28,580 --> 00:02:30,095
+en met het probleem leeft
+
+60
+00:02:30,095 --> 00:02:32,480
+en meer lagen van de ui pelt,
+
+61
+00:02:32,480 --> 00:02:35,060
+kom je vaak tot
+
+62
+00:02:35,060 --> 00:02:37,625
+een aantal zeer elegante en eenvoudige oplossingen.
+
+63
+00:02:37,625 --> 00:02:39,800
+De meeste mensen steken er gewoon geen
+
+64
+00:02:39,800 --> 00:02:42,715
+tijd of energie in om daar te komen.”
+
+65
+00:02:42,715 --> 00:02:45,410
+Ik geef je even de tijd om stil te staan bij
+
+66
+00:02:45,410 --> 00:02:48,650
+de persoon van wie je denkt dat dit is,
+
+67
+00:02:48,650 --> 00:02:52,630
+of misschien wel het bedrijf dat je zou kunnen bedenken, dat
+
+68
+00:02:52,630 --> 00:02:58,910
+elegante en eenvoudige producten levert.
+
+69
+00:02:58,910 --> 00:03:04,470
+Dit lost dwingende problemen op en doet het goed.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, de oprichter van Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+is aan wie dit citaat wordt toegeschreven.
+
+72
+00:03:12,680 --> 00:03:14,630
+Nogmaals, denk daar een beetje over na in
+
+73
+00:03:14,630 --> 00:03:16,745
+de context van wat er nodig is?
+
+74
+00:03:16,745 --> 00:03:18,320
+Hoeveel moeite bent u bereid te doen
+
+75
+00:03:18,320 --> 00:03:20,530
+om te begrijpen waarom
+
+76
+00:03:20,530 --> 00:03:23,090
+en hoe u het minimumaantal
+
+77
+00:03:23,090 --> 00:03:25,975
+functies krijgt dat u nodig heeft om dat probleem op te lossen.
+
+78
+00:03:25,975 --> 00:03:29,460
+Maak het eenvoudig om te ontwerpen,
+
+79
+00:03:29,460 --> 00:03:32,280
+maak het gebruiksvriendelijker,
+
+80
+00:03:32,280 --> 00:03:34,195
+dan waar mensen op kunnen anticiperen,
+
+81
+00:03:34,195 --> 00:03:38,010
+terwijl je dat probleem op een geweldige manier oplost.

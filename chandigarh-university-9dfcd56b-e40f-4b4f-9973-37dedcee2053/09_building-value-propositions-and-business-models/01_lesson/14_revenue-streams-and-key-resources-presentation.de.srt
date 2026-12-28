@@ -1,0 +1,259 @@
+1
+00:00:00,730 --> 00:00:02,940
+Willkommen zurück, dies ist Modul fünf.
+
+2
+00:00:04,700 --> 00:00:08,960
+Bisher haben wir unsere Entscheidungen bezüglich des Kundensegments,
+
+3
+00:00:08,960 --> 00:00:13,490
+der Wertangebote, Kanäle und Kundenbeziehungen getroffen.
+
+4
+00:00:14,830 --> 00:00:19,116
+Nun wenden wir uns den Bausteinen Nummer fünf und Nummer sechs zu.
+
+5
+00:00:19,116 --> 00:00:21,357
+Umsatzströme und Schlüsselressourcen.
+
+6
+00:00:26,282 --> 00:00:31,836
+Auf der grundlegenden Ebene versucht der Baustein Umsatzströme,
+
+7
+00:00:31,836 --> 00:00:38,020
+die Frage zu beantworten, für welchen Wert oder Preis das Kundensegment bereit ist zu zahlen?
+
+8
+00:00:38,020 --> 00:00:43,468
+Die gängigsten Methoden zur Festlegung Ihrer Preisstrategie sind feste Listenpreise,
+
+9
+00:00:43,468 --> 00:00:47,468
+Rabattpreise, d.h. Sie fangen in der Regel mit einem hohen Preis an.
+
+10
+00:00:47,468 --> 00:00:52,300
+Und vielleicht bieten Sie erhebliche Rabatte an, um frühe Kunden anzulocken.
+
+11
+00:00:52,300 --> 00:00:56,030
+Volumenabhängige Preisgestaltung und marktabhängige Preisgestaltung.
+
+12
+00:00:57,230 --> 00:01:02,460
+Zu den beiden Hauptkategorien von Einnahmequellen gehören Transaktionseinnahmen,
+
+13
+00:01:02,460 --> 00:01:09,610
+wie z.B. wenn Sie ein Auto oder etwas auf amazon.com kaufen, und wiederkehrende Einnahmen.
+
+14
+00:01:09,610 --> 00:01:14,790
+Gute Beispiele hierfür sind Abonnementgebühren, Nutzungsgebühren und Lizenzgebühren.
+
+15
+00:01:17,380 --> 00:01:21,740
+Als nächstes müssen wir die Schlüsselressourcen bestimmen, die wir benötigen, um
+
+16
+00:01:21,740 --> 00:01:23,510
+unsere Wertangebote zu erstellen und zu liefern.
+
+17
+00:01:25,910 --> 00:01:30,250
+Zu den wichtigsten Arten von Schlüsselressourcen gehören physische Ressourcen.
+
+18
+00:01:31,400 --> 00:01:35,930
+Zu dieser Kategorie gehören physische Vermögenswerte wie Maschinen, Anlagen,
+
+19
+00:01:35,930 --> 00:01:41,270
+Lagerhäuser, Fahrzeuge oder Kassensysteme, um nur einige zu nennen.
+
+20
+00:01:43,720 --> 00:01:46,740
+Die nächste Kategorie sind menschliche und intellektuelle Ressourcen.
+
+21
+00:01:48,380 --> 00:01:52,560
+Fast jedes Unternehmen benötigt heute menschliche Ressourcen und
+
+22
+00:01:52,560 --> 00:01:56,510
+sie sind in unserem neuen wissensintensiven Markt besonders wichtig.
+
+23
+00:01:58,320 --> 00:02:03,936
+Zu den intellektuellen Ressourcen gehören oft Ihr Markenzeichen, Ihr firmeneigenes Wissen,
+
+24
+00:02:03,936 --> 00:02:07,770
+das manchmal auch als intellektuelles Kapital bezeichnet wird.
+
+25
+00:02:07,770 --> 00:02:11,116
+Andere Beispiele für intellektuelle Ressourcen sind Patente.
+
+26
+00:02:11,116 --> 00:02:13,430
+Und natürlich Ihre Kundendatenbank.
+
+27
+00:02:15,042 --> 00:02:19,358
+Und zu guter Letzt die finanziellen Ressourcen.
+
+28
+00:02:19,358 --> 00:02:24,958
+Die meisten Geschäftsmodelle erfordern erhebliche finanzielle Ressourcen, die
+
+29
+00:02:24,958 --> 00:02:30,158
+aus einer Kombination von Quellen stammen, einschließlich Bargeld, Kreditlinien von einer Bank und
+
+30
+00:02:30,158 --> 00:02:34,399
+vielleicht dem Angebot von Aktienoptionen als Gegenleistung für Investitionen.
+
+31
+00:02:34,399 --> 00:02:39,190
+Und bei vielen neuen Unternehmen stammen die finanziellen Mittel typischerweise aus
+
+32
+00:02:39,190 --> 00:02:42,277
+eigenem Vermögen und manchmal auch von Familie und Freunden.
+
+33
+00:02:47,318 --> 00:02:49,935
+Für mein Geschäftsmodell Campus-Projekt,
+
+34
+00:02:49,935 --> 00:02:55,020
+denke ich, dass die Einnahmequellen aus zwei Hauptquellen stammen werden.
+
+35
+00:02:56,120 --> 00:03:01,440
+Erstens, Gebühren pro Person, bei denen die Eltern
+
+36
+00:03:01,440 --> 00:03:05,340
+das mobile Lernprogramm zur Berufsvorbereitung für ihren Sohn oder ihre Tochter kaufen.
+
+37
+00:03:06,890 --> 00:03:12,004
+Das Online-Gamifizierungsprogramm bietet etwa 15 Stunden tiefgreifendes
+
+38
+00:03:12,004 --> 00:03:16,947
+Training, wie man einen erfolgreichen Karriereplan entwickelt und umsetzt.
+
+39
+00:03:16,947 --> 00:03:22,095
+Wir denken, dass der feste Listenpreis
+
+40
+00:03:22,095 --> 00:03:26,746
+zwischen $195 und $395 pro Person liegen würde.
+
+41
+00:03:26,746 --> 00:03:32,636
+Die zweite Einnahmequelle könnte das Sponsoring durch Unternehmen sein.
+
+42
+00:03:32,636 --> 00:03:38,334
+Wenn es uns gelingt, Sponsoren zu gewinnen, die ebenfalls von der Notwendigkeit
+
+43
+00:03:38,334 --> 00:03:42,441
+hochwertiger Programme zur Karriereplanung für junge Menschen überzeugt sind,
+
+44
+00:03:42,441 --> 00:03:46,906
+dann würde die Gebühr pro Person näher bei $195 pro Person liegen.
+
+45
+00:03:46,906 --> 00:03:49,239
+Wenn es uns nicht gelingt, Sponsoren aus der Wirtschaft zu gewinnen,
+
+46
+00:03:49,239 --> 00:03:51,970
+dann könnte die Gebühr pro Person eher bei 395 Dollar liegen.
+
+47
+00:03:51,970 --> 00:03:57,551
+Bei den Hauptressourcen gehe ich davon aus, dass wir
+
+48
+00:03:57,551 --> 00:04:03,915
+in erster Linie menschliche und intellektuelle Ressourcen haben werden.
+
+49
+00:04:03,915 --> 00:04:08,754
+Bei den intellektuellen Ressourcen geht es darum, Zugang zu hochwertigen mobilen
+
+50
+00:04:08,754 --> 00:04:13,592
+Lernplattformen zu erhalten, die unter Verwendung von Best Practices im Bereich Gamification und
+
+51
+00:04:13,592 --> 00:04:14,758
+Online-Lernen entwickelt wurden.
+
+52
+00:04:17,797 --> 00:04:22,510
+Die menschlichen Ressourcen werden die Teams von Fachleuten sein, die die Universität
+
+53
+00:04:22,510 --> 00:04:24,695
+für das Projekt zur Verfügung stellt.
+
+54
+00:04:24,695 --> 00:04:30,010
+Außerdem müssen wir zertifizierte Karriereplanungs-Coaches rekrutieren, die sich der Sache anschließen.
+
+55
+00:04:34,238 --> 00:04:36,095
+Jetzt sind Sie dran.
+
+56
+00:04:36,095 --> 00:04:40,274
+Ihre Aufgaben in Modul fünf sind, wie Sie sich erinnern,
+
+57
+00:04:40,274 --> 00:04:45,424
+Ihre Aufgabe ist es, an der Diskussionsgruppe teilzunehmen, indem Sie
+
+58
+00:04:45,424 --> 00:04:50,088
+die Frage beantworten, was das Wichtigste ist, das ich
+
+59
+00:04:50,088 --> 00:04:54,579
+beim Betrachten des animierten Videos mit dem Titel Proving It gelernt habe.
+
+60
+00:04:54,579 --> 00:04:57,060
+Als nächstes gibt es zwei Anwendungsaufgaben.
+
+61
+00:04:58,290 --> 00:05:01,000
+Identifizieren und
+
+62
+00:05:01,000 --> 00:05:05,430
+beschreiben Sie anhand Ihrer Idee Ihre Einnahmequellen und Ihre wichtigsten Ressourcen.
+
+63
+00:05:06,590 --> 00:05:12,010
+Fügen Sie dann, wie ich es getan habe, Ihre Entscheidungen zu Ihrem Geschäftsmodell hinzu.
+
+64
+00:05:12,010 --> 00:05:15,880
+Und übrigens, herzlichen Glückwunsch, Sie haben mehr als die Hälfte des Programms hinter sich.
+
+65
+00:05:17,040 --> 00:05:21,040
+Nun, wir werden uns zu Beginn von Modul sechs wiedersehen.

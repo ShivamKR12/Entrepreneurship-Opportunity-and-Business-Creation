@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+Bir sorun bildirimi yazmak,
+
+2
+00:00:02,400 --> 00:00:04,740
+sorunun temel gerçeklerini bir araya getirmenize,
+
+3
+00:00:04,740 --> 00:00:06,074
+ve sorunun kısa,
+
+4
+00:00:06,074 --> 00:00:08,175
+doğru bir tanımını yapmanıza yardımcı olur.
+
+5
+00:00:08,175 --> 00:00:09,780
+Bir sorun bildirimi yazmak için,
+
+6
+00:00:09,780 --> 00:00:12,840
+durumun kim,
+
+7
+00:00:12,840 --> 00:00:15,705
+ne zaman, nerede ve ne olduğu hakkında temel bilgileri içermeli,
+
+8
+00:00:15,705 --> 00:00:18,420
+durumun nedenlerini,
+
+9
+00:00:18,420 --> 00:00:20,235
+niçin ve nasıl gibi soruları atlamalı,
+
+10
+00:00:20,235 --> 00:00:22,980
+potansiyel çözümleri belirlemeye başlamak için
+
+11
+00:00:22,980 --> 00:00:26,130
+sürecin çok başında olduğundan çözümleri tahmin etmemelisiniz.
+
+12
+00:00:26,130 --> 00:00:28,260
+Bu Çevik teknik, neyi başarmak istediğinizi açıkça ifade etmenize
+
+13
+00:00:28,260 --> 00:00:30,975
+yardımcı olur.
+
+14
+00:00:30,975 --> 00:00:34,120
+Hadi bazı sorun bildirimlerine bakalım.

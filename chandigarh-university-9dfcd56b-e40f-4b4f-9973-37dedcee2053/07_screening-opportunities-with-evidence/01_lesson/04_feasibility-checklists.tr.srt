@@ -1,0 +1,167 @@
+1
+00:00:07,500 --> 00:00:13,125
+Fizibilite kontrol listeleri, yeni bir iş konseptinin uygulanabilirliğini değerlendirmenize olanak tanır.
+
+2
+00:00:13,125 --> 00:00:16,360
+Şimdiye kadar, finansal engeller olmaksızın fırsatınız hakkında
+
+3
+00:00:16,360 --> 00:00:19,505
+farklı düşünmeye teşvik edildiniz.
+
+4
+00:00:19,505 --> 00:00:22,450
+Bir sonraki alıştırma, potansiyel büyüme fırsatınızın uygunluğu üzerinde
+
+5
+00:00:22,450 --> 00:00:25,596
+düşünmenizi sağlar.
+
+6
+00:00:25,596 --> 00:00:28,476
+Öncelikle, Sabrina'nın büyüme fırsatının
+
+7
+00:00:28,476 --> 00:00:31,966
+fizibilitesini değerlendirme sürecini düşünün.
+
+8
+00:00:31,966 --> 00:00:36,246
+Bu size
+
+9
+00:00:36,246 --> 00:00:43,166
+bir fırsatın fizibilitesini kontrol etme sürecinin işinizi büyütme vizyonunuza yaklaşırken size nasıl güven verebileceği konusunda bir fikir verecektir.
+
+10
+00:00:46,990 --> 00:00:52,156
+Sabrina: Ne zaman yeni bir proje başlatsak, örneğin görünmez işitme cihazlarını ele alsak
+
+11
+00:00:52,181 --> 00:00:56,140
+yapmamız gereken ilk şey bir Fizibilite Kontrol Listesi ve pazar araştırmasıdır.
+
+12
+00:00:56,165 --> 00:01:04,032
+Bir projeyi yönetme şeklimiz çok pragmatik ve hedef odaklıdır.
+
+13
+00:01:04,057 --> 00:01:09,713
+Fizibilite Kontrol Listesini tamamladıktan sonra, riskleri de değerlendiririz
+
+14
+00:01:09,738 --> 00:01:15,159
+bunları en aza indirmek ve olumlu piyasa etkisini en üst düzeye çıkarmak için.
+
+15
+00:01:15,184 --> 00:01:22,730
+Bütün bu proje yönetimi yaklaşımı 10.000 Kadın programı sırasında öğrenildi.
+
+16
+00:01:22,755 --> 00:01:30,186
+Bu bana her şeyin bir proje olarak ele alınabileceğini öğretti.
+
+17
+00:01:35,722 --> 00:01:42,444
+Çin işitme cihazı pazarıyla ilgili temel sorun, kullanım oranının çok düşük olmasıdır.
+
+18
+00:01:42,469 --> 00:01:48,879
+100 yaşlı insandan yalnızca %2'si işitme cihazı kullanmayı tercih eder.
+
+19
+00:01:48,904 --> 00:01:54,674
+Bunun başlıca nedeni, farkındalık
+
+20
+00:01:54,699 --> 00:02:02,703
+ve insanların işitme engelinin ciddiyetine nasıl değer verdiğidir.
+
+21
+00:02:02,728 --> 00:02:07,967
+Amerika Birleşik Devletleri'nde, işitme cihazlarının kullanım oranının %25 ila %30 civarında olduğu tahmin edilmektedir.
+
+22
+00:02:07,992 --> 00:02:15,858
+Bu nedenle, kullanım oranı perspektifinden bakıldığında, Çin işitme cihazı pazarında büyük bir potansiyel görüyoruz.
+
+23
+00:02:21,563 --> 00:02:29,561
+Görünmez işitme cihazlarında uzmanlaşmaya karar verdik,
+
+24
+00:02:29,586 --> 00:02:32,934
+çünkü tipik olarak, yaşlı insanların yalnızca %1-2'si
+
+25
+00:02:32,959 --> 00:02:37,271
+işitme cihazı takmayı seçiyor ve bu da yalnızca işitmeleri zaten çok kötü olduğunda çok geç bir aşamada
+
+26
+00:02:37,296 --> 00:02:42,173
+gerçekleşiyor.
+
+27
+00:02:42,198 --> 00:02:47,626
+Çok güçlü bir ürüne ihtiyaçları var.
+
+28
+00:02:47,651 --> 00:02:52,511
+Çin'in sosyal zihniyeti nedeniyle,
+
+29
+00:02:52,536 --> 00:02:56,463
+yaşlı insanlar diğer insanların işitme sorunları olduğunu fark etmelerini istemiyorlar.
+
+30
+00:02:56,488 --> 00:02:59,568
+Bu nedenle, Çin'deki durumu göz önünde bulundurduktan sonra,
+
+31
+00:02:59,593 --> 00:03:04,430
+güçlü ve görünmez bir cihazın Ar-Ge'sine odaklanmaya karar verdik.
+
+32
+00:03:08,550 --> 00:03:13,835
+Bir diğer önemli konu ise Çin'de işitme cihazlarının perakende satış fiyatlarının çok yüksek olması.
+
+33
+00:03:13,860 --> 00:03:22,245
+Örneğin, görünmez bir cihazın fiyatı 16.800 RMB'den başlıyor ve 49.800 RMB'ye kadar çıkıyor.
+
+34
+00:03:22,270 --> 00:03:29,350
+Bu nedenle, bu koşullar altında, her yaşlı vatandaşın satın alabileceği ve rakiplerin yarı fiyatına bir ürün
+
+35
+00:03:29,375 --> 00:03:37,942
+geliştirmeyi hedefliyoruz.
+
+36
+00:03:37,967 --> 00:03:47,654
+Müşterilerimizden iyi geri bildirimler aldık.
+
+37
+00:03:54,113 --> 00:03:59,057
+Üç yıllık sıkı çalışmanın ardından, şu anda Çin'de en çok satan
+
+38
+00:03:59,082 --> 00:04:04,381
+ve lider görünmez işitme cihazı markası olan yıldız ürünümüz
+
+39
+00:04:04,406 --> 00:04:10,296
+AcoSound görünmez işitme cihazını geliştirdik.
+
+40
+00:04:11,146 --> 00:04:13,399
+Şimdi Sabrina'nın hikayesini dinlediniz,
+
+41
+00:04:13,424 --> 00:04:16,314
+kendi fırsatınızın fizibilitesini
+
+42
+00:04:16,339 --> 00:04:21,619
+analiz etmeye başlayacağınız bir sonraki alıştırmaya geçebilirsiniz.

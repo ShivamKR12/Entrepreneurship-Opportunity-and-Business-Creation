@@ -1,0 +1,535 @@
+1
+00:00:00,470 --> 00:00:03,390
+Bonjour, encore une fois. Maintenant que vous savez
+
+2
+00:00:03,390 --> 00:00:05,445
+ce qu'implique la recherche sur les utilisateurs,
+
+3
+00:00:05,445 --> 00:00:08,055
+parlons des méthodes de recherche sur les utilisateurs.
+
+4
+00:00:08,055 --> 00:00:12,145
+Le terme méthodes fait référence à la manière dont vous effectuez la recherche.
+
+5
+00:00:12,145 --> 00:00:14,580
+Il existe de nombreuses manières d'
+
+6
+00:00:14,580 --> 00:00:16,680
+obtenir les réponses dont nous avons besoin auprès des utilisateurs,
+
+7
+00:00:16,680 --> 00:00:18,840
+et vous déciderez de la méthode de recherche à
+
+8
+00:00:18,840 --> 00:00:21,855
+utiliser en fonction des questions auxquelles vous souhaitez répondre.
+
+9
+00:00:21,855 --> 00:00:24,600
+Chaque méthode comporte des avantages et des inconvénients,
+
+10
+00:00:24,600 --> 00:00:26,000
+que nous aborderons dans une autre vidéo.
+
+11
+00:00:27,000 --> 00:00:29,190
+Avant de passer à chaque méthode de recherche,
+
+12
+00:00:29,190 --> 00:00:30,825
+abordons les bases.
+
+13
+00:00:30,825 --> 00:00:34,385
+Nous classons les méthodes de recherche de deux manières.
+
+14
+00:00:34,385 --> 00:00:38,255
+La première méthode est basée sur la personne qui mène la recherche.
+
+15
+00:00:38,255 --> 00:00:42,065
+La deuxième méthode est basée sur le type de données collectées.
+
+16
+00:00:42,065 --> 00:00:45,890
+Tout d'abord, réfléchissons à la personne qui mène la recherche.
+
+17
+00:00:45,890 --> 00:00:49,810
+La recherche primaire est la recherche que vous menez vous-même.
+
+18
+00:00:49,810 --> 00:00:52,715
+Par exemple, vous pouvez interroger les utilisateurs, les
+
+19
+00:00:52,715 --> 00:00:54,650
+sonder ou mener
+
+20
+00:00:54,650 --> 00:00:57,740
+une étude d'utilisabilité pour connaître directement leur point de vue.
+
+21
+00:00:57,740 --> 00:01:00,590
+La recherche secondaire est une recherche qui utilise
+
+22
+00:01:00,590 --> 00:01:03,745
+des informations recueillies par quelqu'un d'autre.
+
+23
+00:01:03,745 --> 00:01:06,290
+Les recherches secondaires peuvent être des informations
+
+24
+00:01:06,290 --> 00:01:08,885
+provenant de livres, d'articles ou de revues.
+
+25
+00:01:08,885 --> 00:01:11,210
+Vous avez probablement déjà fait de la recherche secondaire
+
+26
+00:01:11,210 --> 00:01:13,205
+et vous ne vous en êtes même pas rendu compte.
+
+27
+00:01:13,205 --> 00:01:15,500
+Saviez-vous que la recherche des statistiques d'
+
+28
+00:01:15,500 --> 00:01:18,320
+une équipe sportive est considérée comme de la recherche secondaire ?
+
+29
+00:01:18,320 --> 00:01:20,825
+La plupart du temps, la recherche secondaire
+
+30
+00:01:20,825 --> 00:01:22,535
+est effectuée au tout début
+
+31
+00:01:22,535 --> 00:01:24,545
+du cycle de développement du produit,
+
+32
+00:01:24,545 --> 00:01:26,960
+avant toute idéation.
+
+33
+00:01:26,960 --> 00:01:29,420
+Les recherches secondaires sont souvent effectuées par les responsables de
+
+34
+00:01:29,420 --> 00:01:31,895
+produits, et non par les concepteurs UX.
+
+35
+00:01:31,895 --> 00:01:33,800
+Mais les informations qu'ils partagent peuvent
+
+36
+00:01:33,800 --> 00:01:35,510
+vous aider à plaider en faveur de
+
+37
+00:01:35,510 --> 00:01:39,725
+vos choix de conception et à gagner en empathie pour vos utilisateurs.
+
+38
+00:01:39,725 --> 00:01:42,545
+Une autre façon de classer les méthodes de recherche
+
+39
+00:01:42,545 --> 00:01:45,455
+consiste à réfléchir au type de données collectées.
+
+40
+00:01:45,455 --> 00:01:47,210
+Données peuvent être collectées par le biais d'une étude
+
+41
+00:01:47,210 --> 00:01:50,065
+qualitative ou quantitative.
+
+42
+00:01:50,065 --> 00:01:52,340
+La recherche quantitative se concentre sur
+
+43
+00:01:52,340 --> 00:01:55,445
+les données qui peuvent être recueillies en comptant ou en mesurant.
+
+44
+00:01:55,445 --> 00:01:58,700
+La recherche quantitative repose souvent sur des enquêtes menées auprès de
+
+45
+00:01:58,700 --> 00:02:01,990
+grands groupes de personnes à l'aide de réponses numériques.
+
+46
+00:02:01,990 --> 00:02:05,195
+Ce type de recherche répond souvent à des questions telles que :
+
+47
+00:02:05,195 --> 00:02:07,685
+Combien ? Combien ?
+
+48
+00:02:07,685 --> 00:02:09,770
+Si vous voulez savoir comment la majorité des
+
+49
+00:02:09,770 --> 00:02:11,915
+utilisateurs perçoivent un produit,
+
+50
+00:02:11,915 --> 00:02:13,760
+vous devez utiliser une étude quantitative.
+
+51
+00:02:14,760 --> 00:02:17,090
+D'autre part, l'étude qualitative
+
+52
+00:02:17,090 --> 00:02:19,360
+se concentre sur les observations. Les
+
+53
+00:02:19,360 --> 00:02:22,880
+recherches qualitatives sont souvent basées sur des entretiens, au
+
+54
+00:02:22,880 --> 00:02:24,770
+cours desquels nous nous concentrons sur un plus petit nombre d'
+
+55
+00:02:24,770 --> 00:02:28,430
+utilisateurs et comprenons leurs besoins de manière plus détaillée.
+
+56
+00:02:28,430 --> 00:02:32,140
+Ce type de recherche répond à des questions telles que : Pourquoi ?
+
+57
+00:02:32,140 --> 00:02:34,095
+Ou comment est-ce arrivé ?
+
+58
+00:02:34,095 --> 00:02:36,590
+Si vous voulez savoir pourquoi les utilisateurs ont
+
+59
+00:02:36,590 --> 00:02:40,130
+une mauvaise expérience avec votre produit et comment l'améliorer,
+
+60
+00:02:40,130 --> 00:02:42,340
+vous devez utiliser une étude qualitative.
+
+61
+00:02:42,340 --> 00:02:44,944
+Voici un moyen rapide de vous rappeler la différence. La
+
+62
+00:02:44,944 --> 00:02:47,350
+recherche quantitative vous donne le « quoi »
+
+63
+00:02:47,350 --> 00:02:50,545
+et l'étude qualitative vous donne le « pourquoi ».
+
+64
+00:02:50,545 --> 00:02:52,490
+Maintenant que vous connaissez les bases de la
+
+65
+00:02:52,490 --> 00:02:54,335
+catégorisation de la recherche,
+
+66
+00:02:54,335 --> 00:02:57,350
+il est temps de vous pencher sur certaines méthodes de recherche courantes.
+
+67
+00:02:57,350 --> 00:02:59,260
+Commençons par les interviews.
+
+68
+00:02:59,260 --> 00:03:02,030
+Les entretiens sont une méthode de recherche utilisée pour
+
+69
+00:03:02,030 --> 00:03:05,494
+recueillir des informations détaillées sur les opinions, les
+
+70
+00:03:05,494 --> 00:03:08,610
+pensées, les expériences et les sentiments des gens.
+
+71
+00:03:08,610 --> 00:03:10,850
+Les entretiens sont généralement menés en
+
+72
+00:03:10,850 --> 00:03:13,055
+personne et comprennent une série de
+
+73
+00:03:13,055 --> 00:03:15,440
+questions ouvertes au cours desquelles le chercheur
+
+74
+00:03:15,440 --> 00:03:18,040
+interroge l'utilisateur sur son expérience.
+
+75
+00:03:18,040 --> 00:03:20,150
+Utilisez des entretiens lorsque vos questions
+
+76
+00:03:20,150 --> 00:03:22,420
+nécessitent une réponse détaillée.
+
+77
+00:03:22,420 --> 00:03:24,470
+Par exemple, pouvez-vous faire
+
+78
+00:03:24,470 --> 00:03:26,825
+la différence entre ces deux questions ?
+
+79
+00:03:26,825 --> 00:03:28,894
+Comment évalueriez-vous votre expérience d'
+
+80
+00:03:28,894 --> 00:03:31,310
+utilisation de l'application sur une échelle de 1 à 10 ?
+
+81
+00:03:31,310 --> 00:03:35,140
+Versus, comment s'est passée votre utilisation de l'application ?
+
+82
+00:03:35,140 --> 00:03:37,730
+La deuxième question est ouverte et
+
+83
+00:03:37,730 --> 00:03:40,520
+permet à l'utilisateur de partager davantage son expérience.
+
+84
+00:03:41,520 --> 00:03:43,185
+Prochaine étape : les enquêtes.
+
+85
+00:03:43,185 --> 00:03:46,490
+Les enquêtes sont une activité au cours de laquelle de nombreuses personnes se
+
+86
+00:03:46,490 --> 00:03:48,440
+voient poser les mêmes questions afin de
+
+87
+00:03:48,440 --> 00:03:51,685
+comprendre ce que la plupart des gens pensent d'un produit.
+
+88
+00:03:51,685 --> 00:03:53,690
+Les enquêtes nous permettent de connaître le point de vue
+
+89
+00:03:53,690 --> 00:03:57,125
+d'un plus grand nombre d'utilisateurs que lors des entretiens.
+
+90
+00:03:57,125 --> 00:03:59,020
+Les enquêtes comprennent un mélange de
+
+91
+00:03:59,020 --> 00:04:01,900
+questions quantitatives et qualitatives.
+
+92
+00:04:01,900 --> 00:04:04,570
+Les enquêtes sont particulièrement utiles une fois que vous avez
+
+93
+00:04:04,570 --> 00:04:07,030
+une première compréhension des problèmes
+
+94
+00:04:07,030 --> 00:04:09,070
+des utilisateurs et
+
+95
+00:04:09,070 --> 00:04:12,305
+que vous souhaitez les consolider en interrogeant un plus grand nombre de personnes.
+
+96
+00:04:12,305 --> 00:04:15,880
+Enfin, parlons des études d'utilisabilité.
+
+97
+00:04:15,880 --> 00:04:18,850
+Les études d'utilisabilité sont une technique qui
+
+98
+00:04:18,850 --> 00:04:22,015
+nous aide à évaluer un produit en le testant auprès des utilisateurs.
+
+99
+00:04:22,015 --> 00:04:25,210
+L'objectif d'une étude d'utilisabilité est d'
+
+100
+00:04:25,210 --> 00:04:26,350
+identifier les problèmes rencontrés par
+
+101
+00:04:26,350 --> 00:04:29,320
+l'utilisateur avec différents prototypes
+
+102
+00:04:29,320 --> 00:04:30,865
+, afin que les problèmes puissent être
+
+103
+00:04:30,865 --> 00:04:33,115
+résolus avant le lancement du produit final.
+
+104
+00:04:33,115 --> 00:04:35,140
+Au cours d'une étude d'utilisabilité
+
+105
+00:04:35,140 --> 00:04:37,600
+, vous avez la possibilité de voir comment vos
+
+106
+00:04:37,600 --> 00:04:40,090
+utilisateurs finaux interagissent avec votre nouveau produit ou votre nouvelle fonctionnalité
+
+107
+00:04:40,090 --> 00:04:41,660
+, puis vous pouvez
+
+108
+00:04:41,660 --> 00:04:44,630
+les interroger pour en savoir plus sur leur expérience.
+
+109
+00:04:44,630 --> 00:04:46,940
+Les données de l'étude d'utilisabilité sont
+
+110
+00:04:46,940 --> 00:04:49,760
+ensuite utilisées pour améliorer l'UX de la conception.
+
+111
+00:04:49,760 --> 00:04:52,490
+Si le produit a déjà été lancé,
+
+112
+00:04:52,490 --> 00:04:55,580
+une étude d'utilisabilité réalisée après le lancement peut inclure des données
+
+113
+00:04:55,580 --> 00:04:59,000
+telles que des indicateurs de réussite et des indicateurs de performance clés,
+
+114
+00:04:59,000 --> 00:05:01,640
+communément appelés KPI.
+
+115
+00:05:01,640 --> 00:05:03,590
+Les indicateurs de performance clés sont
+
+116
+00:05:03,590 --> 00:05:06,595
+des mesures critiques des progrès réalisés vers un objectif final.
+
+117
+00:05:06,595 --> 00:05:08,600
+Les indicateurs de performance clés pour le
+
+118
+00:05:08,600 --> 00:05:11,210
+lancement d'une application ou d'un nouveau produit peuvent inclure des éléments tels que
+
+119
+00:05:11,210 --> 00:05:12,890
+le temps que l'utilisateur a consacré à
+
+120
+00:05:12,890 --> 00:05:14,540
+une tâche ou le nombre de
+
+121
+00:05:14,540 --> 00:05:16,610
+clics utilisés pour effectuer un achat.
+
+122
+00:05:16,610 --> 00:05:18,110
+Vous apprendrez bientôt comment réaliser
+
+123
+00:05:18,110 --> 00:05:19,620
+votre propre étude d'utilisabilité.
+
+124
+00:05:20,620 --> 00:05:22,820
+Maintenant que vous connaissez toutes les méthodes de recherche,
+
+125
+00:05:22,820 --> 00:05:25,750
+vous vous demandez peut-être comment vous pouvez en choisir une.
+
+126
+00:05:25,750 --> 00:05:29,030
+L'élément clé à retenir est que la méthode de recherche que nous
+
+127
+00:05:29,030 --> 00:05:30,800
+choisissons est déterminée par
+
+128
+00:05:30,800 --> 00:05:33,065
+la question à laquelle nous essayons de répondre.
+
+129
+00:05:33,065 --> 00:05:36,110
+Lorsque vous commencerez à travailler sur un projet spécifique,
+
+130
+00:05:36,110 --> 00:05:37,460
+vous serez en mesure de définir
+
+131
+00:05:37,460 --> 00:05:40,285
+les questions qui vous mèneront à la meilleure méthode.
+
+132
+00:05:40,285 --> 00:05:43,220
+Ensuite, nous examinerons les avantages et les
+
+133
+00:05:43,220 --> 00:05:46,070
+inconvénients des méthodes que nous venons de présenter :
+
+134
+00:05:46,070 --> 00:05:49,950
+entretiens, enquêtes et études d'utilisabilité.

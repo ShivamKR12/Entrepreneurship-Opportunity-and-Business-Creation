@@ -1,0 +1,579 @@
+1
+00:00:07,070 --> 00:00:09,855
+Bienvenido de nuevo. Esta semana
+
+2
+00:00:09,855 --> 00:00:11,475
+aprenderás a trabajar con
+
+3
+00:00:11,475 --> 00:00:13,035
+el pilar básico de
+
+4
+00:00:13,035 --> 00:00:16,035
+todo pensamiento futuro: la señal.
+
+5
+00:00:16,035 --> 00:00:19,950
+Las señales son futuristas lo que las palabras son para los escritores,
+
+6
+00:00:19,950 --> 00:00:21,720
+o la pintura para los pintores,
+
+7
+00:00:21,720 --> 00:00:23,385
+o la comida para los chefs,
+
+8
+00:00:23,385 --> 00:00:26,130
+o los códigos informáticos para los programadores.
+
+9
+00:00:26,130 --> 00:00:30,280
+Las señales son el medio básico en el que funcionan las funciones.
+
+10
+00:00:30,280 --> 00:00:32,040
+Las señales son con lo que
+
+11
+00:00:32,040 --> 00:00:34,699
+construimos cosas nuevas y, personalmente,
+
+12
+00:00:34,699 --> 00:00:36,575
+me gusta pensar en las señales como
+
+13
+00:00:36,575 --> 00:00:40,240
+una herramienta que nos ayuda a ver en la oscuridad.
+
+14
+00:00:40,240 --> 00:00:41,825
+Deja que te enseñe lo que quiero decir.
+
+15
+00:00:41,825 --> 00:00:43,790
+La difunta gran autora británica
+
+16
+00:00:43,790 --> 00:00:45,440
+Virginia Woolf escribió una vez
+
+17
+00:00:45,440 --> 00:00:47,030
+: «El futuro es oscuro, y
+
+18
+00:00:49,220 --> 00:00:51,140
+creo que es lo mejor que puede ser el futuro». No quiso decir que lo oscuro no sea
+
+19
+00:00:51,140 --> 00:00:53,500
+deprimente o esté lleno de cosas terribles, sino
+
+20
+00:00:53,500 --> 00:00:56,175
+oscuro como algo invisible,
+
+21
+00:00:56,175 --> 00:00:59,340
+incognoscible, y estoy de acuerdo.
+
+22
+00:00:59,340 --> 00:01:01,925
+Un futuro oscuro e invisible es
+
+23
+00:01:01,925 --> 00:01:03,680
+un regalo maravilloso porque si
+
+24
+00:01:03,680 --> 00:01:06,230
+no podemos ver exactamente cómo será el futuro,
+
+25
+00:01:06,230 --> 00:01:08,165
+aún podemos cambiarlo,
+
+26
+00:01:08,165 --> 00:01:11,135
+darle forma y convertirlo en cualquier cosa que podamos imaginar.
+
+27
+00:01:11,135 --> 00:01:14,014
+Pero si queremos dar forma al futuro,
+
+28
+00:01:14,014 --> 00:01:17,165
+tenemos que ser capaces de hacer algo,
+
+29
+00:01:17,165 --> 00:01:20,905
+no podemos limitarnos a agitar las manos a ciegas en la oscuridad.
+
+30
+00:01:20,905 --> 00:01:24,550
+Para los futuristas, la cosa a la que nos aferramos,
+
+31
+00:01:24,550 --> 00:01:26,900
+esa cosa a la que intentamos
+
+32
+00:01:26,900 --> 00:01:29,480
+moldear y moldear casi como si fuera plastilina,
+
+33
+00:01:29,480 --> 00:01:31,430
+es una señal.
+
+34
+00:01:31,430 --> 00:01:33,725
+Así que permítanme darles un ejemplo de una señal,
+
+35
+00:01:33,725 --> 00:01:35,975
+y luego veremos algunas definiciones.
+
+36
+00:01:35,975 --> 00:01:38,870
+El otro día estaba en un parque local y vi un
+
+37
+00:01:38,870 --> 00:01:41,705
+letrero que decía NO HAY ZONA PARA DRONES.
+
+38
+00:01:41,705 --> 00:01:43,880
+Era la primera vez que veía un letrero como este.
+
+39
+00:01:43,880 --> 00:01:45,290
+Me llamó la atención,
+
+40
+00:01:45,290 --> 00:01:48,015
+me hizo decir que eso es nuevo,
+
+41
+00:01:48,015 --> 00:01:49,760
+raro, y
+
+42
+00:01:49,760 --> 00:01:51,620
+me hizo preguntarme qué hay detrás del letrero,
+
+43
+00:01:51,620 --> 00:01:53,315
+qué hay detrás de esta regla.
+
+44
+00:01:53,315 --> 00:01:55,105
+Así que me puse a pensar en ello.
+
+45
+00:01:55,105 --> 00:01:57,480
+¿Es un problema de ruido?
+
+46
+00:01:57,480 --> 00:01:59,150
+O quizás algo así
+
+47
+00:02:03,980 --> 00:02:05,240
+como por querer ir a un parque y mirar hacia arriba y ver el cielo azul y empecé a imaginarme cómo sería el futuro
+
+48
+00:02:05,240 --> 00:02:06,980
+si el de este tío estuviera lleno de drones,
+
+49
+00:02:06,980 --> 00:02:09,350
+zumbando constantemente de fondo
+
+50
+00:02:09,350 --> 00:02:11,750
+y ocultando nuestra visión de las nubes.
+
+51
+00:02:11,750 --> 00:02:14,810
+Entonces, me pregunté: «Bueno, tal vez se trate de una cuestión de seguridad».
+
+52
+00:02:14,810 --> 00:02:19,250
+Ha habido casos recientes de ataques con drones.
+
+53
+00:02:19,250 --> 00:02:21,980
+Por ejemplo, el presidente venezolano fue atacado
+
+54
+00:02:21,980 --> 00:02:25,550
+por un avión no tripulado durante un discurso público en un desfile militar.
+
+55
+00:02:25,550 --> 00:02:27,910
+Entonces empecé a preguntarme:
+
+56
+00:02:27,910 --> 00:02:29,240
+¿cómo van a hacer cumplir
+
+57
+00:02:29,240 --> 00:02:30,935
+esta norma, ya
+
+58
+00:02:36,350 --> 00:02:38,375
+que los drones son objetos de larga distancia
+
+59
+00:02:44,210 --> 00:02:46,160
+? Hace poco, cuando un aeropuerto de Londres cerró sus puertas porque se denunciaba que se utilizaban aviones no tripulados que podían interferir con la aeronave, nadie podía averiguar quién volaba los drones ni de dónde venían.
+
+60
+00:02:46,160 --> 00:02:49,070
+Entonces, ¿cómo vamos a hacer cumplir exactamente una norma como esta
+
+61
+00:02:49,070 --> 00:02:51,740
+y multarlos o penalizarlos?
+
+62
+00:02:51,740 --> 00:02:55,760
+También empecé a preguntarme qué pasa con el uso de drones por parte de la policía,
+
+63
+00:02:55,760 --> 00:02:57,980
+porque cada vez es más popular.
+
+64
+00:02:57,980 --> 00:02:59,900
+Estoy empezando a ver muchas noticias
+
+65
+00:02:59,900 --> 00:03:01,670
+sobre policías que colocan cámaras en
+
+66
+00:03:01,670 --> 00:03:05,510
+aviones no tripulados y los llevan a lugares donde se ha denunciado un crimen,
+
+67
+00:03:05,510 --> 00:03:09,060
+para tomar fotografías antes de que la policía pueda llegar hasta allí,
+
+68
+00:03:09,060 --> 00:03:12,870
+y ¿NO habrá NINGUNA ZONA DE DRONES abierta a los drones de la policía,
+
+69
+00:03:12,870 --> 00:03:14,715
+pero no a todos los demás?
+
+70
+00:03:14,715 --> 00:03:16,940
+Todas estas ideas y
+
+71
+00:03:16,940 --> 00:03:19,820
+preguntas empezaron a tomar forma
+
+72
+00:03:19,820 --> 00:03:22,205
+al darme cuenta de que estamos entrando en
+
+73
+00:03:22,205 --> 00:03:25,010
+un período realmente confuso y desconocido.
+
+74
+00:03:25,010 --> 00:03:27,860
+Un mundo en el que hay muchos drones y
+
+75
+00:03:27,860 --> 00:03:31,145
+todavía estamos pensando en cómo queremos que sea ese mundo.
+
+76
+00:03:31,145 --> 00:03:33,860
+Todavía estamos resolviendo los problemas de privacidad, de
+
+77
+00:03:33,860 --> 00:03:35,915
+seguridad, de
+
+78
+00:03:35,915 --> 00:03:38,630
+calidad de vida y de salud mental,
+
+79
+00:03:38,630 --> 00:03:40,160
+y eso es lo que hizo que
+
+80
+00:03:40,160 --> 00:03:43,760
+este letrero fuera una señal para mí sobre el futuro.
+
+81
+00:03:43,760 --> 00:03:46,010
+Es posible detenerlo y darme cuenta
+
+82
+00:03:46,010 --> 00:03:48,230
+de un cambio que se está produciendo, y eso
+
+83
+00:03:48,230 --> 00:03:49,610
+me ayudó a pensar en
+
+84
+00:03:49,610 --> 00:03:53,075
+cuáles podrían ser las realidades de ese cambio.
+
+85
+00:03:53,075 --> 00:03:55,010
+Ahora que tiene un ejemplo de
+
+86
+00:03:55,010 --> 00:03:57,760
+una señal, hablemos de las definiciones.
+
+87
+00:03:57,760 --> 00:04:00,665
+La primera definición de señal proviene de
+
+88
+00:04:00,665 --> 00:04:02,030
+nuestra Directora Ejecutiva, aquí en
+
+89
+00:04:02,030 --> 00:04:03,740
+el instituto Marina Gorbis.
+
+90
+00:04:03,740 --> 00:04:05,810
+Ella dice: «Una señal es
+
+91
+00:04:05,810 --> 00:04:09,340
+un ejemplo específico del futuro en el presente».
+
+92
+00:04:09,340 --> 00:04:13,325
+Esto apunta a un aspecto muy importante de las señales.
+
+93
+00:04:13,325 --> 00:04:15,875
+Son reales y concretas.
+
+94
+00:04:15,875 --> 00:04:18,650
+Ya existen, puedes ir a verlos,
+
+95
+00:04:18,650 --> 00:04:19,910
+puedes experimentarlos,
+
+96
+00:04:19,910 --> 00:04:21,245
+puedes hablar con ellos.
+
+97
+00:04:21,245 --> 00:04:23,754
+Son cosas que ya están sucediendo,
+
+98
+00:04:23,754 --> 00:04:27,145
+existen ahora, son reales.
+
+99
+00:04:27,145 --> 00:04:30,590
+La segunda definición que utilizamos mucho para hablar de
+
+100
+00:04:30,590 --> 00:04:31,970
+señales proviene
+
+101
+00:04:31,970 --> 00:04:34,429
+del
+
+102
+00:04:34,429 --> 00:04:38,555
+famoso escritor de ciencia ficción William Gibson: «El futuro ya está aquí».
+
+103
+00:04:38,555 --> 00:04:41,205
+Simplemente no está distribuido de manera uniforme».
+
+104
+00:04:41,205 --> 00:04:44,570
+Esto apunta a otro aspecto importante de las señales.
+
+105
+00:04:44,570 --> 00:04:48,410
+Son interesantes porque apuntan a
+
+106
+00:04:48,410 --> 00:04:52,340
+un futuro en el que podrían estar más distribuidas,
+
+107
+00:04:52,340 --> 00:04:55,420
+podrían ser más comunes y generalizadas.
+
+108
+00:04:55,420 --> 00:04:58,010
+Lo que hace que las señales
+
+109
+00:04:58,010 --> 00:05:00,245
+sean interesantes es que son como la punta del iceberg.
+
+110
+00:05:00,245 --> 00:05:02,330
+Cuando empezamos a imaginarnos cómo
+
+111
+00:05:02,330 --> 00:05:04,880
+podría desarrollarse el futuro y cómo podría ser el mundo,
+
+112
+00:05:04,880 --> 00:05:07,340
+las señales son como una pequeña muestra de
+
+113
+00:05:07,340 --> 00:05:10,430
+personas que experimentan con cosas nuevas y
+
+114
+00:05:10,430 --> 00:05:12,680
+nos ayudan a imaginar cómo sería el mundo
+
+115
+00:05:12,680 --> 00:05:16,390
+si estuvieran distribuidas de manera uniforme.
+
+116
+00:05:16,390 --> 00:05:19,010
+La última definición me viene a mí.
+
+117
+00:05:19,010 --> 00:05:22,280
+Me gusta decir que una señal es un indicio de que
+
+118
+00:05:22,280 --> 00:05:26,250
+las cosas pronto podrían volverse diferentes, y ¿cómo?
+
+119
+00:05:26,250 --> 00:05:29,900
+Esa es la parte realmente divertida y fascinante de las señales.
+
+120
+00:05:29,900 --> 00:05:34,085
+Se detienen y dicen ja o ajá,
+
+121
+00:05:34,085 --> 00:05:37,710
+porque nos muestran algún cambio,
+
+122
+00:05:37,710 --> 00:05:40,515
+algún cambio, alguna interrupción.
+
+123
+00:05:40,515 --> 00:05:43,640
+Ese es mi aspecto favorito de las señales con el que jugar,
+
+124
+00:05:43,640 --> 00:05:46,250
+tratar de averiguar cuál es la naturaleza del cambio,
+
+125
+00:05:46,250 --> 00:05:47,510
+qué es ese cambio de dirección,
+
+126
+00:05:47,510 --> 00:05:49,110
+cuál es la causa del cambio
+
+127
+00:05:49,110 --> 00:05:51,680
+y, al observar esa dirección del cambio,
+
+128
+00:05:51,680 --> 00:05:55,220
+tenemos una idea mucho más clara de hacia dónde nos dirigimos todos.
+
+129
+00:05:55,220 --> 00:05:57,590
+Ahora bien, las señales suelen ser
+
+130
+00:05:57,590 --> 00:06:01,250
+una nueva tecnología o un nuevo avance científico,
+
+131
+00:06:01,250 --> 00:06:02,675
+pero no tienen por qué serlo.
+
+132
+00:06:02,675 --> 00:06:06,735
+Las señales también pueden ser un nuevo modelo de negocio
+
+133
+00:06:06,735 --> 00:06:08,804
+, un proyecto gubernamental
+
+134
+00:06:08,804 --> 00:06:11,565
+, un cambio en la demografía
+
+135
+00:06:11,565 --> 00:06:14,330
+o simplemente un comportamiento extraño de la
+
+136
+00:06:14,330 --> 00:06:15,680
+gente que
+
+137
+00:06:15,680 --> 00:06:17,740
+nunca antes lo habíamos visto hacer.
+
+138
+00:06:17,740 --> 00:06:20,700
+A menudo, las señales son nuevas leyes
+
+139
+00:06:20,700 --> 00:06:22,640
+, políticas o reglamentos,
+
+140
+00:06:22,640 --> 00:06:24,200
+y en
+
+141
+00:06:24,200 --> 00:06:25,865
+el siguiente vídeo analizaremos
+
+142
+00:06:25,865 --> 00:06:27,740
+todos estos diferentes tipos de señales.
+
+143
+00:06:27,740 --> 00:06:30,590
+Luego, vamos a hablar de la parte más divertida,
+
+144
+00:06:30,590 --> 00:06:32,000
+que es qué se hace con
+
+145
+00:06:32,000 --> 00:06:34,840
+esta señal una vez que se capta una.

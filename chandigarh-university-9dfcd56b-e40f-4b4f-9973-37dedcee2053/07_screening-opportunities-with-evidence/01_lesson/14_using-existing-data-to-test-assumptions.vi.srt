@@ -1,0 +1,275 @@
+1
+00:00:00,000 --> 00:00:04,472
+đây là nơi niềm vui bắt đầu, rất có thể bạn sẽ phải
+
+2
+00:00:04,472 --> 00:00:07,660
+xây dựng một số dữ liệu từ các nguồn khác nhau.
+
+3
+00:00:07,660 --> 00:00:08,963
+Theo kinh nghiệm của chúng tôi. Hệ
+
+4
+00:00:08,963 --> 00:00:12,691
+thống kế toán nội bộ hiếm khi chứa dữ liệu.
+
+5
+00:00:12,691 --> 00:00:15,576
+Bạn cần làm một bài kiểm tra giả thuyết.
+
+6
+00:00:15,576 --> 00:00:20,000
+Bây giờ ý tưởng xây dựng dữ liệu để tạo ra các con số nghe có
+
+7
+00:00:20,000 --> 00:00:24,716
+vẻ gây sốc đối với bạn, nhưng tin tôi đi, nó không có gì mới.
+
+8
+00:00:24,716 --> 00:00:29,485
+Nó thường chỉ là lấy các bit và mẩu dữ liệu khác nhau. Theo
+
+9
+00:00:33,049 --> 00:00:38,557
+kinh nghiệm của tôi, bạn đã nhận được một vài phần còn thiếu quan trọng và kết hợp tất cả những điều đó với một số logic chiến lược mạnh mẽ,
+
+10
+00:00:38,557 --> 00:00:42,931
+đây thường là lý do tại sao các nhà tư vấn chiến lược là những
+
+11
+00:00:42,931 --> 00:00:47,640
+tổ chức được thuê không cho phép nhân viên của họ xây dựng dữ liệu.
+
+12
+00:00:47,640 --> 00:00:50,985
+Chỉ những người ngoài giá cao mới được trao quyền tự do đó.
+
+13
+00:00:50,985 --> 00:00:57,179
+Vâng, chúng tôi sẽ thay đổi điều đó khi bạn thiết kế các thí nghiệm suy nghĩ của mình,
+
+14
+00:00:57,179 --> 00:01:02,230
+đặc biệt chú ý đến dữ liệu có thể chứng minh bạn sai.
+
+15
+00:01:02,230 --> 00:01:06,880
+Không có gì bạn có thể làm để giảm rủi ro liên quan đến sự
+
+16
+00:01:06,880 --> 00:01:10,879
+đổi mới mạnh mẽ hơn là
+
+17
+00:01:10,879 --> 00:01:15,450
+chú ý đến các tín hiệu cho thấy các giả định của bạn có thể sai.
+
+18
+00:01:15,450 --> 00:01:20,754
+Bạn càng có thể rõ ràng hơn về những tín hiệu đó sẽ trông như thế nào,
+
+19
+00:01:20,754 --> 00:01:26,708
+thì cơ hội chúng sẽ xuất hiện thông qua cơ chế từ chối của bạn càng cao.
+
+20
+00:01:26,708 --> 00:01:30,798
+Hãy nhớ rằng để kiểm tra các ý tưởng về tương lai,
+
+21
+00:01:30,798 --> 00:01:36,168
+chúng ta phải đưa ra những phỏng đoán có học thức về những gì chúng ta tin rằng giải pháp tối ưu
+
+22
+00:01:36,168 --> 00:01:41,472
+cho một vấn đề nhất định có thể là những loại quy định về tương lai.
+
+23
+00:01:41,472 --> 00:01:46,004
+Tuy nhiên, không bao giờ có thể được chứng minh là đúng trong hiện tại.
+
+24
+00:01:46,004 --> 00:01:51,131
+Cách mà các nguyên tắc khoa học thực sự như lực hấp dẫn có thể làm, điều
+
+25
+00:01:51,131 --> 00:01:56,256
+tốt nhất chúng ta có thể làm là tổng hợp bằng chứng kiểm tra lập luận của chúng ta
+
+26
+00:01:56,256 --> 00:02:01,286
+đủ thuyết phục, rằng các bên liên quan quan trọng tin
+
+27
+00:02:01,286 --> 00:02:05,735
+rằng câu chuyện của chúng ta về tương lai đáng theo đuổi nhưng, mặc
+
+28
+00:02:05,735 --> 00:02:10,763
+dù chúng ta tập trung vào tương lai, nơi duy nhất chúng ta có thể tìm kiếm
+
+29
+00:02:10,763 --> 00:02:16,595
+bằng chứng để hỗ trợ cho phỏng đoán của chúng ta về tương lai là từ quá khứ.
+
+30
+00:02:16,595 --> 00:02:19,963
+Vì vậy, cho đến khi chúng ta tiến hành một thí nghiệm thực địa,
+
+31
+00:02:19,963 --> 00:02:24,730
+chúng ta chỉ có thể sử dụng dữ liệu từ quá khứ để suy nghĩ về tương lai và
+
+32
+00:02:24,730 --> 00:02:29,685
+tại một số thời điểm dữ liệu trong quá khứ sẽ không đủ tốt và
+
+33
+00:02:29,685 --> 00:02:33,258
+chúng ta sẽ cần chuyển sang các thí nghiệm thực địa.
+
+34
+00:02:33,258 --> 00:02:36,213
+Hãy xem xét sự tương đồng với thực hành y tế.
+
+35
+00:02:36,213 --> 00:02:42,881
+Bác sĩ nhìn thấy một bệnh nhân biểu hiện các triệu chứng khác nhau dựa trên các triệu chứng.
+
+36
+00:02:42,881 --> 00:02:48,774
+Bác sĩ đưa ra một chẩn đoán hoặc thực sự định nghĩa về vấn đề
+
+37
+00:02:48,774 --> 00:02:53,752
+về những bệnh tiềm ẩn gây ra các triệu chứng đó,
+
+38
+00:02:53,752 --> 00:02:59,847
+dựa trên một số điều tra về những dữ liệu hiện có xác nhận
+
+39
+00:02:59,847 --> 00:03:02,507
+hoặc bác bỏ chẩn đoán của họ.
+
+40
+00:03:02,507 --> 00:03:06,109
+Bác sĩ phát triển một khuyến nghị.
+
+41
+00:03:06,109 --> 00:03:11,127
+Khuyến nghị đó là một giải pháp giả định về cách tốt nhất
+
+42
+00:03:11,127 --> 00:03:16,504
+để điều trị bệnh, nhưng thực sự cho đến khi bác sĩ hành động và
+
+43
+00:03:16,504 --> 00:03:21,970
+thực sự điều trị bệnh, chúng ta sẽ không thực sự biết liệu định nghĩa
+
+44
+00:03:21,970 --> 00:03:26,643
+của họ về vấn đề và giải pháp đi kèm với nó có đúng hay không.
+
+45
+00:03:26,643 --> 00:03:31,047
+Cách tiếp cận này, chúng tôi cũng tìm thấy trong công việc của các chuyên gia khác
+
+46
+00:03:31,047 --> 00:03:34,459
+như nhà phân tâm học và kiến trúc sư và thám tử.
+
+47
+00:03:34,459 --> 00:03:39,712
+Điều đáng chú ý là hai
+
+48
+00:03:39,712 --> 00:03:44,679
+người sáng tạo nổi tiếng nhất của những ngành nghề này, Sir Arthur, Conan Doyle và
+
+49
+00:03:44,679 --> 00:03:49,647
+Sigmund Freud đều là những bác sĩ được đào tạo tin rằng những
+
+50
+00:03:49,647 --> 00:03:54,327
+manh mối dường như tầm thường trong trường hợp Sherlock Holmes và các
+
+51
+00:03:54,327 --> 00:03:59,389
+triệu chứng, trong trường hợp của Freud có thể tiết lộ những sự thật ẩn giấu mà
+
+52
+00:03:59,389 --> 00:04:04,483
+chỉ có thể truy cập được thông qua quan sát gián tiếp cẩn thận.
+
+53
+00:04:04,483 --> 00:04:11,571
+Và vì vậy, chúng ta hãy lùi lại ngay bây giờ và xem xét các bước để tiến hành một thí nghiệm tư tưởng.
+
+54
+00:04:11,571 --> 00:04:15,667
+Đầu tiên hãy bắt đầu với giả thuyết bạn muốn kiểm tra,
+
+55
+00:04:15,667 --> 00:04:21,715
+đảm bảo rằng nó đủ cụ thể và có giá trị để có giá trị thử nghiệm và
+
+56
+00:04:21,715 --> 00:04:26,118
+nó có thể được hỗ trợ hoặc bác bỏ bởi dữ liệu.
+
+57
+00:04:26,118 --> 00:04:28,402
+Thứ hai, xác định dữ liệu.
+
+58
+00:04:28,402 --> 00:04:33,257
+Bạn cần kiểm tra nó, đặc biệt chú ý đến đĩa, mở rộng
+
+59
+00:04:33,257 --> 00:04:38,640
+dữ liệu và tìm ra nơi bạn sẽ tìm thấy dữ liệu đó ngày hôm nay.
+
+60
+00:04:38,640 --> 00:04:42,671
+Thứ 3, đi lấy nó, thu thập dữ liệu của bạn.
+
+61
+00:04:42,671 --> 00:04:46,489
+Thứ tư, xem dữ liệu bạn đã thu thập ở mức độ nào.
+
+62
+00:04:46,489 --> 00:04:50,521
+Hỗ trợ hoặc bác bỏ giả thuyết của bạn và sau
+
+63
+00:04:50,521 --> 00:04:57,743
+đó bạn tiếp tục tinh chỉnh giả thuyết của mình dựa trên những gì bạn đã học được.
+
+64
+00:04:57,743 --> 00:05:01,871
+Bây giờ chúng ta lùi lại và tự hỏi bản thân, chúng ta có hài lòng
+
+65
+00:05:01,871 --> 00:05:06,195
+hay chúng ta cần cố gắng tìm một số dữ liệu hiện có bổ sung?
+
+66
+00:05:06,195 --> 00:05:10,386
+Hay chúng ta đang ở giai đoạn mà chúng ta thực sự phải ra ngoài và
+
+67
+00:05:10,386 --> 00:05:13,313
+thực hiện một thí nghiệm thực tế trên thực địa?
+
+68
+00:05:13,313 --> 00:05:15,109
+Đó là tất cả những gì nó có.
+
+69
+00:05:15,109 --> 00:05:20,860
+Vì vậy, đã đến lúc bắt đầu làm việc và bắt đầu truyền tải Sherlock Holmes bên trong của chính bạn

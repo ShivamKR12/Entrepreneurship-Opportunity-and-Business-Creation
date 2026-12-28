@@ -1,0 +1,307 @@
+1
+00:00:06,500 --> 00:00:10,380
+Ebben a videóban megtudhatja, hogyan használhatja a
+
+2
+00:00:10,380 --> 00:00:12,840
+döntési mátrixot a tanfolyam
+
+3
+00:00:12,840 --> 00:00:16,740
+projektje legígéretesebb ötletének kiválasztásához.
+
+4
+00:00:16,740 --> 00:00:19,560
+Ehhez a munkamenethez szüksége lesz
+
+5
+00:00:19,560 --> 00:00:23,340
+egy döntési mátrix másolatára, amellyel valós időben dolgozhat.
+
+6
+00:00:23,340 --> 00:00:24,840
+Tehát itt van az első lépés.
+
+7
+00:00:24,840 --> 00:00:28,350
+A táblázat
+
+8
+00:00:28,350 --> 00:00:32,130
+első oszlopában található útfeliratként sorolja fel az összes ötletfelvételt.
+
+9
+00:00:32,130 --> 00:00:35,520
+Ezután sorolja
+
+10
+00:00:35,520 --> 00:00:38,385
+fel azokat a tényezőket, amelyeket figyelembe kell vennie a
+
+11
+00:00:38,385 --> 00:00:41,640
+táblázat tetején lévő oszlopfejlékeként.
+
+12
+00:00:41,640 --> 00:00:45,709
+Ezek a tényezők lehetnek a blokklánc tervezési elvei,
+
+13
+00:00:45,709 --> 00:00:49,115
+mint például az integritás vagy a megbízhatatlanság.
+
+14
+00:00:49,115 --> 00:00:51,620
+Egyéb tényezők lehetnek a hatalom elosztása
+
+15
+00:00:51,620 --> 00:00:54,990
+, az összehangolt ösztönzők, a biztonság, az
+
+16
+00:00:54,990 --> 00:00:57,860
+egyének magánélete, a
+
+17
+00:00:57,860 --> 00:01:01,220
+tulajdonjogok megőrzése vagy az inkluzivitás.
+
+18
+00:01:01,220 --> 00:01:04,220
+Vagy jellemzőbb technikai tényezők lehetnek,
+
+19
+00:01:04,220 --> 00:01:09,810
+mint például a skálázhatóság, a késleltetés, az energiafogyasztás, a méret, a
+
+20
+00:01:09,810 --> 00:01:12,105
+telepített bázis mérete, a
+
+21
+00:01:12,105 --> 00:01:16,889
+tranzakciós díjak, az interoperabilitás, a nyílt forráskódú protokollok, a
+
+22
+00:01:16,889 --> 00:01:22,590
+privát és az engedélyezett hálózatok stb.
+
+23
+00:01:22,590 --> 00:01:26,535
+Oké, jó. Most itt van a második lépés.
+
+24
+00:01:26,535 --> 00:01:30,545
+Menjen le a táblázat minden oszlopában.
+
+25
+00:01:30,545 --> 00:01:33,710
+Adjon minden opciónak nullától ötig pont
+
+26
+00:01:33,710 --> 00:01:37,085
+számot a döntés minden tényezőjéhez.
+
+27
+00:01:37,085 --> 00:01:41,150
+Tegyük fel, hogy a nulla szegény, az öt pedig kiváló.
+
+28
+00:01:41,150 --> 00:01:45,035
+Nem kell minden opcióhoz eltérő pontszámot adnia.
+
+29
+00:01:45,035 --> 00:01:47,605
+Itt nem rangsoroljuk az opciókat,
+
+30
+00:01:47,605 --> 00:01:50,285
+csak pontozjuk őket.
+
+31
+00:01:50,285 --> 00:01:52,790
+Tehát ha minden lehetőséged van,
+
+32
+00:01:52,790 --> 00:01:55,580
+mondjuk jó egy adott tényezőben,
+
+33
+00:01:55,580 --> 00:02:00,125
+akkor rendben van, ha pontot adsz nekik, mondjuk három pontszámot.
+
+34
+00:02:00,125 --> 00:02:02,170
+Most térjünk át a harmadik lépésre.
+
+35
+00:02:02,170 --> 00:02:03,770
+Itt meg fogja határozni az összes
+
+36
+00:02:05,990 --> 00:02:08,855
+tényező relatív fontosságát a döntésedben.
+
+37
+00:02:08,855 --> 00:02:11,330
+Mint néhány tényező jobban számít, mint
+
+38
+00:02:11,330 --> 00:02:14,285
+mások a célközönség számára.
+
+39
+00:02:14,285 --> 00:02:16,410
+Jelölje
+
+40
+00:02:21,050 --> 00:02:23,810
+meg ezeket számokként, nullától ötig, ahol a nulla azt jelenti, hogy a tényező nem fontos a végső döntésben,
+
+41
+00:02:23,810 --> 00:02:28,340
+és öt azt jelenti, hogy kulcsfontosságú, kötelező.
+
+42
+00:02:28,340 --> 00:02:31,895
+Ugyanolyan súlyú tényezőket kaphat.
+
+43
+00:02:31,895 --> 00:02:34,610
+Ismét ez nem rangsorolási gyakorlat.
+
+44
+00:02:34,610 --> 00:02:37,880
+Például a
+
+45
+00:02:37,880 --> 00:02:40,130
+személyes adatok biztonságának és adatvédelmének tényezői egyar
+
+46
+00:02:40,130 --> 00:02:42,745
+ánt nélkülözhetetlenek lehetnek a célpiac szempontjából,
+
+47
+00:02:42,745 --> 00:02:44,840
+de a
+
+48
+00:02:44,840 --> 00:02:48,515
+hálózaton belüli tevékenység átláthatósága nem lehetséges.
+
+49
+00:02:48,515 --> 00:02:52,610
+Oké, most a negyedik lépésnél szor
+
+50
+00:02:52,610 --> 00:02:56,720
+ozzuk meg a
+
+51
+00:02:56,720 --> 00:03:01,340
+második lépésből származó pontszámokat a harmadik lépésben kiszámított értékekkel,
+
+52
+00:03:01,340 --> 00:03:06,160
+a termék esetében a tényezők relatív fontosságával.
+
+53
+00:03:06,160 --> 00:03:08,995
+Ez súlyozott pontszámokat ad
+
+54
+00:03:08,995 --> 00:03:12,400
+az egyes véleményekhez minden tényező szerint.
+
+55
+00:03:12,400 --> 00:03:14,185
+Ezt ismét elmondom, szoroz
+
+56
+00:03:14,185 --> 00:03:18,010
+zuk meg az egyes opciók pontszámát
+
+57
+00:03:18,010 --> 00:03:23,000
+az egyes dobozokban lévő döntési tényezők pontszámával.
+
+58
+00:03:23,000 --> 00:03:26,040
+Befejezzük az ötödik lépéssel.
+
+59
+00:03:26,040 --> 00:03:28,660
+Adja hozzá a súlyozott
+
+60
+00:03:28,660 --> 00:03:32,350
+pontszámokat a sorok között az egyes opciókhoz.
+
+61
+00:03:32,350 --> 00:03:36,070
+A legmagasabb pontszámmal rendelkező opció
+
+62
+00:03:36,070 --> 00:03:40,210
+valószínűleg a legjobb megoldás lehet.
+
+63
+00:03:40,210 --> 00:03:42,040
+De itt van egy profi tipp, tal
+
+64
+00:03:42,040 --> 00:03:43,720
+án a beled azt mondja, hogy
+
+65
+00:03:43,720 --> 00:03:47,075
+a legjobb pontszám nem igazán a legjobb pontszám
+
+66
+00:03:47,075 --> 00:03:51,080
+, és ez rendben van, mert
+
+67
+00:03:51,080 --> 00:03:55,580
+ez egy folyamat segített meghatározni, mi fontos és mi nem.
+
+68
+00:03:55,580 --> 00:03:59,840
+Gondoljon az egyes sorokban megadott pontszámokra,
+
+69
+00:03:59,840 --> 00:04:02,810
+gondoljon az egyes oszlopokban megadott súlyozásokra.
+
+70
+00:04:02,810 --> 00:04:05,750
+Lehet, hogy
+
+71
+00:04:05,750 --> 00:04:08,920
+a bél azt mondja, hogy néhány tényező valóban fontosabb számodra, mint azt eleinte gondolta.
+
+72
+00:04:08,920 --> 00:04:11,510
+Azt is, kérdezd meg magadtól, hogy
+
+73
+00:04:11,510 --> 00:04:16,025
+egy olyan opció, amelynek alacsony pontszáma egy tényezőben, valóban tartozik-e a listájába.
+
+74
+00:04:16,025 --> 00:04:18,590
+Összefoglalva: a döntési mátrix
+
+75
+00:04:18,590 --> 00:04:21,860
+segít eldönteni számos lehetőség közül,
+
+76
+00:04:21,860 --> 00:04:25,880
+ahol több különböző tényezőt kell mérlegelnie.
+
+77
+00:04:25,880 --> 00:04:31,050
+Kérdésed van? Menj a vitafórumra, beszélhetsz.

@@ -1,0 +1,415 @@
+1
+00:00:00,000 --> 00:00:08,599
+[MUSIQUE]
+
+2
+00:00:08,599 --> 00:00:12,027
+Dans cette vidéo, nous allons nous concentrer sur le rôle des observations et
+
+3
+00:00:12,027 --> 00:00:14,340
+leur traduction en connaissances.
+
+4
+00:00:14,340 --> 00:00:18,910
+Voyons donc d'abord quelle est la différence entre une observation et un aperçu.
+
+5
+00:00:18,910 --> 00:00:22,360
+Une fois que vous avez effectué votre recherche contextuelle sur le terrain, vous devez recueillir
+
+6
+00:00:22,360 --> 00:00:26,590
+les différentes observations sur ce que vous avez vu et entendu et donner un sens à tout cela.
+
+7
+00:00:26,590 --> 00:00:28,710
+Une observation, c'est tout simplement cela.
+
+8
+00:00:28,710 --> 00:00:30,530
+Ce que tu as vu et entendu.
+
+9
+00:00:30,530 --> 00:00:33,940
+En d'autres termes, l'observation est un fait.
+
+10
+00:00:33,940 --> 00:00:38,590
+Ainsi, par exemple, les clients de la restauration rapide jettent tous leurs déchets dans la même
+
+11
+00:00:38,590 --> 00:00:42,330
+poubelle malgré la présence d'un bac de recyclage.
+
+12
+00:00:42,330 --> 00:00:43,940
+Il s'agit d'une observation.
+
+13
+00:00:43,940 --> 00:00:46,780
+Les idées, en revanche, sont le pourquoi émotionnel.
+
+14
+00:00:46,780 --> 00:00:49,980
+Ils ajoutent du sens à l'observation.
+
+15
+00:00:49,980 --> 00:00:54,070
+Par exemple, le manque de clarté quant à ce qu'il faut faire des
+
+16
+00:00:54,070 --> 00:00:58,630
+différents types de déchets fait que les clients de la restauration rapide se sentent impuissants et se sentent impuissants
+
+17
+00:00:58,630 --> 00:01:00,920
+à participer à des programmes de recyclage.
+
+18
+00:01:01,980 --> 00:01:06,350
+Il est important de garder à l'esprit que la valeur des observations
+
+19
+00:01:06,350 --> 00:01:09,310
+dépend des informations que vous pouvez en tirer.
+
+20
+00:01:09,310 --> 00:01:13,250
+L'innovateur en matière de design doit prendre ces observations et les
+
+21
+00:01:13,250 --> 00:01:17,020
+intégrer dans un récit à la fois exploitable et inspirant.
+
+22
+00:01:17,020 --> 00:01:19,390
+Alors, comment pourrions-nous y parvenir ?
+
+23
+00:01:19,390 --> 00:01:23,500
+Nous vous recommandons de classer vos observations dans des catégories thématiques.
+
+24
+00:01:23,500 --> 00:01:25,057
+Quels sont les modèles que vous observez ?
+
+25
+00:01:25,057 --> 00:01:28,020
+Y a-t-il des thèmes cohérents qui se dégagent des utilisateurs ?
+
+26
+00:01:29,150 --> 00:01:32,910
+Voici sept des thèmes les plus courants et les plus utiles que vous pouvez utiliser. Il
+
+27
+00:01:32,910 --> 00:01:35,490
+n'y a pas de commande ou de préférence particulière.
+
+28
+00:01:35,490 --> 00:01:37,170
+Modes de comportement.
+
+29
+00:01:37,170 --> 00:01:40,540
+Ce sont les manières de voir ou de faire au sein d'une expérience.
+
+30
+00:01:40,540 --> 00:01:45,210
+Par exemple, lorsque vous conduisez une voiture, vous pouvez être en mode accéléré,
+
+31
+00:01:45,210 --> 00:01:47,557
+en mode détendu ou en mode multitâche.
+
+32
+00:01:48,700 --> 00:01:51,950
+Les stratégies sont des moyens de résoudre un problème.
+
+33
+00:01:51,950 --> 00:01:55,660
+Par exemple, prendre le petit déjeuner pour le manger dans la voiture pour gagner du temps.
+
+34
+00:01:56,790 --> 00:02:00,290
+Les activités sont ce que les gens font pour atteindre un objectif souhaité.
+
+35
+00:02:00,290 --> 00:02:02,870
+Par exemple, pour préparer le dîner, les
+
+36
+00:02:02,870 --> 00:02:05,658
+activités peuvent inclure l'établissement d'une liste de courses.
+
+37
+00:02:05,658 --> 00:02:09,130
+Faire les courses, préparer les repas,
+
+38
+00:02:09,130 --> 00:02:13,970
+dresser la table, négocier les horaires familiaux, et la liste est longue.
+
+39
+00:02:15,040 --> 00:02:19,530
+Les valeurs indiquent ce que les gens attendent d'une expérience.
+
+40
+00:02:19,530 --> 00:02:22,080
+Alors, par exemple, revenons au dîner.
+
+41
+00:02:22,080 --> 00:02:26,020
+Ces valeurs peuvent inclure la santé, la convivialité, la joie.
+
+42
+00:02:27,050 --> 00:02:31,296
+Les étapes de la vie constituent des tournants majeurs dans la vie d'une personne, comme le mariage,
+
+43
+00:02:31,296 --> 00:02:34,660
+un bébé, une promotion.
+
+44
+00:02:34,660 --> 00:02:39,530
+Les points faibles sont des problèmes ou des frustrations que les gens éprouvent.
+
+45
+00:02:39,530 --> 00:02:44,210
+Par exemple, l'absence de touche personnelle dans une expérience de service peut être liée à l'
+
+46
+00:02:45,220 --> 00:02:50,400
+enregistrement des bagages, à la file d'attente interminable et au fait que les employés ne soient pas informés.
+
+47
+00:02:51,880 --> 00:02:56,740
+Les étapes du processus sont les actions discrètes que les personnes entreprennent pour atteindre un objectif.
+
+48
+00:02:56,740 --> 00:03:01,790
+Par exemple, les options de navigation, l'ajout d'éléments à votre panier d'achat en ligne,
+
+49
+00:03:01,790 --> 00:03:06,720
+le paiement, la saisie des informations de paiement et le suivi du colis.
+
+50
+00:03:06,720 --> 00:03:08,590
+Examinons maintenant quelques exemples
+
+51
+00:03:08,590 --> 00:03:12,980
+et déconstruisons la façon dont nous passons de l'observation à la compréhension
+
+52
+00:03:12,980 --> 00:03:16,660
+en utilisant un thème particulier pour nous aider à formuler nos résultats.
+
+53
+00:03:16,660 --> 00:03:21,920
+Par exemple, nous avions un projet d'équipe visant
+
+54
+00:03:21,920 --> 00:03:24,740
+à développer de nouveaux produits pour aider les personnes atteintes du rhume.
+
+55
+00:03:24,740 --> 00:03:27,090
+Le thème que nous avons utilisé portait sur les étapes du processus, c'
+
+56
+00:03:27,090 --> 00:03:29,790
+est-à-dire les étapes que les gens suivent pour atteindre un objectif.
+
+57
+00:03:30,970 --> 00:03:34,800
+Et nous avons pensé à l'expérience d'un rhume du début à la fin.
+
+58
+00:03:34,800 --> 00:03:40,830
+Selon ce que nous avons observé, le rhume comporte de nombreuses étapes, notamment le diagnostic, le
+
+59
+00:03:40,830 --> 00:03:43,410
+déni, la question de savoir si vous êtes réellement malade et la
+
+60
+00:03:43,410 --> 00:03:47,860
+prise de mesures pour atténuer les symptômes afin de pouvoir ignorer votre rhume.
+
+61
+00:03:47,860 --> 00:03:52,670
+La combinaison de cela avec d'autres observations que nous avons reçues de personnes à différents
+
+62
+00:03:52,670 --> 00:03:57,310
+moments de l'expérience d'un rhume a permis de développer les connaissances suivantes.
+
+63
+00:03:57,310 --> 00:04:01,670
+L'expérience du rhume se compose de quatre étapes distinctes qui
+
+64
+00:04:01,670 --> 00:04:04,840
+ont chacune leurs propres besoins et comportements.
+
+65
+00:04:04,840 --> 00:04:07,410
+Exemple 2 : le défi de
+
+66
+00:04:07,410 --> 00:04:11,630
+ce projet était le développement de nouveaux produits de nettoyage pour le nettoyage domestique.
+
+67
+00:04:11,630 --> 00:04:14,840
+Le thème que nous avons utilisé était celui des stratégies, c'est-à-dire
+
+68
+00:04:14,840 --> 00:04:17,170
+des différentes manières que les gens utilisent pour résoudre un problème.
+
+69
+00:04:18,640 --> 00:04:22,400
+Et nous avons pensé à l'expérience et aux défis du nettoyage domestique.
+
+70
+00:04:22,400 --> 00:04:24,320
+Ce que nous avons observé.
+
+71
+00:04:24,320 --> 00:04:28,130
+Au cours de la journée, les gens utilisaient des objets tels que des chiffons à vaisselle et des
+
+72
+00:04:28,130 --> 00:04:32,210
+essuie-tout pour éliminer les petites salissures au fur et à mesure qu'elles se produisaient.
+
+73
+00:04:32,210 --> 00:04:38,150
+Les produits de nettoyage étaient davantage utilisés pour les événements planifiés, ce qui a permis d'en savoir plus.
+
+74
+00:04:38,150 --> 00:04:42,560
+Les gens ne disposent pas des outils nécessaires pour effectuer un
+
+75
+00:04:42,560 --> 00:04:47,650
+nettoyage opportuniste ou imprévu, qui est beaucoup plus fréquent que le nettoyage planifié.
+
+76
+00:04:47,650 --> 00:04:52,050
+En utilisant la structure des thèmes, les innovateurs en matière de design peuvent développer
+
+77
+00:04:52,050 --> 00:04:56,190
+des idées de manière constructive en s'appuyant sur des vérités d'observation.
+
+78
+00:04:56,190 --> 00:04:59,190
+À laquelle l'équipe peut toujours revenir en arrière et s'y référer si nécessaire.
+
+79
+00:05:00,590 --> 00:05:03,720
+N'oubliez pas que nous n'avons toujours pas trouvé de solutions. Les
+
+80
+00:05:03,720 --> 00:05:07,540
+informations éliminent simplement un riche domaine d'opportunités
+
+81
+00:05:07,540 --> 00:05:10,430
+qui devient le tremplin pour l'idéation.
+
+82
+00:05:10,430 --> 00:05:12,910
+Rédiger des informations sur les notes peut être difficile, et
+
+83
+00:05:12,910 --> 00:05:17,760
+Martha Cotton va vous parler des caractéristiques d'un bon aperçu.
+
+84
+00:05:17,760 --> 00:05:21,360
+>> Voyons maintenant ce qui constitue exactement un bon aperçu.
+
+85
+00:05:21,360 --> 00:05:24,760
+Sachant qu'une partie de votre travail consiste à organiser les observations et à
+
+86
+00:05:24,760 --> 00:05:26,980
+synthétiser les faits en
+
+87
+00:05:26,980 --> 00:05:31,480
+récits convaincants et intuitifs, vous devez être conscient que ces récits sont votre point de vue.
+
+88
+00:05:31,480 --> 00:05:34,890
+Et ils doivent être convaincants à plusieurs niveaux.
+
+89
+00:05:34,890 --> 00:05:35,740
+Un cadre pour
+
+90
+00:05:35,740 --> 00:05:40,170
+le développement de votre vision narrative serait le simple acronyme IRA.
+
+91
+00:05:40,170 --> 00:05:41,740
+C'est vraiment très pratique.
+
+92
+00:05:41,740 --> 00:05:43,800
+I, c'est intéressant. Cela
+
+93
+00:05:43,800 --> 00:05:45,790
+attire-t-il l'attention et mobilise-t-il l'équipe ?
+
+94
+00:05:47,050 --> 00:05:48,590
+R, signifie pertinent.
+
+95
+00:05:48,590 --> 00:05:50,680
+Est-ce qu'il se connecte à l'utilisateur ?
+
+96
+00:05:50,680 --> 00:05:52,660
+Et A signifie actionable.
+
+97
+00:05:52,660 --> 00:05:56,310
+Est-ce génératif, en ce qui concerne le développement de solutions ?
+
+98
+00:05:56,310 --> 00:05:59,650
+N'oubliez pas qu'un aperçu solide est un outil.
+
+99
+00:05:59,650 --> 00:06:03,057
+Cela permet de mieux comprendre un
+
+100
+00:06:03,057 --> 00:06:07,617
+phénomène jusque-là inconnu ou insuffisamment compris, et indique une opportunité claire.
+
+101
+00:06:07,617 --> 00:06:11,020
+>> Maintenant que vous savez comment traduire vos observations et vos idées.
+
+102
+00:06:11,020 --> 00:06:12,108
+Dans la vidéo suivante,
+
+103
+00:06:12,108 --> 00:06:15,919
+nous expliquons comment générer des idées convaincantes à partir de ces informations.
+
+104
+00:06:15,919 --> 00:06:22,339
+[MUSIQUE]

@@ -1,0 +1,447 @@
+1
+00:00:00,110 --> 00:00:03,060
+Bem-vindo de volta. Agora você conhece
+
+2
+00:00:03,060 --> 00:00:05,010
+alguns tipos comuns de viés
+
+3
+00:00:05,010 --> 00:00:07,410
+que podem ocorrer durante os estudos de usabilidade.
+
+4
+00:00:07,410 --> 00:00:10,080
+Lembre-se de que estar ciente de preconceitos como
+
+5
+00:00:10,080 --> 00:00:12,980
+esses é, na verdade, o primeiro passo para reduzi-los,
+
+6
+00:00:12,980 --> 00:00:14,910
+então já estamos no caminho certo.
+
+7
+00:00:14,910 --> 00:00:17,580
+Neste vídeo, exploraremos estratégias para
+
+8
+00:00:17,580 --> 00:00:20,725
+reduzir seu próprio viés ao conduzir estudos de usabilidade.
+
+9
+00:00:20,725 --> 00:00:23,160
+A primeira coisa que você pode fazer para superar o preconceito é
+
+10
+00:00:23,160 --> 00:00:26,220
+identificar e admitir seus próprios preconceitos.
+
+11
+00:00:26,220 --> 00:00:27,855
+Como parte do nosso trabalho,
+
+12
+00:00:27,855 --> 00:00:30,210
+os designers de UX fazem muitas suposições,
+
+13
+00:00:30,210 --> 00:00:31,770
+mas também as testamos e
+
+14
+00:00:31,770 --> 00:00:34,290
+as revisamos quando obtemos novas informações.
+
+15
+00:00:34,290 --> 00:00:36,555
+Ao reconhecer seus próprios preconceitos,
+
+16
+00:00:36,555 --> 00:00:39,120
+você pode ser mais objetivo e questionar
+
+17
+00:00:39,120 --> 00:00:42,085
+suas suposições ao conduzir um estudo de usabilidade.
+
+18
+00:00:42,085 --> 00:00:44,240
+Por exemplo, imagine que você está
+
+19
+00:00:44,240 --> 00:00:46,550
+criando um site que vende bolsas.
+
+20
+00:00:46,550 --> 00:00:48,275
+Antes de criarmos o site,
+
+21
+00:00:48,275 --> 00:00:48,890
+vamos começar com
+
+22
+00:00:48,890 --> 00:00:51,365
+um pouco de introspecção ou reflexão.
+
+23
+00:00:51,365 --> 00:00:54,470
+Certifique-se de ter um pedaço de papel e uma caneta prontos.
+
+24
+00:00:54,470 --> 00:00:56,915
+Pause o vídeo se precisar pegar suprimentos.
+
+25
+00:00:56,915 --> 00:01:00,110
+Pense em bolsas e responda às seguintes perguntas.
+
+26
+00:01:00,110 --> 00:01:01,700
+Daremos dez segundos para você
+
+27
+00:01:01,700 --> 00:01:03,845
+anotar ideias para cada um.
+
+28
+00:01:03,845 --> 00:01:06,720
+Quem usa bolsas?
+
+29
+00:01:15,770 --> 00:01:19,300
+Como as bolsas são usadas?
+
+30
+00:01:28,120 --> 00:01:31,220
+Que outras ideias você tem quando
+
+31
+00:01:31,220 --> 00:01:34,440
+pensa na palavra bolsas?
+
+32
+00:01:43,610 --> 00:01:46,785
+Vamos revisar o que você escreveu.
+
+33
+00:01:46,785 --> 00:01:48,150
+Quando fez a pergunta:
+
+34
+00:01:48,150 --> 00:01:49,670
+“Quem usa bolsas”, você
+
+35
+00:01:49,670 --> 00:01:52,040
+listou um determinado grupo de pessoas como mulheres?
+
+36
+00:01:52,040 --> 00:01:55,120
+Você considerou que os homens também podem carregar bolsas?
+
+37
+00:01:55,120 --> 00:01:56,660
+Se você pensou principalmente em
+
+38
+00:01:56,660 --> 00:01:58,550
+bolsas serem usadas por mulheres,
+
+39
+00:01:58,550 --> 00:02:00,200
+pode ter o viés de que os homens
+
+40
+00:02:00,200 --> 00:02:02,135
+não estão interessados em bolsas.
+
+41
+00:02:02,135 --> 00:02:04,010
+Em algumas culturas, é comum que os
+
+42
+00:02:04,010 --> 00:02:06,235
+homens usem bolsas todos os dias.
+
+43
+00:02:06,235 --> 00:02:07,895
+Quando lhe fizeram a pergunta
+
+44
+00:02:07,895 --> 00:02:09,455
+: “Como as bolsas são usadas”,
+
+45
+00:02:09,455 --> 00:02:12,005
+você decidiu carregar batom
+
+46
+00:02:12,005 --> 00:02:13,370
+, chaves ou carteira?
+
+47
+00:02:13,370 --> 00:02:15,035
+Com base no que você listou,
+
+48
+00:02:15,035 --> 00:02:16,310
+você pode ter o viés de
+
+49
+00:02:16,310 --> 00:02:18,665
+que as bolsas são usadas para transportar determinados itens.
+
+50
+00:02:18,665 --> 00:02:22,115
+Às vezes, bolsas são usadas para transportar cães ou seu almoço.
+
+51
+00:02:22,115 --> 00:02:24,245
+Aprender sobre todos os seus preconceitos
+
+52
+00:02:24,245 --> 00:02:26,419
+exigirá muito trabalho e reflexão.
+
+53
+00:02:26,419 --> 00:02:28,805
+Pode até ser difícil e desconfortável.
+
+54
+00:02:28,805 --> 00:02:31,400
+Este exercício é apenas um exemplo simples
+
+55
+00:02:31,400 --> 00:02:34,105
+para fazer você pensar sobre quais podem ser seus preconceitos.
+
+56
+00:02:34,105 --> 00:02:37,280
+Estar ciente de seus próprios preconceitos pode ajudá-lo a
+
+57
+00:02:37,280 --> 00:02:38,780
+evitar formar opiniões antes de
+
+58
+00:02:38,780 --> 00:02:40,640
+obter os resultados de sua pesquisa.
+
+59
+00:02:40,640 --> 00:02:42,590
+Ao conduzir estudos de usabilidade,
+
+60
+00:02:42,590 --> 00:02:44,450
+certifique-se de formular as perguntas de uma forma que
+
+61
+00:02:44,450 --> 00:02:47,030
+permita uma diversidade de respostas.
+
+62
+00:02:47,030 --> 00:02:50,360
+A próxima coisa que você pode fazer para reduzir o viés ao
+
+63
+00:02:50,360 --> 00:02:52,325
+conduzir estudos de usabilidade é
+
+64
+00:02:52,325 --> 00:02:55,150
+encontrar participantes de uma amostra representativa.
+
+65
+00:02:55,150 --> 00:02:57,260
+O pequeno grupo de participantes
+
+66
+00:02:57,260 --> 00:02:59,330
+com quem você conduz seu estudo de usabilidade deve
+
+67
+00:02:59,330 --> 00:03:01,630
+representar seu grupo de usuários chave,
+
+68
+00:03:01,630 --> 00:03:03,805
+bem como grupos de usuários que geralmente são marginalizados.
+
+69
+00:03:04,805 --> 00:03:07,765
+Em seguida, defina previamente os critérios de pesquisa.
+
+70
+00:03:07,765 --> 00:03:09,190
+Lembra quando você criou
+
+71
+00:03:09,190 --> 00:03:10,930
+um plano para seu estudo de usabilidade?
+
+72
+00:03:10,930 --> 00:03:13,090
+Alguns dos elementos-chave se concentraram nos
+
+73
+00:03:13,090 --> 00:03:15,429
+objetivos da pesquisa e nas questões da pesquisa.
+
+74
+00:03:15,429 --> 00:03:17,590
+Ao estabelecer metas de pesquisa com
+
+75
+00:03:17,590 --> 00:03:20,095
+sua equipe antes do início do estudo de usabilidade,
+
+76
+00:03:20,095 --> 00:03:21,400
+você reduz a chance de
+
+77
+00:03:21,400 --> 00:03:24,640
+preconceitos do designer levarem você para o caminho errado.
+
+78
+00:03:24,640 --> 00:03:28,290
+Além disso, formule as perguntas da entrevista com cuidado.
+
+79
+00:03:28,290 --> 00:03:29,785
+Se perguntarmos a um participante,
+
+80
+00:03:29,785 --> 00:03:31,470
+você gosta da experiência de design?
+
+81
+00:03:31,470 --> 00:03:33,970
+Talvez não obtenhamos todas as informações de que precisamos.
+
+82
+00:03:33,970 --> 00:03:35,410
+Atenha-se a
+
+83
+00:03:35,410 --> 00:03:38,245
+perguntas abertas e não direcionais, como “como foi?”
+
+84
+00:03:38,245 --> 00:03:40,240
+“Como foi sua experiência”
+
+85
+00:03:40,240 --> 00:03:43,720
+ou “o que funcionou e o que não funcionou para você e por quê?”
+
+86
+00:03:43,720 --> 00:03:46,100
+Lembre-se de que o objetivo dos estudos de usabilidade é
+
+87
+00:03:46,100 --> 00:03:48,710
+obter feedback honesto dos participantes.
+
+88
+00:03:48,710 --> 00:03:50,600
+Em seguida, permita que os participantes
+
+89
+00:03:50,600 --> 00:03:53,330
+se expressem plenamente e com suas próprias palavras.
+
+90
+00:03:53,330 --> 00:03:54,890
+Durante o estudo de usabilidade,
+
+91
+00:03:54,890 --> 00:03:56,480
+certifique-se de entender exatamente
+
+92
+00:03:56,480 --> 00:03:58,370
+como os participantes se sentem e por quê.
+
+93
+00:03:58,370 --> 00:03:59,870
+Como discutimos anteriormente,
+
+94
+00:03:59,870 --> 00:04:02,975
+se você precisar de mais clareza sobre o que um participante diz,
+
+95
+00:04:02,975 --> 00:04:04,820
+faça uma pergunta complementar.
+
+96
+00:04:04,820 --> 00:04:07,925
+Finalmente, esteja atento à sua linguagem corporal.
+
+97
+00:04:07,925 --> 00:04:09,530
+Lembra do viés de amizade?
+
+98
+00:04:09,530 --> 00:04:11,920
+Muitos de nós agradamos as pessoas.
+
+99
+00:04:11,920 --> 00:04:14,180
+Se você reagir favoravelmente a algo quando
+
+100
+00:04:14,180 --> 00:04:16,715
+for o moderador balançando a cabeça ou sorrindo,
+
+101
+00:04:16,715 --> 00:04:18,710
+isso pode incentivar os participantes a compartilharem
+
+102
+00:04:18,710 --> 00:04:21,560
+feedback que lhes trará mais acenos de cabeça ou sorrisos.
+
+103
+00:04:21,560 --> 00:04:23,600
+Uma linguagem corporal como essa pode
+
+104
+00:04:23,600 --> 00:04:26,125
+viés no feedback que os participantes fornecem.
+
+105
+00:04:26,125 --> 00:04:29,810
+Identificar seus próprios preconceitos e como suas ações
+
+106
+00:04:29,810 --> 00:04:32,030
+podem influenciar os participantes é um processo longo
+
+107
+00:04:32,030 --> 00:04:33,665
+que exige muita prática.
+
+108
+00:04:33,665 --> 00:04:36,080
+Você aprendeu alguns dos preconceitos mais comuns na pesquisa de
+
+109
+00:04:36,080 --> 00:04:39,760
+UX e estratégias eficazes para combater o preconceito,
+
+110
+00:04:39,760 --> 00:04:42,590
+então você já começou bem.
+
+111
+00:04:42,590 --> 00:04:44,600
+A seguir, aprenderemos como
+
+112
+00:04:44,600 --> 00:04:47,670
+fazer anotações durante um estudo de usabilidade.

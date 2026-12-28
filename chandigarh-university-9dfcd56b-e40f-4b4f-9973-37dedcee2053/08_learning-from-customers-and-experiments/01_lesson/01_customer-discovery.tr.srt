@@ -1,0 +1,1451 @@
+1
+00:00:12,450 --> 00:00:14,805
+Temelleri atan girişimciliğin 4. Modülüne hoş geldiniz.
+
+2
+00:00:14,805 --> 00:00:16,620
+Ders 1'de
+
+3
+00:00:16,620 --> 00:00:19,035
+müşteri keşif sürecinden bahsedeceğim.
+
+4
+00:00:20,820 --> 00:00:22,500
+Önceki derslerimizden birkaçında müşteri keşfinden
+
+5
+00:00:22,500 --> 00:00:24,660
+bahsetmiştim, ancak şimdi konuyu inceleyeceğim.
+
+6
+00:00:27,210 --> 00:00:29,789
+Müşteri keşfi çok önemlidir,
+
+7
+00:00:29,789 --> 00:00:31,800
+çünkü girişimcilerin
+
+8
+00:00:31,800 --> 00:00:34,820
+ürün pazarına
+
+9
+00:00:34,820 --> 00:00:37,190
+uyup ulaşamayacaklarını ve ürünü
+
+10
+00:00:38,765 --> 00:00:40,505
+inşa etmek ve şirketi başlatmak için çok para harcamaya başlamadan önce iş modellerinin potansiyel olarak uygulanabilir olup olmadığını belirlemelerinin en iyi yolu budur..
+
+11
+00:00:40,505 --> 00:00:44,000
+İşte bu müşteri keşif dersi için kelime bulutumuz.
+
+12
+00:00:44,000 --> 00:00:46,130
+Gördüğünüz gibi süreç,
+
+13
+00:00:48,350 --> 00:00:50,855
+müşterilerin ihtiyaç duyduğu çözüm hakkında varsayımlarda bulunmak ve ardından
+
+14
+00:00:50,855 --> 00:00:53,725
+bu varsayımların doğru olduğunu sorarak doğrulamaya çalışmakla ilgilidir.
+
+15
+00:00:53,725 --> 00:00:55,260
+Çok uzun zaman önce
+
+16
+00:00:55,260 --> 00:00:57,230
+geleneksel bilgelik,
+
+17
+00:00:57,230 --> 00:00:59,150
+bir başlangıç şirketi kurmanın en iyi yolunun
+
+18
+00:00:59,150 --> 00:01:00,785
+garajınızda
+
+19
+00:01:00,785 --> 00:01:03,155
+kurmak, gizli moddayken bir prototip oluşturmak
+
+20
+00:01:03,155 --> 00:01:06,170
+ve ardından bitmiş çözümünüzü pazara tanıtmak olduğu gibi görünüyordu.
+
+21
+00:01:06,170 --> 00:01:07,910
+Müşteri keşfi
+
+22
+00:01:07,910 --> 00:01:09,425
+bu yaklaşımın tam tersidir.
+
+23
+00:01:09,425 --> 00:01:11,510
+Her şey, herhangi bir
+
+24
+00:01:16,370 --> 00:01:19,775
+şey oluşturmaya başlamadan önce ihtiyaçlarını ve satın almak isteyecekleri çözümleri anladığınızdan emin olmak için müşterilerle olabildiğince çok konuşmakla ilgilidir.
+
+25
+00:01:21,620 --> 00:01:22,970
+İş modeli varsayımlarınızın çoğunun
+
+26
+00:01:22,970 --> 00:01:24,620
+doğru olduğunu öğrenirseniz, bu harika.
+
+27
+00:01:26,090 --> 00:01:29,125
+Başarılı bir iş kurma şansınız olduğundan çok daha yüksek.
+
+28
+00:01:30,860 --> 00:01:32,270
+Varsayımlarınızın çoğunun yanlış olduğunu
+
+29
+00:01:32,270 --> 00:01:33,500
+öğrenirseniz, yine de daha iyisiniz.
+
+30
+00:01:33,500 --> 00:01:36,080
+Ürününüzü,
+
+31
+00:01:36,080 --> 00:01:38,150
+gelir modelinizi veya
+
+32
+00:01:38,150 --> 00:01:41,060
+iş modelinin başka bir bölümünü değiştirmek ve süreci baştan başlatmak için çok geç değil.
+
+33
+00:01:41,060 --> 00:01:43,130
+Şimdiye kadar, hepiniz
+
+34
+00:01:43,130 --> 00:01:45,470
+bir girişimin bir işletme olmadığını anlamalısınız.
+
+35
+00:01:45,470 --> 00:01:47,720
+Bu,
+
+36
+00:01:47,720 --> 00:01:50,120
+uygulanabilir ve ölçeklenebilir bir iş modeli arayan bir grup insandır.
+
+37
+00:01:52,145 --> 00:01:54,815
+Girişimciliğe yalın başlangıç yaklaşımının arkasındaki temel kavram budur.
+
+38
+00:01:54,815 --> 00:01:58,085
+En başta çok az gerçekiniz var.
+
+39
+00:01:58,085 --> 00:02:00,320
+Sahip olduğunuz tek şey fikirleriniz ve
+
+40
+00:02:01,970 --> 00:02:04,295
+bunları uygulanabilir bir işe nasıl dönüştüreceğiniz konusunda yaptığınız varsayımlardır.
+
+41
+00:02:04,295 --> 00:02:07,100
+Müşteri keşfi,
+
+42
+00:02:07,100 --> 00:02:09,785
+sadece varsayımlarda bulunmak ve onlarla birlikte çalışmak yerine, bir iş modeline
+
+43
+00:02:11,780 --> 00:02:14,225
+gerçekten hazır olmadan önce onlara meydan okunmaları gerektiği öncülüne dayanır.
+
+44
+00:02:14,225 --> 00:02:17,195
+Varsayımlarınız doğrulanırsa, bu harika,
+
+45
+00:02:17,195 --> 00:02:19,010
+yanlış oldukları kanıtlanırsa,
+
+46
+00:02:19,010 --> 00:02:21,380
+iş modelinde değişiklik yapmanız ve tekrar denemeniz gerekir.
+
+47
+00:02:23,600 --> 00:02:26,464
+Varsayımlarınızı doğrulamanın veya çürütmenin yolu, gerçek müşterilerle konuşmak,
+
+48
+00:02:26,464 --> 00:02:28,400
+onların yanıtlarını dinlemek
+
+49
+00:02:28,400 --> 00:02:30,345
+ve davranışlarını gözlemlemektir.
+
+50
+00:02:30,345 --> 00:02:33,080
+Düşündüğünüz
+
+51
+00:02:33,080 --> 00:02:34,100
+farklı
+
+52
+00:02:34,100 --> 00:02:36,545
+stratejilere nasıl tepki verdiklerini ölçerek deneyler yapabilirsiniz.
+
+53
+00:02:36,545 --> 00:02:39,925
+Test ettiğiniz varsayımlar oldukça önemlidir.
+
+54
+00:02:41,420 --> 00:02:44,810
+Müşterilerin aradığı gerçek değer teklifi,
+
+55
+00:02:44,810 --> 00:02:47,915
+bir çözüme ihtiyaç duyan müşteri segmenti,
+
+56
+00:02:47,915 --> 00:02:50,090
+kullanabileceğiniz kanallar,
+
+57
+00:02:51,740 --> 00:02:53,255
+müşterilerinizle kurmanız gereken ilişkinin doğası
+
+58
+00:02:53,255 --> 00:02:54,860
+ve gelir modeli hakkında varsayımlar içerirler. işletmeniz
+
+59
+00:02:54,860 --> 00:02:57,275
+için en fazla değeri yakalayacak.
+
+60
+00:02:59,090 --> 00:03:01,729
+Alex Osterwalder'ın iş modeli Canvas'a aşina olanlarınız,
+
+61
+00:03:01,729 --> 00:03:03,260
+tüm
+
+62
+00:03:03,260 --> 00:03:05,435
+bu öğelerin Canvas'ın sağ tarafında,
+
+63
+00:03:05,435 --> 00:03:07,475
+müşteriye bakan tarafta olduğunu fark edeceklerdir.
+
+64
+00:03:07,475 --> 00:03:09,410
+Şimdi,
+
+65
+00:03:09,410 --> 00:03:11,720
+Tuval'in sol tarafı hakkında da varsayımlarda bulunuyorsunuz.
+
+66
+00:03:11,720 --> 00:03:12,830
+Ancak
+
+67
+00:03:12,830 --> 00:03:15,065
+bu varsayımları test etmeniz gereken yol,
+
+68
+00:03:15,065 --> 00:03:18,245
+müşteriler yerine ortaklar, tedarikçiler ve diğerleriyle konuşmaktır.
+
+69
+00:03:18,245 --> 00:03:21,680
+Bu derste varsayımlar kelimesini çok kullanıyorum
+
+70
+00:03:21,680 --> 00:03:24,440
+, tercih ederseniz onlara hipotez diyebilirsiniz.
+
+71
+00:03:24,440 --> 00:03:26,780
+Bilimsel yöntem tamamen
+
+72
+00:03:26,780 --> 00:03:28,490
+bir hipotez oluşturmak ve ardından
+
+73
+00:03:28,490 --> 00:03:31,405
+doğrulanıp doğrulanamayacağını görmek için bir deney yapmakla ilgilidir.
+
+74
+00:03:31,405 --> 00:03:34,210
+Esasen burada da yaptığımız şey bu.
+
+75
+00:03:34,210 --> 00:03:37,220
+Bir hipotez gibi, bir
+
+76
+00:03:37,220 --> 00:03:38,450
+varsayımda bulunmanın en iyi yolu bir soru
+
+77
+00:03:38,450 --> 00:03:40,610
+değil, bir ifade biçimindedir.
+
+78
+00:03:40,610 --> 00:03:43,115
+Bir soru kanıtlanamaz veya reddedilemez,
+
+79
+00:03:43,115 --> 00:03:44,480
+ancak bir ifadenin
+
+80
+00:03:44,480 --> 00:03:46,855
+doğru veya yanlış olduğu belirlenebilir.
+
+81
+00:03:46,855 --> 00:03:49,265
+Ne tür varsayımlardan bahsediyorum?
+
+82
+00:03:49,265 --> 00:03:50,930
+Size yeni başlayanlar için bir liste vereceğim.
+
+83
+00:03:50,930 --> 00:03:52,700
+Bunların
+
+84
+00:03:54,620 --> 00:03:56,405
+herhangi birinin doğru olmadığı ortaya çıkarsa, bunların oldukça önemli varsayımlar olduğunu kabul
+
+85
+00:03:56,405 --> 00:03:58,655
+edeceğinizi düşünüyorum., tüm iş modeliniz risk altında.
+
+86
+00:03:58,655 --> 00:04:01,155
+Boşlukları kendiniz doldurabilirsiniz.
+
+87
+00:04:01,155 --> 00:04:02,980
+İlk varsayımlardan biri
+
+88
+00:04:02,980 --> 00:04:04,779
+hedef müşterilerinizle ilgilidir.
+
+89
+00:04:04,779 --> 00:04:09,130
+Çözümümdeki en iyi hedef müşteriler boş.
+
+90
+00:04:09,130 --> 00:04:11,830
+Boşluğu,
+
+91
+00:04:11,830 --> 00:04:14,080
+kim olduklarını düşündüğünüz hakkında olabildiğince fazla ayrıntıyla doldurmalısınız.,
+
+92
+00:04:14,080 --> 00:04:16,975
+ortak noktaları ne var, ve bunun gibi.
+
+93
+00:04:16,975 --> 00:04:20,395
+Hedef müşterilerimin boş bir çözüme ihtiyacı var.
+
+94
+00:04:20,395 --> 00:04:22,960
+Bu, ihtiyacın veya sorunun,
+
+95
+00:04:22,960 --> 00:04:24,490
+ne kadar önemli olduğunun ve
+
+96
+00:04:24,490 --> 00:04:27,145
+neden bir çözüm için ödeme yaptıklarının bir açıklaması olacaktır.
+
+97
+00:04:27,145 --> 00:04:32,160
+Diğer Çözümler boş olduğu için tatmin edici olmadı.
+
+98
+00:04:32,160 --> 00:04:33,820
+Burada
+
+99
+00:04:33,820 --> 00:04:35,290
+çözümünüzün neden
+
+100
+00:04:35,290 --> 00:04:36,910
+müşterileriniz tarafından kabul edileceğini düşündüğünüzü ve neden
+
+101
+00:04:36,910 --> 00:04:39,325
+rekabet avantajına sahip olduğunuzu düşündüğünüzü belirteceksiniz.
+
+102
+00:04:39,325 --> 00:04:43,815
+Müşteriler çözümümü boş içeriyorsa satın alacak.
+
+103
+00:04:43,815 --> 00:04:46,430
+Bu,
+
+104
+00:04:46,430 --> 00:04:47,690
+sunmanız gereken temel avantajları ve
+
+105
+00:04:47,690 --> 00:04:50,465
+çözümün içermesi gereken temel özellikleri içerir.
+
+106
+00:04:50,465 --> 00:04:52,970
+İşte biraz daha.
+
+107
+00:04:56,050 --> 00:04:58,290
+Müşterilerinize ulaşmada etkili olacak pazarlama ve dağıtım kanalları hakkında yaptığınız varsayımları, sizin
+
+108
+00:04:58,290 --> 00:05:00,770
+için işe yarayacak fiyatlandırma stratejisini
+
+109
+00:05:00,770 --> 00:05:03,800
+, dağıtmanız gereken gelir modelinin niteliğini
+
+110
+00:05:03,800 --> 00:05:04,940
+ve
+
+111
+00:05:04,940 --> 00:05:07,415
+işletmenin başarılı olması için ele almanız gereken riskleri içerir.
+
+112
+00:05:07,415 --> 00:05:11,210
+İşte Steve Blank'ın müşteri keşif manifestosu.
+
+113
+00:05:11,210 --> 00:05:14,900
+Binanın içinde gerçek yok, bu yüzden dışarı çık.
+
+114
+00:05:14,900 --> 00:05:18,200
+Varsayımınızı kanıtlamak veya çürütmek için gerçeklere ihtiyacınız var.
+
+115
+00:05:18,200 --> 00:05:21,425
+Bu gerçeklerin çoğu müşterilerinize ait. Bu
+
+116
+00:05:23,690 --> 00:05:26,775
+gerçekleri elde etmek için binadan çıkmanız ve bu müşterilerle konuşmanız gerekir.
+
+117
+00:05:26,775 --> 00:05:30,295
+Müşteri keşfi, yönetilmesi gereken bir süreçtir.
+
+118
+00:05:30,295 --> 00:05:31,570
+Bunun
+
+119
+00:05:31,570 --> 00:05:32,965
+için sadece müşterilerle röportaj yapmıyorsunuz.
+
+120
+00:05:34,600 --> 00:05:37,615
+Süreç için hedefler belirlemeniz ve bunlara ulaşmaya odaklanmanız gerekir.
+
+121
+00:05:37,615 --> 00:05:39,625
+En önemli hedeflerinizden biri
+
+122
+00:05:39,625 --> 00:05:41,230
+,
+
+123
+00:05:42,550 --> 00:05:44,725
+ürün pazarına uyum sağlamak için gerekenler hakkındaki varsayımlarınızı onaylamak veya çürütmektir.
+
+124
+00:05:47,020 --> 00:05:49,690
+Bu hedefe ulaşmak için doğru müşterilerin doğru sorularını sormalısınız.
+
+125
+00:05:49,690 --> 00:05:52,480
+Diğer bir amaç,
+
+126
+00:05:53,800 --> 00:05:55,585
+ürününüzde kabul edilebilir olması için sahip olmanız gereken temel özellikleri anlamaktır.
+
+127
+00:05:55,585 --> 00:05:58,045
+Bunun için farklı sorular soracaksınız.
+
+128
+00:05:59,920 --> 00:06:01,870
+Pazara giriş stratejinizle ilgili birçok başka hedef var.
+
+129
+00:06:01,870 --> 00:06:03,400
+Ürünlerinizi ve
+
+130
+00:06:03,400 --> 00:06:04,690
+hizmetlerinizi
+
+131
+00:06:04,690 --> 00:06:06,445
+pazarlamanın
+
+132
+00:06:06,445 --> 00:06:08,935
+ve satmanın en iyi yolları hakkındaki varsayımlarınızı onaylamayı veya çürütmeyi içerir..
+
+133
+00:06:08,935 --> 00:06:12,145
+Müşteri keşfi satış değildir.
+
+134
+00:06:12,145 --> 00:06:14,395
+Amacınız ihtiyacınız olan gerçekleri elde
+
+135
+00:06:14,395 --> 00:06:16,510
+etmek, bu noktada satış yapmak değil.
+
+136
+00:06:21,640 --> 00:06:24,415
+Ürünlerinize veya hizmetlerinize tepkilerini sormadan önce müşterinizin ihtiyaçlarını tam olarak anlamanız önemlidir.
+
+137
+00:06:24,415 --> 00:06:26,620
+Süreç,
+
+138
+00:06:26,620 --> 00:06:29,200
+doğrulamanız gereken en önemli varsayımları belirlemekle başlar.
+
+139
+00:06:29,200 --> 00:06:31,720
+Önce müşteri segmentine odaklanalım.
+
+140
+00:06:33,340 --> 00:06:35,125
+Hedef müşterileriniz hakkında yaptığınız varsayımları yazın.
+
+141
+00:06:35,125 --> 00:06:38,305
+Bu şunları içerir: hedef müşteriler kimler,
+
+142
+00:06:38,305 --> 00:06:40,150
+kaç tanesi var,
+
+143
+00:06:40,150 --> 00:06:42,040
+hangilerinin
+
+144
+00:06:42,040 --> 00:06:44,590
+erken benimseyenler olma olasılığı en yüksek, ve bunun gibi.
+
+145
+00:06:46,450 --> 00:06:48,775
+Sorunun önemi veya büyüklüğü hakkında ne gibi varsayımlarda bulunuyorsunuz?
+
+146
+00:06:48,775 --> 00:06:50,560
+Onlar için gerçekten önemli mi?
+
+147
+00:06:52,420 --> 00:06:54,850
+Köpekbalığı ısırığı mı yoksa sivrisinek ısırığı mı olduğunu düşünüyorlar?
+
+148
+00:06:54,850 --> 00:06:57,790
+Ürününüzü
+
+149
+00:06:57,790 --> 00:07:01,075
+bir ihtiyaç olarak mı yoksa güzel bir çözüm olarak mı düşüneceklerini düşünüyorsunuz?
+
+150
+00:07:02,830 --> 00:07:05,125
+Çözümünüze ne kadar değer vereceklerini düşünüyorsunuz?
+
+151
+00:07:05,125 --> 00:07:07,660
+Yine, varsayımlarınızı belgeleyin,
+
+152
+00:07:07,660 --> 00:07:08,935
+böylece test edebilirsiniz.
+
+153
+00:07:08,935 --> 00:07:10,990
+Muhtemelen
+
+154
+00:07:10,990 --> 00:07:14,770
+müşterilerin yeni bir çözüm satın almaya ne kadar hazır veya istekli
+
+155
+00:07:14,770 --> 00:07:17,095
+oldukları, dahil etmeleri gereken özellikler,
+
+156
+00:07:19,060 --> 00:07:20,935
+talep oluşturmanız, satışları kapatmanız ve
+
+157
+00:07:20,935 --> 00:07:23,079
+ürün ve hizmetlerinizi sunmanız için en iyi şekilde çalışacak kanallar ve
+
+158
+00:07:23,079 --> 00:07:24,910
+satın alma kararlarının nasıl
+
+159
+00:07:24,910 --> 00:07:27,145
+alınacağı ve bunları kimin etkileyeceği hakkında varsayımlar içerirler.
+
+160
+00:07:27,145 --> 00:07:29,335
+Bu temel varsayımlara dayanarak,
+
+161
+00:07:31,390 --> 00:07:34,195
+müşteri görüşmelerinde sormak istediğiniz soruların listesini oluşturmaya başlayabilirsiniz.
+
+162
+00:07:34,195 --> 00:07:37,360
+Şimdi müşterilerin sizinle konuşmasını sağlamanız gerekiyor.
+
+163
+00:07:37,360 --> 00:07:39,565
+Daha önceki bir derste tartıştığımız gibi,
+
+164
+00:07:41,320 --> 00:07:43,995
+çözümünüzle ilgilenecek kişileri zaten tanıyorsunuzdur.
+
+165
+00:07:43,995 --> 00:07:45,540
+Bunun nedeni,
+
+166
+00:07:45,540 --> 00:07:47,310
+sektörünüzdeki deneyiminiz ve
+
+167
+00:07:47,310 --> 00:07:49,020
+sorunu anlamanız,
+
+168
+00:07:49,020 --> 00:07:51,350
+ilk etapta başlangıç fikrinizi bulmanıza yardımcı olmuş olabilir.
+
+169
+00:07:51,350 --> 00:07:53,410
+Ancak,
+
+170
+00:07:56,410 --> 00:07:58,330
+müşteri keşfi röportajları yaparken zaten tanıdığınız çok fazla kişiyle konuşmak iyi bir fikir değildir.
+
+171
+00:08:01,930 --> 00:08:03,550
+Yakın arkadaş olduğunu düşündüğünüz insanlarla yapılan görüşmelerde kesinlikle fazla hisse senedi yerleştiremezsiniz.
+
+172
+00:08:05,440 --> 00:08:08,095
+Aldığınız yanıtın duymak istediğinizi düşündükleri şey olması çok muhtemeldir.
+
+173
+00:08:08,095 --> 00:08:10,120
+Gerçekten objektif cevaplar almak
+
+174
+00:08:10,120 --> 00:08:12,700
+için, seni tanımayan insanlarla konuşmalısın.
+
+175
+00:08:12,700 --> 00:08:16,600
+Arkadaşlarınıza sorun ve yakın kişilerden yönlendirmeler için.
+
+176
+00:08:16,600 --> 00:08:18,640
+Muhtemelen sizi
+
+177
+00:08:18,640 --> 00:08:21,010
+sektördeki tanımadığınız insanlarla buluşturabilirler.
+
+178
+00:08:21,010 --> 00:08:23,410
+Müşterilerinizin olduğu yere gitmelisiniz.
+
+179
+00:08:23,410 --> 00:08:25,600
+Konferanslar olabilir, ticaret fuarları,
+
+180
+00:08:25,600 --> 00:08:28,210
+ve hatta
+
+181
+00:08:28,210 --> 00:08:31,285
+aynı anda röportaj yapacak birçok insanı bulabileceğiniz katılabileceğiniz endüstri buluşmaları.
+
+182
+00:08:31,285 --> 00:08:33,220
+Ticaret fuarının kendisi
+
+183
+00:08:33,220 --> 00:08:35,245
+röportaj yapmak için en iyi yer olmayabilir,
+
+184
+00:08:35,245 --> 00:08:36,730
+ancak
+
+185
+00:08:36,730 --> 00:08:39,115
+daha sonraki bir tarihte bire bir görüşme için randevu alabilirsiniz.
+
+186
+00:08:39,115 --> 00:08:43,314
+Bir tüketici veya B2C işine başlıyorsanız,
+
+187
+00:08:43,314 --> 00:08:45,280
+muhtemelen
+
+188
+00:08:45,280 --> 00:08:47,770
+yakınınızda potansiyel müşterileri bulabileceğiniz birçok yer vardır. Yabancıları
+
+189
+00:08:47,770 --> 00:08:50,755
+pusuya düşürmek denen şeyi yapmak isteyebilirsiniz.
+
+190
+00:08:50,755 --> 00:08:52,720
+Bu, insanlara
+
+191
+00:08:52,720 --> 00:08:56,065
+müşteri olabileceklerini düşündüren durumlarda yaklaşmayı içerir.
+
+192
+00:08:56,065 --> 00:08:57,670
+Bu,
+
+193
+00:08:58,990 --> 00:09:00,370
+kafede sırada beklerken kendinizi tanıtmayı ve
+
+194
+00:09:00,370 --> 00:09:02,020
+zamanlarının birkaç dakikasını istemeyi içerebilir..
+
+195
+00:09:04,300 --> 00:09:06,580
+Bir hırdavatçının otoparkındayken
+
+196
+00:09:06,580 --> 00:09:08,830
+veya mağazanın içindeyken bile
+
+197
+00:09:08,830 --> 00:09:11,665
+rakiplerinizin raflardaki ürünlerine bakarken kendinizi tanıtmak daha iyi olabilir.
+
+198
+00:09:13,780 --> 00:09:16,345
+Onlardan tavsiye istediğinizde bazı insanların ne kadar yardımcı olacağına şaşıracaksınız.
+
+199
+00:09:16,345 --> 00:09:19,375
+İnsanların sevmediği şey istenmeyen bir satış konuşmasıdır,
+
+200
+00:09:19,375 --> 00:09:21,835
+bu yüzden henüz bir şey satmaya çalışmadığınızı unutmayın.
+
+201
+00:09:21,835 --> 00:09:23,890
+Yalnızca tavsiyelerini isteyin
+
+202
+00:09:23,890 --> 00:09:25,360
+ve
+
+203
+00:09:25,360 --> 00:09:27,160
+sizinle konuşmayı kabul etmelerini sağlamanız daha olasıdır.
+
+204
+00:09:27,160 --> 00:09:28,765
+Öğrenciyseniz,
+
+205
+00:09:28,765 --> 00:09:31,180
+bu dersi alan herkesin kesinlikle olduğu gibi,
+
+206
+00:09:31,180 --> 00:09:33,085
+oynayabileceğiniz ek bir kartınız var. Bir
+
+207
+00:09:34,420 --> 00:09:35,830
+sınıf projesi üzerinde çalışan bir öğrenci olduğunuzu bilmelerini sağlayın.
+
+208
+00:09:35,830 --> 00:09:38,380
+İnsanlar öğrencilere tavsiye vermeyi sever.
+
+209
+00:09:44,815 --> 00:09:47,005
+Öğrenciyseniz veya mezunsanız, okulunuzun mezunlar ağı da dahil olmak üzere potansiyel mülakat konularını bulmak için kullanabileceğiniz ağları kullanın.
+
+210
+00:09:47,005 --> 00:09:49,510
+LinkedIn, Facebook ve diğer sosyal medya grupları
+
+211
+00:09:49,510 --> 00:09:51,010
+da sizin için çalışabilir.
+
+212
+00:09:51,010 --> 00:09:53,200
+Bir B2B şirketi kuruyorsanız
+
+213
+00:09:53,200 --> 00:09:54,925
+ve yöneticilerle konuşmanız gerekiyorsa,
+
+214
+00:09:54,925 --> 00:09:56,410
+muhtemelen birçok işletmedeki
+
+215
+00:09:56,410 --> 00:09:58,630
+bekçilerle uğraşmanız gerekecektir. Kapı
+
+216
+00:09:58,630 --> 00:10:01,150
+bekçisi, yönetici asistanı
+
+217
+00:10:01,150 --> 00:10:03,970
+veya CEO veya bölüm başkanı için bir zamanlayıcı olabilir.
+
+218
+00:10:03,970 --> 00:10:06,700
+Kim
+
+219
+00:10:09,625 --> 00:10:11,575
+olduklarını bilmiyorsanız, o kişiden sizi şirket içindeki çeşitli işlevsel alanlardan sorumlu kişilerle buluşturmasını isteyin.
+
+220
+00:10:14,110 --> 00:10:16,960
+Yönetici asistanının sizi yönlendirdiğini söyleyebilirseniz, aramalarınızı geri alma olasılığınız daha yüksektir.
+
+221
+00:10:16,960 --> 00:10:19,255
+Şimdi, işte size başka bir öneri.
+
+222
+00:10:21,550 --> 00:10:23,020
+Röportaj yapmak istediğiniz bazı kişilerin
+
+223
+00:10:23,020 --> 00:10:25,000
+bir toplantıyı kabul etmeden önce sizi kontrol etmek istemeleri muhtemeldir.
+
+224
+00:10:25,000 --> 00:10:26,784
+Beni LinkedIn"de arayacaklar,
+
+225
+00:10:26,784 --> 00:10:28,630
+bu yüzden profilinizin güncel olduğundan ve girişiminiz
+
+226
+00:10:28,630 --> 00:10:30,895
+hakkında ne istediğinizi söylediğinden emin olun.
+
+227
+00:10:30,895 --> 00:10:32,425
+Yine de orada durmayacaklar.
+
+228
+00:10:32,425 --> 00:10:34,810
+İşletme web sitenizi kontrol etmek isteyecekler.
+
+229
+00:10:34,810 --> 00:10:36,220
+Bu,
+
+230
+00:10:38,020 --> 00:10:40,090
+en azından profesyonel görünümlü bir web sitesi veya açılış sayfası kurmanız için iyi bir nedendir.
+
+231
+00:10:40,090 --> 00:10:42,835
+Onlara URL'yi verin, böylece bulabilsinler.
+
+232
+00:10:42,835 --> 00:10:44,560
+Çok fazla şey söylemek zorunda değil,
+
+233
+00:10:44,560 --> 00:10:47,365
+ama onlara yasal olduğunuzu göstermek için yeterli olmalı.
+
+234
+00:10:47,365 --> 00:10:49,240
+Bir röportaja girdikten sonra
+
+235
+00:10:49,240 --> 00:10:50,845
+hangi soruları sormalısınız?
+
+236
+00:10:51,820 --> 00:10:53,340
+Aldığınız geri bildirimin değerli olduğundan emin olmak istersiniz,
+
+237
+00:10:53,340 --> 00:10:54,890
+üzerinde hareket edebileceğiniz bir şey.
+
+238
+00:10:54,890 --> 00:10:56,780
+Ürünüm hakkında ne düşünüyorsunuz,
+
+239
+00:10:56,780 --> 00:10:58,595
+yönlendirmeniz gereken bir soru değil.
+
+240
+00:10:58,595 --> 00:11:00,175
+Daha kötü olan tek şey
+
+241
+00:11:00,175 --> 00:11:03,325
+, ürünüm hakkında ne düşünüyorsun anne?
+
+242
+00:11:05,350 --> 00:11:06,700
+Toplantının veya röportajın amacını açıklayarak başlayın,
+
+243
+00:11:06,700 --> 00:11:08,680
+ve
+
+244
+00:11:08,680 --> 00:11:10,990
+ilgilendiğiniz sorunu tanımlamak için kendi kelimelerini kullanmalarını isteyin.
+
+245
+00:11:12,310 --> 00:11:14,740
+Düşünmediğiniz ilgili bir sorun olduğunu öğrenebilirsiniz.
+
+246
+00:11:14,740 --> 00:11:18,205
+İşte bazı açık uçlu soruların bazı örnekleri.
+
+247
+00:11:18,205 --> 00:11:21,295
+Sorun sizi veya işinizi nasıl etkiliyor?
+
+248
+00:11:21,295 --> 00:11:23,560
+Bu sorunun cevabı,
+
+249
+00:11:23,560 --> 00:11:25,945
+bir çözüm bulmayı ne kadar önemsedikleri
+
+250
+00:11:25,945 --> 00:11:28,585
+ve bunu çözmek için ne kadar ödemeye istekli olabilecekleri hakkında size çok şey söyleyebilir.
+
+251
+00:11:28,585 --> 00:11:31,825
+Ne sıklıkla veya ne zaman sorun yaşıyorsunuz?
+
+252
+00:11:31,825 --> 00:11:33,415
+Bu,
+
+253
+00:11:34,990 --> 00:11:36,940
+pazarlama kanallarınız aracılığıyla onlara ne zaman ve nerede ulaşmanız gerektiğine dair bir fikir verecektir, böylece
+
+254
+00:11:36,940 --> 00:11:39,790
+satın almaya hazır olduklarında onları yakalayabilirsiniz.
+
+255
+00:11:39,790 --> 00:11:41,980
+Bu çözümü
+
+256
+00:11:41,980 --> 00:11:43,570
+diğer potansiyel çözümlerle nasıl karşılaştırırsınız?
+
+257
+00:11:43,570 --> 00:11:45,610
+Bu, ürününüzü
+
+258
+00:11:46,870 --> 00:11:49,105
+rakiplerinizin ürünlerinden nasıl ayırt edebileceğiniz konusunda size iyi bir fikir verecektir.
+
+259
+00:11:49,105 --> 00:11:51,685
+Sorun ne kadar önemli?
+
+260
+00:11:51,685 --> 00:11:54,145
+Sorunun şirketinize maliyeti nedir
+
+261
+00:11:54,145 --> 00:11:57,160
+ve çözüm bulmak için ne kadar bütçe ayırdınız?
+
+262
+00:11:57,160 --> 00:11:58,510
+Bu sorular
+
+263
+00:11:58,510 --> 00:12:00,655
+fiyatlandırma kararları almaya başlamanıza yardımcı olacaktır.
+
+264
+00:12:02,650 --> 00:12:04,345
+Çözümün sizin için çalışması için hangi özellikler gereklidir?
+
+265
+00:12:04,345 --> 00:12:06,550
+Bunun cevabı, ne
+
+266
+00:12:06,550 --> 00:12:08,905
+yaptığınızı ve MVP'nizde ve
+
+267
+00:12:08,905 --> 00:12:12,005
+ürününüzün 1.0 sürümünde olması gerekmediğini belirlemenize yardımcı olacaktır.
+
+268
+00:12:14,490 --> 00:12:16,470
+Bu soruna nereden ve nasıl bir çözüm satın almayı beklersiniz?
+
+269
+00:12:16,470 --> 00:12:17,670
+Bu,
+
+270
+00:12:18,870 --> 00:12:20,565
+kullanmanız gereken satış kanallarını ve
+
+271
+00:12:20,565 --> 00:12:22,595
+en kabul edilebilir gelir modelini anlamanıza yardımcı olacaktır.
+
+272
+00:12:22,595 --> 00:12:25,645
+Satın alma kararına kimlerin dahil olması gerekir?
+
+273
+00:12:25,645 --> 00:12:27,340
+Bu size
+
+274
+00:12:27,340 --> 00:12:29,200
+satış sürecinizin ne kadar karmaşık olabileceğini
+
+275
+00:12:29,200 --> 00:12:32,650
+ve son kullanıcınızın gerçekten müşteriniz olup olmadığını söyleyecektir.
+
+276
+00:12:32,650 --> 00:12:34,810
+Sana başka ne sormalıydım?
+
+277
+00:12:34,810 --> 00:12:36,250
+Bu soru,
+
+278
+00:12:39,340 --> 00:12:41,140
+hem sorunlara hem de fırsatlara yol açabilecek, düşünmediğiniz bazı önemli konuları ortaya çıkarabilir.
+
+279
+00:12:41,140 --> 00:12:44,320
+Ayrıca bir sonraki röportajınızı planlamanıza yardımcı olacaktır.
+
+280
+00:12:46,480 --> 00:12:47,950
+Görüşmelerinizden en iyi şekilde nasıl yararlanabileceğinize dair bazı tavsiyeler.
+
+281
+00:12:47,950 --> 00:12:50,965
+İlk, yüz yüze, bire bir toplantılar en iyisidir.
+
+282
+00:12:50,965 --> 00:12:52,360
+Sanal toplantılar
+
+283
+00:12:52,360 --> 00:12:54,370
+hiç yoktan iyidir ve hepimiz şimdi onları nasıl yapacağımızı biliyoruz.
+
+284
+00:12:54,370 --> 00:12:56,170
+Yine de,
+
+285
+00:12:56,170 --> 00:12:58,945
+müşterilerin vücut dilini web kameraları aracılığıyla okumak zor.
+
+286
+00:12:58,945 --> 00:13:01,390
+Grup toplantıları sorun olabilir.
+
+287
+00:13:01,390 --> 00:13:04,120
+Bir kişinin
+
+288
+00:13:04,120 --> 00:13:05,830
+sohbete hükmetmesini çok kolaylaştırırken, diğer herkes başını
+
+289
+00:13:05,830 --> 00:13:08,065
+sallar ve liderin söylediklerine katılırlar.
+
+290
+00:13:08,065 --> 00:13:10,630
+Bu, özellikle grup
+
+291
+00:13:10,630 --> 00:13:13,585
+aynı şirkette çalışan kişileri içeriyorsa ve bunlardan biri patron ise geçerlidir.
+
+292
+00:13:13,585 --> 00:13:16,150
+Açık uçlu sorular sorun ve
+
+293
+00:13:16,150 --> 00:13:18,445
+deneyimleriyle ilgili hikayeler paylaşmalarını isteyin.
+
+294
+00:13:18,445 --> 00:13:20,200
+Cevapları size
+
+295
+00:13:21,760 --> 00:13:24,205
+hızlı bir evet veya hayır ile elde edebileceğinizden daha fazla bilgi sağlayacaktır..
+
+296
+00:13:24,205 --> 00:13:27,265
+Dikkatlice dinleyin ve vücut dilini gözlemleyin.
+
+297
+00:13:27,265 --> 00:13:29,020
+Mümkünse,
+
+298
+00:13:31,990 --> 00:13:34,765
+müşteri ile etkileşiminize odaklanabilmeniz için yanınızda birinin not alması yararlı olabilir.
+
+299
+00:13:34,765 --> 00:13:38,170
+Unutmayın ki müşteri keşfi satış değildir.
+
+300
+00:13:38,170 --> 00:13:40,000
+Çözümünüzü çok
+
+301
+00:13:40,000 --> 00:13:43,445
+erken açıklamayın ve toplantıyı bir satış konuşmasına dönüştürmeyin.
+
+302
+00:13:43,445 --> 00:13:45,675
+Toplantının sonunda,
+
+303
+00:13:47,760 --> 00:13:50,550
+henüz sormadığınız paylaşmak istedikleri başka bir şey olup olmadığını sormayı unutmayın
+
+304
+00:13:50,550 --> 00:13:53,390
+ve sizi başka birine yönlendirmelerini sağlayıp sağlayamayacağınızı görün.
+
+305
+00:13:55,420 --> 00:13:57,835
+Minimum uygulanabilir ürününüz veya MVP'niz hakkında birkaç söz söylemek istiyorum.
+
+306
+00:13:57,835 --> 00:13:59,110
+Daha önce de belirttiğim gibi,
+
+307
+00:14:01,240 --> 00:14:03,445
+teslim edebileceğiniz ürün veya hizmetin en basit ve en temel sürümüdür.
+
+308
+00:14:03,445 --> 00:14:07,090
+Amacı, müşterilere yeterli değeri göstermektir,
+
+309
+00:14:07,090 --> 00:14:08,680
+böylece onu kullanıp
+
+310
+00:14:08,680 --> 00:14:10,975
+kullanmayacaklarına karar verebilir ve umarım bunun için ödeme yapabilirler.
+
+311
+00:14:14,950 --> 00:14:17,185
+Gelecekteki ürünlerinizin geliştirilmesinde size rehberlik etmesi için müşterilerden erken geri bildirim almanın bir yoludur.
+
+312
+00:14:17,185 --> 00:14:19,270
+Belki de bir ürün olmayabilir.
+
+313
+00:14:20,530 --> 00:14:22,120
+Dropbox için minimum geçerli ürün, insanların
+
+314
+00:14:22,120 --> 00:14:23,500
+izleyebileceği bir video ve ilgilendiklerini
+
+315
+00:14:23,500 --> 00:14:25,795
+söylemek için tıklayabilecekleri bir düğmeydi.
+
+316
+00:14:25,795 --> 00:14:29,050
+Yine,
+
+317
+00:14:29,050 --> 00:14:31,870
+gerçekten ihtiyaç duydukları çözümü anlayana kadar çözümünüzü sunmayın.
+
+318
+00:14:31,870 --> 00:14:33,820
+Yine de bu noktaya geldiğinizde,
+
+319
+00:14:38,500 --> 00:14:41,260
+oluşturduğunuz çözümü göstermek ve müşterilerin
+
+320
+00:14:41,260 --> 00:14:44,695
+kendileri için neyin işe yarayıp neyin yaramadığı konusunda geri bildirim sağlamasını sağlamak için müşteri keşfi sırasında MVP'nizi kullanmak değerli olabilir.
+
+321
+00:14:44,695 --> 00:14:47,679
+Bir müşteri MVP'nizle etkileşime girmeye başladığında,
+
+322
+00:14:49,390 --> 00:14:51,760
+odaklarını sorunun kendisine geri döndürmelerini sağlamak zor olabilir.
+
+323
+00:14:51,760 --> 00:14:53,830
+Müşteriye
+
+324
+00:14:53,830 --> 00:14:55,495
+dürüst geri bildirim vermelerini istediğinizi söyleyin.
+
+325
+00:14:55,495 --> 00:14:57,475
+Kibar olmalarına gerek yok. Size
+
+326
+00:14:57,475 --> 00:15:00,145
+ürününüzü beğendiklerini söylerlerse,
+
+327
+00:15:00,145 --> 00:15:02,335
+sadece satın almaya istekli olduklarını varsaymayın.
+
+328
+00:15:02,335 --> 00:15:04,150
+Bir
+
+329
+00:15:04,150 --> 00:15:06,310
+ürünü beğenmek ve bunun için ödeme yapmaya istekli olmak arasında büyük bir fark vardır.
+
+330
+00:15:06,310 --> 00:15:08,200
+Ancak
+
+331
+00:15:08,200 --> 00:15:10,030
+çözümünüzün ihtiyaçlarını karşılayacağından oldukça emin olduktan sonra,
+
+332
+00:15:11,380 --> 00:15:12,940
+ödemek isteyecekleri bir şey olup olmadığını sormalısınız.
+
+333
+00:15:12,940 --> 00:15:16,480
+Hayır derlerse, neden olmadığını anladığınızdan emin olun.
+
+334
+00:15:16,480 --> 00:15:19,150
+Evet derlerse, hala işiniz bitmedi,
+
+335
+00:15:20,950 --> 00:15:23,110
+satın alma işleminin onaylanması için hangi süreçten geçmeleri
+
+336
+00:15:23,110 --> 00:15:25,914
+gerektiğini, hangi fiyatlandırma ve gelir modelinin kabul edilebilir olacağını
+
+337
+00:15:25,914 --> 00:15:29,120
+ve hangi kanalların onlar için anlamlı olacağını sormanız gerekir.
+
+338
+00:15:29,120 --> 00:15:31,515
+Birkaç
+
+339
+00:15:32,820 --> 00:15:34,065
+müşteriyle konuştuktan sonra, aldığınız cevaplarda bazı kalıpları tespit edeceksiniz.
+
+340
+00:15:34,065 --> 00:15:36,570
+Bu iyi. Umduğun şey bu.
+
+341
+00:15:37,980 --> 00:15:41,195
+Sağlam bir sonuç çıkarmak için yeterli müşteriyle konuştuğunuzdan emin olun.
+
+342
+00:15:41,195 --> 00:15:44,395
+En az 5-10 müşteriyle görüşmeyi deneyin,
+
+343
+00:15:44,395 --> 00:15:45,955
+sonra öğrendiklerinizi değerlendirin. Bir fikir birliğine varıp
+
+344
+00:15:47,770 --> 00:15:49,570
+ulaşmadığınızı görmek için ölçülebilir metrikler kullanın.
+
+345
+00:15:49,570 --> 00:15:51,940
+Konuştuğunuz kişilerin açık çoğunluğu
+
+346
+00:15:51,940 --> 00:15:54,294
+ana varsayımlarınızdan birini onaylıyorsa,
+
+347
+00:15:54,294 --> 00:15:57,280
+bunu doğru olarak işaretleyin ve başkalarını test etmeye başlayın.
+
+348
+00:15:57,280 --> 00:15:58,870
+Açık bir çoğunluk
+
+349
+00:15:58,870 --> 00:16:00,669
+varsayımlarınızdan birini çürütüyorsa, devam
+
+350
+00:16:02,530 --> 00:16:04,765
+etmeden önce modelinizde hangi değişiklikleri yapmanız gerektiğini kendinize sorun.
+
+351
+00:16:04,765 --> 00:16:06,535
+Ortada bir yerdeyseniz,
+
+352
+00:16:06,535 --> 00:16:08,170
+sorularınızı
+
+353
+00:16:08,170 --> 00:16:11,275
+öğrendiklerinizle hassaslaştırın ve 5-10 daha fazla müşteriyle konuşun.
+
+354
+00:16:11,275 --> 00:16:14,110
+Bir süredir müşterilerle görüştükten sonra,
+
+355
+00:16:15,895 --> 00:16:18,070
+erken benimseyenlerinizin kim olacağını sıfırlamaya başlayabilmelisiniz.
+
+356
+00:16:20,290 --> 00:16:22,480
+Konuştuğunuz kişilerin yarısından fazlasının potansiyel erken benimseyenler
+
+357
+00:16:22,480 --> 00:16:24,460
+olduğunu gördüğünüzde, doğru yolda olduğunuzu bileceksiniz.
+
+358
+00:16:26,080 --> 00:16:29,365
+Bu noktaya gelmeden önce muhtemelen en az 20 veya 30 müşteriyle görüşme yapacaksınız.
+
+359
+00:16:29,365 --> 00:16:32,230
+İşte
+
+360
+00:16:33,790 --> 00:16:35,440
+müşteri keşif görüşmelerinizden nasıl iyi sonuçlar alacağınızı daha iyi anlamanıza yardımcı olmak için önerdiğim bir kitap.
+
+361
+00:16:35,440 --> 00:16:38,620
+Gift Constable tarafından İnsanlarla Konuşmak denir.
+
+362
+00:16:38,620 --> 00:16:40,720
+Erken benimseyen müşteriler bir
+
+363
+00:16:40,720 --> 00:16:43,760
+sonraki dersimizde odak noktası olacak.

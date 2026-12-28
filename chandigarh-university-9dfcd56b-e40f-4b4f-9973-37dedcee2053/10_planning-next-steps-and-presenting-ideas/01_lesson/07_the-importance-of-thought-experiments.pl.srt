@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,207
+W myśleniu opartym na hipotezach
+
+2
+00:00:04,207 --> 00:00:08,871
+istnieją dwa rodzaje eksperymentów.
+
+3
+00:00:08,871 --> 00:00:13,978
+Eksperymenty terenowe, które pozwalają nam generować nowe dane, które
+
+4
+00:00:13,978 --> 00:00:19,019
+wcześniej nie istniały oraz eksperymenty myślowe, w których wykorzystujemy dane, które już istnieją.
+
+5
+00:00:19,019 --> 00:00:23,997
+W tym filmie chcę porozmawiać o przeprowadzaniu eksperymentów myślowych.
+
+6
+00:00:23,997 --> 00:00:26,233
+Dla osób spoza nauki
+
+7
+00:00:26,233 --> 00:00:32,352
+koncepcja wykorzystywania eksperymentów myślowych do podejmowania decyzji może wydawać się dość obca.
+
+8
+00:00:32,352 --> 00:00:36,896
+Ale jest to podstawowa umiejętność, której będziesz potrzebować do
+
+9
+00:00:36,896 --> 00:00:40,381
+podejmowania decyzji w warunkach niepewności.
+
+10
+00:00:40,381 --> 00:00:45,099
+Na przykład wiemy, że jest to preferowany tryb myślenia używany przez
+
+11
+00:00:45,099 --> 00:00:48,764
+konsultantów strategii w ich codziennej pracy.
+
+12
+00:00:48,764 --> 00:00:52,808
+W środowiskach o znaczących trwających zmianach
+
+13
+00:00:52,808 --> 00:00:56,666
+odpowiedź na niewłaściwe pytanie jest dużym problemem.
+
+14
+00:00:56,666 --> 00:01:01,417
+I często nie wiemy, jakie są najlepsze alternatywne rozwiązania, kiedy
+
+15
+00:01:01,417 --> 00:01:02,774
+zaczynamy proces.
+
+16
+00:01:02,774 --> 00:01:07,626
+Z powodu tego tradycyjnego podejścia do podejmowania decyzji,
+
+17
+00:01:07,626 --> 00:01:11,701
+w którym najpierw dokładnie definiujemy jeden problem,
+
+18
+00:01:11,701 --> 00:01:16,554
+opracowujemy kompleksową gamę alternatywnych rozwiązań, a
+
+19
+00:01:16,554 --> 00:01:22,586
+następnie wybieramy rzekomo jeden optymalny, po prostu nie działa zbyt dobrze.
+
+20
+00:01:22,586 --> 00:01:27,460
+W takich okolicznościach podejście oparte na hipotezach działa znacznie
+
+21
+00:01:27,460 --> 00:01:32,256
+lepiej, ponieważ rozwiązuje problem w sposób iteracyjny.
+
+22
+00:01:32,256 --> 00:01:36,942
+Oznacza to, że wybieramy tylko jedno obiecujące hipotetyczne
+
+23
+00:01:36,942 --> 00:01:41,412
+rozwiązanie na wczesnym etapie procesu, a następnie wychodzimy i
+
+24
+00:01:41,412 --> 00:01:45,790
+uzyskujemy dane, aby sprawdzić, czy nasze dane to potwierdzają, czy odrzucają.
+
+25
+00:01:45,790 --> 00:01:50,749
+To oczywiście tylko opis metody naukowej, której większość z
+
+26
+00:01:50,749 --> 00:01:53,122
+nas nauczyła się w szkole podstawowej.
+
+27
+00:01:53,122 --> 00:01:57,432
+Metoda, która koncentruje się najpierw na twórczym generowaniu
+
+28
+00:01:57,432 --> 00:02:02,553
+alternatywnych hipotez, a następnie na ich późniejszej walidacji lub
+
+29
+00:02:02,553 --> 00:02:05,180
+obaleniu za pomocą danych.
+
+30
+00:02:05,180 --> 00:02:10,133
+Eksperymenty myślowe wymagają od nas bardzo dokładnego
+
+31
+00:02:10,133 --> 00:02:13,786
+rozważenia naszej definicji pytania, na które chcemy odpowiedzieć.
+
+32
+00:02:13,786 --> 00:02:17,988
+Następnie skonstruuj szereg konkretnych testowalnych i możliwych do
+
+33
+00:02:17,988 --> 00:02:22,102
+działania potencjalnych odpowiedzi na to pytanie.
+
+34
+00:02:22,102 --> 00:02:27,286
+A potem wreszcie przetestować tę tablicę, zbierając dane, aby określić
+
+35
+00:02:27,286 --> 00:02:31,630
+, która z odpowiedzi najlepiej wyjaśnia sytuację.
+
+36
+00:02:31,630 --> 00:02:36,944
+Jest to proces iteracji i uczenia się, w którym zarówno
+
+37
+00:02:36,944 --> 00:02:42,090
+definicja problemu, jak i rozwiązanie nie są starannie podzielone.
+
+38
+00:02:42,090 --> 00:02:47,857
+Proces testowania stwarza raczej możliwości zmiany kształtu i wyostrzenia
+
+39
+00:02:47,857 --> 00:02:53,463
+definicji problemu, a także do udoskonalania naszych hipotez na miarę.

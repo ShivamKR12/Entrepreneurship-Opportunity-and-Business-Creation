@@ -1,0 +1,319 @@
+1
+00:00:06,500 --> 00:00:10,380
+In diesem Video lernen Sie, wie Sie
+
+2
+00:00:10,380 --> 00:00:12,840
+eine Entscheidungsmatrix verwenden, um
+
+3
+00:00:12,840 --> 00:00:16,740
+die vielversprechendste Idee für Ihr Kursprojekt auszuwählen.
+
+4
+00:00:16,740 --> 00:00:19,560
+Für diese Sitzung benötigen Sie eine Kopie von
+
+5
+00:00:19,560 --> 00:00:23,340
+einer Entscheidungsmatrix, mit der Sie in Echtzeit arbeiten können.
+
+6
+00:00:23,340 --> 00:00:24,840
+Also, hier ist Schritt eins.
+
+7
+00:00:24,840 --> 00:00:28,350
+Listen Sie alle Optionen auf, die Sie im Kopf haben,
+
+8
+00:00:28,350 --> 00:00:32,130
+als die Straßenbeschriftungen in der ersten Spalte der Tabelle.
+
+9
+00:00:32,130 --> 00:00:35,520
+Als nächstes listen Sie die Faktoren auf, die Sie
+
+10
+00:00:35,520 --> 00:00:38,385
+berücksichtigen müssen, als die Spaltenüberschriften
+
+11
+00:00:38,385 --> 00:00:41,640
+oben in Ihrer Tabelle.
+
+12
+00:00:41,640 --> 00:00:45,709
+Bei diesen Faktoren könnte es sich um Blockchain-Designprinzipien handeln,
+
+13
+00:00:45,709 --> 00:00:49,115
+wie Integrität oder Vertrauenswürdigkeit.
+
+14
+00:00:49,115 --> 00:00:51,620
+Andere Faktoren könnten verteilte
+
+15
+00:00:51,620 --> 00:00:54,990
+Macht, abgestimmte Anreize, Sicherheit,
+
+16
+00:00:54,990 --> 00:00:57,860
+Privatsphäre von Einzelpersonen, Wahrung
+
+17
+00:00:57,860 --> 00:01:01,220
+von Eigentumsrechten oder Inklusivität sein.
+
+18
+00:01:01,220 --> 00:01:04,220
+Oder es könnten typischere technische Faktoren sein,
+
+19
+00:01:04,220 --> 00:01:09,810
+wie Skalierbarkeit, Latenz, Energieverbrauch, Größe,
+
+20
+00:01:09,810 --> 00:01:12,105
+Größe der installierten Basis,
+
+21
+00:01:12,105 --> 00:01:16,889
+Transaktionsgebühren, Interoperabilität, Open-Source-Protokolle,
+
+22
+00:01:16,889 --> 00:01:22,590
+private gegenüber genehmigten Netzwerken und so weiter.
+
+23
+00:01:22,590 --> 00:01:26,535
+Okay, gut. Jetzt kommt Schritt zwei.
+
+24
+00:01:26,535 --> 00:01:30,545
+Arbeiten Sie sich von Spalte zu Spalte Ihrer Tabelle vor.
+
+25
+00:01:30,545 --> 00:01:33,710
+Geben Sie jeder Option eine Punktzahl von null bis
+
+26
+00:01:33,710 --> 00:01:37,085
+fünf für jeden Faktor Ihrer Entscheidung.
+
+27
+00:01:37,085 --> 00:01:41,150
+Sagen wir, null ist schlecht und fünf ist ausgezeichnet.
+
+28
+00:01:41,150 --> 00:01:45,035
+Sie müssen nicht für jede Option eine andere Punktzahl vergeben.
+
+29
+00:01:45,035 --> 00:01:47,605
+Wir erstellen hier keine Rangliste der Optionen,
+
+30
+00:01:47,605 --> 00:01:50,285
+wir bewerten sie lediglich.
+
+31
+00:01:50,285 --> 00:01:52,790
+Wenn also alle Ihre Optionen,
+
+32
+00:01:52,790 --> 00:01:55,580
+sagen wir mal, bei einem bestimmten Faktor gut sind,
+
+33
+00:01:55,580 --> 00:02:00,125
+dann ist es in Ordnung, ihnen eine Punktzahl von, sagen wir, drei zu geben.
+
+34
+00:02:00,125 --> 00:02:02,170
+Kommen wir nun zu Schritt drei.
+
+35
+00:02:02,170 --> 00:02:03,770
+Hier werden Sie
+
+36
+00:02:03,770 --> 00:02:05,990
+die relative Wichtigkeit aller
+
+37
+00:02:05,990 --> 00:02:08,855
+Faktoren für Ihre Entscheidung herausarbeiten.
+
+38
+00:02:08,855 --> 00:02:11,330
+So wie einige Faktoren für Ihre Zielgruppe wichtiger sind als
+
+39
+00:02:11,330 --> 00:02:14,285
+andere.
+
+40
+00:02:14,285 --> 00:02:16,410
+Markieren Sie diese als Zahlen,
+
+41
+00:02:16,410 --> 00:02:18,415
+von null bis fünf,
+
+42
+00:02:18,415 --> 00:02:21,050
+wobei null bedeutet, dass der Faktor für Ihre endgültige Entscheidung nicht
+
+43
+00:02:21,050 --> 00:02:23,810
+wichtig ist,
+
+44
+00:02:23,810 --> 00:02:28,340
+und fünf bedeutet, dass er von entscheidender Bedeutung ist, ein Muss.
+
+45
+00:02:28,340 --> 00:02:31,895
+Sie können die Faktoren gleich gewichten.
+
+46
+00:02:31,895 --> 00:02:34,610
+Auch hier geht es nicht um eine Rangfolge.
+
+47
+00:02:34,610 --> 00:02:37,880
+So können zum Beispiel die Faktoren Sicherheit und
+
+48
+00:02:37,880 --> 00:02:40,130
+Schutz der persönlichen Daten
+
+49
+00:02:40,130 --> 00:02:42,745
+beide für Ihre Zielgruppe wichtig sein,
+
+50
+00:02:42,745 --> 00:02:44,840
+die Transparenz der Aktivitäten
+
+51
+00:02:44,840 --> 00:02:48,515
+im Netzwerk jedoch nicht.
+
+52
+00:02:48,515 --> 00:02:52,610
+Okay, nun zu Schritt vier:
+
+53
+00:02:52,610 --> 00:02:56,720
+multiplizieren Sie jede Ihrer Bewertungen aus Schritt
+
+54
+00:02:56,720 --> 00:03:01,340
+zwei mit den in Schritt drei berechneten Werten
+
+55
+00:03:01,340 --> 00:03:06,160
+für das Produkt, der relativen Bedeutung der Faktoren.
+
+56
+00:03:06,160 --> 00:03:08,995
+So erhalten Sie gewichtete Bewertungen
+
+57
+00:03:08,995 --> 00:03:12,400
+für jede Meinung nach jedem Faktor.
+
+58
+00:03:12,400 --> 00:03:14,185
+Ich wiederhole es noch einmal:
+
+59
+00:03:14,185 --> 00:03:18,010
+multiplizieren Sie die Punktzahl für jede Option mit
+
+60
+00:03:18,010 --> 00:03:23,000
+der Punktzahl für jeden Entscheidungsfaktor innerhalb jedes Feldes.
+
+61
+00:03:23,000 --> 00:03:26,040
+Wir enden mit Schritt fünf.
+
+62
+00:03:26,040 --> 00:03:28,660
+Addieren Sie die gewichteten Punktzahlen
+
+63
+00:03:28,660 --> 00:03:32,350
+in den Zeilen für jede Ihrer Optionen.
+
+64
+00:03:32,350 --> 00:03:36,070
+Die Option mit der höchsten Punktzahl ist wahrscheinlich
+
+65
+00:03:36,070 --> 00:03:40,210
+Ihre beste Option.
+
+66
+00:03:40,210 --> 00:03:42,040
+Aber hier ein Profi-Tipp:
+
+67
+00:03:42,040 --> 00:03:43,720
+vielleicht sagt Ihnen Ihr Bauchgefühl
+
+68
+00:03:43,720 --> 00:03:47,075
+dass die Option mit der höchsten Punktzahl nicht wirklich die beste ist,
+
+69
+00:03:47,075 --> 00:03:51,080
+und das ist in Ordnung, denn dies war ein Prozess,
+
+70
+00:03:51,080 --> 00:03:55,580
+der Ihnen helfen soll, zu definieren, was wichtig ist und was nicht.
+
+71
+00:03:55,580 --> 00:03:59,840
+Denken Sie an die Punktzahlen, die Sie in jeder Zeile vergeben haben,
+
+72
+00:03:59,840 --> 00:04:02,810
+denken Sie an die Gewichtungen, die Sie jeder Spalte gegeben haben.
+
+73
+00:04:02,810 --> 00:04:05,750
+Ihr Bauchgefühl sagt Ihnen vielleicht, dass einige Faktoren wirklich
+
+74
+00:04:05,750 --> 00:04:08,920
+wichtiger für Sie sind, als Sie zunächst dachten.
+
+75
+00:04:08,920 --> 00:04:11,510
+Fragen Sie sich auch, ob eine Option mit
+
+76
+00:04:11,510 --> 00:04:16,025
+einer niedrigen Punktzahl bei einem Faktor wirklich auf Ihre Liste gehört.
+
+77
+00:04:16,025 --> 00:04:18,590
+Zusammenfassend lässt sich also sagen, dass die Entscheidungsmatrix
+
+78
+00:04:18,590 --> 00:04:21,860
+Ihnen hilft, sich zwischen mehreren Optionen zu entscheiden, bei denen
+
+79
+00:04:21,860 --> 00:04:25,880
+Sie mehrere verschiedene Faktoren abwägen müssen.
+
+80
+00:04:25,880 --> 00:04:31,050
+Haben Sie Fragen? Gehen Sie ins Diskussionsforum, dort können Sie reden.

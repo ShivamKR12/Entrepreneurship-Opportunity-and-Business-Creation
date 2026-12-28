@@ -1,0 +1,583 @@
+1
+00:00:00,500 --> 00:00:05,000
+Bienvenue et merci de vous être inscrit au Business Model Canvas, un outil pour
+
+2
+00:00:05,000 --> 00:00:07,490
+les entrepreneurs et les innovateurs.
+
+3
+00:00:07,490 --> 00:00:09,300
+Ici encore, Dan Studs.
+
+4
+00:00:09,300 --> 00:00:11,870
+Nous nous sommes rencontrés dans la vidéo d'introduction.
+
+5
+00:00:11,870 --> 00:00:15,120
+J'ai eu le plaisir et le privilège d'être l'instructeur principal.
+
+6
+00:00:16,280 --> 00:00:19,670
+Comme nous en avons discuté, ce programme est un cours corsera.
+
+7
+00:00:19,670 --> 00:00:21,900
+Il s'agit d'un cours d'apprentissage par projet.
+
+8
+00:00:21,900 --> 00:00:26,850
+Cela signifie qu'ensemble, nous allons à la fois apprendre et faire.
+
+9
+00:00:26,850 --> 00:00:27,580
+Mettons-nous donc au travail.
+
+10
+00:00:30,700 --> 00:00:34,320
+Le point de départ de toute bonne discussion sur le développement d'un modèle d'entreprise est
+
+11
+00:00:34,320 --> 00:00:37,389
+d'avoir une compréhension commune de ce qu'est un modèle d'entreprise.
+
+12
+00:00:38,610 --> 00:00:42,880
+Alex Osterwalder et Yves Pigneur, auteurs du livre à succès
+
+13
+00:00:42,880 --> 00:00:47,800
+the Business Model Generation, définissent un modèle d'entreprise comme la logique
+
+14
+00:00:47,800 --> 00:00:52,450
+de la façon dont une organisation crée, fournit et capture de la valeur.
+
+15
+00:00:52,450 --> 00:00:54,920
+Laissez-moi répéter cela.
+
+16
+00:00:54,920 --> 00:00:59,810
+Un modèle d'entreprise est la logique de la façon dont une organisation crée,
+
+17
+00:00:59,810 --> 00:01:01,550
+fournit et capture de la valeur.
+
+18
+00:01:04,730 --> 00:01:08,750
+Alex et Yves pensent qu'un modèle d'entreprise peut être décrit au mieux par neuf
+
+19
+00:01:08,750 --> 00:01:11,660
+éléments de base qui montrent
+
+20
+00:01:11,660 --> 00:01:15,940
+la logique de la façon dont une entreprise a l'intention de gagner des clients et de faire de l'argent.
+
+21
+00:01:15,940 --> 00:01:19,520
+C'est pourquoi ils ont inventé le canevas de modèle d'entreprise.
+
+22
+00:01:20,550 --> 00:01:26,230
+Dans ce module, nous commencerons par une vue d'ensemble du programme et des produits livrables du projet.
+
+23
+00:01:26,230 --> 00:01:29,810
+Nous parlerons ensuite brièvement des neuf éléments de base, et
+
+24
+00:01:29,810 --> 00:01:32,870
+nous terminerons par une explication de vos tâches d'application.
+
+25
+00:01:35,170 --> 00:01:37,760
+Commençons donc avec la fin en tête.
+
+26
+00:01:37,760 --> 00:01:40,510
+Parlons des livrables du projet.
+
+27
+00:01:40,510 --> 00:01:45,230
+À la fin de ce programme, vous aurez les connaissances et les compétences nécessaires pour compléter un canevas de modèle d'affaires d'une page
+
+28
+00:01:45,230 --> 00:01:50,260
+, ce qui est une exigence de ce programme Coursera.
+
+29
+00:01:51,280 --> 00:01:57,660
+Et aussi, une présentation vidéo de dix minutes qui explique votre nouveau modèle d'entreprise.
+
+30
+00:01:57,660 --> 00:02:01,680
+Ce deuxième livrable du projet est facultatif, mais fortement recommandé.
+
+31
+00:02:01,680 --> 00:02:04,940
+Et nous parlerons de ces livrables plus en détail tout au long du programme.
+
+32
+00:02:08,720 --> 00:02:13,700
+Ensuite, regardons le processus que nous utiliserons pour obtenir les livrables du projet.
+
+33
+00:02:15,170 --> 00:02:18,110
+Avant même de commencer l'étape 1,
+
+34
+00:02:18,110 --> 00:02:21,750
+nous devrons identifier le défi que nous voulons résoudre ou aborder.
+
+35
+00:02:23,070 --> 00:02:27,880
+Avec ce défi en tête, l'étape 1 consistera à sélectionner l'idée
+
+36
+00:02:27,880 --> 00:02:31,460
+qui a le plus de chances d'aborder le défi ou de résoudre le problème.
+
+37
+00:02:31,460 --> 00:02:35,550
+Mais l'objectif de ce programme est d'utiliser notre expérience et
+
+38
+00:02:35,550 --> 00:02:37,110
+notre intuition pour sélectionner l'idée.
+
+39
+00:02:38,250 --> 00:02:41,340
+Et n'oubliez pas qu'il y aura des centaines ou
+
+40
+00:02:41,340 --> 00:02:44,510
+des milliers de personnes qui participeront à ce programme.
+
+41
+00:02:44,510 --> 00:02:46,990
+Si vous voulez garder votre idée confidentielle,
+
+42
+00:02:46,990 --> 00:02:51,970
+vous pouvez choisir une idée pratique à utiliser pendant le cours.
+
+43
+00:02:51,970 --> 00:02:52,870
+Nous vous laissons décider.
+
+44
+00:02:54,608 --> 00:02:57,746
+À l'étape 2, nous construirons ensemble le modèle,
+
+45
+00:02:57,746 --> 00:03:03,630
+en nous inspirant du modèle d'entreprise et de ses neuf éléments constitutifs.
+
+46
+00:03:03,630 --> 00:03:09,100
+Comme nous l'avons déjà mentionné, il s'agit du principal produit livrable de votre projet.
+
+47
+00:03:09,100 --> 00:03:13,590
+Enfin, à l'étape 3, nous utiliserons le modèle d'entreprise pour
+
+48
+00:03:13,590 --> 00:03:18,180
+expliquer pourquoi notre idée est importante.
+
+49
+00:03:18,180 --> 00:03:20,790
+Comment l'idée sera mise en œuvre.
+
+50
+00:03:20,790 --> 00:03:26,750
+Et de quelles ressources nous aurons besoin pour transformer notre nouvelle idée en une entreprise rentable.
+
+51
+00:03:29,350 --> 00:03:31,930
+D'accord, soulignons brièvement les neuf éléments constitutifs.
+
+52
+00:03:36,050 --> 00:03:41,200
+Les experts en modèles d'entreprise recommandent de commencer par les segments de clientèle.
+
+53
+00:03:41,200 --> 00:03:45,220
+Ensemble, nous allons donc identifier et lever les segments de clientèle.
+
+54
+00:03:45,220 --> 00:03:48,710
+En règle générale, il y a entre cinq et sept segments.
+
+55
+00:03:48,710 --> 00:03:50,750
+Toutefois, pour les besoins de ce programme,
+
+56
+00:03:50,750 --> 00:03:53,930
+je vous recommande de ne choisir qu'un seul segment de clientèle.
+
+57
+00:03:53,930 --> 00:03:56,450
+Nous l'utiliserons pour le projet de canevas de modèle d'entreprise.
+
+58
+00:03:58,160 --> 00:04:01,720
+Deuxième bloc de construction, les propositions de valeur.
+
+59
+00:04:01,720 --> 00:04:05,220
+Il est préférable de compléter ce bloc de construction en premier.
+
+60
+00:04:05,220 --> 00:04:09,180
+Nous devons déterminer quelle valeur nous pouvons créer pour offrir
+
+61
+00:04:09,180 --> 00:04:12,590
+ce qui sera le plus important pour le segment de clientèle que nous avons choisi.
+
+62
+00:04:14,360 --> 00:04:15,670
+Canaux.
+
+63
+00:04:15,670 --> 00:04:18,560
+Nous devons déterminer comment nous communiquerons et
+
+64
+00:04:18,560 --> 00:04:21,469
+livrerons les propositions de valeur au segment de clientèle.
+
+65
+00:04:24,050 --> 00:04:27,980
+Bloc de construction numéro 4, relations avec les clients.
+
+66
+00:04:27,980 --> 00:04:29,750
+Ces relations sont cruciales.
+
+67
+00:04:29,750 --> 00:04:33,480
+Comment pouvons-nous construire au mieux des relations authentiques avec les clients et
+
+68
+00:04:33,480 --> 00:04:37,020
+les partenaires stratégiques qui conduisent à une confiance et une loyauté profondes.
+
+69
+00:04:39,200 --> 00:04:41,270
+Flux de revenus.
+
+70
+00:04:41,270 --> 00:04:45,560
+C'est ce que l'on entend par la capture de la valeur que nous créons et fournissons.
+
+71
+00:04:45,560 --> 00:04:48,460
+Comment pouvons-nous gagner un montant raisonnable pour nos efforts ?
+
+72
+00:04:50,040 --> 00:04:52,830
+Bloc de construction numéro 6, ressources clés.
+
+73
+00:04:53,830 --> 00:04:57,010
+Ce bloc de construction se concentre sur les actifs dont nous aurons besoin
+
+74
+00:04:57,010 --> 00:04:59,880
+pour délivrer les propositions de valeur.
+
+75
+00:04:59,880 --> 00:05:03,300
+Les ressources clés se répartissent généralement en quatre catégories :
+
+76
+00:05:03,300 --> 00:05:07,099
+ressources physiques, humaines, intellectuelles et financières.
+
+77
+00:05:09,810 --> 00:05:12,200
+Viennent ensuite les activités clés.
+
+78
+00:05:12,200 --> 00:05:17,680
+Il s'agit des actions les plus importantes que l'entreprise entreprend pour fonctionner avec succès.
+
+79
+00:05:17,680 --> 00:05:21,900
+Les activités comprennent généralement les opérations, la production, les ventes et
+
+80
+00:05:21,900 --> 00:05:24,340
+le marketing, ainsi que l'administration financière.
+
+81
+00:05:28,480 --> 00:05:30,240
+Les partenariats clés.
+
+82
+00:05:30,240 --> 00:05:33,030
+Cet élément est très important.
+
+83
+00:05:33,030 --> 00:05:38,270
+Les partenariats sont devenus, à bien des égards, la pierre angulaire de la plupart des modèles d'entreprise.
+
+84
+00:05:38,270 --> 00:05:42,059
+Les partenariats comprennent généralement des alliances stratégiques entre des entreprises non concurrentes,
+
+85
+00:05:43,090 --> 00:05:48,420
+des coentreprises ou, plus récemment, la co-création de valeur avec vos clients.
+
+86
+00:05:51,010 --> 00:05:54,900
+Enfin, et ce n'est certainement pas le moins important, la structure des coûts.
+
+87
+00:05:54,900 --> 00:05:59,190
+Nous devrons identifier tous les coûts liés à la création et à
+
+88
+00:05:59,190 --> 00:06:03,880
+la proposition de valeur pour le client que nous promettons dans notre modèle d'entreprise.
+
+89
+00:06:06,793 --> 00:06:11,641
+Bon, parlons maintenant des travaux que vous devrez réaliser dans le cadre
+
+90
+00:06:11,641 --> 00:06:12,921
+du module 1.
+
+91
+00:06:12,921 --> 00:06:17,710
+Tout d'abord, dans l'espace de discussion, vous devrez répondre à la question suivante :
+
+92
+00:06:17,710 --> 00:06:22,575
+quelle est la chose la plus importante que j'ai apprise en regardant la vidéo d'animation
+
+93
+00:06:22,575 --> 00:06:25,100
+de l'idée d'entreprise au modèle d'entreprise ?
+
+94
+00:06:26,140 --> 00:06:30,410
+Cette vidéo s'intitule From Business Idea to Business Model.
+
+95
+00:06:30,410 --> 00:06:36,850
+Cette vidéo, comme les autres de la série des six, a été produite par la société
+
+96
+00:06:36,850 --> 00:06:41,800
+et mise à notre disposition par l'intermédiaire de la fondation Copemen.
+
+97
+00:06:41,800 --> 00:06:44,650
+Vous avez peut-être déjà effectué ce travail.
+
+98
+00:06:44,650 --> 00:06:48,120
+Si ce n'est pas le cas, revenez en arrière, regardez cette vidéo et
+
+99
+00:06:48,120 --> 00:06:49,500
+répondez à la question "Qu'est-ce que j'ai appris ?
+
+100
+00:06:50,870 --> 00:06:57,110
+Ensuite, vous devrez vous attaquer à ce que j'appelle les exercices d'application.
+
+101
+00:06:57,110 --> 00:07:00,810
+L'exercice numéro 1 consiste à identifier votre défi.
+
+102
+00:07:00,810 --> 00:07:03,260
+Quel défi ou problème voulez-vous relever ?
+
+103
+00:07:04,390 --> 00:07:08,840
+Il est important de se rappeler que la recherche nous apprend
+
+104
+00:07:08,840 --> 00:07:11,460
+que les entrepreneurs et les innovateurs qui réussissent le mieux dans le monde
+
+105
+00:07:11,460 --> 00:07:16,870
+choisissent généralement un défi qui les passionne profondément.
+
+106
+00:07:16,870 --> 00:07:19,710
+Vous pouvez donc y réfléchir à ce stade, peut-être même
+
+107
+00:07:19,710 --> 00:07:24,180
+appuyer sur le bouton pause et réfléchir quelques minutes à ce en quoi vous croyez vraiment ?
+
+108
+00:07:24,180 --> 00:07:26,280
+Quel est le défi qui vous passionne vraiment ?
+
+109
+00:07:29,010 --> 00:07:31,310
+Une fois que vous avez terminé cette tâche, la deuxième tâche consiste à rédiger votre défi.
+
+110
+00:07:31,310 --> 00:07:35,260
+L'exercice numéro 2 consiste à rédiger l'énoncé du défi.
+
+111
+00:07:36,710 --> 00:07:42,130
+Votre responsabilité est de rédiger un énoncé succinct d'une phrase
+
+112
+00:07:42,130 --> 00:07:45,210
+qui vous guidera lors de l'élaboration du modèle d'entreprise.
+
+113
+00:07:46,540 --> 00:07:49,269
+Comme je l'ai déjà recommandé dans le cadre de ce cours.
+
+114
+00:07:50,410 --> 00:07:53,930
+Je vous recommande de formuler l'énoncé du défi sous la forme d'une question,
+
+115
+00:07:53,930 --> 00:07:54,950
+telle que comment pouvons-nous ?
+
+116
+00:07:54,950 --> 00:07:58,420
+Je vous donnerai un exemple dans la diapositive suivante.
+
+117
+00:08:00,490 --> 00:08:04,420
+L'exercice numéro 3 consiste à identifier votre idée ou
+
+118
+00:08:04,420 --> 00:08:05,500
+votre solution de prototypage.
+
+119
+00:08:05,500 --> 00:08:09,900
+Dans le cadre de ce cours, veuillez utiliser votre expérience et
+
+120
+00:08:09,900 --> 00:08:12,619
+votre intuition pour sélectionner une idée ou une solution préliminaire.
+
+121
+00:08:13,830 --> 00:08:17,970
+Cependant, comme le savent la plupart des entrepreneurs, dans le monde réel, vous passeriez
+
+122
+00:08:17,970 --> 00:08:22,750
+beaucoup de temps à faire un travail de découverte approfondi avant de choisir votre idée.
+
+123
+00:08:22,750 --> 00:08:24,220
+Mais pour les besoins de ce cours,
+
+124
+00:08:24,220 --> 00:08:26,630
+vous choisirez simplement une idée qui, selon vous, fonctionnera le mieux.
+
+125
+00:08:33,360 --> 00:08:37,855
+Puisque vous devez réaliser un projet dans le cadre de ce cours Coursera,
+
+126
+00:08:37,855 --> 00:08:41,340
+j'ai pensé qu'il serait juste que je réalise également un projet.
+
+127
+00:08:42,980 --> 00:08:46,190
+Comme je l'ai mentionné dans la vidéo d'introduction,
+
+128
+00:08:46,190 --> 00:08:51,210
+l'Université d'État de Kennesaw où je travaille compte 34 000 étudiants et
+
+129
+00:08:51,210 --> 00:08:54,470
+nous sommes l'une des universités à la croissance la plus rapide aux États-Unis.
+
+130
+00:08:56,350 --> 00:08:58,520
+Qu'est-ce qui nous passionne ?
+
+131
+00:08:58,520 --> 00:09:04,120
+Nous sommes passionnés par le fait de fournir aux étudiants des connaissances et des compétences pratiques prêtes à l'emploi.
+
+132
+00:09:04,120 --> 00:09:04,930
+Quel est notre défi ?
+
+133
+00:09:06,790 --> 00:09:07,720
+Quel est notre défi ?
+
+134
+00:09:08,980 --> 00:09:13,729
+Avec autant d'étudiants et un nombre limité de conseillers en planification de carrière sur le campus,
+
+135
+00:09:15,020 --> 00:09:20,190
+comment pouvons-nous aider efficacement 34 000 étudiants
+
+136
+00:09:20,190 --> 00:09:23,220
+chaque année à trouver l'emploi et la carrière de leurs rêves ?
+
+137
+00:09:26,420 --> 00:09:28,410
+Quelle est notre idée préliminaire ?
+
+138
+00:09:29,800 --> 00:09:34,990
+Nous sommes une équipe qui souhaite développer un programme de préparation à la carrière qui dispense
+
+139
+00:09:34,990 --> 00:09:40,190
+des connaissances et des compétences en matière de planification de carrière validées par la recherche, à l'aide d'une plateforme de gamification innovante
+
+140
+00:09:40,190 --> 00:09:46,070
+qui inclut également l'accès à des conseillers en orientation professionnelle.
+
+141
+00:09:46,070 --> 00:09:47,400
+C'est notre idée préliminaire.
+
+142
+00:09:49,960 --> 00:09:52,560
+Bon, maintenant c'est à vous de jouer.
+
+143
+00:09:52,560 --> 00:09:56,550
+Dans la section suivante, appelée examen par les pairs, votre tâche consiste à
+
+144
+00:09:56,550 --> 00:10:00,850
+rédiger votre déclaration de défi, et n'oubliez pas que dans le cadre de ce programme,
+
+145
+00:10:00,850 --> 00:10:03,440
+votre déclaration de défi sera disponible pour un examen par les pairs.
+
+146
+00:10:04,570 --> 00:10:09,235
+Alors bonne chance, et nous nous retrouverons au début du module 2.

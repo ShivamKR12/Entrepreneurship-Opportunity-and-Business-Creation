@@ -1,0 +1,451 @@
+1
+00:00:00,000 --> 00:00:03,900
+Il primo passo di questo percorso consiste nell'
+
+2
+00:00:03,900 --> 00:00:05,640
+identificare e articolare
+
+3
+00:00:05,640 --> 00:00:08,355
+i presupposti alla base del concetto.
+
+4
+00:00:08,355 --> 00:00:10,860
+In questo contesto, i test delle ipotesi
+
+5
+00:00:10,860 --> 00:00:12,585
+si concentrano sull'identificazione di quelli che
+
+6
+00:00:12,585 --> 00:00:16,770
+chiamiamo gli elementi determinanti dei vostri concetti.
+
+7
+00:00:16,770 --> 00:00:18,110
+Non è facile.
+
+8
+00:00:18,110 --> 00:00:21,435
+Si tratta di esaminare
+
+9
+00:00:21,435 --> 00:00:23,700
+a fondo le principali vulnerabilità.
+
+10
+00:00:25,740 --> 00:00:28,590
+Naturalmente, in quanto innovatori,
+
+11
+00:00:28,590 --> 00:00:32,235
+non vogliamo concentrarci sulle cattive notizie, ma
+
+12
+00:00:32,235 --> 00:00:34,530
+prima si scopre il difetto fatale in un nuovo concetto,
+
+13
+00:00:34,530 --> 00:00:36,920
+prima si può risolvere il problema con la
+
+14
+00:00:36,920 --> 00:00:39,335
+propria inventiva o passare a un concetto più promettente.
+
+15
+00:00:41,810 --> 00:00:43,700
+Cominciamo ad approfondire i
+
+16
+00:00:43,700 --> 00:00:46,985
+presupposti fondamentali da cui dipende il successo dell'idea da voi proposta.
+
+17
+00:00:46,985 --> 00:00:50,510
+A tal fine, abbiamo fornito un modello nel tuo manuale.
+
+18
+00:00:50,510 --> 00:00:52,405
+Diamo un'occhiata a questo adesso.
+
+19
+00:00:52,405 --> 00:00:53,990
+Nella colonna di sinistra,
+
+20
+00:00:53,990 --> 00:00:57,770
+vedrai che abbiamo identificato quattro test chiave che
+
+21
+00:00:57,770 --> 00:00:59,390
+ogni nuovo concetto valido
+
+22
+00:00:59,390 --> 00:01:02,425
+deve superare per avere successo.
+
+23
+00:01:02,425 --> 00:01:06,860
+Il primo e più importante, ovviamente, è il test utente.
+
+24
+00:01:06,860 --> 00:01:09,880
+Lo chiamiamo test del valore.
+
+25
+00:01:09,880 --> 00:01:12,500
+Queste sono le ipotesi che hai fatto sul motivo per cui
+
+26
+00:01:12,500 --> 00:01:15,275
+gli utenti vorranno questa nuova idea.
+
+27
+00:01:15,275 --> 00:01:18,785
+Esistono anche una serie di ipotesi sul motivo per cui
+
+28
+00:01:20,405 --> 00:01:22,990
+anche i partner di cui abbiamo bisogno troveranno valore nella tua nuova idea.
+
+29
+00:01:22,990 --> 00:01:25,010
+Riteniamo che la maggior parte delle idee,
+
+30
+00:01:25,010 --> 00:01:26,610
+quando sono nuove, non superano
+
+31
+00:01:26,610 --> 00:01:30,170
+il test del valore ed è per questo che è così importante
+
+32
+00:01:30,170 --> 00:01:32,270
+riflettere molto attentamente
+
+33
+00:01:32,270 --> 00:01:34,310
+sulle ipotesi che formulate sul
+
+34
+00:01:34,310 --> 00:01:36,035
+motivo per cui gli utenti vorranno
+
+35
+00:01:36,035 --> 00:01:39,325
+qualsiasi cosa meravigliosa che avete creato.
+
+36
+00:01:39,325 --> 00:01:43,950
+Ovviamente dobbiamo pensare anche all'esecuzione.
+
+37
+00:01:44,180 --> 00:01:46,730
+Per fornire effettivamente
+
+38
+00:01:46,730 --> 00:01:49,430
+il prodotto a questi utenti, che si
+
+39
+00:01:49,430 --> 00:01:51,350
+spera siano interessati, la vostra organizzazione
+
+40
+00:01:51,350 --> 00:01:53,230
+deve essere in grado di
+
+41
+00:01:53,230 --> 00:01:55,280
+produrlo, il che significa che deve essere
+
+42
+00:01:55,280 --> 00:01:57,380
+realizzabile nell'ambito delle funzionalità che
+
+43
+00:01:57,380 --> 00:02:01,640
+avete già sviluppato come organizzazione oppure dovrete
+
+44
+00:02:01,640 --> 00:02:04,340
+riflettere a fondo su chi sono
+
+45
+00:02:04,340 --> 00:02:06,290
+i partner che
+
+46
+00:02:06,290 --> 00:02:08,990
+vi aiuteranno a colmare le capacità mancanti.
+
+47
+00:02:08,990 --> 00:02:11,875
+Segue il test di scalabilità.
+
+48
+00:02:11,875 --> 00:02:14,690
+Uno dei nostri messaggi principali è
+
+49
+00:02:14,690 --> 00:02:16,810
+stato che grande non è bello e
+
+50
+00:02:16,810 --> 00:02:18,800
+che ha molto senso iniziare in
+
+51
+00:02:18,800 --> 00:02:22,115
+piccolo quando siamo alla ricerca di nuove idee imprenditoriali.
+
+52
+00:02:22,115 --> 00:02:24,259
+Ma solo perché iniziamo dalle
+
+53
+00:02:24,259 --> 00:02:27,160
+piccole cose non significa che vogliamo rimanere tali.
+
+54
+00:02:27,160 --> 00:02:30,215
+La maggior parte di voi lavora in grandi organizzazioni e
+
+55
+00:02:30,215 --> 00:02:33,620
+, affinché un'idea sia davvero interessante,
+
+56
+00:02:33,620 --> 00:02:35,720
+deve essere in grado di crescere fino a diventare
+
+57
+00:02:35,720 --> 00:02:38,675
+abbastanza grande da interessare l'organizzazione.
+
+58
+00:02:38,675 --> 00:02:41,240
+Ora, non ci preoccuperemo
+
+59
+00:02:41,240 --> 00:02:44,060
+molto di condurre test su scala a questo punto.
+
+60
+00:02:44,060 --> 00:02:46,425
+Ma vogliamo iniziare già da ora
+
+61
+00:02:46,425 --> 00:02:49,235
+a chiederci se
+
+62
+00:02:49,235 --> 00:02:54,220
+questa idea sia scalabile e, in caso contrario, cosa ci ostacola.
+
+63
+00:02:54,220 --> 00:02:56,600
+Infine, l'ultimo test che
+
+64
+00:02:56,600 --> 00:02:59,690
+abbiamo si chiama test di sostenibilità.
+
+65
+00:02:59,690 --> 00:03:02,420
+Questo test è particolarmente ovvio se stai realizzando
+
+66
+00:03:02,420 --> 00:03:04,490
+un progetto di crescita aziendale in cui è abbastanza
+
+67
+00:03:04,490 --> 00:03:06,860
+chiaro che esiste una serie di concorrenti
+
+68
+00:03:06,860 --> 00:03:10,240
+e dobbiamo proteggere il nostro vantaggio contro di loro. Le
+
+69
+00:03:10,240 --> 00:03:12,740
+idee facili da
+
+70
+00:03:12,740 --> 00:03:14,870
+copiare per i concorrenti o facili da
+
+71
+00:03:14,870 --> 00:03:17,570
+intralciare per i concorrenti non sono così
+
+72
+00:03:17,570 --> 00:03:21,605
+attraenti quanto quelle più difendibili.
+
+73
+00:03:21,605 --> 00:03:23,600
+Ma anche se lavori nel
+
+74
+00:03:23,600 --> 00:03:26,255
+settore sociale o stai facendo un progetto interno,
+
+75
+00:03:26,255 --> 00:03:28,520
+ti consiglio di dedicare un po' di tempo a
+
+76
+00:03:28,520 --> 00:03:30,920
+pensare al test di sostenibilità.
+
+77
+00:03:30,920 --> 00:03:33,500
+Perché ciò contro cui competete è
+
+78
+00:03:33,500 --> 00:03:37,280
+l'altro costo di opportunità associato al tempo delle persone.
+
+79
+00:03:37,280 --> 00:03:39,365
+Se stai introducendo un nuovo processo,
+
+80
+00:03:39,365 --> 00:03:42,170
+stai chiedendo alle persone di interrompere ciò che stanno facendo,
+
+81
+00:03:42,170 --> 00:03:44,450
+smettere di perseguire altre alternative
+
+82
+00:03:44,450 --> 00:03:46,400
+e impegnarsi a cambiare i
+
+83
+00:03:46,400 --> 00:03:49,660
+propri comportamenti per seguire il nuovo processo.
+
+84
+00:03:49,660 --> 00:03:53,950
+Il test di sostenibilità ti aiuta a riflettere su questo punto.
+
+85
+00:03:53,950 --> 00:03:56,840
+Insiste inoltre sulla necessità che pensiate
+
+86
+00:03:56,840 --> 00:03:59,000
+alla sostenibilità dei vostri finanziamenti,
+
+87
+00:03:59,000 --> 00:04:01,655
+indipendentemente dalla loro provenienza.
+
+88
+00:04:01,655 --> 00:04:04,850
+Una volta identificate le ipotesi chiave
+
+89
+00:04:04,850 --> 00:04:06,995
+che state formulando in ciascuna di queste categorie
+
+90
+00:04:06,995 --> 00:04:08,180
+, potete pensare a
+
+91
+00:04:08,180 --> 00:04:12,100
+quale approccio ai test abbia più senso.
+
+92
+00:04:12,100 --> 00:04:14,420
+È probabile che il value test
+
+93
+00:04:14,420 --> 00:04:16,160
+richieda alcune conversazioni con
+
+94
+00:04:16,160 --> 00:04:18,170
+gli utenti e alla fine anche
+
+95
+00:04:18,170 --> 00:04:21,340
+alcuni esperimenti reali.
+
+96
+00:04:21,340 --> 00:04:23,810
+D'altra parte, potreste avere
+
+97
+00:04:23,810 --> 00:04:25,850
+già a disposizione molti dati validi che vi confermano
+
+98
+00:04:25,850 --> 00:04:28,010
+che siete certi che le ipotesi alla base del test di
+
+99
+00:04:28,010 --> 00:04:30,910
+esecuzione siano vere.
+
+100
+00:04:30,910 --> 00:04:33,515
+Forse, però, se ci affidiamo ai partner, nell'
+
+101
+00:04:33,515 --> 00:04:35,300
+ambito dei test di esecuzione
+
+102
+00:04:35,300 --> 00:04:37,280
+dobbiamo dedicare un po' di tempo a discutere
+
+103
+00:04:37,280 --> 00:04:39,770
+con loro per
+
+104
+00:04:39,770 --> 00:04:43,485
+capire se questa nuova idea crei davvero valore per loro.
+
+105
+00:04:43,485 --> 00:04:46,670
+Ecco fatto, presteremo attenzione ai
+
+106
+00:04:46,670 --> 00:04:50,630
+quattro test chiave che ogni nuovo concetto deve superare.
+
+107
+00:04:50,630 --> 00:04:54,305
+Presenteremo nel modo più esplicito possibile le
+
+108
+00:04:54,305 --> 00:04:58,915
+nostre ipotesi sul motivo per cui il nostro concetto supera questi test.
+
+109
+00:04:58,915 --> 00:05:02,089
+Poi penseremo al miglior esperimento
+
+110
+00:05:02,089 --> 00:05:03,965
+da condurre per farlo.
+
+111
+00:05:03,965 --> 00:05:08,435
+Pensa, prezioso, fattibile, scalabile e sostenibile.
+
+112
+00:05:08,435 --> 00:05:11,630
+Queste sono le questioni principali coinvolte nell'identificazione
+
+113
+00:05:11,630 --> 00:05:15,690
+e nella verifica dell'attrattiva di qualsiasi nuovo concetto.

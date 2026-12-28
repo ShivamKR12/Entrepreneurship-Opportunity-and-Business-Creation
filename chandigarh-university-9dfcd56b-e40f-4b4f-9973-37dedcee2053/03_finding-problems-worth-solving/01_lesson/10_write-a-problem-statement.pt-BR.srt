@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+Escrever uma declaração de problema ajuda você a
+
+2
+00:00:02,400 --> 00:00:04,740
+reunir os principais fatos do problema
+
+3
+00:00:04,740 --> 00:00:06,074
+e fornecer uma
+
+4
+00:00:06,074 --> 00:00:08,175
+descrição concisa e precisa do problema.
+
+5
+00:00:08,175 --> 00:00:09,780
+Para escrever uma declaração de problema,
+
+6
+00:00:09,780 --> 00:00:12,840
+você deve incluir informações importantes sobre quem,
+
+7
+00:00:12,840 --> 00:00:15,705
+quando, onde e o que da situação,
+
+8
+00:00:15,705 --> 00:00:18,420
+omitir as causas da situação,
+
+9
+00:00:18,420 --> 00:00:20,235
+como por que e como,
+
+10
+00:00:20,235 --> 00:00:22,980
+e não prever soluções, pois ainda é muito cedo no
+
+11
+00:00:22,980 --> 00:00:26,130
+processo para começar a identificar possíveis soluções.
+
+12
+00:00:26,130 --> 00:00:28,260
+Essa técnica ágil ajuda você a
+
+13
+00:00:28,260 --> 00:00:30,975
+articular claramente o que você deseja alcançar.
+
+14
+00:00:30,975 --> 00:00:34,120
+Vejamos algumas declarações de problemas.

@@ -1,0 +1,203 @@
+1
+00:00:01,240 --> 00:00:02,320
+Willkommen zurück.
+
+2
+00:00:02,320 --> 00:00:06,440
+Ich bin Michael und du erinnerst dich vielleicht an mich aus dem ersten Kurs des Programms.
+
+3
+00:00:06,440 --> 00:00:09,510
+In diesem Video helfe ich Ihrem Kursleiter
+
+4
+00:00:09,510 --> 00:00:14,140
+Jason, indem ich die nächsten Schritte zur Verarbeitung von Daten aus der Usability-Test vorstelle.
+
+5
+00:00:14,140 --> 00:00:18,667
+Sie haben jetzt gelernt, wie Sie alle Daten aus Ihrer Recherche an einem Ort sammeln
+
+6
+00:00:18,667 --> 00:00:22,340
+und sie so organisieren, dass sie leicht verständlich sind.
+
+7
+00:00:22,340 --> 00:00:24,934
+Jetzt ist es an der Zeit, Themen in diesen Daten zu finden.
+
+8
+00:00:24,934 --> 00:00:28,840
+Dazu stellen wir uns zwei Schlüssel Fragen.
+
+9
+00:00:28,840 --> 00:00:32,997
+Welche gemeinsamen Muster haben Sie in den Daten, die Sie gesammelt haben, identifiziert und
+
+10
+00:00:32,997 --> 00:00:35,551
+was haben sie Ihnen über das Produktdesign gesagt?
+
+11
+00:00:36,740 --> 00:00:38,340
+Um Themen zu identifizieren?
+
+12
+00:00:38,340 --> 00:00:41,840
+Der beste Ausgangspunkt ist Ihr Affinitätsdiagramm.
+
+13
+00:00:41,840 --> 00:00:46,398
+Wie wir in einem früheren Video besprochen haben, helfen Ihnen Affinitätsdiagramme dabei,
+
+14
+00:00:46,398 --> 00:00:51,740
+die Daten aus den Notiztabellen in grobe Gruppierungen oder Muster zu organisieren.
+
+15
+00:00:51,740 --> 00:00:56,840
+Wir verwenden farbenfrohe Haftnotizen, um visuelle Darstellungen dieser Muster zu erstellen.
+
+16
+00:00:56,840 --> 00:01:01,495
+Nachdem Sie Ihr Affinitätsdiagramm erstellt
+
+17
+00:01:01,495 --> 00:01:04,769
+haben, nehmen Sie sich etwas Zeit, um zu beobachten, welche Haftnotizen in Kategorien zusammengefasst wurden.
+
+18
+00:01:04,769 --> 00:01:09,588
+Bereiche des Affinitätsdiagramm mit mehreren Haftnotizen stellen normalerweise
+
+19
+00:01:09,588 --> 00:01:12,761
+ein Muster dar, und später wird jedes Muster zu einem Thema.
+
+20
+00:01:14,140 --> 00:01:19,068
+Schauen wir uns das Affinitätsdiagramm der Dog Walker-App an, das aus unserer
+
+21
+00:01:19,068 --> 00:01:22,060
+Usability-Test erstellt wurde. Fünf Teilnehmer nahmen an der Studie teil. Die
+
+22
+00:01:22,060 --> 00:01:27,440
+Suche nach Gruppierungen von drei bis fünf Haftnotizen ist also ein guter Anfang.
+
+23
+00:01:27,440 --> 00:01:30,231
+Im Planungsbereich auf der
+
+24
+00:01:30,231 --> 00:01:32,240
+linken Seite der Karte befinden sich drei Haftnotizen.
+
+25
+00:01:32,240 --> 00:01:37,535
+Diese beziehen sich auf Buchungen, wiederkehrende Hundespaziergänge oder mehrere Sitzungen.
+
+26
+00:01:37,535 --> 00:01:41,140
+Auf dieser Grundlage haben wir unser erstes Muster identifiziert.
+
+27
+00:01:41,140 --> 00:01:42,215
+Lass uns weitermachen.
+
+28
+00:01:42,215 --> 00:01:45,819
+Jetzt überprüfen wir das Affinitätsdiagramm für die Buchung und
+
+29
+00:01:45,819 --> 00:01:51,040
+sehen uns die zugehörigen Aufgaben in der oberen rechten Ecke der Affinitätskarte an.
+
+30
+00:01:51,040 --> 00:01:55,162
+Diese Aufgaben waren am Ende des Aufrufabfolge von Webseiten und da haben wir eine weitere Gruppe von
+
+31
+00:01:55,162 --> 00:02:00,540
+vier Haftnotizen, die sich auf Frustrationen beziehen, weil es keine Bestätigungsseite gibt.
+
+32
+00:02:00,540 --> 00:02:03,237
+Nun, da wir zwei klare Muster haben,
+
+33
+00:02:03,237 --> 00:02:06,370
+wie setzen wir diese Informationen in Themen um?
+
+34
+00:02:06,370 --> 00:02:11,124
+Wir müssen darüber nachdenken, was uns diese Muster über das Produktdesign sagen.
+
+35
+00:02:11,124 --> 00:02:16,030
+Nehmen Sie zunächst die Daten aus dem Muster und erweitern Sie sie dann.
+
+36
+00:02:16,030 --> 00:02:20,730
+Das Muster mit der Benutzererfahrung zu verbinden, ist der beste Weg, dies zu tun.
+
+37
+00:02:20,730 --> 00:02:26,540
+Das erste Muster besteht beispielsweise darin, wiederholt einen Hundeausführer buchen zu können.
+
+38
+00:02:26,540 --> 00:02:28,340
+Unser Thema könnte also lauten.
+
+39
+00:02:28,340 --> 00:02:32,875
+Die meisten Teilnehmer sind der Meinung, dass die Möglichkeit, eine wiederkehrende Buchung vorzunehmen,
+
+40
+00:02:32,875 --> 00:02:34,551
+ihnen mehr Optionen in der App bieten würde.
+
+41
+00:02:35,810 --> 00:02:37,340
+Versuchen wir es mit einem anderen.
+
+42
+00:02:37,340 --> 00:02:41,618
+Das zweite Muster, das bei vier von fünf Teilnehmern beobachtet wurde, war die
+
+43
+00:02:41,618 --> 00:02:45,761
+Überraschung, dass es vor Abschluss des Checkouts keine Bestätigungsseite gibt.
+
+44
+00:02:46,840 --> 00:02:48,840
+Unser Hauptthema könnte also sein.
+
+45
+00:02:48,840 --> 00:02:51,574
+Die meisten Teilnehmer möchten die Details für
+
+46
+00:02:51,574 --> 00:02:54,740
+den Hundespaziergang vor der Buchung bestätigen.
+
+47
+00:02:54,740 --> 00:02:58,361
+Dank der Organisation unserer Daten im Affinitätsdiagramm
+
+48
+00:02:58,361 --> 00:03:00,840
+können wir Themen schnell identifizieren.
+
+49
+00:03:00,840 --> 00:03:05,040
+Dies ist einer der großen Vorteile der Erstellung von Affinitätsdiagrammen. In
+
+50
+00:03:05,040 --> 00:03:08,540
+Ordnung, jetzt wissen Sie, wie man Themen in Daten findet.
+
+51
+00:03:08,540 --> 00:03:13,360
+Als Nächstes lernen wir, wie Sie anhand der von Ihnen identifizierten Themen Erkenntnisse gewinnen können

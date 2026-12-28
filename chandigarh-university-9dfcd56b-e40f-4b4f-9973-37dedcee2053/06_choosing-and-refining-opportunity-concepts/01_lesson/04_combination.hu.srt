@@ -1,0 +1,579 @@
+1
+00:00:14,690 --> 00:00:18,690
+A
+
+2
+00:00:18,690 --> 00:00:22,335
+probléma szempontjából releváns új információk felidézésének harmadik módja a kombinációk létrehozása.
+
+3
+00:00:22,335 --> 00:00:24,420
+A mozgólépcső valójában az egyik
+
+4
+00:00:24,420 --> 00:00:27,135
+kedvenc példám erre.
+
+5
+00:00:27,135 --> 00:00:31,920
+A lifteket sokáig használták, és
+
+6
+00:00:31,920 --> 00:00:37,050
+nyilvánvalóan 1850-es évekre kereskedelmi szempontból széles körben elterjedtek.
+
+7
+00:00:37,050 --> 00:00:40,470
+Azért kezdted látni, hogy magas tornyokat építettek, mert az
+
+8
+00:00:40,470 --> 00:00:44,310
+1850-es évekre liftjei voltak.
+
+9
+00:00:44,310 --> 00:00:46,280
+Van-e olyan kombináció, amely azt ered
+
+10
+00:00:46,280 --> 00:00:48,725
+ményezte, hogy a lift mozgólépcsővé vált?
+
+11
+00:00:48,725 --> 00:00:51,050
+Igen. Ez volt a betekintés.
+
+12
+00:00:51,050 --> 00:00:54,310
+Ez egy lift volt a lépcsőhöz.
+
+13
+00:00:54,310 --> 00:00:57,770
+Ez volt az a kombináció, ami ehhez a találmányhoz vezetett.
+
+14
+00:00:57,770 --> 00:00:59,150
+Ahelyett,
+
+15
+00:00:59,150 --> 00:01:01,100
+hogy emelnénk egy platformot, kombinálhatod a lépcsőt azzal
+
+16
+00:01:01,100 --> 00:01:03,725
+a technológiával, amit a lift felemelésére használunk?
+
+17
+00:01:03,725 --> 00:01:06,485
+Igen, és van egy mozgólépcsőd.
+
+18
+00:01:06,485 --> 00:01:11,075
+De ez 50 évvel később történt, körülbelül 1900 körül.
+
+19
+00:01:11,075 --> 00:01:13,310
+Még mindig jelen van a világon.
+
+20
+00:01:13,310 --> 00:01:15,050
+Lift, mozgólépcső,
+
+21
+00:01:15,050 --> 00:01:17,215
+kicsit hasonlóan hangzik. Mi a különbség?
+
+22
+00:01:17,215 --> 00:01:20,030
+Nos,
+
+23
+00:01:20,030 --> 00:01:23,045
+a lépcső egy német szó, és a latin formát választották:
+
+24
+00:01:23,045 --> 00:01:28,470
+scala, tehát mozgólépcső, lift.
+
+25
+00:01:28,750 --> 00:01:31,430
+Több német
+
+26
+00:01:31,430 --> 00:01:33,845
+és olasz ember tud együttműködni, ezt mondja nekünk?
+
+27
+00:01:33,845 --> 00:01:37,025
+Jól van. Készítsen kombinációt annak érdekében,
+
+28
+00:01:37,025 --> 00:01:38,870
+hogy olyan ötletet generáljon, amely aztán talál
+
+29
+00:01:38,870 --> 00:01:41,305
+mánygá, mozgólépcsővé vált.
+
+30
+00:01:41,305 --> 00:01:43,220
+A kombináció szerepe az,
+
+31
+00:01:44,989 --> 00:01:46,415
+hogy olyan információt hozzon a perspektívába, amely kölcsönhatásba léphet azzal, ami
+
+32
+00:01:46,415 --> 00:01:48,050
+már létezik,
+
+33
+00:01:48,050 --> 00:01:49,640
+hogy valami mást hozzon létre, és
+
+34
+00:01:49,640 --> 00:01:52,120
+így megváltoztassa a történet menetét. Mi a
+
+35
+00:01:52,120 --> 00:01:54,325
+helyzet az inkubátorokkal?
+
+36
+00:01:54,325 --> 00:01:56,030
+Igen, ez egy érdekes történet, amelyben
+
+37
+00:01:56,030 --> 00:01:57,380
+a kombinációk valóban
+
+38
+00:01:57,380 --> 00:02:00,395
+hatalmas szerepet játszottak a kreativitás előrehaladásában.
+
+39
+00:02:00,395 --> 00:02:03,950
+Az igazi probléma az volt, hogy a fejlődő országokban
+
+40
+00:02:03,950 --> 00:02:06,380
+probléma merült fel a csecsemőhalandósággal.
+
+41
+00:02:06,380 --> 00:02:09,590
+De egy 40 000 dolláros inkubátort kül
+
+42
+00:02:09,590 --> 00:02:10,880
+deni oda csak egy ideig működik,
+
+43
+00:02:10,880 --> 00:02:12,245
+amíg el nem szakad. Akkor mit csinálsz?
+
+44
+00:02:12,245 --> 00:02:15,590
+Nincs kifinomult készlet azokról az
+
+45
+00:02:15,590 --> 00:02:17,090
+alkatrészekről, amelyeket felhasználhat ennek a bonyolult
+
+46
+00:02:17,090 --> 00:02:19,070
+gépdarabnak a javításához.
+
+47
+00:02:19,070 --> 00:02:21,590
+A kifinomult javító
+
+48
+00:02:21,590 --> 00:02:23,895
+személy, aki minden képzettséggel rendelkezik ehhez.
+
+49
+00:02:23,895 --> 00:02:26,775
+Mit csinálsz? Nincs inkubátor?
+
+50
+00:02:26,775 --> 00:02:29,175
+Nos, ez valószínűleg nem jó ötlet.
+
+51
+00:02:29,175 --> 00:02:31,170
+Mit csináltak valójában?
+
+52
+00:02:31,170 --> 00:02:33,180
+A történet, amit hallottam, hogy
+
+53
+00:02:33,180 --> 00:02:35,630
+rájöttem, vár
+
+54
+00:02:40,010 --> 00:02:42,995
+junk egy percet, van egy csomó mechanikus dolog, ami úgy tűnik, működik és javítja itt, nevezetesen az autók. Meg@@
+
+55
+00:02:42,995 --> 00:02:46,725
+tarthatjuk a kosár az inkubátor részét,
+
+56
+00:02:46,725 --> 00:02:48,395
+de hogyan tudunk olyan
+
+57
+00:02:48,395 --> 00:02:51,290
+melegítő funkciót elérni, amely
+
+58
+00:02:51,290 --> 00:02:53,570
+lefut az autó gépeiről.
+
+59
+00:02:53,570 --> 00:02:57,365
+Megvan egy autóalkatrész inkubátor kombinációja,
+
+60
+00:02:57,365 --> 00:03:02,180
+és elkészíted ezeket a Frankenstein-szörnyek hibrid gépeket.
+
+61
+00:03:02,180 --> 00:03:05,240
+De működnek, és nem csak az alkatrészek állnak rendelkezésre,
+
+62
+00:03:05,240 --> 00:03:07,250
+de rengeteg szakértő
+
+63
+00:03:07,250 --> 00:03:09,640
+képes javítani ezeket az autókat.
+
+64
+00:03:09,640 --> 00:03:12,840
+Azt hiszem, ez egy fényszóró volt a melegnek, az
+
+65
+00:03:12,840 --> 00:03:15,840
+tán a ventilátor, amely mindenütt fújta.
+
+66
+00:03:15,840 --> 00:03:17,460
+Az akkumulátor teljesítménye, hogy működjön.
+
+67
+00:03:17,460 --> 00:03:18,015
+Az autó akkumulátorát.
+
+68
+00:03:18,015 --> 00:03:18,855
+Ott vagy.
+
+69
+00:03:18,855 --> 00:03:20,420
+Most már van egy inkubátorod, és
+
+70
+00:03:20,420 --> 00:03:22,460
+sokkal több egészséges babánk van.
+
+71
+00:03:22,460 --> 00:03:24,845
+Három különböző típusú kombináció létezik.
+
+72
+00:03:24,845 --> 00:03:26,420
+A kombináció több, mint egy
+
+73
+00:03:26,420 --> 00:03:28,820
+szerre két ötlet eszembe juttatása.
+
+74
+00:03:28,820 --> 00:03:32,330
+Például Ed Wisnsky egyszerű példáját használva, az
+
+75
+00:03:32,330 --> 00:03:34,280
+egyik tudós, aki sokat dolgozott a te
+
+76
+00:03:34,280 --> 00:03:36,470
+herautó-szappan kombinációiban, szappant
+
+77
+00:03:36,470 --> 00:03:38,285
+jelenthet teherautók mosására.
+
+78
+00:03:38,285 --> 00:03:40,520
+Ez egyfajta kombináció, amelyben van valamilyen
+
+79
+00:03:40,520 --> 00:03:43,415
+forgatókönyv, amely összekapcsolja a két fogalmat. A
+
+80
+00:03:43,415 --> 00:03:45,500
+teherautó-szappanokat ezután kontrasztolhatjuk mosogató
+
+81
+00:03:45,500 --> 00:03:47,890
+szappannal vagy kézszappannal. A
+
+82
+00:03:47,890 --> 00:03:49,655
+teherautó-sz
+
+83
+00:03:49,655 --> 00:03:51,680
+appan teherautó alakú szappant is jelenthet.
+
+84
+00:03:51,680 --> 00:03:54,050
+Ez a fajta kombináció egy tulajdonságot vesz az
+
+85
+00:03:54,050 --> 00:03:56,540
+egyik elemből, és a másik elemre térképezi. A
+
+86
+00:03:56,540 --> 00:03:59,930
+teherautók ezt az érzést ellentétethetik mondjuk a
+
+87
+00:03:59,930 --> 00:04:04,505
+héjszappannal, a héj alakú szappannal vagy a zebraszappannal.
+
+88
+00:04:04,505 --> 00:04:06,470
+Végül vannak olyan keverékek, amelyek összetett módon integr
+
+89
+00:04:06,470 --> 00:04:08,945
+álják mindkét elem aspektusait,
+
+90
+00:04:08,945 --> 00:04:10,940
+például az autóalkatrész-inkubátorokat.
+
+91
+00:04:10,940 --> 00:04:12,915
+Hogyan találtunk kombinációkat?
+
+92
+00:04:12,915 --> 00:04:14,510
+Sajnos, ellentétben minden
+
+93
+00:04:14,510 --> 00:04:16,160
+mással, amit ebben a modulban tárgyalunk,
+
+94
+00:04:16,160 --> 00:04:18,455
+ahol tudományos kutatásokra támaszkodtunk
+
+95
+00:04:18,455 --> 00:04:20,850
+elemzésünk irányítására és ajánlásokat tegyünk Önnek,
+
+96
+00:04:20,850 --> 00:04:23,510
+valójában nincs tudományos kutatás az
+
+97
+00:04:23,510 --> 00:04:26,420
+ígéretes kombinációk létrehozásáról vagy azonosításáról.
+
+98
+00:04:26,420 --> 00:04:28,670
+A
+
+99
+00:04:28,670 --> 00:04:31,205
+népszerű sajtóban nagyon sok javaslat található a kombinációk létrehozásáról, de
+
+100
+00:04:31,205 --> 00:04:32,630
+valójában nincs biztosságunk
+
+101
+00:04:32,630 --> 00:04:35,135
+abban, hogy valójában mennyire hatékonyak.
+
+102
+00:04:35,135 --> 00:04:37,910
+Például számos ajánlás van
+
+103
+00:04:37,910 --> 00:04:39,935
+véletlenszerű szavak vagy képgenerátorok használatára
+
+104
+00:04:39,935 --> 00:04:41,545
+vagy szótárak átnézésére.
+
+105
+00:04:41,545 --> 00:04:42,885
+Elég szkeptikusak vagyunk ennek a
+
+106
+00:04:42,885 --> 00:04:44,690
+megközelítésnek a hatékonyságával kapcsolatban.
+
+107
+00:04:44,690 --> 00:04:46,850
+Egy másik általános ötlet az, hogy
+
+108
+00:04:46,850 --> 00:04:49,250
+különféle dolgokat tartalmazó táblázatot készítünk a sorokhoz és
+
+109
+00:04:49,250 --> 00:04:52,190
+oszlopokhoz, majd talán mondhatjuk a
+
+110
+00:04:52,190 --> 00:04:53,690
+vezető termékeket és a
+
+111
+00:04:53,690 --> 00:04:55,655
+fogyasztótípusokat vagy a technológiák típusait.
+
+112
+00:04:55,655 --> 00:04:57,710
+Ezután csak nézze meg a
+
+113
+00:04:57,710 --> 00:04:58,940
+táblázat kereszteződését, és megnézze, hogy üres
+
+114
+00:04:58,940 --> 00:05:00,320
+cellák-e, amelyek ígéretesnek tűnnek.
+
+115
+00:05:00,320 --> 00:05:01,790
+Legalábbis szisztematikus.
+
+116
+00:05:01,790 --> 00:05:03,800
+De a legjobb bizonyítékunk az, hogy figyelembe ves
+
+117
+00:05:03,800 --> 00:05:06,140
+szük a látszólagos ellentéteket.
+
+118
+00:05:06,140 --> 00:05:08,810
+Talán megfizethető luxus
+
+119
+00:05:08,810 --> 00:05:10,520
+vagy masszív luxus, valami ilyesmi.
+
+120
+00:05:10,520 --> 00:05:11,810
+Van néhány bizonyíték arra, hogy
+
+121
+00:05:11,810 --> 00:05:14,000
+az ellenzékek ilyen kombinációi
+
+122
+00:05:14,000 --> 00:05:15,665
+általában különösen gyümölcsözőek a
+
+123
+00:05:15,665 --> 00:05:17,550
+kreatív ötletek generálásában.
+
+124
+00:05:17,550 --> 00:05:20,150
+Bizonyos bizonyítékok vannak arra, hogy az ellentétek figyelembevé
+
+125
+00:05:20,150 --> 00:05:23,300
+tele általában elősegíti a kreatív ötletek generálását.
+
+126
+00:05:23,300 --> 00:05:24,920
+Az ellentétekről már beszéltünk,
+
+127
+00:05:24,920 --> 00:05:26,740
+amikor az újrategorizálásra gondoltunk. A
+
+128
+00:05:26,740 --> 00:05:28,580
+látszólagos ellentétek figyelembevétele, majd
+
+129
+00:05:28,580 --> 00:05:30,350
+azok összekeverésének megpróbálása
+
+130
+00:05:30,350 --> 00:05:31,370
+hasznos megközelítés lehet érdekes kombinációk
+
+131
+00:05:31,370 --> 00:05:33,965
+létrehozásához. An@@
+
+132
+00:05:33,965 --> 00:05:35,690
+nyi bizonyíték van arra,
+
+133
+00:05:35,690 --> 00:05:37,400
+hogy a kombinációk
+
+134
+00:05:37,400 --> 00:05:39,440
+új értelmezések létrehozásának egyik módja, hogy nem hagyhat
+
+135
+00:05:39,440 --> 00:05:41,689
+juk figyelmen kívül, mint a kreativitás eszközét,
+
+136
+00:05:41,689 --> 00:05:44,090
+csak azért, mert a kutatá
+
+137
+00:05:44,090 --> 00:05:46,940
+si irodalom még nem ad nekünk egyértelmű mintát a jó kombináció létrehozására vonatkozóan,
+
+138
+00:05:46,940 --> 00:05:48,350
+nem akadályozhat meg minket abban, hogy
+
+139
+00:05:48,350 --> 00:05:51,000
+gondolkodjunk rá, mint lehetséges eszközre. A
+
+140
+00:06:11,800 --> 00:06:15,290
+kombinációt gyakran a kreativitás útjaként tárgyal
+
+141
+00:06:15,290 --> 00:06:17,510
+ják, de ez nem igazán érthető.
+
+142
+00:06:17,510 --> 00:06:19,580
+Ennek ellenére, ha figyelembe vesszük, hogy az ellenzékek
+
+143
+00:06:19,580 --> 00:06:21,530
+hogyan kombinálhatnak új keverékeket,
+
+144
+00:06:21,530 --> 00:06:23,240
+egyértelműen lehetőség nyílik nézőpontj
+
+145
+00:06:23,240 --> 00:06:26,160
+aink megváltoztatására vagy újak építésére.

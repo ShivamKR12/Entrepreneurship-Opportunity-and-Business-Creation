@@ -1,0 +1,451 @@
+1
+00:00:00,230 --> 00:00:03,480
+Selamat datang kembali. Sebelumnya, Anda
+
+2
+00:00:03,480 --> 00:00:06,015
+memeriksa contoh sesi kritik desain.
+
+3
+00:00:06,015 --> 00:00:09,120
+Kemudian kami membahas beberapa strategi tentang cara mengambil mas
+
+4
+00:00:09,120 --> 00:00:10,800
+ukan dan menggunakannya untuk
+
+5
+00:00:10,800 --> 00:00:13,005
+menghasilkan item tindakan untuk meningkatkan desain Anda.
+
+6
+00:00:13,005 --> 00:00:15,540
+Dalam video ini, saya akan menggunakan masukan
+
+7
+00:00:15,540 --> 00:00:18,645
+dari kritik desain untuk membuat beberapa pembaruan pada maket saya.
+
+8
+00:00:18,645 --> 00:00:20,460
+Sebagai pengingat, berikut adalah
+
+9
+00:00:20,460 --> 00:00:23,115
+lima item yang saya putuskan untuk mengambil tindakan:
+
+10
+00:00:23,115 --> 00:00:24,810
+Buat lebih banyak layar untuk
+
+11
+00:00:24,810 --> 00:00:27,300
+bagian pemilihan kucing dari alur penggunaan.
+
+12
+00:00:27,300 --> 00:00:31,155
+Pastikan tombolnya memiliki tinggi dan lebar yang sama.
+
+13
+00:00:31,155 --> 00:00:34,155
+Tinjau penempatan tombol.
+
+14
+00:00:34,155 --> 00:00:39,190
+Iterasi pada desain ikon di bagian atas layar.
+
+15
+00:00:39,190 --> 00:00:40,670
+Dan periksa apakah kontras warna
+
+16
+00:00:40,670 --> 00:00:42,530
+melewati standar aksesibilitas.
+
+17
+00:00:42,530 --> 00:00:44,950
+Mari kita mulai dengan item tindakan pertama,
+
+18
+00:00:44,950 --> 00:00:46,700
+yang membuat lebih banyak layar untuk
+
+19
+00:00:46,700 --> 00:00:48,770
+bagian pemilihan dog dari alur penggunaan.
+
+20
+00:00:48,770 --> 00:00:50,780
+Seperti yang mungkin Anda ingat, Salvador
+
+21
+00:00:50,780 --> 00:00:52,939
+bertanya apa yang akan terjadi pada pengalaman pengguna,
+
+22
+00:00:52,939 --> 00:00:55,220
+jika pengguna hanya memiliki satu kucing.
+
+23
+00:00:55,220 --> 00:00:59,060
+Untuk mengatasi hal ini, saya segera mengulangi desain saya.
+
+24
+00:00:59,060 --> 00:01:02,480
+Saya membuat versi alternatif dari beberapa layar
+
+25
+00:01:02,480 --> 00:01:05,315
+yang menunjukkan alur penggunaan untuk pemilik kucing tunggal.
+
+26
+00:01:05,315 --> 00:01:06,875
+Biar kutunjukkan salah satu dari mereka.
+
+27
+00:01:06,875 --> 00:01:09,275
+Sebelumnya, di layar janji temu buku,
+
+28
+00:01:09,275 --> 00:01:11,075
+ada tiga nama kucing
+
+29
+00:01:11,075 --> 00:01:13,475
+yang terdaftar dan pengguna harus memilih setidaknya satu.
+
+30
+00:01:13,475 --> 00:01:15,995
+Sekarang, layar tambahan baru saya,
+
+31
+00:01:15,995 --> 00:01:17,540
+seperti ini,
+
+32
+00:01:17,540 --> 00:01:20,315
+hanya menampilkan satu nama kucing, dan itu dipilih secara otomatis.
+
+33
+00:01:20,315 --> 00:01:22,275
+Ini akan menghemat waktu pengguna.
+
+34
+00:01:22,275 --> 00:01:24,995
+Sekarang, ke item tindakan kedua:
+
+35
+00:01:24,995 --> 00:01:28,295
+Pastikan tombolnya memiliki tinggi dan lebar yang sama.
+
+36
+00:01:28,295 --> 00:01:30,770
+Saya melakukan pemeriksaan terperinci dari setiap tombol
+
+37
+00:01:30,770 --> 00:01:33,560
+jadwal alur penggunaan dog walker di Figma.
+
+38
+00:01:33,560 --> 00:01:35,210
+Hampir semua tombol memiliki
+
+39
+00:01:35,210 --> 00:01:37,295
+tinggi dan lebar yang sama kecuali satu.
+
+40
+00:01:37,295 --> 00:01:38,995
+Jadi saya melakukan penyesuaian cepat.
+
+41
+00:01:38,995 --> 00:01:40,610
+Item tindakan ketiga adalah
+
+42
+00:01:40,610 --> 00:01:42,545
+meninjau penempatan tombol.
+
+43
+00:01:42,545 --> 00:01:45,245
+Kabar baiknya adalah bahwa semua tombol terkait saya,
+
+44
+00:01:45,245 --> 00:01:47,300
+seperti tombol “Next”, sudah berada pada
+
+45
+00:01:47,300 --> 00:01:50,135
+sumbu x dan y yang sama dari grid.
+
+46
+00:01:50,135 --> 00:01:53,380
+Anda mungkin bertanya-tanya bagaimana saya memeriksa ini.
+
+47
+00:01:53,380 --> 00:01:55,755
+Untuk memeriksa penempatan di Figma,
+
+48
+00:01:55,755 --> 00:01:58,370
+saya dapat mengklik tombol seperti tombol “Next”
+
+49
+00:01:58,370 --> 00:02:00,080
+dan memeriksa panel sisi kanan untuk
+
+50
+00:02:00,080 --> 00:02:02,245
+melihat di mana posisinya di layar.
+
+51
+00:02:02,245 --> 00:02:04,100
+Tombol “Next” harus
+
+52
+00:02:04,100 --> 00:02:07,000
+memiliki nilai x 16 dan nilai y 8
+
+53
+00:02:07,000 --> 00:02:08,285
+untuk menunjukkan bahwa tombol
+
+54
+00:02:08,285 --> 00:02:11,105
+berada di tempat yang sama di seluruh layar.
+
+55
+00:02:11,105 --> 00:02:13,790
+Item tindakan keempat adalah mengulangi
+
+56
+00:02:13,790 --> 00:02:16,595
+tiga desain ikon di bagian atas layar.
+
+57
+00:02:16,595 --> 00:02:18,400
+Shabi menyarankan agar saya men
+
+58
+00:02:18,400 --> 00:02:20,825
+injau ikon ini karena terlihat agak sibuk.
+
+59
+00:02:20,825 --> 00:02:23,210
+Saya melakukan beberapa putaran iterasi pada bagian
+
+60
+00:02:23,210 --> 00:02:26,360
+mockup saya ini untuk mencari tahu cara mengatasi masukan ini.
+
+61
+00:02:26,360 --> 00:02:28,520
+Perlu diingat bahwa beberapa masukan yang
+
+62
+00:02:28,520 --> 00:02:31,475
+mungkin Anda terima dapat membutuhkan waktu untuk diterapkan dalam desain Anda
+
+63
+00:02:31,475 --> 00:02:33,470
+, tetapi itu hanya bagian dari proses.
+
+64
+00:02:33,470 --> 00:02:35,570
+Dalam versi desain saya sebelumnya,
+
+65
+00:02:35,570 --> 00:02:37,010
+tiga ikon di bagian
+
+66
+00:02:37,010 --> 00:02:38,690
+atas layar masing-masing dikelilingi
+
+67
+00:02:38,690 --> 00:02:40,190
+oleh lingkaran dan memiliki
+
+68
+00:02:40,190 --> 00:02:42,150
+label teks yang menyertainya di bawahnya.
+
+69
+00:02:42,150 --> 00:02:44,540
+Sekarang, ikon berdiri sendiri tanpa
+
+70
+00:02:44,540 --> 00:02:47,405
+lingkaran dan tanpa label teks yang menyertainya. Iter@@
+
+71
+00:02:47,405 --> 00:02:49,325
+asi baru desain saya ini
+
+72
+00:02:49,325 --> 00:02:51,745
+terlihat lebih bersih dan tidak terlalu sibuk.
+
+73
+00:02:51,745 --> 00:02:54,590
+Akhirnya, item tindakan kelima
+
+74
+00:02:54,590 --> 00:02:56,600
+adalah memeriksa warna oranye yang
+
+75
+00:02:56,600 --> 00:02:58,370
+digunakan di seluruh desain saya untuk melihat apakah
+
+76
+00:02:58,370 --> 00:03:01,495
+kontras warna melewati standar aksesibilitas.
+
+77
+00:03:01,495 --> 00:03:05,675
+WebAIM, yang merupakan singkatan dari Web Accessibility in Mind,
+
+78
+00:03:05,675 --> 00:03:07,580
+memungkinkan Anda untuk memeriksa kontras
+
+79
+00:03:07,580 --> 00:03:09,800
+antara dua warna dan membandingkannya dengan
+
+80
+00:03:09,800 --> 00:03:10,970
+WCAG, atau standar Pedoman Aksesibilitas Kon
+
+81
+00:03:10,970 --> 00:03:14,465
+ten Web.
+
+82
+00:03:14,465 --> 00:03:17,690
+Setelah memeriksa kontras warna di WebAIM,
+
+83
+00:03:17,690 --> 00:03:19,310
+saya memutuskan untuk menggunakan warna
+
+84
+00:03:19,310 --> 00:03:21,680
+oranye yang lebih gelap untuk palet warna di aplikasi saya.
+
+85
+00:03:21,680 --> 00:03:24,815
+Warna yang lebih gelap ini melewati aksesibilitas AAA
+
+86
+00:03:24,815 --> 00:03:27,775
+, jadi ini adalah pilihan yang lebih inklusif bagi pengguna aplikasi.
+
+87
+00:03:27,775 --> 00:03:30,680
+Nilai hex yang disarankan untuk oranye yang diperbarui
+
+88
+00:03:30,680 --> 00:03:34,610
+adalah D53E0B.
+
+89
+00:03:34,610 --> 00:03:36,200
+Saya akan membuat perubahan ini pada
+
+90
+00:03:36,200 --> 00:03:38,540
+tombol di semua layar mockup saya.
+
+91
+00:03:38,540 --> 00:03:41,900
+Misalnya, Anda dapat melihat perubahan warna dari warna
+
+92
+00:03:41,900 --> 00:03:43,400
+oranye yang lebih terang ke
+
+93
+00:03:43,400 --> 00:03:45,725
+warna yang lebih gelap pada tombol di sini.
+
+94
+00:03:45,725 --> 00:03:47,600
+Saya juga akan mengubah warna menjadi warna
+
+95
+00:03:47,600 --> 00:03:50,050
+oranye yang lebih gelap di lembar stiker saya,
+
+96
+00:03:50,050 --> 00:03:52,365
+untuk menghemat waktu saya di masa depan.
+
+97
+00:03:52,365 --> 00:03:54,395
+Saya akan memperbarui warna tombol,
+
+98
+00:03:54,395 --> 00:03:57,230
+ikon, bintang ulasan, dan teks.
+
+99
+00:03:57,230 --> 00:03:59,270
+Berikut tip pro. Anda tidak perlu
+
+100
+00:03:59,270 --> 00:04:01,474
+mengubah warna setiap tombol secara individual.
+
+101
+00:04:01,474 --> 00:04:03,590
+Jika Anda menahan dan menyeret kursor untuk
+
+102
+00:04:03,590 --> 00:04:06,305
+memilih semua tombol dan ikon di lembar stiker,
+
+103
+00:04:06,305 --> 00:04:09,410
+Anda cukup mengubah warna di panel sisi kanan.
+
+104
+00:04:09,410 --> 00:04:12,000
+Cari header yang disebut “Warna seleksi”
+
+105
+00:04:12,000 --> 00:04:13,760
+dan edit warna gaya Anda.
+
+106
+00:04:13,760 --> 00:04:15,620
+Oke, kami telah berhasil melalui
+
+107
+00:04:15,620 --> 00:04:16,940
+lima item tindakan dari
+
+108
+00:04:16,940 --> 00:04:18,880
+masukan sesi kritik desain.
+
+109
+00:04:18,880 --> 00:04:21,860
+Dan dengan itu, Anda telah belajar bagaimana mengambil masukan
+
+110
+00:04:21,860 --> 00:04:23,930
+dari sesi kritik desain dan menggunakannya
+
+111
+00:04:23,930 --> 00:04:26,545
+untuk membuat perubahan praktis pada desain Anda di Figma.
+
+112
+00:04:26,545 --> 00:04:28,490
+Sekarang giliran Anda untuk mengulangi maket
+
+113
+00:04:28,490 --> 00:04:31,170
+Anda sendiri berdasarkan masukan.

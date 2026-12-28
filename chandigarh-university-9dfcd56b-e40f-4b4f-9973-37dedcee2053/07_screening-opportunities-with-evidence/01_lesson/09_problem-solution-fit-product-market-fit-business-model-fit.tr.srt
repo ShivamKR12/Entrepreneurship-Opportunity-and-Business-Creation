@@ -1,0 +1,231 @@
+1
+00:00:03,303 --> 00:00:10,310
+Şimdi Yalın Başlangıç hakkında konuşacağız, Daha önce de belirttiğimiz gibi,
+
+2
+00:00:10,343 --> 00:00:17,517
+iş modelini zaten bilen bir şirketi yönetme metodolojileri,
+
+3
+00:00:17,517 --> 00:00:26,526
+girişimcilik veya başlangıç yaptığımızda daha iyi olduğunu keşfettiğimizden farklı. Ve
+
+4
+00:00:26,559 --> 00:00:35,101
+girişimcilerin düşüncesine hakim olan ve kullandıkları metodolo. çok başarılı girişimciler.
+
+5
+00:00:35,201 --> 00:00:45,145
+Buna Lean Startup adı verildi. Lean Startup,
+
+6
+00:00:45,245 --> 00:00:52,819
+80'lerde Yalın Üretim, Kemer üreticileri ile çalıştığımız birçok konsepte dayanan bir metodolojidir. Ve
+
+7
+00:00:52,852 --> 00:00:59,859
+kitabın yazarı olan bir karakter vardı... bu arada,
+
+8
+00:00:59,893 --> 00:01:06,399
+bu kursun önerilen okumasında, tam olarak Eric Ries tarafından yazılan ve metodolojiyi
+
+9
+00:01:06,733 --> 00:01:12,405
+bir
+
+10
+00:01:12,439 --> 00:01:19,345
+şirkete değil bir start-up'a uyarlayabilmek için bizi bu metodolojiyi nasıl kullanacağımızdan götüren Lean Startup üzerine. Ve bu deneme yanılmadır. Bu yüzden yinelemeler ve dönme kavram
+
+11
+00:01:19,379 --> 00:01:25,385
+ını anlamamız gerekecek. Piyasayla birlikte gidiyor, ondan ders alıyor, inand
+
+12
+00:01:25,552 --> 00:01:34,394
+ığımı düzeltiyor, geri dönüyor. Ve çok yalın bir şekilde, işimin
+
+13
+00:01:40,266 --> 00:01:49,342
+başarılı olacağına inandığım ilk fikirleri veya ilk hipotezleri öğrenebilmek ve değiştirebilmek. Yalın Başlangıç,
+
+14
+00:01:49,375 --> 00:01:57,317
+Lean içinde üç yöntem olarak kavramsallaştırılabilir. Biri, müşterinin gelişimi
+
+15
+00:01:57,350 --> 00:02:05,592
+veya müşterinin keşfi olan Steve Blank tarafından sağlanan bir metodolojidir. Bize önce bir müşteriyi keşfetmemiz
+
+16
+00:02:05,625 --> 00:02:11,264
+ve doğrulamamız gerektiğini söylüyor. Girişimcinin arama süreci, girişimcinin deneyleri burada
+
+17
+00:02:11,297 --> 00:02:17,504
+devreye giriyor. yürütme yapan bir şirket kurmak, bir şirkete sahip olmak, satmak, satmak
+
+18
+00:02:17,537 --> 00:02:24,677
+ve satmak için bir şirkete sahip olma yolunda olmak. Ayrıca, Lean Startup'ın bir parçası
+
+19
+00:02:24,677 --> 00:02:29,549
+çevik mühendislik yapmaktır. Çevik mühendislik, bir ürü
+
+20
+00:02:47,267 --> 00:02:55,108
+ne sahip olmak, ancak onu satabilmek için nihai ürüne sahip olmak değil, uygulanabilir bir minimum ürün yapmayı öğrenmektir. ve bu uygulanabilir ürünle, onu pazara getirin ve geri bildirim isteyin ve değişiklikler yapmak için tekrar gelin ve böylece bir gidip gelme süreci, bir pivot, bir müşterinin bir üründe ne aradığını gerçekten daha kesin olarak bilmek için bir yineleme. Ve son olarak,
+
+21
+00:02:55,141 --> 00:03:04,684
+tüm bu birkaç metodolojiyi bir araya getiren araç,
+
+22
+00:03:04,717 --> 00:03:10,723
+Osterwalder'ın önceki bölümünde bahsettiğimiz iş modeli tuvalidir.
+
+23
+00:03:10,757 --> 00:03:18,565
+Lean
+
+24
+00:03:18,665 --> 00:03:23,403
+Satrtup kullandığımızda, önce bir sorunu çözümü içeren bir sorunu bulmak için bir doğrulama yapmak istiyoruz. Buna problem çözüm beslemesi, problem çözümünün beslemesi diyoruz.
+
+25
+00:03:23,836 --> 00:03:30,643
+Ve insanların sahip olduğu, müşterinizin sahip olduğu bir sorun var ve bu alakalı ve
+
+26
+00:03:30,710 --> 00:03:35,315
+birçok insan için önemli. Ve bu ilk adım. Teknolojiyi
+
+27
+00:03:35,348 --> 00:03:41,454
+düşünmeden önce, fiziksel bir ürün veya hizmeti düşünmeden önce, önce soruna aşık ol
+
+28
+00:03:41,621 --> 00:03:50,029
+acağız. Ve bunun için binadan ayrılmalı ve bu
+
+29
+00:03:50,029 --> 00:03:58,271
+sorunu veya ihtiyacı olduğunu düşündüğüm birçok müşterimle konuşmalıyız. Ve bu sorunu çözmek için bir çözümüm var. Ve burada
+
+30
+00:03:58,338 --> 00:04:00,106
+inovasyona giriyoruz. Yenilik var.
+
+31
+00:04:04,244 --> 00:04:09,249
+Bu sorunun şu anda nasıl çözüldüğünü iyileştirebilecek bir şey. Ve bu yalın
+
+32
+00:04:09,249 --> 00:04:14,320
+öğrenme sürecinin ilk aşamasıdır. Bir sorun olup olmadığını
+
+33
+00:04:14,387 --> 00:04:18,925
+ve bu sorunu çözen çözüme sahip olup olmadığını doğrulayabilmek. Bu doğrulandıktan sonra, stokta
+
+34
+00:04:18,992 --> 00:04:26,666
+bir ürün olup olmadığını görmek için pazara gidiyoruz. Bunu söylemeye cesaret ediyorum... Ama önce
+
+35
+00:04:26,699 --> 00:04:34,307
+sorunu doğrulamak. İkincisi,
+
+36
+00:04:34,340 --> 00:04:39,812
+müşteriye sunabilmek ve ondan öğrenebilmek için bir ürün veya hizmet oluşturmaya cesaret ediyorum. Ve buna ürün pazarı uyumu denir.
+
+37
+00:04:39,846 --> 00:04:48,688
+Sorunu gerçekten çözen ve
+
+38
+00:04:48,721 --> 00:04:56,262
+müşterinin o segmentine bir değer teklifi sunan bir ürün veya hizmet oluşturabilir miyim? Ve bunu uygulanabilir bir
+
+39
+00:04:56,296 --> 00:05:08,641
+ürün konseptiyle yapmak zorundayım. Bir müşterinin ne
+
+40
+00:05:08,775 --> 00:05:16,316
+istediği hakkında daha hızlı ve daha ucuz öğrenmek için kısa yol olan bir şey inşa ediyorum. Dolayısıyla, bu metodoloji ile Ürün Pazarı, bir
+
+41
+00:05:16,349 --> 00:05:23,289
+miktar değer teklifi olan basit bir üründen daha fazlası olmayan ve
+
+42
+00:05:23,289 --> 00:05:29,395
+müşteriye sunduğum, böylece oradan onu geliştirmeye başlayıp
+
+43
+00:05:29,429 --> 00:05:35,702
+istediği ürün veya hizmeti bulabilmemiz için uygun minimum ürünü içerir. Bu metodolojinin ikinci kısmıdır. Daha sonra, ürüne sahip olduğumda
+
+44
+00:05:35,735 --> 00:05:40,406
+ve müşteriler bana nerede olduğunu, nereden satın almak istediğimi söyledikten sonra, zaten sahip olduğumda,
+
+45
+00:05:41,874 --> 00:05:47,647
+iş modelinin son doğrulamasını yapmaya başlayabilirim. Eğer uygun bir iş
+
+46
+00:05:47,647 --> 00:05:57,156
+modeli varsa, başka bir deyişle, eğer para kazanabilirsem ve zamanında sürdürülebilir bir iş yapabilirsem.
+
+47
+00:05:59,192 --> 00:06:05,398
+Ve biz bu bölüme iş modeli uyumu diyoruz. Ve tüm bunları nasıl yapacağız? Elimizde,
+
+48
+00:06:05,431 --> 00:06:09,635
+Google aramalarıyla yapılmıyor, internet aramalarıyla yapılmıyor. Binanın dışında yapılıyor.
+
+49
+00:06:09,669 --> 00:06:16,008
+Binanın dışındaki her aşam
+
+50
+00:06:32,058 --> 00:06:38,364
+ada, insanlarla, müşteri segmentleriyle, insanlarla, insanlarla, insanlarla konuşmak, hem sorunumu doğrulamak, çözüme sahip olup olmadığımı doğrulamak, uygulanabilir bir minimum ürün oluşturduğumda doğrulamak, bir müşterinin istediği özelliklere sahip olup olmadığını doğrulamak, bir pazar olup olmadığını doğrulamak için. ve son olarak
+
+51
+00:06:38,531 --> 00:06:43,069
+bu iş fikriyle para kazanıp kazanmayacağımı doğrulamak için dışarı çıkmalıyım. Yani bunlar üç aşama. Piyasa ürününün
+
+52
+00:06:43,102 --> 00:06:51,077
+problem çözümü uygunluğuna ve iş modeline uygun olduğunu unutmayın. Bunu nasıl yaparım? binayı terk etmek,
+
+53
+00:06:51,110 --> 00:06:56,582
+röportajlar yapmak. Ayrıca bu röportajları yapmak için bir yapıya sahip olmanız gerekir. Gör
+
+54
+00:06:56,582 --> 00:07:02,321
+üşmeyi planlayın, görüşmeyi yapın, görüşmeyi yapın ve verileriniz olduğunda
+
+55
+00:07:02,388 --> 00:07:08,594
+binaya geri dönün, yorumlayın ve sahip olduğunuz ilk hipotezleri değiştirmeye başlayın. Onları nerede
+
+56
+00:07:08,628 --> 00:07:18,438
+yazdırdın? İş modeli tuvalinizde. Bu, Lean Startup'ları nasıl yaşadığımızın bir özeti.
+
+57
+00:07:18,671 --> 00:07:24,377
+ve keşfettiğimiz şey, bu metodoloji ile
+
+58
+00:07:24,377 --> 00:07:25,244
+başarısızlık olasılığını azalttığımızdır.

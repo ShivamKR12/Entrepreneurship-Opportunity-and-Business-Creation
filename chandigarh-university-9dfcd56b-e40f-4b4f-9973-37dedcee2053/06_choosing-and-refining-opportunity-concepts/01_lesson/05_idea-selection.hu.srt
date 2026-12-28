@@ -1,0 +1,791 @@
+1
+00:00:00,210 --> 00:00:01,420
+Üdvözlöm és üdvözöljük újra.
+
+2
+00:00:01,420 --> 00:00:04,240
+Ma ötletválasztásról fogunk beszélni.
+
+3
+00:00:04,240 --> 00:00:09,140
+Tehát, ha követte az ötletvideót, ezen a ponton több száz ötleted lehet
+
+4
+00:00:09,140 --> 00:00:14,660
+szétszórva a poszt-it jegyzeteken vagy fehér táblákban, vázlatokban vagy dokumentumokban valahol.
+
+5
+00:00:14,660 --> 00:00:20,360
+Tehát hogyan mentheti át ezeket az ötleteket, és valójában eldöntheti, hogy melyik ötleteket kívánja megvalósítani?
+
+6
+00:00:20,360 --> 00:00:24,240
+Tehát meg fogok osztani egy lehetséges folyamat
+
+7
+00:00:24,240 --> 00:00:27,970
+ot, és ennek a folyamatnak valóban előnyös, ha ezt egy csapat
+
+8
+00:00:27,970 --> 00:00:31,140
+tal átesszük, de potenciálisan valaki önállóan is megtörténhet.
+
+9
+00:00:31,140 --> 00:00:32,670
+Tehát itt van az általános áttekintés.
+
+10
+00:00:32,670 --> 00:00:35,200
+Tehát először felhívja és ötvözi az ötleteket.
+
+11
+00:00:35,200 --> 00:00:37,100
+Néhányat össze fogsz csoportosítani.
+
+12
+00:00:38,280 --> 00:00:42,580
+Minden ötletet meg fogsz nevezni és leírni, és talán még vázlatot is felvázolsz, ha lehetőséged van rá.
+
+13
+00:00:42,580 --> 00:00:47,550
+Értékelni fogja az ötleteket a tervezésre gyakorolt következményei, a tervez
+
+14
+00:00:47,550 --> 00:00:49,040
+ési követelmények, vagy a személyiségek alapján
+
+15
+00:00:49,040 --> 00:00:52,680
+, vagy a formáló adatok megfogalmazása alapján.
+
+16
+00:00:52,680 --> 00:00:57,000
+És akkor kombinálja ezeket a minősítéseket, megvitatja és választja.
+
+17
+00:00:58,070 --> 00:01:01,890
+A példa, amelyet ebben fogok használni, egy olyan példa, amelyet gyakran használok az
+
+18
+00:01:01,890 --> 00:01:07,500
+osztályomban, ahol ötletgyűjtöttünk egy fajta társadalmi lábbelit.
+
+19
+00:01:07,500 --> 00:01:10,900
+Az a gondolat, hogy a technológiát cipőbe vagy cipőbe helyezzük
+
+20
+00:01:10,900 --> 00:01:13,400
+, és megnézzük, hogyan javíthatja ez az emberek életét.
+
+21
+00:01:13,400 --> 00:01:16,940
+Tehát ez egy buta ötlet, de általában sokféle
+
+22
+00:01:16,940 --> 00:01:21,230
+érdekes ötlethez vezet, és ezért használom.
+
+23
+00:01:21,230 --> 00:01:25,180
+És amikor átélem ezt a folyamatot, a klaszterezés és kombinálva, tény
+
+24
+00:01:25,180 --> 00:01:29,770
+leg valahogy hét klaszterre törekszem.
+
+25
+00:01:29,770 --> 00:01:33,170
+Határozottan nem több, mint tíz, szerintem nehéz ennél több
+
+26
+00:01:33,170 --> 00:01:34,700
+ötletet fogalmazni.
+
+27
+00:01:34,700 --> 00:01:38,130
+És valószínűleg nem kevesebb, mint három, mert ez nem elég ötlet
+
+28
+00:01:38,130 --> 00:01:39,050
+egy gazdag vitához.
+
+29
+00:01:39,050 --> 00:01:40,530
+Tehát valahol három és
+
+30
+00:01:40,530 --> 00:01:44,830
+tíz között talán és hét között gyakran az a szám, amellyel végződünk.
+
+31
+00:01:44,830 --> 00:01:48,530
+Tehát miközben végignézzük az ötletválasztásodat, hogyan lehet levágni és kombinálni.
+
+32
+00:01:48,530 --> 00:01:52,610
+Az első dolog az, hogy mivel egyáltalán nem ítélkeztél az ötletgyűjtési
+
+33
+00:01:52,610 --> 00:01:55,930
+folyamat során, vagy legalábbis nem kellett volna ítélkeznie az
+
+34
+00:01:55,930 --> 00:01:58,895
+ötletelési folyamat során, valójában két elképzelésed lehet, amelyek lényegében azonosak.
+
+35
+00:01:58,895 --> 00:02:03,310
+Tehát például abban az osztályban, amikor a cipőt elkészítettük az
+
+36
+00:02:03,310 --> 00:02:07,030
+ötletet, hogy egy képernyő egy cipőn legyen, az ötlet, hogy
+
+37
+00:02:07,030 --> 00:02:09,700
+információt tudunk vetíteni a cipőre, valóban azonos.
+
+38
+00:02:09,700 --> 00:02:12,340
+Úgy értem, lehet, hogy vannak különböző feltételezések a technológiáról, de
+
+39
+00:02:12,340 --> 00:02:13,680
+amit csinál, az ugyanaz.
+
+40
+00:02:13,680 --> 00:02:16,780
+Valahogy az információ jelenik meg a cipőjén.
+
+41
+00:02:16,780 --> 00:02:21,330
+Tehát valójában ez a két ötlet, csak kiválaszthatja az egyiket, megtarthatja az egyiket, és el
+
+42
+00:02:21,330 --> 00:02:23,120
+dobhatja a másikat. El@@
+
+43
+00:02:23,120 --> 00:02:26,610
+távolíthatja az összes ötletet, amely nem kapcsolódik a projekt témájához.
+
+44
+00:02:26,610 --> 00:02:30,660
+Tehát például ismét, mivel nem voltunk ötletelés folyamatában, az emberek
+
+45
+00:02:37,070 --> 00:02:41,390
+talán olyan kreatív ötletekkel álltak elő cipőkre, amelyeknek semmi köze nem volt ehhez a szociális vagy technológiai elképzeléshez, egyszerűen csak olyan volt, mint a klassz cipő, sarkú cipő, amely úgy néz ki, mint a csillaghajó vállalkozása.
+
+46
+00:02:41,390 --> 00:02:43,590
+Nos, ez klassz, de ennek semmi köze nincs a technológiához,
+
+47
+00:02:43,590 --> 00:02:45,280
+és semmi köze a szociális kapcsolatokhoz.
+
+48
+00:02:45,280 --> 00:02:49,480
+És így mindezek az ötletek eltávolíthatók a listáról, és
+
+49
+00:02:49,480 --> 00:02:52,370
+nem kell belefoglalni őket a megfontolásba.
+
+50
+00:02:52,370 --> 00:02:54,530
+Tehát csak ezt a két lépést végigné
+
+51
+00:02:54,530 --> 00:02:57,540
+zve a listádat gyakran felére lehet csökkenteni.
+
+52
+00:02:57,540 --> 00:03:00,080
+Tehát amikor 500 ötlettel vagy
+
+53
+00:03:00,080 --> 00:03:04,130
+100 ötlettel kezdtél, ezen a ponton lehet, hogy csak 50 vagy 250 maradt.
+
+54
+00:03:05,470 --> 00:03:09,120
+Absztrakt ötleteket is elvonhat, amelyek funkciójukban nagyon hasonlóak.
+
+55
+00:03:09,120 --> 00:03:13,090
+Tehát például három ötlet, amit egy ötletbörz
+
+56
+00:03:13,090 --> 00:03:16,330
+és során felmerültünk: közel van olyan cipő, amely rezeg, amikor barátod vagy, cipő, amely világít, amikor a barátod közel van, és olyan
+
+57
+00:03:16,330 --> 00:03:18,029
+cipő, amely melegebb lesz, ha barátja közelében van.
+
+58
+00:03:19,220 --> 00:03:21,680
+Tehát ezek mind valójában ugyanazokból a fogalmakból származnak.
+
+59
+00:03:21,680 --> 00:03:24,940
+Tehát a cipők érzékszervi visszajelzések révén jelzik a barátok közelségét.
+
+60
+00:03:26,110 --> 00:03:28,310
+És így mindegyik valamilyen obstruktív lehet, és
+
+61
+00:03:28,310 --> 00:03:30,380
+egyetlen ötletbe egyesülhet.
+
+62
+00:03:32,360 --> 00:03:34,490
+Most a következő lépés a klaszterezés.
+
+63
+00:03:34,490 --> 00:03:38,260
+Tehát használhat valami hasonlót, mint affinitási diagram, affinitási leképezés,
+
+64
+00:03:38,260 --> 00:03:41,060
+gondolattérképezés a fennmaradó ötletek csoportosításához.
+
+65
+00:03:41,060 --> 00:03:43,030
+És nagyon szeretem klaszterezni az ötlet alapján.
+
+66
+00:03:44,030 --> 00:03:47,010
+Ha emlékeztetőre van szüksége a klaszterezésre, ez valójában nagyon hasonlít a
+
+67
+00:03:47,010 --> 00:03:50,980
+kvalitatív elemzés során végrehajtott folyamathoz, ezért nézze meg a kvalitatív elemz
+
+68
+00:03:50,980 --> 00:03:54,100
+ési videót, hogy pontosan milyen lépéseket talál.
+
+69
+00:03:54,100 --> 00:03:57,920
+De a cipőpéldából négyféle kategóriába kerülhet, szóval
+
+70
+00:03:57,920 --> 00:04:01,560
+mondjuk egy cipőt, amely valahogy navigációs információkat nyújt.
+
+71
+00:04:01,560 --> 00:04:05,920
+Olyan cipő, amely érzékszervi élményeket küld egy barátnak.
+
+72
+00:04:05,920 --> 00:04:08,270
+Cipők, amelyek reagálnak egy barát közelségére.
+
+73
+00:04:08,270 --> 00:04:10,790
+Tehát ez magában foglalhatja ezt a
+
+74
+00:04:10,790 --> 00:04:13,580
+cipőötletet, amelyek érzékszervi visszajelzések révén jelzik a barátok közelségét, de
+
+75
+00:04:13,580 --> 00:04:17,250
+más módjai is lehetnek arra, hogy ezek a cipők jelzik a baráthoz való közelséget.
+
+76
+00:04:19,200 --> 00:04:22,400
+Cipők, amelyek segítenek bizonyos készségek tanításában, legyen az vezetés, tá
+
+77
+00:04:22,400 --> 00:04:24,280
+nc, futás, vagy bármi is.
+
+78
+00:04:24,280 --> 00:04:27,830
+És a legfőbb ötletcsoportok
+
+79
+00:04:27,830 --> 00:04:31,750
+mellett szeretem megtartani egyfajta egyedi vagy ígéretes, amit én nevezek, árvákat is.
+
+80
+00:04:31,750 --> 00:04:35,510
+Tehát olyan ötletek, amelyek talán nem tartoznak egy klaszternek, de valahogy érdekesek,
+
+81
+00:04:35,510 --> 00:04:37,420
+különbözőek és relevánsak.
+
+82
+00:04:37,420 --> 00:04:41,350
+Tehát talán olyan cipők, amelyek visszajelzést adnak egy társadalmi játékban.
+
+83
+00:04:41,350 --> 00:04:44,550
+Lehet, hogy csak egy ötletünk volt ehhez a koncepcióhoz.
+
+84
+00:04:44,550 --> 00:04:48,280
+De ha elég érdekes volt, akkor is szükségünk van rá, hogy megtartsuk.
+
+85
+00:04:48,280 --> 00:04:50,340
+Tehát a következő dolog, amit megteszel, ha megérkezel a klasztereidbe.
+
+86
+00:04:50,340 --> 00:04:54,190
+És ahogy mondtam, valahol három és tíz között valószínűleg a megfelelő szám.
+
+87
+00:04:54,190 --> 00:04:56,840
+Példákat szeretne megnevezni és leírni.
+
+88
+00:04:56,840 --> 00:05:01,680
+Tehát talán ennek az ötletnek a neve vizuális barát közelség. Le@@
+
+89
+00:05:01,680 --> 00:05:05,700
+het, hogy felvázolhatod, szóval ez a fajta, úgy
+
+90
+00:05:05,700 --> 00:05:08,950
+hogy ez az amerikai cipő, a Croc nevű amerikai cipő egy darabig elvit
+
+91
+00:05:08,950 --> 00:05:14,120
+te az országot, és a gyerekek gyakran díszítették őket ezekkel a kis darabokkal, amilyen csapokkal.
+
+92
+00:05:14,120 --> 00:05:17,677
+És talán az az ötlet, hogy ezen a Croc minden játéka
+
+93
+00:05:17,677 --> 00:05:21,690
+egy baráttal folytatott kereskedést jelent, és akkor ragyog, amikor az adott barát a közelben van.
+
+94
+00:05:21,690 --> 00:05:24,680
+Tehát ezt a példát neveztük el, ami a vizuális bará
+
+95
+00:05:24,680 --> 00:05:28,100
+ti közelség, megadtál egy képet, ez opcionális, de nagyon jó, ha igen.
+
+96
+00:05:28,100 --> 00:05:30,630
+És ezt egy mondatban írtuk le, hogy
+
+97
+00:05:30,630 --> 00:05:32,440
+valaki megértse, mi ez az ötlet. És
+
+98
+00:05:33,700 --> 00:05:38,155
+akkor, a következő lépés az, hogy valóban értékelje ezt az ötletet és más ötleteket, amelyek esetleg lehetnek a tervezésre gyakorolt
+
+99
+00:05:38,155 --> 00:05:43,315
+következményei alapján, vagy a tervezési
+
+100
+00:05:43,315 --> 00:05:47,305
+követelményei vagy a személyiségei alapján, vagy ahogyan ténylegesen megfogalmazod,
+
+101
+00:05:47,305 --> 00:05:50,265
+majd formalizálod a formatív tanulmány eredményeit.
+
+102
+00:05:50,265 --> 00:05:52,915
+Tehát például talán a formáló tanulmányában, amely emberekkel
+
+103
+00:05:52,915 --> 00:05:57,290
+interjút készít a közösségi fotók lehetőségéről vagy az emberek megfigyeléséről.
+
+104
+00:05:57,290 --> 00:05:59,670
+Lehet, hogy négy következményt talált a tervezésre,
+
+105
+00:05:59,670 --> 00:06:04,630
+mint például a fizikai aktivitás ösztönzése, így fizikailag aktívnak kell lennie.
+
+106
+00:06:05,650 --> 00:06:07,250
+Megvédik a felhasználó magánéletét.
+
+107
+00:06:07,250 --> 00:06:11,390
+Támogatják a személyre szabást, és ezt a gyűjtési késztetést használják fel.
+
+108
+00:06:11,390 --> 00:06:14,580
+Tehát az emberek gyakran el akarják kapni mindet, legyen szó Pokémonról, tűkről vagy kitűzésről, vagy
+
+109
+00:06:14,580 --> 00:06:16,600
+bármi is az.
+
+110
+00:06:16,600 --> 00:06:18,830
+Tehát, ha ez a négy tervalkalmazásod,
+
+111
+00:06:18,830 --> 00:06:23,430
+megkérheted csapata minden tagját, hogy olvassa el az egyes ötletskálákat
+
+112
+00:06:23,430 --> 00:06:28,080
+egy-öt közötti skálán annak alapján, hogy valójában mennyit szolgálnak az ötletre épül, vagy
+
+113
+00:06:28,080 --> 00:06:31,790
+hozzájárul ehhez az ötlethez vagy válaszhoz adott konkrét következményre.
+
+114
+00:06:31,790 --> 00:06:35,540
+Így például sokan gondolhattak arra, hogy ez
+
+115
+00:06:37,600 --> 00:06:42,140
+nem olyan jó aktív használatra, mert ezek a kereskedett csapok bármi is világítanak.
+
+116
+00:06:42,140 --> 00:06:45,210
+De nagyon jó a gyűjtőtárgyak ezen ötletének kiaknázásában.
+
+117
+00:06:45,210 --> 00:06:48,130
+És nagyon jó a személyre szabás ezen ötletének kiaknázásában.
+
+118
+00:06:48,130 --> 00:06:51,550
+Mintha valóban kiválaszthatja a csapokat, és eldöntheti, hogy melyik tollakkal kereskedjen. És
+
+119
+00:06:55,160 --> 00:06:58,330
+ami a magánéletet illeti, ez valahogy középen van, talán nem akarja, hogy a tartózkodási helyét megosztaná a barátoddal, csak azért, mert kicserélte a pin-kódot.
+
+120
+00:06:58,330 --> 00:07:00,240
+Tehát ez sértheti egyesek magánéletét, de
+
+121
+00:07:00,240 --> 00:07:01,540
+talán mások rendben lennének ezzel.
+
+122
+00:07:01,540 --> 00:07:03,080
+Tehát lényegében,
+
+123
+00:07:03,080 --> 00:07:07,970
+ezek az ötletek mindegyikét valahogy figyelembe veszik ezeket a dimenziókat.
+
+124
+00:07:11,310 --> 00:07:16,740
+És talán meg akarja újraértékelni vagy finomítani, hogy az Ön következményeiről vagy személyéről van szó, vagy potenciálisan akár
+
+125
+00:07:16,740 --> 00:07:20,625
+relatív fontosságuk alapján is rangsorolni őket, mielőtt végigmenné ezt a folyamatot,
+
+126
+00:07:20,625 --> 00:07:24,170
+mert valóban segíthet számszerűsíteni, hogy mely dolgok fontosak, és
+
+127
+00:07:24,170 --> 00:07:28,080
+hogyan teljesít ez az ötlet mindezen követelményeknek.
+
+128
+00:07:30,090 --> 00:07:31,810
+A következő rész egyfajta szubjektív.
+
+129
+00:07:31,810 --> 00:07:34,140
+A minősítések kombinálásának vagy a legígéretesebb öt
+
+130
+00:07:34,140 --> 00:07:37,460
+letek megvitatásának vagy kiválasztásának folyamata valóban rajtad múlik.
+
+131
+00:07:37,460 --> 00:07:41,350
+Csak átlagolhatja ezeket az értékelési pontszámokat a különböző kritéri
+
+132
+00:07:41,350 --> 00:07:43,180
+umok alapján, talán ez jó válaszhoz vezet.
+
+133
+00:07:44,330 --> 00:07:48,160
+Vagy talán a csapattagok újabb szavazási fordulóját von
+
+134
+00:07:48,160 --> 00:07:51,380
+ja be, miután lefolytatta ezt a vitát, ahol ezeket a tervezési követelményeket
+
+135
+00:07:51,380 --> 00:07:53,280
+vagy személyeket valóban figyelembe veszik.
+
+136
+00:07:53,280 --> 00:07:59,280
+Tehát ennek a szavazási folyamatnak nem kell személyenként egyfajta öt
+
+137
+00:08:03,710 --> 00:08:07,000
+letnek lennie, valójában ennek egyik leghasznosabb módjának tartom, ha minden embernek több pontot adok az ötletek közötti megosztáshoz.
+
+138
+00:08:07,000 --> 00:08:10,590
+Tegyük fel tehát, hogy elmondja csapata minden tagjának, hogy tíz szavazata van, és úgy
+
+139
+00:08:10,590 --> 00:08:14,430
+helyezhetik el őket, ahogy akarják. Az ötleteik között rendelkezésre állnak.
+
+140
+00:08:14,430 --> 00:08:19,020
+Tehát például, ha a csapat adott tagja nagyon erősen érzi magát
+
+141
+00:08:19,020 --> 00:08:21,320
+, csak egy konkrét ötletet, ez a legjobb út.
+
+142
+00:08:21,320 --> 00:08:24,620
+Valójában mind a tíz szavazatukat erre az ötletre helyezik.
+
+143
+00:08:24,620 --> 00:08:27,340
+Most az is előfordulhat, hogy
+
+144
+00:08:27,340 --> 00:08:29,890
+három ötlet van a fajtádban, ha suttoghatnál közöttük.
+
+145
+00:08:29,890 --> 00:08:32,390
+Tehát ne adjon meg a három szavazat mindegyikét például. És az
+
+146
+00:08:34,030 --> 00:08:37,500
+egyik módja annak, hogy ezt gyakran működtetem, az a poszt-it jegyzetek, tehát
+
+147
+00:08:37,500 --> 00:08:42,320
+itt van egy példa arra, hogy hol voltak hallgatóim, az ötleteket rögzítették, és a diá
+
+148
+00:08:42,320 --> 00:08:46,280
+kok szavaztak azzal, hogy csak post-it jegyzeteiket tettek bizonyos ötletekről.
+
+149
+00:08:46,280 --> 00:08:47,090
+Nagyon vizuális,
+
+150
+00:08:47,090 --> 00:08:50,080
+nagyon könnyű látni, hogy hány szavazatot kap egy adott ötlet, és
+
+151
+00:08:50,080 --> 00:08:53,030
+segít az embereknek dönteni arról, hogyan helyezzék el szavazataikat.
+
+152
+00:08:54,880 --> 00:08:59,100
+Tehát remélhetőleg ezen a folyamat során valóban eljut azokhoz az ötletekhez, amelyek a
+
+153
+00:08:59,100 --> 00:09:03,600
+legígéretesebbnek tűnnek, vagy legalábbis olyanokhoz, amelyeket most közölni szeretne az érdekelt felekkel
+
+154
+00:09:03,600 --> 00:09:05,990
+, a felhasználókkal vagy esetleg a menedzserével.
+
+155
+00:09:05,990 --> 00:09:09,670
+Vagy aki valóban kitalálja, melyek a következő lépések,
+
+156
+00:09:09,670 --> 00:09:12,870
+vagy továbbra is visszajelzést ad arról, hogy mik lehetnek a következő lépések.
+
+157
+00:09:13,950 --> 00:09:17,520
+Tehát általában az, amit a tervezők ezen lépések mellett tesznek, az
+
+158
+00:09:17,520 --> 00:09:20,300
+konkrét alternatívák kitalálása.
+
+159
+00:09:20,300 --> 00:09:22,160
+Talán úgy döntöttél, hogy igen,
+
+160
+00:09:22,160 --> 00:09:25,180
+a barátaihoz való vizuális közelség az, ahogyan cipővel akarsz menni.
+
+161
+00:09:25,180 --> 00:09:28,540
+De most valójában ki kell derítenie, hogyan
+
+162
+00:09:28,540 --> 00:09:29,110
+határozzák meg ezt a vizuális közelséget.
+
+163
+00:09:29,110 --> 00:09:32,878
+Tehát valójában egy másik ötlettömeg és finomítás folyamatán mehet keresztül.
+
+164
+00:09:32,878 --> 00:09:37,060
+Tehát például a tanulmány, amelyet gyakran használok, a megosztábla
+
+165
+00:09:37,060 --> 00:09:38,710
+rendszer ötlete, amely összeköti a szülőket és a gyerekeket.
+
+166
+00:09:38,710 --> 00:09:41,780
+Tehát egyszer úgy döntöttünk, hogy az
+
+167
+00:09:41,780 --> 00:09:43,880
+első ötletsorozatból származó kameravetítő rendszert akarunk használni.
+
+168
+00:09:43,880 --> 00:09:46,850
+Most egy egész folyamaton mentünk keresztül, hogy megpróbáljuk jól kitalálni, hogyan
+
+169
+00:09:46,850 --> 00:09:48,620
+fog kinézni az a kameravetítő rendszer.
+
+170
+00:09:48,620 --> 00:09:50,090
+Asztali lámpa lesz belőle?
+
+171
+00:09:50,090 --> 00:09:51,020
+Egy doboz lesz belőle?
+
+172
+00:09:51,020 --> 00:09:51,990
+Sátor lesz belőle?
+
+173
+00:09:51,990 --> 00:09:53,150
+Szekrény lesz belőle?
+
+174
+00:09:53,150 --> 00:09:53,860
+Mi lesz az? A
+
+175
+00:09:55,600 --> 00:09:58,760
+vázlatkészítés és a történetírás itt nagyon értékes.
+
+176
+00:09:58,760 --> 00:10:01,880
+Van egy videó, amelyet megnézhet a különféle ötletek kommunikációjáról, hogy maradjanak,
+
+177
+00:10:01,880 --> 00:10:07,315
+valóban szószóltak a vázlatkészítésnek, mint az ötletek kifejezésének jó módjának. Az
+
+178
+00:10:08,115 --> 00:10:12,145
+ötletek kritikája és finomítása, függetlenül attól, hogy ezt érdekelt felekkel, résztvevőkkel végzi, vagy a
+
+179
+00:10:12,145 --> 00:10:15,055
+csapatodon belül, vagy esetleg a menedzserrel.
+
+180
+00:10:15,055 --> 00:10:18,735
+Igaz
+
+181
+00:10:18,735 --> 00:10:22,045
+án értékes folyamat lehet, ha ténylegesen eljutunk annak a lényegéhez, ami jóvá teszi az ötletet, vagy esetleg kivesszük az ötlet negatíváit.
+
+182
+00:10:23,155 --> 00:10:25,985
+És végül, remélem, ideális esetben mindenki ezt megteszi
+
+183
+00:10:25,985 --> 00:10:29,130
+ebben a szakaszban, mielőtt döntene a végső ötletet, amelyet megvalósítani kell.
+
+184
+00:10:29,130 --> 00:10:30,780
+Valójában a felhasználói visszajelzések megszerzése.
+
+185
+00:10:30,780 --> 00:10:34,290
+Tehát ezen a ponton az ötleteid valószínűleg egyetlen bekezdésben vagy egyetlen
+
+186
+00:10:34,290 --> 00:10:37,720
+vázlatként vagy rajzként fejeződnek ki, így nagyon könnyű ezt eljuttatni
+
+187
+00:10:37,720 --> 00:10:39,850
+néhány felhasználóhoz, és azt mondani, hogy itt gondoltunk.
+
+188
+00:10:39,850 --> 00:10:41,650
+Gondolod, hogy ez beválna neked?
+
+189
+00:10:41,650 --> 00:10:42,930
+Mert ha valami nem működik szá
+
+190
+00:10:42,930 --> 00:10:45,740
+mukra, akkor valami tényleg ellentmond az életük élésének módjával.
+
+191
+00:10:45,740 --> 00:10:48,540
+Erről akkor akarsz megtudni, amikor 15 percet
+
+192
+00:10:48,540 --> 00:10:52,010
+szenteltél valami vázlatkészítésére, nem pedig akkor, amikor öt évet kötöttél el
+
+193
+00:10:52,010 --> 00:10:54,090
+valami új technológia kiépítésére.
+
+194
+00:10:54,090 --> 00:10:57,700
+Tehát igen, minél többet kap a felhasználói visszajelzést, annál jobban kezeli a kockázatát.
+
+195
+00:10:57,700 --> 00:11:00,070
+És ezt határozottan ajánlom, hogy tegye meg.
+
+196
+00:11:00,070 --> 00:11:03,830
+Tehát remélhetőleg ez a videó némi
+
+197
+00:11:08,690 --> 00:11:13,700
+betekintést nyújtott abba, hogyan lehet valójában egy 500, 5000 vagy 100 ötletből álló készletből vagy bármi másból egy kezelhetőbb és konkrétabb ötletkészletre váltani, amelyet a tervek során megvalósíthatsz.
+
+198
+00:11:13,700 --> 00:11:15,889
+És találkozunk a következő videóban.

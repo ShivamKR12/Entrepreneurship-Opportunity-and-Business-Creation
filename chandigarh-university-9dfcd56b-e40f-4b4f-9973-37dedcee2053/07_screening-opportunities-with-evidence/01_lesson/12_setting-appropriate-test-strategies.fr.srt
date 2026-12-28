@@ -1,0 +1,339 @@
+1
+00:00:00,290 --> 00:00:03,420
+Le moment est venu d'
+
+2
+00:00:03,420 --> 00:00:05,565
+exposer les hypothèses spécifiques que vous faites
+
+3
+00:00:05,565 --> 00:00:08,040
+sur les raisons pour lesquelles ce concept particulier
+
+4
+00:00:08,040 --> 00:00:10,590
+passe chacun de ces tests.
+
+5
+00:00:10,590 --> 00:00:12,870
+C'est peut-être le bon moment pour revenir à
+
+6
+00:00:12,870 --> 00:00:15,645
+votre cahier des charges et à vos critères de conception.
+
+7
+00:00:15,645 --> 00:00:17,880
+Le brief de conception doit vous rappeler
+
+8
+00:00:17,880 --> 00:00:20,670
+les objectifs organisationnels stratégiques
+
+9
+00:00:20,670 --> 00:00:22,080
+que vous souhaitiez atteindre lorsque vous avez
+
+10
+00:00:22,080 --> 00:00:24,150
+entamé cette aventure d'innovation.
+
+11
+00:00:24,150 --> 00:00:27,840
+Les critères de conception contiennent les éléments essentiels
+
+12
+00:00:27,840 --> 00:00:29,580
+auxquels le concept doit répondre pour
+
+13
+00:00:29,580 --> 00:00:31,650
+créer de la valeur pour vos utilisateurs.
+
+14
+00:00:31,650 --> 00:00:33,570
+Ceci est basé sur votre travail de découverte, de votre
+
+15
+00:00:33,570 --> 00:00:35,475
+rappel pendant ce qui est.
+
+16
+00:00:35,475 --> 00:00:38,405
+Vous devez vous assurer que vos hypothèses relatives à
+
+17
+00:00:38,405 --> 00:00:41,330
+chaque test individuel, aux
+
+18
+00:00:44,420 --> 00:00:49,225
+tests de valeur, d'exécution, d'évolutivité et de défendabilité sont aussi explicites et testables que possible.
+
+19
+00:00:49,225 --> 00:00:52,130
+Maintenant, n'oubliez pas que ces hypothèses
+
+20
+00:00:52,130 --> 00:00:55,555
+tournent autour d'un ensemble de suppositions éclairées que vous avez faites. En cas
+
+21
+00:00:55,555 --> 00:00:59,220
+d'incertitude, nous ne pouvons que deviner.
+
+22
+00:00:59,220 --> 00:01:02,690
+Vous avez donc deviné quelles sont vos principales parties prenantes et vos principaux
+
+23
+00:01:02,690 --> 00:01:04,580
+clients et pourquoi vous pensez que
+
+24
+00:01:04,580 --> 00:01:07,435
+ce concept créera une valeur supérieure pour eux.
+
+25
+00:01:07,435 --> 00:01:09,710
+Vous avez fait quelques suppositions éclairées sur
+
+26
+00:01:09,710 --> 00:01:11,240
+votre organisation et sur la manière dont
+
+27
+00:01:11,240 --> 00:01:13,310
+vous allez créer et fournir cette valeur,
+
+28
+00:01:13,310 --> 00:01:15,200
+ainsi que sur les partenaires et
+
+29
+00:01:15,200 --> 00:01:18,160
+les capacités dont vous aurez besoin pour tirer parti.
+
+30
+00:01:18,160 --> 00:01:20,990
+Vous avez fait quelques suppositions plus éclairées
+
+31
+00:01:20,990 --> 00:01:22,370
+quant à l'avantage de
+
+32
+00:01:22,370 --> 00:01:24,110
+votre nouveau concept par rapport
+
+33
+00:01:24,110 --> 00:01:26,930
+aux autres alternatives proposées aux utilisateurs.
+
+34
+00:01:26,930 --> 00:01:29,390
+Quelles autres organisations sont susceptibles d'être
+
+35
+00:01:29,390 --> 00:01:32,080
+touchées et comment réagiront-elles ?
+
+36
+00:01:32,080 --> 00:01:35,120
+Sont-ils capables de copier rapidement vos idées
+
+37
+00:01:35,120 --> 00:01:38,015
+ou d'interférer avec elles d'une autre manière ?
+
+38
+00:01:38,015 --> 00:01:40,550
+À ce stade, vous avez probablement créé
+
+39
+00:01:40,550 --> 00:01:43,415
+bien plus d'hypothèses que vous ne pouvez en tester.
+
+40
+00:01:43,415 --> 00:01:46,850
+Il est maintenant important de mettre en évidence les quelques
+
+41
+00:01:46,850 --> 00:01:51,415
+hypothèses qui sous-tendent réellement votre idée.
+
+42
+00:01:51,415 --> 00:01:54,530
+Le timing est d'une importance capitale
+
+43
+00:01:54,530 --> 00:01:56,425
+à prendre en compte dans tout cela.
+
+44
+00:01:56,425 --> 00:01:58,580
+En général, les deux tests
+
+45
+00:01:58,580 --> 00:02:00,560
+les plus importants aux premiers stades
+
+46
+00:02:00,560 --> 00:02:04,610
+de l'innovation sont le test de valeur et le test d'exécution. La
+
+47
+00:02:04,610 --> 00:02:07,370
+mise à l'échelle et la durabilité
+
+48
+00:02:07,370 --> 00:02:10,600
+interviennent presque toujours plus tard, au fur et à mesure que vous en apprenez davantage sur la nouvelle offre.
+
+49
+00:02:10,600 --> 00:02:12,215
+Comme je l'ai dit plus tôt, la
+
+50
+00:02:12,215 --> 00:02:15,295
+plupart des nouveaux concepts échouent au test de valeur.
+
+51
+00:02:15,295 --> 00:02:16,760
+C'est pourquoi nous
+
+52
+00:02:16,760 --> 00:02:19,915
+vous suggérons de concentrer vos premières expériences sur ce point.
+
+53
+00:02:19,915 --> 00:02:22,490
+Après avoir réduit vos hypothèses à
+
+54
+00:02:22,490 --> 00:02:24,635
+un nombre gérable à des fins de test,
+
+55
+00:02:24,635 --> 00:02:26,420
+vous devez déterminer
+
+56
+00:02:26,420 --> 00:02:29,030
+quelles sont les données dont vous aurez besoin pour les tester
+
+57
+00:02:29,030 --> 00:02:31,640
+et où les trouver.
+
+58
+00:02:31,640 --> 00:02:34,250
+Au début, il est essentiel de
+
+59
+00:02:34,250 --> 00:02:36,560
+réfléchir à l'apparence des données qui
+
+60
+00:02:36,560 --> 00:02:41,665
+confirmeraient ou infirmeraient votre hypothèse.
+
+61
+00:02:41,665 --> 00:02:45,755
+Maintenant, étant donné que beaucoup d'entre nous sont obsédés par les données,
+
+62
+00:02:45,755 --> 00:02:49,490
+on aurait pu croire que tout cela allait être un jeu d'enfant.
+
+63
+00:02:49,490 --> 00:02:51,830
+Eh bien, je dois te prévenir.
+
+64
+00:02:51,830 --> 00:02:53,945
+Cette tâche s'avère
+
+65
+00:02:53,945 --> 00:02:57,195
+étonnamment difficile. Pourquoi est-ce le cas ?
+
+66
+00:02:57,195 --> 00:03:00,470
+Eh bien, c'est parce que la plupart d'entre nous ont appris à
+
+67
+00:03:00,470 --> 00:03:04,225
+utiliser les informations que quelqu'un nous donne.
+
+68
+00:03:04,225 --> 00:03:06,380
+Mais maintenant, nous vous demandons d'
+
+69
+00:03:06,380 --> 00:03:08,765
+agir en vous basant sur des hypothèses,
+
+70
+00:03:08,765 --> 00:03:11,645
+ce qui signifie que nous faisons exactement le contraire.
+
+71
+00:03:11,645 --> 00:03:14,600
+Nous commençons par identifier les informations dont nous avons besoin,
+
+72
+00:03:14,600 --> 00:03:17,290
+puis nous déterminons où les obtenir.
+
+73
+00:03:17,290 --> 00:03:20,675
+Cela demande de la patience et de la pratique,
+
+74
+00:03:20,675 --> 00:03:24,665
+et il faut une équipe aux points de vue variés.
+
+75
+00:03:24,665 --> 00:03:27,710
+C'est là
+
+76
+00:03:27,710 --> 00:03:30,655
+que les sceptiques désignés dont nous avons parlé s'avèrent très utiles.
+
+77
+00:03:30,655 --> 00:03:34,445
+Les sceptiques sont habiles à rechercher les failles de la logique, alors qu'en
+
+78
+00:03:34,445 --> 00:03:36,185
+tant que leaders de l'innovation
+
+79
+00:03:36,185 --> 00:03:39,215
+, nous avons tendance à être des optimistes désespérés.
+
+80
+00:03:39,215 --> 00:03:40,925
+Mais il faut
+
+81
+00:03:40,925 --> 00:03:46,320
+à la fois des qualités, du scepticisme et de l'optimisme pour trouver
+
+82
+00:03:46,320 --> 00:03:48,680
+et mettre en œuvre des innovations. C'est pourquoi vous découvrirez comment intégrer
+
+83
+00:03:48,680 --> 00:03:50,840
+ces sceptiques à
+
+84
+00:03:50,840 --> 00:03:54,230
+votre équipe afin qu'ils puissent partager leurs préoccupations de
+
+85
+00:03:54,230 --> 00:03:59,100
+manière productive et vous aider à concevoir de meilleures expériences.

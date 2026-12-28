@@ -1,0 +1,679 @@
+1
+00:00:04,070 --> 00:00:09,090
+Esingizda bo'lsin, biz startapni Stiv Blank kabi aniqladik.
+
+2
+00:00:09,090 --> 00:00:12,735
+Startap - bu tak
+
+3
+00:00:12,735 --> 00:00:15,705
+rorlanadigan
+
+4
+00:00:15,705 --> 00:00:18,045
+va ölçeklenebilir biznes modelini qidirish uchun ishlatiladigan vaqtinchalik tashkilot.
+
+5
+00:00:18,045 --> 00:00:20,490
+Avvalgi videolarda biz birinchi navbat
+
+6
+00:00:20,490 --> 00:00:23,370
+da biznes modeli aslida nima ekanligi haqida suhbatlashdik.
+
+7
+00:00:23,370 --> 00:00:26,160
+Bu boshlang'ich nuqtasi edi, chunki biz haqiqatan ham qi
+
+8
+00:00:26,160 --> 00:00:29,175
+dirayotganimizni bilish muhimdir.
+
+9
+00:00:29,175 --> 00:00:31,535
+Ikkinchidan, biz
+
+10
+00:00:31,535 --> 00:00:35,390
+dizayndagi fikrlash, samaradorlik va ozg'
+
+11
+00:00:35,390 --> 00:00:38,765
+in startap kabi usullar,
+
+12
+00:00:38,765 --> 00:00:43,005
+tadbirkorlarning xatarni va xatolarni boshqarish bilan birga qidirishning turli usullari sifatida gaplash
+
+13
+00:00:43,005 --> 00:00:45,505
+dik. Umid
+
+14
+00:00:48,050 --> 00:00:51,260
+qilamanki, siz g'oyalarni
+
+15
+00:00:51,260 --> 00:00:55,190
+rivojlantirishingiz kerak bo'lganda yoki bu g'oyalarni
+
+16
+00:00:55,190 --> 00:01:00,445
+imkoniyatlarga va haqiqatga aylantirish jarayonida qaerda ekanligingizni hozirgacha tushundingiz.
+
+17
+00:01:00,445 --> 00:01:03,860
+Siz, ehtimol, ammo hayron qilgan,
+
+18
+00:01:03,860 --> 00:01:06,185
+Biz ish rejasi
+
+19
+00:01:06,185 --> 00:01:08,840
+roli haqida gapirishni boshlash uchun ketayotgan edi qachon.
+
+20
+00:01:08,840 --> 00:01:11,260
+Tadbirkorlar bunday qilmaydimi?
+
+21
+00:01:11,260 --> 00:01:12,650
+ishlab chiqish va
+
+22
+00:01:15,235 --> 00:01:18,475
+ularning biznes g'oyasini rivojlantirish maqsadida, pul yig'ish maqsadida biznes reja tashkil yozish?
+
+23
+00:01:18,475 --> 00:01:21,005
+Biroq, siz hoz
+
+24
+00:01:25,450 --> 00:01:27,800
+ir g'oyalar, albatta, tadbirkorlikning boshlang'ich nuqtasi emasligini va tadbirkorlik jarayoni g'oya,
+
+25
+00:01:31,745 --> 00:01:35,765
+ijro etish, gipotezani sinash va moslashtirish orqali o'tadigan iterativ jarayon ekanligini tushungan bo'lishingiz kerak edi
+
+26
+00:01:35,765 --> 00:01:39,055
+yoki bir necha turda pivots.
+
+27
+00:01:39,055 --> 00:01:41,525
+Agar shunday bo'lsa,
+
+28
+00:01:41,525 --> 00:01:45,215
+unda qanday qilib siz haqiqatan ham aniq rejani ishlab chiqishingiz mumkin
+
+29
+00:01:45,215 --> 00:01:48,860
+va uni bajarishingiz yoki u bilan pul yig'ishingiz mumkin?
+
+30
+00:01:48,860 --> 00:01:51,665
+O'sha savolga javob berish uchun av
+
+31
+00:01:51,665 --> 00:01:53,600
+valo
+
+32
+00:01:55,700 --> 00:02:00,155
+biznes rejalarning tadbirkorlik faoliyatini tushuntirishdagi o'rni haqida bilgan narsalarimizga qarashni boshlaylik.
+
+33
+00:02:00,155 --> 00:02:03,815
+Savol muhim ahamiyatga ega, chunki tadqiqotlar
+
+34
+00:02:03,815 --> 00:02:06,380
+ko'plab tadbirkorlar aslida hech qachon
+
+35
+00:02:06,380 --> 00:02:08,185
+rasmiy biznes-rejani yozmasligini ko'rsatdi.
+
+36
+00:02:08,185 --> 00:02:12,745
+2000 yilda Amar Bhide tomonidan olib
+
+37
+00:02:18,980 --> 00:02:25,050
+borilgan tadqiqot shuni ko'rsatdiki, tadbirkorlarning katta namunasi orasida 40 foizi hech qachon hech qanday biznes-reja yozmaganlar,26 foizi konvert rejasining bir qismini orqasiga ega edi
+
+38
+00:02:25,050 --> 00:02:29,325
+va atigi 28 foizi rasmiy rejaga ega edi.
+
+39
+00:02:29,325 --> 00:02:31,970
+Biroq, biznes-reja
+
+40
+00:02:31,970 --> 00:02:35,210
+yozish
+
+41
+00:02:37,160 --> 00:02:39,154
+tadbirkorlik korxonalari uchun ustun ishlashga olib keladimi yoki yo'qmi degan savol tug'iladi.
+
+42
+00:02:39,154 --> 00:02:43,580
+Rasmiy
+
+43
+00:02:43,580 --> 00:02:45,530
+reja yozadigan tadbirkorlarning 28 foizi ham ustun ko'rsatkichlarga
+
+44
+00:02:45,530 --> 00:02:48,025
+ega bo'lganlar bo'larmidi?
+
+45
+00:02:48,025 --> 00:02:50,360
+Bu savol so'nggi bir
+
+46
+00:02:51,950 --> 00:02:55,130
+necha yil ichida ko'plab tadqiqot guruhlarini qiziqtirdi va tobora ko'proq.
+
+47
+00:02:55,130 --> 00:02:57,530
+Ajablanarlisi shund
+
+48
+00:02:57,530 --> 00:03:00,970
+aki, bu savolga haqiqiy aniq javob yo'q.
+
+49
+00:03:00,970 --> 00:03:03,730
+Amar Bhide, masalan,
+
+50
+00:03:06,650 --> 00:03:09,245
+Inc 500 ro'yxatidagi eng muvaffaqiyatli 500 ta ta'sischilar orasida
+
+51
+00:03:09,245 --> 00:03:11,390
+faqat 40 foizi
+
+52
+00:03:11,390 --> 00:03:14,065
+bir nuqtada biznes-reja yozganligini
+
+53
+00:03:20,765 --> 00:03:23,425
+va o'sha 40 foizning 65 foizi o'zlarining biznes-rejasida bo'lgan narsalardan butunlay boshqacha narsa qilganini aniqladi.
+
+54
+00:03:23,425 --> 00:03:26,915
+Germaniyada bu safar so'nggi tadqiqotlar,
+
+55
+00:03:28,430 --> 00:03:31,010
+tadbirkorlar biznes-rejalashtirish bilan shug'ullan
+
+56
+00:03:31,010 --> 00:03:34,235
+sa, ularning ishlashi aslida yomonlashadi, sh
+
+57
+00:03:34,235 --> 00:03:36,775
+uni ko'rsatdiki, bunday qanday bo'lishi mumkin?
+
+58
+00:03:36,775 --> 00:03:38,810
+Yana bitta topilma
+
+59
+00:03:38,810 --> 00:03:41,840
+bu ajablanarli topilmalarga yana bir oz yorug'lik berdi.
+
+60
+00:03:41,840 --> 00:03:45,710
+Biznesni rejalashtirishning ish
+
+61
+00:03:45,710 --> 00:03:51,375
+lashga ta'siri yuqori noaniqlik vaziyatlarida
+
+62
+00:03:51,375 --> 00:03:53,150
+va tadbirkorlik jamoasi
+
+63
+00:03:53,150 --> 00:03:55,975
+juda kam tajribaga ega bo'lganda eng yomon ko'rinadi.
+
+64
+00:03:55,975 --> 00:03:59,445
+Boshqacha qilib aytganda,
+
+65
+00:03:59,445 --> 00:04:01,970
+tadbirkor qanchalik noaniq va kamroq malakali
+
+66
+00:04:01,970 --> 00:04:03,890
+bo'lsa,
+
+67
+00:04:03,890 --> 00:04:07,500
+rasmiy biznes-rejaga tayanishdan qochish shuncha yaxshi bo'ladi.
+
+68
+00:04:07,700 --> 00:04:11,475
+Bu ajoyib topilma,
+
+69
+00:04:11,475 --> 00:04:14,945
+shunday emasmi, investorlar, banklar, korxona
+
+70
+00:04:14,945 --> 00:04:17,120
+musobaqalari, ham
+
+71
+00:04:17,120 --> 00:04:20,375
+masi sizdan biznes-rejalar yozishingizni so'rashadi
+
+72
+00:04:20,375 --> 00:04:22,130
+, hali, hatto
+
+73
+00:04:22,130 --> 00:04:25,000
+u erda ham javob murakkab ko'rinadi.
+
+74
+00:04:25,000 --> 00:04:27,050
+Investorlar ko'pincha
+
+75
+00:04:27,050 --> 00:04:29,150
+ular tadbirkorlar rivojlantirish istayman, deb aytish,
+
+76
+00:04:29,150 --> 00:04:31,100
+va biznes rejalarini taqdim,
+
+77
+00:04:31,100 --> 00:04:33,560
+lekin ko'pchilik bu kel
+
+78
+00:04:33,560 --> 00:04:38,275
+ajakdagi bashoratlar bilan aralashtirmaslik kerakligini tushunadi.
+
+79
+00:04:38,275 --> 00:04:41,325
+Bularning barchasini qanday ma'noga keltira
+
+80
+00:04:41,325 --> 00:04:44,415
+olasiz va ayniqsa hozir nima qilishingiz kerak?
+
+81
+00:04:44,415 --> 00:04:47,840
+Javob
+
+82
+00:04:49,670 --> 00:04:51,320
+tadbirkorlik yondashuvi uchun asosiy bo'lgan biz o'rgangan narsada yashiringan.
+
+83
+00:04:51,320 --> 00:04:53,675
+Biznes-rejani
+
+84
+00:04:53,675 --> 00:04:56,869
+kelajakni bashorat qilish vositasi sifatida emas,
+
+85
+00:04:56,869 --> 00:04:59,480
+balki sizning
+
+86
+00:04:59,480 --> 00:05:02,835
+biznes modelingiz haqida nimani o'rganayotganingizni kuzatib borish uchun ko'rib chiqishingiz kerak.
+
+87
+00:05:02,835 --> 00:05:07,465
+Nima bo'lishidan qat'iy nazar, sizning biznesingiz omon q
+
+88
+00:05:07,465 --> 00:05:12,055
+olish ehtimoli sizda ishlaydigan biznes modelga ega bo'lishingizga bog'liq. Ish@@
+
+89
+00:05:12,055 --> 00:05:15,490
+laydigan biznes modeliga ega bo'lish uchun
+
+90
+00:05:15,490 --> 00:05:18,025
+siz qiymatni yaratadigan usulingiz o'sha qiymatni et
+
+91
+00:05:18,025 --> 00:05:21,610
+kazib berish usulingiz bilan moslashtirilishi kerak
+
+92
+00:05:21,610 --> 00:05:24,670
+va sizning uzoq muddatli omon qolishingiz
+
+93
+00:05:24,670 --> 00:05:28,390
+siz o'sha qiymatni qanday qo'lga olishingiz mumkinligiga bog'liq bo'ladi.
+
+94
+00:05:28,390 --> 00:05:31,315
+Biznes-rejani
+
+95
+00:05:31,315 --> 00:05:34,150
+kelajakni bashorat qilish vositasi sifatida ko'rish o'rniga
+
+96
+00:05:34,150 --> 00:05:38,005
+,
+
+97
+00:05:38,005 --> 00:05:43,060
+hozirgi narsani tushunish va kelajakni tasavvur qilish vositasi sifatida ko'rganingizda yaxshiroq ishlaydigan ko'rinadi.
+
+98
+00:05:43,060 --> 00:05:45,505
+Bu sizning uy vazifangiz,
+
+99
+00:05:45,505 --> 00:05:48,010
+sizning
+
+100
+00:05:48,010 --> 00:05:50,500
+imkoniyatingiz haqida to'plagan dalillarni kuzatib bor
+
+101
+00:05:50,500 --> 00:05:53,410
+adigan jurnalingiz va uni
+
+102
+00:05:53,410 --> 00:05:56,905
+yaxshiroq tushunish uchun qo'yishingiz kerak bo'lgan keyingi qadamlaringiz.
+
+103
+00:05:56,905 --> 00:05:59,800
+Boshqacha qilib aytganda, tadbirkorlik sizni
+
+104
+00:06:02,229 --> 00:06:04,765
+yo'nalishni yoki pivot o'zgartirishingizni talab qilishi mumkin bo'lgan qidiruv jarayoni ekanligini hisobga olsak,
+
+105
+00:06:04,765 --> 00:06:07,600
+hech qachon biznes-rejangizni
+
+106
+00:06:09,580 --> 00:06:13,105
+yozishingiz va keyin qat'iy bajarishingiz kerak bo'lgan reja deb hisoblamasligingiz kerak.
+
+107
+00:06:13,105 --> 00:06:18,070
+Aksincha, biznes-reja hozirni
+
+108
+00:06:20,065 --> 00:06:23,755
+tushunish va kelajakni tasavvur qilish uchun zimmasidagi harakatlar bilan doimiy ravishda qayta yoziladi. Eh@@
+
+109
+00:06:23,755 --> 00:06:26,005
+timol,
+
+110
+00:06:26,005 --> 00:06:28,900
+ko'pchilik odamlar
+
+111
+00:06:28,900 --> 00:06:31,750
+biznes-reja atamasidan foydalanishdan uzoqlashishni boshladilar
+
+112
+00:06:31,750 --> 00:06:35,020
+va muddatli rejani bekor qilish
+
+113
+00:06:37,045 --> 00:06:41,840
+uchun o'z biznes modeli, maydonchali pastki yoki boshqa atamalar haqida gapira boshladilar.
+
+114
+00:06:42,270 --> 00:06:44,860
+O'zingizdan keyin so'rash
+
+115
+00:06:44,860 --> 00:06:48,340
+ingiz mumkin, mayli, agar
+
+116
+00:06:51,370 --> 00:06:54,025
+u biznes-reja deb atalmasa, lekin biznes modeli yoki pitch pastki, men o'sha narsaga nima qo'yaman?
+
+117
+00:06:54,025 --> 00:06:57,100
+Javob biz allaqachon muhokama qilgan narsadir.
+
+118
+00:06:57,100 --> 00:06:58,840
+Ular sizning
+
+119
+00:06:58,840 --> 00:07:01,585
+biznes modelingizni aniqlashga yordam beradigan javoblardir.
+
+120
+00:07:01,585 --> 00:07:06,700
+Muxtasar qilib aytganda, odatiy maydon kemasi quyidagicha ko'rinadi.
+
+121
+00:07:06,700 --> 00:07:11,785
+Birinchidan, siz ehtiyoj, ist
+
+122
+00:07:11,785 --> 00:07:15,550
+ak yoki murojaat qilayotgan muammo va
+
+123
+00:07:15,550 --> 00:07:18,610
+qaysi turdagi mijozlar uchun tushunishingizni tasvirlaysiz. Bu
+
+124
+00:07:18,610 --> 00:07:23,170
+erda ayniqsa muhim bo'lgan narsa,
+
+125
+00:07:23,170 --> 00:07:27,595
+bu ehtiyojning mavjudligi uchun sizda mavjud bo'lgan dalillarni tasvirlashdir.
+
+126
+00:07:27,595 --> 00:07:31,540
+Faqat yuqori darajadagi so'l tendentsiyalari emas,
+
+127
+00:07:31,540 --> 00:07:34,690
+balki, ayniqsa,
+
+128
+00:07:34,690 --> 00:07:38,005
+haqiqiy odamlar va tashkilotlarning batafsil dalillari.
+
+129
+00:07:38,005 --> 00:07:43,180
+Bu erda haqiqiy odamlarning intervyulari yoki tajribalaridan foydalaning
+
+130
+00:07:43,180 --> 00:07:45,835
+va siz ham
+
+131
+00:07:45,835 --> 00:07:47,440
+qancha odam yoki
+
+132
+00:07:47,440 --> 00:07:51,205
+tashkilotlar o'sha muammoni boshdan kechirayotgani haqida biror narsa aytmoqchisiz.
+
+133
+00:07:51,205 --> 00:07:54,850
+Ikkinchidan, mijozlarimiz hozir
+
+134
+00:07:54,850 --> 00:07:58,345
+da bu ehtiyoj, istak yoki muammoni hal qilish uchun nima qilmoqdalar?
+
+135
+00:07:58,345 --> 00:08:02,545
+Nima uchun hozirgi echimlar qoniqarsiz?
+
+136
+00:08:02,545 --> 00:08:06,430
+Keyin sizning
+
+137
+00:08:06,430 --> 00:08:09,820
+kompaniyangiz taklif qilmoqchi bo'lgan yechim nima ekanligini,
+
+138
+00:08:09,820 --> 00:08:11,530
+qanday qilib yaxshiroq ekanligini tasvirlaysiz
+
+139
+00:08:11,530 --> 00:08:16,180
+va nima uchun bu echimni hozir ishlab chiqish uchun ajoyib vaqt?
+
+140
+00:08:16,180 --> 00:08:19,615
+Bunday tavsif sizning makoningizda faoliyat olib
+
+141
+00:08:19,615 --> 00:08:22,690
+borayotgan raqobatni tushun
+
+142
+00:08:22,690 --> 00:08:25,615
+ish va tushuntirishni ham talab qiladi.
+
+143
+00:08:25,615 --> 00:08:28,870
+Keyingi qadam
+
+144
+00:08:28,870 --> 00:08:31,675
+echimni qanday etkazib berishni rejalashtirayotganingizni tushuntirishdir.
+
+145
+00:08:31,675 --> 00:08:34,840
+Mahsulotni yoki xizmatingizni o'ylab ko'ring, sizning
+
+146
+00:08:34,840 --> 00:08:37,000
+imkoniyatlaringiz
+
+147
+00:08:37,000 --> 00:08:40,555
+, resurslaringiz yoki kerakli sheriklaringiz nima?
+
+148
+00:08:40,555 --> 00:08:43,690
+Buning muhim qismi sizning
+
+149
+00:08:43,690 --> 00:08:46,870
+jamoangizda kim ekanligini tasvirlashdir.
+
+150
+00:08:46,870 --> 00:08:51,010
+Ba'zan sizning jamoangizda kim ekanligining tavsifi
+
+151
+00:08:52,645 --> 00:08:55,975
+investorlar korxona haqida bilishni istagan birinchi narsa bo'ladi.
+
+152
+00:08:55,975 --> 00:08:59,110
+Va nihoyat, siz
+
+153
+00:08:59,110 --> 00:09:03,325
+pul ishlashni qanday rejalashtirayotganingiz haqida ba'zi tushunchalarni baham ko'rishni xohlaysiz.
+
+154
+00:09:03,325 --> 00:09:08,210
+Daromadingizni va xarajat modellarini qanday muvozanatlashtirasiz. O'zin@@
+
+155
+00:09:08,370 --> 00:09:11,770
+giz
+
+156
+00:09:11,770 --> 00:09:14,800
+uchun yoki tashqi manfaatdor tomonlar uchunmi, sarmoyadorlar kabi,
+
+157
+00:09:14,800 --> 00:09:18,610
+siz doimo biznes-reja, pitch pastki
+
+158
+00:09:18,610 --> 00:09:20,110
+yoki biznes modelini
+
+159
+00:09:20,110 --> 00:09:23,095
+siz hali ham bilmagan narsalarning tavsifi bilan yakunlashingiz kerak.
+
+160
+00:09:23,095 --> 00:09:26,350
+Qolgan farazlar
+
+161
+00:09:26,350 --> 00:09:30,310
+ingiz nima va ularni hal qilish uchun nima qilasiz.
+
+162
+00:09:30,310 --> 00:09:34,900
+Yana bir bor, biznes-reja har doim
+
+163
+00:09:34,900 --> 00:09:39,880
+yangi tushunchalar bilan qayta yozilishni istagan tirik hujjatdir. Siz
+
+164
+00:09:42,550 --> 00:09:45,520
+hali bilmagan narsalarni va bu haqda nima qilayotganingizni bilish,
+
+165
+00:09:45,520 --> 00:09:49,750
+ehtimol,
+
+166
+00:09:49,750 --> 00:09:52,165
+biznes-rejaning eng muhim rejalashtirish elementidir. Birgal@@
+
+167
+00:09:52,165 --> 00:09:56,830
+ikda bu savollar raketa ilmi emas,
+
+168
+00:09:56,830 --> 00:09:59,050
+lekin ularga javob topish o'ta
+
+169
+00:09:59,050 --> 00:10:01,405
+qattiq va og'riqli bo'lishi mumkin, u
+
+170
+00:10:05,460 --> 00:10:10,890
+faqat aytib o'tilgan ba'zi savollardan foydalangan holda qidiruvning iterativ jarayonini talab qiladi. Omad tilaymiz.

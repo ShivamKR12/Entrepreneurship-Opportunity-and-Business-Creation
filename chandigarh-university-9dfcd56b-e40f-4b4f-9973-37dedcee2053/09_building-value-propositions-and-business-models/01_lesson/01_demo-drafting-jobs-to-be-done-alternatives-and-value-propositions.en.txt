@@ -1,0 +1,48 @@
+Let's take a look
+at how we sketch these trios of jobs to be done, alternatives, and
+value propositions so that we have a nice, tight, focused
+customer irrelevant, and testable point of view
+on what really matters to our user so that
+we make sure we're driving forward to relevant, focused user stories,
+and from there, good, solid software implementations
+that minimize waste. I'm back here on the HDD template and will
+continue for HVAC in a hurry. One job to be done they'd
+been considering is finding HVAC documentation for
+finishing repairs and service. Current alternatives are to
+Google for these docs on the vendor's sites or use limited docs
+system we have now. Our value proposition,
+here again, I would always write these
+as some a testable syllogism so that it's falsifiable and you know what
+you're looking for. If we build a document repo that standardizes and
+consolidates these manuals then texts we'll use it in, it will decrease
+their time on site. There we are. Right or
+wrong. It's specific. We know who it's relevant
+to hypothetically, and we can do subject
+interviews if we get promising interesting
+results back on this one, we can move forward
+to maybe MVP testing. Let's take another one
+just for good measure. I'm getting replacement
+parts to a, this is another one
+they've explored. They can call or text dispatch and act as go-between
+with the customer. This isn't so great. If we build a self-service
+parts ordering app then the texts will use it and it will decrease
+non-billable time. There again, is this
+right, or is this wrong? I don't know immediately, but I know that these are
+specific enough where we can go and validate or falsify these hypotheses with
+subject interviews. If we think the propositions
+look promising, MVPs. One other small tactical
+thing you might want to do, I find some handy sometimes
+if you go in here and you go to Insert Bookmark, then what you can do is you have a little link that you can copy and paste that into either within this doc or some other place wherever
+you're drafting, for example, with your user stories or just a note where you want to reference this, for example, a lot of the time
+being able to use this stuff has an
+element of just keeping it somewhat organized in a way that works
+for everybody. That may mean different things in your particular context, but it's a quick
+housekeeping note. In general, I think
+the important thing is that these are
+customer relevant. There are specific enough to be validated or falsified with the testing that you've learned about and that they're selling. It's easy to do. You can
+do it on the whiteboard. You could even do it
+in casual conversation and not necessarily type
+it outright at the time. A tool that you can just use on a regular basis rather than
+making a big deal about it. That's the important
+thing about making sure we're building on a nice, solid foundation of understanding
+about the customer.

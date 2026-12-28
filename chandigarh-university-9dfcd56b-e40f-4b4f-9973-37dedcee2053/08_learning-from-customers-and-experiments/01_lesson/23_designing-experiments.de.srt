@@ -1,0 +1,323 @@
+1
+00:00:01,680 --> 00:00:05,370
+Wir haben uns angeschaut, wie sich die verschiedenen MVP-Vehikel in Bezug auf die Tiefe der
+
+2
+00:00:05,370 --> 00:00:07,150
+Beobachtung und
+
+3
+00:00:07,150 --> 00:00:10,960
+die Menge an Rückschlüssen, die sie Ihnen über Ihre Nachfragehypothese geben können, verhalten.
+
+4
+00:00:10,960 --> 00:00:16,180
+Eine weitere gute Möglichkeit, dies zu betrachten, ist die Frage, ob wir nach dem Warum
+
+5
+00:00:16,180 --> 00:00:18,560
+suchen. In diesem Fall brauchen wir qualitative Beweise und dann ist zum Beispiel
+
+6
+00:00:18,560 --> 00:00:21,290
+das Concierge-MVP eine gute Wahl.
+
+7
+00:00:21,290 --> 00:00:25,720
+Oder wollen wir wirklich nur sehen, welche Verhaltensweisen der Benutzer
+
+8
+00:00:25,720 --> 00:00:30,660
+zeigt? In diesem Fall sind wir eher hinter dem Was her,
+
+9
+00:00:30,660 --> 00:00:33,020
+vor allem, wenn wir genau wissen, wonach wir suchen wollen.
+
+10
+00:00:34,770 --> 00:00:39,592
+Wenn die Studenten rausgehen und ich und sie haben einen Interview-Typ erstellt.
+
+11
+00:00:39,592 --> 00:00:43,970
+Sie arbeiten hoffentlich zuerst an ihrer Persona, ihrem Problem oder
+
+12
+00:00:43,970 --> 00:00:45,150
+der zu erledigenden Aufgabe, der Hypothese.
+
+13
+00:00:45,150 --> 00:00:46,790
+Sie interviewen die Testpersonen und
+
+14
+00:00:46,790 --> 00:00:50,160
+die meisten Menschen können der Versuchung nicht widerstehen, die Testperson einfach zu fragen:
+
+15
+00:00:50,160 --> 00:00:51,667
+Hey, wollen Sie dieses Ding kaufen, das ich herzustellen versuche?
+
+16
+00:00:51,667 --> 00:00:53,774
+Und daran ist nichts auszusetzen, aber
+
+17
+00:00:53,774 --> 00:00:57,267
+die Realität ist, dass die Benutzer nicht gut darin sind, ihr zukünftiges Verhalten vorherzusagen, und
+
+18
+00:00:57,267 --> 00:00:59,660
+sie werden Ihnen auch sagen, was Sie hören wollen.
+
+19
+00:00:59,660 --> 00:01:03,790
+Es gibt diese tolle Geschichte über den gelben Walkman:
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony hielt eine Fokusgruppe ab, in der es gelbe und schwarze Walkmans gab.
+
+21
+00:01:07,060 --> 00:01:09,150
+Sie dachten darüber nach, diesen neuen gelben Walkman herzustellen oder
+
+22
+00:01:09,150 --> 00:01:11,040
+darüber nachzudenken, wie sie ihn vermarkten würden und
+
+23
+00:01:11,040 --> 00:01:13,660
+sie fragten die Teilnehmer, welchen würden Sie bevorzugen, den gelben oder den schwarzen?
+
+24
+00:01:13,660 --> 00:01:16,510
+Alle sagten, der gelbe sieht toll aus.
+
+25
+00:01:16,510 --> 00:01:18,150
+Und dann, auf dem Weg nach draußen,
+
+26
+00:01:18,150 --> 00:01:20,180
+sollte ich sie dafür bezahlen, an dieser Fokusgruppe teilzunehmen.
+
+27
+00:01:20,180 --> 00:01:21,030
+Sie sagten, hey, wissen Sie was?
+
+28
+00:01:21,030 --> 00:01:23,260
+Sie können einen Walkman haben, Sie können einen gelben oder einen schwarzen haben.
+
+29
+00:01:23,260 --> 00:01:28,560
+Alle haben den schwarzen genommen und die Erkenntnis daraus ist, dass die Nutzer
+
+30
+00:01:28,560 --> 00:01:32,520
+Ihnen sagen werden, was Sie hören wollen, vor allem, wenn sie sich in einer schwierigen Einkommenssituation befinden,
+
+31
+00:01:32,520 --> 00:01:35,060
+was fast immer der Fall ist, wenn Sie diese Art von Forschung betreiben und
+
+32
+00:01:35,060 --> 00:01:37,400
+dass wir wirklich die Werkzeuge von Lean Startup brauchen.
+
+33
+00:01:37,400 --> 00:01:42,400
+Wir brauchen eine Art von Evidenz, die ein Austausch von Werten ist, um wirklich
+
+34
+00:01:42,400 --> 00:01:47,290
+nützliche Schlussfolgerungen über unsere Nachfrage- oder Werthypothese ziehen zu können.
+
+35
+00:01:47,290 --> 00:01:48,670
+Wie machen wir das eigentlich?
+
+36
+00:01:48,670 --> 00:01:51,570
+Wir werden hier Schritt für Schritt eine Experimentvorlage durchgehen.
+
+37
+00:01:51,570 --> 00:01:54,890
+Und das ist wirklich nur eine allgemeine Checkliste für
+
+38
+00:01:54,890 --> 00:01:58,230
+, mit der Sie überlegen können, wie Sie eines dieser Experimente durchführen.
+
+39
+00:01:59,730 --> 00:02:01,842
+Zuallererst müssen Sie herausfinden, welche Hypothese Sie testen wollen.
+
+40
+00:02:01,842 --> 00:02:06,917
+Und wir haben uns angeschaut, welche Hypothesen das sein könnten:
+
+41
+00:02:06,917 --> 00:02:11,854
+die HVAC in a hurry Beispiele die aktivierten
+
+42
+00:02:11,854 --> 00:02:17,340
+Quiz-Beispiele, aber diese Dinge sind in der Form
+
+43
+00:02:17,340 --> 00:02:22,294
+von wenn wir X tun, dann wird y Kunde Z tun.
+
+44
+00:02:22,294 --> 00:02:25,340
+Wir wollen also, dass dies nicht immer das Format ist.
+
+45
+00:02:25,340 --> 00:02:29,330
+Aber Sie sollten sicherstellen, dass Ihre Vorstellung von Ursache und Wirkung und
+
+46
+00:02:29,330 --> 00:02:32,880
+für wen Sie das tun wollen, klar ist und
+
+47
+00:02:32,880 --> 00:02:34,360
+hier in der Hypothese dargelegt wird.
+
+48
+00:02:34,360 --> 00:02:37,950
+Andernfalls kann man leicht den Wald vor lauter Bäumen nicht sehen, wenn man
+
+49
+00:02:37,950 --> 00:02:40,850
+die Details eines weiteren Fehlermodus durchgeht.
+
+50
+00:02:40,850 --> 00:02:45,990
+Ich erkenne häufig, dass Sie bei diesen Tests nicht genau die Personen auswählen, die Sie haben wollen.
+
+51
+00:02:45,990 --> 00:02:51,236
+Ihre Ergebnisse werden wahrscheinlich sehr widersprüchlich sein, denn es spielt eine große Rolle
+
+52
+00:02:51,236 --> 00:02:56,762
+ob Sie einen Test für einen Großelternteil oder für einen Mittelschüler durchführen oder
+
+53
+00:02:56,762 --> 00:03:02,780
+für eine Person, die jeden Abend zu Hause sitzt oder jeden Abend zum Essen ausgeht.
+
+54
+00:03:02,780 --> 00:03:07,365
+Und hier ist Platz für einige allgemeine Notizen darüber, wie der Test
+
+55
+00:03:07,365 --> 00:03:12,033
+funktionieren wird. Und dann sollten Sie sicherstellen, dass Sie einige entscheidende Metriken identifiziert haben.
+
+56
+00:03:12,033 --> 00:03:16,196
+Und das ist jede Beobachtung, die Sie in diese Sache
+
+57
+00:03:16,196 --> 00:03:19,655
+einfließen lassen, um eine Entscheidung darüber zu treffen, ob sie positiv oder negativ ist und
+
+58
+00:03:19,655 --> 00:03:21,910
+das ist der nächste Punkt hier.
+
+59
+00:03:23,410 --> 00:03:26,130
+Was ist der Schwellenwert für einen Erfolg oder Misserfolg?
+
+60
+00:03:26,130 --> 00:03:31,000
+Nehmen wir an, Sie führen einen einfachen AdWords-Test durch und
+
+61
+00:03:31,000 --> 00:03:34,410
+es ist gut, eine Linie in den Sand zu stecken und Vergleichswerte zu finden, die Sie
+
+62
+00:03:34,410 --> 00:03:39,070
+im Voraus darüber informieren, was einen Misserfolg und was einen Erfolg darstellt.
+
+63
+00:03:41,830 --> 00:03:45,410
+Auch wenn Sie sich nicht sicher sind,
+
+64
+00:03:45,410 --> 00:03:48,380
+ist die praktische Erkenntnis, dass es sehr schwer ist, sich daran zu gewöhnen, Entscheidungen auf diese Weise zu treffen.
+
+65
+00:03:48,380 --> 00:03:51,130
+Sie können sie immer wieder neu bewerten, aber es ist gut, eine Arbeitsschwelle zu haben.
+
+66
+00:03:51,130 --> 00:03:55,450
+So könnten wir zum Beispiel sagen, dass wir für diese Kampagne
+
+67
+00:03:55,450 --> 00:03:58,425
+eine Klickrate von mindestens fünf Prozent auf unsere Website erreichen wollen.
+
+68
+00:03:58,425 --> 00:04:03,096
+Andernfalls ist es ein Fehlschlag und wir werden es wiederholen und etwas anderes machen.
+
+69
+00:04:03,096 --> 00:04:05,460
+Was werden Sie tun, wenn die Ergebnisse richtig oder falsch sind?
+
+70
+00:04:05,460 --> 00:04:07,486
+Es ist wirklich wichtig, dies zu wissen, damit
+
+71
+00:04:07,486 --> 00:04:11,920
+wir in unserer Produktpipeline weiter vorankommen und darüber nachdenken können, was als Nächstes kommt.
+
+72
+00:04:11,920 --> 00:04:16,477
+Wenn wir nicht wissen, ob dieses Ergebnis umsetzbar ist, wird es
+
+73
+00:04:16,477 --> 00:04:20,278
+sehr schwer sein, Agile Analytics zielgerichtet zu iterieren, um
+
+74
+00:04:20,278 --> 00:04:23,929
+gute Entscheidungen zu treffen und an den Ort zu denken, an den wir gelangen wollen.
+
+75
+00:04:25,529 --> 00:04:27,930
+Und schließlich gibt es noch einige Hinweise dazu, wie viel Zeit dies in Anspruch nehmen wird
+
+76
+00:04:27,930 --> 00:04:29,705
+Wie lange wird die Durchführung dauern?
+
+77
+00:04:29,705 --> 00:04:34,500
+Und diese Dinge sind gut für die Planung und auch dafür, dass Sie vielleicht
+
+78
+00:04:34,500 --> 00:04:37,970
+ein paar davon skizzieren und darüber nachdenken, welche Sie tatsächlich durchführen möchten.
+
+79
+00:04:37,970 --> 00:04:41,270
+Okay, im nächsten Video werden wir ein konkretes Beispiel dafür durchgehen, damit
+
+80
+00:04:41,270 --> 00:04:45,190
+Sie anfangen können, darüber nachzudenken, wie Sie diesen Ansatz beim
+
+81
+00:04:45,190 --> 00:04:47,040
+Testen Ihrer Nachfragehypothese anwenden könnten.

@@ -1,0 +1,51 @@
+Neste vídeo, você irá
+aprender a usar uma matriz de decisão para escolher a ideia mais promissora
+para o seu projeto do curso. Para esta sessão,
+você precisará de uma cópia de uma matriz de decisão que você possa
+trabalhar em tempo real. Então, aqui está o primeiro passo. Listar todas as opções
+que você pensar, como as placas de rodovias na
+primeira coluna da tabela. Em seguida, liste os
+fatores que você precisa considerar como os títulos das colunas em cima da sua tabela. Esses fatores podem ser
+os princípios de design do blockchain, como integridade ou o trustless. Outros fatores poderiam
+ser poder distribuído, incentivos
+alinhados, segurança, privacidade de indivíduos,
+preservação dos direitos de propriedade
+ou inclusividade. Ou eles podem ser
+fatores técnicos mais típicos, como escalabilidade, latência,
+energia consumida, tamanho, tamanho da base instalada, taxas de transação, interoperabilidade,
+protocolos de código aberto, rede privada versus
+permissionada e assim por diante. Ok, bom. Agora, aqui está o passo dois. Trabalhe seu caminho
+para cada coluna da sua tabela. Dê a cada opção
+uma pontuação de zero a cinco para cada fator
+na sua decisão. Digamos que zero é ruim
+e cinco é excelente. Você não precisa dar uma
+pontuação diferente para cada opção. Não estamos elencando
+as opções aqui, estamos apenas marcando-as. Portanto, se todas as suas opções forem, digamos, boas em um fator específico, então não há problema em dar a eles
+uma pontuação de, digamos, três. Agora vamos para o passo três. Aqui, você vai desenvolver a importância relativa de todos os fatores em sua decisão. Como alguns fatores
+importam mais que outros para o seu público-alvo. Marque-os como números, de zero a cinco, onde zero significa
+que o fator não é importante na sua decisão final, e cinco significa que é de
+importância crucial, um "deve ter". Você pode obter fatores
+do mesmo peso. Novamente, isso não é
+um exercício de classificação. Por exemplo, os
+fatores de segurança e privacidade de dados pessoais podem ambos serem essenciais para
+seu mercado alvo, mas a transparência da atividade através da rede pode não ser. Ok, agora para o passo quatro, aqui, multiplique cada um
+dos pontos do passo dois pelos valores
+calculados na etapa três, para o produto, a importância
+relativa dos fatores. Isso fornece pontuações ponderadas para cada opinião por cada fator. Vou dizer isso de novo, multiplique a pontuação
+para cada opção por pontuação para cada fator de
+decisão dentro de cada caixa. Terminamos com o passo cinco. Adicione as pontuações ponderadas através das linhas para
+cada uma das suas opções. A opção com
+a pontuação mais alta será provavelmente, sua melhor opção. Mas aqui está uma dica profissional, talvez seu estômago esteja lhe dizendo que a opção de pontuação máxima não é
+realmente a melhor pontuação, e tudo bem, porque
+este foi um processo para ajudá-lo a definir o que é
+importante e o que não é. Pense nas pontuações que você
+colocou em cada linha, pense nas ponderações
+você deu a cada coluna. Seu estômago pode estar lhe dizendo
+que alguns fatores são realmente mais importantes para você do que
+você pensou no começo. Além disso, pergunte a si mesmo
+se uma opção com uma pontuação baixa em um fator
+realmente pertence à sua lista. Portanto, para resumir,
+a matriz de decisão, ajuda a decidir entre
+várias opções onde você precisa pesar
+vários fatores diferentes. Alguma pergunta? Vamos para
+o fórum de discussão, nós podemos conversar.

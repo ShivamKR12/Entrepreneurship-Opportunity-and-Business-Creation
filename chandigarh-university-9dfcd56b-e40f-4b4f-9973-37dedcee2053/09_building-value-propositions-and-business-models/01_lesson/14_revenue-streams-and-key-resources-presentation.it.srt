@@ -1,0 +1,259 @@
+1
+00:00:00,730 --> 00:00:02,940
+Bentornati, questo è il modulo cinque.
+
+2
+00:00:04,700 --> 00:00:08,960
+Finora, abbiamo preso le nostre decisioni in merito al segmento di clientela,
+
+3
+00:00:08,960 --> 00:00:13,490
+alle proposte di valore, ai canali e alle relazioni con i clienti.
+
+4
+00:00:14,830 --> 00:00:19,116
+Ora, passiamo ai blocchi di costruzione numero cinque e numero sei.
+
+5
+00:00:19,116 --> 00:00:21,357
+Flussi di reddito e risorse chiave.
+
+6
+00:00:26,282 --> 00:00:31,836
+Al livello di base, il blocco dei flussi di reddito cerca di rispondere
+
+7
+00:00:31,836 --> 00:00:38,020
+alla domanda: per quale valore o prezzo il segmento di clientela sarà disposto a pagare?
+
+8
+00:00:38,020 --> 00:00:43,468
+Le tecniche comuni per determinare la sua strategia di prezzo sono il prezzo di listino fisso,
+
+9
+00:00:43,468 --> 00:00:47,468
+il prezzo di sconto, dove in genere si inizia in alto.
+
+10
+00:00:47,468 --> 00:00:52,300
+E magari, offrire sconti significativi per attirare i primi clienti.
+
+11
+00:00:52,300 --> 00:00:56,030
+Prezzi dipendenti dal volume e prezzi dipendenti dal mercato.
+
+12
+00:00:57,230 --> 00:01:02,460
+Le due principali categorie di flussi di ricavi includono i ricavi transazionali,
+
+13
+00:01:02,460 --> 00:01:09,610
+come quando si acquista un'auto o qualcosa su amazon.com e i ricavi ricorrenti.
+
+14
+00:01:09,610 --> 00:01:14,790
+Buoni esempi di questi sono i canoni di abbonamento, i canoni di utilizzo e i canoni di licenza.
+
+15
+00:01:17,380 --> 00:01:21,740
+In seguito, dobbiamo determinare le risorse chiave necessarie per creare e
+
+16
+00:01:21,740 --> 00:01:23,510
+consegnare le nostre proposte di valore.
+
+17
+00:01:25,910 --> 00:01:30,250
+I principali tipi di risorse chiave includono le risorse fisiche.
+
+18
+00:01:31,400 --> 00:01:35,930
+Questa categoria comprende beni fisici come macchinari, impianti,
+
+19
+00:01:35,930 --> 00:01:41,270
+magazzini, veicoli o sistemi di punti vendita, solo per citarne alcuni.
+
+20
+00:01:43,720 --> 00:01:46,740
+La categoria successiva è quella delle risorse umane e intellettuali.
+
+21
+00:01:48,380 --> 00:01:52,560
+Quasi tutte le aziende oggi richiedono risorse umane e
+
+22
+00:01:52,560 --> 00:01:56,510
+queste sono più critiche nel nostro nuovo mercato ad alta intensità di conoscenza.
+
+23
+00:01:58,320 --> 00:02:03,936
+Le risorse intellettuali spesso includono il suo marchio, la sua conoscenza proprietaria,
+
+24
+00:02:03,936 --> 00:02:07,770
+che a volte è anche chiamata capitale intellettuale.
+
+25
+00:02:07,770 --> 00:02:11,116
+Altri esempi di risorse intellettuali sono i brevetti.
+
+26
+00:02:11,116 --> 00:02:13,430
+E naturalmente, il suo database di clienti.
+
+27
+00:02:15,042 --> 00:02:19,358
+E infine, ma non certo per importanza, le risorse finanziarie.
+
+28
+00:02:19,358 --> 00:02:24,958
+La maggior parte dei modelli di business richiede risorse finanziarie significative che provengono
+
+29
+00:02:24,958 --> 00:02:30,158
+da una combinazione di fonti, tra cui contanti, linee di credito da una banca e
+
+30
+00:02:30,158 --> 00:02:34,399
+forse, l'offerta di stock option in cambio di investimenti.
+
+31
+00:02:34,399 --> 00:02:39,190
+E per molte nuove imprese, le risorse finanziarie provengono in genere dal suo
+
+32
+00:02:39,190 --> 00:02:42,277
+patrimonio e talvolta da familiari e amici.
+
+33
+00:02:47,318 --> 00:02:49,935
+Per il mio progetto di business model campus,
+
+34
+00:02:49,935 --> 00:02:55,020
+penso che i flussi di entrate proverranno da due fonti primarie.
+
+35
+00:02:56,120 --> 00:03:01,440
+Primo, transazioni a pagamento per persona, in cui i genitori acquisteranno
+
+36
+00:03:01,440 --> 00:03:05,340
+il programma di apprendimento mobile per la preparazione alla carriera per il proprio figlio o figlia.
+
+37
+00:03:06,890 --> 00:03:12,004
+Il programma online gamificato offrirà circa 15 ore di formazione approfondita
+
+38
+00:03:12,004 --> 00:03:16,947
+su come sviluppare e implementare un piano di carriera vincente.
+
+39
+00:03:16,947 --> 00:03:22,095
+Pensiamo che il prezzo di listino fisso si collochi
+
+40
+00:03:22,095 --> 00:03:26,746
+tra i 195 e i 395 dollari a persona.
+
+41
+00:03:26,746 --> 00:03:32,636
+La seconda fonte di entrate potrebbe essere rappresentata dalle sponsorizzazioni aziendali.
+
+42
+00:03:32,636 --> 00:03:38,334
+Se siamo in grado di attrarre sponsor aziendali che credono profondamente nella necessità di
+
+43
+00:03:38,334 --> 00:03:42,441
+programmi di pianificazione della carriera di alta qualità per i giovani,
+
+44
+00:03:42,441 --> 00:03:46,906
+allora la tariffa per persona sarebbe più vicina a 195 dollari a persona.
+
+45
+00:03:46,906 --> 00:03:49,239
+Se non riusciamo ad attrarre sponsor aziendali,
+
+46
+00:03:49,239 --> 00:03:51,970
+allora la tariffa per persona potrebbe essere più vicina a 395.
+
+47
+00:03:51,970 --> 00:03:57,551
+Con le risorse chiave, prevedo che saremo
+
+48
+00:03:57,551 --> 00:04:03,915
+principalmente di natura umana e intellettuale.
+
+49
+00:04:03,915 --> 00:04:08,754
+La risorsa intellettuale comporterebbe l'accesso a piattaforme di apprendimento mobile
+
+50
+00:04:08,754 --> 00:04:13,592
+di alta qualità, progettate utilizzando le migliori pratiche di gamification e di apprendimento
+
+51
+00:04:13,592 --> 00:04:14,758
+online.
+
+52
+00:04:17,797 --> 00:04:22,510
+Le risorse umane saranno i team di professionisti che l'università
+
+53
+00:04:22,510 --> 00:04:24,695
+metterà a disposizione per il progetto.
+
+54
+00:04:24,695 --> 00:04:30,010
+Inoltre, il reclutamento di coach certificati per la pianificazione della carriera si unirà alla causa.
+
+55
+00:04:34,238 --> 00:04:36,095
+Ora, è il suo turno.
+
+56
+00:04:36,095 --> 00:04:40,274
+I compiti del modulo cinque sono come ricorda,
+
+57
+00:04:40,274 --> 00:04:45,424
+il suo compito è quello di partecipare al gruppo di discussione rispondendo
+
+58
+00:04:45,424 --> 00:04:50,088
+alla domanda: qual è la cosa più importante che ho imparato
+
+59
+00:04:50,088 --> 00:04:54,579
+guardando il video animato intitolato Proving It?
+
+60
+00:04:54,579 --> 00:04:57,060
+Poi, ci sono due compiti di applicazione.
+
+61
+00:04:58,290 --> 00:05:01,000
+Con la sua idea in mente, identifichi e
+
+62
+00:05:01,000 --> 00:05:05,430
+descriva i suoi flussi di entrate e le sue risorse chiave.
+
+63
+00:05:06,590 --> 00:05:12,010
+Poi, proprio come ho fatto io, aggiunga le sue decisioni al suo modello di business canvas.
+
+64
+00:05:12,010 --> 00:05:15,880
+E a proposito, si congratuli, ha superato la metà del programma.
+
+65
+00:05:17,040 --> 00:05:21,040
+Bene, ci ritroveremo all'inizio del sesto modulo.

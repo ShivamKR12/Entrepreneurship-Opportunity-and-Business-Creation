@@ -1,0 +1,315 @@
+1
+00:00:06,500 --> 00:00:10,380
+W tym filmie dowiesz się, jak korzystać z
+
+2
+00:00:10,380 --> 00:00:12,840
+macierzy decyzyjnej, aby wybrać
+
+3
+00:00:12,840 --> 00:00:16,740
+najbardziej obiecujący pomysł na projekt kursu.
+
+4
+00:00:16,740 --> 00:00:19,560
+Do tej sesji będziesz potrzebować kopii
+
+5
+00:00:19,560 --> 00:00:23,340
+macierzy decyzji, z którą możesz pracować w czasie rzeczywistym.
+
+6
+00:00:23,340 --> 00:00:24,840
+Oto krok pierwszy.
+
+7
+00:00:24,840 --> 00:00:28,350
+Wymień wszystkie opcje burzy mózgów,
+
+8
+00:00:28,350 --> 00:00:32,130
+jako etykiety drogowe w pierwszej kolumnie tabeli.
+
+9
+00:00:32,130 --> 00:00:35,520
+Następnie wymień czynniki, które musisz
+
+10
+00:00:35,520 --> 00:00:38,385
+wziąć pod uwagę jako nagłówki
+
+11
+00:00:38,385 --> 00:00:41,640
+kolumn u góry tabeli.
+
+12
+00:00:41,640 --> 00:00:45,709
+Czynnikami tymi mogą być zasady projektowania blockchain,
+
+13
+00:00:45,709 --> 00:00:49,115
+takie jak integralność lub brak zaufania.
+
+14
+00:00:49,115 --> 00:00:51,620
+Innymi czynnikami mogą być dystrybucja
+
+15
+00:00:51,620 --> 00:00:54,990
+władzy, dostosowane zachęty, bezpieczeństwo,
+
+16
+00:00:54,990 --> 00:00:57,860
+prywatność osób fizycznych, zachowanie praw
+
+17
+00:00:57,860 --> 00:01:01,220
+własności lub integracja.
+
+18
+00:01:04,220 --> 00:01:09,810
+Mogą to być bardziej typowe czynniki techniczne,
+
+19
+00:01:09,810 --> 00:01:12,105
+takie jak skalowalność, opóźnienia, zużycie energii, rozmiar, rozmiar
+
+20
+00:01:12,105 --> 00:01:16,889
+zainstalowanej bazy,
+
+21
+00:01:16,889 --> 00:01:22,590
+opłaty transakcyjne, interoperacyjność, protokoły open source, sieci prywatne i uprawnione i tak dalej.
+
+22
+00:01:22,590 --> 00:01:26,535
+Dobra, dobrze. Oto krok drugi.
+
+23
+00:01:26,535 --> 00:01:30,545
+Porzuć się w dół każdej kolumny stołu.
+
+24
+00:01:30,545 --> 00:01:33,710
+Daj każdej opcji wynik od zera do
+
+25
+00:01:33,710 --> 00:01:37,085
+pięciu za każdy czynnik w Twojej decyzji.
+
+26
+00:01:37,085 --> 00:01:41,150
+Powiedzmy, że zero jest słabe, a pięć jest doskonałe.
+
+27
+00:01:41,150 --> 00:01:45,035
+Nie musisz przyznawać innej oceny każdej opcji.
+
+28
+00:01:45,035 --> 00:01:47,605
+Nie oceniamy tutaj opcji,
+
+29
+00:01:47,605 --> 00:01:50,285
+tylko je oceniamy.
+
+30
+00:01:50,285 --> 00:01:52,790
+Więc jeśli wszystkie opcje są,
+
+31
+00:01:52,790 --> 00:01:55,580
+powiedz dobrze na konkretnym czynniku,
+
+32
+00:01:55,580 --> 00:02:00,125
+wtedy można dać im wynik, powiedzmy trzy.
+
+33
+00:02:00,125 --> 00:02:02,170
+Przejdźmy teraz do kroku trzeciego.
+
+34
+00:02:02,170 --> 00:02:03,770
+Tutaj, zamierzasz ustalić
+
+35
+00:02:03,770 --> 00:02:05,990
+względne znaczenie
+
+36
+00:02:05,990 --> 00:02:08,855
+wszystkich czynników w swojej decyzji.
+
+37
+00:02:08,855 --> 00:02:11,330
+Podobnie jak niektóre czynniki mają większe znaczenie niż
+
+38
+00:02:11,330 --> 00:02:14,285
+inne dla grupy docelowej.
+
+39
+00:02:14,285 --> 00:02:16,410
+Oznacz je jako liczby,
+
+40
+00:02:16,410 --> 00:02:18,415
+od zera do pięciu,
+
+41
+00:02:18,415 --> 00:02:21,050
+gdzie zero oznacza, że czynnik nie jest
+
+42
+00:02:21,050 --> 00:02:23,810
+ważny w ostatecznej decyzji,
+
+43
+00:02:23,810 --> 00:02:28,340
+a pięć oznacza, że ma kluczowe znaczenie, must-have.
+
+44
+00:02:28,340 --> 00:02:31,895
+Możesz uzyskać czynniki o tej samej wadze.
+
+45
+00:02:31,895 --> 00:02:34,610
+Ponownie, to nie jest ćwiczenie rankingowe.
+
+46
+00:02:34,610 --> 00:02:37,880
+Na przykład czynniki bezpieczeństwa i
+
+47
+00:02:37,880 --> 00:02:40,130
+prywatności danych osobowych mogą
+
+48
+00:02:40,130 --> 00:02:42,745
+być istotne dla rynku docelowego,
+
+49
+00:02:42,745 --> 00:02:44,840
+ale przejrzystość działań
+
+50
+00:02:44,840 --> 00:02:48,515
+w sieci może nie być.
+
+51
+00:02:48,515 --> 00:02:52,610
+Okej, teraz dla kroku czwartego,
+
+52
+00:02:52,610 --> 00:02:56,720
+pomnóż każdy z twoich wyników z kroku
+
+53
+00:02:56,720 --> 00:03:01,340
+drugiego przez wartości obliczone w kroku trzecim,
+
+54
+00:03:01,340 --> 00:03:06,160
+dla produktu, względne znaczenie czynników.
+
+55
+00:03:06,160 --> 00:03:08,995
+Daje to ważone wyniki
+
+56
+00:03:08,995 --> 00:03:12,400
+dla każdej opinii według każdego czynnika.
+
+57
+00:03:12,400 --> 00:03:14,185
+Powiem to jeszcze raz,
+
+58
+00:03:14,185 --> 00:03:18,010
+pomnóż wynik dla każdej opcji przez
+
+59
+00:03:18,010 --> 00:03:23,000
+wynik dla każdego czynnika decyzyjnego w każdym polu.
+
+60
+00:03:23,000 --> 00:03:26,040
+Kończymy krokiem piątym.
+
+61
+00:03:26,040 --> 00:03:28,660
+Dodaj ważone wyniki
+
+62
+00:03:28,660 --> 00:03:32,350
+w wierszach dla każdej z opcji.
+
+63
+00:03:32,350 --> 00:03:36,070
+Opcja z najwyższym wynikiem może
+
+64
+00:03:36,070 --> 00:03:40,210
+być prawdopodobnie najlepszą opcją.
+
+65
+00:03:40,210 --> 00:03:42,040
+Ale oto wskazówka dla profesjonalistów,
+
+66
+00:03:42,040 --> 00:03:43,720
+może twoje przeczucie mówi ci, że
+
+67
+00:03:43,720 --> 00:03:47,075
+opcja najlepszego wyniku nie jest tak naprawdę najlepszym wynikiem,
+
+68
+00:03:47,075 --> 00:03:51,080
+i to jest w porządku, ponieważ był to proces, który
+
+69
+00:03:51,080 --> 00:03:55,580
+pomoże ci zdefiniować, co jest ważne, a co nie.
+
+70
+00:03:55,580 --> 00:03:59,840
+Pomyśl o wynikach, które podałeś w każdym wierszu,
+
+71
+00:03:59,840 --> 00:04:02,810
+pomyśl o wagach, które podałeś w każdej kolumnie.
+
+72
+00:04:02,810 --> 00:04:05,750
+Twoje jelita mogą ci mówić, że niektóre czynniki są dla
+
+73
+00:04:05,750 --> 00:04:08,920
+ciebie naprawdę ważniejsze, niż początkowo myślałeś.
+
+74
+00:04:08,920 --> 00:04:11,510
+Zadaj sobie również pytanie, czy
+
+75
+00:04:11,510 --> 00:04:16,025
+opcja z niskim wynikiem czynnika naprawdę należy do Twojej listy.
+
+76
+00:04:16,025 --> 00:04:18,590
+Podsumowując, macierz decyzyjna
+
+77
+00:04:18,590 --> 00:04:21,860
+pomaga zdecydować spośród kilku opcji, w których
+
+78
+00:04:21,860 --> 00:04:25,880
+musisz rozważyć kilka różnych czynników.
+
+79
+00:04:25,880 --> 00:04:31,050
+Jakieś pytania? Wejdź na forum dyskusyjne, możesz porozmawiać.

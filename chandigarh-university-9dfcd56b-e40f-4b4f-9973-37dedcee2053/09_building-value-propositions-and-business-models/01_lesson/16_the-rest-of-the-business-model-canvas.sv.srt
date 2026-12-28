@@ -1,0 +1,295 @@
+1
+00:00:00,516 --> 00:00:06,140
+Vi har täckt hela högra sidan av affärsmodellduken och
+
+2
+00:00:06,140 --> 00:00:09,360
+nu är det dags att vända sig till vänster sida även om vi inte kommer att spendera så
+
+3
+00:00:09,360 --> 00:00:12,200
+mycket tid på det i den här kursen.
+
+4
+00:00:12,200 --> 00:00:15,810
+Anledningen är inte för att det inte är viktigt, anledningen är att det
+
+5
+00:00:15,810 --> 00:00:19,640
+viktigaste är att få en produktmarknad som passar när du börjar.
+
+6
+00:00:19,640 --> 00:00:22,390
+Och vi vill typ fokusera på det och
+
+7
+00:00:22,390 --> 00:00:25,450
+dessa andra element kommer att citera ta hand om sig själva.
+
+8
+00:00:26,490 --> 00:00:30,610
+Den andra sidan av duken handlar om vad du kan kalla de interna delarna
+
+9
+00:00:30,610 --> 00:00:31,440
+av verksamheten.
+
+10
+00:00:31,440 --> 00:00:33,960
+Vi har hittills fokuserat på de externa elementen.
+
+11
+00:00:33,960 --> 00:00:36,950
+Vad vi kommer att erbjuda som värde till våra kunder,
+
+12
+00:00:36,950 --> 00:00:41,260
+vilka kunder vi ska erbjuda det till, hur vi ska erbjuda det till dem och
+
+13
+00:00:41,260 --> 00:00:43,450
+hur vi ska få betalt av dem.
+
+14
+00:00:43,450 --> 00:00:47,020
+Nu ska vi prata om hur vi ska leverera detta värde.
+
+15
+00:00:47,020 --> 00:00:47,720
+Vem ska göra det?
+
+16
+00:00:47,720 --> 00:00:49,670
+Hur mycket kostar det att göra det?
+
+17
+00:00:49,670 --> 00:00:51,410
+Vad behöver vi för att göra det?
+
+18
+00:00:51,410 --> 00:00:55,220
+Och det är vad den andra sidan av duken handlar om, de inre elementen.
+
+19
+00:00:55,220 --> 00:00:59,810
+Den första rutan här på vänster sida av duken är vad vi
+
+20
+00:00:59,810 --> 00:01:01,840
+kallar nyckelaktiviteter.
+
+21
+00:01:01,840 --> 00:01:05,360
+Nyckelaktiviteter är vad är dina kärnkompetenser?
+
+22
+00:01:05,360 --> 00:01:08,050
+Vilka är de saker du är riktigt bra på?
+
+23
+00:01:08,050 --> 00:01:09,110
+Vad ska du fokusera på?
+
+24
+00:01:10,440 --> 00:01:11,620
+Är det tillverkning?
+
+25
+00:01:11,620 --> 00:01:14,820
+Är du en peerless, lågkostnadstillverkare?
+
+26
+00:01:14,820 --> 00:01:15,950
+Är det mjukvaruutveckling?
+
+27
+00:01:15,950 --> 00:01:20,980
+Har du ett örnöga för vilken programvara som kommer att glädja användarna?
+
+28
+00:01:20,980 --> 00:01:22,800
+Är det personlig service?
+
+29
+00:01:22,800 --> 00:01:27,720
+Är det din förmåga att leverera en effektivare kundserviceupplevelse
+
+30
+00:01:27,720 --> 00:01:28,820
+till dina medarbetare?
+
+31
+00:01:28,820 --> 00:01:30,880
+Det är viktiga aktiviteter.
+
+32
+00:01:30,880 --> 00:01:35,040
+Och att definiera nyckelaktiviteter är uppenbarligen relaterat till resten av din
+
+33
+00:01:35,040 --> 00:01:37,985
+affärsmodell, men är också en funktion av vad du är bra på.
+
+34
+00:01:40,539 --> 00:01:42,740
+Nästa är viktiga partners.
+
+35
+00:01:42,740 --> 00:01:47,140
+Dina partners är de människor som arbetar med dig för att leverera värdet i ditt företag.
+
+36
+00:01:47,140 --> 00:01:49,090
+En mycket viktig typ av partner är dina leverantörer.
+
+37
+00:01:49,090 --> 00:01:50,880
+Vilka är era leverantörer?
+
+38
+00:01:50,880 --> 00:01:55,850
+Vem mer kommer att samarbeta med dig i andra icke-kärndelar av ditt företag?
+
+39
+00:01:55,850 --> 00:01:57,560
+Dessa kommer alla att vara dina partners.
+
+40
+00:01:57,560 --> 00:02:00,360
+Och med partners, vad får du från dem,
+
+41
+00:02:00,360 --> 00:02:02,420
+och vad ger du till dem?
+
+42
+00:02:02,420 --> 00:02:04,530
+Eftersom partnerskap är en tvåvägsgata. Vad
+
+43
+00:02:06,500 --> 00:02:12,180
+gäller din affärsmodell, vilka resurser behöver du?
+
+44
+00:02:12,180 --> 00:02:15,550
+Uppenbarligen ekonomiska resurser, men fysiska resurser.
+
+45
+00:02:15,550 --> 00:02:17,730
+Behöver du tillverkningsutrymme?
+
+46
+00:02:17,730 --> 00:02:18,790
+Immateriell egendom?
+
+47
+00:02:18,790 --> 00:02:21,390
+Behöver du patent eller varumärken?
+
+48
+00:02:21,390 --> 00:02:23,620
+Vad behöver du i vägen för mänskliga resurser?
+
+49
+00:02:23,620 --> 00:02:25,500
+Om du behöver bra webbutvecklare
+
+50
+00:02:25,500 --> 00:02:28,980
+kommer du förmodligen inte att göra ett bra jobb med att starta ditt företag i Antarktis.
+
+51
+00:02:30,090 --> 00:02:33,410
+Så den typen av överväganden, vilka resurser behöver du?
+
+52
+00:02:33,410 --> 00:02:38,400
+Och sedan slutligen kostnadsstrukturen som är den andra sidan av intäkterna.
+
+53
+00:02:38,400 --> 00:02:43,460
+Vad är den viktigaste kostnaden och viktigast av allt gör du saken för
+
+54
+00:02:43,460 --> 00:02:46,050
+mindre än en kostnad när du säljer den.
+
+55
+00:02:46,050 --> 00:02:48,470
+För om du inte kan, har du inte ett företag.
+
+56
+00:02:48,470 --> 00:02:52,470
+Så det här är hela vänster sida och det är typ av en balansgång.
+
+57
+00:02:52,470 --> 00:02:55,070
+De viktigaste aktiviteterna är vad ska du göra?
+
+58
+00:02:55,070 --> 00:02:59,480
+De viktigaste resurserna är vilka saker ska du göra själv?
+
+59
+00:02:59,480 --> 00:03:02,440
+Och nyckelpartnerna är vad andra kommer att göra och
+
+60
+00:03:02,440 --> 00:03:05,400
+du måste ta reda på vad som är de saker du är bäst på.
+
+61
+00:03:05,400 --> 00:03:08,910
+Vilka är de saker du kan kostnadseffektivt ställa in?
+
+62
+00:03:08,910 --> 00:03:13,680
+Vilka är de saker som du är bättre på att få från någon annan och
+
+63
+00:03:13,680 --> 00:03:15,360
+göra en slags balansgång så.
+
+64
+00:03:15,360 --> 00:03:17,970
+Det är mycket av vad den vänstra sidan av duken handlar om.
+
+65
+00:03:19,360 --> 00:03:21,170
+Så de viktigaste takeaways här är,
+
+66
+00:03:21,170 --> 00:03:24,030
+att vänster sida beskriver insidan av affärsmodellen.
+
+67
+00:03:25,090 --> 00:03:27,960
+Den talar om vad du behöver för att generera produkt för dina kunder och
+
+68
+00:03:27,960 --> 00:03:28,660
+leverera den till dem.
+
+69
+00:03:29,670 --> 00:03:32,380
+Det har att göra med vad du ska göra själv.
+
+70
+00:03:32,380 --> 00:03:35,290
+Och vad ska du använda för andra aspekter av verksamheten.
+
+71
+00:03:35,290 --> 00:03:36,850
+Vem ska du använda?
+
+72
+00:03:36,850 --> 00:03:39,410
+Och hur mycket kommer det hela att kosta?
+
+73
+00:03:39,410 --> 00:03:42,260
+Det här är frågorna som finns på vänster sida av affärsmodellen.
+
+74
+00:03:42,260 --> 00:03:42,760
+Tack.

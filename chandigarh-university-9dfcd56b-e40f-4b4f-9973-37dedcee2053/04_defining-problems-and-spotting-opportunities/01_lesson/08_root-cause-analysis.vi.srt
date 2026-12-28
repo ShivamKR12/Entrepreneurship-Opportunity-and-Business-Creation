@@ -1,0 +1,519 @@
+1
+00:00:00,000 --> 00:00:01,920
+Hãy tưởng tượng một kịch bản trong đó bạn
+
+2
+00:00:01,920 --> 00:00:04,260
+giải quyết vấn đề đường ống bị rò rỉ bằng
+
+3
+00:00:04,260 --> 00:00:06,720
+cách cung cấp một cây lau sàn robot để
+
+4
+00:00:06,720 --> 00:00:09,860
+loại bỏ sàn ướt một cách nhanh chóng, gần như ngay lập tức.
+
+5
+00:00:09,860 --> 00:00:13,220
+Sàn nhà khô và bạn coi vấn đề đã được khắc phục.
+
+6
+00:00:13,220 --> 00:00:15,560
+Nhưng bạn đã tìm ra gốc rễ của vấn đề chưa?
+
+7
+00:00:15,560 --> 00:00:17,480
+Không. Bạn chưa bao giờ giải quyết vấn
+
+8
+00:00:17,480 --> 00:00:19,300
+đề thực sự của đường ống rò rỉ.
+
+9
+00:00:19,300 --> 00:00:20,940
+Nó vẫn bị rò rỉ nước. Bạn
+
+10
+00:00:20,940 --> 00:00:23,140
+đã bao giờ thấy mình trong một tình huống
+
+11
+00:00:23,140 --> 00:00:25,520
+mà bạn đang đối mặt với một vấn đề tái
+
+12
+00:00:25,520 --> 00:00:27,340
+phát và cảm thấy như bạn chỉ giải quyết
+
+13
+00:00:27,340 --> 00:00:30,195
+các triệu chứng mà không thực sự đi đến vấn đề cốt lõi?
+
+14
+00:00:30,195 --> 00:00:32,705
+Trong thế giới căng thẳng của việc giải quyết vấn đề,
+
+15
+00:00:32,705 --> 00:00:34,960
+thật dễ dàng để bị cuốn vào việc điều trị các
+
+16
+00:00:34,960 --> 00:00:38,270
+triệu chứng hơn là giải quyết các vấn đề gốc rễ.
+
+17
+00:00:38,270 --> 00:00:41,370
+Nhưng khi bạn đang cố gắng giải quyết một vấn đề phức tạp, hãy
+
+18
+00:00:41,370 --> 00:00:44,980
+hiểu lý do đằng sau những gì là quan trọng.
+
+19
+00:00:44,980 --> 00:00:46,560
+Trong video này, bạn sẽ
+
+20
+00:00:46,560 --> 00:00:49,420
+khám phá quy trình phân tích nguyên nhân gốc rễ
+
+21
+00:00:49,420 --> 00:00:52,080
+và một trong những kỹ thuật xác định vấn đề,
+
+22
+00:00:52,080 --> 00:00:53,650
+năm lý do.
+
+23
+00:00:53,650 --> 00:00:55,760
+Bạn sẽ khám phá cách họ có thể giúp bạn
+
+24
+00:00:55,760 --> 00:00:58,280
+khám phá các lớp sâu hơn của vấn đề và
+
+25
+00:00:58,280 --> 00:01:00,580
+vượt ra ngoài các bản sửa lỗi bề mặt để
+
+26
+00:01:00,580 --> 00:01:03,600
+cung cấp một giải pháp hiệu quả và lâu dài hơn.
+
+27
+00:01:03,600 --> 00:01:06,060
+Hãy xem một ví dụ thực tế về một
+
+28
+00:01:06,060 --> 00:01:07,880
+công ty nhỏ nhưng phát triển mạnh
+
+29
+00:01:07,880 --> 00:01:10,000
+phải đối mặt với một thách thức khó khăn.
+
+30
+00:01:10,000 --> 00:01:11,860
+Doanh số bán hàng của họ đang giảm dần.
+
+31
+00:01:11,860 --> 00:01:15,380
+Đội ngũ bán hàng đã làm việc không mệt mỏi để đáp ứng các mục tiêu.
+
+32
+00:01:15,380 --> 00:01:17,700
+Họ được cung cấp thêm tiền thưởng,
+
+33
+00:01:17,700 --> 00:01:21,260
+đào tạo bán hàng bổ sung và các cuộc trò chuyện tạo động lực hàng ngày.
+
+34
+00:01:21,260 --> 00:01:24,735
+Tuy nhiên, số lượng bán hàng tiếp tục sụt giảm.
+
+35
+00:01:24,735 --> 00:01:28,730
+Ban quản lý bối rối và sự hoảng loạn bắt đầu xuất hiện.
+
+36
+00:01:28,730 --> 00:01:32,250
+Trong một cuộc họp khẩn cấp, Jane, CEO,
+
+37
+00:01:32,250 --> 00:01:34,230
+quyết định rằng thay vì
+
+38
+00:01:34,230 --> 00:01:36,430
+cố gắng đoán vấn đề là gì,
+
+39
+00:01:36,430 --> 00:01:38,090
+tốt hơn là sử dụng
+
+40
+00:01:38,090 --> 00:01:41,130
+kỹ thuật phân tích nguyên nhân gốc rễ đã được thử nghiệm và đáng tin cậy
+
+41
+00:01:41,130 --> 00:01:43,970
+để tìm ra lý do đằng sau sự sụt giảm doanh số.
+
+42
+00:01:43,970 --> 00:01:46,330
+Trước khi kiểm tra những gì Jane làm tiếp theo,
+
+43
+00:01:46,330 --> 00:01:48,090
+hãy hiểu bản chất của
+
+44
+00:01:48,090 --> 00:01:50,565
+phân tích nguyên nhân gốc rễ hoặc RCA.
+
+45
+00:01:50,565 --> 00:01:54,730
+Về cốt lõi, RCA là một phương pháp có cấu trúc được sử dụng để tìm
+
+46
+00:01:54,730 --> 00:01:56,030
+ra nguyên nhân cơ bản của
+
+47
+00:01:56,030 --> 00:01:59,205
+một vấn đề thay vì chỉ xem xét các triệu chứng.
+
+48
+00:01:59,205 --> 00:02:02,500
+Nó liên quan đến việc lột bỏ các lớp của một vấn đề,
+
+49
+00:02:02,500 --> 00:02:04,640
+xác định các yếu tố góp phần
+
+50
+00:02:04,640 --> 00:02:06,380
+và tìm ra nguyên nhân gốc rễ,
+
+51
+00:02:06,380 --> 00:02:09,365
+lý do cơ bản tại sao vấn đề tồn tại.
+
+52
+00:02:09,365 --> 00:02:11,360
+Hãy quay lại câu chuyện của Jane.
+
+53
+00:02:11,360 --> 00:02:14,300
+Jane đã tập hợp một nhóm người đa dạng để
+
+54
+00:02:14,300 --> 00:02:17,520
+cung cấp thông tin chi tiết bằng cách sử dụng nhân viên từ bán hàng,
+
+55
+00:02:17,520 --> 00:02:21,000
+tiếp thị, dịch vụ khách hàng và phát triển sản phẩm.
+
+56
+00:02:21,000 --> 00:02:24,405
+Mỗi thành viên mang đến một góc nhìn độc đáo cho bàn.
+
+57
+00:02:24,405 --> 00:02:26,785
+Được trang bị bảng trắng, ghi chú dính
+
+58
+00:02:26,785 --> 00:02:29,010
+và quyết tâm giải quyết vụ án,
+
+59
+00:02:29,010 --> 00:02:32,190
+họ bắt tay vào hành trình phân tích nguyên nhân gốc rễ của mình.
+
+60
+00:02:32,190 --> 00:02:33,790
+Nhóm bắt đầu bằng cách
+
+61
+00:02:33,790 --> 00:02:36,510
+xác định rõ vấn đề; giảm doanh số bán hàng.
+
+62
+00:02:36,510 --> 00:02:38,590
+Tuy nhiên, họ đã kiềm chế không đưa
+
+63
+00:02:38,590 --> 00:02:40,930
+ra kết luận về nguyên nhân.
+
+64
+00:02:40,930 --> 00:02:42,650
+Thay vào đó, họ tập trung vào
+
+65
+00:02:42,650 --> 00:02:44,730
+việc thu thập sự thật và hiểu biết từ
+
+66
+00:02:44,730 --> 00:02:46,950
+nhiều nguồn khác nhau và bắt đầu
+
+67
+00:02:46,950 --> 00:02:50,160
+hỏi câu hỏi năm lý do nổi tiếng.
+
+68
+00:02:50,160 --> 00:02:52,065
+Tại sao doanh số bán hàng giảm?
+
+69
+00:02:52,065 --> 00:02:54,950
+Bởi vì khách hàng đang mua ít hơn trước.
+
+70
+00:02:54,950 --> 00:02:57,270
+Tại sao khách hàng mua ít hơn?
+
+71
+00:02:57,270 --> 00:03:00,195
+Bởi vì chất lượng sản phẩm đã giảm.
+
+72
+00:03:00,195 --> 00:03:02,020
+Tại sao chất lượng sản phẩm
+
+73
+00:03:02,020 --> 00:03:05,220
+giảm do thay đổi vật liệu?
+
+74
+00:03:05,220 --> 00:03:07,440
+Tại sao các vật liệu đã thay đổi?
+
+75
+00:03:07,440 --> 00:03:11,265
+Bởi vì giá tăng mạnh trong sáu tháng qua.
+
+76
+00:03:11,265 --> 00:03:14,070
+Tại sao giá vật liệu tăng?
+
+77
+00:03:14,070 --> 00:03:17,740
+Bởi vì chúng tôi đã gia hạn thời hạn thanh toán của chúng tôi đến 90 ngày.
+
+78
+00:03:17,740 --> 00:03:19,920
+Bằng cách liên tục hỏi tại sao
+
+79
+00:03:19,920 --> 00:03:22,840
+nhóm nghiên cứu phát hiện ra một vấn đề cơ bản:
+
+80
+00:03:22,840 --> 00:03:25,420
+Một sự thay đổi gần đây trong vật liệu sản xuất
+
+81
+00:03:25,420 --> 00:03:28,200
+đã ảnh hưởng xấu đến chất lượng sản phẩm.
+
+82
+00:03:28,200 --> 00:03:30,340
+Nhóm nghiên cứu đã khám phá thêm tác động
+
+83
+00:03:30,340 --> 00:03:32,490
+của sự thay đổi trong vật liệu sản xuất.
+
+84
+00:03:32,490 --> 00:03:34,880
+Họ phát hiện ra rằng các vật liệu mới, mặc
+
+85
+00:03:34,880 --> 00:03:38,400
+dù tiết kiệm chi phí, nhưng không đáp ứng các tiêu chuẩn chất lượng mà
+
+86
+00:03:38,400 --> 00:03:40,480
+khách hàng trung thành của họ mong đợi.
+
+87
+00:03:40,480 --> 00:03:43,520
+Đó là một yếu tố góp phần vào sự sụt giảm doanh số bán hàng.
+
+88
+00:03:43,520 --> 00:03:45,540
+Nhưng thông qua việc thăm dò sâu hơn nữa,
+
+89
+00:03:45,540 --> 00:03:47,380
+họ đã tìm ra nguyên nhân đằng sau
+
+90
+00:03:47,380 --> 00:03:49,610
+nguyên nhân. Một hiệu ứng domino.
+
+91
+00:03:49,610 --> 00:03:51,720
+Đàm phán các điều khoản thanh toán dài hơn đã
+
+92
+00:03:51,720 --> 00:03:54,280
+gây ra sự gia tăng mạnh về giá nguyên
+
+93
+00:03:55,760 --> 00:03:58,520
+liệu, dẫn đến sự thay đổi về nguyên liệu sản phẩm
+
+94
+00:03:58,520 --> 00:04:01,040
+để duy trì tỷ suất lợi nhuận, dẫn đến giảm chất lượng sản phẩm,
+
+95
+00:04:01,040 --> 00:04:03,100
+dẫn đến giảm doanh số.
+
+96
+00:04:03,100 --> 00:04:05,600
+Việc áp dụng phân tích chi phí gốc thông qua
+
+97
+00:04:05,600 --> 00:04:07,220
+kỹ thuật năm lý do tại sao đã phát
+
+98
+00:04:07,220 --> 00:04:10,620
+hiện ra lý do thực sự đằng sau doanh số giảm của họ.
+
+99
+00:04:10,620 --> 00:04:12,800
+Đó không phải là thiếu nỗ lực tiếp thị hay sự
+
+100
+00:04:12,800 --> 00:04:15,085
+thay đổi đột ngột trong sở thích của người tiêu dùng,
+
+101
+00:04:15,085 --> 00:04:16,620
+đó là vấn đề hữu hình trong
+
+102
+00:04:16,620 --> 00:04:19,550
+quá trình sản xuất ảnh hưởng đến chất lượng sản phẩm.
+
+103
+00:04:19,550 --> 00:04:21,820
+Sau khi xác định được nguyên nhân gốc rễ
+
+104
+00:04:21,820 --> 00:04:24,060
+của vấn đề và các yếu tố góp phần,
+
+105
+00:04:24,060 --> 00:04:27,220
+nhóm cũng có thể đề xuất một giải pháp thiết thực.
+
+106
+00:04:27,220 --> 00:04:30,560
+Để trở lại nguyên liệu sản xuất trước đó và được
+
+107
+00:04:30,560 --> 00:04:32,820
+giảm giá cho các điều khoản thanh toán ngắn hơn
+
+108
+00:04:32,820 --> 00:04:35,100
+hoặc tìm kiếm các nhà cung cấp thay thế.
+
+109
+00:04:35,100 --> 00:04:37,980
+Do đó, chất lượng sản phẩm sẽ được cải thiện,
+
+110
+00:04:37,980 --> 00:04:40,060
+sự hài lòng của khách hàng sẽ tăng lên
+
+111
+00:04:40,060 --> 00:04:43,410
+và doanh số bán sản phẩm sẽ bắt đầu tăng một lần nữa.
+
+112
+00:04:43,410 --> 00:04:46,500
+Những điểm rút ra chính từ câu chuyện của Jane là gì?
+
+113
+00:04:46,500 --> 00:04:48,620
+Thay vì tập trung vào các triệu chứng,
+
+114
+00:04:48,620 --> 00:04:51,160
+phân tích nguyên nhân gốc rễ đã trao quyền
+
+115
+00:04:51,160 --> 00:04:54,570
+cho nhóm xác định và giải quyết nguyên nhân gốc rễ của vấn đề.
+
+116
+00:04:54,570 --> 00:04:57,400
+Sự hợp tác giữa các chức năng cho
+
+117
+00:04:57,400 --> 00:04:58,800
+phép họ xem xét vấn đề
+
+118
+00:04:58,800 --> 00:05:00,440
+từ nhiều góc độ khác nhau
+
+119
+00:05:00,440 --> 00:05:03,140
+và đảm bảo rằng không có gì bị bỏ qua.
+
+120
+00:05:03,140 --> 00:05:05,880
+Thay vì dựa vào các giả định và phỏng đoán,
+
+121
+00:05:05,880 --> 00:05:07,960
+nhóm nghiên cứu đã thu thập dữ liệu quan trọng
+
+122
+00:05:07,960 --> 00:05:10,280
+về sự thay đổi vật liệu sản xuất,
+
+123
+00:05:10,280 --> 00:05:11,760
+điều này rất quan trọng trong việc xác
+
+124
+00:05:11,760 --> 00:05:14,370
+định nguyên nhân gốc rễ của vấn đề.
+
+125
+00:05:14,370 --> 00:05:17,860
+Câu chuyện về doanh số giảm đã cho chúng ta thấy sức mạnh
+
+126
+00:05:17,860 --> 00:05:21,520
+của phân tích nguyên nhân gốc rễ và kỹ thuật năm lý do.
+
+127
+00:05:21,520 --> 00:05:24,640
+Trong cuộc sống của chính chúng ta, cả về cá nhân và nghề nghiệp,
+
+128
+00:05:24,640 --> 00:05:26,460
+hiểu lý do đằng sau
+
+129
+00:05:26,460 --> 00:05:28,820
+những thách thức của chúng ta có thể là chìa
+
+130
+00:05:30,480 --> 00:05:33,900
+khóa để đi sâu vào câu chuyện và mở ra các giải pháp hiệu quả và lâu dài.

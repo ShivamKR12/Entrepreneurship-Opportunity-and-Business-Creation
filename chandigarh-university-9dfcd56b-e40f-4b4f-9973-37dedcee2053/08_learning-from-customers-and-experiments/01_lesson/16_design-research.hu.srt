@@ -1,0 +1,427 @@
+1
+00:00:00,055 --> 00:00:06,116
+[ZENE]
+
+2
+00:00:06,116 --> 00:00:08,113
+Helló, Greg Holderfield vagyok.
+
+3
+00:00:08,113 --> 00:00:10,778
+A következő videókban kollégámmal, Martha Cotton és
+
+4
+00:00:10,778 --> 00:00:14,980
+én arra fogunk összpontosítani, hogy miként használjuk fel a tervezési kutatásokat a betekintések feltárására.
+
+5
+00:00:14,980 --> 00:00:19,590
+És hogy ezek a meglátások hogyan vezetnek bennünket az ötletek szélesebb körének jobb feltárására.
+
+6
+00:00:19,590 --> 00:00:23,440
+Bemutatjuk, hogyan vizualizálhatjuk az ötleteket, hogy mások megértsék és
+
+7
+00:00:23,440 --> 00:00:27,250
+kölcsönhatásba léphessenek velük, és felkészítsék Önt ötleteinek életre keltésére.
+
+8
+00:00:27,250 --> 00:00:30,960
+Tehát vessünk bele a tervezési kutatásokba, és annak módjába.
+
+9
+00:00:30,960 --> 00:00:34,320
+Már megtudta a kontextusba való belépés és a
+
+10
+00:00:34,320 --> 00:00:36,510
+tervezési kutatások fontosságát a területen.
+
+11
+00:00:36,510 --> 00:00:39,720
+A számítógép előtt ahelyett, hogy megértse a valódi embere
+
+12
+00:00:39,720 --> 00:00:41,900
+ket mindennapi életük összefüggésében.
+
+13
+00:00:41,900 --> 00:00:46,630
+Most talán azt kérdezi, hogy a tervezői kutatás különbözik a piackutatástól? A
+
+14
+00:00:46,630 --> 00:00:50,560
+tervezési kutatás kis mintaméretekre támaszkodik, amelyek kontextualizálják az emberi
+
+15
+00:00:50,560 --> 00:00:54,530
+tapasztalatokat, gyakran feltárva a artikulálatlan igényeket.
+
+16
+00:00:54,530 --> 00:00:57,160
+Minőségi, nem kvantitatív. A
+
+17
+00:00:57,160 --> 00:01:02,070
+piackutatás viszont gyakran nagy adatokra támaszkodik, amelynek célja a
+
+18
+00:01:02,070 --> 00:01:06,880
+viselkedés elkülönítése, validálása és/vagy bizonyítása statisztikai eszközökkel.
+
+19
+00:01:06,880 --> 00:01:09,580
+Az iparra gyakorolt növekvő innovációs nyomás miatt a
+
+20
+00:01:09,580 --> 00:01:14,160
+tervezési kutatás lendületet kapott, hogy gazdagabb meglátásokat tárjon fel,
+
+21
+00:01:14,160 --> 00:01:18,570
+amelyek értelmesebb termékekhez, szolgáltatásokhoz és rendszerekhez vezetnek.
+
+22
+00:01:18,570 --> 00:01:22,140
+Kérjük, értse meg, hogy nem állítjuk azt, hogy a tervezési kutatás jobb,
+
+23
+00:01:22,140 --> 00:01:23,480
+mint a piackutatás.
+
+24
+00:01:23,480 --> 00:01:25,710
+Mindkettő különböző célokat szolgál.
+
+25
+00:01:25,710 --> 00:01:29,450
+És végül együtt dolgozzunk a döntéshozatal tájékoztatásán.
+
+26
+00:01:29,450 --> 00:01:34,380
+Az előző videókban inspirációként a kutatás ötlete volt kitéve.
+
+27
+00:01:34,380 --> 00:01:37,790
+Ugrási pont a lehetőségek feltárásához.
+
+28
+00:01:37,790 --> 00:01:42,300
+Fontos megjegyezni, hogy a tervezési kutatás célja a megértés.
+
+29
+00:01:42,300 --> 00:01:46,570
+Ez a tanulás folyamata, nem a bizonyítás vagy az igazolás. A
+
+30
+00:01:46,570 --> 00:01:50,430
+tervezési innovátorok célja a valódi emberi tapasztalatok megértése, és
+
+31
+00:01:50,430 --> 00:01:53,910
+nyitottak az emberek és életük megismerésére.
+
+32
+00:01:53,910 --> 00:01:56,460
+A tanulás és az innováció kéz a kézben járnak.
+
+33
+00:01:56,460 --> 00:02:00,530
+Erre a tanfolyamra való beiratkozással elfogadja ezt a vezetői jellemzőt. A
+
+34
+00:02:02,830 --> 00:02:07,680
+tervezési kutatás során alkalmazott két technikára példa a magával ragadó megfigyelés és a strukturált interjúk. A
+
+35
+00:02:07,680 --> 00:02:12,420
+magával ragadó megfigyelés, amely olyan környezetben végzett kutatás, ahol a termék
+
+36
+00:02:12,420 --> 00:02:14,440
+eket vagy szolgáltatásokat valóban tapasztalják,
+
+37
+00:02:14,440 --> 00:02:19,430
+felhasználható mind a lehetőségek azonosítására, mind az ötletek feltárására.
+
+38
+00:02:19,430 --> 00:02:25,370
+A kontextus gazdag nyomokat kínál messze túl, ami névtelenebb környezetben látható. A
+
+39
+00:02:25,370 --> 00:02:28,380
+strukturált interjúk olyan irányított beszélget
+
+40
+00:02:28,380 --> 00:02:32,260
+ések, amelyek segítenek megérteni a felhasználót és az ő igényeit.
+
+41
+00:02:32,260 --> 00:02:35,400
+Ehhez meg kell tennünk, hogy a felhasználó kényelmesen érezze magát.
+
+42
+00:02:35,400 --> 00:02:39,020
+Felhatalmazza őt, hogy mesélje el történeteiket.
+
+43
+00:02:39,020 --> 00:02:43,630
+Ezeken a módszereken keresztül tárulnak fel a kielégítetlen és artikulálatlan igények.
+
+44
+00:02:43,630 --> 00:02:46,530
+Empatikus perspektívát ad a tervezési innovátornak,
+
+45
+00:02:46,530 --> 00:02:49,030
+amely tájékoztatja a döntéshozatali folyamatot, mik
+
+46
+00:02:49,030 --> 00:02:52,960
+özben segít megvilágítani a lehetséges jövőbeli állapotot. A
+
+47
+00:02:52,960 --> 00:02:55,860
+tervezési kutatás arra tanít bennünket, hogy soha ne feltételezzük, hogy már
+
+48
+00:02:55,860 --> 00:03:00,890
+tudjuk, milyenek az emberek tapasztalatai, mielőtt magunk látnánk őket.
+
+49
+00:03:00,890 --> 00:03:05,050
+A tervezési kutatás folyamata megnyílik a tanulásra és a
+
+50
+00:03:05,050 --> 00:03:06,450
+meglepődésre.
+
+51
+00:03:06,450 --> 00:03:10,510
+Még ha dolgoznak is, akkor is olyan hétköznapi és hétköznapi dolgokról szól, mint annak
+
+52
+00:03:10,510 --> 00:03:13,770
+tanulmányozása, hogy az emberek hogyan vásárolnak ételt.
+
+53
+00:03:13,770 --> 00:03:18,980
+Tehát kíváncsi lehet, milyen eredmények származnak a tervezési kutatásokból?
+
+54
+00:03:18,980 --> 00:03:21,620
+Hogyan néz ki a rögzítési tervezési kutatás?
+
+55
+00:03:21,620 --> 00:03:26,550
+Íme egy példa arra, hogy mit rögzít egy tervezőcsapat tervezési kutatás elvégzésével.
+
+56
+00:03:26,550 --> 00:03:29,640
+A projekt a
+
+57
+00:03:29,640 --> 00:03:32,090
+gyors kiszolgáló étteremben történő megrendelés és átvétel fogyasztói élményét vizsgálta.
+
+58
+00:03:32,090 --> 00:03:35,590
+Magával ragadó megfigyelések és strukturált interjúk révén a csapat
+
+59
+00:03:35,590 --> 00:03:38,600
+különféle fájdalompontokat fedezett fel, amelyek mind artikuláltak, mind artik
+
+60
+00:03:38,600 --> 00:03:42,290
+ulálatlanok voltak, amelyek számos innovációs lehetőséget tártak fel.
+
+61
+00:03:43,550 --> 00:03:47,110
+Most beszéljünk arról, hogyan készülne fel a tervezési kutatásokra. A
+
+62
+00:03:47,110 --> 00:03:50,580
+tervezési kutatás több, mint lógás és kérdések feltevése.
+
+63
+00:03:50,580 --> 00:03:55,870
+Gondosan meg kell tervezni, fejleszteni és szigorúan végrehajtani.
+
+64
+00:03:55,870 --> 00:03:59,069
+Az első dolog, amire gondolnia kell, a kutatási céljai.
+
+65
+00:04:00,110 --> 00:04:03,700
+Mit akarsz tanulni, és honnan akarod tanulni?
+
+66
+00:04:03,700 --> 00:04:06,540
+Kutatási céljait akkor lehet legjobban kidolgozni, ha olyan igékkel kezdőd
+
+67
+00:04:06,540 --> 00:04:08,570
+nek, mint például a megérteni.
+
+68
+00:04:08,570 --> 00:04:12,160
+Tekintsük tehát azt a kihívást, hogy új terméklehetőségeket fejlesszünk ki a
+
+69
+00:04:12,160 --> 00:04:14,940
+családok számára a hektikus reggeli alkalomban.
+
+70
+00:04:14,940 --> 00:04:17,570
+Jó tervezési kutatási cél lehet az elfogl
+
+71
+00:04:17,570 --> 00:04:20,577
+alt családok reggeli rutinjainak megértése.
+
+72
+00:04:20,577 --> 00:04:25,020
+Ezzel szemben egy nem túl jó tervezési kutatási cél az lenne, hogy
+
+73
+00:04:25,020 --> 00:04:27,060
+miért esznek kevesebb gabonát a családok?
+
+74
+00:04:27,060 --> 00:04:31,020
+Az előbbi cél lehetőséget ad a családi interakciók,
+
+75
+00:04:31,020 --> 00:04:35,160
+tevékenységek és környezetek széles körének megfigyelésére, míg az utóbbi olyan problémát határoz meg, amely lehet, vagy
+
+76
+00:04:35,160 --> 00:04:38,130
+nem lehet a legjelentősebb megoldandó probléma.
+
+77
+00:04:38,130 --> 00:04:39,710
+Miután elérte a céljait, meg
+
+78
+00:04:39,710 --> 00:04:43,350
+kell fontolnia, hová megy tervezési kutatás elvégzéséhez.
+
+79
+00:04:43,350 --> 00:04:46,930
+Ne feledje, fontos elfogadni, hogy a tervezési kutatásnak az
+
+80
+00:04:46,930 --> 00:04:48,500
+irodán kívül kell történnie.
+
+81
+00:04:48,500 --> 00:04:52,820
+A mélyreható interjúkkal párosított megfigyelések alapvető fontosság
+
+82
+00:04:52,820 --> 00:04:56,150
+úak az emberek, a környezet értelmes megértéséhez.
+
+83
+00:04:56,150 --> 00:04:58,500
+Események, viselkedés és interakciók.
+
+84
+00:04:58,500 --> 00:05:01,630
+Tehát, ha a kihívás új terméklehetőségek a
+
+85
+00:05:01,630 --> 00:05:05,560
+családok számára a hektikus reggeli alkalomban, fontolóra veheti a
+
+86
+00:05:05,560 --> 00:05:09,440
+kutatás elvégzését az otthonukban lévő családdal a reggeli közben.
+
+87
+00:05:09,440 --> 00:05:13,580
+Ha az a család az autóban eszik, akkor velük mennél az autóba.
+
+88
+00:05:13,580 --> 00:05:18,830
+Ez a személyes elmerülés, bármennyire is kényelmetlen is lehet az eleinte, fontos
+
+89
+00:05:18,830 --> 00:05:22,830
+ahhoz, hogy a tervezési újító empatikus lencsét alkosson, amelyből tervezhet.
+
+90
+00:05:22,830 --> 00:05:26,500
+Hogy egyértelmű legyen, az empátia a megértés cselekedete és
+
+91
+00:05:26,500 --> 00:05:30,860
+az a képesség, hogy valaki más érzéseit egy tapasztalat révén megoszthassa. A
+
+92
+00:05:30,860 --> 00:05:34,970
+tervezési innovátorok nemcsak az élt tapasztalatok és az
+
+93
+00:05:34,970 --> 00:05:38,980
+empatikus lencse fejlesztése révén jobban tájékozódnak, hanem inspirációt is kapnak.
+
+94
+00:05:38,980 --> 00:05:39,960
+Ennek kibővítéséhez
+
+95
+00:05:39,960 --> 00:05:43,990
+azt javaslom, hogy az extrém felhasználókra összpontosítson, hogy megértsük az egyedi
+
+96
+00:05:43,990 --> 00:05:48,100
+viselkedési módokat, amelyek nemcsak új lehetőségeket inspirálhatnak,
+
+97
+00:05:48,100 --> 00:05:53,190
+hanem megcáfolhatják a mítoszokat vagy általában elterjedt igazságokat is arról a területről, ahol tervezel.
+
+98
+00:05:53,190 --> 00:05:57,150
+Fontos szem előtt tartani azt is, hogy az ilyen típusú kutatásokhoz a
+
+99
+00:05:57,150 --> 00:06:01,510
+résztvevők szakértők, és ilyenként kell kezelnie őket.
+
+100
+00:06:01,510 --> 00:06:04,940
+Te vagy a tanuló és a vendég a világukban.
+
+101
+00:06:04,940 --> 00:06:07,790
+Az Ön feladata, hogy nyitott gondolkodású, türelmes és
+
+102
+00:06:07,790 --> 00:06:11,924
+tiszteletben tartsa a felhasználók életét illetően, és soha ne legyél ítélkezõ.
+
+103
+00:06:13,160 --> 00:06:16,040
+Miután kifogásai és útmutatói megszilárdultak, át
+
+104
+00:06:16,040 --> 00:06:20,810
+kell gondolnia azon, hogy mely tervezési kutatási módszereket szeretné használni a területen.
+
+105
+00:06:20,810 --> 00:06:23,454
+A következő videóban feltárjuk a
+
+106
+00:06:23,454 --> 00:06:27,151
+hatékony tervezési kutatás elvégzéséhez szükséges eszközöket és technikákat.
+
+107
+00:06:27,151 --> 00:06:33,619
+[ZENE]

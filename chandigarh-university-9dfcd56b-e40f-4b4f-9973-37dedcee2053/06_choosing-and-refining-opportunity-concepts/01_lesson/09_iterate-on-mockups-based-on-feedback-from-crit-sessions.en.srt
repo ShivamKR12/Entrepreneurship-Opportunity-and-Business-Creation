@@ -1,0 +1,526 @@
+1
+00:00:00,230 --> 00:00:03,480
+Welcome back. Earlier, you
+
+2
+00:00:03,480 --> 00:00:06,015
+checked out an example
+design critique session.
+
+3
+00:00:06,015 --> 00:00:09,120
+Then we discussed some
+strategies about how to take
+
+4
+00:00:09,120 --> 00:00:10,800
+feedback and use it to generate
+
+5
+00:00:10,800 --> 00:00:13,005
+action items to
+improve your designs.
+
+6
+00:00:13,005 --> 00:00:15,540
+In this video, I'll
+use the feedback from
+
+7
+00:00:15,540 --> 00:00:18,645
+the design critique to make
+a few updates to my mockups.
+
+8
+00:00:18,645 --> 00:00:20,460
+As a reminder, here are
+
+9
+00:00:20,460 --> 00:00:23,115
+the five items I decided
+to take action on:
+
+10
+00:00:23,115 --> 00:00:24,810
+Create more screens for
+
+11
+00:00:24,810 --> 00:00:27,300
+the dog selection part
+of the user flow.
+
+12
+00:00:27,300 --> 00:00:31,155
+Make sure the buttons are
+the same heights and widths.
+
+13
+00:00:31,155 --> 00:00:34,155
+Review the placement
+of the buttons.
+
+14
+00:00:34,155 --> 00:00:39,190
+Iterate on icon designs across
+the top of the screen.
+
+15
+00:00:39,190 --> 00:00:40,670
+And check if the color contrast
+
+16
+00:00:40,670 --> 00:00:42,530
+passes accessibility standards.
+
+17
+00:00:42,530 --> 00:00:44,950
+Let's get started with
+the first action item,
+
+18
+00:00:44,950 --> 00:00:46,700
+which is creating
+more screens for
+
+19
+00:00:46,700 --> 00:00:48,770
+the dog selection part
+of the user flow.
+
+20
+00:00:48,770 --> 00:00:50,780
+As you might remember, Salvador
+
+21
+00:00:50,780 --> 00:00:52,939
+asked what the user
+experience would entail,
+
+22
+00:00:52,939 --> 00:00:55,220
+if the user has only one dog.
+
+23
+00:00:55,220 --> 00:00:59,060
+To address this, I iterated
+on my designs right away.
+
+24
+00:00:59,060 --> 00:01:02,480
+I created alternative
+versions of a few screens
+
+25
+00:01:02,480 --> 00:01:05,315
+that show the user flow
+for single dog owners.
+
+26
+00:01:05,315 --> 00:01:06,875
+Let me show you one of them.
+
+27
+00:01:06,875 --> 00:01:09,275
+Before, on the book
+appointments screen,
+
+28
+00:01:09,275 --> 00:01:11,075
+there were three dog names listed
+
+29
+00:01:11,075 --> 00:01:13,475
+and the user had to
+select at least one.
+
+30
+00:01:13,475 --> 00:01:15,995
+Now, my new additional screens,
+
+31
+00:01:15,995 --> 00:01:17,540
+like this one, show
+
+32
+00:01:17,540 --> 00:01:20,315
+only one dog name, and it's
+automatically selected.
+
+33
+00:01:20,315 --> 00:01:22,275
+This will save the user time.
+
+34
+00:01:22,275 --> 00:01:24,995
+Now, onto the second action item:
+
+35
+00:01:24,995 --> 00:01:28,295
+Make sure the buttons are
+the same heights and widths.
+
+36
+00:01:28,295 --> 00:01:30,770
+I did a detailed check
+of every button of
+
+37
+00:01:30,770 --> 00:01:33,560
+the schedule a dog
+walker user flow in Figma.
+
+38
+00:01:33,560 --> 00:01:35,210
+Almost all of the buttons were
+
+39
+00:01:35,210 --> 00:01:37,295
+the same heights and
+widths except for one.
+
+40
+00:01:37,295 --> 00:01:38,995
+So I made a quick adjustment.
+
+41
+00:01:38,995 --> 00:01:40,610
+The third action item was to
+
+42
+00:01:40,610 --> 00:01:42,545
+review the placement
+of the buttons.
+
+43
+00:01:42,545 --> 00:01:45,245
+The good news is that all
+of my related buttons,
+
+44
+00:01:45,245 --> 00:01:47,300
+like the "Next" button,
+were already at
+
+45
+00:01:47,300 --> 00:01:50,135
+the same x and
+y-axis of the grid.
+
+46
+00:01:50,135 --> 00:01:53,380
+You might be wondering
+how I check this.
+
+47
+00:01:53,380 --> 00:01:55,755
+To check for placement in Figma,
+
+48
+00:01:55,755 --> 00:01:58,370
+I can click on a button
+like the "Next" button
+
+49
+00:01:58,370 --> 00:02:00,080
+and check the right-side panel to
+
+50
+00:02:00,080 --> 00:02:02,245
+see where it's positioned
+on the screen.
+
+51
+00:02:02,245 --> 00:02:04,100
+The "Next" button should have
+
+52
+00:02:04,100 --> 00:02:07,000
+an x value of 16
+and y value of 8
+
+53
+00:02:07,000 --> 00:02:08,285
+to indicate that the button
+
+54
+00:02:08,285 --> 00:02:11,105
+is in the same place
+across screens.
+
+55
+00:02:11,105 --> 00:02:13,790
+The fourth action item
+was to iterate on
+
+56
+00:02:13,790 --> 00:02:16,595
+the three icon designs across
+the top of the screen.
+
+57
+00:02:16,595 --> 00:02:18,400
+Shabi suggested that I review
+
+58
+00:02:18,400 --> 00:02:20,825
+these icons because
+it looked a bit busy.
+
+59
+00:02:20,825 --> 00:02:23,210
+I did a few rounds of
+iteration on this part of
+
+60
+00:02:23,210 --> 00:02:26,360
+my mockup to figure out how
+to address this feedback.
+
+61
+00:02:26,360 --> 00:02:28,520
+Keep in mind that some of
+the feedback you might
+
+62
+00:02:28,520 --> 00:02:31,475
+receive can take time to
+implement in your designs,
+
+63
+00:02:31,475 --> 00:02:33,470
+but that's just part
+of the process.
+
+64
+00:02:33,470 --> 00:02:35,570
+In the earlier
+version of my design,
+
+65
+00:02:35,570 --> 00:02:37,010
+the three icons across
+
+66
+00:02:37,010 --> 00:02:38,690
+the top of the screen
+were each surrounded
+
+67
+00:02:38,690 --> 00:02:40,190
+by a circle and had
+
+68
+00:02:40,190 --> 00:02:42,150
+accompanying text
+labels beneath them.
+
+69
+00:02:42,150 --> 00:02:44,540
+Now, the icon stand alone without
+
+70
+00:02:44,540 --> 00:02:47,405
+circles and without
+accompanying text labels.
+
+71
+00:02:47,405 --> 00:02:49,325
+This new iteration of my design
+
+72
+00:02:49,325 --> 00:02:51,745
+looks cleaner and less busy.
+
+73
+00:02:51,745 --> 00:02:54,590
+Finally, the fifth action item
+
+74
+00:02:54,590 --> 00:02:56,600
+was to check the shade
+of orange that's
+
+75
+00:02:56,600 --> 00:02:58,370
+used throughout my
+design to see if
+
+76
+00:02:58,370 --> 00:03:01,495
+the color contrast passes
+accessibility standards.
+
+77
+00:03:01,495 --> 00:03:05,675
+WebAIM, which stands for
+Web Accessibility in Mind,
+
+78
+00:03:05,675 --> 00:03:07,580
+allows you to check the contrast
+
+79
+00:03:07,580 --> 00:03:09,800
+between two colors and
+compare them against
+
+80
+00:03:09,800 --> 00:03:10,970
+WCAG, or
+
+81
+00:03:10,970 --> 00:03:14,465
+the Web Content Accessibility
+Guidelines' standards.
+
+82
+00:03:14,465 --> 00:03:17,690
+After checking the color
+contrast on WebAIM,
+
+83
+00:03:17,690 --> 00:03:19,310
+I decided to use
+a darker shade of
+
+84
+00:03:19,310 --> 00:03:21,680
+orange for the color
+palette in my app.
+
+85
+00:03:21,680 --> 00:03:24,815
+This darker shade passes
+AAA accessibility,
+
+86
+00:03:24,815 --> 00:03:27,775
+so it's a more inclusive
+choice for app users.
+
+87
+00:03:27,775 --> 00:03:30,680
+The suggested hex value
+for the updated orange
+
+88
+00:03:30,680 --> 00:03:34,610
+is D53E0B.
+
+89
+00:03:34,610 --> 00:03:36,200
+I'll make this change to
+
+90
+00:03:36,200 --> 00:03:38,540
+the buttons in all
+screens of my mockup.
+
+91
+00:03:38,540 --> 00:03:41,900
+For example, you can see the
+change in the color from
+
+92
+00:03:41,900 --> 00:03:43,400
+a lighter shade of orange to
+
+93
+00:03:43,400 --> 00:03:45,725
+a darker shade on
+the buttons here.
+
+94
+00:03:45,725 --> 00:03:47,600
+I'll also change the color to
+
+95
+00:03:47,600 --> 00:03:50,050
+this darker shade of orange
+in my sticker sheet,
+
+96
+00:03:50,050 --> 00:03:52,365
+to save myself time
+in the future.
+
+97
+00:03:52,365 --> 00:03:54,395
+I'll update the color
+of the buttons,
+
+98
+00:03:54,395 --> 00:03:57,230
+icons, the review
+stars, and text.
+
+99
+00:03:57,230 --> 00:03:59,270
+Here's a pro tip.
+You don't need to
+
+100
+00:03:59,270 --> 00:04:01,474
+change the color of each
+button individually.
+
+101
+00:04:01,474 --> 00:04:03,590
+If you hold and
+drag your cursor to
+
+102
+00:04:03,590 --> 00:04:06,305
+select all of the buttons and
+icons in the sticker sheet,
+
+103
+00:04:06,305 --> 00:04:09,410
+you can simply change the
+color in the right-side panel.
+
+104
+00:04:09,410 --> 00:04:12,000
+Look for the header
+called "Selection colors"
+
+105
+00:04:12,000 --> 00:04:13,760
+and edit your style color.
+
+106
+00:04:13,760 --> 00:04:15,620
+Okay, we've made it through
+
+107
+00:04:15,620 --> 00:04:16,940
+the five action items from
+
+108
+00:04:16,940 --> 00:04:18,880
+the design critique
+session feedback.
+
+109
+00:04:18,880 --> 00:04:21,860
+And with that, you've learned
+how to take feedback from
+
+110
+00:04:21,860 --> 00:04:23,930
+a design critique
+session and use it to
+
+111
+00:04:23,930 --> 00:04:26,545
+make practical changes to
+your designs in Figma.
+
+112
+00:04:26,545 --> 00:04:28,490
+Now it's your turn to iterate on
+
+113
+00:04:28,490 --> 00:04:31,170
+your own mockups
+based on feedback.

@@ -1,0 +1,319 @@
+1
+00:00:01,680 --> 00:00:05,370
+Megvizsgáltuk,
+
+2
+00:00:07,150 --> 00:00:10,960
+hogy a különböző MVP járművek hogyan teljesítenek a megfigyelés mélysége és a keresleti hipotézisről szóló következtetések mennyisége szempontjából. Egy
+
+3
+00:00:10,960 --> 00:00:16,180
+másik jó módszer erre az, hogy keressük, miért van
+
+4
+00:00:16,180 --> 00:00:18,560
+szükségünk minőségi bizonyítékokra
+
+5
+00:00:18,560 --> 00:00:21,290
+, majd például a concierge MVP jól illeszkedik.
+
+6
+00:00:21,290 --> 00:00:25,720
+Vagy tényleg csak azt akarjuk látni,
+
+7
+00:00:25,720 --> 00:00:30,660
+hogy a felhasználó milyen viselkedést mutat be, ebben az esetben inkább a mit keresünk,
+
+8
+00:00:30,660 --> 00:00:33,020
+különösen, ha kifejezetten tudjuk, mit akarunk keresni.
+
+9
+00:00:34,770 --> 00:00:39,592
+Ahogy a diákok kimennek, tanácsadók mennek ki, és én és ők készítettünk egy interjúsrácot.
+
+10
+00:00:39,592 --> 00:00:43,970
+Remélhetőleg először a személyiségükön fognak dolgozni, problémájukon vagy elvégzendő
+
+11
+00:00:43,970 --> 00:00:45,150
+feladatukon hipotézisükön.
+
+12
+00:00:45,150 --> 00:00:46,790
+Interjút készítenek a témákkal, és a
+
+13
+00:00:46,790 --> 00:00:50,160
+legtöbb ember nem tud ellenállni annak a kísértésnek, hogy csak megkérdezzék a témát.
+
+14
+00:00:50,160 --> 00:00:51,667
+Hé, meg akarod venni ezt a dolgot, amit csinálni próbálok?
+
+15
+00:00:51,667 --> 00:00:53,774
+És ezzel nincs semmi baj, de a
+
+16
+00:00:53,774 --> 00:00:57,267
+valóság az, hogy a felhasználók nem tudják jók előre jelezni jövőbeli viselkedésüket, és
+
+17
+00:00:57,267 --> 00:00:59,660
+azt is elmondják, amit hallani szeretne.
+
+18
+00:00:59,660 --> 00:01:03,790
+Van egy nagyszerű történet a Sárga Walkmanról, ahol a
+
+19
+00:01:03,790 --> 00:01:07,060
+Sony fókuszcsoportot tartott, ahol a sárga és a fekete Walkmanok voltak.
+
+20
+00:01:07,060 --> 00:01:09,150
+Gondolkodtak az új Sárga Walkman elkészítésén, vagy azon
+
+21
+00:01:09,150 --> 00:01:11,040
+gondolkodtak, hogyan fogják forgalmaz
+
+22
+00:01:11,040 --> 00:01:13,660
+ni, és megkérdezték az alanyoktól, melyiket részesítené előnyben a sárgát vagy a feketét?
+
+23
+00:01:13,660 --> 00:01:16,510
+Mindenki azt mondta, hogy a sárga jól néz ki.
+
+24
+00:01:16,510 --> 00:01:18,150
+Aztán a kijutás során meg kellett volna
+
+25
+00:01:18,150 --> 00:01:20,180
+fizetnem nekik, hogy ebbe a fókuszcsoportba kerüljenek.
+
+26
+00:01:20,180 --> 00:01:21,030
+Azt mondták, hé, tudod mit?
+
+27
+00:01:21,030 --> 00:01:23,260
+Lehet egy Walkman, lehet sárga vagy fekete.
+
+28
+00:01:23,260 --> 00:01:28,560
+Mindenki elvette a feketét, és ebből az a megállapítás, hogy a felhasználók elmondják,
+
+29
+00:01:28,560 --> 00:01:32,520
+amit hallani akarsz, különösen akkor, ha a jövedelemük kínos helyzetben
+
+30
+00:01:32,520 --> 00:01:35,060
+van, ami szinte mindig van, amikor ilyen típusú kutatásokat végez, és
+
+31
+00:01:35,060 --> 00:01:37,400
+hogy valóban szükségünk van a Lean Startup eszközére.
+
+32
+00:01:37,400 --> 00:01:42,400
+Szükségünk van valamilyen bizonyítékra, amely érté
+
+33
+00:01:42,400 --> 00:01:47,290
+kcsere, hogy valóban bármilyen hasznos, megvalósítható következtetést levonjunk keresletünkről vagy értékhipotézisünkről.
+
+34
+00:01:47,290 --> 00:01:48,670
+Hogy csináljuk ezt valójában?
+
+35
+00:01:48,670 --> 00:01:51,570
+Itt át fogunk lépni egy kísérleti sablont.
+
+36
+00:01:51,570 --> 00:01:54,890
+És ez valójában csak egy általános ellenőrzőlista ahhoz, hogy
+
+37
+00:01:54,890 --> 00:01:58,230
+átgondoljuk, hogyan fogja végrehajtani ezeket a kísérleteket.
+
+38
+00:01:59,730 --> 00:02:01,842
+Először is meg akarja határozni, hogy milyen hipotézissel van ez a teszt.
+
+39
+00:02:01,842 --> 00:02:06,917
+És megnéztük, mi lehet ezek a
+
+40
+00:02:06,917 --> 00:02:11,854
+HVAC -ből sietve, például az engedélyezett
+
+41
+00:02:11,854 --> 00:02:17,340
+kvízpéldák,
+
+42
+00:02:17,340 --> 00:02:22,294
+de ezek a dolgok olyan formában vannak, hogy ha X-et csinálunk, akkor y ügyfél Z dolgot fog csinálni.
+
+43
+00:02:22,294 --> 00:02:25,340
+Tehát azt akarjuk, hogy ennek nem mindig a formátumnak kell lennie.
+
+44
+00:02:25,340 --> 00:02:29,330
+De meg akarod győződni arról, hogy bármi is van az elképzelésed az okról és következményekről, és ki
+
+45
+00:02:29,330 --> 00:02:32,880
+ért fogsz ezt megtenni, azok világosak legyenek,
+
+46
+00:02:32,880 --> 00:02:34,360
+és itt felvázolják a hipotézisben. E@@
+
+47
+00:02:34,360 --> 00:02:37,950
+llenkező esetben könnyű elveszíteni az erdőt a fákon keresztül, mivel
+
+48
+00:02:37,950 --> 00:02:40,850
+itt egy másik hibaüzemmóddal nézzük át a részleteket.
+
+49
+00:02:40,850 --> 00:02:45,990
+Sok mindent látok, ha ezekben a tesztekben egyértelműen megvizsgálja a kívánt tantárgyat?
+
+50
+00:02:45,990 --> 00:02:51,236
+Az eredmények valószínűleg nagyon következetlenek lesznek, mert nagyon számí
+
+51
+00:02:51,236 --> 00:02:56,762
+t, ha tesztet végez egy nagyszülő ellen,
+
+52
+00:02:56,762 --> 00:03:02,780
+szemben egy középiskolás vagy egy olyan személy számára, aki minden este otthon ül, és minden este vacsorázni megy.
+
+53
+00:03:02,780 --> 00:03:07,365
+És itt van egy hely, ahol általános megjegyzéseket készíthet a teszt működéséről,
+
+54
+00:03:07,365 --> 00:03:12,033
+majd meg akarja győződni arról, hogy azonosított-e néhány kulcsfontosságú mutatót.
+
+55
+00:03:16,196 --> 00:03:19,655
+És ez az a megfigyelés, amit bele fogsz használni, hogy döntést hozzon arról, hogy pozitív vagy negatív, és
+
+56
+00:03:19,655 --> 00:03:21,910
+ez a következő dolog itt.
+
+57
+00:03:23,410 --> 00:03:26,130
+Mi a küszöbérték az igaz és egy esés szempontjából? Tegy@@
+
+58
+00:03:26,130 --> 00:03:31,000
+ük fel például, hogy csak egy egyszerű AdWords-tesztet futtatsz, és
+
+59
+00:03:31,000 --> 00:03:34,410
+jó, ha egy vonalat helyez a homokba és azok összehasonlíthatóságával, amelyen előre meg
+
+60
+00:03:34,410 --> 00:03:39,070
+tudhatod, mi a kudarc és a siker.
+
+61
+00:03:39,070 --> 00:03:41,830
+Még akkor is, ha nem biztos, a gyakorlati megállapítás
+
+62
+00:03:41,830 --> 00:03:45,410
+az, hogy ha nincs vonal a homokban, fajta mérőszám.
+
+63
+00:03:45,410 --> 00:03:48,380
+Megfogod, nagyon nehéz megszokni, hogy így döntéseket hozzon.
+
+64
+00:03:48,380 --> 00:03:51,130
+Mindig újraértékelheti őket, de jó, ha van egy működő küszöb.
+
+65
+00:03:51,130 --> 00:03:55,450
+Tehát például jól mondhatjuk, hogy ehhez a kampányhoz
+
+66
+00:03:55,450 --> 00:03:58,425
+legalább öt százalékos kattintási arányt szeretnénk látni webhelyünkön.
+
+67
+00:03:58,425 --> 00:04:03,096
+Ellenkező esetben kudarc, hogy megismételjük és valami mást fogunk csinálni.
+
+68
+00:04:03,096 --> 00:04:05,460
+Mit fogsz tenni, ha az eredmények igazak és hamisak?
+
+69
+00:04:05,460 --> 00:04:07,486
+Nagyon fontos, hogy ezt tud
+
+70
+00:04:07,486 --> 00:04:11,920
+juk, hogy a termé
+
+71
+00:04:11,920 --> 00:04:16,477
+kcsaládunkban tovább haladhassunk, és elgondolkodhassuk, mi következik, és ha nem tudjuk ennek az eredménynek a megvalósíthatóságát, akkor nagyon nehéz lesz
+
+72
+00:04:16,477 --> 00:04:20,278
+lehetővé tenni az Agile Analytics céltudatos ismétlődését abban, hogy
+
+73
+00:04:20,278 --> 00:04:23,929
+jó döntéseket hozzunk és előre gondolkodjunk arra a helyre, ahová el akarunk jutni.
+
+74
+00:04:25,529 --> 00:04:27,930
+És végül van néhány megjegyzés arról, hogy mennyi időbe telik ez?
+
+75
+00:04:27,930 --> 00:04:29,705
+Mennyi ideig tart a futás?
+
+76
+00:04:29,705 --> 00:04:34,500
+És ezek jó dolgok mind a tervezéshez, mind pedig ahhoz is, hogy
+
+77
+00:04:34,500 --> 00:04:37,970
+ezek közül néhányat felvázoljunk, és elgondolkodjunk azon, hogy melyiket szeretné valójában futtatni.
+
+78
+00:04:37,970 --> 00:04:41,270
+Oké, a következő videóban ennek egy konkrét példáját fogunk áttekinteni, hogy el
+
+79
+00:04:41,270 --> 00:04:45,190
+kezdhesse gondolkodni azon, hogyan alkalmazhatja ezt a megközelítést a
+
+80
+00:04:45,190 --> 00:04:47,040
+keresleti hipotézis tesztelésére.

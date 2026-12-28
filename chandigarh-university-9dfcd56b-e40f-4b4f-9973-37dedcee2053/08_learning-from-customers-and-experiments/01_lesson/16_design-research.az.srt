@@ -1,0 +1,411 @@
+1
+00:00:00,055 --> 00:00:06,116
+[MUSIQI]
+
+2
+00:00:06,116 --> 00:00:08,113
+Salam, mən Greg Holderfield.
+
+3
+00:00:08,113 --> 00:00:10,778
+Növbəti videolar
+
+4
+00:00:10,778 --> 00:00:14,980
+da həmkarım Martha Cotton və mən fikirləri aşkar etmək üçün dizayn araşdırmalarından necə istifadə etdiyimizə diqqət yetirəcəyik.
+
+5
+00:00:14,980 --> 00:00:19,590
+Və bu anlayışlar bizi daha geniş fikirləri daha yaxşı araşdırmağa necə aparır.
+
+6
+00:00:19,590 --> 00:00:23,440
+Başqalarının onları başa düşə və on
+
+7
+00:00:23,440 --> 00:00:27,250
+larla qarşılıqlı əlaqədə olması və fikirlərinizi həyata keçirmək üçün sizi təchiz etmək üçün fikirləri necə vizuallaşdırmağı araşdıracağıq.
+
+8
+00:00:27,250 --> 00:00:30,960
+Beləliklə, dizayn tədqiqatlarını və bunu necə edəcəyimizi araşdıraq.
+
+9
+00:00:30,960 --> 00:00:34,320
+Siz artıq kontekstə girməyin və bu sahədə
+
+10
+00:00:34,320 --> 00:00:36,510
+dizayn araşdırmalarının vacibliyini öyrənmisiniz.
+
+11
+00:00:36,510 --> 00:00:39,720
+Həqiqi insanları gündəlik həyatları
+
+12
+00:00:39,720 --> 00:00:41,900
+kontekstində başa düşmək üçün kompüterinizin qarşısında olmaq əvəzinə.
+
+13
+00:00:41,900 --> 00:00:46,630
+İndi soruşa bilərsiniz ki, dizayner araşdırması bazar araşdırmasından fərqlidirmi?
+
+14
+00:00:46,630 --> 00:00:50,560
+Dizayn tədqiqatları insan təcrübəsini kontekstləşdirən kiçik nümunə ölçülərinə əsaslanır və çox vaxt
+
+15
+00:00:50,560 --> 00:00:54,530
+ifadə olunmamış ehtiyacları işıqlandırır. K@@
+
+16
+00:00:54,530 --> 00:00:57,160
+əmiyyət deyil, keyfiyyətlidir.
+
+17
+00:00:57,160 --> 00:01:02,070
+Digər tərəfdən bazar araşdırması tez-tez davran
+
+18
+00:01:02,070 --> 00:01:06,880
+ışı təcrid etmək, təsdiqləmək və ya statistik vasitələrlə sübut etmək məqsədi daşıyan böyük məlumatlara əsaslanır.
+
+19
+00:01:06,880 --> 00:01:09,580
+Sənayedə yenilik etmək üçün artan təzyiqlər səbəbindən
+
+20
+00:01:09,580 --> 00:01:14,160
+dizayn tədqiqatları daha mənalı məhsullara,
+
+21
+00:01:14,160 --> 00:01:18,570
+xidmətlərə və sistemlərə səbəb olan daha zəngin anlayışları aşkar etmək yolu olaraq sürət qazandı.
+
+22
+00:01:18,570 --> 00:01:22,140
+Zəhmət olmasa, dizayn tədqiqatının bazar araşdırmasından
+
+23
+00:01:22,140 --> 00:01:23,480
+daha yaxşı olduğunu iddia etmirik.
+
+24
+00:01:23,480 --> 00:01:25,710
+Hər ikisi fərqli məqsədlərə xidmət edir.
+
+25
+00:01:25,710 --> 00:01:29,450
+Və sonda qərar qəbul etməyi məlumatlandırmaq üçün birlikdə çalışın.
+
+26
+00:01:29,450 --> 00:01:34,380
+Əvvəlki videolarda bir ilham olaraq araşdırma ideyasına məruz qaldınız.
+
+27
+00:01:34,380 --> 00:01:37,790
+İmkanları açmaq üçün bir atlama nöqtəsi.
+
+28
+00:01:37,790 --> 00:01:42,300
+Dizayn tədqiqatının məqsədinin anlaşma olduğunu xatırlamaq vacibdir.
+
+29
+00:01:42,300 --> 00:01:46,570
+Bu sübut və ya əsaslandırmaq deyil, öyrənmə prosesidir.
+
+30
+00:01:46,570 --> 00:01:50,430
+Dizayn yenilikçiləri real insan təcrübəsini başa düşmək niyyətindədirlər və insanlar
+
+31
+00:01:50,430 --> 00:01:53,910
+və onların həyatları haqqında öyrənməyə açıqdırlar.
+
+32
+00:01:53,910 --> 00:01:56,460
+Öyrənmə və yenilik əl-ələ gedir.
+
+33
+00:01:56,460 --> 00:02:00,530
+Bu kursa daxil olmaqla bu liderlik xüsusiyyətini qəbul edirsiniz.
+
+34
+00:02:00,530 --> 00:02:07,680
+Dizayn tədqiqatları üçün istifadə etdiyimiz iki üsulun nümunəsi immersiv müşahidə və strukturlaşdırılmış müsahibələrdir.
+
+35
+00:02:07,680 --> 00:02:12,420
+Məhsulların və ya xidmətlərin həqiq
+
+36
+00:02:12,420 --> 00:02:14,440
+ətən yaşadığı kontekstdə aparılan araşdırma olan immersiv müşahidə həm imkanları
+
+37
+00:02:14,440 --> 00:02:19,430
+müəyyən etmək, həm də ideyaları araşdırmaq üçün istifadə edilə bilər.
+
+38
+00:02:19,430 --> 00:02:25,370
+Kontekst daha anonim bir şəraitdə görünənlərdən daha çox zəngin ipuçları təqdim edir.
+
+39
+00:02:25,370 --> 00:02:28,380
+Strukturlaşdırılmış müsahibələr istifadəçi və onun ehtiyac
+
+40
+00:02:28,380 --> 00:02:32,260
+ları haqqında anlayışımızı inkişaf etdirməyə kömək edən rəhbər söhbətlərdir.
+
+41
+00:02:32,260 --> 00:02:35,400
+Bunu etmək üçün istifadəçinin özünü rahat hiss etməliyik.
+
+42
+00:02:35,400 --> 00:02:39,020
+Ona hekayələrini danışmağa səlahiyyət vermək.
+
+43
+00:02:39,020 --> 00:02:43,630
+Məhz bu üsullarla qarşılanmamış və ifadə olunmamış ehtiyaclar ortaya çıxır.
+
+44
+00:02:43,630 --> 00:02:46,530
+Dizayn yenilikçisinə mümkün ola bil
+
+45
+00:02:46,530 --> 00:02:52,960
+əcəklərin gələcək vəziyyətini işıqlandırmağa kömək edərkən qərar vermə prosesini məlumatlandıran empatik perspektiv vermək.
+
+46
+00:02:52,960 --> 00:02:55,860
+Dizayn tədqiqatları bizə heç vaxt
+
+47
+00:02:55,860 --> 00:03:00,890
+insanların təcrübələrini özümüz görməzdən əvvəl necə olduğunu bildiyimizi düşünməməyi öyrədir.
+
+48
+00:03:00,890 --> 00:03:05,050
+Dizayn tədqiqatları aparmaq prosesi özünüzü öyrənmək və təəccü
+
+49
+00:03:05,050 --> 00:03:06,450
+blənmək üçün açır.
+
+50
+00:03:06,450 --> 00:03:10,510
+Hətta gördüyünüz işlər insanların yemək necə aldığını öyrənmək kimi dünyə
+
+51
+00:03:10,510 --> 00:03:13,770
+vi və adi görünən bir şeyə aiddir.
+
+52
+00:03:13,770 --> 00:03:18,980
+Beləliklə, düşünə bilərsiniz ki, dizayn tədqiqatından hansı nəticələr nəticələnir?
+
+53
+00:03:18,980 --> 00:03:21,620
+Tutma dizaynı araşdırması nəyə bənzəyir?
+
+54
+00:03:21,620 --> 00:03:26,550
+Budur, dizayn qrupunun dizayn tədqiqatları apararaq ələ keçirdiklərinə dair bir nümunə.
+
+55
+00:03:26,550 --> 00:03:29,640
+Layihə sürətli xidmət
+
+56
+00:03:29,640 --> 00:03:32,090
+restoranında sifariş vermək və götürmək istehlakçı təcrübəsini araşdırırdı.
+
+57
+00:03:32,090 --> 00:03:35,590
+İmtersiv müşahidə və strukturlaşdırılmış müsahibələr vasitəsilə komanda yenilik üçün bir sıra imkanları ortaya qo
+
+58
+00:03:35,590 --> 00:03:38,600
+yan həm ifadə edilmiş, həm də ifadə
+
+59
+00:03:38,600 --> 00:03:42,290
+olunmamış müxtəlif ağrı nöqtələrini kəşf etdi.
+
+60
+00:03:43,550 --> 00:03:47,110
+İndi dizayn tədqiqatına necə hazırlaşacağınız barədə danışaq.
+
+61
+00:03:47,110 --> 00:03:50,580
+Dizayn tədqiqatları əylənmək və sual verməkdən daha çox şeydir.
+
+62
+00:03:50,580 --> 00:03:55,870
+Düşüncəli şəkildə planlaşdırılmalı, inkişaf etdirilməlidir və ciddi şəkildə icra edilməlidir.
+
+63
+00:03:55,870 --> 00:03:59,069
+Düşünməli olduğunuz ilk şey tədqiqat məqsədlərinizdir.
+
+64
+00:04:00,110 --> 00:04:03,700
+Nə öyrənmək istəyirsən və haradan öyrənmək istəyirsən?
+
+65
+00:04:03,700 --> 00:04:06,540
+Tədqiqat məqsədləriniz başa düşmək kimi fellərlə başladıq
+
+66
+00:04:06,540 --> 00:04:08,570
+da ən yaxşı şəkildə hazırlanır.
+
+67
+00:04:08,570 --> 00:04:12,160
+Beləliklə, gərgin səhər yeməyi zamanı ailələr üçün yeni məhsul imkan
+
+68
+00:04:12,160 --> 00:04:14,940
+ları inkişaf etdirmək problemini nəzərdən keçirək.
+
+69
+00:04:14,940 --> 00:04:17,570
+Yaxşı bir dizayn tədqiqatının məqsədi məşğul ailə
+
+70
+00:04:17,570 --> 00:04:20,577
+lərin səhər yeməyi qaydalarını başa düşmək ola bilər.
+
+71
+00:04:20,577 --> 00:04:25,020
+Əksinə, o qədər də yaxşı olmayan bir dizayn tədqiqat məqsədi olardı ki, niyə ailələr daha
+
+72
+00:04:25,020 --> 00:04:27,060
+az taxıl yeyirlər? Birinci
+
+73
+00:04:27,060 --> 00:04:31,020
+məqsəd sizə bir sıra ailə qarşılıqlı əlaqələrini,
+
+74
+00:04:31,020 --> 00:04:35,160
+fəaliyyətlərini və mühitləri müşahidə etmək üçün yer verir, ikincisi isə həll ediləcək
+
+75
+00:04:35,160 --> 00:04:38,130
+ən mənalı problem ola biləcək və ya olmaya biləcək bir problemi təyin edir.
+
+76
+00:04:38,130 --> 00:04:39,710
+Məqsədlərinizə sahib olduqdan
+
+77
+00:04:39,710 --> 00:04:43,350
+sonra dizayn tədqiqatları aparmaq üçün hara getdiyinizi düşünməlisiniz.
+
+78
+00:04:43,350 --> 00:04:46,930
+Unutmayın, dizayn tədqiqatlarının
+
+79
+00:04:46,930 --> 00:04:48,500
+ofisdən kənarda aparılması lazım olduğunu qəbul etmək vacibdir.
+
+80
+00:04:48,500 --> 00:04:52,820
+Dərin müsahibələrlə birlikdə müşahidələr insanların, mü
+
+81
+00:04:52,820 --> 00:04:56,150
+hitlərin mənalı anlayışı üçün əsasdır.
+
+82
+00:04:56,150 --> 00:04:58,500
+Hadisələr, davranışlar və qarşılıqlı əlaqələr.
+
+83
+00:04:58,500 --> 00:05:01,630
+Beləliklə, probleminiz gərgin səhər yeməyi
+
+84
+00:05:01,630 --> 00:05:05,560
+zamanı ailələr üçün yeni məhsul imkanlarıdır
+
+85
+00:05:05,560 --> 00:05:09,440
+sa, səhər yeməyi zamanı evlərində ailə ilə araşdırma aparmağı düşünə bilərsiniz.
+
+86
+00:05:09,440 --> 00:05:13,580
+Əgər o ailə maşında yeyirsə, onlarla maşında gedərdiniz.
+
+87
+00:05:13,580 --> 00:05:18,830
+Bu şəxsi daldırma, əvvəlcə nə qədər narahat hiss olunsa da, dizayn
+
+88
+00:05:18,830 --> 00:05:22,830
+yenilikçisinin dizayn edəcəyi empatik bir lens yaratması üçün vacibdir. A@@
+
+89
+00:05:22,830 --> 00:05:26,500
+ydındır ki, empatiya başa düşmə hərəkəti və bir
+
+90
+00:05:26,500 --> 00:05:30,860
+təcrübə vasitəsilə başqasının hisslərini bölüşmək qabiliyyətidir.
+
+91
+00:05:30,860 --> 00:05:34,970
+Dizayn yenilikçiləri nəinki yaşadıqlı təcrübə və
+
+92
+00:05:34,970 --> 00:05:38,980
+empatik lensin inkişafı vasitəsilə daha yaxşı məlumatlandırılmır, həm də ilham alırlar.
+
+93
+00:05:38,980 --> 00:05:53,190
+Bunu genişləndirmək üçün nəinki yeni imkanlara ilham verə biləcək, həm də dizayn etdiyiniz sahə haqqında mifləri və ya ümumi olaraq qəbul edilən həqiqətləri ləğv edə biləcək unikal davranış rejimlərini başa düşmək üçün ekstremal istifadəçilərə diqqət yetirməyi məsləhət görərdim.
+
+94
+00:05:53,190 --> 00:05:57,150
+Bu cür araşdırmalar üçün iştirakçılar
+
+95
+00:05:57,150 --> 00:06:01,510
+ınızın mütəxəssislərdir və onlara belə davranmalısınız.
+
+96
+00:06:01,510 --> 00:06:04,940
+Siz onların dünyasında öyrənənsiniz və qonaqsınız.
+
+97
+00:06:04,940 --> 00:06:07,790
+Sizin rolunuz açıq fikirli, səbirli və
+
+98
+00:06:07,790 --> 00:06:11,924
+istifadəçilərin həyatlarını necə yaşadıqlarına hörmətlə yanaşmaq və heç vaxt mühakimə etməməkdir.
+
+99
+00:06:13,160 --> 00:06:16,040
+Etirazlarınız və təlimatlarınız möhkəmləndikdən sonra bu sah
+
+100
+00:06:16,040 --> 00:06:20,810
+ədə hansı dizayn tədqiqat metodlarından istifadə etmək istədiyinizi düşünməlisiniz.
+
+101
+00:06:20,810 --> 00:06:23,454
+Növbəti videoda effektiv
+
+102
+00:06:23,454 --> 00:06:27,151
+dizayn tədqiqatları aparmaq üçün lazım olan vasitələr və texnikaları araşdıracağıq.
+
+103
+00:06:27,151 --> 00:06:33,619
+[MUSIQI]

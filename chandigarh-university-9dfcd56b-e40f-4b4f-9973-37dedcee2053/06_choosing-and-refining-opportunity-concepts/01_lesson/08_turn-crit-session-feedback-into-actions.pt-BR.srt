@@ -1,0 +1,575 @@
+1
+00:00:00,410 --> 00:00:03,960
+Bem-vindo de volta. Você acabou de assistir parte
+
+2
+00:00:03,960 --> 00:00:07,120
+de uma sessão de crítica de design. O que você achou?
+
+3
+00:00:07,120 --> 00:00:09,675
+Espero que você aprenda como designers de UX
+
+4
+00:00:09,675 --> 00:00:12,660
+como eu apresentam trabalhos e recebem feedback.
+
+5
+00:00:12,660 --> 00:00:15,240
+Você também teve a chance de observar como os revisores
+
+6
+00:00:15,240 --> 00:00:18,315
+fornecem feedback nesse formato de sessão de crítica.
+
+7
+00:00:18,315 --> 00:00:20,850
+Neste vídeo, discutiremos o que
+
+8
+00:00:20,850 --> 00:00:23,325
+acontece após uma sessão de crítica de design.
+
+9
+00:00:23,325 --> 00:00:25,770
+Se você é o apresentador, como eu fui,
+
+10
+00:00:25,770 --> 00:00:29,505
+é hora de processar todo o feedback dos revisores.
+
+11
+00:00:29,505 --> 00:00:31,005
+O objetivo é decidir
+
+12
+00:00:31,005 --> 00:00:33,510
+quais sugestões incorporar ou não
+
+13
+00:00:33,510 --> 00:00:36,015
+e trabalhar na geração de itens de ação.
+
+14
+00:00:36,015 --> 00:00:38,490
+Comece revisando as anotações que você ou
+
+15
+00:00:38,490 --> 00:00:41,475
+um anotador fizeram durante a sessão de crítica.
+
+16
+00:00:41,475 --> 00:00:43,280
+Ao revisar as notas,
+
+17
+00:00:43,280 --> 00:00:45,200
+também é útil dedicar algum tempo para
+
+18
+00:00:45,200 --> 00:00:47,360
+realmente pensar no feedback que você recebeu.
+
+19
+00:00:47,360 --> 00:00:49,550
+Pergunte a si mesmo: como posso
+
+20
+00:00:49,550 --> 00:00:52,615
+sintetizar o feedback da sessão de crítica de design?
+
+21
+00:00:52,615 --> 00:00:55,370
+Então, sobre quais comentários eu quero tomar
+
+22
+00:00:55,370 --> 00:00:58,640
+medidas para melhorar meus designs ou a experiência do usuário?
+
+23
+00:00:58,640 --> 00:01:01,805
+Então, vamos avaliar o feedback que recebi
+
+24
+00:01:01,805 --> 00:01:03,440
+e identificar algumas ações que
+
+25
+00:01:03,440 --> 00:01:05,635
+talvez eu queira tomar para melhorar meu trabalho.
+
+26
+00:01:05,635 --> 00:01:09,110
+À medida que avançamos, também posso pensar em algumas
+
+27
+00:01:09,110 --> 00:01:10,490
+perguntas complementares para os revisores
+
+28
+00:01:10,490 --> 00:01:12,440
+esclarecerem o feedback que forneceram.
+
+29
+00:01:12,440 --> 00:01:14,570
+Vou mostrar os designs que apresentei a
+
+30
+00:01:14,570 --> 00:01:16,670
+Shabi e Salvador na programação de
+
+31
+00:01:16,670 --> 00:01:18,595
+um fluxo do usuário de passeadores de cães.
+
+32
+00:01:18,595 --> 00:01:20,990
+Também vou revisar minhas anotações para
+
+33
+00:01:20,990 --> 00:01:23,480
+me lembrar do feedback que elas forneceram.
+
+34
+00:01:23,480 --> 00:01:25,700
+Uma coisa a ter em mente é
+
+35
+00:01:25,700 --> 00:01:27,815
+que, como havia apenas dois revisores
+
+36
+00:01:27,815 --> 00:01:29,075
+nesta sessão de crítica,
+
+37
+00:01:29,075 --> 00:01:31,730
+há menos síntese que eu preciso fazer.
+
+38
+00:01:31,730 --> 00:01:34,685
+Lembra quando você sintetizou o feedback dos participantes
+
+39
+00:01:34,685 --> 00:01:37,895
+do estudo de usabilidade em um curso anterior com Jason?
+
+40
+00:01:37,895 --> 00:01:39,950
+Da mesma forma, se você tiver
+
+41
+00:01:39,950 --> 00:01:42,845
+vários revisores em uma grande sessão de crítica de design,
+
+42
+00:01:42,845 --> 00:01:44,570
+provavelmente precisará sintetizar
+
+43
+00:01:44,570 --> 00:01:47,045
+esse feedback e identificar os temas.
+
+44
+00:01:47,045 --> 00:01:50,330
+Nesse caso, como tenho apenas dois revisores,
+
+45
+00:01:50,330 --> 00:01:52,990
+vou começar com a primeira nota que fiz.
+
+46
+00:01:52,990 --> 00:01:56,220
+Ah, sim, eu me lembro dessa.
+
+47
+00:01:56,220 --> 00:01:59,225
+Shabi recomendou mudar o texto da
+
+48
+00:01:59,225 --> 00:02:02,555
+pergunta feita ao usuário ao escolher qual cachorro será levado para passear.
+
+49
+00:02:02,555 --> 00:02:05,090
+Esse feedback do Shabi não foi apoiado
+
+50
+00:02:05,090 --> 00:02:07,285
+por nenhum princípio de design específico.
+
+51
+00:02:07,285 --> 00:02:08,810
+Shabi também não
+
+52
+00:02:08,810 --> 00:02:10,700
+explicou como mudar essa pergunta
+
+53
+00:02:10,700 --> 00:02:12,395
+afetaria a experiência do usuário
+
+54
+00:02:12,395 --> 00:02:14,495
+ou a funcionalidade do aplicativo.
+
+55
+00:02:14,495 --> 00:02:17,360
+Com isso em mente, vou interpretar
+
+56
+00:02:17,360 --> 00:02:18,710
+esse feedback como
+
+57
+00:02:18,710 --> 00:02:20,525
+uma sugestão que é bom ter,
+
+58
+00:02:20,525 --> 00:02:22,580
+mas não algo que eu deva corrigir.
+
+59
+00:02:22,580 --> 00:02:24,305
+Então, para esse feedback,
+
+60
+00:02:24,305 --> 00:02:26,840
+direi que não é necessária nenhuma ação.
+
+61
+00:02:26,840 --> 00:02:28,910
+Agora, vamos passar para
+
+62
+00:02:28,910 --> 00:02:31,040
+o próximo feedback em minhas anotações.
+
+63
+00:02:31,040 --> 00:02:32,615
+Este é de Salvador,
+
+64
+00:02:32,615 --> 00:02:34,835
+quase a mesma parte do design.
+
+65
+00:02:34,835 --> 00:02:38,330
+Salvador compartilhou uma perspectiva útil sobre usuários que têm
+
+66
+00:02:38,330 --> 00:02:40,235
+cães com horários de caminhada diferentes
+
+67
+00:02:40,235 --> 00:02:42,350
+ou precisam passear sozinhos.
+
+68
+00:02:42,350 --> 00:02:45,260
+Para descobrir se devo implementar a sugestão,
+
+69
+00:02:45,260 --> 00:02:47,000
+precisarei conversar com o gerente de produto
+
+70
+00:02:47,000 --> 00:02:48,785
+e meu colega de equipe de operações.
+
+71
+00:02:48,785 --> 00:02:51,230
+Suas ideias sobre se essa opção é
+
+72
+00:02:51,230 --> 00:02:55,045
+prática ou não ajudarão a orientar qualquer iteração do design.
+
+73
+00:02:55,045 --> 00:02:56,930
+Lembre-se de que isso acontece
+
+74
+00:02:56,930 --> 00:02:58,655
+muito durante as sessões de crítica.
+
+75
+00:02:58,655 --> 00:02:59,960
+Você pode receber um feedback que
+
+76
+00:02:59,960 --> 00:03:01,955
+afeta mais do que apenas o design.
+
+77
+00:03:01,955 --> 00:03:04,235
+Portanto, o item de ação aqui é enviar um
+
+78
+00:03:04,235 --> 00:03:06,800
+e-mail ao gerente de produto com quem trabalho para
+
+79
+00:03:06,800 --> 00:03:09,230
+marcar uma reunião e determinar se essa é uma mudança
+
+80
+00:03:09,230 --> 00:03:12,395
+que queremos implementar. Para o próximo.
+
+81
+00:03:12,395 --> 00:03:14,810
+Salvador perguntou o que a experiência
+
+82
+00:03:14,810 --> 00:03:17,620
+implicaria se o usuário tivesse apenas um cachorro.
+
+83
+00:03:17,620 --> 00:03:20,330
+A pergunta de Salvador é útil porque é
+
+84
+00:03:20,330 --> 00:03:21,890
+centrada no usuário e visa
+
+85
+00:03:21,890 --> 00:03:24,500
+criar opções para uma possível solução.
+
+86
+00:03:24,500 --> 00:03:28,595
+Esperamos que o aplicativo ofereça suporte a usuários com um ou mais cães,
+
+87
+00:03:28,595 --> 00:03:30,890
+então provavelmente preciso criar mais telas para
+
+88
+00:03:30,890 --> 00:03:34,025
+entender o fluxo do usuário para donos de cães solteiros.
+
+89
+00:03:34,025 --> 00:03:36,680
+Vou usar um item de ação para criar mais telas
+
+90
+00:03:36,680 --> 00:03:39,690
+para a parte de seleção de cães do fluxo do usuário.
+
+91
+00:03:39,940 --> 00:03:42,350
+Vamos para o próximo ponto que
+
+92
+00:03:42,350 --> 00:03:44,620
+gravei durante a sessão de crítica.
+
+93
+00:03:44,620 --> 00:03:47,285
+Salvador perguntou sobre os diferentes tamanhos
+
+94
+00:03:47,285 --> 00:03:49,300
+dos botões de call-to-action.
+
+95
+00:03:49,300 --> 00:03:51,890
+Vou usar isso como uma oportunidade para verificar
+
+96
+00:03:51,890 --> 00:03:55,010
+as especificações de tamanho das minhas maquetes na Figma.
+
+97
+00:03:55,010 --> 00:03:58,295
+Nesse caso, há duas ações que preciso tomar.
+
+98
+00:03:58,295 --> 00:04:00,620
+Primeiro, quero verificar todas as
+
+99
+00:04:00,620 --> 00:04:01,670
+minhas maquetes para ter certeza de que
+
+100
+00:04:01,670 --> 00:04:03,880
+os botões têm a mesma altura e largura.
+
+101
+00:04:03,880 --> 00:04:06,500
+Em segundo lugar, analisarei o posicionamento dos
+
+102
+00:04:06,500 --> 00:04:09,770
+botões em todas as telas que criei.
+
+103
+00:04:09,770 --> 00:04:12,635
+Vamos para o próximo feedback.
+
+104
+00:04:12,635 --> 00:04:15,275
+Shabi fez dois comentários.
+
+105
+00:04:15,275 --> 00:04:17,360
+Para responder a esse feedback,
+
+106
+00:04:17,360 --> 00:04:18,635
+precisarei passar algum tempo
+
+107
+00:04:18,635 --> 00:04:20,270
+repetindo o design do ícone e os
+
+108
+00:04:20,270 --> 00:04:21,740
+rótulos de texto que os acompanham, que são
+
+109
+00:04:21,740 --> 00:04:24,065
+mostrados na parte superior da tela.
+
+110
+00:04:24,065 --> 00:04:26,780
+Este também é um lugar onde tenho uma pergunta complementar
+
+111
+00:04:26,780 --> 00:04:29,480
+para Shabi esclarecer o feedback que ela forneceu.
+
+112
+00:04:29,480 --> 00:04:32,150
+Quero perguntar se ela quis dizer simplificar as cores dos
+
+113
+00:04:32,150 --> 00:04:36,445
+ícones ou os rótulos de texto abaixo dos ícones, ou ambos.
+
+114
+00:04:36,445 --> 00:04:38,360
+O próximo feedback que
+
+115
+00:04:38,360 --> 00:04:40,160
+escrevi também foi do Shabi.
+
+116
+00:04:40,160 --> 00:04:42,050
+Era sobre o tom de laranja que
+
+117
+00:04:42,050 --> 00:04:44,095
+usei nos botões de call to action.
+
+118
+00:04:44,095 --> 00:04:47,075
+Ela perguntou se a cor está acessível ou não.
+
+119
+00:04:47,075 --> 00:04:49,325
+Esse é um feedback muito importante.
+
+120
+00:04:49,325 --> 00:04:51,470
+Preciso garantir que meus designs funcionem
+
+121
+00:04:51,470 --> 00:04:53,555
+para todos os usuários com várias habilidades.
+
+122
+00:04:53,555 --> 00:04:54,980
+Com base nesse feedback,
+
+123
+00:04:54,980 --> 00:04:56,840
+preciso verificar se o contraste da cor
+
+124
+00:04:56,840 --> 00:04:58,909
+atende aos padrões de acessibilidade.
+
+125
+00:04:58,909 --> 00:05:02,225
+Se o laranja no fundo branco não estiver acessível,
+
+126
+00:05:02,225 --> 00:05:04,400
+precisarei alterar a cor dos botões e
+
+127
+00:05:04,400 --> 00:05:07,475
+ícones que usei em todo o fluxo de reservas.
+
+128
+00:05:07,475 --> 00:05:09,590
+Por exemplo, talvez eu precise
+
+129
+00:05:09,590 --> 00:05:11,855
+mudar para um tom mais escuro de laranja.
+
+130
+00:05:11,855 --> 00:05:13,820
+Tudo bem, essas são todas
+
+131
+00:05:13,820 --> 00:05:16,375
+as notas que eu captei da sessão de crítica de design.
+
+132
+00:05:16,375 --> 00:05:19,190
+Esses são apenas alguns exemplos dos muitos tipos de
+
+133
+00:05:19,190 --> 00:05:21,050
+interações que podem acontecer entre os
+
+134
+00:05:21,050 --> 00:05:23,455
+revisores e o designer que estava apresentando.
+
+135
+00:05:23,455 --> 00:05:25,040
+Com o tempo, você ganhará
+
+136
+00:05:25,040 --> 00:05:26,360
+cada vez mais confiança
+
+137
+00:05:26,360 --> 00:05:28,940
+no processamento de receber ou dar feedback.
+
+138
+00:05:28,940 --> 00:05:31,790
+Você também desenvolverá mais estratégias sobre como receber
+
+139
+00:05:31,790 --> 00:05:33,590
+feedback útil e gerar
+
+140
+00:05:33,590 --> 00:05:35,990
+itens de ação para continuar aprimorando seu design.
+
+141
+00:05:35,990 --> 00:05:37,820
+A seguir, abordaremos
+
+142
+00:05:37,820 --> 00:05:39,500
+algumas das etapas envolvidas na integração
+
+143
+00:05:39,500 --> 00:05:40,640
+desses itens de ação em
+
+144
+00:05:40,640 --> 00:05:43,680
+suas maquetes na Figma. Encontro você lá.

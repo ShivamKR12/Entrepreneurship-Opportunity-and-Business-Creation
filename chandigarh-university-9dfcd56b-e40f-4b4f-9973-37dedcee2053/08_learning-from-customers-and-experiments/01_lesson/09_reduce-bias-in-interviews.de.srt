@@ -1,0 +1,431 @@
+1
+00:00:00,110 --> 00:00:03,060
+Willkommen zurück. Sie kennen jetzt
+
+2
+00:00:03,060 --> 00:00:05,010
+einige gängige Arten von Voreingenommenheit, die
+
+3
+00:00:05,010 --> 00:00:07,410
+bei Usability-Studien zum Tragen kommen können.
+
+4
+00:00:07,410 --> 00:00:10,080
+Denken Sie daran, dass es der
+
+5
+00:00:10,080 --> 00:00:12,980
+erste Schritt ist, sich solcher Vorurteile bewusst zu werden.
+
+6
+00:00:12,980 --> 00:00:14,910
+Wir sind also bereits auf dem richtigen Weg.
+
+7
+00:00:14,910 --> 00:00:17,580
+In diesem Video untersuchen wir Strategien, wie Sie
+
+8
+00:00:17,580 --> 00:00:20,725
+Ihre eigenen Voreingenommenheit bei der Durchführung von Usability-Studien reduzieren können.
+
+9
+00:00:20,725 --> 00:00:23,160
+Das erste, was Sie tun können, um Voreingenommenheit zu überwinden, ist,
+
+10
+00:00:23,160 --> 00:00:26,220
+Ihre eigenen Vorurteile zu identifizieren und zuzugeben.
+
+11
+00:00:26,220 --> 00:00:27,855
+Im Rahmen unserer Arbeit
+
+12
+00:00:27,855 --> 00:00:30,210
+stellen UX-Designer viele Annahmen auf,
+
+13
+00:00:30,210 --> 00:00:31,770
+aber wir testen sie auch und
+
+14
+00:00:31,770 --> 00:00:34,290
+überarbeiten sie, wenn wir neue Informationen erhalten.
+
+15
+00:00:34,290 --> 00:00:36,555
+Indem Sie Ihre eigenen Vorurteile anerkennen,
+
+16
+00:00:36,555 --> 00:00:39,120
+können Sie objektiver sein und
+
+17
+00:00:39,120 --> 00:00:42,085
+Ihre Annahmen hinterfragen, während Sie eine Usability-Test durchführen.
+
+18
+00:00:42,085 --> 00:00:44,240
+Stellen Sie sich zum Beispiel vor, Sie
+
+19
+00:00:44,240 --> 00:00:46,550
+entwerfen eine Website, auf der Handtaschen verkauft werden.
+
+20
+00:00:46,550 --> 00:00:48,275
+Bevor wir die Website gestalten,
+
+21
+00:00:48,275 --> 00:00:48,890
+beginnen wir mit
+
+22
+00:00:48,890 --> 00:00:51,365
+einer kleinen Selbstbeobachtung oder Seelensuche.
+
+23
+00:00:51,365 --> 00:00:54,470
+Stellen Sie sicher, dass Sie ein Blatt Papier und einen Stift bereit haben.
+
+24
+00:00:54,470 --> 00:00:56,915
+Unterbrechen Sie das Video, wenn Sie Vorräte benötigen.
+
+25
+00:00:56,915 --> 00:01:00,110
+Denken Sie über Handtaschen nach und beantworten Sie die folgenden Fragen.
+
+26
+00:01:00,110 --> 00:01:01,700
+Wir geben Ihnen zehn Sekunden, um
+
+27
+00:01:01,700 --> 00:01:03,845
+Ideen für jeden einzelnen aufzuschreiben.
+
+28
+00:01:03,845 --> 00:01:06,720
+Wer benutzt Handtaschen?
+
+29
+00:01:15,770 --> 00:01:19,300
+Wie werden Handtaschen verwendet?
+
+30
+00:01:28,120 --> 00:01:31,220
+Welche anderen Gedanken kommen Ihnen in den Sinn, wenn
+
+31
+00:01:31,220 --> 00:01:34,440
+Sie an das Wort Handtaschen denken?
+
+32
+00:01:43,610 --> 00:01:46,785
+Lassen Sie uns überprüfen, was Sie aufgeschrieben haben.
+
+33
+00:01:48,150 --> 00:01:49,670
+Haben Sie bei der Frage „Wer benutzt Handtaschen“
+
+34
+00:01:49,670 --> 00:01:52,040
+eine bestimmte Personengruppe wie Frauen aufgeführt?
+
+35
+00:01:52,040 --> 00:01:55,120
+Hast du darüber nachgedacht, dass Männer auch Handtaschen tragen könnten?
+
+36
+00:01:55,120 --> 00:01:56,660
+Wenn Sie in erster Linie darüber nachgedacht haben,
+
+37
+00:01:56,660 --> 00:01:58,550
+dass Handtaschen von Frauen verwendet werden,
+
+38
+00:01:58,550 --> 00:02:00,200
+sind Sie möglicherweise Voreingenommenheit Meinung, dass Männer
+
+39
+00:02:00,200 --> 00:02:02,135
+kein Interesse an Handtaschen haben.
+
+40
+00:02:02,135 --> 00:02:04,010
+In einigen Kulturen ist es üblich,
+
+41
+00:02:04,010 --> 00:02:06,235
+dass Männer täglich Handtaschen tragen.
+
+42
+00:02:09,455 --> 00:02:12,005
+Haben Sie bei der Frage „Wie werden Handtaschen verwendet“ angegeben, Lippenstift
+
+43
+00:02:12,005 --> 00:02:13,370
+, Schlüssel oder eine Brieftasche mitzunehmen?
+
+44
+00:02:13,370 --> 00:02:15,035
+Basierend auf dem, was Sie aufgelistet
+
+45
+00:02:15,035 --> 00:02:16,310
+haben, sind Sie möglicherweise Voreingenommenheit Meinung, dass
+
+46
+00:02:16,310 --> 00:02:18,665
+Handtaschen zum Tragen bestimmter Gegenstände verwendet werden.
+
+47
+00:02:18,665 --> 00:02:22,115
+Manchmal werden Handtaschen verwendet, um Hunde oder Ihr Mittagessen zu transportieren.
+
+48
+00:02:22,115 --> 00:02:24,245
+Das Erlernen all Ihrer Vorurteile
+
+49
+00:02:24,245 --> 00:02:26,419
+erfordert viel Arbeit und Reflexion.
+
+50
+00:02:26,419 --> 00:02:28,805
+Es könnte sogar schwierig und unbequem sein.
+
+51
+00:02:28,805 --> 00:02:31,400
+Diese Übung ist nur ein einfaches Beispiel
+
+52
+00:02:31,400 --> 00:02:34,105
+, um Sie dazu zu bringen, darüber nachzudenken, was Ihre Vorurteile sein könnten. Wenn Sie
+
+53
+00:02:34,105 --> 00:02:37,280
+sich Ihrer eigenen Vorurteile bewusst sind, können Sie vermeiden,
+
+54
+00:02:37,280 --> 00:02:38,780
+sich eine Meinung zu bilden, bevor
+
+55
+00:02:38,780 --> 00:02:40,640
+Sie Ergebnisse Ihrer Recherche haben.
+
+56
+00:02:42,590 --> 00:02:44,450
+Achten Sie bei der Durchführung von Usability-Studien darauf, die Fragen so zu formulieren
+
+57
+00:02:44,450 --> 00:02:47,030
+, dass eine Vielzahl von Antworten möglich ist.
+
+58
+00:02:47,030 --> 00:02:50,360
+Das nächste, was Sie tun können, um Voreingenommenheit bei der Durchführung von
+
+59
+00:02:50,360 --> 00:02:52,325
+Usability-Studien zu reduzieren, besteht darin,
+
+60
+00:02:52,325 --> 00:02:55,150
+Teilnehmer aus einer repräsentative Stichprobe zu finden.
+
+61
+00:02:55,150 --> 00:02:57,260
+Die kleine Gruppe von Teilnehmern,
+
+62
+00:02:57,260 --> 00:02:59,330
+mit denen Sie Ihre Usability-Test durchführen, sollte sowohl
+
+63
+00:02:59,330 --> 00:03:01,630
+Ihre Hauptnutzergruppe
+
+64
+00:03:01,630 --> 00:03:03,805
+als auch Nutzergruppen repräsentieren, die häufig marginalisiert sind.
+
+65
+00:03:04,805 --> 00:03:07,765
+Definieren Sie als Nächstes die Forschungskriterien im Voraus.
+
+66
+00:03:07,765 --> 00:03:09,190
+Erinnerst du dich, als du
+
+67
+00:03:09,190 --> 00:03:10,930
+einen Plan für deine Usability-Test erstellt hast?
+
+68
+00:03:10,930 --> 00:03:13,090
+Einige der Schlüsselelemente konzentrierten sich auf
+
+69
+00:03:13,090 --> 00:03:15,429
+die Forschungsziele und Forschungsfragen.
+
+70
+00:03:15,429 --> 00:03:17,590
+Indem Sie
+
+71
+00:03:17,590 --> 00:03:20,095
+vor Beginn der Usability-Test mit Ihrem Team Forschungsziele festlegen,
+
+72
+00:03:20,095 --> 00:03:21,400
+verringern Sie die Wahrscheinlichkeit, dass
+
+73
+00:03:21,400 --> 00:03:24,640
+Vorurteile von Designern Sie auf den falschen Pfad führen.
+
+74
+00:03:24,640 --> 00:03:28,290
+Formulieren Sie Interviewfragen auch mit Bedacht.
+
+75
+00:03:28,290 --> 00:03:29,785
+Wenn wir einen Teilnehmer fragen,
+
+76
+00:03:29,785 --> 00:03:31,470
+gefällt Ihnen das Designerlebnis?
+
+77
+00:03:31,470 --> 00:03:33,970
+Wir erhalten möglicherweise nicht alle Informationen, die wir benötigen.
+
+78
+00:03:33,970 --> 00:03:35,410
+Halten Sie sich an offene,
+
+79
+00:03:35,410 --> 00:03:38,245
+nicht leitende Fragen wie „Wie ist es gelaufen?“
+
+80
+00:03:38,245 --> 00:03:40,240
+„Wie war deine Erfahrung“
+
+81
+00:03:40,240 --> 00:03:43,720
+oder „Was hat bei dir funktioniert und was hat nicht funktioniert und warum?“
+
+82
+00:03:43,720 --> 00:03:46,100
+Denken Sie daran, dass das Ziel von Usability-Studien
+
+83
+00:03:46,100 --> 00:03:48,710
+darin besteht, ehrliches Feedback von den Teilnehmern zu erhalten.
+
+84
+00:03:48,710 --> 00:03:50,600
+Lassen Sie die Teilnehmer als Nächstes
+
+85
+00:03:50,600 --> 00:03:53,330
+sich vollständig und in ihren eigenen Worten ausdrücken. Stellen Sie
+
+86
+00:03:53,330 --> 00:03:54,890
+während der Usability-Test
+
+87
+00:03:54,890 --> 00:03:56,480
+sicher, dass Sie genau verstehen,
+
+88
+00:03:56,480 --> 00:03:58,370
+wie sich die Teilnehmer fühlen und warum.
+
+89
+00:03:58,370 --> 00:03:59,870
+Wie bereits erwähnt,
+
+90
+00:03:59,870 --> 00:04:02,975
+sollten Sie eine
+
+91
+00:04:02,975 --> 00:04:04,820
+Folgefrage stellen, wenn Sie mehr Klarheit darüber benötigen, was ein Teilnehmer sagt.
+
+92
+00:04:04,820 --> 00:04:07,925
+Achte schließlich auf deine Körpersprache.
+
+93
+00:04:07,925 --> 00:04:09,530
+Erinnerst du dich an den inhaltsunabhängige Zustimmungstendenz?
+
+94
+00:04:09,530 --> 00:04:11,920
+Viele von uns lieben Menschen.
+
+95
+00:04:11,920 --> 00:04:14,180
+Wenn du als
+
+96
+00:04:14,180 --> 00:04:16,715
+Moderator positiv auf etwas reagierst, indem du nickst oder lächelst,
+
+97
+00:04:16,715 --> 00:04:18,710
+könnte das die Teilnehmer dazu ermutigen,
+
+98
+00:04:18,710 --> 00:04:21,560
+Feedback zu geben, das ihnen mehr Nicken oder Lächeln einbringt. Eine
+
+99
+00:04:21,560 --> 00:04:23,600
+solche Körpersprache kann Voreingenommenheit
+
+100
+00:04:23,600 --> 00:04:26,125
+Feedback der Teilnehmer beeinflussen.
+
+101
+00:04:26,125 --> 00:04:29,810
+Deine eigenen Vorurteile zu erkennen und herauszufinden, wie deine Handlungen die
+
+102
+00:04:29,810 --> 00:04:32,030
+Teilnehmer Voreingenommenheit können, ist ein langer Prozess
+
+103
+00:04:32,030 --> 00:04:33,665
+, der viel Übung erfordert.
+
+104
+00:04:33,665 --> 00:04:36,080
+Sie haben einige der häufigsten Vorurteile in der
+
+105
+00:04:36,080 --> 00:04:39,760
+UX-Recherche und effektive Strategien zur Bekämpfung von Voreingenommenheit kennengelernt,
+
+106
+00:04:39,760 --> 00:04:42,590
+sodass Sie bereits einen guten Start hingelegt haben.
+
+107
+00:04:42,590 --> 00:04:44,600
+Demnächst werden wir lernen, wie man
+
+108
+00:04:44,600 --> 00:04:47,670
+sich während einer Usability-Studie Notizen macht.

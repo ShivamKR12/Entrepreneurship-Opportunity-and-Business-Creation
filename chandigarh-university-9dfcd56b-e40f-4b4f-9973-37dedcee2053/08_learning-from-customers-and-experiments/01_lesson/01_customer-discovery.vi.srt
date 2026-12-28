@@ -1,0 +1,1791 @@
+1
+00:00:10,040 --> 00:00:12,450
+Chào mừng bạn đến với Mô-đun 4 về
+
+2
+00:00:12,450 --> 00:00:14,805
+tinh thần kinh doanh, đặt nền móng.
+
+3
+00:00:14,805 --> 00:00:16,620
+Trong bài 1, tôi sẽ
+
+4
+00:00:16,620 --> 00:00:19,035
+nói về quá trình khám phá khách hàng.
+
+5
+00:00:19,035 --> 00:00:20,820
+Tôi đã đề cập đến khám phá khách hàng
+
+6
+00:00:20,820 --> 00:00:22,500
+trong một vài bài học trước đây của chúng
+
+7
+00:00:22,500 --> 00:00:24,660
+tôi, nhưng bây giờ tôi sẽ đi sâu vào chủ đề này.
+
+8
+00:00:24,660 --> 00:00:27,210
+Khám phá khách hàng là rất quan trọng vì
+
+9
+00:00:27,210 --> 00:00:29,789
+đó là cách tốt nhất để các doanh nhân xác định
+
+10
+00:00:29,789 --> 00:00:31,800
+liệu họ có thể đạt được sự
+
+11
+00:00:31,800 --> 00:00:34,820
+phù hợp với thị trường sản phẩm hay không và liệu mô hình kinh doanh của
+
+12
+00:00:34,820 --> 00:00:37,190
+họ có khả thi hay không trước khi họ phải bắt đầu chi
+
+13
+00:00:37,190 --> 00:00:38,765
+nhiều tiền để xây dựng sản phẩm
+
+14
+00:00:38,765 --> 00:00:40,505
+và ra mắt công ty hay không.
+
+15
+00:00:40,505 --> 00:00:44,000
+Đây là đám mây từ của chúng tôi cho bài học khám phá khách hàng này.
+
+16
+00:00:44,000 --> 00:00:46,130
+Như bạn có thể thấy, quá trình này là
+
+17
+00:00:46,130 --> 00:00:48,350
+đưa ra các giả định về giải pháp mà
+
+18
+00:00:48,350 --> 00:00:50,855
+khách hàng cần và sau đó cố gắng xác nhận
+
+19
+00:00:50,855 --> 00:00:53,725
+rằng những giả định đó là đúng bằng cách hỏi họ. Cách đây
+
+20
+00:00:53,725 --> 00:00:55,260
+không lâu, trí
+
+21
+00:00:55,260 --> 00:00:57,230
+tuệ thông thường dường như là
+
+22
+00:00:57,230 --> 00:00:59,150
+cách tốt nhất để thành lập một công ty khởi nghiệp
+
+23
+00:00:59,150 --> 00:01:00,785
+là thiết lập trong nhà để xe của bạn,
+
+24
+00:01:00,785 --> 00:01:03,155
+xây dựng một nguyên mẫu trong khi bạn đang ở chế độ tàng hình
+
+25
+00:01:03,155 --> 00:01:06,170
+và sau đó giới thiệu giải pháp đã hoàn thành của bạn ra thị trường.
+
+26
+00:01:06,170 --> 00:01:07,910
+Khám phá khách hàng thực
+
+27
+00:01:07,910 --> 00:01:09,425
+sự trái ngược với cách tiếp cận đó.
+
+28
+00:01:09,425 --> 00:01:11,510
+Tất cả là nói chuyện với khách hàng
+
+29
+00:01:11,510 --> 00:01:13,865
+càng nhiều càng tốt để đảm bảo rằng bạn
+
+30
+00:01:13,865 --> 00:01:16,370
+hiểu nhu cầu của họ và các giải pháp mà họ
+
+31
+00:01:16,370 --> 00:01:19,775
+sẵn sàng mua trước khi bạn bắt đầu xây dựng bất cứ thứ gì.
+
+32
+00:01:19,775 --> 00:01:21,620
+Nếu bạn phát hiện ra rằng hầu hết các
+
+33
+00:01:21,620 --> 00:01:22,970
+giả định mô hình kinh doanh của bạn
+
+34
+00:01:22,970 --> 00:01:24,620
+là chính xác, điều đó thật tuyệt.
+
+35
+00:01:24,620 --> 00:01:26,090
+Cơ hội khởi động
+
+36
+00:01:26,090 --> 00:01:29,125
+một doanh nghiệp thành công của bạn cao hơn nhiều so với trước đây.
+
+37
+00:01:29,125 --> 00:01:30,860
+Nếu bạn phát hiện ra rằng hầu hết các
+
+38
+00:01:30,860 --> 00:01:32,270
+giả định của bạn là không chính xác,
+
+39
+00:01:32,270 --> 00:01:33,500
+bạn vẫn tốt hơn.
+
+40
+00:01:33,500 --> 00:01:36,080
+Chưa quá muộn để bạn thay đổi sản phẩm
+
+41
+00:01:36,080 --> 00:01:38,150
+, mô hình doanh thu hoặc một số phần khác của
+
+42
+00:01:38,150 --> 00:01:41,060
+mô hình kinh doanh và bắt đầu lại quá trình.
+
+43
+00:01:41,060 --> 00:01:43,130
+Bây giờ, tất cả các bạn nên
+
+44
+00:01:43,130 --> 00:01:45,470
+hiểu rằng một startup không phải là một doanh nghiệp.
+
+45
+00:01:45,470 --> 00:01:47,720
+Đó là một nhóm những người đang tìm
+
+46
+00:01:47,720 --> 00:01:50,120
+kiếm một mô hình kinh doanh khả thi và có thể mở rộng.
+
+47
+00:01:50,120 --> 00:01:52,145
+Đây là khái niệm cơ bản
+
+48
+00:01:52,145 --> 00:01:54,815
+đằng sau cách tiếp cận khởi nghiệp tinh gọn để khởi nghiệp.
+
+49
+00:01:54,815 --> 00:01:58,085
+Ngay từ đầu, bạn có rất ít sự thật.
+
+50
+00:01:58,085 --> 00:02:00,320
+Tất cả những gì bạn có là ý tưởng của bạn và
+
+51
+00:02:00,320 --> 00:02:01,970
+những giả định bạn đã đưa ra về cách
+
+52
+00:02:01,970 --> 00:02:04,295
+biến chúng thành một doanh nghiệp khả thi.
+
+53
+00:02:04,295 --> 00:02:07,100
+Khám phá khách hàng dựa trên tiền đề rằng
+
+54
+00:02:07,100 --> 00:02:09,785
+thay vì chỉ đưa ra các giả định và làm việc với họ,
+
+55
+00:02:09,785 --> 00:02:11,780
+họ cần phải được thách thức trước khi bạn
+
+56
+00:02:11,780 --> 00:02:14,225
+thực sự sẵn sàng cam kết với một mô hình kinh doanh.
+
+57
+00:02:14,225 --> 00:02:17,195
+Nếu giả định của bạn được xác thực, điều đó thật tuyệt,
+
+58
+00:02:17,195 --> 00:02:19,010
+nếu chúng được chứng minh là sai, bạn cần thực hiện các
+
+59
+00:02:19,010 --> 00:02:21,380
+thay đổi đối với mô hình kinh doanh và thử lại.
+
+60
+00:02:21,380 --> 00:02:23,600
+Cách bạn xác nhận hoặc bác bỏ các
+
+61
+00:02:23,600 --> 00:02:26,464
+giả định của mình là nói chuyện với khách hàng thực sự,
+
+62
+00:02:26,464 --> 00:02:28,400
+bạn lắng nghe phản hồi của họ
+
+63
+00:02:28,400 --> 00:02:30,345
+và bạn quan sát hành vi của họ.
+
+64
+00:02:30,345 --> 00:02:33,080
+Bạn có thể tiến hành các thí nghiệm bằng cách đo l
+
+65
+00:02:33,080 --> 00:02:34,100
+ường cách chúng phản ứng với các
+
+66
+00:02:34,100 --> 00:02:36,545
+chiến lược khác nhau mà bạn đang xem xét.
+
+67
+00:02:36,545 --> 00:02:39,925
+Các giả định mà bạn đang kiểm tra là khá quan trọng.
+
+68
+00:02:39,925 --> 00:02:41,420
+Chúng bao gồm
+
+69
+00:02:41,420 --> 00:02:44,810
+các giả định về đề xuất giá trị thực sự mà khách hàng đang tìm kiếm,
+
+70
+00:02:44,810 --> 00:02:47,915
+phân khúc khách hàng cần giải pháp,
+
+71
+00:02:47,915 --> 00:02:50,090
+các kênh có sẵn cho bạn, bản
+
+72
+00:02:50,090 --> 00:02:51,740
+chất của mối quan hệ
+
+73
+00:02:51,740 --> 00:02:53,255
+bạn nên có với khách hàng
+
+74
+00:02:53,255 --> 00:02:54,860
+và mô hình doanh thu sẽ thu được nhiều
+
+75
+00:02:54,860 --> 00:02:57,275
+giá trị nhất cho doanh nghiệp của bạn.
+
+76
+00:02:57,275 --> 00:02:59,090
+Những bạn đã quen thuộc với
+
+77
+00:02:59,090 --> 00:03:01,729
+mô hình kinh doanh Canvas của Alex Osterwalder,
+
+78
+00:03:01,729 --> 00:03:03,260
+sẽ nhận ra rằng tất cả các
+
+79
+00:03:03,260 --> 00:03:05,435
+mặt hàng này đều nằm ở phía bên phải của Canvas, phía
+
+80
+00:03:05,435 --> 00:03:07,475
+đối mặt với khách hàng.
+
+81
+00:03:07,475 --> 00:03:09,410
+Bây giờ, bạn cũng đang đưa ra
+
+82
+00:03:09,410 --> 00:03:11,720
+các giả định về phía bên trái của Canvas.
+
+83
+00:03:11,720 --> 00:03:12,830
+Nhưng cách bạn nên kiểm tra
+
+84
+00:03:12,830 --> 00:03:15,065
+những giả định đó là nói chuyện với các đối tác
+
+85
+00:03:15,065 --> 00:03:18,245
+, nhà cung cấp và những người khác thay vì khách hàng.
+
+86
+00:03:18,245 --> 00:03:21,680
+Tôi đang sử dụng từ giả định rất nhiều trong bài học này,
+
+87
+00:03:21,680 --> 00:03:24,440
+nếu bạn thích, bạn có thể gọi chúng là giả thuyết.
+
+88
+00:03:24,440 --> 00:03:26,780
+Phương pháp khoa học là tạo ra
+
+89
+00:03:26,780 --> 00:03:28,490
+một giả thuyết và sau đó
+
+90
+00:03:28,490 --> 00:03:31,405
+tiến hành một thí nghiệm để xem liệu nó có thể được xác nhận hay không.
+
+91
+00:03:31,405 --> 00:03:34,210
+Về cơ bản, đó cũng là những gì chúng tôi đang làm ở đây.
+
+92
+00:03:34,210 --> 00:03:37,220
+Giống như một giả thuyết, cách tốt nhất để bạn đưa
+
+93
+00:03:37,220 --> 00:03:38,450
+ra giả định là ở dạng
+
+94
+00:03:38,450 --> 00:03:40,610
+một tuyên bố, không phải một câu hỏi.
+
+95
+00:03:40,610 --> 00:03:43,115
+Một câu hỏi không thể được chứng minh hoặc bác bỏ,
+
+96
+00:03:43,115 --> 00:03:44,480
+nhưng một tuyên bố có thể được
+
+97
+00:03:44,480 --> 00:03:46,855
+xác định là đúng hoặc sai.
+
+98
+00:03:46,855 --> 00:03:49,265
+Tôi đang nói về loại giả định nào?
+
+99
+00:03:49,265 --> 00:03:50,930
+Tôi sẽ cung cấp cho bạn một danh sách cho người mới bắt đầu.
+
+100
+00:03:50,930 --> 00:03:52,700
+Tôi nghĩ bạn sẽ đồng ý rằng đây là những giả định
+
+101
+00:03:52,700 --> 00:03:54,620
+khá quan trọng nếu
+
+102
+00:03:54,620 --> 00:03:56,405
+bất kỳ giả định nào trong số chúng hóa ra không đúng sự thật,
+
+103
+00:03:56,405 --> 00:03:58,655
+toàn bộ mô hình kinh doanh của bạn đang gặp rủi ro.
+
+104
+00:03:58,655 --> 00:04:01,155
+Bạn có thể điền vào chỗ trống cho chính mình.
+
+105
+00:04:01,155 --> 00:04:02,980
+Một trong những giả định đầu tiên là
+
+106
+00:04:02,980 --> 00:04:04,779
+về khách hàng mục tiêu của bạn.
+
+107
+00:04:04,779 --> 00:04:09,130
+Khách hàng mục tiêu tốt nhất từ giải pháp của tôi là trống.
+
+108
+00:04:09,130 --> 00:04:11,830
+Bạn nên điền vào chỗ trống với càng nhiều chi tiết
+
+109
+00:04:11,830 --> 00:04:14,080
+càng tốt về bạn nghĩ họ là
+
+110
+00:04:14,080 --> 00:04:16,975
+ai, điểm chung của họ, v.v. Khách
+
+111
+00:04:16,975 --> 00:04:20,395
+hàng mục tiêu của tôi cần một giải pháp để trống.
+
+112
+00:04:20,395 --> 00:04:22,960
+Đây sẽ là một mô tả về nhu cầu hoặc vấn đề, tầm
+
+113
+00:04:22,960 --> 00:04:24,490
+quan trọng của nó và
+
+114
+00:04:24,490 --> 00:04:27,145
+tại sao họ sẽ trả tiền cho một giải pháp cho nó.
+
+115
+00:04:27,145 --> 00:04:32,160
+Các giải pháp khác chưa đạt yêu cầu vì trống.
+
+116
+00:04:32,160 --> 00:04:33,820
+Ở đây bạn sẽ nêu lý do tại sao
+
+117
+00:04:33,820 --> 00:04:35,290
+bạn nghĩ rằng giải pháp của
+
+118
+00:04:35,290 --> 00:04:36,910
+bạn sẽ được khách hàng chấp nhận và tại sao bạn
+
+119
+00:04:36,910 --> 00:04:39,325
+nghĩ rằng bạn có lợi thế cạnh tranh.
+
+120
+00:04:39,325 --> 00:04:43,815
+Khách hàng sẽ mua giải pháp của tôi nếu nó bao gồm chỗ trống.
+
+121
+00:04:43,815 --> 00:04:46,430
+Điều này sẽ bao gồm các lợi ích chính mà bạn cần
+
+122
+00:04:46,430 --> 00:04:47,690
+cung cấp và các
+
+123
+00:04:47,690 --> 00:04:50,465
+tính năng chính mà giải pháp cần bao gồm.
+
+124
+00:04:50,465 --> 00:04:52,970
+Dưới đây là một số khác. Chúng bao gồm
+
+125
+00:04:52,970 --> 00:04:54,140
+các giả định bạn đang đưa ra về
+
+126
+00:04:54,140 --> 00:04:56,050
+các kênh tiếp thị và phân phối
+
+127
+00:04:56,050 --> 00:04:58,290
+sẽ có hiệu quả trong
+
+128
+00:04:58,290 --> 00:05:00,770
+việc tiếp cận khách hàng của bạn, chiến lược giá sẽ phù hợp với bạn, bản
+
+129
+00:05:00,770 --> 00:05:03,800
+chất của mô hình doanh thu mà bạn nên triển khai
+
+130
+00:05:03,800 --> 00:05:04,940
+và những rủi ro bạn sẽ phải giải
+
+131
+00:05:04,940 --> 00:05:07,415
+quyết để doanh nghiệp thành công.
+
+132
+00:05:07,415 --> 00:05:11,210
+Đây là bản tuyên ngôn khám phá khách hàng của Steve Blank.
+
+133
+00:05:11,210 --> 00:05:14,900
+Không có sự thật bên trong tòa nhà của bạn, vì vậy hãy ra ngoài.
+
+134
+00:05:14,900 --> 00:05:18,200
+Bạn cần sự thật để chứng minh hoặc bác bỏ giả định của bạn.
+
+135
+00:05:18,200 --> 00:05:21,425
+Nhiều sự thật trong số đó thuộc về khách hàng của bạn.
+
+136
+00:05:21,425 --> 00:05:23,690
+Bạn cần phải ra khỏi tòa nhà và nói chuyện với
+
+137
+00:05:23,690 --> 00:05:26,775
+những khách hàng đó để có được những thông tin đó.
+
+138
+00:05:26,775 --> 00:05:30,295
+Khám phá khách hàng là một quá trình phải được quản lý.
+
+139
+00:05:30,295 --> 00:05:31,570
+Bạn không chỉ đang phỏng vấn
+
+140
+00:05:31,570 --> 00:05:32,965
+khách hàng vì điều đó.
+
+141
+00:05:32,965 --> 00:05:34,600
+Bạn cần đặt mục tiêu cho
+
+142
+00:05:34,600 --> 00:05:37,615
+quá trình và tập trung vào việc đạt được chúng.
+
+143
+00:05:37,615 --> 00:05:39,625
+Một trong những mục tiêu quan trọng nhất của bạn
+
+144
+00:05:39,625 --> 00:05:41,230
+là xác nhận hoặc bác bỏ các
+
+145
+00:05:41,230 --> 00:05:42,550
+giả định của bạn về những gì sẽ cần
+
+146
+00:05:42,550 --> 00:05:44,725
+để đạt được sự phù hợp với thị trường sản phẩm.
+
+147
+00:05:44,725 --> 00:05:47,020
+Bạn nên đặt câu hỏi đúng cho
+
+148
+00:05:47,020 --> 00:05:49,690
+đúng khách hàng để đạt được mục tiêu này.
+
+149
+00:05:49,690 --> 00:05:52,480
+Một mục tiêu khác là hiểu các
+
+150
+00:05:52,480 --> 00:05:53,800
+tính năng chính mà bạn cần có trong
+
+151
+00:05:53,800 --> 00:05:55,585
+sản phẩm của mình để nó được chấp nhận.
+
+152
+00:05:55,585 --> 00:05:58,045
+Bạn sẽ hỏi những câu hỏi khác nhau cho việc này.
+
+153
+00:05:58,045 --> 00:05:59,920
+Có rất nhiều mục tiêu khác
+
+154
+00:05:59,920 --> 00:06:01,870
+liên quan đến chiến lược đi vào thị trường của bạn.
+
+155
+00:06:01,870 --> 00:06:03,400
+Chúng bao gồm xác nhận hoặc bác
+
+156
+00:06:03,400 --> 00:06:04,690
+bỏ các giả định của bạn về
+
+157
+00:06:04,690 --> 00:06:06,445
+những cách tốt nhất để định giá thị trường
+
+158
+00:06:06,445 --> 00:06:08,935
+và bán sản phẩm và dịch vụ của bạn.
+
+159
+00:06:08,935 --> 00:06:12,145
+Khám phá khách hàng không phải là bán hàng.
+
+160
+00:06:12,145 --> 00:06:14,395
+Mục tiêu của bạn là có được những thông tin bạn cần,
+
+161
+00:06:14,395 --> 00:06:16,510
+không phải để bán hàng tại thời điểm này.
+
+162
+00:06:16,510 --> 00:06:18,130
+Điều quan trọng là bạn phải
+
+163
+00:06:18,130 --> 00:06:20,185
+hiểu đầy đủ nhu cầu của khách hàng
+
+164
+00:06:20,185 --> 00:06:21,640
+trước khi bạn yêu cầu họ
+
+165
+00:06:21,640 --> 00:06:24,415
+phản ứng của họ đối với sản phẩm hoặc dịch vụ của bạn.
+
+166
+00:06:24,415 --> 00:06:26,620
+Quá trình bắt đầu bằng việc xác định
+
+167
+00:06:26,620 --> 00:06:29,200
+các giả định quan trọng nhất mà bạn cần xác nhận. Trước
+
+168
+00:06:29,200 --> 00:06:31,720
+tiên hãy tập trung vào phân khúc khách hàng.
+
+169
+00:06:31,720 --> 00:06:33,340
+Viết ra những giả định bạn đang
+
+170
+00:06:33,340 --> 00:06:35,125
+đưa ra về khách hàng mục tiêu của bạn.
+
+171
+00:06:35,125 --> 00:06:38,305
+Điều này sẽ bao gồm: khách hàng mục tiêu là ai,
+
+172
+00:06:38,305 --> 00:06:40,150
+có
+
+173
+00:06:40,150 --> 00:06:42,040
+bao nhiêu người trong số họ, ai trong số họ có nhiều khả năng là
+
+174
+00:06:42,040 --> 00:06:44,590
+những người sử dụng sớm nhất, v.v.
+
+175
+00:06:44,590 --> 00:06:46,450
+Bạn đang đưa ra những giả định nào về
+
+176
+00:06:46,450 --> 00:06:48,775
+tầm quan trọng hoặc mức độ của vấn đề?
+
+177
+00:06:48,775 --> 00:06:50,560
+Nó có thực sự quan trọng đối với họ không?
+
+178
+00:06:50,560 --> 00:06:52,420
+Bạn có nghĩ rằng họ coi đó là
+
+179
+00:06:52,420 --> 00:06:54,850
+vết cắn của cá mập hay muỗi đốt?
+
+180
+00:06:54,850 --> 00:06:57,790
+Bạn có nghĩ rằng họ sẽ coi sản phẩm của bạn là
+
+181
+00:06:57,790 --> 00:07:01,075
+một nhu cầu cần có hoặc một giải pháp tốt để có?
+
+182
+00:07:01,075 --> 00:07:02,830
+Bạn nghĩ họ
+
+183
+00:07:02,830 --> 00:07:05,125
+sẽ đặt giá trị bao nhiêu cho giải pháp của bạn?
+
+184
+00:07:05,125 --> 00:07:07,660
+Một lần nữa, hãy ghi lại các giả định của
+
+185
+00:07:07,660 --> 00:07:08,935
+bạn để bạn có thể kiểm tra chúng.
+
+186
+00:07:08,935 --> 00:07:10,990
+Chúng có thể bao gồm các giả định về mức độ
+
+187
+00:07:10,990 --> 00:07:14,770
+sẵn sàng hoặc mong muốn của khách hàng để mua một giải pháp mới, các
+
+188
+00:07:14,770 --> 00:07:17,095
+tính năng mà họ cần đưa vào, các
+
+189
+00:07:17,095 --> 00:07:19,060
+kênh sẽ hoạt động tốt nhất cho bạn để
+
+190
+00:07:19,060 --> 00:07:20,935
+xây dựng nhu cầu, đóng cửa doanh số và
+
+191
+00:07:20,935 --> 00:07:23,079
+cung cấp sản phẩm và dịch vụ của bạn,
+
+192
+00:07:23,079 --> 00:07:24,910
+và quyết định mua hàng
+
+193
+00:07:24,910 --> 00:07:27,145
+sẽ được đưa ra như thế nào và ai ảnh hưởng đến họ.
+
+194
+00:07:27,145 --> 00:07:29,335
+Dựa trên những giả định chính này,
+
+195
+00:07:29,335 --> 00:07:31,390
+bạn có thể bắt đầu xây dựng danh sách các câu hỏi
+
+196
+00:07:31,390 --> 00:07:34,195
+bạn muốn hỏi trong các cuộc phỏng vấn khách hàng.
+
+197
+00:07:34,195 --> 00:07:37,360
+Bây giờ bạn cần thu hút khách hàng nói chuyện với bạn.
+
+198
+00:07:37,360 --> 00:07:39,565
+Như chúng ta đã thảo luận trong một bài học trước
+
+199
+00:07:39,565 --> 00:07:41,320
+đó, có khả năng bạn đã biết
+
+200
+00:07:41,320 --> 00:07:43,995
+những người sẽ quan tâm đến giải pháp của bạn.
+
+201
+00:07:43,995 --> 00:07:45,540
+Đó là bởi vì kinh nghiệm
+
+202
+00:07:45,540 --> 00:07:47,310
+của bạn trong ngành và sự hiểu biết
+
+203
+00:07:47,310 --> 00:07:49,020
+của bạn về vấn đề có thể đã giúp
+
+204
+00:07:49,020 --> 00:07:51,350
+bạn nảy ra ý tưởng khởi nghiệp ngay từ đầu.
+
+205
+00:07:51,350 --> 00:07:53,410
+Tuy nhiên, không phải là một ý tưởng tuyệt vời khi
+
+206
+00:07:53,410 --> 00:07:54,910
+nói chuyện với quá nhiều người mà
+
+207
+00:07:54,910 --> 00:07:56,410
+bạn đã biết khi bạn
+
+208
+00:07:56,410 --> 00:07:58,330
+đang thực hiện các cuộc phỏng vấn khám phá khách hàng.
+
+209
+00:07:58,330 --> 00:08:00,610
+Bạn chắc chắn không thể đặt nhiều cổ phiếu trong
+
+210
+00:08:00,610 --> 00:08:01,930
+các cuộc phỏng vấn với những người
+
+211
+00:08:01,930 --> 00:08:03,550
+mà bạn coi là bạn thân.
+
+212
+00:08:03,550 --> 00:08:05,440
+Rất có khả năng phản hồi bạn
+
+213
+00:08:05,440 --> 00:08:08,095
+nhận được sẽ là những gì họ nghĩ bạn muốn nghe.
+
+214
+00:08:08,095 --> 00:08:10,120
+Để có được câu trả lời thực sự khách quan,
+
+215
+00:08:10,120 --> 00:08:12,700
+bạn cần nói chuyện với những người không biết bạn.
+
+216
+00:08:12,700 --> 00:08:16,600
+Hỏi bạn bè và những người liên hệ thân thiết của bạn để được giới thiệu.
+
+217
+00:08:16,600 --> 00:08:18,640
+Họ có thể kết nối bạn với
+
+218
+00:08:18,640 --> 00:08:21,010
+những người trong ngành mà bạn chưa biết.
+
+219
+00:08:21,010 --> 00:08:23,410
+Bạn nên đi đến nơi khách hàng của bạn đang ở.
+
+220
+00:08:23,410 --> 00:08:25,600
+Có thể có các hội nghị, triển lãm thương mại
+
+221
+00:08:25,600 --> 00:08:28,210
+và thậm chí các cuộc họp trong ngành mà bạn có thể tham dự, nơi bạn
+
+222
+00:08:28,210 --> 00:08:31,285
+có thể tìm thấy nhiều người để phỏng vấn cùng một lúc.
+
+223
+00:08:31,285 --> 00:08:33,220
+Bản thân sàn của triển lãm thương mại có thể
+
+224
+00:08:33,220 --> 00:08:35,245
+không phải là nơi tốt nhất để thực hiện một cuộc phỏng vấn,
+
+225
+00:08:35,245 --> 00:08:36,730
+nhưng bạn có thể đặt lịch hẹn cho
+
+226
+00:08:36,730 --> 00:08:39,115
+một cuộc phỏng vấn trực tiếp vào một ngày sau đó.
+
+227
+00:08:39,115 --> 00:08:43,314
+Nếu bạn đang bắt đầu kinh doanh đối mặt với người tiêu dùng hoặc kinh doanh B2C,
+
+228
+00:08:43,314 --> 00:08:45,280
+có lẽ có rất nhiều nơi gần
+
+229
+00:08:45,280 --> 00:08:47,770
+bạn có thể tìm thấy khách hàng tiềm năng.
+
+230
+00:08:47,770 --> 00:08:50,755
+Bạn có thể muốn làm những gì được gọi là phục kích người lạ.
+
+231
+00:08:50,755 --> 00:08:52,720
+Điều đó liên quan đến việc tiếp cận mọi người khi họ đang ở trong
+
+232
+00:08:52,720 --> 00:08:56,065
+tình huống gợi ý rằng họ có thể là khách hàng.
+
+233
+00:08:56,065 --> 00:08:57,670
+Điều này có thể bao gồm giới thiệu
+
+234
+00:08:57,670 --> 00:08:58,990
+bản thân trong khi bạn đang xếp hàng
+
+235
+00:08:58,990 --> 00:09:00,370
+tại quán cà phê và yêu cầu
+
+236
+00:09:00,370 --> 00:09:02,020
+họ dành một vài phút thời gian.
+
+237
+00:09:02,020 --> 00:09:04,300
+Có thể tốt hơn là giới thiệu bản thân với mọi người
+
+238
+00:09:04,300 --> 00:09:06,580
+khi họ ở trong bãi đậu xe của một cửa hàng phần cứng,
+
+239
+00:09:06,580 --> 00:09:08,830
+hoặc thậm chí khi họ ở trong cửa hàng xem các
+
+240
+00:09:08,830 --> 00:09:11,665
+sản phẩm của đối thủ cạnh tranh trên kệ.
+
+241
+00:09:11,665 --> 00:09:13,780
+Bạn sẽ ngạc nhiên khi
+
+242
+00:09:13,780 --> 00:09:16,345
+một số người sẽ hữu ích như thế nào khi bạn hỏi họ lời khuyên.
+
+243
+00:09:16,345 --> 00:09:19,375
+Điều mà mọi người không thích là một quảng cáo bán hàng không mong muốn, vì
+
+244
+00:09:19,375 --> 00:09:21,835
+vậy hãy nhớ rằng bạn chưa cố gắng bán bất cứ thứ gì.
+
+245
+00:09:21,835 --> 00:09:23,890
+Chỉ hỏi lời khuyên của họ
+
+246
+00:09:23,890 --> 00:09:25,360
+và bạn có nhiều khả năng khiến
+
+247
+00:09:25,360 --> 00:09:27,160
+họ đồng ý nói chuyện với bạn.
+
+248
+00:09:27,160 --> 00:09:28,765
+Nếu bạn là sinh viên,
+
+249
+00:09:28,765 --> 00:09:31,180
+như tất cả những người tham gia lớp học này chắc chắn là
+
+250
+00:09:31,180 --> 00:09:33,085
+vậy, bạn có một thẻ bổ sung để chơi.
+
+251
+00:09:33,085 --> 00:09:34,420
+Hãy cho họ biết bạn là một sinh viên đang
+
+252
+00:09:34,420 --> 00:09:35,830
+làm việc trong một dự án lớp học.
+
+253
+00:09:35,830 --> 00:09:38,380
+Mọi người thích đưa ra lời khuyên cho sinh viên.
+
+254
+00:09:38,380 --> 00:09:40,810
+Sử dụng các mạng mà bạn có sẵn
+
+255
+00:09:40,810 --> 00:09:42,805
+để tìm các đối tượng phỏng vấn tiềm năng,
+
+256
+00:09:42,805 --> 00:09:44,815
+bao gồm mạng lưới cựu sinh viên của trường bạn,
+
+257
+00:09:44,815 --> 00:09:47,005
+nếu bạn là sinh viên hoặc cựu sinh viên.
+
+258
+00:09:47,005 --> 00:09:49,510
+LinkedIn, Facebook và các nhóm truyền thông xã hội khác
+
+259
+00:09:49,510 --> 00:09:51,010
+cũng có thể hoạt động cho bạn.
+
+260
+00:09:51,010 --> 00:09:53,200
+Nếu bạn đang thành lập một công ty B2B
+
+261
+00:09:53,200 --> 00:09:54,925
+và bạn cần nói chuyện với các giám đốc điều hành,
+
+262
+00:09:54,925 --> 00:09:56,410
+bạn có thể sẽ phải đối phó với những người g
+
+263
+00:09:56,410 --> 00:09:58,630
+ác cổng trong nhiều doanh nghiệp.
+
+264
+00:09:58,630 --> 00:10:01,150
+Người gác cổng có thể là trợ lý điều hành
+
+265
+00:10:01,150 --> 00:10:03,970
+hoặc lập lịch cho CEO hoặc trưởng bộ phận.
+
+266
+00:10:03,970 --> 00:10:06,700
+Yêu cầu người đó kết nối bạn với những người
+
+267
+00:10:06,700 --> 00:10:08,350
+chịu trách nhiệm về các lĩnh
+
+268
+00:10:08,350 --> 00:10:09,625
+vực chức năng khác nhau trong công ty,
+
+269
+00:10:09,625 --> 00:10:11,575
+nếu bạn chưa biết họ là ai.
+
+270
+00:10:11,575 --> 00:10:14,110
+Bạn có nhiều khả năng nhận được cuộc gọi trả lại nếu
+
+271
+00:10:14,110 --> 00:10:16,960
+bạn có thể nói rằng trợ lý điều hành đã giới thiệu bạn.
+
+272
+00:10:16,960 --> 00:10:19,255
+Bây giờ, đây là một gợi ý khác cho bạn.
+
+273
+00:10:19,255 --> 00:10:21,550
+Rất có thể một số người mà bạn muốn
+
+274
+00:10:21,550 --> 00:10:23,020
+phỏng vấn sẽ muốn kiểm
+
+275
+00:10:23,020 --> 00:10:25,000
+tra bạn trước khi họ đồng ý với một cuộc họp.
+
+276
+00:10:25,000 --> 00:10:26,784
+Họ sẽ tìm kiếm tôi trên LinkedIn, vì
+
+277
+00:10:26,784 --> 00:10:28,630
+vậy hãy đảm bảo hồ sơ của bạn hiện tại và
+
+278
+00:10:28,630 --> 00:10:30,895
+nói những gì bạn muốn về công ty khởi nghiệp của bạn.
+
+279
+00:10:30,895 --> 00:10:32,425
+Tuy nhiên, họ sẽ không dừng lại ở đó.
+
+280
+00:10:32,425 --> 00:10:34,810
+Họ sẽ muốn kiểm tra trang web kinh doanh của bạn.
+
+281
+00:10:34,810 --> 00:10:36,220
+Đó là một lý do chính đáng để bạn có được
+
+282
+00:10:36,220 --> 00:10:38,020
+một trang web hoặc trang đích chuyên nghiệp
+
+283
+00:10:38,020 --> 00:10:40,090
+ít nhất là thiết lập.
+
+284
+00:10:40,090 --> 00:10:42,835
+Cung cấp cho họ URL để họ có thể tìm thấy nó.
+
+285
+00:10:42,835 --> 00:10:44,560
+Nó không cần phải nói quá nhiều,
+
+286
+00:10:44,560 --> 00:10:47,365
+nhưng nó phải đủ để cho họ thấy rằng bạn là người hợp pháp.
+
+287
+00:10:47,365 --> 00:10:49,240
+Khi bạn đang trong một cuộc phỏng vấn,
+
+288
+00:10:49,240 --> 00:10:50,845
+bạn nên hỏi những câu hỏi nào?
+
+289
+00:10:50,845 --> 00:10:51,820
+Bạn muốn đảm bảo rằng
+
+290
+00:10:51,820 --> 00:10:53,340
+phản hồi bạn nhận được là có giá trị,
+
+291
+00:10:53,340 --> 00:10:54,890
+điều gì đó bạn có thể hành động.
+
+292
+00:10:54,890 --> 00:10:56,780
+Bạn nghĩ gì về sản phẩm của tôi
+
+293
+00:10:56,780 --> 00:10:58,595
+không phải là một câu hỏi mà bạn nên hướng dẫn.
+
+294
+00:10:58,595 --> 00:11:00,175
+Điều duy nhất tồi tệ hơn là,
+
+295
+00:11:00,175 --> 00:11:03,325
+bạn nghĩ gì về sản phẩm của tôi, mẹ?
+
+296
+00:11:03,325 --> 00:11:05,350
+Bắt đầu bằng cách mô tả mục đích
+
+297
+00:11:05,350 --> 00:11:06,700
+của cuộc họp hoặc cuộc phỏng vấn
+
+298
+00:11:06,700 --> 00:11:08,680
+và yêu cầu họ sử dụng từ ngữ của riêng họ
+
+299
+00:11:08,680 --> 00:11:10,990
+để mô tả vấn đề bạn quan tâm.
+
+300
+00:11:10,990 --> 00:11:12,310
+Bạn có thể phát hiện ra rằng có
+
+301
+00:11:12,310 --> 00:11:14,740
+một vấn đề liên quan mà bạn chưa nghĩ đến.
+
+302
+00:11:14,740 --> 00:11:18,205
+Dưới đây là một số mẫu của một số câu hỏi mở.
+
+303
+00:11:18,205 --> 00:11:21,295
+Vấn đề ảnh hưởng đến bạn hoặc doanh nghiệp của bạn như thế nào?
+
+304
+00:11:21,295 --> 00:11:23,560
+Câu trả lời cho câu hỏi này có thể cho bạn biết rất nhiều về
+
+305
+00:11:23,560 --> 00:11:25,945
+việc họ quan tâm đến việc tìm ra giải pháp
+
+306
+00:11:25,945 --> 00:11:28,585
+và họ có thể sẵn sàng trả bao nhiêu để giải quyết nó.
+
+307
+00:11:28,585 --> 00:11:31,825
+Bao lâu hoặc khi nào bạn gặp vấn đề?
+
+308
+00:11:31,825 --> 00:11:33,415
+Điều này sẽ cung cấp cho bạn một số thông tin chi tiết về thời
+
+309
+00:11:33,415 --> 00:11:34,990
+điểm và nơi bạn phải tiếp cận họ
+
+310
+00:11:34,990 --> 00:11:36,940
+thông qua các kênh tiếp thị của mình để
+
+311
+00:11:36,940 --> 00:11:39,790
+bạn có thể nắm bắt họ khi họ sẵn sàng mua.
+
+312
+00:11:39,790 --> 00:11:41,980
+Bạn sẽ so sánh giải pháp này với các giải
+
+313
+00:11:41,980 --> 00:11:43,570
+pháp tiềm năng khác như thế nào?
+
+314
+00:11:43,570 --> 00:11:45,610
+Điều này sẽ cung cấp cho bạn một ý tưởng tốt về cách bạn có thể
+
+315
+00:11:45,610 --> 00:11:46,870
+phân
+
+316
+00:11:46,870 --> 00:11:49,105
+biệt sản phẩm của mình với các sản phẩm của đối thủ cạnh tranh. Vấn
+
+317
+00:11:49,105 --> 00:11:51,685
+đề quan trọng như thế nào?
+
+318
+00:11:51,685 --> 00:11:54,145
+Vấn đề khiến công ty của bạn tốn bao nhiêu tiền
+
+319
+00:11:54,145 --> 00:11:57,160
+và bạn đã dành bao nhiêu ngân sách để tìm ra giải pháp?
+
+320
+00:11:57,160 --> 00:11:58,510
+Những câu hỏi này sẽ giúp bạn
+
+321
+00:11:58,510 --> 00:12:00,655
+bắt đầu đưa ra quyết định giá cả.
+
+322
+00:12:00,655 --> 00:12:02,650
+Những tính năng nào là cần thiết
+
+323
+00:12:02,650 --> 00:12:04,345
+để giải pháp hoạt động với bạn?
+
+324
+00:12:04,345 --> 00:12:06,550
+Câu trả lời cho câu hỏi này sẽ giúp bạn xác định những gì
+
+325
+00:12:06,550 --> 00:12:08,905
+bạn làm và không cần phải có trong MVP của bạn
+
+326
+00:12:08,905 --> 00:12:12,005
+và trong phiên bản 1.0 của sản phẩm của bạn.
+
+327
+00:12:12,005 --> 00:12:14,490
+Bạn mong đợi
+
+328
+00:12:14,490 --> 00:12:16,470
+mua giải pháp cho vấn đề này ở đâu và như thế nào?
+
+329
+00:12:16,470 --> 00:12:17,670
+Điều này sẽ giúp bạn tìm ra
+
+330
+00:12:17,670 --> 00:12:18,870
+các kênh bán hàng bạn cần
+
+331
+00:12:18,870 --> 00:12:20,565
+sử dụng và mô hình doanh thu
+
+332
+00:12:20,565 --> 00:12:22,595
+sẽ được chấp nhận nhất.
+
+333
+00:12:22,595 --> 00:12:25,645
+Ai sẽ phải tham gia vào quyết định mua hàng?
+
+334
+00:12:25,645 --> 00:12:27,340
+Điều này sẽ cho bạn biết quy
+
+335
+00:12:27,340 --> 00:12:29,200
+trình bán hàng của bạn có thể phức tạp như thế nào
+
+336
+00:12:29,200 --> 00:12:32,650
+và liệu người dùng cuối của bạn có thực sự là khách hàng của bạn hay không.
+
+337
+00:12:32,650 --> 00:12:34,810
+Tôi nên hỏi bạn điều gì khác?
+
+338
+00:12:34,810 --> 00:12:36,250
+Câu hỏi này có thể khám phá
+
+339
+00:12:36,250 --> 00:12:37,840
+ra một số vấn đề quan trọng mà bạn chưa
+
+340
+00:12:37,840 --> 00:12:39,340
+xem xét có thể dẫn đến
+
+341
+00:12:39,340 --> 00:12:41,140
+cả vấn đề và cơ hội.
+
+342
+00:12:41,140 --> 00:12:44,320
+Nó cũng sẽ giúp bạn lên kế hoạch cho cuộc phỏng vấn tiếp theo của bạn.
+
+343
+00:12:44,320 --> 00:12:46,480
+Dưới đây là một số lời khuyên về cách tận dụng
+
+344
+00:12:46,480 --> 00:12:47,950
+tối đa các cuộc phỏng vấn của bạn.
+
+345
+00:12:47,950 --> 00:12:50,965
+Đầu tiên, các cuộc họp trực tiếp, một đối một là tốt nhất.
+
+346
+00:12:50,965 --> 00:12:52,360
+Các cuộc họp ảo tốt hơn
+
+347
+00:12:52,360 --> 00:12:54,370
+không có gì và tất cả chúng ta đều biết cách tổ chức chúng ngay bây giờ.
+
+348
+00:12:54,370 --> 00:12:56,170
+Tuy nhiên, thật khó để đọc
+
+349
+00:12:56,170 --> 00:12:58,945
+ngôn ngữ cơ thể của khách hàng thông qua webcam của họ.
+
+350
+00:12:58,945 --> 00:13:01,390
+Các cuộc họp nhóm có thể là một vấn đề.
+
+351
+00:13:01,390 --> 00:13:04,120
+Chúng khiến một người quá dễ dàng thống trị
+
+352
+00:13:04,120 --> 00:13:05,830
+cuộc trò chuyện trong khi mọi người khác gật đầu
+
+353
+00:13:05,830 --> 00:13:08,065
+và đồng ý với những gì người lãnh đạo nói.
+
+354
+00:13:08,065 --> 00:13:10,630
+Điều này đặc biệt đúng nếu nhóm bao gồm những người
+
+355
+00:13:10,630 --> 00:13:13,585
+làm việc cho cùng một công ty và một trong số họ là sếp. Đặt
+
+356
+00:13:13,585 --> 00:13:16,150
+câu hỏi mở và yêu cầu họ
+
+357
+00:13:16,150 --> 00:13:18,445
+chia sẻ những câu chuyện về kinh nghiệm của họ.
+
+358
+00:13:18,445 --> 00:13:20,200
+Câu trả lời của họ sẽ cung cấp cho bạn
+
+359
+00:13:20,200 --> 00:13:21,760
+nhiều thông tin hơn những gì bạn
+
+360
+00:13:21,760 --> 00:13:24,205
+có thể có được với một câu trả lời có hoặc không nhanh chóng.
+
+361
+00:13:24,205 --> 00:13:27,265
+Lắng nghe cẩn thận và quan sát ngôn ngữ cơ thể của họ.
+
+362
+00:13:27,265 --> 00:13:29,020
+Nếu có thể, có thể
+
+363
+00:13:29,020 --> 00:13:30,640
+hữu ích khi có ai đó cùng bạn
+
+364
+00:13:30,640 --> 00:13:31,990
+ghi chú để bạn có thể
+
+365
+00:13:31,990 --> 00:13:34,765
+tập trung vào sự tương tác của mình với khách hàng.
+
+366
+00:13:34,765 --> 00:13:38,170
+Hãy nhớ rằng khám phá khách hàng không phải là bán hàng.
+
+367
+00:13:38,170 --> 00:13:40,000
+Đừng mô tả giải pháp của bạn quá
+
+368
+00:13:40,000 --> 00:13:43,445
+sớm và đừng biến cuộc họp thành một quảng cáo bán hàng.
+
+369
+00:13:43,445 --> 00:13:45,675
+Khi kết thúc cuộc họp,
+
+370
+00:13:45,675 --> 00:13:47,760
+hãy nhớ hỏi xem
+
+371
+00:13:47,760 --> 00:13:50,550
+họ có bất cứ điều gì khác muốn chia sẻ mà bạn chưa hỏi
+
+372
+00:13:50,550 --> 00:13:53,390
+và xem liệu bạn có thể khiến họ giới thiệu bạn với người khác không.
+
+373
+00:13:53,390 --> 00:13:55,420
+Tôi muốn nói một vài lời
+
+374
+00:13:55,420 --> 00:13:57,835
+về sản phẩm khả thi tối thiểu hoặc MVP của bạn.
+
+375
+00:13:57,835 --> 00:13:59,110
+Như tôi đã đề cập trước đây,
+
+376
+00:13:59,110 --> 00:14:01,240
+đây là phiên bản đơn giản và cơ bản nhất
+
+377
+00:14:01,240 --> 00:14:03,445
+của sản phẩm hoặc dịch vụ mà bạn có thể cung cấp.
+
+378
+00:14:03,445 --> 00:14:07,090
+Mục đích của nó là chứng minh đủ giá trị cho khách hàng
+
+379
+00:14:07,090 --> 00:14:08,680
+để họ có thể quyết định xem họ có
+
+380
+00:14:08,680 --> 00:14:10,975
+sử dụng nó hay không và hy vọng trả tiền cho nó.
+
+381
+00:14:10,975 --> 00:14:13,330
+Đó là một cách để nhận được phản hồi sớm từ
+
+382
+00:14:13,330 --> 00:14:14,950
+khách hàng để hướng dẫn bạn trong việc
+
+383
+00:14:14,950 --> 00:14:17,185
+phát triển các sản phẩm trong tương lai của bạn.
+
+384
+00:14:17,185 --> 00:14:19,270
+Nó có thể hoàn toàn không phải là một sản phẩm.
+
+385
+00:14:19,270 --> 00:14:20,530
+Sản phẩm khả thi tối thiểu cho
+
+386
+00:14:20,530 --> 00:14:22,120
+Dropbox là một video mà mọi người
+
+387
+00:14:22,120 --> 00:14:23,500
+có thể xem và một nút mà họ có thể
+
+388
+00:14:23,500 --> 00:14:25,795
+nhấp để nói rằng họ quan tâm.
+
+389
+00:14:25,795 --> 00:14:29,050
+Một lần nữa, đừng trình bày giải pháp của bạn cho đến khi bạn
+
+390
+00:14:29,050 --> 00:14:31,870
+hiểu giải pháp mà họ thực sự cần.
+
+391
+00:14:31,870 --> 00:14:33,820
+Tuy nhiên, một khi bạn đạt đến điểm
+
+392
+00:14:33,820 --> 00:14:36,010
+đó, có thể có giá trị khi sử dụng MVP của bạn
+
+393
+00:14:36,010 --> 00:14:38,500
+trong quá
+
+394
+00:14:41,260 --> 00:14:44,695
+trình khám phá khách hàng để chứng minh giải pháp bạn đang xây dựng và để khách hàng cung cấp phản hồi về những gì hiệu quả và những gì không phù hợp với họ.
+
+395
+00:14:44,695 --> 00:14:47,679
+Một khi khách hàng bắt đầu tương tác với MVP của bạn,
+
+396
+00:14:47,679 --> 00:14:49,390
+có thể khó khiến họ quay trở lại sự
+
+397
+00:14:49,390 --> 00:14:51,760
+tập trung của họ vào chính vấn đề.
+
+398
+00:14:51,760 --> 00:14:53,830
+Nói với khách hàng rằng bạn
+
+399
+00:14:53,830 --> 00:14:55,495
+muốn họ cung cấp phản hồi trung thực.
+
+400
+00:14:55,495 --> 00:14:57,475
+Họ không cần phải lịch sự.
+
+401
+00:14:57,475 --> 00:15:00,145
+Nếu họ nói với bạn rằng họ thích sản phẩm của bạn,
+
+402
+00:15:00,145 --> 00:15:02,335
+đừng chỉ cho rằng họ sẵn sàng mua.
+
+403
+00:15:02,335 --> 00:15:04,150
+Có một sự khác biệt lớn giữa việc thích
+
+404
+00:15:04,150 --> 00:15:06,310
+một sản phẩm và sẵn sàng trả tiền cho nó.
+
+405
+00:15:06,310 --> 00:15:08,200
+Chỉ sau khi bạn khá chắc chắn
+
+406
+00:15:08,200 --> 00:15:10,030
+rằng giải pháp của bạn sẽ đáp ứng nhu cầu của họ,
+
+407
+00:15:10,030 --> 00:15:11,380
+bạn mới nên hỏi họ xem đó có phải là
+
+408
+00:15:11,380 --> 00:15:12,940
+thứ mà họ sẵn sàng trả tiền cho không.
+
+409
+00:15:12,940 --> 00:15:16,480
+Nếu họ nói không, hãy chắc chắn rằng bạn hiểu tại sao không.
+
+410
+00:15:16,480 --> 00:15:19,150
+Nếu họ nói có, bạn vẫn chưa hoàn thành,
+
+411
+00:15:19,150 --> 00:15:20,950
+bạn phải hỏi họ sẽ
+
+412
+00:15:20,950 --> 00:15:23,110
+phải trải qua quy trình nào để mua hàng được phê duyệt,
+
+413
+00:15:23,110 --> 00:15:25,914
+mô hình giá và doanh thu nào sẽ được chấp nhận
+
+414
+00:15:25,914 --> 00:15:29,120
+và kênh nào sẽ có ý nghĩa đối với họ.
+
+415
+00:15:29,120 --> 00:15:31,515
+Sau khi bạn đã nói chuyện với một số khách hàng,
+
+416
+00:15:31,515 --> 00:15:32,820
+bạn sẽ phát hiện ra một số mô
+
+417
+00:15:32,820 --> 00:15:34,065
+hình trong câu trả lời bạn nhận được.
+
+418
+00:15:34,065 --> 00:15:36,570
+Điều đó rất tốt. Đó là những gì bạn đang hy vọng.
+
+419
+00:15:36,570 --> 00:15:37,980
+Chỉ cần đảm bảo rằng bạn đã nói chuyện với
+
+420
+00:15:37,980 --> 00:15:41,195
+đủ khách hàng để đưa ra kết luận chắc chắn.
+
+421
+00:15:41,195 --> 00:15:44,395
+Hãy thử phỏng vấn ít nhất 5-10 khách hàng,
+
+422
+00:15:44,395 --> 00:15:45,955
+sau đó đánh giá những gì bạn đã học được.
+
+423
+00:15:45,955 --> 00:15:47,770
+Sử dụng các số liệu có thể định lượng để
+
+424
+00:15:47,770 --> 00:15:49,570
+xem liệu bạn có đạt được sự đồng thuận hay không.
+
+425
+00:15:49,570 --> 00:15:51,940
+Nếu phần lớn những người bạn đang nói chuyện
+
+426
+00:15:51,940 --> 00:15:54,294
+xác nhận một trong những giả định chính của bạn, hãy đánh
+
+427
+00:15:54,294 --> 00:15:57,280
+dấu nó là đúng và bắt đầu thử nghiệm những giả định khác.
+
+428
+00:15:57,280 --> 00:15:58,870
+Nếu đa số rõ ràng bác bỏ
+
+429
+00:15:58,870 --> 00:16:00,669
+một trong những giả định của bạn, hãy
+
+430
+00:16:00,669 --> 00:16:02,530
+tự hỏi mình những thay đổi nào bạn
+
+431
+00:16:02,530 --> 00:16:04,765
+cần thực hiện trong mô hình của mình trước khi tiếp tục.
+
+432
+00:16:04,765 --> 00:16:06,535
+Nếu bạn đang ở đâu đó ở giữa, hãy tinh
+
+433
+00:16:06,535 --> 00:16:08,170
+chỉnh câu hỏi của bạn với những gì bạn đã
+
+434
+00:16:08,170 --> 00:16:11,275
+học được và nói chuyện với 5-10 khách hàng nữa.
+
+435
+00:16:11,275 --> 00:16:14,110
+Sau khi bạn đã phỏng vấn khách hàng một thời gian,
+
+436
+00:16:14,110 --> 00:16:15,895
+bạn sẽ có thể bắt đầu tập trung vào những
+
+437
+00:16:15,895 --> 00:16:18,070
+người sử dụng sớm của bạn sẽ là ai.
+
+438
+00:16:18,070 --> 00:16:20,290
+Khi bạn thấy rằng hơn một nửa số người bạn
+
+439
+00:16:20,290 --> 00:16:22,480
+nói chuyện là những người chấp nhận sớm tiềm năng,
+
+440
+00:16:22,480 --> 00:16:24,460
+bạn sẽ biết rằng bạn đang đi đúng hướng.
+
+441
+00:16:24,460 --> 00:16:26,080
+Bạn có thể sẽ phỏng vấn
+
+442
+00:16:26,080 --> 00:16:29,365
+ít nhất 20 hoặc 30 khách hàng trước khi bạn đến điểm này.
+
+443
+00:16:29,365 --> 00:16:32,230
+Đây là một cuốn sách mà tôi khuyên bạn nên giúp bạn
+
+444
+00:16:32,230 --> 00:16:33,790
+hiểu rõ hơn về cách nhận được kết quả tốt
+
+445
+00:16:33,790 --> 00:16:35,440
+từ các cuộc phỏng vấn khám phá khách hàng của bạn.
+
+446
+00:16:35,440 --> 00:16:38,620
+Nó được gọi là Talking to Humans của Gift Constable. Khách
+
+447
+00:16:38,620 --> 00:16:40,720
+hàng sử dụng sớm sẽ là trọng
+
+448
+00:16:40,720 --> 00:16:43,760
+tâm trong bài học tiếp theo của chúng tôi.

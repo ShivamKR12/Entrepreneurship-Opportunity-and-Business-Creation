@@ -1,0 +1,983 @@
+1
+00:00:00,266 --> 00:00:05,200
+[MÜZİK]
+
+2
+00:00:11,446 --> 00:00:16,787
+Hedefler tanımlandıktan ve nicel başarı ölçütleri
+
+3
+00:00:16,787 --> 00:00:21,576
+nesnel ifadeler olarak tanımlanıp ifade edildikten sonra,
+
+4
+00:00:21,576 --> 00:00:26,917
+paydaşlarımızın uygulamaya
+
+5
+00:00:26,917 --> 00:00:32,466
+çalışabileceğimiz çözümlerin yeteneklerini anlamalarını sağlamada.
+
+6
+00:00:32,466 --> 00:00:37,900
+Artık sorunlara ve
+
+7
+00:00:37,900 --> 00:00:43,334
+fırsatlara, mevcut durumumuzdan ve
+
+8
+00:00:43,334 --> 00:00:49,050
+mevcut durumumuzdan gerçekleştirmek istediğimiz amaç ve hedefler arasındaki boşluklar olan konulara odaklanmamız önemlidir.
+
+9
+00:00:49,050 --> 00:00:55,553
+Bu sorun ve fırsat ifadeleri, gereksinimlerin kritik bileşenleridir.
+
+10
+00:01:03,291 --> 00:01:09,587
+Hedef ile mevcut durum arasındaki tanımlanmış deltanın anlaşılmasını sağlamak için sorunları veya fırsatları açıkça ifade etmek esastır.
+
+11
+00:01:09,587 --> 00:01:13,553
+Planı tanımlamak ve inisiyatifi yürütmek,
+
+12
+00:01:13,553 --> 00:01:18,494
+tam olarak neyi ele almaya çalıştığımızı anlamak.
+
+13
+00:01:23,522 --> 00:01:28,473
+Bu girişim
+
+14
+00:01:28,473 --> 00:01:29,706
+için alınan yaklaşımların, seçeneklerin ve kararların hem seçimi hem de sonuçları hakkında netlik olmasını sağlamak önemlidir.
+
+15
+00:01:29,706 --> 00:01:35,921
+Ve
+
+16
+00:01:35,921 --> 00:01:40,038
+amaç ve hedeflerin gerçekleştirilmesinin bu girişim tarafından nasıl gerçekleştirildiğini anlamamız çok önemlidir.
+
+17
+00:01:40,038 --> 00:01:44,598
+Okuduğu gibi, bir proje ekibinin tüm üyeleri,
+
+18
+00:01:44,598 --> 00:01:50,090
+üzerinde çalıştığımız her girişimin kilit soruları nasıl ele aldığını açıkça anlayabilmelidir.
+
+19
+00:01:50,090 --> 00:01:55,280
+Bunlar, hangi sorunları çözdüklerimizi yanıtlamayı içerebilir,
+
+20
+00:01:55,280 --> 00:02:01,934
+ve müşterilerimizin bu fırsatın ele alabileceği hangi sorunları var?
+
+21
+00:02:06,606 --> 00:02:10,769
+Bir sorunu veya bir fırsat beyanını ifade etme yeteneğimizi standartlaştırmaya yardımcı olmak.
+
+22
+00:02:10,769 --> 00:02:15,543
+Bunların her biri için,
+
+23
+00:02:15,543 --> 00:02:22,488
+topladığımız ve
+
+24
+00:02:22,488 --> 00:02:27,478
+yasa dışı olduğumuz bilgilerin hem sorun hem de
+
+25
+00:02:27,478 --> 00:02:31,085
+fırsat ifadelerinin net olabileceği şekilde nasıl çerçevelenebileceğine dair standartların sağlanmasına yardımcı olacak bir sözdizimi fikrini tanıttık.
+
+26
+00:02:31,085 --> 00:02:38,382
+Anlaşılabilir ve bunlardan yararlanması gereken tüm paydaşlar tarafından kullanılabilir.
+
+27
+00:02:38,382 --> 00:02:41,081
+Bir problem ifadesi olarak.
+
+28
+00:02:41,081 --> 00:02:43,895
+Sorun ifadeleri,
+
+29
+00:02:43,895 --> 00:02:48,300
+mevcut durumda ele almaya çalıştığımız sorunun doğasını ve kapsamını tanımlayarak başlar..
+
+30
+00:02:48,300 --> 00:02:51,723
+Sorun ifadeleri,
+
+31
+00:02:51,723 --> 00:02:56,690
+şu anda karşılaşabileceğimiz soruna katkıda bulunan faktörleri veya değişkenleri de tanımlamalıdır.
+
+32
+00:02:56,690 --> 00:03:04,101
+Bu bilgileri yakaladığımızda, aşağıdaki sözdizimini kullanarak çerçeveleyebiliriz.
+
+33
+00:03:04,101 --> 00:03:05,836
+Sözdizimi aşağıdaki gibi olabilir.
+
+34
+00:03:05,836 --> 00:03:11,934
+Şu anda, bir şeyin sorunu birini etkiliyor,
+
+35
+00:03:11,934 --> 00:03:16,633
+bunun etkisi ne ve nerede ve ne
+
+36
+00:03:16,633 --> 00:03:24,398
+zaman ortaya çıkıyor fırsat ifadeleri sadece mevcut duruma odaklanmıyor.
+
+37
+00:03:24,398 --> 00:03:29,488
+Ancak, mevcut
+
+38
+00:03:29,488 --> 00:03:34,938
+durum yeteneklerimizin veya mevcut süreçlerimizin ötesinde ilerleme veya ilerleme fırsatımız olduğunu kabul ediyorlar.
+
+39
+00:03:34,938 --> 00:03:40,235
+Fırsat beyanları
+
+40
+00:03:40,235 --> 00:03:45,279
+, yeteneklerimizi genişletmemize izin verebilecek fırsatları ifade etmeyi amaçlamaktadır., hizmet teklifimizi genişletmek veya
+
+41
+00:03:45,279 --> 00:03:49,433
+bugün yapabileceğimizin ötesinde değer üretmek.
+
+42
+00:03:49,433 --> 00:03:53,250
+Bir fırsat ifadesinin sözdizimi aşağıdaki gibi olabilir.
+
+43
+00:03:53,250 --> 00:03:57,876
+Fırsat, birisinin
+
+44
+00:03:57,876 --> 00:04:02,779
+yeteneklerini kullanmasının ötesinde bir şeyi tekrar başarmasını sağlayacak bir şey yapmaktır.,
+
+45
+00:04:02,779 --> 00:04:07,773
+hizmetler veya
+
+46
+00:04:07,773 --> 00:04:13,064
+bir sorunu veya bir fırsat beyanını tamamlarken düşünmek için en iyi uygulama olarak değeri gerçekleştirmeleri.
+
+47
+00:04:13,064 --> 00:04:17,586
+Aşağıdaki en iyi uygulamaların takip edilmesini sağlamak istiyoruz.
+
+48
+00:04:17,586 --> 00:04:22,614
+İfadeler kanıt ve verilerle desteklenmelidir.
+
+49
+00:04:22,614 --> 00:04:28,716
+Hem nitel hem de nicel veriler ve ölçüler kullanılabilir.
+
+50
+00:04:28,716 --> 00:04:35,971
+Bu verilerin ve kanıtların güncel ve alakalı olduğundan emin olmak istiyoruz.
+
+51
+00:04:35,971 --> 00:04:40,378
+Yapmak istemediğimiz tek şey,
+
+52
+00:04:40,378 --> 00:04:45,240
+belirli bir çözüm veya çözüm yolu önermektir.
+
+53
+00:04:45,240 --> 00:04:50,728
+Sorunun,
+
+54
+00:04:50,728 --> 00:04:55,824
+aşağıdaki çözüm yaklaşımını benimsemediğimizi veya
+
+55
+00:04:55,824 --> 00:05:00,737
+bir çözümün aşağıdaki özel işlevini veya özelliğini uygulamadığımızı belirtmek istemiyoruz.
+
+56
+00:05:00,737 --> 00:05:05,029
+Unutmayın, mevcut durumumuzu analiz ederken,
+
+57
+00:05:10,628 --> 00:05:15,683
+yıllar önce tasarlanmış olabilecek süreçlere dayanarak şu anda var olan sorunların neler olduğunu değerlendirmeye çalışıyoruz.
+
+58
+00:05:15,683 --> 00:05:20,817
+Birçok durumda sağlık,
+
+59
+00:05:20,817 --> 00:05:25,150
+eğitim, bankacılık, sigorta ve hükümet dahil olmak üzere çok sayıda sektörde.
+
+60
+00:05:25,150 --> 00:05:30,210
+Bugün keşfedebileceğiniz süreçlerin çoğu
+
+61
+00:05:30,210 --> 00:05:36,767
+muhtemelen yıllardır, bazı durumlarda on yıl veya daha uzun süredir uygulanmaktadır.
+
+62
+00:05:36,767 --> 00:05:42,579
+Bu nedenle, sorunu açıklamadaki amacımız,
+
+63
+00:05:42,579 --> 00:05:48,984
+mevcut durumda var olan süreçle ilgili sorunların ne olduğunu belirlemektir.
+
+64
+00:05:48,984 --> 00:05:55,446
+Muhtemelen beş yıl önce, yedi yıl önce, 10 yıl önce
+
+65
+00:05:55,446 --> 00:06:01,180
+bir süreç oluşturulduysa, o sırada uygulanan sürecin belirli sayıda
+
+66
+00:06:01,180 --> 00:06:06,003
+döngüyü veya belirli sayıda
+
+67
+00:06:06,003 --> 00:06:08,916
+işlemi desteklemek için oluşturulmuş olma ihtimali yüksektir,
+
+68
+00:06:08,916 --> 00:06:13,501
+hatta varsayılan sayıda müşteri veya müşteri veya kullanıcı olarak.
+
+69
+00:06:13,501 --> 00:06:18,561
+Ve bir süre boyunca, basitçe
+
+70
+00:06:18,561 --> 00:06:23,621
+bu süreç gerçekten aşırı kullanılmış olabilir veya
+
+71
+00:06:23,621 --> 00:06:28,911
+döngü sayısı, işlemlerin
+
+72
+00:06:28,911 --> 00:06:33,860
+başarılı bir şekilde yürütülmeye devam etme yeteneğini aşıyor olabilir.
+
+73
+00:06:33,860 --> 00:06:38,251
+Bu nedenle, bir çözümün veya
+
+74
+00:06:38,251 --> 00:06:40,408
+belirli bir çözüm yolunun dahil edilmesini önermek istemiyoruz.
+
+75
+00:06:40,408 --> 00:06:44,430
+Bunun içinde ayrıca döngüsel akıl yürütme veya
+
+76
+00:06:44,430 --> 00:06:49,370
+argümantasyondan veya bir çözümün ima edilmesinden kaçınmak istiyoruz.
+
+77
+00:06:49,370 --> 00:06:53,858
+Sorunun robotik
+
+78
+00:06:53,858 --> 00:06:58,244
+süreç otomasyonunun uygulanmamış olması olduğunu söylemek istemiyoruz.
+
+79
+00:06:58,244 --> 00:07:03,075
+Bugün analiz edebileceğimiz süreçlere geri dönüyoruz, eğer
+
+80
+00:07:03,075 --> 00:07:07,821
+10 yıl önce ayağa kalkmışlarsa, çok az
+
+81
+00:07:07,821 --> 00:07:11,297
+insanın bu teknolojiden haberdar olma ihtimali yüksek.
+
+82
+00:07:11,297 --> 00:07:14,788
+Sonuç olarak, süreç var ve o
+
+83
+00:07:24,282 --> 00:07:27,794
+noktada hedefleri, hedefleri ve sorunların ve fırsatların ele alınmasını desteklemek için süreç var oldu.
+
+84
+00:07:27,794 --> 00:07:32,754
+Bu nedenle, sorunun
+
+85
+00:07:32,754 --> 00:07:34,260
+uygulanmış bir RPA çözümümüz olmaması olduğunu belirtmek istemiyoruz.
+
+86
+00:07:34,260 --> 00:07:39,647
+Mevcut sürecin tam olarak nasıl
+
+87
+00:07:39,647 --> 00:07:46,557
+işlediği konusunda net olmamız gerekir. Bir RPA çözümü, karşılaşılan temel sorunları ele alabilir.
+
+88
+00:07:48,327 --> 00:07:51,560
+Artık
+
+89
+00:07:51,560 --> 00:07:56,495
+bir sorun ve fırsat ifadesinin nasıl oluşturulacağına dair sözdizimi sağlandığına göre,
+
+90
+00:07:56,495 --> 00:08:01,752
+şimdi taslak hazırlarken izlememiz gereken gerçek adımları değerlendirmemiz önemlidir.
+
+91
+00:08:01,752 --> 00:08:08,380
+Sözdizimi deyimlerinin en iyi uygulamaları aşağıdaki adımlarda tanımlanabilir.
+
+92
+00:08:08,380 --> 00:08:13,379
+Bir numara,
+
+93
+00:08:13,379 --> 00:08:15,836
+sorunu kimin için çözmeye çalıştığımızı anladığımızdan emin olmak için.
+
+94
+00:08:15,836 --> 00:08:21,385
+Her zaman paydaş kimliğini ve
+
+95
+00:08:21,385 --> 00:08:24,494
+ardından bu paydaşların analizini yaparak başlamak isteriz.
+
+96
+00:08:24,494 --> 00:08:28,441
+Kim olduklarını, ne yaptıklarını,
+
+97
+00:08:28,441 --> 00:08:32,496
+neden yaptıklarını, ne zaman yaptıklarını ve nasıl yaptıklarını anlayın.
+
+98
+00:08:32,496 --> 00:08:37,500
+Neler olduğunu ve
+
+99
+00:08:37,500 --> 00:08:40,328
+tanımlanan sorunların kimler veya
+
+100
+00:08:40,328 --> 00:08:45,780
+potansiyel fırsatların kimler üzerinde en büyük etkiye sahip olduğunu açıkça tanımlamak çok önemlidir.
+
+101
+00:08:45,780 --> 00:08:50,759
+İkincisi, bu
+
+102
+00:08:50,759 --> 00:08:55,382
+paydaşların yaşadığı mevcut durumu tam olarak analiz etmek istiyoruz.
+
+103
+00:08:55,382 --> 00:09:01,037
+Bunu, keşif
+
+104
+00:09:01,037 --> 00:09:05,130
+sürecimiz aracılığıyla yakalamış, topladığımız veya analiz edebileceğimiz birçok girdi türünü değerlendirerek yapıyoruz.
+
+105
+00:09:05,130 --> 00:09:09,731
+Birisi bu süreci nasıl etkileşimde bulunur veya yürütür?
+
+106
+00:09:09,731 --> 00:09:14,730
+Birisi sistemlerle veya arayüzlerle nasıl etkileşime girer?
+
+107
+00:09:14,730 --> 00:09:18,715
+Birisi kurallara ve
+
+108
+00:09:18,715 --> 00:09:24,362
+standartlara uyulduğundan ve
+
+109
+00:09:24,362 --> 00:09:29,464
+paydaşların mevcut durum sürecinden hangi kritik bilgilere ihtiyaç duyduğundan nasıl emin olur?.
+
+110
+00:09:29,464 --> 00:09:33,214
+Mevcut durum konusunda net
+
+111
+00:09:33,214 --> 00:09:38,840
+olduğumuzda, daha sonra bu
+
+112
+00:09:38,840 --> 00:09:44,269
+sorunların ve/veya fırsatların tam olarak nerede olduğunu belirlemek için bu sürecin o bölümünü yeniden işleriz.
+
+113
+00:09:44,269 --> 00:09:50,486
+Tüm sürecin kendisinin sorun olmaması için iyi bir şans var.
+
+114
+00:09:50,486 --> 00:09:55,475
+Çoğu zaman,
+
+115
+00:09:55,475 --> 00:10:00,572
+sürecin belirli bir bölümünde var olan ve
+
+116
+00:10:00,572 --> 00:10:05,237
+daha sonra bu
+
+117
+00:10:05,237 --> 00:10:09,809
+sorunun kendisinin ortaya çıkabileceği yerin aşağısında önemli etkilere neden olabilecek artan sorunlar olabileceğini görürüz.
+
+118
+00:10:09,809 --> 00:10:17,046
+Bu yüzden bizim işimiz, bu belirli ağrı noktalarının nerede olabileceğini belirlemektir.
+
+119
+00:10:17,046 --> 00:10:18,611
+Ve oradan,
+
+120
+00:10:23,952 --> 00:10:29,495
+karşılaşılan sorunlara katkıda bulunan tüm potansiyel faktörlerin neler olduğunu belirlemek için kök neden analizi yapın ve uygulayın.
+
+121
+00:10:31,365 --> 00:10:33,891
+Bu kök neden analizini
+
+122
+00:10:33,891 --> 00:10:37,722
+yaptığımızda, bu sorunları ve fırsatları doğrulamak istiyoruz.
+
+123
+00:10:37,722 --> 00:10:42,427
+Bunu paydaşlarımızla sosyalleştirebilmek istiyoruz.
+
+124
+00:10:42,427 --> 00:10:47,459
+Bu bilgileri konu
+
+125
+00:10:47,459 --> 00:10:53,194
+uzmanlarımızla ve süreçleri daha eksiksiz ve tam olarak anlayabilecek kişilerle doğrulayabilmemiz gerekir.
+
+126
+00:10:53,194 --> 00:10:59,483
+Sistemler ve kullanıcı arayüzleri, standartları, kuralları ve yönetmelikleri ve
+
+127
+00:10:59,483 --> 00:11:05,982
+yönetmeye çalıştığımız bilgilerin önemini anlayanlar.
+
+128
+00:11:05,982 --> 00:11:11,245
+Bu sorunlar ve fırsatlar doğrulandıktan
+
+129
+00:11:11,245 --> 00:11:17,214
+sonra, taslak beyanlar oluşturabilir ve
+
+130
+00:11:17,214 --> 00:11:20,668
+bunları bir kez daha sosyalleştirebilir ve onay alana kadar iyileştirebiliriz.
+
+131
+00:11:23,059 --> 00:11:27,486
+Bizim için çok önemli olan bu onaylanmış sorun ve fırsat ifadeleridir çünkü
+
+132
+00:11:27,486 --> 00:11:32,279
+bu girişimin çözmek için çalışacağı diğer her şey.
+
+133
+00:11:32,279 --> 00:11:39,676
+Ve adres bu sorunlara ve fırsat ifadelerine geri dönmek zorunda kalacak.
+
+134
+00:11:39,676 --> 00:11:45,172
+Dediğim gibi, bunlar muhtemelen
+
+135
+00:11:45,172 --> 00:11:52,236
+tanımlamamız gereken en önemli gereksinim türlerinden biridir çünkü yaptığımız diğer her şey yaratılmıştır.
+
+136
+00:11:52,236 --> 00:11:56,560
+Gereksinimler ve
+
+137
+00:11:56,560 --> 00:12:01,918
+spesifikasyonlar perspektifinden ürettiğimiz diğer her şey,
+
+138
+00:12:01,918 --> 00:12:05,961
+şimdi taslak hazırlaması zaman alan sorunları ve fırsatları fark etmemize yardımcı oluyor.
+
+139
+00:12:05,961 --> 00:12:10,318
+Bu nedenle, çözmeye çalıştığımız şeyi anlamadaki netlik, bu girişimde
+
+140
+00:12:10,318 --> 00:12:15,365
+ilerleyen başarımızı tanımlamada çok önemlidir..
+
+141
+00:12:28,127 --> 00:12:34,047
+Karşılaşabileceğimiz sorunlara ve fırsatlara katkıda bulunan temel neden analizini tam olarak anlamamızı sağlamak için uygulayabileceğimiz bir dizi kritik teknik vardır.
+
+142
+00:12:34,047 --> 00:12:37,983
+Okuduğum gibi kök neden analizi,
+
+143
+00:12:37,983 --> 00:12:43,272
+çözmemiz gereken sorunların altında yatan nedenleri belirlemek ve değerlendirmek için kullanılır.
+
+144
+00:12:43,272 --> 00:12:47,805
+Kök neden analizi, iş
+
+145
+00:12:47,805 --> 00:12:51,248
+analistine sorun ve fırsat beyanlarımızı tanımlamada yardımcı olacak teknikleri sağlar ve tanımlar.
+
+146
+00:12:51,248 --> 00:12:57,286
+Ve kök neden analizi gerçekten aşağıdaki perspektif türleri için kullanılır ve keşfetmek için
+
+147
+00:12:57,286 --> 00:13:01,762
+zaman ayıracağımız tekniklerden yararlanır.
+
+148
+00:13:01,762 --> 00:13:06,131
+Kök neden analizini reaktif veya proaktif olarak yapabiliriz.
+
+149
+00:13:06,131 --> 00:13:10,725
+Reaktif analiz, düzeltici bir eylem
+
+150
+00:13:10,725 --> 00:13:14,456
+arayışında olabileceğimiz ortaya çıkan bir sorunun temel nedenlerini belirlemek anlamına gelir.
+
+151
+00:13:14,456 --> 00:13:18,446
+Proaktif analiz genellikle
+
+152
+00:13:18,446 --> 00:13:22,626
+önleyici eylem için potansiyel sorunlu alanların belirlenmesi anlamına gelir.
+
+153
+00:13:22,626 --> 00:13:27,362
+Bunlar genellikle fırsat olarak ifade edilir.
+
+154
+00:13:27,362 --> 00:13:31,622
+Önümüzdeki slaytlarda keşfetmek istediğimiz kritik teknikler,
+
+155
+00:13:31,622 --> 00:13:34,548
+soru katmanlamaya odaklanmayı içerecektir.
+
+156
+00:13:34,548 --> 00:13:39,518
+Kime, ne,
+
+157
+00:13:39,518 --> 00:13:41,811
+neden, nerede, ne zaman, nasıl ve
+
+158
+00:13:41,811 --> 00:13:47,026
+sonra bu ön soruları sormaktan nasıl daha derine inileceğini anlama sorularını eleştirel olarak nasıl yapılandıracağınızı anlamak.
+
+159
+00:13:47,026 --> 00:13:50,834
+Mevcut durum analizi ve mevcut durum analizi yapılırken.
+
+160
+00:13:50,834 --> 00:13:54,369
+Bu sadece faaliyetleri ve
+
+161
+00:13:54,369 --> 00:13:58,841
+görevleri tüm paydaşlar tarafından anlaşılabilir bir formatta haritalamak anlamına gelmez.
+
+162
+00:13:58,841 --> 00:14:03,307
+Ama aynı zamanda,
+
+163
+00:14:08,159 --> 00:14:12,099
+mevcut durumumuzda yer alan kritik faaliyetlerin her biri hakkında daha derin bir anlayış yürüten aktivite analizini gerçekleştirmek için zaman ayırmak anlamına gelir., nasıl çalışıyorlar?
+
+164
+00:14:12,099 --> 00:14:12,964
+Onları kim destekliyor?
+
+165
+00:14:12,964 --> 00:14:13,956
+Girdiler nelerdir?
+
+166
+00:14:13,956 --> 00:14:15,442
+Çıktılar nelerdir?
+
+167
+00:14:15,442 --> 00:14:19,713
+Yapıyı yönlendirmeye yardımcı olacak
+
+168
+00:14:19,713 --> 00:14:23,912
+unsurlar nelerdir ve bu faaliyetleri desteklemeye yardımcı olan varlıklar nelerdir?
+
+169
+00:14:23,912 --> 00:14:28,561
+Ayrıca,
+
+170
+00:14:28,561 --> 00:14:32,722
+tüm süreç döngüsünün ne kadar sürebileceğini anlamak için döngü süresini anlamak için analiz yapabiliriz.
+
+171
+00:14:37,363 --> 00:14:40,529
+Bu sürecin her kritik faaliyetinin ne kadar sürebileceğini açıkça tanımlamanın yanı sıra.
+
+172
+00:14:40,529 --> 00:14:43,686
+Ayrıca değer analizini açıklamak istiyoruz ve
+
+173
+00:14:43,686 --> 00:14:48,285
+değer analizi,
+
+174
+00:14:48,285 --> 00:14:53,983
+keşfedebileceğimiz kritik görevlerin her biriyle ilişkili ölçü ve değeri anlamamıza ve koymamıza yardımcı olacaktır..
+
+175
+00:14:53,983 --> 00:14:58,647
+Keşifte öğrendiğimiz gibi SWOT analizi,
+
+176
+00:14:58,647 --> 00:15:03,072
+üzerinde hassaslaştırmaya ve uygulamaya devam edebileceğimiz başka bir harika tekniktir.
+
+177
+00:15:08,041 --> 00:15:12,664
+Sorun ve fırsat beyanlarımızda konuşmaya çalıştığımız temel neden sorunlarını anladığımız için.
+
+178
+00:15:12,664 --> 00:15:17,114
+Spesifik kök neden analizi teknikleri, beş bilge ve
+
+179
+00:15:17,114 --> 00:15:18,788
+balık kılçığı diyagramını içerebilir.
+
+180
+00:15:18,788 --> 00:15:24,245
+Ve hatta altı düşünme şapkası bile,
+
+181
+00:15:24,245 --> 00:15:30,060
+kolaylaştırıcılar olarak paydaşlarımızdan farklı bakış açıları takmalarını veya durumu çeşitli perspektiflerden
+
+182
+00:15:30,060 --> 00:15:34,191
+analiz etmelerini istememizi sağlayan başka bir tekniktir.
+
+183
+00:15:34,191 --> 00:15:38,580
+Altı düşünme şapkası,
+
+184
+00:15:38,580 --> 00:15:43,713
+bir durumu temel alarak değerlendirebileceği altı farklı perspektifi temsil eder..
+
+185
+00:15:45,294 --> 00:15:49,350
+Genel olarak,
+
+186
+00:15:49,350 --> 00:15:53,664
+bir kök neden analizi tekniği sunarken en iyi uygulamayı uyguladığımızdan emin olmak istiyoruz.
+
+187
+00:15:53,664 --> 00:15:57,853
+Genellikle kök neden analizi tekniği aşağıdaki
+
+188
+00:15:57,853 --> 00:15:59,170
+kritik faaliyetlerden oluşur. Ele
+
+189
+00:16:03,394 --> 00:16:05,857
+alınacak sorunları açıklayan bir problem ifadesi tanımı tanımlamamız gerekiyor.
+
+190
+00:16:05,857 --> 00:16:11,334
+Etkinin doğası,
+
+191
+00:16:11,334 --> 00:16:15,029
+büyüklüğü, yeri ve zamanlaması ile ilgili veri toplama işlemini gerçekleştirdiğimizden emin olmamız gerekir.
+
+192
+00:16:15,029 --> 00:16:22,101
+Nedeni tanımlamaya, etki kalıplarını
+
+193
+00:16:22,101 --> 00:16:30,400
+araştırmaya ihtiyacımız var ve daha sonra potansiyel düzeltici önlemleri tanımlarken eylem tanımlaması yapmamız gerekiyor.
+
+194
+00:16:30,400 --> 00:16:33,919
+Hızlı bir şekilde konuşacağımız ve
+
+195
+00:16:33,919 --> 00:16:38,749
+tekniklere odaklandığımız BABOK 10 bölümünde de atıfta bulunulan tekniklerden bazıları aşağıdakilerden
+
+196
+00:16:38,749 --> 00:16:41,730
+bazılarını içerecektir.
+
+197
+00:16:47,530 --> 00:16:50,880
+Balık kılçığı diyagramı, Ishikawa veya neden ve sonuç diyagramı olarak bilinir.
+
+198
+00:16:50,880 --> 00:16:55,844
+Ve bu, bir sorunun potansiyel nedenlerini belirlemek ve düzenlemek için kullanılır.
+
+199
+00:16:55,844 --> 00:16:59,796
+Sorunun nedenine odaklanmaya yardımcı olur ve
+
+200
+00:16:59,796 --> 00:17:05,648
+olası neden-sonuç ilişkilerini gösteren bir harita görevi görür.
+
+201
+00:17:05,648 --> 00:17:08,225
+Bir neden ve sonuç diyagramı oluşturmak için,
+
+202
+00:17:08,225 --> 00:17:13,553
+bu slaytta özetlenen adımları izlemeniz önerilir.
+
+203
+00:17:13,553 --> 00:17:17,803
+Adımlar ayrıca BABOK, bölüm 10'da tanımlanmıştır.
+
+204
+00:17:25,751 --> 00:17:30,330
+Kök neden analizinin yapılmasında kritik öneme sahip bir başka teknik de beş neden analizini içerir.
+
+205
+00:17:30,330 --> 00:17:35,145
+Beş neden tekniği,
+
+206
+00:17:39,308 --> 00:17:41,936
+altta yatan bir sorunun doğasını ve nedenlerini keşfetmek için kullandığımız bir dizi soruyu sormamıza izin veren bir yaklaşımı temsil eder veya bir yaklaşımdır.
+
+207
+00:17:41,936 --> 00:17:44,866
+Çözmeye
+
+208
+00:17:44,866 --> 00:17:48,755
+çalıştığımız sorunun temel nedenine ulaşmak için defalarca sorular sorulur.
+
+209
+00:17:48,755 --> 00:17:54,538
+Beş neden tekniği muhtemelen sorunları
+
+210
+00:17:54,538 --> 00:17:57,692
+anlamamız gereken en basit kolaylaştırma tekniklerinden ve araçlarından biridir.
+
+211
+00:17:57,692 --> 00:18:03,472
+Özellikle,
+
+212
+00:18:03,472 --> 00:18:08,660
+görüşme yoluyla veya toplantılar veya kolaylaştırma atölyeleri aracılığıyla belirli paydaşlarla etkileşim kurma fırsatımız olduğunda.
+
+213
+00:18:08,660 --> 00:18:13,181
+Beş neden tekniği olarak adlandırılır çünkü çoğu zaman
+
+214
+00:18:13,181 --> 00:18:18,119
+bir sorunun temel nedenine gerçekten ulaşmak için bu kadar çok şey gerekir.
+
+215
+00:18:23,123 --> 00:18:28,030
+Uygulamada ve yürütmede bu slaytta açıklanan adımları izlediğinizden emin olun, beş neden analizi yapıldı.
+
+216
+00:18:28,030 --> 00:18:33,014
+Sorunla başlayın, neden birinin, bir paydaşın veya
+
+217
+00:18:33,014 --> 00:18:38,796
+KOBİ'nin bunun bir sorun olduğuna inandığını ve bilgilerini yakalayabileceğini sorun.
+
+218
+00:18:38,796 --> 00:18:46,140
+Ve sonra tekrar tekrar sorun ve bu ilk fikrin altındaki fikirleri yakalamaya devam edin.
+
+219
+00:18:52,029 --> 00:18:58,988
+Sorunun asıl temel nedeni dahil olan herkes için daha net bir şekilde ortaya çıkana kadar bu sürece devam etmek istiyorsunuz.
+
+220
+00:18:58,988 --> 00:19:04,492
+Keşif
+
+221
+00:19:04,492 --> 00:19:10,008
+süreci boyunca zaten tanıttığımız kritik bir teknik, mevcut durum sürecini anlamak ve analiz etmektir.
+
+222
+00:19:10,008 --> 00:19:15,803
+Okuduğu gibi, mevcut durumun analizi,
+
+223
+00:19:15,803 --> 00:19:19,259
+verimliliği ve etkinliği için bir süreci değerlendirir,
+
+224
+00:19:19,259 --> 00:19:25,068
+değişim fırsatlarını belirleme yeteneğinin yanı sıra.
+
+225
+00:19:29,980 --> 00:19:34,996
+Kritik süreç iyileştirme yöntemlerini tanımlamaya yönelik çalışmaya çalışırken mevcut durum süreç analizinden yararlanma eğilimindeyiz.
+
+226
+00:19:34,996 --> 00:19:39,986
+Bunlar,
+
+227
+00:19:47,873 --> 00:19:51,687
+süreç ve durum yoluyla nasıl ve neyin gerçekleştiğini belirlemede süreçleri simüle etmek için istatistiksel analiz ve kontrol yürüten değer akışı haritalamanın tanımını içerebilir.
+
+228
+00:19:51,687 --> 00:19:56,994
+Kıyaslamada,
+
+229
+00:19:56,994 --> 00:20:01,838
+rakiplerle veya bir endüstri veya sektörde hangi en iyi uygulamaların mevcut olabileceğini açıkça tanımlamak için çalışırken.
+
+230
+00:20:01,838 --> 00:20:06,406
+Ve süreç standart çerçevelerinin oluşturulmasında.
+
+231
+00:20:08,761 --> 00:20:14,568
+Genel olarak, mevcut durum süreç analizini
+
+232
+00:20:14,568 --> 00:20:21,248
+yaptığımızda, neler olabileceğini,
+
+233
+00:20:21,248 --> 00:20:28,169
+nasıl gerçekleştiğini ve mevcut durum sürecine kimlerin dahil olduğunu değerlendirmek için zaman ayırdığımızdan emin olmak isteriz.
+
+234
+00:20:28,169 --> 00:20:32,759
+Aşağıdakileri elde etmek için mevcut durum analizini kullanma eğilimindeyiz.
+
+235
+00:20:32,759 --> 00:20:37,328
+Süreçteki boşlukların belirlenmesine yardımcı olmak ve
+
+236
+00:20:37,328 --> 00:20:38,991
+belirli iyileştirme alanları belirlemek.
+
+237
+00:20:38,991 --> 00:20:43,995
+Boşlukların ve iyileştirme alanlarının temel nedenlerini belirlemek.
+
+238
+00:20:43,995 --> 00:20:48,561
+Olayların neden olduğu gibi olabileceğini ve
+
+239
+00:20:48,561 --> 00:20:54,760
+neden bir süreç boyunca kusurların olduğunu fark edebiliriz.
+
+240
+00:20:54,760 --> 00:20:59,692
+Bekleme olduğunu, gerçekleştiğini veya
+
+241
+00:20:59,692 --> 00:21:05,060
+sürece dahil olan,
+
+242
+00:21:05,060 --> 00:21:10,337
+becerilerini tam olarak kullanamayan, yeterince kullanılmayan veya
+
+243
+00:21:10,337 --> 00:21:16,160
+basitçe yapmaları gereken görevleri yerine getirmeyen bireylere, paydaşlarımıza veya bireylere sahip olabileceğimizi.
+
+244
+00:21:16,160 --> 00:21:20,083
+Ayrıca
+
+245
+00:21:20,083 --> 00:21:22,960
+seçenekler ve alternatif çözümler üretmek ve değerlendirmek için mevcut durum sürecini değerlendirmek istiyoruz.
+
+246
+00:21:27,454 --> 00:21:32,351
+Bu sürecin potansiyel olarak nasıl ve nerede geliştirilebileceği konusunda farklı bakış açılarını değerlendirmek ve görmek istiyoruz.

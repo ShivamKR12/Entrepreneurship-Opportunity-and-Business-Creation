@@ -1,0 +1,35 @@
+1
+00:00:00,340 --> 00:00:04,990
+Problemin həll proseslərinin ilk addımı problemi kimi müəyyən etməkdir
+
+2
+00:00:04,990 --> 00:00:06,574
+mümkün qədər dəqiq.
+
+3
+00:00:06,574 --> 00:00:09,941
+Kim, nə vaxt, harada və nə suallarına cavab verərək,
+
+4
+00:00:09,941 --> 00:00:12,940
+vəziyyəti daha yaxşı başa düşəcəksiniz.
+
+5
+00:00:12,940 --> 00:00:15,969
+Bu, başlamaq agil prinsipi ilə üst-üstə düşür,
+
+6
+00:00:15,969 --> 00:00:18,942
+problemi həll etməyə çalışmazdan əvvəl onun üzərində aydınlıq əldə etmək.
+
+7
+00:00:18,942 --> 00:00:22,080
+Sonra cari vəziyyəti nəzərə almalısınız və
+
+8
+00:00:22,080 --> 00:00:25,800
+Daha arzuolunan vəziyyətdən necə fərqləndiyini qiymətləndirin.
+
+9
+00:00:25,800 --> 00:00:29,761
+Başlamaq üçün problemin qısa təsvirini hazırlamalısınız.

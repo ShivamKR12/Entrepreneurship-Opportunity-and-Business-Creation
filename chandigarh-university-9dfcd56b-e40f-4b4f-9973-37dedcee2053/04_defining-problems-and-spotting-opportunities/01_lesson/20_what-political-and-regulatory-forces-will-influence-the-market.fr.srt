@@ -1,0 +1,531 @@
+1
+00:00:01,020 --> 00:00:05,258
+Lorsque nous examinons les forces politiques et réglementaires, nous constatons qu'elles peuvent soit constituer
+
+2
+00:00:05,258 --> 00:00:08,851
+un obstacle, soit présenter des opportunités pour nous en tant qu'entrepreneurs.
+
+3
+00:00:08,851 --> 00:00:12,552
+Nous allons donc examiner ces deux forces dans le contexte des
+
+4
+00:00:12,552 --> 00:00:16,373
+changements macroéconomiques et réfléchir à la manière dont nous pouvons les utiliser à notre avantage dans la création, le
+
+5
+00:00:16,373 --> 00:00:18,360
+lancement et la croissance de nos nouvelles entreprises.
+
+6
+00:00:20,210 --> 00:00:24,105
+Lorsque nous examinons les aspects politiques et réglementaires, cela complétera notre discussion sur
+
+7
+00:00:24,105 --> 00:00:27,669
+l'élément de changement macroéconomique du Canvas d'analyse des opportunités.
+
+8
+00:00:29,420 --> 00:00:33,498
+Pour définir ces termes, nous parlons ici de facteurs
+
+9
+00:00:33,498 --> 00:00:38,099
+liés à la manière dont le gouvernement, qu'il s'agisse du droit local, étatique, fédéral ou
+
+10
+00:00:38,099 --> 00:00:42,800
+même d'une certaine mesure du droit international, peut influencer les économies ou les industries.
+
+11
+00:00:43,890 --> 00:00:48,420
+Les exemples incluent la politique fiscale et la politique fiscale,
+
+12
+00:00:48,420 --> 00:00:52,126
+diverses lois concernant le droit des affaires, le droit du travail et les lois environnementales.
+
+13
+00:00:52,126 --> 00:00:56,515
+C'est l'une de ces choses comme les droits de douane et la stabilité ou
+
+14
+00:00:56,515 --> 00:00:57,449
+l'instabilité politiques. Le
+
+15
+00:00:57,449 --> 00:01:00,710
+financement participatif est un exemple de ces lois.
+
+16
+00:01:00,710 --> 00:01:03,914
+Et c'est quelque chose qui attire beaucoup d'attention aux États-Unis, en Europe et dans
+
+17
+00:01:03,914 --> 00:01:04,758
+d'autres régions également.
+
+18
+00:01:04,758 --> 00:01:08,840
+Vous connaissez peut-être des termes tels que le financement participatif qui sont parfois
+
+19
+00:01:08,840 --> 00:01:12,175
+interprétés et appliqués à Kickstarter et Indiegogo et à
+
+20
+00:01:12,175 --> 00:01:15,589
+d'autres plateformes qui ne constituent pas vraiment un investissement dans la nature.
+
+21
+00:01:16,660 --> 00:01:18,670
+Ce qui se passe avec Kickstarter, si vous ne le connaissez pas,
+
+22
+00:01:18,670 --> 00:01:22,090
+c'est que vous pouvez acheter un produit à l'avance.
+
+23
+00:01:22,090 --> 00:01:25,830
+Les entreprises s'engagent dans l'avant-vente, ce qui signifie qu'elles vont vendre un produit.
+
+24
+00:01:25,830 --> 00:01:30,070
+Et cela peut leur prendre trois ou six mois pour livrer ce produit.
+
+25
+00:01:30,070 --> 00:01:34,146
+Ils peuvent vous accorder, en tant qu'acheteur, une petite réduction pour
+
+26
+00:01:34,146 --> 00:01:38,420
+vous inciter à être patient lors de cette livraison et ils peuvent avoir besoin du financement que vous
+
+27
+00:01:38,420 --> 00:01:41,761
+leur avez apporté pour créer un produit et le livrer.
+
+28
+00:01:41,761 --> 00:01:44,784
+Ce dont nous parlons avec le financement participatif est un peu différent.
+
+29
+00:01:44,784 --> 00:01:47,780
+Nous parlons d'investissement dans ce contexte.
+
+30
+00:01:47,780 --> 00:01:52,160
+Et ce que nous entendons par investissement est différent de l'achat d'un produit ou de la
+
+31
+00:01:52,160 --> 00:01:56,520
+contribution à un produit et de la réception d'un cadeau de remerciement, tel qu'un t-shirt ou un mug.
+
+32
+00:01:56,520 --> 00:01:59,675
+Ce que nous entendons par investissement, c'est que vous avez reçu des capitaux propres
+
+33
+00:01:59,675 --> 00:02:03,050
+, des actions, la propriété de cette société, si vous voulez investir de l'argent.
+
+34
+00:02:04,300 --> 00:02:08,940
+Ce qui rend les choses un peu différentes, c'est que dans la plupart des pays
+
+35
+00:02:08,940 --> 00:02:12,990
+, il est illégal de se connecter en ligne et d'essayer de collecter des fonds auprès d'investisseurs individuels.
+
+36
+00:02:12,990 --> 00:02:17,570
+À moins que vous ne disposiez de l'approbation appropriée et de la certification appropriée délivrée
+
+37
+00:02:17,570 --> 00:02:21,301
+par des organisations, des organisations fédérales, dans la plupart des cas,
+
+38
+00:02:21,301 --> 00:02:25,750
+comme la SEC aux États-Unis, et ses homologues dans d'autres régions du monde également.
+
+39
+00:02:26,820 --> 00:02:30,100
+Ce que nous faisons dans cet espace, c'est qu'il y a des réflexions sur la
+
+40
+00:02:30,100 --> 00:02:34,860
+manière de faire évoluer cela, de l'étendre et d'aller au-delà des investisseurs qualifiés ?
+
+41
+00:02:34,860 --> 00:02:38,160
+Ce qu'est un investisseur qualifié, c'est une personne dont la valeur nette est supérieure à
+
+42
+00:02:38,160 --> 00:02:43,240
+1 million de dollars, en dehors de la valeur nette de sa résidence principale.
+
+43
+00:02:43,240 --> 00:02:47,668
+Ou quelqu'un qui a un revenu annuel supérieur à 200 000 dollars pendant
+
+44
+00:02:47,668 --> 00:02:51,871
+deux années consécutives et ce sont les termes en vigueur aux États-Unis.
+
+45
+00:02:51,871 --> 00:02:57,680
+Ce que nous voyons avec la loi sur l'emploi de 2012, ce sont leurs idées sur la modification de ces lois.
+
+46
+00:02:58,770 --> 00:03:01,430
+Certaines lois commencent déjà à entrer en vigueur,
+
+47
+00:03:01,430 --> 00:03:06,240
+notamment en ce qui concerne le nombre de personnes pouvant participer au financement d'une start-up, en
+
+48
+00:03:06,240 --> 00:03:08,678
+faisant passer ce montant de 500 à 2 000 dollars.
+
+49
+00:03:08,678 --> 00:03:11,810
+Mais l'essentiel est de lever l'interdiction générale de sollicitation imposée
+
+50
+00:03:11,810 --> 00:03:13,720
+aux investisseurs qualifiés.
+
+51
+00:03:13,720 --> 00:03:19,010
+Cela signifie que si cela est adopté, vous et moi, en tant qu'individus,
+
+52
+00:03:19,010 --> 00:03:23,230
+même si nous n'avons pas un patrimoine net élevé, même si nous avons un faible revenu et même si nous ne sommes pas
+
+53
+00:03:23,230 --> 00:03:30,020
+millionnaires, pouvons aller en ligne sur un site tel que Kickstarter et investir dans des startups.
+
+54
+00:03:30,020 --> 00:03:33,735
+Et nous pourrons peut-être acheter un petit pourcentage de cette start-up.
+
+55
+00:03:33,735 --> 00:03:39,710
+Peut-être un demi-pour cent, peut-être un dixième de 1 %, pour quelques 100$.
+
+56
+00:03:41,490 --> 00:03:46,720
+Ce que nous voyons ici, c'est que cela permet à ce financement participatif en capital de prendre forme.
+
+57
+00:03:46,720 --> 00:03:50,674
+Et cela est perçu comme susceptible de changer la donne sur le marché s'il se répand.
+
+58
+00:03:50,674 --> 00:03:55,145
+Aujourd'hui, ce que nous voyons actuellement sur le marché, ce sont des entreprises comme CircleUp et
+
+59
+00:03:55,145 --> 00:03:59,472
+d'autres qui offrent aux investisseurs qualifiés, aux
+
+60
+00:03:59,472 --> 00:04:04,130
+particuliers les plus fortunés, des opportunités d'investir dans des entrepreneurs.
+
+61
+00:04:04,130 --> 00:04:07,833
+Ainsi, pour cette plateforme, en tant qu'investisseur, je peux continuer et
+
+62
+00:04:07,833 --> 00:04:11,548
+identifier les entreprises qui cherchent à lever des fonds.
+
+63
+00:04:11,548 --> 00:04:14,776
+Et je peux en apprendre un peu plus sur l'entreprise et sa technologie, sur
+
+64
+00:04:14,776 --> 00:04:17,890
+son succès et sur ses ambitions.
+
+65
+00:04:17,890 --> 00:04:22,010
+Et je peux choisir de prendre contact, de m'inscrire en tant qu'investisseur et de
+
+66
+00:04:22,010 --> 00:04:24,290
+certifier que je suis accrédité.
+
+67
+00:04:25,300 --> 00:04:30,580
+En tant qu'entrepreneur, je peux utiliser CircleUp pour présenter mon opportunité,
+
+68
+00:04:30,580 --> 00:04:35,870
+créer un profil pour mon entreprise et donner des indications sur notre situation,
+
+69
+00:04:35,870 --> 00:04:39,072
+ce que nous aimerions faire et les raisons pour lesquelles nous avons besoin d'argent.
+
+70
+00:04:39,072 --> 00:04:43,280
+Ainsi, avec CircleUp, c'est une plateforme qui met en relation ces investisseurs
+
+71
+00:04:43,280 --> 00:04:47,420
+qualifiés, fortunés, avec ces entrepreneurs.
+
+72
+00:04:47,420 --> 00:04:49,480
+Donc, si le projet de loi prend forme et
+
+73
+00:04:49,480 --> 00:04:54,740
+si nous parvenons à modifier la définition d'un investisseur et à
+
+74
+00:04:54,740 --> 00:05:00,590
+permettre aux particuliers fortunés de participer, il
+
+75
+00:05:00,590 --> 00:05:06,050
+augmentera naturellement le pool de capital qui sera disponible pour ces entrepreneurs.
+
+76
+00:05:08,020 --> 00:05:10,970
+Lorsque nous examinons ce concept de financement participatif en capital et de la
+
+77
+00:05:10,970 --> 00:05:16,510
+capacité à réduire les obstacles auxquels se heurtent les investisseurs et à permettre aux
+
+78
+00:05:16,510 --> 00:05:20,420
+particuliers à faible valeur nette de participer aux sociétés de financement, nous constatons un
+
+79
+00:05:20,420 --> 00:05:25,550
+certain scepticisme, un certain cynisme et une certaine inquiétude à l'égard de cet espace.
+
+80
+00:05:26,590 --> 00:05:27,910
+L'élément principal est de savoir
+
+81
+00:05:27,910 --> 00:05:31,090
+comment empêcher les entrepreneurs de collecter des fonds de manière frauduleuse ?
+
+82
+00:05:32,330 --> 00:05:36,500
+Qu'est-ce qui peut empêcher quelqu'un de faire de fausses déclarations et de collecter
+
+83
+00:05:36,500 --> 00:05:42,400
+de l'argent auprès de personnes qui n'ont aucun désir ou attente réels d'utiliser cet argent comme prévu ?
+
+84
+00:05:42,400 --> 00:05:45,440
+Les personnes qui s'
+
+85
+00:05:45,440 --> 00:05:48,560
+y opposent s'inquiètent donc de la protection des consommateurs et de
+
+86
+00:05:48,560 --> 00:05:54,260
+la protection des personnes qui seront utilisées pour financer ces quelques entreprises.
+
+87
+00:05:54,260 --> 00:05:56,241
+Aujourd'hui, ce qui se passe en Europe et dans
+
+88
+00:05:56,241 --> 00:05:59,567
+d'autres régions, c'est qu'il existe divers examens,
+
+89
+00:05:59,567 --> 00:06:04,322
+certifications ou qualifications qui ne sont pas à la hauteur de la valeur d'un individu.
+
+90
+00:06:04,322 --> 00:06:07,807
+Mais cela leur donne un peu de lumière, de compréhension ou d'
+
+91
+00:06:07,807 --> 00:06:10,504
+éducation quant aux risques qu'ils prennent.
+
+92
+00:06:10,504 --> 00:06:15,400
+Et les personnes qui obtiennent ces certifications ou possèdent ces qualifications
+
+93
+00:06:15,400 --> 00:06:20,296
+peuvent investir dans des startups même si elles ne répondent pas aux critères de valeur nette
+
+94
+00:06:20,296 --> 00:06:22,490
+que nous avons ici aux États-Unis.
+
+95
+00:06:22,490 --> 00:06:25,980
+Donc, quand cela se produira, tout d'abord, nous verrons si cela se produit.
+
+96
+00:06:25,980 --> 00:06:30,030
+Si cela se produit, je m'attends à ce qu'ils fassent une sorte de certification ou
+
+97
+00:06:30,030 --> 00:06:34,970
+d'examen des investisseurs pour leur faire prendre pleinement conscience du fait qu'
+
+98
+00:06:34,970 --> 00:06:37,760
+investir dans une start-up est une proposition risquée.
+
+99
+00:06:37,760 --> 00:06:41,120
+Plus risqué que le marché boursier, plus risqué que la plupart des autres types d'investissements
+
+100
+00:06:41,120 --> 00:06:44,700
+qu'ils ont probablement réalisés, et qu'ils souhaitent être bien informés sur ce qu'ils font.
+
+101
+00:06:47,210 --> 00:06:49,800
+Une autre facette des
+
+102
+00:06:49,800 --> 00:06:53,206
+facteurs politiques et réglementaires est de considérer le gouvernement comme un client.
+
+103
+00:06:53,206 --> 00:06:57,450
+Donc, si c'est ici dans la région de Washington DC, où nous sommes basés, c'est une chose très courante.
+
+104
+00:06:57,450 --> 00:07:02,280
+Ce que nous constatons pour le gouvernement, c'est qu'il acquiert des biens et des services et
+
+105
+00:07:02,280 --> 00:07:06,230
+qu'il cherche à promouvoir la possibilité pour les particuliers d'inclure de
+
+106
+00:07:06,230 --> 00:07:09,729
+petites entreprises afin de fournir des biens et des services contre rémunération au gouvernement.
+
+107
+00:07:11,110 --> 00:07:15,170
+Ce que nous constatons dans cette catégorie, c'est que cela se produit souvent dans les domaines des soins de santé
+
+108
+00:07:15,170 --> 00:07:19,785
+, de l'éducation, des infrastructures, des ponts et des routes, etc.
+
+109
+00:07:19,785 --> 00:07:23,871
+Et nous constatons que diverses agences fédérales publieront ces
+
+110
+00:07:23,871 --> 00:07:28,301
+opportunités aux États-Unis, et je suppose que dans d'autres régions du monde également, elles
+
+111
+00:07:28,301 --> 00:07:33,320
+permettront aux entrepreneurs de participer au rôle de fournisseur de services du gouvernement.
+
+112
+00:07:33,320 --> 00:07:37,140
+Ce que nous voyons ici de la part du ministère de l'Éducation, ce sont diverses
+
+113
+00:07:37,140 --> 00:07:37,940
+opportunités de subventions et
+
+114
+00:07:37,940 --> 00:07:41,680
+d'opportunités de financement, dont beaucoup auraient pu mettre de côté des fonds.
+
+115
+00:07:41,680 --> 00:07:46,742
+Cela signifie un financement de réserve pour les petites entreprises, les entreprises appartenant à des femmes,
+
+116
+00:07:46,742 --> 00:07:52,506
+les entreprises appartenant à des minorités et d'autres catégories spéciales, qui offrent de larges opportunités. En
+
+117
+00:07:52,506 --> 00:07:56,705
+particulier, pour que les entrepreneurs et les petites entreprises jouent un rôle dans
+
+118
+00:07:56,705 --> 00:08:01,080
+la fourniture de biens et de services au gouvernement de différentes manières.
+
+119
+00:08:01,080 --> 00:08:03,430
+Encore une fois, cela vient du ministère de l'Éducation, mais
+
+120
+00:08:03,430 --> 00:08:06,000
+nous constatons des choses similaires
+
+121
+00:08:06,000 --> 00:08:10,500
+dans les divers autres ministères et les diverses autres entités que nous avons au niveau fédéral, aux États-Unis.
+
+122
+00:08:12,810 --> 00:08:15,410
+En résumé, nous voulons comprendre les
+
+123
+00:08:15,410 --> 00:08:18,800
+facteurs politiques et réglementaires sous différents angles.
+
+124
+00:08:18,800 --> 00:08:22,210
+Premièrement, nous voulons connaître l'impact des lois sur les entreprises dans lesquelles nous évoluons ou dans
+
+125
+00:08:22,210 --> 00:08:23,440
+lesquelles nous sommes susceptibles d'entrer.
+
+126
+00:08:23,440 --> 00:08:26,130
+Nous voulons également considérer le gouvernement en tant que client et les domaines
+
+127
+00:08:26,130 --> 00:08:27,420
+dans lesquels des opportunités peuvent se présenter.
+
+128
+00:08:28,670 --> 00:08:32,370
+Nous voulons également sensibiliser le public à ces changements et
+
+129
+00:08:32,370 --> 00:08:33,270
+forces politiques et réglementaires.
+
+130
+00:08:33,270 --> 00:08:37,090
+Cela nous permet de nous préparer et d'anticiper, et de
+
+131
+00:08:37,090 --> 00:08:40,430
+nous positionner pour réussir, ou pour modifier ou
+
+132
+00:08:40,430 --> 00:08:43,980
+penser différemment ce que nous faisons, plutôt que d'être victimes de quelque chose
+
+133
+00:08:43,980 --> 00:08:47,110
+que nous pourrions lire dans un journal ou dont nous pourrions apprendre plus tard.

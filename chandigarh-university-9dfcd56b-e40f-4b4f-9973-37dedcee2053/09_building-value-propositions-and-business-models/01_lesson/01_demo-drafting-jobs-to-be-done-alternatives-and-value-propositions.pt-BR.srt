@@ -1,0 +1,307 @@
+1
+00:00:00,000 --> 00:00:02,520
+Vamos dar uma olhada em como esboçamos
+
+2
+00:00:02,520 --> 00:00:04,920
+esses trios de trabalhos a serem feitos,
+
+3
+00:00:04,920 --> 00:00:07,259
+alternativas e propostas de valor
+
+4
+00:00:07,259 --> 00:00:08,430
+para que tenhamos um ponto de vista bom,
+
+5
+00:00:08,430 --> 00:00:10,470
+firme e focado no cliente irrelevante,
+
+6
+00:00:10,470 --> 00:00:14,025
+e testável sobre o que realmente importa para
+
+7
+00:00:14,025 --> 00:00:15,720
+nosso usuário, para que tenhamos certeza de que estamos
+
+8
+00:00:15,720 --> 00:00:17,730
+avançando para histórias de usuário relevantes e
+
+9
+00:00:17,730 --> 00:00:19,710
+focadas e, a partir daí,
+
+10
+00:00:19,710 --> 00:00:23,115
+implementações de software boas e sólidas que minimizam o desperdício.
+
+11
+00:00:23,115 --> 00:00:24,900
+Estou de volta aqui no
+
+12
+00:00:24,900 --> 00:00:29,580
+modelo HDD e continuarei para o HVAC com pressa.
+
+13
+00:00:29,580 --> 00:00:33,735
+Um trabalho a ser feito que eles estavam considerando é encontrar a documentação de
+
+14
+00:00:33,735 --> 00:00:42,130
+HVAC para finalizar reparos e serviços.
+
+15
+00:00:42,130 --> 00:00:49,160
+As alternativas atuais são procurar esses documentos no Google
+
+16
+00:00:49,160 --> 00:00:52,895
+nos sites dos fornecedores ou
+
+17
+00:00:52,895 --> 00:00:59,085
+usar o sistema limitado de documentos que temos agora.
+
+18
+00:00:59,085 --> 00:01:02,200
+Nossa proposta de valor, aqui novamente,
+
+19
+00:01:02,200 --> 00:01:04,970
+eu sempre escreveria isso como um silogismo testável
+
+20
+00:01:04,970 --> 00:01:06,785
+para que seja falsificável
+
+21
+00:01:06,785 --> 00:01:08,030
+e os senhores saibam o que estão procurando.
+
+22
+00:01:08,030 --> 00:01:15,995
+Se criarmos um repositório de documentos que
+
+23
+00:01:15,995 --> 00:01:25,765
+padronize e consolide esses manuais
+
+24
+00:01:25,765 --> 00:01:28,745
+então os textos que usaremos
+
+25
+00:01:28,745 --> 00:01:34,660
+diminuirão o tempo no local.
+
+26
+00:01:34,660 --> 00:01:38,040
+Aqui estamos. Certo ou errado. É específico.
+
+27
+00:01:38,040 --> 00:01:40,500
+Sabemos para quem hipoteticamente é relevante,
+
+28
+00:01:40,500 --> 00:01:42,905
+e podemos fazer entrevistas com os entrevistados. Se
+
+29
+00:01:42,905 --> 00:01:46,130
+obtivermos resultados interessantes e promissores sobre esse,
+
+30
+00:01:46,130 --> 00:01:49,700
+podemos avançar para talvez testar o MVP.
+
+31
+00:01:49,700 --> 00:01:52,445
+Vamos pegar outro, só para garantir.
+
+32
+00:01:52,445 --> 00:01:59,040
+Estou enviando peças de reposição para uma empresa,
+
+33
+00:02:00,220 --> 00:02:02,630
+esse é outro que eles exploraram.
+
+34
+00:02:02,630 --> 00:02:05,795
+Eles podem ligar ou enviar mensagens de texto para a central
+
+35
+00:02:05,795 --> 00:02:12,135
+e agir como intermediários com o cliente.
+
+36
+00:02:12,135 --> 00:02:14,800
+Isso não é tão bom.
+
+37
+00:02:15,140 --> 00:02:24,635
+Se criarmos um aplicativo de autoatendimento para pedidos de peças, então
+
+38
+00:02:24,635 --> 00:02:29,630
+os textos o usarão e
+
+39
+00:02:29,630 --> 00:02:35,575
+isso diminuirá o tempo não faturável.
+
+40
+00:02:35,575 --> 00:02:38,730
+Mais uma vez, isso está certo ou errado?
+
+41
+00:02:38,730 --> 00:02:40,100
+Não sei imediatamente,
+
+42
+00:02:40,100 --> 00:02:43,205
+mas sei que essas hipóteses são específicas o suficiente para que possamos
+
+43
+00:02:43,205 --> 00:02:45,410
+validar ou falsificar
+
+44
+00:02:45,410 --> 00:02:47,865
+essas hipóteses com entrevistas com os entrevistados.
+
+45
+00:02:47,865 --> 00:02:51,185
+Se acharmos que as propostas parecem promissoras, criaremos MVPs.
+
+46
+00:02:51,185 --> 00:02:54,020
+Outra pequena coisa tática que talvez queira fazer:
+
+47
+00:02:54,020 --> 00:02:56,810
+Às vezes, acho útil entrar aqui e
+
+48
+00:02:56,810 --> 00:02:59,870
+ir para Insert Bookmark (Inserir marcador),
+
+49
+00:02:59,870 --> 00:03:01,040
+então o que pode fazer é
+
+50
+00:03:01,040 --> 00:03:01,910
+um pequeno link que pode ser
+
+51
+00:03:01,910 --> 00:03:03,995
+copiado e colado em
+
+52
+00:03:03,995 --> 00:03:05,510
+dentro deste documento ou
+
+53
+00:03:05,510 --> 00:03:08,090
+em outro lugar onde quer que esteja redigindo, por exemplo,
+
+54
+00:03:08,090 --> 00:03:09,530
+com suas histórias de usuário ou
+
+55
+00:03:09,530 --> 00:03:10,670
+apenas uma nota em que o senhor queira
+
+56
+00:03:10,670 --> 00:03:12,035
+fazer referência a isso, por exemplo,
+
+57
+00:03:12,035 --> 00:03:15,290
+na maioria das vezes, poder usar
+
+58
+00:03:15,290 --> 00:03:17,390
+esse material tem um elemento de
+
+59
+00:03:17,390 --> 00:03:18,620
+apenas mantê-lo um pouco organizado
+
+60
+00:03:18,620 --> 00:03:19,880
+de uma forma que funcione para todos.
+
+61
+00:03:19,880 --> 00:03:21,140
+Isso pode significar coisas diferentes
+
+62
+00:03:21,140 --> 00:03:22,370
+em seu contexto específico,
+
+63
+00:03:22,370 --> 00:03:24,400
+mas é uma nota rápida de manutenção.
+
+64
+00:03:24,400 --> 00:03:26,180
+Em geral, acho que o importante é
+
+65
+00:03:26,180 --> 00:03:27,970
+que sejam relevantes para o cliente.
+
+66
+00:03:27,970 --> 00:03:29,390
+São específicos o suficiente para serem
+
+67
+00:03:29,390 --> 00:03:31,380
+validados ou falsificados com
+
+68
+00:03:31,380 --> 00:03:33,080
+os testes sobre os quais o senhor aprendeu
+
+69
+00:03:33,080 --> 00:03:35,630
+e que estão sendo vendidos.
+
+70
+00:03:35,630 --> 00:03:37,370
+É fácil fazer isso. O senhor pode fazer isso no quadro branco.
+
+71
+00:03:37,370 --> 00:03:39,410
+Pode até mesmo fazer isso em uma conversa casual
+
+72
+00:03:39,410 --> 00:03:41,630
+e não necessariamente digitá-lo na hora.
+
+73
+00:03:41,630 --> 00:03:43,580
+Uma ferramenta que pode ser usada
+
+74
+00:03:43,580 --> 00:03:46,010
+regularmente, em vez de dar muita importância a isso.
+
+75
+00:03:46,010 --> 00:03:47,540
+Esse é o aspecto importante para garantir
+
+76
+00:03:47,540 --> 00:03:49,250
+que estamos construindo uma base sólida e agradável de
+
+77
+00:03:49,250 --> 00:03:52,860
+entendimento sobre o cliente.

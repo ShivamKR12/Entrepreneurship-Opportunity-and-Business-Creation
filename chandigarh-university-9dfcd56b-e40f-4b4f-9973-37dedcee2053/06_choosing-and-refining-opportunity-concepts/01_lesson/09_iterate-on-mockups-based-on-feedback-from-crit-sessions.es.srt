@@ -1,0 +1,451 @@
+1
+00:00:00,230 --> 00:00:03,480
+Bienvenido de nuevo. Anteriormente,
+
+2
+00:00:03,480 --> 00:00:06,015
+consultaste un ejemplo de sesión de crítica de diseño.
+
+3
+00:00:06,015 --> 00:00:09,120
+A continuación, analizamos algunas estrategias sobre cómo recibir
+
+4
+00:00:09,120 --> 00:00:10,800
+comentarios y utilizarlos para generar
+
+5
+00:00:10,800 --> 00:00:13,005
+elementos de acción que mejoren tus diseños.
+
+6
+00:00:13,005 --> 00:00:15,540
+En este vídeo, utilizaré los comentarios de
+
+7
+00:00:15,540 --> 00:00:18,645
+la crítica de diseño para hacer algunas actualizaciones en mis maquetas.
+
+8
+00:00:18,645 --> 00:00:20,460
+Como recordatorio, estos son
+
+9
+00:00:20,460 --> 00:00:23,115
+los cinco elementos sobre los que decidí tomar medidas:
+
+10
+00:00:23,115 --> 00:00:24,810
+crear más pantallas para
+
+11
+00:00:24,810 --> 00:00:27,300
+la parte del flujo de usuarios de la selección de perros.
+
+12
+00:00:27,300 --> 00:00:31,155
+Asegúrese de que los botones tengan la misma altura y anchura.
+
+13
+00:00:31,155 --> 00:00:34,155
+Revise la ubicación de los botones.
+
+14
+00:00:34,155 --> 00:00:39,190
+Repite los diseños de iconos de la parte superior de la pantalla.
+
+15
+00:00:39,190 --> 00:00:40,670
+Y compruebe si el contraste de color cumple con
+
+16
+00:00:40,670 --> 00:00:42,530
+los estándares de accesibilidad.
+
+17
+00:00:42,530 --> 00:00:44,950
+Empecemos con el primer elemento de acción,
+
+18
+00:00:44,950 --> 00:00:46,700
+que consiste en crear más pantallas para
+
+19
+00:00:46,700 --> 00:00:48,770
+la parte del flujo de usuarios de la selección de perros.
+
+20
+00:00:48,770 --> 00:00:50,780
+Como recordarás, Salvador
+
+21
+00:00:50,780 --> 00:00:52,939
+preguntó qué implicaría la experiencia del usuario
+
+22
+00:00:52,939 --> 00:00:55,220
+si el usuario solo tiene un perro.
+
+23
+00:00:55,220 --> 00:00:59,060
+Para solucionar este problema, repetí mis diseños de inmediato.
+
+24
+00:00:59,060 --> 00:01:02,480
+Creé versiones alternativas de algunas pantallas
+
+25
+00:01:02,480 --> 00:01:05,315
+que muestran el flujo de usuarios para dueños de perros solteros.
+
+26
+00:01:05,315 --> 00:01:06,875
+Deja que te enseñe uno de ellos.
+
+27
+00:01:06,875 --> 00:01:09,275
+Antes, en la pantalla de reserva de citas,
+
+28
+00:01:09,275 --> 00:01:11,075
+aparecían tres nombres de perros
+
+29
+00:01:11,075 --> 00:01:13,475
+y el usuario tenía que seleccionar al menos uno.
+
+30
+00:01:13,475 --> 00:01:15,995
+Ahora, mis nuevas pantallas adicionales,
+
+31
+00:01:15,995 --> 00:01:17,540
+como esta, muestran
+
+32
+00:01:17,540 --> 00:01:20,315
+solo el nombre de un perro y se selecciona automáticamente.
+
+33
+00:01:20,315 --> 00:01:22,275
+Esto ahorrará tiempo al usuario.
+
+34
+00:01:22,275 --> 00:01:24,995
+Ahora, pasemos al segundo elemento de acción:
+
+35
+00:01:24,995 --> 00:01:28,295
+asegúrese de que los botones tengan las mismas alturas y anchuras.
+
+36
+00:01:28,295 --> 00:01:30,770
+He hecho una comprobación detallada de cada botón de
+
+37
+00:01:30,770 --> 00:01:33,560
+la programación del flujo de usuarios de un paseador de perros en Figma.
+
+38
+00:01:33,560 --> 00:01:35,210
+Casi todos los botones tenían
+
+39
+00:01:35,210 --> 00:01:37,295
+la misma altura y anchura, excepto uno.
+
+40
+00:01:37,295 --> 00:01:38,995
+Así que hice un ajuste rápido.
+
+41
+00:01:38,995 --> 00:01:40,610
+El tercer elemento de acción fue
+
+42
+00:01:40,610 --> 00:01:42,545
+revisar la ubicación de los botones.
+
+43
+00:01:42,545 --> 00:01:45,245
+La buena noticia es que todos mis botones relacionados,
+
+44
+00:01:45,245 --> 00:01:47,300
+como el botón «Siguiente», ya estaban en
+
+45
+00:01:47,300 --> 00:01:50,135
+los mismos ejes x e y de la cuadrícula.
+
+46
+00:01:50,135 --> 00:01:53,380
+Quizás se pregunte cómo compruebo esto.
+
+47
+00:01:53,380 --> 00:01:55,755
+Para comprobar la ubicación en Figma,
+
+48
+00:01:55,755 --> 00:01:58,370
+puedo hacer clic en un botón como el botón «Siguiente»
+
+49
+00:01:58,370 --> 00:02:00,080
+y comprobar el panel del lado derecho para
+
+50
+00:02:00,080 --> 00:02:02,245
+ver dónde está colocado en la pantalla.
+
+51
+00:02:02,245 --> 00:02:04,100
+El botón «Siguiente» debe tener
+
+52
+00:02:04,100 --> 00:02:07,000
+un valor de x de 16 y un valor de y de 8
+
+53
+00:02:07,000 --> 00:02:08,285
+para indicar que el botón
+
+54
+00:02:08,285 --> 00:02:11,105
+está en el mismo lugar en todas las pantallas.
+
+55
+00:02:11,105 --> 00:02:13,790
+El cuarto elemento de acción consistía en repetir
+
+56
+00:02:13,790 --> 00:02:16,595
+los tres diseños de iconos de la parte superior de la pantalla.
+
+57
+00:02:16,595 --> 00:02:18,400
+Shabi sugirió que revisara
+
+58
+00:02:18,400 --> 00:02:20,825
+estos íconos porque parecían un poco ocupados.
+
+59
+00:02:20,825 --> 00:02:23,210
+Hice algunas rondas de iteración en esta parte de mi
+
+60
+00:02:23,210 --> 00:02:26,360
+maqueta para averiguar cómo abordar estos comentarios.
+
+61
+00:02:26,360 --> 00:02:28,520
+Ten en cuenta que algunos de los comentarios que
+
+62
+00:02:28,520 --> 00:02:31,475
+recibas pueden tardar en implementarse en tus diseños,
+
+63
+00:02:31,475 --> 00:02:33,470
+pero eso es solo una parte del proceso.
+
+64
+00:02:33,470 --> 00:02:35,570
+En la versión anterior de mi diseño,
+
+65
+00:02:35,570 --> 00:02:37,010
+los tres íconos de
+
+66
+00:02:37,010 --> 00:02:38,690
+la parte superior de la pantalla estaban rodeados
+
+67
+00:02:38,690 --> 00:02:40,190
+por un círculo y tenían
+
+68
+00:02:40,190 --> 00:02:42,150
+etiquetas de texto debajo de ellos.
+
+69
+00:02:42,150 --> 00:02:44,540
+Ahora, el icono es independiente, sin
+
+70
+00:02:44,540 --> 00:02:47,405
+círculos y sin etiquetas de texto que lo acompañen.
+
+71
+00:02:47,405 --> 00:02:49,325
+Esta nueva iteración de mi diseño
+
+72
+00:02:49,325 --> 00:02:51,745
+parece más limpia y menos concurrida.
+
+73
+00:02:51,745 --> 00:02:54,590
+Por último, el quinto elemento de acción
+
+74
+00:02:54,590 --> 00:02:56,600
+fue comprobar el tono de naranja que
+
+75
+00:02:56,600 --> 00:02:58,370
+se utiliza en todo mi diseño para ver si
+
+76
+00:02:58,370 --> 00:03:01,495
+el contraste de color cumple con los estándares de accesibilidad.
+
+77
+00:03:01,495 --> 00:03:05,675
+WebAIM, que son las siglas de Web Accessibility in Mind,
+
+78
+00:03:05,675 --> 00:03:07,580
+te permite comprobar el contraste
+
+79
+00:03:07,580 --> 00:03:09,800
+entre dos colores y compararlos con las
+
+80
+00:03:09,800 --> 00:03:10,970
+WCAG,
+
+81
+00:03:10,970 --> 00:03:14,465
+o los estándares de las Pautas de Accesibilidad al Contenido Web.
+
+82
+00:03:14,465 --> 00:03:17,690
+Después de comprobar el contraste de color en WebAIM,
+
+83
+00:03:17,690 --> 00:03:19,310
+decidí usar un tono
+
+84
+00:03:19,310 --> 00:03:21,680
+naranja más oscuro para la paleta de colores de mi aplicación.
+
+85
+00:03:21,680 --> 00:03:24,815
+Este tono más oscuro supera la accesibilidad AAA,
+
+86
+00:03:24,815 --> 00:03:27,775
+por lo que es una opción más inclusiva para los usuarios de la aplicación.
+
+87
+00:03:27,775 --> 00:03:30,680
+El valor hexadecimal sugerido para la naranja actualizada
+
+88
+00:03:30,680 --> 00:03:34,610
+es D53E0B.
+
+89
+00:03:34,610 --> 00:03:36,200
+Haré este cambio
+
+90
+00:03:36,200 --> 00:03:38,540
+en los botones de todas las pantallas de mi maqueta.
+
+91
+00:03:38,540 --> 00:03:41,900
+Por ejemplo, puedes ver el cambio del color de
+
+92
+00:03:41,900 --> 00:03:43,400
+un tono naranja más claro a
+
+93
+00:03:43,400 --> 00:03:45,725
+un tono más oscuro en los botones de aquí.
+
+94
+00:03:45,725 --> 00:03:47,600
+También cambiaré el color a
+
+95
+00:03:47,600 --> 00:03:50,050
+este tono más oscuro de naranja en mi hoja de pegatinas,
+
+96
+00:03:50,050 --> 00:03:52,365
+para ahorrarme tiempo en el futuro.
+
+97
+00:03:52,365 --> 00:03:54,395
+Actualizaré el color de los botones, los
+
+98
+00:03:54,395 --> 00:03:57,230
+íconos, las estrellas de las reseñas y el texto.
+
+99
+00:03:57,230 --> 00:03:59,270
+He aquí un consejo profesional. No es necesario
+
+100
+00:03:59,270 --> 00:04:01,474
+cambiar el color de cada botón de forma individual.
+
+101
+00:04:01,474 --> 00:04:03,590
+Si mantienes pulsado el cursor y lo arrastras para
+
+102
+00:04:03,590 --> 00:04:06,305
+seleccionar todos los botones e iconos de la hoja de pegatinas,
+
+103
+00:04:06,305 --> 00:04:09,410
+puedes simplemente cambiar el color en el panel del lado derecho.
+
+104
+00:04:09,410 --> 00:04:12,000
+Busca el encabezado llamado «Colores de selección»
+
+105
+00:04:12,000 --> 00:04:13,760
+y edita el color de tu estilo.
+
+106
+00:04:13,760 --> 00:04:15,620
+Bien, hemos analizado los
+
+107
+00:04:15,620 --> 00:04:16,940
+cinco puntos de acción de los
+
+108
+00:04:16,940 --> 00:04:18,880
+comentarios de la sesión de crítica de diseño.
+
+109
+00:04:18,880 --> 00:04:21,860
+Y con eso, has aprendido a tomar los comentarios de
+
+110
+00:04:21,860 --> 00:04:23,930
+una sesión de crítica de diseño y utilizarlos para
+
+111
+00:04:23,930 --> 00:04:26,545
+realizar cambios prácticos en tus diseños en Figma.
+
+112
+00:04:26,545 --> 00:04:28,490
+Ahora es tu turno de repetir
+
+113
+00:04:28,490 --> 00:04:31,170
+tus propias maquetas en función de los comentarios.

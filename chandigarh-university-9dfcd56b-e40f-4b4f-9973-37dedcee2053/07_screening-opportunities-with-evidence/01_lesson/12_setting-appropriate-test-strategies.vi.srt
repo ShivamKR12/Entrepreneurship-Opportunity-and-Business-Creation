@@ -1,0 +1,343 @@
+1
+00:00:00,290 --> 00:00:03,420
+Bây giờ là lúc để đưa
+
+2
+00:00:03,420 --> 00:00:05,565
+ra các giả định cụ thể mà bạn đang đưa ra
+
+3
+00:00:05,565 --> 00:00:08,040
+về lý do tại sao khái niệm cụ thể này
+
+4
+00:00:08,040 --> 00:00:10,590
+vượt qua từng bài kiểm tra đó.
+
+5
+00:00:10,590 --> 00:00:12,870
+Bạn có thể thấy đây là thời điểm tốt để quay lại bản tóm tắt
+
+6
+00:00:12,870 --> 00:00:15,645
+thiết kế và tiêu chí thiết kế của bạn.
+
+7
+00:00:15,645 --> 00:00:17,880
+Bản tóm tắt thiết kế sẽ nhắc nhở bạn về
+
+8
+00:00:17,880 --> 00:00:20,670
+các mục tiêu tổ chức chiến lược
+
+9
+00:00:20,670 --> 00:00:22,080
+mà bạn muốn hoàn thành khi bạn
+
+10
+00:00:22,080 --> 00:00:24,150
+bắt đầu hành trình đổi mới này.
+
+11
+00:00:24,150 --> 00:00:27,840
+Các tiêu chí thiết kế chứa các yếu tố thiết yếu
+
+12
+00:00:27,840 --> 00:00:29,580
+mà khái niệm phải đáp ứng để
+
+13
+00:00:29,580 --> 00:00:31,650
+tạo ra giá trị cho người dùng của bạn.
+
+14
+00:00:31,650 --> 00:00:33,570
+Điều này dựa trên công việc khám phá của bạn,
+
+15
+00:00:33,570 --> 00:00:35,475
+nhớ lại trong những gì đang có.
+
+16
+00:00:35,475 --> 00:00:38,405
+Bạn muốn đảm bảo rằng các giả định của bạn liên quan đến
+
+17
+00:00:38,405 --> 00:00:41,330
+từng bài kiểm tra riêng lẻ, giá trị,
+
+18
+00:00:41,330 --> 00:00:44,420
+thực thi, khả năng mở rộng và kiểm tra khả năng bảo vệ đều
+
+19
+00:00:44,420 --> 00:00:49,225
+rõ ràng và có thể kiểm tra được như bạn có thể thực hiện.
+
+20
+00:00:49,225 --> 00:00:52,130
+Bây giờ, hãy nhớ rằng, những giả định này
+
+21
+00:00:52,130 --> 00:00:55,555
+xoay quanh một loạt các phỏng đoán có học thức mà bạn đã đưa ra.
+
+22
+00:00:55,555 --> 00:00:59,220
+Với sự không chắc chắn, tất cả những gì chúng tôi có thể làm là đoán,
+
+23
+00:00:59,220 --> 00:01:02,690
+và vì vậy bạn đã đoán về các bên liên quan và
+
+24
+00:01:02,690 --> 00:01:04,580
+khách hàng chính của mình và lý do tại sao bạn nghĩ
+
+25
+00:01:04,580 --> 00:01:07,435
+rằng khái niệm này sẽ tạo ra giá trị vượt trội cho họ.
+
+26
+00:01:07,435 --> 00:01:09,710
+Bạn đã đưa ra một số phỏng đoán có hiểu biết về
+
+27
+00:01:09,710 --> 00:01:11,240
+tổ chức của mình và cách
+
+28
+00:01:11,240 --> 00:01:13,310
+bạn sẽ tạo ra và cung cấp giá trị này,
+
+29
+00:01:13,310 --> 00:01:15,200
+cũng như những đối tác và
+
+30
+00:01:15,200 --> 00:01:18,160
+khả năng bạn sẽ cần tận dụng.
+
+31
+00:01:18,160 --> 00:01:20,990
+Bạn đã đưa ra một số phỏng đoán có học thức hơn
+
+32
+00:01:20,990 --> 00:01:22,370
+về lợi thế mà
+
+33
+00:01:22,370 --> 00:01:24,110
+khái niệm mới của bạn có được so với
+
+34
+00:01:24,110 --> 00:01:26,930
+các lựa chọn thay thế khác có sẵn cho người dùng.
+
+35
+00:01:26,930 --> 00:01:29,390
+Những tổ chức nào khác có khả năng bị
+
+36
+00:01:29,390 --> 00:01:32,080
+ảnh hưởng và họ sẽ phản ứng như thế nào?
+
+37
+00:01:32,080 --> 00:01:35,120
+Họ có khả năng sao chép ý tưởng của bạn một cách nhanh chóng,
+
+38
+00:01:35,120 --> 00:01:38,015
+hoặc can thiệp vào nó theo những cách khác không?
+
+39
+00:01:38,015 --> 00:01:40,550
+Bây giờ tại thời điểm này, có lẽ bạn đã tạo ra
+
+40
+00:01:40,550 --> 00:01:43,415
+nhiều giả định hơn những gì bạn có thể kiểm tra.
+
+41
+00:01:43,415 --> 00:01:46,850
+Bây giờ điều quan trọng là làm nổi bật một số ít những giả định
+
+42
+00:01:46,850 --> 00:01:51,415
+thực sự đưa ra hoặc phá vỡ các giả định đằng sau ý tưởng của bạn.
+
+43
+00:01:51,415 --> 00:01:54,530
+Thời gian là cực kỳ quan trọng
+
+44
+00:01:54,530 --> 00:01:56,425
+để xem xét trong tất cả những điều này.
+
+45
+00:01:56,425 --> 00:01:58,580
+Nói chung, hai bài kiểm tra
+
+46
+00:01:58,580 --> 00:02:00,560
+quan trọng nhất trong giai đoạn đầu
+
+47
+00:02:00,560 --> 00:02:04,610
+của đổi mới là kiểm tra giá trị và kiểm tra thực thi.
+
+48
+00:02:04,610 --> 00:02:07,370
+Việc mở rộng quy mô và tính bền vững hầu
+
+49
+00:02:07,370 --> 00:02:10,600
+như luôn đến muộn hơn khi bạn tìm hiểu thêm về dịch vụ mới.
+
+50
+00:02:10,600 --> 00:02:12,215
+Như tôi đã nói trước đó,
+
+51
+00:02:12,215 --> 00:02:15,295
+hầu hết các khái niệm mới đều thất bại trong bài kiểm tra giá trị,
+
+52
+00:02:15,295 --> 00:02:16,760
+vì vậy đó là nơi chúng tôi
+
+53
+00:02:16,760 --> 00:02:19,915
+khuyên bạn nên tập trung vào các thử nghiệm ban đầu của mình.
+
+54
+00:02:19,915 --> 00:02:22,490
+Sau khi thu hẹp các giả định của bạn
+
+55
+00:02:22,490 --> 00:02:24,635
+xuống một con số có thể quản lý được
+
+56
+00:02:24,635 --> 00:02:26,420
+bây giờ để kiểm tra, bạn phải tìm ra
+
+57
+00:02:26,420 --> 00:02:29,030
+dữ liệu bạn sẽ cần để kiểm tra chúng là gì
+
+58
+00:02:29,030 --> 00:02:31,640
+và bạn sẽ tìm thấy dữ liệu đó ở đâu.
+
+59
+00:02:31,640 --> 00:02:34,250
+Khi bạn bắt đầu, điều quan trọng là phải suy nghĩ
+
+60
+00:02:34,250 --> 00:02:36,560
+kỹ dữ liệu trông như thế nào
+
+61
+00:02:36,560 --> 00:02:41,665
+sẽ xác nhận hoặc bác bỏ giả thuyết của bạn.
+
+62
+00:02:41,665 --> 00:02:45,755
+Bây giờ, với việc nhiều người trong chúng ta bị ám ảnh bởi dữ liệu
+
+63
+00:02:45,755 --> 00:02:49,490
+như thế nào, bạn sẽ nghĩ rằng tất cả sẽ là một miếng bánh.
+
+64
+00:02:49,490 --> 00:02:51,830
+Chà, tôi phải cảnh báo bạn.
+
+65
+00:02:51,830 --> 00:02:53,945
+Nhiệm vụ này hóa ra
+
+66
+00:02:53,945 --> 00:02:57,195
+khó khăn một cách đáng ngạc nhiên. Tại sao lại như vậy?
+
+67
+00:02:57,195 --> 00:03:00,470
+Chà, đó là bởi vì hầu hết chúng ta đã được dạy để lấy
+
+68
+00:03:00,470 --> 00:03:04,225
+thông tin mà ai đó cung cấp cho chúng ta và làm việc với nó.
+
+69
+00:03:04,225 --> 00:03:06,380
+Nhưng bây giờ chúng tôi yêu cầu bạn
+
+70
+00:03:06,380 --> 00:03:08,765
+hành động theo cách dựa trên giả thuyết, có
+
+71
+00:03:08,765 --> 00:03:11,645
+nghĩa là chúng tôi đang làm hoàn toàn ngược lại.
+
+72
+00:03:11,645 --> 00:03:14,600
+Đầu tiên chúng tôi xác định thông tin chúng tôi cần,
+
+73
+00:03:14,600 --> 00:03:17,290
+và sau đó chúng tôi tìm ra nơi để lấy nó.
+
+74
+00:03:17,290 --> 00:03:20,675
+Điều này đòi hỏi sự kiên nhẫn
+
+75
+00:03:20,675 --> 00:03:24,665
+và luyện tập, và cần một nhóm với nhiều quan điểm khác nhau.
+
+76
+00:03:24,665 --> 00:03:27,710
+Đây là nơi những người nghi ngờ được chỉ định
+
+77
+00:03:27,710 --> 00:03:30,655
+mà chúng ta đã nói đến thực sự có ích.
+
+78
+00:03:30,655 --> 00:03:34,445
+Những người hoài nghi rất thành thạo trong việc tìm kiếm những sai sót trong logic, trong khi
+
+79
+00:03:34,445 --> 00:03:36,185
+với tư cách là những người lãnh đạo của sự đổi mới
+
+80
+00:03:36,185 --> 00:03:39,215
+, chúng ta có xu hướng lạc quan vô vọng.
+
+81
+00:03:39,215 --> 00:03:40,925
+Nhưng bạn cần cả hai phẩm chất,
+
+82
+00:03:40,925 --> 00:03:46,320
+hoài nghi và lạc quan để tìm và thực hiện sự đổi mới,
+
+83
+00:03:46,320 --> 00:03:48,680
+và vì vậy đây là nơi bạn tìm ra cách đưa
+
+84
+00:03:48,680 --> 00:03:50,840
+những người nghi ngờ, những người hoài nghi đó
+
+85
+00:03:50,840 --> 00:03:54,230
+vào nhóm của bạn để họ có thể chia sẻ mối quan tâm của họ
+
+86
+00:03:54,230 --> 00:03:59,100
+một cách hiệu quả và giúp bạn thiết kế các thí nghiệm tốt hơn.

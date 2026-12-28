@@ -1,0 +1,307 @@
+1
+00:00:00,000 --> 00:00:02,520
+Låt oss ta en titt på hur vi skissar
+
+2
+00:00:02,520 --> 00:00:04,920
+dessa trios av jobb som ska utföras
+
+3
+00:00:04,920 --> 00:00:07,259
+, alternativ och värdeförslag
+
+4
+00:00:07,259 --> 00:00:08,430
+så att vi har en trevlig,
+
+5
+00:00:08,430 --> 00:00:10,470
+snäv, fokuserad kund irrelevant
+
+6
+00:00:10,470 --> 00:00:14,025
+och testbar syn på vad som verkligen betyder för
+
+7
+00:00:14,025 --> 00:00:15,720
+vår användare så att vi ser till att vi
+
+8
+00:00:15,720 --> 00:00:17,730
+driver framåt till relevanta,
+
+9
+00:00:17,730 --> 00:00:19,710
+fokuserade användarberättelser, och därifrån,
+
+10
+00:00:19,710 --> 00:00:23,115
+bra, solida programvaruimplementeringar som minimerar slöseri.
+
+11
+00:00:23,115 --> 00:00:24,900
+Jag är tillbaka här på
+
+12
+00:00:24,900 --> 00:00:29,580
+HDD-mallen och kommer att fortsätta för HVAC i en hast.
+
+13
+00:00:29,580 --> 00:00:33,735
+Ett jobb som de hade övervägt är att hitta
+
+14
+00:00:33,735 --> 00:00:42,130
+VVS-dokumentation för att slutföra reparationer och service.
+
+15
+00:00:42,130 --> 00:00:49,160
+Nuvarande alternativ är till Google för dessa dokument på
+
+16
+00:00:49,160 --> 00:00:52,895
+leverantörens webbplatser eller
+
+17
+00:00:52,895 --> 00:00:59,085
+använd begränsade dokumentsystem vi har nu.
+
+18
+00:00:59,085 --> 00:01:02,200
+Vårt värdeförslag, här igen,
+
+19
+00:01:02,200 --> 00:01:04,970
+Jag skulle alltid skriva dessa som en testbar syllogism
+
+20
+00:01:04,970 --> 00:01:06,785
+så att den är förfalskbar
+
+21
+00:01:06,785 --> 00:01:08,030
+och du vet vad du letar efter.
+
+22
+00:01:08,030 --> 00:01:15,995
+Om vi bygger en dokumentrepo som
+
+23
+00:01:15,995 --> 00:01:25,765
+standardiserar och konsoliderar dessa manualer
+
+24
+00:01:25,765 --> 00:01:28,745
+så kommer texter vi använder den i,
+
+25
+00:01:28,745 --> 00:01:34,660
+det kommer att minska deras tid på plats.
+
+26
+00:01:34,660 --> 00:01:38,040
+Där är vi. Rätt eller fel. Det är specifikt.
+
+27
+00:01:38,040 --> 00:01:40,500
+Vi vet vem det är relevant för hypotetiskt,
+
+28
+00:01:40,500 --> 00:01:42,905
+och vi kan göra ämnesintervjuer om vi
+
+29
+00:01:42,905 --> 00:01:46,130
+får lovande intressanta resultat tillbaka på den här,
+
+30
+00:01:46,130 --> 00:01:49,700
+vi kan gå vidare till kanske MVP-testning.
+
+31
+00:01:49,700 --> 00:01:52,445
+Låt oss ta en annan bara för bra mått.
+
+32
+00:01:52,445 --> 00:01:59,040
+Jag får reservdelar till en,
+
+33
+00:02:00,220 --> 00:02:02,630
+det här är en annan de har utforskat.
+
+34
+00:02:02,630 --> 00:02:05,795
+De kan ringa eller skicka sms
+
+35
+00:02:05,795 --> 00:02:12,135
+och fungera som mellanrum med kunden.
+
+36
+00:02:12,135 --> 00:02:14,800
+Det här är inte så bra.
+
+37
+00:02:15,140 --> 00:02:24,635
+Om vi bygger en självbetjäningsapp för beställning av delar
+
+38
+00:02:24,635 --> 00:02:29,630
+kommer texterna att använda den och
+
+39
+00:02:29,630 --> 00:02:35,575
+det minskar den icke-fakturerbara tiden.
+
+40
+00:02:35,575 --> 00:02:38,730
+Återigen, är detta rätt, eller är det fel?
+
+41
+00:02:38,730 --> 00:02:40,100
+Jag vet inte omedelbart,
+
+42
+00:02:40,100 --> 00:02:43,205
+men jag vet att dessa är tillräckligt specifika där vi kan gå
+
+43
+00:02:43,205 --> 00:02:45,410
+och validera eller förfalska
+
+44
+00:02:45,410 --> 00:02:47,865
+dessa hypoteser med ämnesintervjuer.
+
+45
+00:02:47,865 --> 00:02:51,185
+Om vi tycker att förslagen ser lovande ut, MVP.
+
+46
+00:02:51,185 --> 00:02:54,020
+En annan liten taktisk sak du kanske vill göra,
+
+47
+00:02:54,020 --> 00:02:56,810
+Jag tycker att det är praktiskt ibland om du går in här och du
+
+48
+00:02:56,810 --> 00:02:59,870
+går till Infoga bokmärke,
+
+49
+00:02:59,870 --> 00:03:01,040
+vad du kan göra är att du har
+
+50
+00:03:01,040 --> 00:03:01,910
+en liten länk som du kan
+
+51
+00:03:01,910 --> 00:03:03,995
+kopiera och klistra in den i
+
+52
+00:03:03,995 --> 00:03:05,510
+antingen i det här dokumentet eller
+
+53
+00:03:05,510 --> 00:03:08,090
+någon annan plats var du än skriver, till exempel,
+
+54
+00:03:08,090 --> 00:03:09,530
+med dina användarberättelser eller
+
+55
+00:03:09,530 --> 00:03:10,670
+bara en anteckning där du vill
+
+56
+00:03:10,670 --> 00:03:12,035
+referera till detta, till exempel,
+
+57
+00:03:12,035 --> 00:03:15,290
+mycket av tiden att kunna använda det
+
+58
+00:03:15,290 --> 00:03:17,390
+här har ett element av att bara
+
+59
+00:03:17,390 --> 00:03:18,620
+hålla det något organiserat
+
+60
+00:03:18,620 --> 00:03:19,880
+på ett sätt som fungerar för alla.
+
+61
+00:03:19,880 --> 00:03:21,140
+Det kan betyda olika saker
+
+62
+00:03:21,140 --> 00:03:22,370
+i ditt specifika sammanhang,
+
+63
+00:03:22,370 --> 00:03:24,400
+men det är en snabb hushållsanmärkning.
+
+64
+00:03:24,400 --> 00:03:26,180
+I allmänhet tycker jag att det viktiga är
+
+65
+00:03:26,180 --> 00:03:27,970
+att dessa är kundrelevanta.
+
+66
+00:03:27,970 --> 00:03:29,390
+Det finns tillräckligt specifika för att
+
+67
+00:03:29,390 --> 00:03:31,380
+valideras eller förfalskas med
+
+68
+00:03:31,380 --> 00:03:33,080
+de tester som du har lärt dig
+
+69
+00:03:33,080 --> 00:03:35,630
+om och som de säljer.
+
+70
+00:03:35,630 --> 00:03:37,370
+Det är lätt att göra. Du kan göra det på whiteboardtavlan.
+
+71
+00:03:37,370 --> 00:03:39,410
+Du kan till och med göra det i avslappnad konversation
+
+72
+00:03:39,410 --> 00:03:41,630
+och inte nödvändigtvis skriva det direkt vid den tiden.
+
+73
+00:03:41,630 --> 00:03:43,580
+Ett verktyg som du bara kan använda
+
+74
+00:03:43,580 --> 00:03:46,010
+regelbundet snarare än att göra en stor sak om det.
+
+75
+00:03:46,010 --> 00:03:47,540
+Det är det viktiga med att
+
+76
+00:03:47,540 --> 00:03:49,250
+se till att vi bygger på en fin,
+
+77
+00:03:49,250 --> 00:03:52,860
+solid grund för förståelse för kunden.

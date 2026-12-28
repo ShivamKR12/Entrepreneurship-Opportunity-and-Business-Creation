@@ -1,0 +1,299 @@
+1
+00:00:01,680 --> 00:00:05,370
+Nou
+
+2
+00:00:05,370 --> 00:00:10,960
+te gade nan ki jan diferan Machin MVP fè an tèm de pwofondè a nan obsèvasyon ak kantite lajan an nan enferans yo ap kapab ba ou sou ipotèz demann ou.
+
+3
+00:00:10,960 --> 00:00:16,180
+Yon lòt bon fason pou gade nan sa se se nou ap resevwa se nou apre a poukisa nan
+
+4
+00:00:16,180 --> 00:00:18,560
+ki ka nou bezwen prèv kalitatif ak Lè sa a, pou eg
+
+5
+00:00:18,560 --> 00:00:21,290
+zanp, MVP a konsèj se yon bon anfòm.
+
+6
+00:00:21,290 --> 00:00:25,720
+Oswa nou reyèlman vle jis wè sa ki konpòtman itilizatè a
+
+7
+00:00:25,720 --> 00:00:30,660
+demontre nan ki ka nou ap plis apre sa a,
+
+8
+00:00:30,660 --> 00:00:33,020
+espesyalman si nou espesyalman konnen ki sa nou vle gade pou.
+
+9
+00:00:34,770 --> 00:00:39,592
+Kòm elèv yo ale soti advisees ale deyò ak mwen ak ak yo te kreye yon nèg entèvyou.
+
+10
+00:00:39,592 --> 00:00:43,970
+Yo pral travay èspere ke premye sou persona yo pwoblèm yo oswa
+
+11
+00:00:43,970 --> 00:00:45,150
+travay yo dwe fè ipotèz.
+
+12
+00:00:45,150 --> 00:00:46,790
+Yo entèvyou si
+
+13
+00:00:46,790 --> 00:00:50,160
+jè ak pifò moun pa ka reziste tantasyon an nan jis mande sijè a.
+
+14
+00:00:50,160 --> 00:00:51,667
+Hey, ou vle achte bagay sa a mwen ap eseye fè?
+
+15
+00:00:51,667 --> 00:00:53,774
+E ke gen nan pa gen anyen mal ak sa men
+
+16
+00:00:53,774 --> 00:00:57,267
+reyal
+
+17
+00:00:57,267 --> 00:00:59,660
+ite a se itilizatè yo pa bon nan predi konpòtman nan lavni yo, epi yo ap tou pral di ou sa ou vle tande.
+
+18
+00:00:59,660 --> 00:01:03,790
+Genyen istwa sa a gwo sou Walkman an jòn kote
+
+19
+00:01:03,790 --> 00:01:07,060
+Sony te kenbe yon gwoup konsantre te gen Walkmans Jòn ak Nwa.
+
+20
+00:01:07,060 --> 00:01:09,150
+Yo
+
+21
+00:01:09,150 --> 00:01:11,040
+te panse sou fè sa a nouvo Walkman Jòn oswa panse sou ki jan yo ap ale nan mache li epi
+
+22
+00:01:11,040 --> 00:01:13,660
+yo te mande sijè yo ki youn ou ta pito jòn la oswa nwa a?
+
+23
+00:01:13,660 --> 00:01:16,510
+Tout moun te di, jòn nan sanble gwo.
+
+24
+00:01:16,510 --> 00:01:18,150
+Ak Lè sa a, sou wout la soti nan adisyon,
+
+25
+00:01:18,150 --> 00:01:20,180
+mwen sipoze peye yo dwe nan gwoup sa a konsantre.
+
+26
+00:01:20,180 --> 00:01:21,030
+Yo te di hey, ou konnen sa?
+
+27
+00:01:21,030 --> 00:01:23,260
+Ou ka gen yon Walkman ou ka gen yon sèl jòn oswa yon sèl nwa. T@@
+
+28
+00:01:23,260 --> 00:01:28,560
+out moun
+
+29
+00:01:28,560 --> 00:01:32,520
+te pran yon sèl la nwa ak jwenn la soti nan sa se ke itilizatè yo pral di ou sa ou vle tande
+
+30
+00:01:32,520 --> 00:01:37,400
+patikilyèman si revni yo sitiyasyon gòch, ki yo prèske toujou yo lè w ap fè sa a ki kalite rechèch ak ke nou reyèlman bezwen zouti yo nan Lean Startup.
+
+31
+00:01:37,400 --> 00:01:42,400
+Nou bezwen kèk kalite prèv ki se yon echanj nan valè reyèlman fè nen
+
+32
+00:01:42,400 --> 00:01:47,290
+pòt kalite itil konklizyon actionable sou demann nou an oswa ipotèz valè.
+
+33
+00:01:47,290 --> 00:01:48,670
+Ki jan nou aktyèlman fè sa?
+
+34
+00:01:48,670 --> 00:01:51,570
+Nou pral nan etap nan yon modèl eksperyans isit la.
+
+35
+00:01:51,570 --> 00:01:54,890
+Ak sa a se reyèlman jis yon kalite jeneral nan lis verifikasyon pou panse nan
+
+36
+00:01:54,890 --> 00:01:58,230
+ki jan w ap ale nan kouri youn nan eksperyans sa yo.
+
+37
+00:01:59,730 --> 00:02:01,842
+Premye ak premye ou vle idantifye ki ipotèz tès sa a. Apre
+
+38
+00:02:01,842 --> 00:02:11,854
+sa, nou te gade nan sa yo ta ka soti nan HVAC a nan yon egzanp prese egzanp yo kw
+
+39
+00:02:11,854 --> 00:02:17,340
+iz pèmèt, men bagay sa yo se nan fòm lan
+
+40
+00:02:17,340 --> 00:02:22,294
+nan si nou fè X Lè sa a, y kliyan pral fè Z bagay.
+
+41
+00:02:22,294 --> 00:02:25,340
+Se konsa, nou vle sa a se pa toujou gen yo dwe fòma a.
+
+42
+00:02:25,340 --> 00:02:29,330
+Men, ou fè vle asire
+
+43
+00:02:29,330 --> 00:02:34,360
+w ke tou sa se lide ou sou kòz ak efè ak ki moun ou pral fè sa a pou ke moun ki klè ak delinear li moute isit la nan ipotèz la.
+
+44
+00:02:34,360 --> 00:02:37,950
+Sinon, li fasil kalite pè
+
+45
+00:02:37,950 --> 00:02:40,850
+di forè a nan pyebwa yo jan w ap ale nan detay yo isit la yon lòt mòd echèk.
+
+46
+00:02:40,850 --> 00:02:45,990
+Mwen wè yon anpil nan se si ou byen klè ekran pou sijè a ou vle nan tès sa yo?
+
+47
+00:02:45,990 --> 00:02:51,236
+Rezilta ou yo gen anpil chans yo dwe
+
+48
+00:02:51,236 --> 00:02:56,762
+trè
+
+49
+00:02:56,762 --> 00:03:02,780
+enkonsistan paske li enpòtan anpil si w ap kouri yon tès pou yon granparan kont yon schooler presegondè oswa yon moun ki chita nan kay chak swa kont ale soti nan dine chak swa.
+
+50
+00:03:02,780 --> 00:03:07,365
+Epi gen nan yon espas isit la pou fè kèk nòt jeneral sou ki jan tès la ale nan
+
+51
+00:03:07,365 --> 00:03:12,033
+travay ak Lè sa a, ou vle asire w ke ou gen kèk metrics pivotal idantifye.
+
+52
+00:03:12,033 --> 00:03:16,196
+Ak sa a se tou sa obsèvasyon w ap ale nan enstriman nan bagay sa
+
+53
+00:03:16,196 --> 00:03:19,655
+a yo pran yon desizyon sou si li nan yon pozitif oswa negatif ak sa a,
+
+54
+00:03:19,655 --> 00:03:21,910
+se la ki nan bagay la pwochen isit la.
+
+55
+00:03:23,410 --> 00:03:26,130
+Ki sa ki nan papòt la pou yon vre kont yon sezon otòn? Se
+
+56
+00:03:26,130 --> 00:03:31,000
+konsa, pou egzanp, kite a di w ap
+
+57
+00:03:31,000 --> 00:03:34,410
+jis kouri yon tès AdWords senp epi ou li bon yo mete yon liy nan sab la ak comparables yo dey
+
+58
+00:03:34,410 --> 00:03:39,070
+ò ke ou ka jwenn sou sa ki konstitye yon echèk kont yon siksè davans.
+
+59
+00:03:39,070 --> 00:03:41,830
+Menm si ou pa pozitif jwenn nan pratik,
+
+60
+00:03:41,830 --> 00:03:45,410
+se ke si ou pa gen yon liy nan kalite a sab nan metrik.
+
+61
+00:03:45,410 --> 00:03:48,380
+Ou pral ou li trè difisil jwenn nan abitid la nan pran desizyon fason sa a.
+
+62
+00:03:48,380 --> 00:03:51,130
+Ou ka toujou re-evalye yo, men li bon pou gen yon papòt k ap travay.
+
+63
+00:03:51,130 --> 00:03:55,450
+Se konsa, pou egzanp, nou ta ka
+
+64
+00:03:55,450 --> 00:03:58,425
+di byen, pou kanpay sa a, nou vle wè omwen yon senk pousan klike pousantaj nan sit nou an.
+
+65
+00:03:58,425 --> 00:04:03,096
+Sinon, li nan yon fail nou ap ale nan iterate epi fè yon lòt bagay.
+
+66
+00:04:03,096 --> 00:04:05,460
+Ki sa ou pral fè si rezilta yo se vre kont fo?
+
+67
+00:04:05,460 --> 00:04:07,486
+Li vrèman enpòtan konnen sa a pou
+
+68
+00:04:07,486 --> 00:04:23,929
+ke nou ka deplase en nan Pipeline pwodwi nou yo ak panse sou sa ki nan pwochen epi si nou pa konnen actionability nan rezilta sa a, Lè sa a, li pral reyèlman difisil pou li yo pèmèt ajil Analytics objektif iterasyon nan kapasite nou pran bon desizyon ak panse pou pi devan nan plas la nou vle jwenn nan.
+
+69
+00:04:25,529 --> 00:04:27,930
+Ak Lè sa a, finalman gen nan kèk nòt sou konbyen lajan tan pral sa a pran?
+
+70
+00:04:27,930 --> 00:04:29,705
+Konbyen tan li pral pran kouri?
+
+71
+00:04:29,705 --> 00:04:34,500
+Ak sa yo se bon bagay yo gen tou de pou planifikasyon ak tou pou petèt sketching soti
+
+72
+00:04:34,500 --> 00:04:37,970
+yon kèk nan sa yo ak panse sou ki youn ou vle aktyèlman kouri.
+
+73
+00:04:37,970 --> 00:04:41,270
+Okay nan videyo kap vini an, nou pral ale nan yon egzanp espesifik nan sa a pou
+
+74
+00:04:41,270 --> 00:04:45,190
+ou ka kòmanse reflechi sou ki jan ou ta ka aplike apwòch sa a nan tès i
+
+75
+00:04:45,190 --> 00:04:47,040
+potèz demann ou.

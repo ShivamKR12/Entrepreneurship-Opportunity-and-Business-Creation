@@ -1,0 +1,11 @@
+Writing a problem
+statement helps you to put together the key
+facts of the problem, and provide a concise, accurate description
+of the problem. To write a problem statement, you should include key
+information about the who, when, where, and what
+of the situation, and omit the situation's causes, such as why and how, and not predict solutions
+as it is too early in the process to begin identifying
+potential solutions. This Agile technique
+helps you to clearly articulate what
+you want to achieve. Let's look at some
+problem statements.

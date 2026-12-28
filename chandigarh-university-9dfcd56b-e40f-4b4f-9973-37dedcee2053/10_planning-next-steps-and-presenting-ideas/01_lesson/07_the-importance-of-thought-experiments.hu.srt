@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,207
+A hipotézisvezérel
+
+2
+00:00:04,207 --> 00:00:08,871
+t gondolkodásban kétféle kísérlet létezik.
+
+3
+00:00:08,871 --> 00:00:13,978
+Terepi kísérletek, amelyek lehetővé teszik számunkra, hogy új adatokat hozzunk létre, amelyek
+
+4
+00:00:13,978 --> 00:00:19,019
+korábban nem léteztek, és gondolati kísérleteket, amelyeket a már létező adatokat használunk.
+
+5
+00:00:19,019 --> 00:00:23,997
+Ebben a videóban gondolatkísérletek lefolytatásáról szeretnék beszélni. A
+
+6
+00:00:23,997 --> 00:00:26,233
+tudományon kívülállók számára a
+
+7
+00:00:26,233 --> 00:00:32,352
+gondolatkísérletek döntéshozatalhoz való felhasználásának fogalma meglehetősen idegennek tűnhet.
+
+8
+00:00:32,352 --> 00:00:36,896
+De ez egy alapvető készség, amelyet
+
+9
+00:00:36,896 --> 00:00:40,381
+bizonytalanság körülményei között kell használnia a döntések meghozatalához.
+
+10
+00:00:40,381 --> 00:00:45,099
+Például tudjuk, hogy ez az előnyben részesített gondolkodásmód, amelyet
+
+11
+00:00:45,099 --> 00:00:48,764
+a stratégiai tanácsadók használnak napi munkájuk során.
+
+12
+00:00:48,764 --> 00:00:52,808
+A jelentős folyamatos változások környezetében
+
+13
+00:00:52,808 --> 00:00:56,666
+a rossz kérdés megválaszolása nagy problémát jelent.
+
+14
+00:00:56,666 --> 00:01:01,417
+És gyakran nem tudjuk, melyek a legjobb alternatív megoldások, amikor el
+
+15
+00:01:01,417 --> 00:01:02,774
+indítjuk a folyamatot. E@@
+
+16
+00:01:02,774 --> 00:01:07,626
+miatt a döntéshozatal hagyományos megközelítései,
+
+17
+00:01:07,626 --> 00:01:11,701
+ahol először gondosan meghatározzuk az egyetlen problémát
+
+18
+00:01:11,701 --> 00:01:16,554
+, átfogó alternatív megoldásokat dolgozunk
+
+19
+00:01:16,554 --> 00:01:22,586
+ki, majd kiválasztjuk az állítólag optimálisat, egyszerűen nem működnek túl jól. I@@
+
+20
+00:01:22,586 --> 00:01:27,460
+lyen körülmények között a hipotézisvezérelt megközelítés sokkal
+
+21
+00:01:27,460 --> 00:01:32,256
+jobban működik, mert iteratív módon oldja meg a problémát.
+
+22
+00:01:32,256 --> 00:01:36,942
+Vagyis a
+
+23
+00:01:36,942 --> 00:01:41,412
+folyamat elején csak egy ígéretes hipotetikus megoldást választunk ki, majd kimegyünk és adatokat
+
+24
+00:01:41,412 --> 00:01:45,790
+szerezünk, hogy megnézzük, adataink megerősítik-e vagy elutasítják azokat.
+
+25
+00:01:45,790 --> 00:01:50,749
+Ez természetesen csak a tudományos módszer leírása, amelyet legtö
+
+26
+00:01:50,749 --> 00:01:53,122
+bben az általános iskolában tanultunk.
+
+27
+00:01:53,122 --> 00:01:57,432
+Olyan módszer, amely először az
+
+28
+00:01:57,432 --> 00:02:02,553
+alternatív hipotézisek kreatív generálására, majd azok későbbi validálására vagy meg
+
+29
+00:02:02,553 --> 00:02:05,180
+cáfolására összpontosít az adatok felhasználásával. A
+
+30
+00:02:05,180 --> 00:02:10,133
+gondolatkísérletek megkövetelik tőlünk, hogy nagyon ala
+
+31
+00:02:10,133 --> 00:02:13,786
+posan mérlegeljük a válaszolni kívánt kérdés meghatározását.
+
+32
+00:02:13,786 --> 00:02:17,988
+Ezután összeállítsunk egy sor konkrét tesztelhető és megvalósí
+
+33
+00:02:17,988 --> 00:02:22,102
+tható potenciális választ erre a kérdésre.
+
+34
+00:02:22,102 --> 00:02:27,286
+És végül teszteljük ezt a tömböt adatgyűjtéssel, hogy meghatározzuk
+
+35
+00:02:27,286 --> 00:02:31,630
+, melyik válasz magyarázza a legjobban a jelenlegi helyzetet.
+
+36
+00:02:31,630 --> 00:02:36,944
+Ez az iteráció és a tanulás folyamata, amelyben mind a
+
+37
+00:02:36,944 --> 00:02:42,090
+probléma meghatározása, mind a megoldás nincs szépen osztva.
+
+38
+00:02:42,090 --> 00:02:47,857
+Inkább a tesztelési folyamat lehetőséget teremt a
+
+39
+00:02:47,857 --> 00:02:53,463
+probléma meghatározásának átalakítására és élesítésére, valamint hipotéziseink finomítására.

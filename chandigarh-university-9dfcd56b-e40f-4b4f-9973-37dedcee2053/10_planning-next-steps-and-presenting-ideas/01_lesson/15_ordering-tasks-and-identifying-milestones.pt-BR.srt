@@ -1,0 +1,463 @@
+1
+00:00:00,000 --> 00:00:03,270
+Bem-vindo de volta. Até agora, você
+
+2
+00:00:03,270 --> 00:00:06,240
+identificou e adicionou tarefas ao seu plano de projeto.
+
+3
+00:00:06,240 --> 00:00:07,950
+Você coletou informações da
+
+4
+00:00:07,950 --> 00:00:09,765
+documentação relevante do projeto, da
+
+5
+00:00:09,765 --> 00:00:12,945
+pesquisa on-line e de outras pessoas da equipe do projeto.
+
+6
+00:00:12,945 --> 00:00:15,450
+Neste vídeo, discutirei como ordenar
+
+7
+00:00:15,450 --> 00:00:17,010
+sua lista de tarefas e compartilharei
+
+8
+00:00:17,010 --> 00:00:19,845
+várias técnicas para identificar marcos.
+
+9
+00:00:19,845 --> 00:00:21,510
+Talvez você já tenha identificado
+
+10
+00:00:21,510 --> 00:00:23,400
+alguns marcos por conta própria.
+
+11
+00:00:23,400 --> 00:00:26,160
+Será útil ter essas técnicas em mente quando
+
+12
+00:00:26,160 --> 00:00:29,070
+você estiver trabalhando na atividade após este vídeo.
+
+13
+00:00:29,070 --> 00:00:32,055
+Vamos começar ordenando sua lista de tarefas.
+
+14
+00:00:32,055 --> 00:00:35,939
+Até agora, você deve ter uma longa lista de tarefas do projeto.
+
+15
+00:00:35,939 --> 00:00:37,485
+Para finalizar a lista,
+
+16
+00:00:37,485 --> 00:00:39,430
+revise o que você tem até agora.
+
+17
+00:00:39,430 --> 00:00:42,080
+Verifique se há tarefas maiores restantes que
+
+18
+00:00:42,080 --> 00:00:44,840
+ainda possam ser divididas em subtarefas menores
+
+19
+00:00:44,840 --> 00:00:47,275
+e adicione essas tarefas à sua lista.
+
+20
+00:00:47,275 --> 00:00:48,770
+Quando você acha que listou
+
+21
+00:00:48,770 --> 00:00:52,025
+todas as tarefas de projeto necessárias em seu plano de projeto,
+
+22
+00:00:52,025 --> 00:00:53,780
+a próxima etapa é organizar
+
+23
+00:00:53,780 --> 00:00:56,675
+as tarefas na ordem em que elas precisam ser concluídas.
+
+24
+00:00:56,675 --> 00:00:59,510
+Determinar a ordem correta das tarefas ajudará
+
+25
+00:00:59,510 --> 00:01:02,420
+você a atribuir datas de início e término para cada tarefa.
+
+26
+00:01:02,420 --> 00:01:05,060
+Ao determinar a prioridade,
+
+27
+00:01:05,060 --> 00:01:07,625
+considere primeiro a ordem básica das operações.
+
+28
+00:01:07,625 --> 00:01:11,825
+Em outras palavras, qual é a sequência natural das tarefas?
+
+29
+00:01:11,825 --> 00:01:15,050
+Há alguma dependência ou pré-requisito?
+
+30
+00:01:15,050 --> 00:01:17,900
+Por exemplo, você não pode treinar a equipe sobre como
+
+31
+00:01:17,900 --> 00:01:21,200
+usar os tablets antes de eles serem instalados e testados.
+
+32
+00:01:21,200 --> 00:01:23,405
+Para ajudá-lo a ordenar tarefas,
+
+33
+00:01:23,405 --> 00:01:25,910
+você pode conversar com sua equipe para descobrir
+
+34
+00:01:25,910 --> 00:01:28,685
+dependências ou pré-requisitos de
+
+35
+00:01:28,685 --> 00:01:30,710
+cada pessoa que possui uma tarefa.
+
+36
+00:01:30,710 --> 00:01:32,720
+Você pode perguntar a cada pessoa o que
+
+37
+00:01:32,720 --> 00:01:35,195
+precisa acontecer antes de começar a trabalhar.
+
+38
+00:01:35,195 --> 00:01:37,310
+Da mesma forma, você pode pesquisar
+
+39
+00:01:37,310 --> 00:01:38,840
+na Internet informações com
+
+40
+00:01:38,840 --> 00:01:43,075
+termos como “pré-requisitos para o lançamento de um novo hardware”.
+
+41
+00:01:43,075 --> 00:01:45,560
+Depois de pensar no pedido,
+
+42
+00:01:45,560 --> 00:01:48,890
+ajuste as tarefas em seu plano de projeto para refletir isso.
+
+43
+00:01:48,890 --> 00:01:51,560
+Para fazer isso, basta reorganizar
+
+44
+00:01:51,560 --> 00:01:55,175
+as linhas da planilha para definir a ordem das suas tarefas.
+
+45
+00:01:55,175 --> 00:01:57,440
+Por exemplo, a tarefa de
+
+46
+00:01:57,440 --> 00:01:59,840
+pesquisar diferentes modelos de tablets de menu
+
+47
+00:01:59,840 --> 00:02:02,240
+precisa acontecer antes da tarefa de assinar
+
+48
+00:02:02,240 --> 00:02:04,900
+um contrato com o fornecedor de tablets de menu.
+
+49
+00:02:04,900 --> 00:02:06,600
+Faz sentido, certo?
+
+50
+00:02:06,600 --> 00:02:09,170
+Você provavelmente não gostaria de assinar um contrato com
+
+51
+00:02:09,170 --> 00:02:10,820
+o fornecedor antes de
+
+52
+00:02:10,820 --> 00:02:12,860
+pesquisar todas as opções possíveis.
+
+53
+00:02:12,860 --> 00:02:14,690
+Quando suas tarefas estiverem em ordem,
+
+54
+00:02:14,690 --> 00:02:17,135
+você começará a identificar os marcos.
+
+55
+00:02:17,135 --> 00:02:19,640
+Lembre-se de que os marcos são pontos importantes
+
+56
+00:02:19,640 --> 00:02:22,685
+no cronograma do projeto que indicam o progresso. Os
+
+57
+00:02:22,685 --> 00:02:25,640
+marcos geralmente significam a conclusão
+
+58
+00:02:25,640 --> 00:02:28,565
+da entrega ou da fase do projeto.
+
+59
+00:02:28,565 --> 00:02:32,074
+Para determinar os marcos em sua lista de tarefas,
+
+60
+00:02:32,074 --> 00:02:34,820
+identifique pontos no plano do projeto em que você
+
+61
+00:02:34,820 --> 00:02:37,935
+e sua equipe possam avaliar o trabalho concluído até o momento.
+
+62
+00:02:37,935 --> 00:02:39,910
+Por exemplo, se houver
+
+63
+00:02:39,910 --> 00:02:43,270
+várias tarefas relacionadas à instalação do tablet de menu,
+
+64
+00:02:43,270 --> 00:02:44,620
+um marco pode ser
+
+65
+00:02:44,620 --> 00:02:46,330
+o primeiro teste interno dos recursos de
+
+66
+00:02:46,330 --> 00:02:48,565
+pedidos do tablet.
+
+67
+00:02:48,565 --> 00:02:50,920
+Esses tipos de marcos podem ser os
+
+68
+00:02:50,920 --> 00:02:53,815
+mesmos de algumas das entregas que você listou anteriormente.
+
+69
+00:02:53,815 --> 00:02:57,040
+Outra forma de determinar marcos é identificar
+
+70
+00:02:57,040 --> 00:02:58,960
+tarefas importantes nas quais suas partes interessadas
+
+71
+00:02:58,960 --> 00:03:00,895
+tenham um interesse particular.
+
+72
+00:03:00,895 --> 00:03:03,370
+Para fazer isso, revise suas anotações de
+
+73
+00:03:03,370 --> 00:03:05,560
+conversas anteriores com as partes interessadas
+
+74
+00:03:05,560 --> 00:03:08,335
+e identifique as tarefas
+
+75
+00:03:08,335 --> 00:03:09,775
+sobre as quais as partes interessadas pareciam ansiosas por saber mais
+
+76
+00:03:09,775 --> 00:03:12,085
+ou que queriam revisar quando concluídas.
+
+77
+00:03:12,085 --> 00:03:14,470
+Se sua parte interessada tiver um grande interesse em
+
+78
+00:03:14,470 --> 00:03:16,720
+uma determinada tarefa ou ponto do projeto,
+
+79
+00:03:16,720 --> 00:03:19,029
+rotule essa tarefa como um marco.
+
+80
+00:03:19,029 --> 00:03:21,160
+Por exemplo, uma das
+
+81
+00:03:21,160 --> 00:03:23,360
+partes interessadas da Sauce and Spoon pode estar interessada em
+
+82
+00:03:23,360 --> 00:03:25,190
+saber quando um fornecedor de tablets foi
+
+83
+00:03:25,190 --> 00:03:28,705
+selecionado, pois essa decisão afetará o orçamento.
+
+84
+00:03:28,705 --> 00:03:30,695
+Ao revisar sua lista,
+
+85
+00:03:30,695 --> 00:03:33,020
+você também deve identificar tarefas que apresentam
+
+86
+00:03:33,020 --> 00:03:34,460
+alto risco ou sinalizam
+
+87
+00:03:34,460 --> 00:03:37,145
+a conclusão de uma fase ou de uma tarefa importante.
+
+88
+00:03:37,145 --> 00:03:40,400
+Essas tarefas geralmente são consideradas marcos porque
+
+89
+00:03:40,400 --> 00:03:41,810
+têm um grande impacto no progresso
+
+90
+00:03:41,810 --> 00:03:43,820
+geral do projeto.
+
+91
+00:03:43,820 --> 00:03:47,270
+Por exemplo, o primeiro teste bem-sucedido dos
+
+92
+00:03:47,270 --> 00:03:49,505
+recursos de pedidos do tablet de menu
+
+93
+00:03:49,505 --> 00:03:51,715
+pode ser considerado um marco.
+
+94
+00:03:51,715 --> 00:03:53,490
+Trabalho incrível.
+
+95
+00:03:53,490 --> 00:03:56,150
+Vamos revisar. Depois
+
+96
+00:03:56,150 --> 00:03:58,790
+de listar todas as tarefas necessárias em seu plano de projeto,
+
+97
+00:03:58,790 --> 00:04:00,800
+você precisará reorganizá-las
+
+98
+00:04:00,800 --> 00:04:03,515
+na ordem em que sua equipe precisa concluí-las.
+
+99
+00:04:03,515 --> 00:04:06,590
+Também é importante considerar a sequência natural das
+
+100
+00:04:06,590 --> 00:04:08,120
+tarefas, bem como
+
+101
+00:04:08,120 --> 00:04:11,255
+as dependências ou pré-requisitos de cada tarefa.
+
+102
+00:04:11,255 --> 00:04:13,130
+Quando suas tarefas estiverem em ordem,
+
+103
+00:04:13,130 --> 00:04:15,515
+você precisará identificar os marcos.
+
+104
+00:04:15,515 --> 00:04:19,250
+Ao determinar os marcos, é crucial identificar os
+
+105
+00:04:19,250 --> 00:04:21,110
+pontos no plano do projeto em que você pode
+
+106
+00:04:21,110 --> 00:04:23,595
+avaliar o trabalho concluído até o momento,
+
+107
+00:04:23,595 --> 00:04:25,340
+identificar as tarefas
+
+108
+00:04:25,340 --> 00:04:27,695
+nas quais as partes interessadas têm um interesse particular
+
+109
+00:04:27,695 --> 00:04:30,680
+e identificar as tarefas que apresentam alto risco ou
+
+110
+00:04:30,680 --> 00:04:33,970
+sinalizam a conclusão de uma fase ou tarefa importante.
+
+111
+00:04:33,970 --> 00:04:37,545
+Ok, pronto para voltar ao seu plano de projeto?
+
+112
+00:04:37,545 --> 00:04:39,170
+Vá para a próxima atividade para
+
+113
+00:04:39,170 --> 00:04:41,570
+reordenar sua lista de tarefas do projeto
+
+114
+00:04:41,570 --> 00:04:44,185
+e identificar os marcos do seu projeto.
+
+115
+00:04:44,185 --> 00:04:47,090
+Então, me encontre no próximo vídeo, onde mostrarei como
+
+116
+00:04:47,090 --> 00:04:50,670
+adicionar estimativas de tempo a cada tarefa.

@@ -1,0 +1,139 @@
+1
+00:00:01,250 --> 00:00:02,420
+Tekrar hoşgeldin.
+
+2
+00:00:02,420 --> 00:00:06,130
+Bir UX araştırma çalışmasındaki adımlardan geçiyoruz.
+
+3
+00:00:06,130 --> 00:00:11,260
+Şimdiye kadar ilk iki adımı ele aldık: çalışmayı planlayın ve araştırmayı yürütün.
+
+4
+00:00:11,260 --> 00:00:15,000
+Şimdi, bir UX araştırma çalışmasının üçüncü adımına geçmenin zamanı geldi:
+
+5
+00:00:15,000 --> 00:00:20,190
+kullanılabilirlik çalışmanız sırasında topladığınız verileri analiz edin ve sentezleyin.
+
+6
+00:00:20,190 --> 00:00:21,910
+İncelememize başlayalım.
+
+7
+00:00:21,910 --> 00:00:24,860
+Artık UX araştırma çalışmanızı dikkatlice planladığınıza ve araştırmayı
+
+8
+00:00:24,860 --> 00:00:28,945
+katılımcılarla yürüttüğünü
+
+9
+00:00:28,945 --> 00:00:31,830
+ze göre, araştırmadan gözlemlerinizi eyleme geçirilebilir içgörülere dönüştürmeye hazırsınız.
+
+10
+00:00:31,830 --> 00:00:35,749
+Unutmayın, içgörü, kullanıcıyı veya
+
+11
+00:00:35,749 --> 00:00:37,630
+ihtiyaçlarını yeni bir perspektiften anlamanıza yardımcı olan bir gözlemdir.
+
+12
+00:00:38,670 --> 00:00:41,750
+İçgörüler, verilerin ne anlama geldiğini ve bunlarla ne yapılacağını açıklamaya yardımcı olur.
+
+13
+00:00:42,940 --> 00:00:43,960
+Sadece dört adımda,
+
+14
+00:00:43,960 --> 00:00:48,400
+araştırmamızdaki gözlemleri eyleme geçirilebilir içgörülere dönüştürebiliriz.
+
+15
+00:00:48,400 --> 00:00:53,200
+İlk olarak, kullanılabilirlik çalışmamızdaki tüm verileri tek bir yerde topluyoruz.
+
+16
+00:00:53,200 --> 00:00:55,231
+Bu, sizin ve
+
+17
+00:00:55,231 --> 00:00:57,170
+diğer gözlemcilerin çalışma sırasında aldığı her notu ve karalamayı içerir.
+
+18
+00:00:58,580 --> 00:01:03,660
+İkincisi, verileri düzenliyoruz. Nasıl organize edeceğiniz size kalmış.
+
+19
+00:01:03,660 --> 00:01:07,740
+Araştırdığımız iki yöntem yakınlık diyagramı ve elektronik tablo not almaktı.
+
+20
+00:01:08,750 --> 00:01:12,200
+Hangi yöntemi seçerseniz seçin, çalışma boyunca tutarlı olun.
+
+21
+00:01:12,200 --> 00:01:14,300
+Üçüncüsü, verilerde temalar buluyoruz.
+
+22
+00:01:15,310 --> 00:01:18,517
+Kullanıcı araştırmasının temel hedeflerinden biri,
+
+23
+00:01:18,517 --> 00:01:21,960
+katılımcılar arasında ortak olan temaları veya kalıpları belirlemektir..
+
+24
+00:01:21,960 --> 00:01:23,418
+Temaları tanıdıktan
+
+25
+00:01:23,418 --> 00:01:26,280
+sonra, geri bildirimi eyleme geçirilebilir bir şeye dönüştürmek daha kolaydır.
+
+26
+00:01:27,370 --> 00:01:31,200
+Ve son olarak, temalara dayalı bir içgörü listesi oluşturuyoruz.
+
+27
+00:01:31,200 --> 00:01:33,158
+Güçlü içgörüler gerçek verilere dayanır ve
+
+28
+00:01:33,158 --> 00:01:36,870
+planınızda ortaya konan araştırma sorularını yanıtlar.
+
+29
+00:01:36,870 --> 00:01:40,550
+İçgörülerin anlaşılması kolay olmalı ve kullanıcı deneyimi için empatiyi artırmalıdır.
+
+30
+00:01:41,650 --> 00:01:43,876
+Ve en iyi içgörüler doğrudan eyleme ilham verir ve
+
+31
+00:01:43,876 --> 00:01:45,790
+tasarım ekibinin ürünü geliştirmesine yardımcı olur.
+
+32
+00:01:47,000 --> 00:01:49,634
+Artık kullanılabilirlik çalışmanızdan içgörü listesine sahip olduğ
+
+33
+00:01:49,634 --> 00:01:52,570
+unuza göre, tasarımınızda iyileştirmeler yapmaya hazırsınız.
+
+34
+00:01:52,570 --> 00:01:54,500
+Bir sonraki videoda ele alacağımız şey budur:
+
+35
+00:01:54,500 --> 00:01:57,150
+Yüksek kaliteli tasarımlarınızı yinelemek. Orada buluşalım.

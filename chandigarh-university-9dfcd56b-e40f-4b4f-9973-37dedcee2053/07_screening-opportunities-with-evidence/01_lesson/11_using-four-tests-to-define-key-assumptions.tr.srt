@@ -1,0 +1,371 @@
+1
+00:00:00,000 --> 00:00:03,900
+Bu yoldaki ilk adım, konseptinizin
+
+2
+00:00:05,640 --> 00:00:08,355
+altında yatan varsayımları tanımlamak ve ifade etmektir.
+
+3
+00:00:08,355 --> 00:00:10,860
+Bunu yaptığımızda, varsayım testi,
+
+4
+00:00:12,585 --> 00:00:16,770
+kavramlarınızın yapım veya kırma unsurları dediğimiz şeyi belirlemeye odaklanır.
+
+5
+00:00:16,770 --> 00:00:18,110
+Kolay değil.
+
+6
+00:00:21,435 --> 00:00:23,700
+Temel güvenlik açıklarına soğuk bir şekilde bakmayı içerir.
+
+7
+00:00:23,700 --> 00:00:25,740
+Şimdi elbette, yenilikçiler olarak,
+
+8
+00:00:25,740 --> 00:00:28,590
+kötü haberlere odaklanmak istemiyoruz, ancak
+
+9
+00:00:28,590 --> 00:00:32,235
+ölümcül kusuru yeni bir konseptte ne kadar erken bulursanız,
+
+10
+00:00:34,530 --> 00:00:36,920
+yaratıcılığınızla o kadar çabuk düzeltebilir veya daha umut verici bir
+
+11
+00:00:36,920 --> 00:00:39,335
+konsepte geçebilirsiniz.
+
+12
+00:00:43,700 --> 00:00:46,985
+Önerilen konseptinizin başarısının dayandığı temel varsayımları incelemeye başlayalım.
+
+13
+00:00:46,985 --> 00:00:50,510
+Bunu yapmak için, alan kitabınızda bir şablon sağladık.
+
+14
+00:00:50,510 --> 00:00:52,405
+Şimdi buna bir göz atalım.
+
+15
+00:00:52,405 --> 00:00:53,990
+Sol sütunda, başarılı
+
+16
+00:00:53,990 --> 00:00:57,770
+olmak için
+
+17
+00:00:57,770 --> 00:00:59,390
+herhangi bir uygulanabilir yeni konseptin
+
+18
+00:00:59,390 --> 00:01:02,425
+geçmesi gereken dört temel test belirlediğimizi göreceksiniz.
+
+19
+00:01:02,425 --> 00:01:06,860
+Elbette ilk ve en önemlisi kullanıcı testidir.
+
+20
+00:01:06,860 --> 00:01:09,880
+Biz buna değer testi diyoruz.
+
+21
+00:01:09,880 --> 00:01:12,500
+Bunlar,
+
+22
+00:01:12,500 --> 00:01:15,275
+kullanıcıların neden bu yeni fikri isteyeceklerine dair yaptığınız varsayımlardır.
+
+23
+00:01:18,785 --> 00:01:20,405
+Yardımına ihtiyacımız olan ortakların
+
+24
+00:01:20,405 --> 00:01:22,990
+yeni konseptinizde neden değer bulacağına dair bir dizi varsayım da var.
+
+25
+00:01:22,990 --> 00:01:25,010
+Çoğu fikrin,
+
+26
+00:01:25,010 --> 00:01:26,610
+yeni olduklarında
+
+27
+00:01:26,610 --> 00:01:30,170
+değer testinde başarısız olduğunu görüyoruz ve bu nedenle,
+
+28
+00:01:34,310 --> 00:01:36,035
+kullanıcıların
+
+29
+00:01:36,035 --> 00:01:39,325
+yarattığınız harika şeyi neden isteyeceklerine dair yaptığınız varsayımları gerçekten dikkatli bir şekilde düşünmenin çok önemli olduğunu görüyoruz.
+
+30
+00:01:39,325 --> 00:01:43,950
+Açıkçası infaz hakkında da düşünmek zorundayız.
+
+31
+00:01:46,730 --> 00:01:49,430
+Ürünü bu umuduyla ilgilenen kullanıcılara gerçekten teslim
+
+32
+00:01:49,430 --> 00:01:51,350
+etmek için, kuruluşunuzun
+
+33
+00:01:51,350 --> 00:01:53,230
+onu üretebilmesi gerekecek, bu
+
+34
+00:01:53,230 --> 00:01:55,280
+da ya
+
+35
+00:01:57,380 --> 00:02:01,640
+bir kuruluş olarak oluşturduğunuz yetenekler kümesi içinde üretilebilir olması gerektiği anlamına gelir ya da
+
+36
+00:02:06,290 --> 00:02:08,990
+eksik yetenek setinizi doldurmanıza yardımcı olacak ortakların kim olduğu konusunda biraz sıkı düşünmeniz gerekir.
+
+37
+00:02:08,990 --> 00:02:11,875
+Sonra ölçek testi geliyor.
+
+38
+00:02:11,875 --> 00:02:14,690
+Buradaki büyük mesajlarımızdan biri,
+
+39
+00:02:16,810 --> 00:02:18,800
+büyüğün güzel olmadığı ve
+
+40
+00:02:18,800 --> 00:02:22,115
+yeni iş fikirleri ararken küçükten başlamanın çok mantıklı olduğudur.
+
+41
+00:02:22,115 --> 00:02:24,259
+Ama sadece
+
+42
+00:02:24,259 --> 00:02:27,160
+küçük başlıyor olmamız öyle kalmak istediğimiz anlamına gelmez.
+
+43
+00:02:27,160 --> 00:02:30,215
+Çoğunuz büyük organizasyonlarda çalışıyorsunuz ve
+
+44
+00:02:30,215 --> 00:02:33,620
+nihayetinde bir fikrin gerçekten ilgi çekici olması için,
+
+45
+00:02:35,720 --> 00:02:38,675
+organizasyonun ilgisini çekecek kadar büyük olacak şekilde büyüyebilmesi gerekir.
+
+46
+00:02:38,675 --> 00:02:41,240
+Şimdi,
+
+47
+00:02:41,240 --> 00:02:44,060
+bu noktada ölçek testleri yapmak konusunda fazla endişelenmeyeceğiz.
+
+48
+00:02:44,060 --> 00:02:46,425
+Ama biz zaten
+
+49
+00:02:46,425 --> 00:02:49,235
+düşünme sürecine başlamak istiyoruz,
+
+50
+00:02:49,235 --> 00:02:54,220
+bu fikir ölçeklenebilir mi ve değilse, yolda ne var.
+
+51
+00:02:54,220 --> 00:02:56,600
+Son olarak,
+
+52
+00:02:56,600 --> 00:02:59,690
+sahip olduğumuz son teste sürdürülebilirlik testi denir.
+
+53
+00:02:59,690 --> 00:03:02,420
+Bu test,
+
+54
+00:03:02,420 --> 00:03:04,490
+bir
+
+55
+00:03:04,490 --> 00:03:06,860
+dizi rakip olduğu
+
+56
+00:03:06,860 --> 00:03:10,240
+ve avantajımızı onlara karşı korumamız gerektiğinin oldukça açık olduğu bir iş büyüme projesi yapıyorsanız en belirgindir.
+
+57
+00:03:10,240 --> 00:03:12,740
+Rakiplerin
+
+58
+00:03:12,740 --> 00:03:14,870
+kopyalaması kolay veya
+
+59
+00:03:14,870 --> 00:03:17,570
+rakiplerin önüne geçmesi kolay fikirler,
+
+60
+00:03:17,570 --> 00:03:21,605
+daha savunulabilir fikirler kadar çekici değildir.
+
+61
+00:03:21,605 --> 00:03:23,600
+Ancak
+
+62
+00:03:23,600 --> 00:03:26,255
+sosyal sektörde çalışıyor olsanız veya dahili bir proje yapıyor olsanız bile,
+
+63
+00:03:28,520 --> 00:03:30,920
+sürdürülebilirlik testi hakkında düşünmek için biraz zaman ayırmanızı tavsiye ederim.
+
+64
+00:03:30,920 --> 00:03:33,500
+Çünkü rekabet ettiğiniz şey,
+
+65
+00:03:33,500 --> 00:03:37,280
+insanların zamanıyla ilişkili diğer fırsat maliyetidir.
+
+66
+00:03:37,280 --> 00:03:39,365
+Yeni bir süreç
+
+67
+00:03:39,365 --> 00:03:42,170
+getiriyorsanız, insanlardan yaptıklarını durdurmalarını,
+
+68
+00:03:42,170 --> 00:03:44,450
+diğer alternatifleri takip etmeyi bırakmalarını
+
+69
+00:03:44,450 --> 00:03:46,400
+ve
+
+70
+00:03:46,400 --> 00:03:49,660
+yeni sürecinizi sürdürmek için davranışlarını değiştirme taahhüdünde bulunmalarını istiyorsunuz.
+
+71
+00:03:49,660 --> 00:03:53,950
+Sürdürülebilirlik testi, bunu düşünmenize yardımcı olur.
+
+72
+00:03:53,950 --> 00:03:56,840
+Ayrıca, bu finansman
+
+73
+00:03:59,000 --> 00:04:01,655
+nereden gelirse gelsin, finansmanınızın sürdürülebilirliğini düşünmeniz konusunda ısrar ediyor.
+
+74
+00:04:04,850 --> 00:04:06,995
+Bu kategorilerin her birinde yaptığınız temel varsayımları belirledikten
+
+75
+00:04:06,995 --> 00:04:08,180
+sonra,
+
+76
+00:04:08,180 --> 00:04:12,100
+test etme yaklaşımının en mantıklı olduğunu düşünebilirsiniz.
+
+77
+00:04:12,100 --> 00:04:14,420
+Muhtemelen değer testi
+
+78
+00:04:16,160 --> 00:04:18,170
+kullanıcılarla bazı konuşmalar ve hatta
+
+79
+00:04:18,170 --> 00:04:21,340
+bazı gerçek dünya deneyleri gerektirecektir.
+
+80
+00:04:21,340 --> 00:04:23,810
+Öte yandan,
+
+81
+00:04:28,010 --> 00:04:30,910
+yürütme testinizin arkasındaki varsayımların doğru olduğundan emin olduğunuzu söylemek için şirket içinde çok sayıda iyi veriye sahip olabilirsiniz.
+
+82
+00:04:30,910 --> 00:04:33,515
+Belki de ortaklara güveniyorsak,
+
+83
+00:04:33,515 --> 00:04:35,300
+yürütme testlerinin
+
+84
+00:04:35,300 --> 00:04:37,280
+bir parçası olarak,
+
+85
+00:04:39,770 --> 00:04:43,485
+bu yeni fikrin onlar için gerçekten değer yaratıp yaratmadığı konusunda onlarla biraz sohbet etmek için biraz zaman harcamalıyız.
+
+86
+00:04:43,485 --> 00:04:46,670
+İşte bu,
+
+87
+00:04:46,670 --> 00:04:50,630
+herhangi bir yeni konseptin geçmesi gereken dört temel teste dikkat edeceğiz.
+
+88
+00:04:54,305 --> 00:04:58,915
+Konseptimizin neden bu testleri geçtiğine dair varsayımlarımızı olabildiğince açık bir şekilde ortaya koyacağız.
+
+89
+00:04:58,915 --> 00:05:02,089
+O zaman bunu
+
+90
+00:05:02,089 --> 00:05:03,965
+yapmak için yapılacak en iyi deneyi düşüneceğiz.
+
+91
+00:05:03,965 --> 00:05:08,435
+Düşün, değerli, yapılabilir, ölçeklenebilir, ve sürdürülebilir.
+
+92
+00:05:08,435 --> 00:05:11,630
+Bunlar,
+
+93
+00:05:11,630 --> 00:05:15,690
+herhangi bir yeni konseptin çekiciliğini belirleme ve test etme ile ilgili temel konulardır..

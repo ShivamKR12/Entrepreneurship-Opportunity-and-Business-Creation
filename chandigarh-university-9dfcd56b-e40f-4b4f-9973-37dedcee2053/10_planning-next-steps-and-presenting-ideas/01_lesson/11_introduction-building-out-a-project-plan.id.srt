@@ -1,0 +1,227 @@
+1
+00:00:00,320 --> 00:00:03,465
+Selamat datang kembali. Sejauh ini,
+
+2
+00:00:03,465 --> 00:00:05,400
+Anda seharusnya telah menyelesaikan piagam proyek
+
+3
+00:00:05,400 --> 00:00:07,590
+untuk peluncuran tablet Sauce and Spoon.
+
+4
+00:00:07,590 --> 00:00:09,330
+Piagam proyek membantu Anda
+
+5
+00:00:09,330 --> 00:00:11,490
+mengatur informasi proyek penting,
+
+6
+00:00:11,490 --> 00:00:14,399
+membuat kerangka kerja untuk pekerjaan yang perlu dilakukan,
+
+7
+00:00:14,399 --> 00:00:17,460
+dan mengkomunikasikan detail tersebut kepada orang-orang yang diperlukan.
+
+8
+00:00:17,460 --> 00:00:20,639
+Setelah piagam proyek dibuat dan dikonfirmasi,
+
+9
+00:00:20,639 --> 00:00:23,640
+Anda akan menggunakannya untuk memulai tahap perencanaan proyek.
+
+10
+00:00:23,640 --> 00:00:25,545
+Dalam kegiatan mendatang,
+
+11
+00:00:25,545 --> 00:00:27,990
+kami akan maju dari fase inisiasi
+
+12
+00:00:27,990 --> 00:00:30,825
+siklus hidup proyek ke fase perencanaan.
+
+13
+00:00:30,825 --> 00:00:32,730
+Di sini, Anda akan menempatkan pengetahuan dan
+
+14
+00:00:32,730 --> 00:00:34,650
+keterampilan Anda untuk mengerjakan rencana proyek,
+
+15
+00:00:34,650 --> 00:00:36,240
+yang merupakan artefak sentral
+
+16
+00:00:36,240 --> 00:00:39,105
+yang dibangun manajer proyek selama fase perencanaan.
+
+17
+00:00:39,105 --> 00:00:42,320
+Sebagian besar proyek menangkap persyaratan dalam artefak ini.
+
+18
+00:00:42,320 --> 00:00:44,990
+Rencana proyek yang Anda buat untuk Sauce and Spoon akan
+
+19
+00:00:44,990 --> 00:00:47,734
+menjadi bagian penting dari portofolio manajemen proyek Anda.
+
+20
+00:00:47,734 --> 00:00:49,820
+Ini akan menunjukkan kemampuan Anda untuk memec
+
+21
+00:00:49,820 --> 00:00:53,750
+ah proyek besar menjadi serangkaian tugas yang dapat dicapai dan lebih kecil.
+
+22
+00:00:53,750 --> 00:00:55,415
+Sebelum kita mulai,
+
+23
+00:00:55,415 --> 00:00:57,580
+mari kita tinjau skenario proyek.
+
+24
+00:00:57,580 --> 00:00:59,420
+Sauce and Spoon adalah
+
+25
+00:00:59,420 --> 00:01:02,330
+rantai restoran kecil namun berkembang dengan lima lokasi.
+
+26
+00:01:02,330 --> 00:01:03,890
+Mereka telah menyewa Peta sebagai
+
+27
+00:01:03,890 --> 00:01:05,960
+manajer proyek internal pertama mereka untuk meluncurkan
+
+28
+00:01:05,960 --> 00:01:08,660
+uji coba menu tablet meja
+
+29
+00:01:08,660 --> 00:01:10,400
+di dua lokasi mereka.
+
+30
+00:01:10,400 --> 00:01:12,800
+Sepanjang kursus, Anda akan mengamati Peta saat dia
+
+31
+00:01:12,800 --> 00:01:14,930
+bekerja untuk menyelesaikan proyek ini dalam lingkup,
+
+32
+00:01:14,930 --> 00:01:16,820
+tepat waktu, dan sesuai anggaran.
+
+33
+00:01:16,820 --> 00:01:19,100
+Anda akan membuat dokumen manajemen proyek
+
+34
+00:01:19,100 --> 00:01:20,390
+berdasarkan skenario,
+
+35
+00:01:20,390 --> 00:01:23,180
+seperti yang Anda lakukan jika Anda adalah manajer proyek.
+
+36
+00:01:23,180 --> 00:01:25,445
+Saat Anda mengerjakan materi ini,
+
+37
+00:01:25,445 --> 00:01:27,200
+Anda mungkin ingin membuat catatan tentang
+
+38
+00:01:27,200 --> 00:01:28,730
+detail proyek untuk
+
+39
+00:01:28,730 --> 00:01:30,515
+menyelesaikan beberapa kegiatan.
+
+40
+00:01:30,515 --> 00:01:32,885
+Dokumen manajemen proyek
+
+41
+00:01:34,550 --> 00:01:37,010
+yang Anda buat akan membantu Anda melatih keterampilan Anda dengan menerapkannya ke skenario dunia nyata.
+
+42
+00:01:37,010 --> 00:01:39,260
+Dokumen-dokumen ini juga akan memberi Anda
+
+43
+00:01:39,260 --> 00:01:42,830
+portofolio untuk diajak bicara selama wawancara kerja di masa depan.
+
+44
+00:01:42,830 --> 00:01:45,049
+Dalam kelompok kegiatan berikutnya,
+
+45
+00:01:45,049 --> 00:01:46,790
+Anda akan menganalisis percakapan,
+
+46
+00:01:46,790 --> 00:01:48,260
+email, dan bentuk
+
+47
+00:01:48,260 --> 00:01:50,900
+dokumentasi lainnya untuk membangun rencana proyek.
+
+48
+00:01:50,900 --> 00:01:52,415
+Saat Anda melanjutkan,
+
+49
+00:01:52,415 --> 00:01:53,780
+Anda akan mengidentifikasi tugas dan
+
+50
+00:01:53,780 --> 00:01:56,765
+tonggak dalam peluncuran tablet Sauce and Spoon.
+
+51
+00:01:56,765 --> 00:01:58,400
+Anda juga akan menunjukkan
+
+52
+00:01:58,400 --> 00:02:00,470
+teknik komunikasi yang efektif,
+
+53
+00:02:00,470 --> 00:02:03,680
+seperti mengajukan pertanyaan yang tepat dan berlatih empati,
+
+54
+00:02:03,680 --> 00:02:05,390
+yang akan membantu Anda membuat
+
+55
+00:02:05,390 --> 00:02:07,340
+perkiraan waktu yang akurat untuk setiap tugas.
+
+56
+00:02:07,340 --> 00:02:08,930
+Siap untuk memulai?
+
+57
+00:02:08,930 --> 00:02:11,400
+Temui saya di video berikutnya.

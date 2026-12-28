@@ -1,0 +1,313 @@
+1
+00:00:03,303 --> 00:00:10,310
+We will now talk about Lean Startup,
+As we have already mentioned, the methodologies
+
+2
+00:00:10,343 --> 00:00:17,517
+to manage a company that already knows its business
+model are different from the ones we have now
+
+3
+00:00:17,517 --> 00:00:26,526
+discovered to be better when we do an entrepreneurship
+or a start-up. And a methodology that has dominated
+
+4
+00:00:26,559 --> 00:00:35,101
+the thinking of entrepreneurs and is the one
+they have used. very successful entrepreneurs.
+
+5
+00:00:35,201 --> 00:00:45,145
+It has been this one called Lean Startup.
+Lean Startup is a methodology that is based
+
+6
+00:00:45,245 --> 00:00:52,819
+on many concepts that in the 80s we worked with
+Lean Manufacturing, Belt manufacturers. And
+
+7
+00:00:52,852 --> 00:00:59,859
+there was a character, the author of the book...
+that by the way is in the recommended reading
+
+8
+00:00:59,893 --> 00:01:06,399
+of this course, is precisely the one on Lean Startup, written by Eric Ries, who
+
+9
+00:01:06,733 --> 00:01:12,405
+takes us from how to use this methodology to
+be able to adapt the methodology to a start-up
+
+10
+00:01:12,439 --> 00:01:19,345
+and not a company. And that is trial and error.
+So we're going to have to understand the concept
+
+11
+00:01:19,379 --> 00:01:25,385
+of iterations and pivoting. It's going with
+the market, learning from it, correcting what
+
+12
+00:01:25,552 --> 00:01:34,394
+I believed, going back. And in very lean way, being able to learn and modify
+
+13
+00:01:34,694 --> 00:01:40,233
+the initial ideas or the initial hypotheses
+with which I believed that my business would
+
+14
+00:01:40,266 --> 00:01:49,342
+be successful. Lean Startup can be conceptualized as three methodologies
+
+15
+00:01:49,375 --> 00:01:57,317
+within the Lean. One is a methodology provided
+by Steve Blank, which is the development of
+
+16
+00:01:57,350 --> 00:02:05,592
+the client or the discovery of the client. He
+tells us that we must first discover a client
+
+17
+00:02:05,625 --> 00:02:11,264
+and validate it. That's where the search process
+of the entrepreneur, the experimentation of
+
+18
+00:02:11,297 --> 00:02:17,504
+the entrepreneur, comes in. to build a company
+that is the execution, to have a company, sell,
+
+19
+00:02:17,537 --> 00:02:24,677
+sell and sell to be on the way to have a company.
+Also, part of the Lean Startup is
+
+20
+00:02:24,677 --> 00:02:29,549
+to do agile engineering. Agile engineering is
+to have a product, but not to have the final
+
+21
+00:02:29,582 --> 00:02:35,588
+product to be able to sell it, but to learn
+to make a viable minimum product. and with
+
+22
+00:02:35,622 --> 00:02:40,360
+this viable product, bring it to the market
+and ask for feedback and come back again to
+
+23
+00:02:40,527 --> 00:02:47,200
+make modifications and thus a process of going
+and coming, a pivot, an iteration to be able
+
+24
+00:02:47,267 --> 00:02:55,108
+to really know more precisely what a customer
+is looking for in a product. And finally, the
+
+25
+00:02:55,141 --> 00:03:04,684
+tool that brings together all these this couple
+of methodologies is the the business model
+
+26
+00:03:04,717 --> 00:03:10,723
+canvas that we talked about in the previous
+section of Osterwalder. When we use Lean
+
+27
+00:03:10,757 --> 00:03:18,565
+Satrtup, first we want to make a validation,
+to find a problem that embodies a problem with
+
+28
+00:03:18,665 --> 00:03:23,403
+a solution. That's what we call the problem
+solution feed, the feed of the problem solution.
+
+29
+00:03:23,836 --> 00:03:30,643
+And there is a problem that people have, that
+your client has, and that is relevant and that
+
+30
+00:03:30,710 --> 00:03:35,315
+matters to a lot of people. And that's the first
+step. Before thinking about technology, before
+
+31
+00:03:35,348 --> 00:03:41,454
+thinking about a physical product or service,
+we are going to fall in love with the problem
+
+32
+00:03:41,621 --> 00:03:50,029
+first. And for that we have to leave the building
+and talk to many of my clients who I think
+
+33
+00:03:50,029 --> 00:03:58,271
+have that problem or need. And I have the solution
+to solve that problem. And here we enter into
+
+34
+00:03:58,338 --> 00:04:00,106
+innovation. There is innovation.
+
+35
+00:04:04,244 --> 00:04:09,249
+something that can improve how this problem
+is currently being solved. And that is the
+
+36
+00:04:09,249 --> 00:04:14,320
+first stage of the lean learning process.
+To be able to validate if there is a problem
+
+37
+00:04:14,387 --> 00:04:18,925
+and if I have the solution that solves that
+problem. Once this is validated, we go to the
+
+38
+00:04:18,992 --> 00:04:26,666
+market to see if there is a product in stock.
+I dare to say that... But first, validating
+
+39
+00:04:26,699 --> 00:04:34,307
+the problem. Second, I dare to build a product
+or a service to be able to present it to the
+
+40
+00:04:34,340 --> 00:04:39,812
+client and learn from it. And this is called
+the product market fit.
+
+41
+00:04:39,846 --> 00:04:48,688
+Can I build a product or a service that
+really solves the problem and delivers a value
+
+42
+00:04:48,721 --> 00:04:56,262
+proposal to that segment of the client? And
+I have to do it with the concept of a viable
+
+43
+00:04:56,296 --> 00:05:08,641
+product. I build something that is a short cut
+to learn faster and cheaper about what a client
+
+44
+00:05:08,775 --> 00:05:16,316
+wants. So with this methodology, the Product Market fit incorporating the viable minimum product,
+
+45
+00:05:16,349 --> 00:05:23,289
+which is not more than a simple product that
+has some value proposal and that I present
+
+46
+00:05:23,289 --> 00:05:29,395
+to the client so that from there we can start
+to improve it and find the product or service
+
+47
+00:05:29,429 --> 00:05:35,702
+that he wants. That is the second part of the
+methodology. Later, once I have the product
+
+48
+00:05:35,735 --> 00:05:40,406
+and the clients tell me where it is, where I
+want to buy it, then when I already have it,
+
+49
+00:05:41,874 --> 00:05:47,647
+I can start to make the final validation of
+the business model. If there is a business
+
+50
+00:05:47,647 --> 00:05:57,156
+model fit, in other words, if I can earn money
+and I can make a sustainable business in time.
+
+51
+00:05:59,192 --> 00:06:05,398
+And we call this part the business model fit.
+And how do we do all this? We have, it is not
+
+52
+00:06:05,431 --> 00:06:09,635
+done with Google searches, it is not done with
+internet searches. It's done outside the building.
+
+53
+00:06:09,669 --> 00:06:16,008
+I have to go out at every stage, outside the
+building, to talk to people, with client segments,
+
+54
+00:06:16,042 --> 00:06:23,950
+with humans, with human beings, both to validate
+my problem, to validate if I have the solution,
+
+55
+00:06:24,384 --> 00:06:31,991
+to validate when I build a viable minimum product,
+if it has the characteristics that a client
+
+56
+00:06:32,058 --> 00:06:38,364
+is asking for, to validate if there is a market.
+and finally to validate if I'm going to make
+
+57
+00:06:38,531 --> 00:06:43,069
+money with this business idea. So those are
+the three stages. Remember the market product fit
+
+58
+00:06:43,102 --> 00:06:51,077
+the problem solution fit and the business
+model fit. How do I do it? leaving the building,
+
+59
+00:06:51,110 --> 00:06:56,582
+conducting interviews. And you also need to
+have a structure to do these interviews. Plan
+
+60
+00:06:56,582 --> 00:07:02,321
+the interview, land the interview, conduct the
+interview, and once you have data, you return
+
+61
+00:07:02,388 --> 00:07:08,594
+to the building, interpret it, and start modifying
+the initial hypotheses you had. Where did you
+
+62
+00:07:08,628 --> 00:07:18,438
+have them written? In your business model canvas.
+So this is a summary of how we live Lean Startups.
+
+63
+00:07:18,671 --> 00:07:24,377
+and what we have discovered
+is that with this methodology we decrease the
+
+64
+00:07:24,377 --> 00:07:25,244
+probability of failure.

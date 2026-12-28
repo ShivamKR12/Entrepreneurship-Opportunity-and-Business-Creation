@@ -1,0 +1,307 @@
+1
+00:00:00,000 --> 00:00:16,760
+Shunday qilib, bu erda mijozlar qiymati taklif modulidagi ikkinchi video va bu mijozlar qiymatini
+
+2
+00:00:16,760 --> 00:00:23,959
+tushunish uchun izlanishdir. Keling, mijozning his qilayotgan ehtiyojini tahlil qilishga harakat qilishdan bosh
+
+3
+00:00:23,959 --> 00:00:29,000
+laylik. Shunday qilib, siz so'rashingiz kerak bo'lgan birinchi savol shundaki, ehtiyoj bormi va bugungi kunda
+
+4
+00:00:29,000 --> 00:00:36,439
+ehtiyoj qanday qondirilmoqda? Va juda tez-tez mening talabalardan so'raganimda,
+
+5
+00:00:36,439 --> 00:00:43,799
+bir aptaxi 1 uchun raqobatchi nima, javob aptaxi 2. Ammo bu javob emas. Javob shundaki,
+
+6
+00:00:43,799 --> 00:00:49,919
+aptaksis kelishidan oldin ehtiyoj qanday xizmat qilingandi va javob mahalliy poezdlar, mahalliy avtobuslar
+
+7
+00:00:49,919 --> 00:00:57,080
+yoki avtobuslar edi. Ehtiyoj qondirildi. Biroq, so'ralgan keyingi savol,
+
+8
+00:00:57,080 --> 00:01:03,279
+hozirgi usul samarasiz, samarasiz edi va uni takomillashtirish mumkinmi? Va javob ha. Aytmoq@@
+
+9
+00:01:03,279 --> 00:01:08,160
+chimanki, men avtoulov haydovchisidan meni A jo
+
+10
+00:01:08,160 --> 00:01:12,080
+yiga olib ketishini so'rashdan qo'rqqan odamman, chunki men avtoulov yigitining yo'q deyishiga ishonchim komil edi. Shunday qilib, men ul
+
+11
+00:01:12,080 --> 00:01:17,000
+ardan so'ragan bosqichga yetdim, qayerga ketyapsiz va men siz bilan birga kelaman. Yaxshi,
+
+12
+00:01:17,000 --> 00:01:23,559
+shuning uchun ehtiyojga xizmat qilishning hozirgi usuli aslida ehtiyojga qanday xizmat qilayotgani haqida ko'plab bo'shliqlar
+
+13
+00:01:23,559 --> 00:01:27,760
+bor edi. Shunday qilib, u samarasiz edi, samarasiz edi va yaxshilanishi mumkin bo'lgan ko'plab bo'shliq
+
+14
+00:01:27,760 --> 00:01:35,279
+larga ega edi. Biz berolmaymiz yoki
+
+15
+00:01:35,279 --> 00:01:39,519
+hozirgi vaziyatda faqat yomonligi borligini tilay olmaymiz. Yo'q, bu hech qachon to'g'ri emas. Joriy usul haqida har doim yaxshi narsa
+
+16
+00:01:39,519 --> 00:01:44,959
+bor, lekin har doim joriy usulda bo'shliqlar mavjud. Va shunday qilib, siz
+
+17
+00:01:44,959 --> 00:01:50,680
+so'rashingiz kerak bo'lgan narsa, yangi usul qanday qilib yaxshiroq bo'ladi va shuning uchun muvaffaqiyatga erishadimi? Ehtiyo
+
+18
+00:01:50,680 --> 00:01:57,720
+jni tahlil qilish bo'yicha oxirgi bit aslida narx borasida yangi usul qanday bo'lishini so'
+
+19
+00:01:57,720 --> 00:02:03,000
+rash haqida. Shunday qilib, agar hozirda menga qimmatga tushayotgan bo'lsa, 100 birligi aytaylik va yangi
+
+20
+00:02:03,000 --> 00:02:08,839
+usul 300 birlik turadi, mendan oling, hech kim 100 dan 300 ga o'tishga o'tmoqchi emas xuddi
+
+21
+00:02:08,839 --> 00:02:15,240
+shunday. Shunday qilib, ehtiyojga yaxshiroq yo'l bilan xizmat qila olsangiz, biroz balandroq narx
+
+22
+00:02:15,320 --> 00:02:21,960
+da, biroz yuqori narxda, odamlar sizga o'tishadi. Bizning so'zlarimizda esa qon
+
+23
+00:02:21,960 --> 00:02:28,600
+dirilmagan ehtiyoj qondirildi, deymiz. Menga tez-tez bu savol beriladi, biz yangi korxona yoki
+
+24
+00:02:28,600 --> 00:02:35,800
+yangi startap uchun muammolarimizni yoki g'oyalarimizni qaerdan topamiz? Ushbu grafikada menda aslida
+
+25
+00:02:36,360 --> 00:02:43,080
+ikkita tomon bor, chap va o'ng. Men kabi
+
+26
+00:02:43,080 --> 00:02:48,919
+brendlarga ishongan, marketing surishlariga ega bo'lgan yirik tashkilotlardan kelgan odamlar uchun odatda bizning g'oyalarimiz
+
+27
+00:02:48,919 --> 00:02:55,080
+bozor hovuzi tomondan, shuning uchun muammo tomondan, shuning uchun mijozlar tomondan keladi. Biz mijozning muammo
+
+28
+00:02:55,080 --> 00:03:00,199
+sini aniqlaymiz, keyin biz uning uchun echim quramiz. Va biz yechim tuzganimizda, av
+
+29
+00:03:00,199 --> 00:03:05,399
+val kontseptsiya isbotini, keyin prototipni va keyin yakuniy mahsulotni tuzishimiz mumkin. Ammo, asosan,
+
+30
+00:03:05,399 --> 00:03:11,399
+bu mijozning muammosini aniqlashdan boshlanadi. Texnologik
+
+31
+00:03:11,399 --> 00:03:18,279
+tadbirkorlik konteksti
+
+32
+00:03:18,279 --> 00:03:24,600
+da teng darajada amal qiladi yoki ehtimol undan ham amal qiladi, bu g'oyalar va startaplarni qurish uchun texnologiya surish yo'li. Va u erda biz texnologiya bor va bu erda texnologiya foydalanish
+
+33
+00:03:24,600 --> 00:03:32,600
+holatini izlab ketadi. Shunday qilib, men sizga oddiy misolni keltiraman, kamtar velcro. Kamtar velkro boshlang
+
+34
+00:03:32,600 --> 00:03:38,360
+anda unchalik kamtar emas edi. Bu kosmik tadqiqotlarda,
+
+35
+00:03:38,360 --> 00:03:45,479
+NASA tadqiqotlarida paydo bo'lgan rivojlanishning bir qismi edi. U astronavt kiyimlari uchun ishlatilgan. Velcro shunday tug'ilgan.
+
+36
+00:03:45,479 --> 00:03:52,279
+Va u mavjud bo'lgandan so'ng, u uchun juda ko'p yangi foydalanish holatlari topildi. Bu soat belbog'
+
+37
+00:03:52,279 --> 00:03:58,440
+larining bir qismi, poyabzalning bir qismi, bizda mavjud bo'lgan sumkalarning bir qismi. Shunday qilib, u qandaydir tarzda
+
+38
+00:03:58,440 --> 00:04:05,559
+kosmik tadqiqotlardan aylandi, u kamtar foydalanish holatini topdi, lekin bir nechta kamtar foydalanish holatlari. Shunday qilib, texnologi
+
+39
+00:04:05,559 --> 00:04:12,600
+ya surish - bu yechim mavjud. Ko'pchiligingiz patentlar mavjudligini topishingiz mumkin, hatto
+
+40
+00:04:12,600 --> 00:04:18,200
+ular sizning patentlaringiz bo'lmasa ham. Ko'pgina akademik muassasalar berishni istagan patentlari borligini topasiz
+
+41
+00:04:18,200 --> 00:04:25,160
+, berishni to'g'ri so'z emas, balki ular litsenziyalashni xohlashadi, ular o'sha
+
+42
+00:04:25,160 --> 00:04:31,239
+texnologiyani tadbirkorga litsenziyalashni xohlaydiki, akademik tadqiqotlar bozorga olinadi va
+
+43
+00:04:31,239 --> 00:04:36,600
+ta'sir qiladi. Bozorga ta'sir laboratoriyasi buni biz shunday ataymiz. Shunday qilib, bu erda mavjud bo'lgan texnologiya
+
+44
+00:04:36,600 --> 00:04:42,279
+va tadbirkor foydalanish holatini topish borish uchun, bir mijoz topish borish uchun, bir bozor topish borish
+
+45
+00:04:42,279 --> 00:04:47,399
+va mijozning ehtiyojini hal qilish uchun kutmoqda. Shunday qilib, mening tavsiyam
+
+46
+00:04:47,399 --> 00:04:52,200
+sizga ko'proq tanish bo'lgan har ikki tomonga qarash, lekin iltimos, patentga o'zingiz ega bo'lishingiz kerakligiga
+
+47
+00:04:52,200 --> 00:04:57,559
+yoki texnologiyaga o'zingiz ega bo'lishingiz kerakligiga ishonmang. Texnologiya akademik institutlar
+
+48
+00:04:57,559 --> 00:05:05,160
+va ilmiy-tadqiqot laboratoriyalaridan tijoratlashtirish va texnologiyalar transferi uchun mavjud. Siz
+
+49
+00:05:05,160 --> 00:05:10,839
+uchun hal qilishni istagan fikrni topish haqida qanday borasiz haqida gapirgan holda, bu qiymat qanday yaratilganligini tushuntirish
+
+50
+00:05:10,839 --> 00:05:19,000
+dir. Qiymat uchun inglizcha so'z qiymat yoki ahamiyatga ega yoki ahamiyatga ega. Ko'pincha narx bilan aralashtir
+
+51
+00:05:19,000 --> 00:05:24,679
+iladi. Men bu kliker uchun 3000 rupiyni bilasiz to'laganimdek ko'pincha aralashib ketadi, shuning uchun
+
+52
+00:05:24,679 --> 00:05:31,160
+bu klikerning qiymati 3000 rupiyni tashkil qiladi. Yo'q, bunday bo'lishi kerak emas va men sizga berishim mumkin bo'lgan misol
+
+53
+00:05:31,160 --> 00:05:39,239
+bir oz shisha suv haqida. Bu qimmatga tushadi yoki u narxi ehtimol 10 rupiydir, lekin
+
+54
+00:05:39,239 --> 00:05:45,320
+bir dhaba da shirinlikda siz haqiqatan ham chanqoq bilasiz va siz sovuq shisha suv olasiz,
+
+55
+00:05:45,959 --> 00:05:52,279
+o'sha shishaning qiymati 10 rupiya emas, balki ko'p marta 10 rupiyni tashkil qiladi. Keling, bugungi kunda
+
+56
+00:05:52,279 --> 00:05:58,600
+elektrotransport vositasini misol qilib olaylik. Narx x bo'lishi mumkin, ammo
+
+57
+00:05:59,399 --> 00:06:06,200
+hind kontekstida etkazib beradigan qiymat benzin narxini tejash haqida bo'lishi mumkin. Bu mijozning o'zi uchun
+
+58
+00:06:06,200 --> 00:06:11,959
+iqtisodiy qiymat bo'lgan bitta qiymat. Ele
+
+59
+00:06:16,760 --> 00:06:22,040
+ktr transport vositasining ko'plab mijozlar uchun xizmat qiladigan boshqa hissiy qadriyat shundaki, u meni sayyoramni qutqarayotganimni his qilmoqda va men orqada yaxshiroq narsalarni qoldiraman yoki farzandlarim va
+
+60
+00:06:22,040 --> 00:06:27,799
+nabiralarim tashvishlanadigan darajada orqada yomonroq narsalarni qoldirmaslik. Shunday qilib, qiymat shunchaki narxdan ancha katta fikrdir.
+
+61
+00:06:27,799 --> 00:06:33,720
+Uning narxi aniqlanmagan. U ma'lum darajada narxda ushlangan. Nima, qiymat qanday amalga osh
+
+62
+00:06:33,720 --> 00:06:39,880
+adi? Muayyan maqsadli segment uchun yechim orqali muammo hal qilinadigan joyda sodir bo'ladi.
+
+63
+00:06:39,880 --> 00:06:45,880
+Shunday qilib, muammo, yechim va maqsadli bozor bo'lgan bu uchburchak biz
+
+64
+00:06:45,959 --> 00:06:53,720
+qiymat elementlarini aniqlash uchun birgalikda kerak. Qiymat va baholash haqida tezkor xulosa, chunki ko'pincha biz ushbu shartlar bilan aral
+
+65
+00:06:53,720 --> 00:06:58,519
+ashib qolamiz. Qiymat kompaniya, startap, tadbirkor o'z mijozlariga etkazib beradigan narsadir.
+
+66
+00:06:59,160 --> 00:07:06,119
+Sizga shisha suvga misol keltirdim. Men sizga o'sha mahsulotni
+
+67
+00:07:06,119 --> 00:07:13,160
+sotib olayotgan yoki o'sha mahsulotni ishlatayotgan mijoz tomonidan qiymat qanday qabul qilinishi haqida transport vositasi, elektr avtomobil misolini keltirdim. Biroq, bah
+
+68
+00:07:13,160 --> 00:07:19,880
+olash mijoz tomonidan emas, balki investor tomonidan qabul qilinadi yoki ko'riladi. Men juda oddiy tushuncha bor,
+
+69
+00:07:19,880 --> 00:07:24,760
+qaysi startaplar yaxshi ish qilish kerak,
+
+70
+00:07:24,760 --> 00:07:31,239
+o'z mijozlariga qiymat etkazib katta ish qilish kerak va baholash avtomatik ravishda quyidagicha. Shunday qilib, agar siz tadbirkorlar sifatida
+
+71
+00:07:31,239 --> 00:07:37,320
+mijozlaringiz tomonidan to'g'ri ish qilishga va ularga istisno qiymatni etkazib berishga e'tibor qarat
+
+72
+00:07:37,320 --> 00:07:42,760
+sangiz, investorlar baholashning foydasini berishadi. Faqat bitta satr men baholash haqida aytaman, shunda
+
+73
+00:07:43,559 --> 00:07:49,720
+uni boshqa joydan o'rganishingiz shart emas lekin 1 milliard AQSh dollari miqdoridagi baho
+
+74
+00:07:49,720 --> 00:07:55,880
+unicorn deb ataladi. Bir milliard AQSh dollariga baholangan startap yoki bugungi kunda
+
+75
+00:07:55,880 --> 00:08:03,320
+taxminan 8400 milliardni tashkil etadigan kompaniya unicorn deb ataladi. Lekin yana takrorlamoqchiman, siz tadbirkorlar sifatida
+
+76
+00:08:03,320 --> 00:08:08,839
+mijozlar qiymatini etkazib berishga e'tibor qaratishingiz kerak, investorlar siz qiymatni et
+
+77
+00:08:08,839 --> 00:08:14,519
+kazib berar ekan, sizga baholashning foydasini beradi.

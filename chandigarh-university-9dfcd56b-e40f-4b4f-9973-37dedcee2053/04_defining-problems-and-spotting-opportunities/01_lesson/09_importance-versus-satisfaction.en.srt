@@ -1,0 +1,441 @@
+1
+00:00:01,270 --> 00:00:03,843
+as you're talking with customers,
+
+2
+00:00:03,843 --> 00:00:09,327
+understand that you need to differentiate
+importance versus satisfaction.
+
+3
+00:00:09,327 --> 00:00:13,270
+So customers might have a long
+list of things they would like.
+
+4
+00:00:13,270 --> 00:00:16,850
+They might want your product to
+have 10 different capabilities.
+
+5
+00:00:16,850 --> 00:00:18,960
+Should you build that?
+
+6
+00:00:18,960 --> 00:00:21,160
+Probably not.
+
+7
+00:00:21,160 --> 00:00:22,967
+No is the short answer.
+
+8
+00:00:22,967 --> 00:00:24,179
+Why?
+
+9
+00:00:24,179 --> 00:00:26,650
+It might take too long to build the thing.
+
+10
+00:00:26,650 --> 00:00:30,650
+By the time you get it built, they might
+want something entirely different.
+
+11
+00:00:30,650 --> 00:00:32,840
+It might be too complicated.
+
+12
+00:00:32,840 --> 00:00:34,794
+It might be outside of your skill set.
+
+13
+00:00:34,794 --> 00:00:38,362
+Outside of the skill sets of the team
+that you're trying to assemble.
+
+14
+00:00:38,362 --> 00:00:42,595
+And you might have a difficult time even
+figuring out how to do some of the things,
+
+15
+00:00:42,595 --> 00:00:45,010
+even if you bring in outside expertise.
+
+16
+00:00:45,010 --> 00:00:47,861
+Also, there's a question of expense.
+
+17
+00:00:47,861 --> 00:00:50,394
+If you build everything
+they could imagine, and
+
+18
+00:00:50,394 --> 00:00:54,491
+you pulled in the leading experts in the
+industry to figure out how to build it.
+
+19
+00:00:54,491 --> 00:00:59,740
+And then you bring it to them and it costs
+five times as much as they want to pay.
+
+20
+00:00:59,740 --> 00:01:01,345
+They're not going to buy it.
+
+21
+00:01:01,345 --> 00:01:03,730
+And you've done it all for no reason.
+
+22
+00:01:03,730 --> 00:01:08,762
+It's been an interesting science project,
+but not a valuable product for the market.
+
+23
+00:01:08,762 --> 00:01:11,780
+And not something that makes
+any economic sense for you.
+
+24
+00:01:11,780 --> 00:01:17,256
+So again, be understanding that you
+don't have to deliver every want and
+
+25
+00:01:17,256 --> 00:01:20,451
+every desire that a customer may express.
+
+26
+00:01:21,950 --> 00:01:23,540
+You want to prioritize.
+
+27
+00:01:23,540 --> 00:01:27,929
+You want to understand the importance
+of different elements based on
+
+28
+00:01:27,929 --> 00:01:29,080
+customer value.
+
+29
+00:01:29,080 --> 00:01:32,580
+You want to focus on what's
+going to be satisfying for them.
+
+30
+00:01:32,580 --> 00:01:37,690
+You want to be mindful of time and extents
+associated with these things as well.
+
+31
+00:01:37,690 --> 00:01:41,940
+Your resources are not unbounded,
+particularly the startup.
+
+32
+00:01:41,940 --> 00:01:43,780
+You don't have a lot of time and money.
+
+33
+00:01:43,780 --> 00:01:45,850
+Increasingly, it's a large company.
+
+34
+00:01:45,850 --> 00:01:47,476
+You don't have a lot of time or
+
+35
+00:01:47,476 --> 00:01:51,010
+enough money to do everything that
+the company might want to do.
+
+36
+00:01:51,010 --> 00:01:54,040
+So you need to be discerning
+with your resources and
+
+37
+00:01:54,040 --> 00:01:57,650
+you want to understand
+the customer's willingness to pay.
+
+38
+00:01:57,650 --> 00:01:59,430
+And I can't emphasize this enough.
+
+39
+00:01:59,430 --> 00:02:04,065
+There are many examples of great
+products coming to the market that we're
+
+40
+00:02:04,065 --> 00:02:05,344
+just priced wrong.
+
+41
+00:02:05,344 --> 00:02:07,068
+Priced too high.
+
+42
+00:02:07,068 --> 00:02:11,703
+Because the value that they delivered did
+not match what the customer wants to pay
+
+43
+00:02:11,703 --> 00:02:12,810
+for that product.
+
+44
+00:02:12,810 --> 00:02:16,277
+So you want to get a good
+sense of that early on and
+
+45
+00:02:16,277 --> 00:02:21,159
+you want to be very aware of value and
+competition in that context.
+
+46
+00:02:21,159 --> 00:02:24,479
+So this is a simple way of just
+comparing these two elements.
+
+47
+00:02:24,479 --> 00:02:28,515
+Where on the y axis you have
+the importance of the user need and
+
+48
+00:02:28,515 --> 00:02:32,890
+on the X axis you have user
+satisfaction with current solutions.
+
+49
+00:02:32,890 --> 00:02:36,085
+And as you're doing your
+customer discovery interviews and
+
+50
+00:02:36,085 --> 00:02:38,904
+you're asking them about
+the importance of needs and
+
+51
+00:02:38,904 --> 00:02:42,047
+their satisfaction with
+current competitive offerings.
+
+52
+00:02:42,047 --> 00:02:47,144
+You can begin to categorize
+opportunities and one of four areas.
+
+53
+00:02:47,144 --> 00:02:49,310
+In the lower left hand side.
+
+54
+00:02:49,310 --> 00:02:54,138
+If it's not very important and they're
+not very satisfied what's out there,
+
+55
+00:02:54,138 --> 00:02:56,750
+you probably don't need to focus on that.
+
+56
+00:02:56,750 --> 00:03:00,850
+It's not important to begin with
+as we work our way to the right.
+
+57
+00:03:00,850 --> 00:03:04,411
+If there is something that's of low
+importance and they are very satisfied
+
+58
+00:03:04,411 --> 00:03:08,490
+with competing solutions, that's probably
+not fertile ground for you, either.
+
+59
+00:03:08,490 --> 00:03:13,006
+If the competitors are already doing
+a great job solving that problem,
+
+60
+00:03:13,006 --> 00:03:17,770
+you probably going to have a hard time
+convincing that customer to switch.
+
+61
+00:03:17,770 --> 00:03:20,024
+If we move to the upper right quadrant.
+
+62
+00:03:20,024 --> 00:03:23,918
+Here, we're beginning to get
+something important for customers and
+
+63
+00:03:23,918 --> 00:03:25,630
+that high area of user needs.
+
+64
+00:03:25,630 --> 00:03:30,118
+But if the competitors again are doing
+a great job, you probably don't want to go
+
+65
+00:03:30,118 --> 00:03:34,420
+a head to head with the incumbents that
+the customers are already happy with.
+
+66
+00:03:34,420 --> 00:03:37,543
+That leaves us with the upper
+left hand quadrant.
+
+67
+00:03:37,543 --> 00:03:43,079
+Where the user, the prospective customers,
+have some important needs have something
+
+68
+00:03:43,079 --> 00:03:48,120
+that they want solved, have a problem
+that's compelling and urgent for them.
+
+69
+00:03:48,120 --> 00:03:52,440
+And the competitors are doing a lousy
+job trying to solve that problem.
+
+70
+00:03:52,440 --> 00:03:54,020
+That's the sweet spot.
+
+71
+00:03:54,020 --> 00:03:55,350
+That's where you want to be.
+
+72
+00:03:55,350 --> 00:03:59,940
+Be somewhere that customers have
+an urgent problem that's underserved.
+
+73
+00:03:59,940 --> 00:04:04,456
+And where competitors are either not doing
+it are not doing a good enough job and
+
+74
+00:04:04,456 --> 00:04:06,251
+trying to solve that problem.
+
+75
+00:04:07,840 --> 00:04:12,300
+So focusing again on those high knees,
+low satisfaction with competitors.
+
+76
+00:04:12,300 --> 00:04:16,889
+Area What we want to recognize, too,
+is that all needs are not equal for
+
+77
+00:04:16,889 --> 00:04:17,750
+customers.
+
+78
+00:04:17,750 --> 00:04:20,140
+We need to prioritize them a bit.
+
+79
+00:04:20,140 --> 00:04:25,267
+And seek to understand what are the key
+elements, their water elements
+
+80
+00:04:25,267 --> 00:04:31,140
+that might be bugs or issues or problems
+with current software or other things.
+
+81
+00:04:31,140 --> 00:04:33,791
+What are those big needs
+as well that are out there?
+
+82
+00:04:34,880 --> 00:04:39,611
+We also want to think about where
+competing products may not be good enough.
+
+83
+00:04:39,611 --> 00:04:42,784
+So even if your product is
+better as a new entrant,
+
+84
+00:04:42,784 --> 00:04:47,331
+you have to be a lot better than
+competitors to get customers to switch.
+
+85
+00:04:47,331 --> 00:04:50,622
+In most cases, you're a new brand,
+perhaps an untrusted brand, or
+
+86
+00:04:50,622 --> 00:04:52,540
+even if you're an existing company.
+
+87
+00:04:52,540 --> 00:04:55,512
+If you're not known for
+doing that kind of product already,
+
+88
+00:04:55,512 --> 00:04:56,921
+it's a steep hill to climb.
+
+89
+00:04:56,921 --> 00:04:59,528
+To get customers to see
+you in a different way.
+
+90
+00:04:59,528 --> 00:05:02,166
+You've got to be
+sufficiently differentiated.
+
+91
+00:05:02,166 --> 00:05:06,582
+And significantly better than
+what they're already used to.
+
+92
+00:05:06,582 --> 00:05:10,922
+So search for customers that
+would benefit for that product.
+
+93
+00:05:10,922 --> 00:05:14,307
+Search for customers that have
+the most significant need or
+
+94
+00:05:14,307 --> 00:05:18,105
+the most urgent need or
+the highest willingness to pay, perhaps.
+
+95
+00:05:18,105 --> 00:05:21,739
+And let that guide you towards what
+your initial target market should be.

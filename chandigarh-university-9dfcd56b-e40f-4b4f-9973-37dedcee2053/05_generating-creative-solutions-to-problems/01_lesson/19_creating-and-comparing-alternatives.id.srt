@@ -1,0 +1,463 @@
+1
+00:00:01,275 --> 00:00:06,307
+Dalam video ini saya ingin berbicara tentang kekuatan membuat dan membandingkan alternatif.
+
+2
+00:00:06,307 --> 00:00:08,723
+Dan untuk melakukan itu saya akan berbagi beberapa penelitian
+
+3
+00:00:08,723 --> 00:00:13,572
+yang dilakukan Steven Dow sebagai sarjana postdoctoral dengan saya di Universitas Stanford.
+
+4
+00:00:14,741 --> 00:00:18,340
+Saat Anda mendesain, apakah lebih masuk akal untuk mencari kualitas
+
+5
+00:00:18,340 --> 00:00:21,940
+dan mencoba menghasilkan desain terbaik?
+
+6
+00:00:21,940 --> 00:00:29,131
+Atau apakah lebih masuk akal untuk mencari kuantitas terlebih dahulu sebagai jalan untuk mencoba dan belajar dan memahami?
+
+7
+00:00:29,131 --> 00:00:34,967
+Ada cerita yang diceritakan Bayles dan Orland tentang seorang guru seni yang membagi kelas menjadi dua,
+
+8
+00:00:34,967 --> 00:00:37,046
+dan dia mengatakan setengah dari kelas,
+
+9
+00:00:37,046 --> 00:00:42,779
+“Anda akan dinilai secara eksklusif berdasarkan kualitas hal terbaik yang Anda buat.”
+
+10
+00:00:42,779 --> 00:00:44,557
+Dia memberi tahu separuh kelas lainnya,
+
+11
+00:00:44,557 --> 00:00:48,281
+“Anda akan dinilai berdasarkan jumlah barang yang Anda buat.
+
+12
+00:00:48,281 --> 00:00:52,446
+Tidak peduli seberapa bagus itu; yang penting adalah seberapa banyak yang Anda hasilkan.”
+
+13
+00:00:52,446 --> 00:00:57,799
+Dan apa yang ditemukan guru ini adalah bahwa sementara kelompok kuantitas sibuk mengaduk tumpukan pekerjaan kami -
+
+14
+00:00:57,799 --> 00:00:59,842
+dan belajar dari kesalahan mereka -
+
+15
+00:00:59,842 --> 00:01:02,613
+kelompok kualitas duduk berteori, dan pada akhirnya
+
+16
+00:01:02,613 --> 00:01:07,705
+mereka memiliki sedikit lebih banyak untuk ditunjukkan untuk upaya mereka daripada teori muluk dan tumpukan tanah liat mati.
+
+17
+00:01:07,705 --> 00:01:14,096
+Jadi ini memberi kita beberapa intuisi bahwa dengan cepat menghasilkan banyak alternatif memiliki banyak nilai.
+
+18
+00:01:14,096 --> 00:01:19,095
+Dan untuk mengeksplorasi ini lebih lanjut, Steven dan saya meminta orang-orang membuat perangkat tetes telur.
+
+19
+00:01:19,095 --> 00:01:21,096
+Anda mungkin telah melakukan ini ketika Anda masih di sekolah menengah.
+
+20
+00:01:21,096 --> 00:01:23,898
+Jika belum, itu sangat menyenangkan, dan saya sarankan untuk mencobanya.
+
+21
+00:01:23,898 --> 00:01:25,708
+Dan apa yang dapat Anda lakukan dengan perangkat tetesan telur,
+
+22
+00:01:25,708 --> 00:01:30,286
+adalah Anda sedang membangun alat yang akan melindungi telur dari jatuh.
+
+23
+00:01:30,286 --> 00:01:36,432
+Di sini kami membuang satu dari jendela kantor lantai tiga saya dan, lihatlah, telur itu bertahan.
+
+24
+00:01:36,432 --> 00:01:42,083
+Dan kami menguji sejumlah besar orang dalam perbedaan desain ini dan orang-orang datang dengan segala macam hal.
+
+25
+00:01:42,083 --> 00:01:47,588
+Mereka datang dengan ide-ide bagus, dan ide-ide buruk, dan solusi kreatif, dan yang benar-benar tidak imajinatif.
+
+26
+00:01:47,588 --> 00:01:50,460
+Dan satu hal yang benar-benar menarik adalah bahwa,
+
+27
+00:01:50,460 --> 00:01:58,479
+secara agregat, orang sering memilih satu ide sejak dini, dan mereka tetap menggunakannya untuk merugikan mereka.
+
+28
+00:01:58,479 --> 00:02:02,582
+Dan di sini ada beberapa peserta yang berbicara tentang pengalaman itu.
+
+29
+00:02:02,582 --> 00:02:07,395
+(Tidak, saya tidak tahu, untuk beberapa alasan ini... ini tampaknya menjadi satu-satunya ide, karena
+
+30
+00:02:07,395 --> 00:02:12,163
+perlu ada platform dan kemudian akan menjadi bantalan, jika mungkin, dengan bahan-bahannya.
+
+31
+00:02:12,163 --> 00:02:14,286
+Aku... aku tidak melihat apapun, dengan cara lain.
+
+32
+00:02:14,286 --> 00:02:18,331
+>> Saya bukan pemikir outside-the-box yang sangat baik,
+
+33
+00:02:18,331 --> 00:02:21,977
+jadi saya hanya punya satu ide dan saya akan mencoba dan membuatnya bekerja.
+
+34
+00:02:21,977 --> 00:02:27,512
+>> Saya agak pergi dengan seluruh ide parasut, dan apa yang saya miliki dari awal. Jadi.
+
+35
+00:02:27,512 --> 00:02:33,249
+>> Ini adalah pendekatan terbaik untuk desain seperti itu.)
+
+36
+00:02:34,172 --> 00:02:38,970
+Apa yang kita lihat di sini adalah contoh dari apa yang disebut Karl Duncker sebagai “fiksasi fungsional.”
+
+37
+00:02:38,970 --> 00:02:44,585
+Dalam sejumlah percobaan yang dia jalankan pada tahun 1940-an, dia memberi orang-orang tugas seperti ini:
+
+38
+00:02:44,585 --> 00:02:50,103
+“Pasang lilin ke dinding sehingga tidak ada lilin yang menetes di atas meja.”
+
+39
+00:02:50,103 --> 00:02:53,352
+Sepuluh, dua puluh persen orang menemukan jawabannya.
+
+40
+00:02:53,352 --> 00:03:03,245
+Luangkan waktu sejenak dan lihat apakah Anda bisa mengetahuinya.
+
+41
+00:03:03,245 --> 00:03:07,665
+Solusinya - seperti yang Anda miliki, tetapi saya yakin banyak orang tidak -
+
+42
+00:03:07,665 --> 00:03:13,495
+adalah mengambil kotak yang memegang paku payung dan menggunakannya sebagai wadah untuk lilin.
+
+43
+00:03:13,495 --> 00:03:16,619
+Itu akan melindungi lilin agar tidak menetes di atas meja.
+
+44
+00:03:16,619 --> 00:03:24,239
+Dan yang menarik dari ini adalah, karena paku payung ada di dalam kotak, kita tidak melihat kotaknya.
+
+45
+00:03:24,239 --> 00:03:29,640
+Jika Anda memberi orang pengaturan yang sama persis, di mana paku payung berada di luar kotak,
+
+46
+00:03:29,640 --> 00:03:33,851
+tiba-tiba kotak itu menjadi jelas tersedia sebagai sumber daya
+
+47
+00:03:33,851 --> 00:03:37,074
+dan hampir semua orang memecahkan masalah yang persis sama.
+
+48
+00:03:37,074 --> 00:03:39,463
+Jadi Stephen dan saya berangkat dan mencoba mencari tahu
+
+49
+00:03:39,463 --> 00:03:44,788
+apakah kami dapat menambah proses desain orang untuk membuat mereka mengeksplorasi lebih banyak alternatif.
+
+50
+00:03:44,788 --> 00:03:49,533
+Dan salah satu hal yang kami lakukan, adalah kami memaksa orang untuk datang dengan banyak alternatif secara paralel.
+
+51
+00:03:49,533 --> 00:03:52,162
+Kami menyebutnya prototipe paralel,
+
+52
+00:03:52,162 --> 00:03:58,653
+dan dalam penelitian khusus ini kami meminta orang-orang mendesain iklan grafis untuk web.
+
+53
+00:03:58,653 --> 00:04:01,509
+Jadi, kita akan menempatkan orang dalam salah satu dari dua kondisi:
+
+54
+00:04:01,509 --> 00:04:07,824
+Anda akan berada dalam kondisi serial, di mana Anda secara iteratif membuat enam prototipe dari awal hingga akhir;
+
+55
+00:04:07,824 --> 00:04:13,635
+atau dalam kondisi paralel, di mana Anda membuat tiga alternatif, mendapatkan umpan balik, membuat dua lagi,
+
+56
+00:04:13,635 --> 00:04:16,080
+mendapatkan umpan balik, dan kemudian membuat yang terakhir.
+
+57
+00:04:16,080 --> 00:04:20,834
+Saya harus mengklarifikasi bahwa jumlah waktu yang tersedia persis sama di kedua kondisi,
+
+58
+00:04:20,834 --> 00:04:24,506
+dan dalam kedua kondisi tersebut orang mendapat jumlah umpan balik yang persis sama.
+
+59
+00:04:24,506 --> 00:04:27,631
+Satu-satunya perbedaan adalah kapan dan bagaimana mereka mendapatkannya.
+
+60
+00:04:29,354 --> 00:04:33,709
+Dan, sekali lagi, orang-orang datang dengan segala macam hal: Ide-ide kreatif dan ide-ide buruk,
+
+61
+00:04:33,709 --> 00:04:41,923
+dieksekusi dengan baik dan dieksekusi dengan buruk, dan, secara keseluruhan, kami dapat mengukur, menggunakan analisis web,
+
+62
+00:04:41,923 --> 00:04:46,617
+rasio klik-tayang yang orang-orang klik pada iklan ini.
+
+63
+00:04:46,617 --> 00:04:52,580
+Jadi, selama beberapa tahun terakhir, kami telah menjalankan jutaan iklan di web.
+
+64
+00:04:52,580 --> 00:04:57,868
+Dan apa yang kita lihat, secara agregat, adalah bahwa peserta yang mendapatkan obat desain paralel —
+
+65
+00:04:57,868 --> 00:05:02,806
+yang dipaksa untuk membuat beberapa alternatif secara paralel — memiliki rasio klik-tayang yang lebih tinggi:
+
+66
+00:05:02,806 --> 00:05:07,168
+Iklan yang mereka buat diklik lebih dari iklan dalam kondisi serial.
+
+67
+00:05:07,168 --> 00:05:13,247
+Dan tidak hanya itu, tetapi orang-orang yang mengklik iklan tersebut dan kemudian pergi ke situs kemudian
+
+68
+00:05:13,247 --> 00:05:16,329
+menghabiskan lebih banyak waktu di situs itu
+
+69
+00:05:16,329 --> 00:05:21,500
+dan apa yang dikatakan kepada kami adalah bahwa kami mendapatkan orang yang tepat melalui iklan tersebut.
+
+70
+00:05:22,039 --> 00:05:27,799
+Kami juga memiliki pakar — baik profesional periklanan maupun klien untuk situs web ini —
+
+71
+00:05:27,799 --> 00:05:34,171
+menilai kualitas iklan dan para ahli juga menilai kualitas iklan paralel menjadi lebih tinggi.
+
+72
+00:05:34,171 --> 00:05:38,720
+Dan kemudian kami memiliki iklan yang dinilai oleh kerumunan online untuk keragaman iklan.
+
+73
+00:05:38,720 --> 00:05:42,592
+Dan yang kita lihat adalah iklan dalam kondisi paralel juga lebih beragam.
+
+74
+00:05:44,330 --> 00:05:48,625
+Jadi mengapa pendekatan paralel menghasilkan hasil yang lebih baik?
+
+75
+00:05:49,379 --> 00:05:53,754
+Saya pikir salah satu hal penting yang membuat banyak alternatif secara paralel,
+
+76
+00:05:53,754 --> 00:05:56,904
+adalah memisahkan ego Anda dari hal yang Anda buat.
+
+77
+00:05:56,904 --> 00:06:02,655
+Jika saya hanya memiliki satu ide dan Anda mengkritiknya, saya akan memperlakukannya sebagai umpan balik tentang saya;
+
+78
+00:06:02,655 --> 00:06:06,412
+sedangkan jika saya memiliki beberapa ide yang berbeda dan saya mendapat kritik tentang mereka,
+
+79
+00:06:06,412 --> 00:06:12,150
+saya dapat melihat bahwa umpan baliknya tentang ide-ide dan bukan referendum pada saya sebagai pribadi,
+
+80
+00:06:12,150 --> 00:06:18,083
+Juga, secara otomatis, dengan menciptakan beberapa alternatif, orang terinspirasi untuk membandingkan apa yang telah mereka buat
+
+81
+00:06:18,083 --> 00:06:23,213
+dan mencoba dan mentransfer apa yang telah mereka pelajari dari satu desain saat mereka maju di masa depan.
+
+82
+00:06:24,029 --> 00:06:27,173
+Dan kami melihat transfer ini di berbagai domain.
+
+83
+00:06:27,173 --> 00:06:30,847
+Misalnya, dalam penelitian Dedre Gentner tentang negosiasi bisnis,
+
+84
+00:06:30,847 --> 00:06:34,524
+dia meminta peserta membaca kasus sekolah bisnis,
+
+85
+00:06:34,524 --> 00:06:40,286
+dan dia meminta orang membaca kasus satu per satu dan memikirkan masing-masing secara individu,
+
+86
+00:06:40,286 --> 00:06:44,555
+atau dia meminta orang membacanya dua sekaligus dan membandingkannya.
+
+87
+00:06:44,555 --> 00:06:49,219
+Dan apa yang dia temukan adalah bahwa membuat orang membandingkan dua kasus —
+
+88
+00:06:49,219 --> 00:06:53,057
+untuk dapat membedakan mereka dan melihat kesamaan —
+
+89
+00:06:53,057 --> 00:06:58,804
+menghasilkan peningkatan tiga kali lipat dalam jumlah kebijaksanaan yang dapat mereka
+
+90
+00:06:58,804 --> 00:07:04,506
+keluarkan dari kasus-kasus itu dan transfer ke tugas negosiasi baru.
+
+91
+00:07:04,506 --> 00:07:10,410
+Jadi, apa yang kami dapatkan dari ini adalah bahwa mungkin ada beberapa manfaat besar dari menciptakan beberapa alternatif,
+
+92
+00:07:10,410 --> 00:07:13,980
+terutama untuk tim desain dan tidak hanya untuk desain individu.
+
+93
+00:07:13,980 --> 00:07:18,925
+Jadi percobaan berikutnya yang kami jalankan melihat berbagi beberapa alternatif.
+
+94
+00:07:20,064 --> 00:07:23,846
+Ide dasar yang sama - kami memiliki klien baru kali ini.
+
+95
+00:07:23,846 --> 00:07:27,048
+Dan kita akan memiliki orang-orang baik membuat dan berbagi banyak,
+
+96
+00:07:27,048 --> 00:07:29,423
+membuat beberapa dan berbagi yang terbaik,
+
+97
+00:07:29,423 --> 00:07:32,319
+atau membuat dan berbagi hanya satu.
+
+98
+00:07:32,319 --> 00:07:35,758
+Peserta datang dengan banyak desain yang berbeda.
+
+99
+00:07:35,758 --> 00:07:37,781
+Dan [apa] yang dapat Anda lihat adalah bahwa kondisi
+
+100
+00:07:37,781 --> 00:07:42,327
+“bagikan banyak” secara drastis mengungguli dua kondisi lainnya.
+
+101
+00:07:42,327 --> 00:07:48,257
+Jadi mampu membuat dan berbagi banyak desain memiliki manfaat yang sangat signifikan bagi tim.
+
+102
+00:07:48,257 --> 00:07:50,826
+Dan ada sejumlah alasan untuk ini.
+
+103
+00:07:50,826 --> 00:07:55,117
+Saya ingin menunjukkan satu secara khusus, yaitu peningkatan hubungan kelompok.
+
+104
+00:07:55,117 --> 00:07:59,745
+Ketika kami bertanya kepada orang-orang bagaimana perasaan mereka tentang rekan satu tim mereka, baik sebelum dan sesudah tugas,
+
+105
+00:07:59,745 --> 00:08:06,784
+dalam menciptakan dan berbagi satu kondisi, orang merasa lebih buruk tentang rekan satu tim mereka sesudahnya -
+
+106
+00:08:06,784 --> 00:08:13,907
+pendekatan desain tunggal dapat menciptakan permusuhan antara rekan satu tim, dan permusuhan -
+
+107
+00:08:13,907 --> 00:08:19,404
+sedangkan, ketika membuat dan berbagi banyak desain, orang merasa lebih baik tentang rekan satu tim mereka sesudahnya.
+
+108
+00:08:20,465 --> 00:08:25,290
+Salah satu manfaat penting dari berbagi banyak desain, baik dengan pengguna maupun dengan desainer,
+
+109
+00:08:25,290 --> 00:08:30,898
+adalah bahwa alternatif menyediakan kosakata untuk berbicara tentang ruang desain yang mungkin.
+
+110
+00:08:30,898 --> 00:08:35,072
+Seperti yang ditunjukkan Tohidi dan rekannya, ini bisa sangat berharga bagi
+
+111
+00:08:35,072 --> 00:08:38,220
+pengguna karena pengguna tidak tahu apa ruang desain yang mungkin.
+
+112
+00:08:38,220 --> 00:08:42,407
+Dan memiliki banyak alternatif memberikan kosakata ini.
+
+113
+00:08:43,268 --> 00:08:46,559
+Saya harap kuliah hari ini telah memberi Anda alat konseptual
+
+114
+00:08:46,559 --> 00:08:49,490
+mengapa sangat berharga untuk menciptakan banyak alternatif yang berbeda.
+
+115
+00:08:49,490 --> 00:08:53,302
+Dan saya harap ini akan sangat berguna bagi Anda saat Anda mengerjakan proyek desain Anda.
+
+116
+00:08:53,302 --> 00:08:56,640
+Aku akan menemuimu lain kali.

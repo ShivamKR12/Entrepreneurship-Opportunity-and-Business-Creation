@@ -1,0 +1,370 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done is a different
+approach that you can
+
+2
+00:00:05,070 --> 00:00:09,315
+use in contrast or as a
+companion to Gap Analysis.
+
+3
+00:00:09,315 --> 00:00:13,080
+This is an outcome-driven
+innovation approach
+
+4
+00:00:13,080 --> 00:00:14,880
+that uses importance and
+
+5
+00:00:14,880 --> 00:00:17,430
+satisfaction to quantify
+opportunities similar to
+
+6
+00:00:17,430 --> 00:00:18,900
+Gap Analysis but through
+
+7
+00:00:18,900 --> 00:00:20,485
+a little bit of a different lens.
+
+8
+00:00:20,485 --> 00:00:22,560
+Here, the math is you would take
+
+9
+00:00:22,560 --> 00:00:24,690
+that important score and then add
+
+10
+00:00:24,690 --> 00:00:26,250
+to it the maximum of
+
+11
+00:00:26,250 --> 00:00:29,655
+the importance minus
+satisfaction or 0,
+
+12
+00:00:29,655 --> 00:00:31,930
+whichever one of those
+factors is higher,
+
+13
+00:00:31,930 --> 00:00:34,725
+and that will give you
+an opportunity score.
+
+14
+00:00:34,725 --> 00:00:39,290
+What this does, is it gives
+you a sense of a rating.
+
+15
+00:00:39,290 --> 00:00:40,970
+You can use 0-10,
+
+16
+00:00:40,970 --> 00:00:43,130
+for example, for each rating.
+
+17
+00:00:43,130 --> 00:00:47,105
+What you are able to do from
+there is to assign a score
+
+18
+00:00:47,105 --> 00:00:50,240
+using this formula to
+
+19
+00:00:50,240 --> 00:00:51,320
+the various features or
+
+20
+00:00:51,320 --> 00:00:52,835
+functions that
+you're considering.
+
+21
+00:00:52,835 --> 00:00:54,805
+Higher scores are better.
+
+22
+00:00:54,805 --> 00:00:56,570
+You're able to further
+
+23
+00:00:56,570 --> 00:00:58,730
+differentiate what
+features you might want to
+
+24
+00:00:58,730 --> 00:01:00,830
+prioritize or what
+benefits you might want
+
+25
+00:01:00,830 --> 00:01:03,860
+to emphasize versus others.
+
+26
+00:01:03,860 --> 00:01:07,145
+In this Jobs to be
+Done definition,
+
+27
+00:01:07,145 --> 00:01:10,275
+what we see here is
+its methodology,
+
+28
+00:01:10,275 --> 00:01:11,970
+the way you can
+look at customers,
+
+29
+00:01:11,970 --> 00:01:13,695
+and why they buy products.
+
+30
+00:01:13,695 --> 00:01:15,120
+What's the purpose?
+
+31
+00:01:15,120 --> 00:01:16,940
+What is the task or the job
+
+32
+00:01:16,940 --> 00:01:19,195
+that you want that
+product to do for you?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen also has
+
+34
+00:01:21,140 --> 00:01:22,520
+done some work in
+this area and has
+
+35
+00:01:22,520 --> 00:01:25,700
+promoted this approach
+of Jobs to be Done.
+
+36
+00:01:25,700 --> 00:01:28,445
+It's not just, do you
+need a slide advancer,
+
+37
+00:01:28,445 --> 00:01:31,625
+or a clicker, it's well,
+why do you need it,
+
+38
+00:01:31,625 --> 00:01:33,125
+and what are you
+going to use it for,
+
+39
+00:01:33,125 --> 00:01:35,330
+and what's the benefit
+and the purpose,
+
+40
+00:01:35,330 --> 00:01:36,470
+and what features and
+
+41
+00:01:36,470 --> 00:01:38,510
+functions are important
+to you with that?
+
+42
+00:01:38,510 --> 00:01:41,850
+Again, it's another way
+to think about the why.
+
+43
+00:01:42,620 --> 00:01:47,435
+Are outcomes superior to
+customer needs or benefits?
+
+44
+00:01:47,435 --> 00:01:51,320
+Probably. When you
+think about customers,
+
+45
+00:01:51,320 --> 00:01:53,060
+they are often a bit maybe
+
+46
+00:01:53,060 --> 00:01:56,710
+ambiguous or imprecise in the
+language that they select,
+
+47
+00:01:56,710 --> 00:01:58,505
+and what we want to recognize
+
+48
+00:01:58,505 --> 00:02:00,710
+with our job in
+product management,
+
+49
+00:02:00,710 --> 00:02:02,750
+is we need to understand how to
+
+50
+00:02:02,750 --> 00:02:05,465
+differentiate and dig
+down in there a bit.
+
+51
+00:02:05,465 --> 00:02:08,090
+In that way, we can
+help define these needs
+
+52
+00:02:08,090 --> 00:02:10,405
+by better understanding
+the job itself,
+
+53
+00:02:10,405 --> 00:02:13,430
+and why is it that you
+want to do the thing?
+
+54
+00:02:13,660 --> 00:02:18,245
+A brief quote, I'm going to
+read along with you here,
+
+55
+00:02:18,245 --> 00:02:21,860
+"When you first start off
+trying to solve a problem,
+
+56
+00:02:21,860 --> 00:02:25,220
+the first solutions you come
+up with are very complex,
+
+57
+00:02:25,220 --> 00:02:26,990
+and most people stop there.
+
+58
+00:02:26,990 --> 00:02:28,580
+But if you keep going,
+
+59
+00:02:28,580 --> 00:02:30,095
+and live with the problem
+
+60
+00:02:30,095 --> 00:02:32,480
+and peel more layers
+off the onion,
+
+61
+00:02:32,480 --> 00:02:35,060
+you can oftentimes arrive
+
+62
+00:02:35,060 --> 00:02:37,625
+at some very elegant
+and simple solutions.
+
+63
+00:02:37,625 --> 00:02:39,800
+Most people just don't put in the
+
+64
+00:02:39,800 --> 00:02:42,715
+time or energy to get there."
+
+65
+00:02:42,715 --> 00:02:45,410
+I'll give you a
+moment to reflect on
+
+66
+00:02:45,410 --> 00:02:48,650
+the person who you
+might think this is,
+
+67
+00:02:48,650 --> 00:02:52,630
+or perhaps the company
+that you could think of,
+
+68
+00:02:52,630 --> 00:02:58,910
+who delivers elegant
+and simple products.
+
+69
+00:02:58,910 --> 00:03:04,470
+This solves compelling
+problems and does it well.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, the founder of Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+is who this quote
+is attributed to.
+
+72
+00:03:12,680 --> 00:03:14,630
+Again, think about that a bit in
+
+73
+00:03:14,630 --> 00:03:16,745
+the context of what's
+it going to take?
+
+74
+00:03:16,745 --> 00:03:18,320
+How much effort
+are you willing to
+
+75
+00:03:18,320 --> 00:03:20,530
+spend to understand why,
+
+76
+00:03:20,530 --> 00:03:23,090
+and how to get the minimum number
+
+77
+00:03:23,090 --> 00:03:25,975
+of features you might need
+to solve that problem.
+
+78
+00:03:25,975 --> 00:03:29,460
+Make it easy to design,
+
+79
+00:03:29,460 --> 00:03:32,280
+make it easier to use,
+
+80
+00:03:32,280 --> 00:03:34,195
+then people might anticipate,
+
+81
+00:03:34,195 --> 00:03:38,010
+while doing a great job
+in solving that problem.

@@ -1,0 +1,739 @@
+1
+00:00:00,000 --> 00:00:02,475
+Co to jest hipoteza popytu?
+
+2
+00:00:02,475 --> 00:00:03,540
+Gdzie pasuje do
+
+3
+00:00:03,540 --> 00:00:06,195
+tego szerszego obrazu obsługi rurociągu z rozwojem opartym na
+
+4
+00:00:06,195 --> 00:00:09,180
+hipotezach? W jaki sposób wykonanie
+
+5
+00:00:09,180 --> 00:00:10,650
+tej pracy poprawia
+
+6
+00:00:10,650 --> 00:00:12,255
+stan Twojego rurociągu i Twoje wyniki?
+
+7
+00:00:12,255 --> 00:00:14,970
+Przyjrzyjmy się temu.
+
+8
+00:00:14,970 --> 00:00:16,050
+Teraz, jeśli dopiero wychodzisz,
+
+9
+00:00:16,050 --> 00:00:17,460
+jeśli robisz specjalizację,
+
+10
+00:00:17,460 --> 00:00:18,870
+po prostu wychodzisz z
+
+11
+00:00:18,870 --> 00:00:20,130
+kursu rozwoju opartego na hipotezach,
+
+12
+00:00:20,130 --> 00:00:21,180
+będzie to trochę przeglądu,
+
+13
+00:00:21,180 --> 00:00:22,440
+ale potem przejdziemy do kilku
+
+14
+00:00:22,440 --> 00:00:25,455
+fajnych nowych przykładów i głębszego wyjaśnienia praktyki.
+
+15
+00:00:25,455 --> 00:00:28,710
+Mamy nasz rurociąg produktów.
+
+16
+00:00:28,710 --> 00:00:30,330
+Jesteśmy w tym obszarze
+
+17
+00:00:30,330 --> 00:00:32,960
+ciągłego projektowania i pytamy,
+
+18
+00:00:32,960 --> 00:00:34,790
+jak ulepszyć część
+
+19
+00:00:34,790 --> 00:00:36,830
+funkcji, które udostępniamy, które są cenne dla użytkownika,
+
+20
+00:00:36,830 --> 00:00:38,630
+poziom morza zaangażowania na
+
+21
+00:00:38,630 --> 00:00:40,880
+lub powyżej naszego celu, naszą intencję?
+
+22
+00:00:40,880 --> 00:00:42,950
+Często zamiast przechodzić przez
+
+23
+00:00:42,950 --> 00:00:44,060
+cały ten rurociąg i budować
+
+24
+00:00:44,060 --> 00:00:45,335
+wiele rzeczy i wypuszczać je,
+
+25
+00:00:45,335 --> 00:00:47,030
+próbujemy wymyślić, jak możemy to
+
+26
+00:00:47,030 --> 00:00:49,280
+zwarć, aby zminimalizować marnotrawstwo.
+
+27
+00:00:49,280 --> 00:00:51,035
+Właśnie tego szukamy,
+
+28
+00:00:51,035 --> 00:00:53,480
+testując hipotezę popytu, a praca nad
+
+29
+00:00:53,480 --> 00:00:56,180
+tym pochodzi z książki Erica Riesa zatytułowanej
+
+30
+00:00:56,180 --> 00:00:59,360
+Lean Startup, a teraz także wielu innych praktyków,
+
+31
+00:00:59,360 --> 00:01:01,220
+to naprawdę zmieniło sposób, w jaki robimy innowacje,
+
+32
+00:01:01,220 --> 00:01:03,425
+robimy startupy.
+
+33
+00:01:03,425 --> 00:01:05,290
+Przechodząc tutaj trochę bardziej szczegółowo.
+
+34
+00:01:05,290 --> 00:01:07,580
+Chodzi o to, że
+
+35
+00:01:07,580 --> 00:01:09,950
+przetestowaliśmy i zdefiniowaliśmy jeszcze
+
+36
+00:01:09,950 --> 00:01:11,490
+wcześniej hipotezę właściwego problemu.
+
+37
+00:01:13,670 --> 00:01:16,040
+Mamy na myśli bardzo konkretnego użytkownika, którego możemy sprawdzić
+
+38
+00:01:16,040 --> 00:01:19,820
+za pomocą pytania przesiewowego, takiego jak Trent,
+
+39
+00:01:19,820 --> 00:01:22,445
+technik, i mamy zadanie do wykonania hipotezę,
+
+40
+00:01:22,445 --> 00:01:24,530
+widok tego, co jest na liście Trent A,
+
+41
+00:01:24,530 --> 00:01:26,540
+i gdzie jest napięcie między
+
+42
+00:01:26,540 --> 00:01:28,490
+jego istniejącymi pracami do wykonania, które są dla
+
+43
+00:01:28,490 --> 00:01:30,275
+niego ważne a
+
+44
+00:01:32,240 --> 00:01:33,980
+obecnymi alternatywami, co możemy ustalić w wywiadach jakościowych,
+
+45
+00:01:33,980 --> 00:01:36,175
+ale gdzie zadaliśmy pytania niewiodące i widzimy, co widzimy Mamy tendencję do słuchania.
+
+46
+00:01:36,175 --> 00:01:39,470
+Tutaj, przeszliśmy do idei testowania popytu.
+
+47
+00:01:39,470 --> 00:01:41,000
+Pytamy, czy mamy
+
+48
+00:01:41,000 --> 00:01:43,730
+propozycję, która jest wystarczająco lepsza niż
+
+49
+00:01:43,730 --> 00:01:45,530
+obecne alternatywy w wykonywaniu
+
+50
+00:01:45,530 --> 00:01:47,180
+tej pracy, w której
+
+51
+00:01:47,180 --> 00:01:48,560
+zamierzamy uzyskać działanie ze strony użytkownika.
+
+52
+00:01:48,560 --> 00:01:49,910
+I wspaniała rzecz w Lean Startup,
+
+53
+00:01:49,910 --> 00:01:51,260
+ponieważ daje nam kilka sposobów na zrobienie
+
+54
+00:01:51,260 --> 00:01:52,745
+tego bez przechodzenia
+
+55
+00:01:52,745 --> 00:01:54,725
+i budowania całego dużego produktu.
+
+56
+00:01:54,725 --> 00:01:56,945
+Jednym ze sposobów spojrzenia na to,
+
+57
+00:01:56,945 --> 00:01:58,420
+co moim zdaniem jest przydatne,
+
+58
+00:01:58,420 --> 00:02:00,855
+jest krzywa BJ Fogga.
+
+59
+00:02:00,855 --> 00:02:04,080
+BJ Fogg jest wykładowcą w Stanford Business School
+
+60
+00:02:04,080 --> 00:02:06,140
+i ma tę krzywą, która
+
+61
+00:02:06,140 --> 00:02:08,540
+zasadniczo mówi, że istnieje związek między
+
+62
+00:02:08,540 --> 00:02:13,010
+motywacją a naprawdę określaniem jej jako popytu i zdolności,
+
+63
+00:02:13,010 --> 00:02:14,720
+co jest przeciwieństwem użyteczności.
+
+64
+00:02:14,720 --> 00:02:16,475
+Zdolność jest tym, jak łatwe jest coś,
+
+65
+00:02:16,475 --> 00:02:19,670
+użyteczność na krzywej jest jak trudna jest?
+
+66
+00:02:19,670 --> 00:02:20,975
+Wyobraź sobie punkt tutaj.
+
+67
+00:02:20,975 --> 00:02:23,360
+To lekarstwo na raka,
+
+68
+00:02:23,360 --> 00:02:24,500
+bardzo trudne do opanowania,
+
+69
+00:02:24,500 --> 00:02:26,515
+ale jesteś bardzo zmotywowany, aby go zdobyć,
+
+70
+00:02:26,515 --> 00:02:28,170
+a to jest laska gumy,
+
+71
+00:02:28,170 --> 00:02:30,275
+a to nam mówi, że
+
+72
+00:02:30,275 --> 00:02:33,080
+te dwie rzeczy są ze sobą powiązane, ale są różne.
+
+73
+00:02:33,080 --> 00:02:35,510
+Przydatne w tym jest myślenie
+
+74
+00:02:35,510 --> 00:02:38,030
+o tym, jak oddzielić te rzeczy,
+
+75
+00:02:38,030 --> 00:02:40,670
+abyśmy nie pomylili problemu, jednocześnie przyznając,
+
+76
+00:02:40,670 --> 00:02:42,230
+że kiedy widzimy na
+
+77
+00:02:42,230 --> 00:02:44,150
+wolności i naszą analitykę pola analitycznego,
+
+78
+00:02:44,150 --> 00:02:45,950
+powiedzmy, że użytkownicy coś robią lub nie.
+
+79
+00:02:45,950 --> 00:02:47,630
+Będzie to połączenie
+
+80
+00:02:47,630 --> 00:02:49,890
+popytu lub motywacji i zdolności.
+
+81
+00:02:49,890 --> 00:02:51,635
+Jednak w praktyce powiem, że
+
+82
+00:02:51,635 --> 00:02:54,485
+zespoły mają tendencję do testowania tutaj i testów tutaj,
+
+83
+00:02:54,485 --> 00:02:56,450
+to są praktyczne wyniki.
+
+84
+00:02:56,450 --> 00:02:59,195
+Z testowaniem popytu w ten sposób, w
+
+85
+00:02:59,195 --> 00:03:00,620
+zasadzie mówimy,
+
+86
+00:03:00,620 --> 00:03:02,525
+dobrze, cóż, mamy pomysł, który jest,
+
+87
+00:03:02,525 --> 00:03:07,380
+w naszym przypadku jest to potwierdzona hipoteza problemu,
+
+88
+00:03:07,380 --> 00:03:09,200
+i mamy hipotezę popytu,
+
+89
+00:03:09,200 --> 00:03:10,590
+która jest po prostu w prostych słowach,
+
+90
+00:03:10,590 --> 00:03:13,610
+jeśli zaoferujemy tę aplikację Trentowi,
+
+91
+00:03:13,610 --> 00:03:16,175
+technikowi, powiedzmy, wtedy
+
+92
+00:03:16,175 --> 00:03:18,840
+użyje jej i użyje do zamówienia większości swoich części.
+
+93
+00:03:22,415 --> 00:03:24,275
+To takie proste, ale samo zadeklarowanie tego zamiaru na
+
+94
+00:03:24,275 --> 00:03:26,605
+tym testowalnym forum zabierze Cię
+
+95
+00:03:26,605 --> 00:03:28,835
+długą drogę do tej praktyki,
+
+96
+00:03:28,835 --> 00:03:30,860
+a następnie jest to interesująca część,
+
+97
+00:03:30,860 --> 00:03:32,180
+minimalny opłacalny
+
+98
+00:03:32,180 --> 00:03:33,770
+produkt MVP, o którym być może słyszałeś,
+
+99
+00:03:33,770 --> 00:03:36,185
+i jest to pomysł, że jest to pojazd do testowania popytu, a nie 1.0.
+
+100
+00:03:36,185 --> 00:03:38,560
+To duża różnica. [niesłyszalne] to jedno.
+
+101
+00:03:38,560 --> 00:03:40,910
+1.0 i MVP to nie to samo w
+
+102
+00:03:40,910 --> 00:03:42,020
+sposób, w jaki są przeciwieństwami, ponieważ
+
+103
+00:03:42,020 --> 00:03:43,310
+cała idea z MVP polega na tym,
+
+104
+00:03:43,310 --> 00:03:45,830
+jak testujemy popyt i sprawdzamy lub
+
+105
+00:03:45,830 --> 00:03:48,470
+unieważniamy je bez budowania wielu programów.
+
+106
+00:03:48,470 --> 00:03:50,570
+To jest naprawdę praktyka,
+
+107
+00:03:50,570 --> 00:03:52,735
+dobra praktyka, której chcemy z tym posuwać.
+
+108
+00:03:52,735 --> 00:03:55,880
+Oto kilka archetypów tych MVP.
+
+109
+00:03:55,880 --> 00:03:58,130
+To nie wszystkie typy MVP, którymi są,
+
+110
+00:03:58,130 --> 00:03:59,675
+i jeśli użyjesz innych terminów
+
+111
+00:03:59,675 --> 00:04:01,625
+dla czegoś, co brzmi podobnie, jest w porządku.
+
+112
+00:04:01,625 --> 00:04:02,990
+Słowa są wadliwymi instrumentami,
+
+113
+00:04:02,990 --> 00:04:05,700
+ale warto je robić.
+
+114
+00:04:05,700 --> 00:04:08,145
+Testy dymu to klasyczny MVP.
+
+115
+00:04:08,145 --> 00:04:09,330
+Jeśli myślimy o zrobieniu
+
+116
+00:04:09,330 --> 00:04:13,095
+myjni samochodowej w aplikacji, Kalifornia,
+
+117
+00:04:13,095 --> 00:04:16,100
+możemy wyświetlać reklamy dla użytkowników wyszukujących
+
+118
+00:04:16,100 --> 00:04:17,585
+myjnię samochodową w tym obszarze
+
+119
+00:04:17,585 --> 00:04:19,260
+i sprawdzać, czy ludzie
+
+120
+00:04:21,185 --> 00:04:23,520
+klikają naszą myjnię samochodową, a to pozwala nam sprawdzić, czy szukają alternatywy.
+
+121
+00:04:23,520 --> 00:04:25,910
+To daje nam całkiem niezłe dowody,
+
+122
+00:04:25,910 --> 00:04:27,235
+aby przejść do następnego kroku.
+
+123
+00:04:27,235 --> 00:04:30,050
+Powiedziałbym, że wartość wnioskowania jest tam dość wysoka.
+
+124
+00:04:30,050 --> 00:04:31,490
+Głębokość obserwacji
+
+125
+00:04:31,490 --> 00:04:32,935
+jest jednak dość niska.
+
+126
+00:04:32,935 --> 00:04:34,210
+Dlaczego ktoś na to kliknął?
+
+127
+00:04:34,210 --> 00:04:35,530
+Dlaczego ktoś tego nie klikał?
+
+128
+00:04:35,530 --> 00:04:36,730
+Naprawdę niewiele o tym wiem.
+
+129
+00:04:36,730 --> 00:04:39,040
+Niewiele wiemy o tym użytkowniku.
+
+130
+00:04:39,040 --> 00:04:40,390
+Ktoś tam jest w Internecie.
+
+131
+00:04:40,390 --> 00:04:41,935
+Tak naprawdę niewiele wiemy.
+
+132
+00:04:41,935 --> 00:04:45,780
+Ten kolejny wzór daje nam znacznie więcej obserwacji.
+
+133
+00:04:45,780 --> 00:04:47,840
+W tym miejscu możemy stworzyć doświadczenie użytkownika.
+
+134
+00:04:47,840 --> 00:04:49,340
+W HVAC w pośpiechu,
+
+135
+00:04:49,340 --> 00:04:50,915
+byłoby to coś w rodzaju
+
+136
+00:04:50,915 --> 00:04:52,460
+podążania za technikami
+
+137
+00:04:52,460 --> 00:04:53,600
+za pomocą telefonu komórkowego i mówienia,
+
+138
+00:04:53,600 --> 00:04:55,115
+Hej, jeśli potrzebujesz zamówionej części,
+
+139
+00:04:55,115 --> 00:04:58,020
+Po prostu zejdę z drogi i zajmę się tym za ciebie.
+
+140
+00:04:58,020 --> 00:04:59,720
+Dam ci odpowiedź, załatwię zamówienie,
+
+141
+00:04:59,720 --> 00:05:01,955
+a my po prostu widzimy, jak wygląda to doświadczenie.
+
+142
+00:05:01,955 --> 00:05:03,245
+Kiedy nas potrzebują, żebyśmy to zrobili?
+
+143
+00:05:03,245 --> 00:05:04,970
+Co jeszcze robią w tym czasie?
+
+144
+00:05:04,970 --> 00:05:06,870
+Jakie inne pytania pojawiają się w tym procesie?
+
+145
+00:05:06,870 --> 00:05:08,630
+Jest to sposób na poznanie
+
+146
+00:05:08,630 --> 00:05:11,255
+doświadczeń klienta, zanim zaczniemy budować rzeczy,
+
+147
+00:05:11,255 --> 00:05:13,000
+bardzo dobry pomysł
+
+148
+00:05:13,000 --> 00:05:15,905
+i daje nam doskonałą głębię obserwacji.
+
+149
+00:05:15,905 --> 00:05:17,990
+Jednak prawidłowe wnioskowanie jest dość niskie.
+
+150
+00:05:17,990 --> 00:05:19,430
+To naprawdę znacznie poprawione, jeśli chodzi o
+
+151
+00:05:19,430 --> 00:05:21,575
+popyt, ponieważ tutaj jesteśmy z tą osobą.
+
+152
+00:05:21,575 --> 00:05:22,790
+Jeśli ich zapytamy, Hej, czy
+
+153
+00:05:22,790 --> 00:05:24,335
+chciałbyś, żebyśmy zrobili to za Ciebie,
+
+154
+00:05:24,335 --> 00:05:25,970
+wtedy prawdopodobnie po prostu powiedzą tak,
+
+155
+00:05:25,970 --> 00:05:27,710
+aby uniknąć niezręczności nieznanego,
+
+156
+00:05:27,710 --> 00:05:29,980
+otrzymujemy fałszywie pozytywny wynik.
+
+157
+00:05:29,980 --> 00:05:33,260
+Wreszcie, Wizard of Oz to wzór, w którym budujemy
+
+158
+00:05:33,260 --> 00:05:35,750
+interfejs, który wygląda jak prawdziwa rzecz,
+
+159
+00:05:35,750 --> 00:05:37,835
+ale potem udajemy interakcję, która za tym stoi.
+
+160
+00:05:37,835 --> 00:05:40,070
+Przykład formularza, jeśli powiedzieliśmy, Hej,
+
+161
+00:05:40,070 --> 00:05:42,050
+spróbujemy interfejsu tekstowego,
+
+162
+00:05:42,050 --> 00:05:44,345
+aby technicy mogli napisać do bota,
+
+163
+00:05:44,345 --> 00:05:45,665
+ale to naprawdę prawdziwa osoba.
+
+164
+00:05:45,665 --> 00:05:48,270
+To czarodziej, a oni odpisują.
+
+165
+00:05:48,270 --> 00:05:50,330
+Technicy mogą odpowiadać na pytania takie
+
+166
+00:05:50,330 --> 00:05:52,520
+jak, ile kosztuje ta część i kiedy
+
+167
+00:05:52,520 --> 00:05:54,800
+możemy ją zdobyć oraz bot tekstowy,
+
+168
+00:05:54,800 --> 00:05:56,630
+prawdziwa osoba odpisze do nich SMS-a.
+
+169
+00:05:56,630 --> 00:05:59,270
+To tak, jakby pokazać, że w concierge
+
+170
+00:05:59,270 --> 00:06:00,620
+prezentujemy użytkownikowi coś, co
+
+171
+00:06:00,620 --> 00:06:02,600
+wygląda jak prawdziwy produkt.
+
+172
+00:06:02,600 --> 00:06:04,580
+Ale tak naprawdę nie działa
+
+173
+00:06:04,580 --> 00:06:06,190
+jako czarodziej za kulisami wykonujący pracę,
+
+174
+00:06:06,190 --> 00:06:08,870
+a to kolejny dobry sposób na przetestowanie popytu
+
+175
+00:06:08,870 --> 00:06:10,010
+lub po prostu zrozumienie
+
+176
+00:06:10,010 --> 00:06:11,540
+podróży klienta, zanim
+
+177
+00:06:11,540 --> 00:06:13,720
+wyjdziemy i faktycznie zbudujemy rzeczy.
+
+178
+00:06:13,720 --> 00:06:17,180
+To są podstawy tego, co rozumiemy przez testowanie popytu.
+
+179
+00:06:17,180 --> 00:06:19,190
+Jak pasuje do szerszego obrazu
+
+180
+00:06:19,190 --> 00:06:20,510
+rozwoju opartego na hipotezach,
+
+181
+00:06:20,510 --> 00:06:22,040
+kiedy go potrzebujemy i jak
+
+182
+00:06:22,040 --> 00:06:24,050
+właściwie wygląda dobra praktyka.
+
+183
+00:06:24,050 --> 00:06:25,250
+Teraz przyjrzymy się
+
+184
+00:06:25,250 --> 00:06:26,600
+kilku konkretnym przykładom, jak to
+
+185
+00:06:26,600 --> 00:06:30,270
+rozpakować i faktycznie przeprowadzić niektóre z tych eksperymentów.

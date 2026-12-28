@@ -1,0 +1,411 @@
+1
+00:00:01,440 --> 00:00:02,080
+Bu videoda,
+
+2
+00:00:02,080 --> 00:00:05,220
+görüşme kılavuzumuza nasıl başlayacağımızı öğreneceğiz ve
+
+3
+00:00:05,220 --> 00:00:10,020
+özellikle kişisel hipotezle ilgili sorulara bakacağız.
+
+4
+00:00:10,020 --> 00:00:13,040
+Hatırlatma olarak, bu bir anket değil bir rehberdir.
+
+5
+00:00:13,040 --> 00:00:17,146
+Bu nedenle, konuyla ilgili daha iyi sorular sormanıza yardımcı olmak,
+
+6
+00:00:17,146 --> 00:00:21,911
+zamanınızı nasıl kullanmak istediğinizi hatırlamak,
+
+7
+00:00:21,911 --> 00:00:25,526
+müsait olduğunuz süre boyunca ve özgürce yinelemeniz ve değiştirmeniz gereken bir şeydir.
+
+8
+00:00:25,526 --> 00:00:28,680
+Çok genel sorularla başlamak isteyeceğiz.
+
+9
+00:00:28,680 --> 00:00:32,870
+Ve bu arada, konu görüşmesine başlamalıydın ya da
+
+10
+00:00:32,870 --> 00:00:36,080
+değil, belki de tarama sorunuzla.
+
+11
+00:00:36,080 --> 00:00:40,670
+Yani bu basit, olgusal bir soru, deneklerden
+
+12
+00:00:40,670 --> 00:00:44,140
+gerçekten ilgilendiğiniz kişiliğinizle ilgili olduklarından emin olmalarını isteyeceksiniz.
+
+13
+00:00:44,140 --> 00:00:49,310
+Bu durumda, geçen ay kaç tane HVAC işi yaptınız.
+
+14
+00:00:51,470 --> 00:00:56,186
+Yani burada sorabileceğimiz ilk soru oldukça genel
+
+15
+00:00:56,186 --> 00:01:00,048
+, bana HVAC teknisyeni olmaktan bahset.
+
+16
+00:01:02,999 --> 00:01:06,050
+Ve sonra iş hakkında soru sorabiliriz. En çok
+
+17
+00:01:06,050 --> 00:01:12,930
+neyi seviyorsun, en azından bu konuda?
+
+18
+00:01:12,930 --> 00:01:18,370
+Peki ya iş zor, kolay?
+
+19
+00:01:18,370 --> 00:01:20,030
+Bunlar yine sadece notlar.
+
+20
+00:01:20,030 --> 00:01:23,510
+Muhtemelen bu röportaj kılavuzundan okumayacaksınız.
+
+21
+00:01:24,950 --> 00:01:29,060
+Ve sonra konudan bir şeyler almakta güçlük çektiğimizi
+
+22
+00:01:29,060 --> 00:01:32,080
+hissedersek, onları sadece
+
+23
+00:01:32,080 --> 00:01:37,040
+dizinin bu noktasında şöyle bir şeyle yönlendirebiliriz, böyle bir şey duydum.
+
+24
+00:01:37,040 --> 00:01:38,443
+Bu senin için geçerli mi?
+
+25
+00:01:40,945 --> 00:01:45,135
+Sonra daha spesifik olarak işlerinin nasıl
+
+26
+00:01:45,135 --> 00:01:50,050
+olduğunu, bu HVAC onarımlarını yaparken hayattaki bir günün onlar için nasıl olduğunu soracağız.
+
+27
+00:01:50,050 --> 00:01:55,158
+Yani şöyle bir şey sorabiliriz,
+
+28
+00:01:55,158 --> 00:02:01,486
+bir uzmanlık alanınız olduğunu söyler misiniz, yaptığınız belirli bir iş türü?
+
+29
+00:02:05,353 --> 00:02:11,195
+HVAC bağlamında veya şöyle bir şey sorabiliriz,
+
+30
+00:02:11,195 --> 00:02:15,360
+bana yaptığın son işten bahset.
+
+31
+00:02:15,360 --> 00:02:18,848
+Ve tartıştığımız gibi, bu muhtemelen söyleyecekleri bir şey,
+
+32
+00:02:18,848 --> 00:02:22,290
+geçen Salı günü bu işi düşünebilirim, ama tipik değildi.
+
+33
+00:02:22,290 --> 00:02:23,050
+Sorun değil.
+
+34
+00:02:23,050 --> 00:02:28,290
+Sadece bu noktada ayrıntılara gitmeye başlamalarını sağlamak istiyorsunuz, ve bu konuda
+
+35
+00:02:28,290 --> 00:02:31,330
+doğru
+
+36
+00:02:31,330 --> 00:02:32,700
+ayrıntı düzeyini elde etmek için sormak isteyebileceğiniz ek sorular.
+
+37
+00:02:32,700 --> 00:02:38,690
+Gibi şeyler var mı, başka kim dahil oldu?
+
+38
+00:02:38,690 --> 00:02:41,810
+Sevkiyat, müşteri, bunlar
+
+39
+00:02:41,810 --> 00:02:47,090
+bizim için oldukça önemli olacak şeylerdir, çünkü standartlaştıran yazılımları nasıl geliştireceğimizi buluyoruz,
+
+40
+00:02:47,090 --> 00:02:49,720
+ve bu insanların birlikte çalışma şeklini otomatikleştirir.
+
+41
+00:02:49,720 --> 00:02:52,893
+Ve burada sorabiliriz,
+
+42
+00:02:52,893 --> 00:02:58,260
+bu işin zor ve kolay olan neydi?
+
+43
+00:02:58,260 --> 00:03:01,810
+Ya da onlara normatif sorular sorabiliriz,
+
+44
+00:03:01,810 --> 00:03:05,440
+bu işin hangi kısmı olabilirdi, daha iyi yapılabileceğini düşünüyorsun ya da
+
+45
+00:03:05,440 --> 00:03:06,860
+neye sahip olmak isterdin?
+
+46
+00:03:07,970 --> 00:03:12,050
+Şimdi düşün, gör, hisset, yap alanına giriyoruz.
+
+47
+00:03:12,050 --> 00:03:16,720
+Yani düşünme kısmıyla, hatırladığınız gibi,
+
+48
+00:03:16,720 --> 00:03:19,870
+olayları şimdi nasıl gördükleri ile nasıl olmasını istedikleri arasındaki gerilime giriyoruz.
+
+49
+00:03:19,870 --> 00:03:23,000
+İşlerin nasıl olduğu ve nasıl olması gerektiği arasındaki gerilime ulaşmaya çalışırken
+
+50
+00:03:23,000 --> 00:03:27,530
+, ideal olarak nasıl olması gerektiği ile başlamak daha kolay bir şey.
+
+51
+00:03:27,530 --> 00:03:32,308
+İdeal olarak işler nasıl yapılmalı?
+
+52
+00:03:32,308 --> 00:03:35,779
+Ve yine umarım
+
+53
+00:03:35,779 --> 00:03:38,530
+sırayla birlikte yaşadığımız belirli örneklerin arka düşüşüne karşı yapıyoruz.
+
+54
+00:03:38,530 --> 00:03:44,790
+Ve sonra sorabiliriz, bu ilgiye bakabiliriz, şimdi işler nasıl yapılıyor?
+
+55
+00:03:44,790 --> 00:03:45,748
+Bu nasıl farklı?
+
+56
+00:03:48,272 --> 00:03:49,698
+Düşünmenin, görmenin,
+
+57
+00:03:49,698 --> 00:03:53,870
+hissetmenin, yapmanın görme kısmıyla, onların bakış açısını neyin etkilediğini anlamaya çalışıyoruz.
+
+58
+00:03:53,870 --> 00:03:55,350
+Neden düşündüklerini düşündüler?
+
+59
+00:03:55,350 --> 00:03:56,553
+Akranlarla tartışmalar mı?
+
+60
+00:03:56,553 --> 00:03:58,127
+Okudukları şeyler.
+
+61
+00:03:58,127 --> 00:04:04,227
+Bu yüzden onlara yeni olanı, neler olduğunu nasıl öğrendiğinizi sorabiliriz.
+
+62
+00:04:07,594 --> 00:04:12,733
+Ve sonra kaynaklardan hangisinin en etkili olduğunu öğrenmek istediğimizde
+
+63
+00:04:12,733 --> 00:04:17,296
+, şöyle bir şey sorabilirsiniz., sence bunu en iyi kim yapıyor?
+
+64
+00:04:17,296 --> 00:04:22,880
+En çok kimin kariyerini taklit etmek istersiniz?
+
+65
+00:04:25,260 --> 00:04:27,380
+Sonra saha kısmına
+
+66
+00:04:27,380 --> 00:04:32,340
+geldiğimizde, umarım bu noktaya kadar konuşacak birçok özel örneğimiz olur,
+
+67
+00:04:32,340 --> 00:04:35,740
+böylece onlara sadece sormuyoruz, bu işleri yaparken nasıl hissediyorsunuz?
+
+68
+00:04:35,740 --> 00:04:37,170
+Bu muhtemelen işe yaramayacak.
+
+69
+00:04:37,170 --> 00:04:42,380
+Bunu belirli örneklere karşı yapmak muhtemelen en etkili şeydir.
+
+70
+00:04:43,720 --> 00:04:47,370
+Yani henüz yapmadıysak, burada belirli bir örneğe ulaşmak istiyoruz.
+
+71
+00:04:47,370 --> 00:04:52,328
+Bana en son ne zaman onarım yaptığından bahset,
+
+72
+00:04:52,328 --> 00:04:56,348
+ya da belki belli bir şey oldu.
+
+73
+00:04:58,929 --> 00:05:03,921
+Duygusal olarak ilgili oldukları belirli tetikleyiciler olduğunu düşünürsek ve
+
+74
+00:05:03,921 --> 00:05:07,432
+sonra sizi motive eden şey gibi bir şey sorarız?
+
+75
+00:05:10,187 --> 00:05:15,045
+İşin hangi bölümleri en çok ödüllendirici?
+
+76
+00:05:16,518 --> 00:05:20,210
+Çünkü işte neyin heyecan verici olduğunu,
+
+77
+00:05:20,210 --> 00:05:23,720
+onları neyin motive ettiğini, iş hakkında motivasyonlarını neyin motive ettiğini anladığımızdan emin olmak istiyoruz.
+
+78
+00:05:25,080 --> 00:05:26,550
+Yapmak kısmına
+
+79
+00:05:26,550 --> 00:05:30,000
+geldiğimizde, önemsediğimiz olgusal ayrıntılara ulaşmak istiyoruz.
+
+80
+00:05:30,000 --> 00:05:34,680
+Bu yüzden onlara sorabiliriz, haftada kaç iş yapıyorsunuz?
+
+81
+00:05:36,760 --> 00:05:38,310
+Kaç saat bu?
+
+82
+00:05:40,401 --> 00:05:43,992
+Araba sürmek ne kadar zaman?
+
+83
+00:05:43,992 --> 00:05:45,177
+Ne kadar zaman?
+
+84
+00:05:47,610 --> 00:05:53,730
+Şimdi burada bu şeylerin bireysel olmadığını belirtmek gerekiyor.
+
+85
+00:05:53,730 --> 00:05:58,730
+Tüm bunları bütünsel bir kişilik bağlamında bildiğinizden emin olmak istersiniz..
+
+86
+00:05:58,730 --> 00:06:01,010
+Ve konularla
+
+87
+00:06:01,010 --> 00:06:05,570
+gerçekten röportaj yaparken, birkaç nedenden dolayı çok, çok ayrıntılı notlar almak gerçekten önemlidir.
+
+88
+00:06:05,570 --> 00:06:09,760
+Birincisi, do sorusuna bir cevabınız olduğunu düşünüyorsanız,
+
+89
+00:06:09,760 --> 00:06:12,258
+kaç iş yaptıklarını zaten biliyoruz.
+
+90
+00:06:12,258 --> 00:06:16,900
+İyi, kişilerde önemli farklılıklar olduğunu fark
+
+91
+00:06:16,900 --> 00:06:21,590
+edebilirsiniz ve çok iş yapan veya
+
+92
+00:06:21,590 --> 00:06:22,810
+nispeten az iş yapan insanlar arasındaki ilişkiye bakmak isteyebilirsiniz., ve
+
+93
+00:06:22,810 --> 00:06:25,220
+onlardan duyduğunuz diğer şeyler, bu ilk sebep.
+
+94
+00:06:26,380 --> 00:06:29,804
+Ve muhtemelen en önemli neden, neden
+
+95
+00:06:29,804 --> 00:06:32,312
+her röportajda en azından tüm bunlara dokunduğunuzdan emin olmak istiyorsunuz.
+
+96
+00:06:32,312 --> 00:06:37,195
+Ve gerçekten ayrıntılı notlar alın,
+
+97
+00:06:37,195 --> 00:06:41,840
+bir noktada sizin için önemli olmayan şeylerin,
+
+98
+00:06:41,840 --> 00:06:43,520
+projeye bakış açınız geliştikçe gerçekten önemli olabileceğidir.
+
+99
+00:06:43,520 --> 00:06:46,436
+İşte bu röportaj kılavuzlarını bu şekilde pürüzlendireceğiz ve
+
+100
+00:06:46,436 --> 00:06:49,008
+yine yaptığımız diğer birçok şey gibi.
+
+101
+00:06:49,008 --> 00:06:52,540
+Bizim için neyin işe yaradığını gördükçe bunları yineleyeceğiz.
+
+102
+00:06:52,540 --> 00:06:56,872
+Bir sonraki videoda,
+
+103
+00:06:56,872 --> 00:07:01,157
+özellikle sorun senaryolarına odaklanan bazı sorularla görüşme kılavuzunu nasıl bitireceğimize bakacağız.

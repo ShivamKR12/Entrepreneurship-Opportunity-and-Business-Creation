@@ -1,0 +1,291 @@
+1
+00:00:00,290 --> 00:00:03,420
+Şimdi, bu özel
+
+2
+00:00:05,565 --> 00:00:08,040
+kavramın neden
+
+3
+00:00:08,040 --> 00:00:10,590
+bu testlerin her birini geçtiğine dair yaptığınız belirli varsayımları ortaya koymanın zamanı geldi.
+
+4
+00:00:10,590 --> 00:00:12,870
+Bunu
+
+5
+00:00:12,870 --> 00:00:15,645
+tasarım özetinize ve tasarım kriterlerinize geri dönmek için iyi bir zaman olarak bulabilirsiniz.
+
+6
+00:00:15,645 --> 00:00:17,880
+Tasarım özeti,
+
+7
+00:00:22,080 --> 00:00:24,150
+bu inovasyon yolculuğuna başlarken başarmak istediğiniz stratejik organizasyonel hedefleri size hatırlatmalıdır.
+
+8
+00:00:24,150 --> 00:00:27,840
+Tasarım kriterleri,
+
+9
+00:00:29,580 --> 00:00:31,650
+kullanıcılarınız için değer yaratmak için konseptin karşılaması gereken temel unsurları içerir.
+
+10
+00:00:31,650 --> 00:00:33,570
+Bu, keşif çalışmanıza dayanmaktadır,
+
+11
+00:00:33,570 --> 00:00:35,475
+ne olduğu sırasında hatırlayın.
+
+12
+00:00:38,405 --> 00:00:41,330
+Her bir test, değer,
+
+13
+00:00:41,330 --> 00:00:44,420
+yürütme, ölçeklenebilirlik ve savunabilirlik
+
+14
+00:00:44,420 --> 00:00:49,225
+testleriyle ilgili varsayımlarınızın, yapabileceğiniz kadar açık ve test edilebilir olduğundan emin olmak istersiniz.
+
+15
+00:00:49,225 --> 00:00:52,130
+Şimdi, unutmayın, bu varsayımlar, yaptığınız
+
+16
+00:00:52,130 --> 00:00:55,555
+bir dizi eğitimli tahmin etrafında dönüyor.
+
+17
+00:00:55,555 --> 00:00:59,220
+Belirsizlikle, yapabileceğimiz tek şey tahmin etmektir
+
+18
+00:00:59,220 --> 00:01:02,690
+ve böylece kilit paydaşlarınız ve
+
+19
+00:01:02,690 --> 00:01:04,580
+müşterileriniz hakkında ve
+
+20
+00:01:04,580 --> 00:01:07,435
+bu kavramın neden onlar için üstün değer yaratacağını düşündüğünüzü tahmin ettiniz.
+
+21
+00:01:09,710 --> 00:01:11,240
+Kuruluşunuz ve
+
+22
+00:01:11,240 --> 00:01:13,310
+bu değeri nasıl yaratacağınız ve sunacağınız ve
+
+23
+00:01:13,310 --> 00:01:15,200
+hangi ortaklardan ve
+
+24
+00:01:15,200 --> 00:01:18,160
+yeteneklerden yararlanmanız gerektiği hakkında bazı eğitimli tahminlerde bulundunuz.
+
+25
+00:01:22,370 --> 00:01:24,110
+Yeni konseptinizin kullanıcılara sunulan
+
+26
+00:01:24,110 --> 00:01:26,930
+diğer alternatiflere karşı sahip olduğu avantaj hakkında daha eğitimli tahminlerde bulundunuz.
+
+27
+00:01:26,930 --> 00:01:29,390
+Başka hangi kuruluşların
+
+28
+00:01:29,390 --> 00:01:32,080
+etkilenmesi muhtemeldir ve nasıl tepki verecekler?
+
+29
+00:01:32,080 --> 00:01:35,120
+Fikirlerinizi hızlı bir şekilde kopyalayabiliyorlar mı,
+
+30
+00:01:35,120 --> 00:01:38,015
+veya başka şekillerde müdahale edebiliyorlar mı?
+
+31
+00:01:38,015 --> 00:01:40,550
+Şimdi bu noktada,
+
+32
+00:01:40,550 --> 00:01:43,415
+muhtemelen test edebileceğinizden çok daha fazla varsayım yarattınız.
+
+33
+00:01:43,415 --> 00:01:46,850
+Şimdi,
+
+34
+00:01:46,850 --> 00:01:51,415
+fikrinizin arkasındaki varsayımları gerçekten yapan veya bozan bir avuç kişiyi vurgulamak önemlidir.
+
+35
+00:01:51,415 --> 00:01:54,530
+Zamanlamanın
+
+36
+00:01:54,530 --> 00:01:56,425
+tüm bunlarda dikkate alınması kritik derecede önemlidir.
+
+37
+00:01:56,425 --> 00:01:58,580
+Genel olarak,
+
+38
+00:02:00,560 --> 00:02:04,610
+inovasyonun ilk aşamalarında en önemli olan iki test, değer testi ve yürütme testidir.
+
+39
+00:02:07,370 --> 00:02:10,600
+Yeni teklif hakkında daha fazla bilgi edindikçe ölçeklendirme ve sürdürülebilirlik neredeyse her zaman daha sonra gelir.
+
+40
+00:02:10,600 --> 00:02:12,215
+Daha önce de söylediğim gibi,
+
+41
+00:02:12,215 --> 00:02:15,295
+çoğu yeni kavram değer testinde başarısız olur,
+
+42
+00:02:15,295 --> 00:02:16,760
+bu nedenle
+
+43
+00:02:16,760 --> 00:02:19,915
+erken deneylerinize odaklanmanızı önerdiğimiz yer burasıdır.
+
+44
+00:02:19,915 --> 00:02:22,490
+Varsayımlarınızı
+
+45
+00:02:22,490 --> 00:02:24,635
+test için şimdi yönetilebilir bir sayıya indirdikten sonra,
+
+46
+00:02:26,420 --> 00:02:29,030
+bunları test etmek için ihtiyaç duyacağınız verilerin ne olduğunu
+
+47
+00:02:29,030 --> 00:02:31,640
+ve bu verileri nerede bulacağınızı bulmanız gerekir.
+
+48
+00:02:31,640 --> 00:02:34,250
+Başlarken,
+
+49
+00:02:36,560 --> 00:02:41,665
+hipotezinizi doğrulayacak veya çürütecek verilerin neye benzediğini düşünmek çok önemlidir.
+
+50
+00:02:41,665 --> 00:02:45,755
+Şimdi, çoğumuzun verilere ne kadar takıntılı
+
+51
+00:02:45,755 --> 00:02:49,490
+olduğu göz önüne alındığında, bunların hepsinin çocuk oyuncağı olacağını düşünürsünüz.
+
+52
+00:02:49,490 --> 00:02:51,830
+Seni uyarmak zorundayım.
+
+53
+00:02:51,830 --> 00:02:53,945
+Bu görevin
+
+54
+00:02:53,945 --> 00:02:57,195
+şaşırtıcı derecede zor olduğu ortaya çıkıyor. Neden bu?
+
+55
+00:02:57,195 --> 00:03:00,470
+Çünkü çoğumuza
+
+56
+00:03:00,470 --> 00:03:04,225
+birinin bize verdiği bilgileri alıp onunla çalışmamız öğretildi.
+
+57
+00:03:04,225 --> 00:03:06,380
+Ama şimdi sizden
+
+58
+00:03:06,380 --> 00:03:08,765
+hipoteze dayalı bir şekilde hareket etmenizi istiyoruz,
+
+59
+00:03:08,765 --> 00:03:11,645
+bu da tam tersini yaptığımız anlamına geliyor.
+
+60
+00:03:11,645 --> 00:03:14,600
+Önce ihtiyacımız olan bilgiyi tanımlıyoruz,
+
+61
+00:03:14,600 --> 00:03:17,290
+sonra da nereden alacağımızı buluyoruz.
+
+62
+00:03:17,290 --> 00:03:20,675
+Bu sabır ve pratik
+
+63
+00:03:20,675 --> 00:03:24,665
+gerektirir, ve çeşitli bakış açılarına sahip bir ekip gerektirir.
+
+64
+00:03:27,710 --> 00:03:30,655
+Bahsettiğimiz bu belirlenmiş şüphecilerin gerçekten işe yaradığı yer burasıdır.
+
+65
+00:03:30,655 --> 00:03:34,445
+Şüpheciler,
+
+66
+00:03:34,445 --> 00:03:36,185
+inovasyonun liderleri olarak umutsuz iyimserler
+
+67
+00:03:36,185 --> 00:03:39,215
+olma eğilimindeyiz, mantıktaki kusurları aramakta ustadırlar.
+
+68
+00:03:39,215 --> 00:03:40,925
+Ancak
+
+69
+00:03:40,925 --> 00:03:46,320
+inovasyonu bulmak ve yürütmek için her iki niteliğe, şüpheciliğe ve iyimserliğe ihtiyacınız var
+
+70
+00:03:46,320 --> 00:03:48,680
+ve bu yüzden bu
+
+71
+00:03:48,680 --> 00:03:50,840
+şüphecileri, şüphecileri
+
+72
+00:03:50,840 --> 00:03:54,230
+ekibinize nasıl getireceğinizi bulduğunuz yer burasıdır, böylece endişelerini
+
+73
+00:03:54,230 --> 00:03:59,100
+verimli bir şekilde paylaşabilirler ve daha iyi deneyler tasarlamanıza yardımcı olabilirler..

@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+Menulis pernyataan masalah membantu Anda
+
+2
+00:00:02,400 --> 00:00:04,740
+mengumpulkan fakta-fakta kunci dari masalah,
+
+3
+00:00:04,740 --> 00:00:06,074
+dan memberikan
+
+4
+00:00:06,074 --> 00:00:08,175
+deskripsi masalah yang ringkas dan akurat.
+
+5
+00:00:08,175 --> 00:00:09,780
+Untuk menulis pernyataan masalah,
+
+6
+00:00:09,780 --> 00:00:12,840
+Anda harus memasukkan informasi kunci tentang siapa,
+
+7
+00:00:12,840 --> 00:00:15,705
+kapan, di mana, dan bagaimana situasinya,
+
+8
+00:00:15,705 --> 00:00:18,420
+dan menghilangkan penyebab situasi,
+
+9
+00:00:18,420 --> 00:00:20,235
+seperti mengapa dan bagaimana,
+
+10
+00:00:20,235 --> 00:00:22,980
+dan tidak memprediksi solusi karena terlalu dini dalam
+
+11
+00:00:22,980 --> 00:00:26,130
+proses untuk mulai mengidentifikasi solusi potensial.
+
+12
+00:00:26,130 --> 00:00:28,260
+Teknik Agile ini membantu Anda
+
+13
+00:00:28,260 --> 00:00:30,975
+mengartikulasikan dengan jelas apa yang ingin Anda capai.
+
+14
+00:00:30,975 --> 00:00:34,120
+Mari kita lihat beberapa pernyataan masalah.

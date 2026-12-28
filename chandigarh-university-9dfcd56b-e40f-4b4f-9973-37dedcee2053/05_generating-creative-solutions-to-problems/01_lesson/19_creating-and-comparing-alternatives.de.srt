@@ -1,0 +1,463 @@
+1
+00:00:01,275 --> 00:00:06,307
+In diesem Video möchte ich über die Macht des Schöpfens und Vergleichens von Alternativen sprechen.
+
+2
+00:00:06,307 --> 00:00:08,723
+Und dazu werde ich eine Studie zeigen,
+
+3
+00:00:08,723 --> 00:00:13,572
+die Steven Dow als Postdoktorand bei mir an der Stanford Universität erstellt hat.
+
+4
+00:00:14,741 --> 00:00:18,340
+Wenn man designt, ist es dann vernünftiger, ein Qualitätsziel zu setzen
+
+5
+00:00:18,340 --> 00:00:21,940
+und zu versuchen, das bestmögliche Design zu finden?
+
+6
+00:00:21,940 --> 00:00:29,131
+Oder ist es besser, zuerst Quantität als Weg zum Lernen und Verstehen zu erzeugen?
+
+7
+00:00:29,131 --> 00:00:34,967
+Es gibt eine Geschichte von Bayles und Orland über einen Kunstlehrer, der seine Klasse in zwei Hälften teilte,
+
+8
+00:00:34,967 --> 00:00:37,046
+und er sagt der ersten Hälfte,
+
+9
+00:00:37,046 --> 00:00:42,779
+"Ihr werdet nur nach der Qualität des besten Dings, das ihr macht, beurteilt."
+
+10
+00:00:42,779 --> 00:00:44,557
+Und er sagt der anderen Hälfte der Klasse:
+
+11
+00:00:44,557 --> 00:00:48,281
+"Ihr werdet nach der Quantität der Dinge, die ihr macht, beurteilt.
+
+12
+00:00:48,281 --> 00:00:52,446
+Egal, wie gut sie sind, das Einzige, was zählt, ist die Anzahl."
+
+13
+00:00:52,446 --> 00:00:57,799
+Und was er herausfand, ist, dass während die Quantitätsgruppe haufenweise Dinge erarbeitete,
+
+14
+00:00:57,799 --> 00:00:59,842
+und aus ihren Fehlern lernte,
+
+15
+00:00:59,842 --> 00:01:02,613
+die Qualitätsgruppe herumsaß und theorisierte, und am Ende
+
+16
+00:01:02,613 --> 00:01:07,705
+hatten sie nicht mehr als hervorragende Theorien und ein paar Tonklumpen.
+
+17
+00:01:07,705 --> 00:01:14,096
+Das zeigt uns, dass die schnelle Produktion von vielen Alternativen einiges wert ist.
+
+18
+00:01:14,096 --> 00:01:19,095
+Und um das weiter zu erforschen, ließen Steven und ich die Leute Ei-Fall-Geräte erfinden.
+
+19
+00:01:19,095 --> 00:01:21,096
+Vielleicht kennt ihr das aus der Schule.
+
+20
+00:01:21,096 --> 00:01:23,898
+Wenn nicht: es macht viel Spaß, und ich schlage vor, es mal zu probieren.
+
+21
+00:01:23,898 --> 00:01:25,708
+Was man mit einem Ei-Fall-Gerät machen kann,
+
+22
+00:01:25,708 --> 00:01:30,286
+ist, eine Vorrichtung zu bauen, die das Ei vor einem Sturz schützen soll.
+
+23
+00:01:30,286 --> 00:01:36,432
+Hier werfen wir eine aus meinem Bürofenster im 3. Stock und siehe da, das Ei überlebt.
+
+24
+00:01:36,432 --> 00:01:42,083
+Und wir testeten einen Haufen Leute, die das Design variieren sollten und sie kamen mit allem Möglichen an.
+
+25
+00:01:42,083 --> 00:01:47,588
+Es gab gute Ideen, und schlechte Ideen, und kreative Lösungen, und wirklich unkreative.
+
+26
+00:01:47,588 --> 00:01:50,460
+Und das wirklich Interessante dabei ist
+
+27
+00:01:50,460 --> 00:01:58,479
+dass insgesamt die Leute sich früh für eine bestimmte Idee entscheiden und dann an ihr festhalten.
+
+28
+00:01:58,479 --> 00:02:02,582
+Hier sind ein paar Teilnehmer, die über ihre Erfahrungen sprechen.
+
+29
+00:02:02,582 --> 00:02:07,395
+Ich weiß nicht, irgendwie scheint das die einzige Idee zu sein,
+
+30
+00:02:07,395 --> 00:02:12,163
+man braucht ja eine Plattform und dann eine Art Kissen...
+
+31
+00:02:12,163 --> 00:02:14,286
+Ich sehe keinen anderen Weg.
+
+32
+00:02:14,286 --> 00:02:18,331
+Ich bin kein sehr guter Querdenker,
+
+33
+00:02:18,331 --> 00:02:21,977
+also hatte ich eine Idee und versuchte, sie zum Funktionieren zu bringen.
+
+34
+00:02:21,977 --> 00:02:27,512
+Ich hatte diese Fallschirmidee, von Anfang an. Also.
+
+35
+00:02:27,512 --> 00:02:33,249
+Das ist die beste Herangehensweise für so ein Design.
+
+36
+00:02:34,172 --> 00:02:38,970
+Was wir hier sehen, ist ein Beispiel für das, was Karl Duncker "funktionelle Fixierung" nennt.
+
+37
+00:02:38,970 --> 00:02:44,585
+In einer Anzahl Versuche in den 40ern gab er Leuten Aufgaben wie diese:
+
+38
+00:02:44,585 --> 00:02:50,103
+"Befestige die Kerze an der Wand, so dass kein Wachs auf den Tisch tropft."
+
+39
+00:02:50,103 --> 00:02:53,352
+10 - 20 % der Leute fanden die Lösung.
+
+40
+00:02:53,352 --> 00:03:03,245
+Nimm dir einen Moment Zeit, um sie selbst herauszufinden.
+
+41
+00:03:03,245 --> 00:03:07,665
+Die Lösung - die manche herausfinden, aber viele nicht -
+
+42
+00:03:07,665 --> 00:03:13,495
+ist die, die Schachtel mit den Heftzwecken zu nehmen und als Behälter für die Kerze zu benutzen.
+
+43
+00:03:13,495 --> 00:03:16,619
+Das hält den Wachs davon ab, auf den Tisch zu tropfen.
+
+44
+00:03:16,619 --> 00:03:24,239
+Und was daran interessant ist, ist dass wir die Schachtel nicht wahrnehmen, weil die Heftzwecken darin sind.
+
+45
+00:03:24,239 --> 00:03:29,640
+Wenn man den Leuten die genau gleiche Versuchsanordnung mit den Heftzwecken außerhalb der Schachtel gibt,
+
+46
+00:03:29,640 --> 00:03:33,851
+wird die Schachtel plötzlich als Ressource sichtbar,
+
+47
+00:03:33,851 --> 00:03:37,074
+und fast jeder kann das Problem lösen.
+
+48
+00:03:37,074 --> 00:03:39,463
+Also versuchten Stephen und ich herauszufinden,
+
+49
+00:03:39,463 --> 00:03:44,788
+ob wir den Designprozess erweitern könnten, so dass die Leute mehr Alternativen ausprobieren.
+
+50
+00:03:44,788 --> 00:03:49,533
+Und etwas das wir taten, war, die Leute dazu zu zwingen, parallel mehrere Alternativen zu erfinden.
+
+51
+00:03:49,533 --> 00:03:52,162
+Wir nennen das paralleles Prototyping,
+
+52
+00:03:52,162 --> 00:03:58,653
+und in dieser Studie ließen wir Leute graphische Anzeigen für das Internet entwerfen.
+
+53
+00:03:58,653 --> 00:04:01,509
+Also teilen wir die Leute auf zwei Möglichkeiten auf:
+
+54
+00:04:01,509 --> 00:04:07,824
+entweder die serielle Schiene, in der man nacheinander sechs Prototypen von Anfang bis Ende entwickelt,
+
+55
+00:04:07,824 --> 00:04:13,635
+oder die parallele Schiene, wo man drei Alternativen entwirft, Feedback bekommt, zwei weitere entwirft,
+
+56
+00:04:13,635 --> 00:04:16,080
+wieder Feedback bekommt und dann eine endgültige macht.
+
+57
+00:04:16,080 --> 00:04:20,834
+Ich sollte erklären, dass die Zeit genau die gleiche für beide Schienen war,
+
+58
+00:04:20,834 --> 00:04:24,506
+und in beiden bekamen die Leute genau die gleiche Menge an Feedback.
+
+59
+00:04:24,506 --> 00:04:27,631
+Der einzige Unterschied war, wann und wie sie ihn bekamen.
+
+60
+00:04:29,354 --> 00:04:33,709
+Und wieder kamen die Leute mit allem Möglichen an: Kreativen Ideen und miesen Ideen,
+
+61
+00:04:33,709 --> 00:04:41,923
+gut oder schlecht ausgeführt, und insgesamt können wir mit web analytics
+
+62
+00:04:41,923 --> 00:04:46,617
+die Anzahl Klicks auf diese Anzeigen messen.
+
+63
+00:04:46,617 --> 00:04:52,580
+Und so haben wir in den letzten Jahren Millionen Anzeigen ins Netz gesetzt.
+
+64
+00:04:52,580 --> 00:04:57,868
+Und was wir sehen, ist dass die Teilnehmer in der parallelen Schiene
+
+65
+00:04:57,868 --> 00:05:02,806
+die mehrere parallele Alternativen erzeugen mussten, eine höhere Klickrate hatten:
+
+66
+00:05:02,806 --> 00:05:07,168
+ihre Anzeigen wurden häufiger angeklickt als die der seriellen Schiene.
+
+67
+00:05:07,168 --> 00:05:13,247
+Und nicht nur das, sondern die Leute, die diese Anzeigen anklickten und dann auf die entsprechende Seite gingen,
+
+68
+00:05:13,247 --> 00:05:16,329
+verweilten dort länger
+
+69
+00:05:16,329 --> 00:05:21,500
+und das sagt uns, dass wir mit den Anzeigen die richtigen Leute ansprechen.
+
+70
+00:05:22,039 --> 00:05:27,799
+Wir haben auch Experten - Marketingexperten und Kunden der Website -
+
+71
+00:05:27,799 --> 00:05:34,171
+die Qualität der Werbung beurteilen lassen und sie haben auch die Anzeigen der parallelen Schiene höher bewertet.
+
+72
+00:05:34,171 --> 00:05:38,720
+Und dann ließen wir die Anzeigen durch eine Menge Nutzer auf ihren Abwechslungsreichtum hin beurteilen.
+
+73
+00:05:38,720 --> 00:05:42,592
+Und was wir hier sehen, ist, dass die aus der parallelen Schiene auch abwechslungsreicher sind.
+
+74
+00:05:44,330 --> 00:05:48,625
+Und warum führt die parallele Herangehensweise nun zu besseren Ergebnissen?
+
+75
+00:05:49,379 --> 00:05:53,754
+Ich glaube, eins der wichtigsten Dinge ist, dass mehrere parallele Alternativen
+
+76
+00:05:53,754 --> 00:05:56,904
+dein Ego von dem, was du machst, trennen.
+
+77
+00:05:56,904 --> 00:06:02,655
+Wenn man nur eine Idee hat und die kritisiert wird, bezieht man dieses Feedback auf sich selbst,
+
+78
+00:06:02,655 --> 00:06:06,412
+während man bei mehreren Ideen die Kritik
+
+79
+00:06:06,412 --> 00:06:12,150
+als Kritik an den Ideen und nicht als Beurteilung von sich selbst als Person sehen kann.
+
+80
+00:06:12,150 --> 00:06:18,083
+Außerdem wird man automatisch inspiriert, das, was man geschaffen hat, zu vergleichen
+
+81
+00:06:18,083 --> 00:06:23,213
+und das, was man gelernt hat, auf zukünftige Designs zu übertragen.
+
+82
+00:06:24,029 --> 00:06:27,173
+Diesen Transfer können wir in vielfältigen Bereichen beobachten.
+
+83
+00:06:27,173 --> 00:06:30,847
+Z.B. ließ Dedre Gentners in ihrer Studie über Geschäftsverhandlungen
+
+84
+00:06:30,847 --> 00:06:34,524
+Teilnehmer Fälle von Geschäftsverhandlungen aus der Schule lesen,
+
+85
+00:06:34,524 --> 00:06:40,286
+und sie sollten entweder je einen Fall lesen und darüber nachdenken,
+
+86
+00:06:40,286 --> 00:06:44,555
+oder zwei gleichzeitig lesen und sie vergleichen.
+
+87
+00:06:44,555 --> 00:06:49,219
+Und durch das Vergleichen der beiden Fälle -
+
+88
+00:06:49,219 --> 00:06:53,057
+das Gegenüberstellen und Erkennen der Ähnlichkeiten -
+
+89
+00:06:53,057 --> 00:06:58,804
+kam es zu einem dreifachen Lernerfolg in Bezug auf
+
+90
+00:06:58,804 --> 00:07:04,506
+Transferleistungen, die die Teilnehmer auf eine neue Verhandlungsaufgabe übertragen konnten.
+
+91
+00:07:04,506 --> 00:07:10,410
+Also gibt es womöglich riesige Vorteile durch die Kreation mehrerer Alternativen,
+
+92
+00:07:10,410 --> 00:07:13,980
+insbesondere für Designteams und nicht nur für individuelles Design.
+
+93
+00:07:13,980 --> 00:07:18,925
+Also  sahen wir uns im nächsten Experiment das Teilen mehrerer Alternativen an.
+
+94
+00:07:20,064 --> 00:07:23,846
+Die gleiche Grundidee - diesmal mit einem neuen Client.
+
+95
+00:07:23,846 --> 00:07:27,048
+Und wir lassen die Leute entweder mehrere Alternativen schaffen und miteinander teilen,
+
+96
+00:07:27,048 --> 00:07:29,423
+mehrere schaffen und die beste teilen,
+
+97
+00:07:29,423 --> 00:07:32,319
+oder nur eine einzige schaffen und teilen.
+
+98
+00:07:32,319 --> 00:07:35,758
+Die Teilnehmer kamen auf viele verschiedene Designs.
+
+99
+00:07:35,758 --> 00:07:37,781
+Und was man sieht, ist,
+
+100
+00:07:37,781 --> 00:07:42,327
+dass die "multiples Teilen"-Option wesentlich besser abschneidet als die anderen beiden.
+
+101
+00:07:42,327 --> 00:07:48,257
+Also hat das Teilen verschiedener Designs insbesondere Vorteile für Teams.
+
+102
+00:07:48,257 --> 00:07:50,826
+Und es gibt mehrere Gründe dafür.
+
+103
+00:07:50,826 --> 00:07:55,117
+Auf einen möchte ich eingehen, die Verbesserung des Gruppenklimas.
+
+104
+00:07:55,117 --> 00:07:59,745
+Als wir die Leute fragten, wie sie mit ihren Kollegen vor und nach der Aufgabe zurechtkamen,
+
+105
+00:07:59,745 --> 00:08:06,784
+mochten sie sie nach der "eins kreieren und teilen"-Aufgabe weniger,
+
+106
+00:08:06,784 --> 00:08:13,907
+das Einzeldesign kann also Feindschaften zwischen Kollegen erzeugen,
+
+107
+00:08:13,907 --> 00:08:19,404
+während die Kollegen mit den "multiplen" Designs hinterher besser mit ihren Kollegen zurechtkamen.
+
+108
+00:08:20,465 --> 00:08:25,290
+Ein wichtiger Vorteil des Teilens multipler Designs, für Benutzer und Designer,
+
+109
+00:08:25,290 --> 00:08:30,898
+ist der, dass Alternativen ein Vokabular bereitstellen, in dem man über weitere mögliche Designs sprechen kann.
+
+110
+00:08:30,898 --> 00:08:35,072
+Wie Tohidi et al. zeigten, kann dies besonders wertvoll für Benutzer sein,
+
+111
+00:08:35,072 --> 00:08:38,220
+weil Benutzer nicht wissen, welche Designmöglichkeiten es überhaupt gibt.
+
+112
+00:08:38,220 --> 00:08:42,407
+Und mit mehreren Alternativen haben sie das Vokabular dafür.
+
+113
+00:08:43,268 --> 00:08:46,559
+Ich hoffe, dass die heutige Lektion euch die konzeptuellen Werkzeuge gegeben hat,
+
+114
+00:08:46,559 --> 00:08:49,490
+um zu sehen, warum es wertvoll ist, mehrere Alternativen zu schaffen.
+
+115
+00:08:49,490 --> 00:08:53,302
+Und ich hoffe, dass dies wirklich nützlich sein wird, wenn ihr eure Designprojekte angeht.
+
+116
+00:08:53,302 --> 00:08:56,640
+Bis nächstes Mal.

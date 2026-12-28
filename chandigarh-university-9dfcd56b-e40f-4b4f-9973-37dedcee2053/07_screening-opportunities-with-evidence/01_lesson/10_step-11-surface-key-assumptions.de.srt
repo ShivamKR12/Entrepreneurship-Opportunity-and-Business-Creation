@@ -1,0 +1,467 @@
+1
+00:00:04,040 --> 00:00:07,560
+Jetzt sind Sie also bereit,
+
+2
+00:00:07,560 --> 00:00:09,690
+mit
+
+3
+00:00:09,690 --> 00:00:12,345
+Ihrem Projekt von der Ideengenerierung zum Testen überzugehen. Spannende Arbeit.
+
+4
+00:00:12,345 --> 00:00:14,430
+Wir haben uns mit den letzten beiden Fragen
+
+5
+00:00:14,430 --> 00:00:16,275
+befasst, die wir in diesem Kurs behandeln werden.
+
+6
+00:00:16,275 --> 00:00:19,830
+Was begeistert und was die Geschichte der
+
+7
+00:00:19,830 --> 00:00:24,060
+Arbeit von IBM an der Neugestaltung ihres Messeerlebnisses ausmacht.
+
+8
+00:00:24,060 --> 00:00:26,585
+Wir haben uns angesehen, wie ihre
+
+9
+00:00:26,585 --> 00:00:28,760
+Frontend-Forschung zu menschlicher Interaktion und Lernen
+
+10
+00:00:28,760 --> 00:00:30,950
+in eine Reihe von
+
+11
+00:00:30,950 --> 00:00:35,200
+Prototypen umgesetzt wurde, die dann in einer Lerneinführung zusammengefasst wurden.
+
+12
+00:00:35,200 --> 00:00:38,690
+Jetzt, in Schritt 11, nehmen wir Ihre
+
+13
+00:00:38,690 --> 00:00:42,625
+Servietten-Pitches nacheinander und führen den gleichen Vorgang durch.
+
+14
+00:00:42,625 --> 00:00:44,540
+Wir untersuchen zunächst,
+
+15
+00:00:44,540 --> 00:00:47,360
+warum Sie Ihr neues Konzept für gut halten.
+
+16
+00:00:47,360 --> 00:00:49,370
+Mit anderen Worten, Sie werden
+
+17
+00:00:49,370 --> 00:00:51,860
+die wichtigsten Annahmen
+
+18
+00:00:51,860 --> 00:00:54,410
+darlegen, die der Attraktivität
+
+19
+00:00:54,410 --> 00:00:56,935
+jedes Ihrer neuen Geschäftskonzepte zugrunde liegen.
+
+20
+00:00:56,935 --> 00:01:00,800
+Überlegen Sie sich dann, wie Sie Daten sammeln können, um
+
+21
+00:01:00,800 --> 00:01:02,600
+diese Annahmen zu testen und
+
+22
+00:01:02,600 --> 00:01:05,600
+die Wahrscheinlichkeit einzuschätzen, dass sie tatsächlich zutreffen.
+
+23
+00:01:05,600 --> 00:01:08,990
+Eine andere Möglichkeit, darüber nachzudenken, was wir tun werden,
+
+24
+00:01:08,990 --> 00:01:11,735
+besteht darin, darüber nachzudenken, was Wissenschaftler tun.
+
+25
+00:01:11,735 --> 00:01:16,840
+Wenn wir versuchen wollen, unsere Hypothese aktiv zu annullieren.
+
+26
+00:01:16,840 --> 00:01:19,820
+Das heißt, wir achten besonders
+
+27
+00:01:19,820 --> 00:01:23,530
+darauf, warum unsere Annahmen möglicherweise nicht zutreffen.
+
+28
+00:01:23,530 --> 00:01:25,985
+Als Manager
+
+29
+00:01:25,985 --> 00:01:28,870
+hoffen wir natürlich immer, dass unsere Ideen gut sind.
+
+30
+00:01:28,870 --> 00:01:31,910
+Aber wenn der Schlüssel zum Erfolg tatsächlich darin besteht, die
+
+31
+00:01:31,910 --> 00:01:35,750
+schlechten Ideen schnell und effizient auszusortieren,
+
+32
+00:01:35,750 --> 00:01:38,875
+dann müssen wir an die Nullhypothese denken.
+
+33
+00:01:38,875 --> 00:01:40,760
+Denken
+
+34
+00:01:40,760 --> 00:01:43,280
+Sie an unsere Diskussionen über Risikokapitalgeber zurück und es sind 10 Projekte
+
+35
+00:01:43,280 --> 00:01:44,390
+, von denen sie wissen, dass sich
+
+36
+00:01:44,390 --> 00:01:47,675
+weniger als zwei als gute herausstellen werden.
+
+37
+00:01:47,675 --> 00:01:50,945
+Das Problem ist, dass sie nicht im Voraus wissen können, welche beiden.
+
+38
+00:01:50,945 --> 00:01:55,040
+Daher ist es
+
+39
+00:01:55,040 --> 00:01:59,320
+genauso wichtig, ihre Aufmerksamkeit darauf zu richten, welche acht Personen sie nicht weiter untersuchen sollten.
+
+40
+00:01:59,320 --> 00:02:01,280
+Vielleicht sogar noch mehr,
+
+41
+00:02:01,280 --> 00:02:04,220
+um Risiken zu minimieren und
+
+42
+00:02:04,220 --> 00:02:08,305
+Investitionen zu maximieren, als herauszufinden, welche beiden die Gewinner sind.
+
+43
+00:02:08,305 --> 00:02:11,205
+Wenn Sie schnell und billig scheitern wollen, lautet
+
+44
+00:02:11,205 --> 00:02:13,560
+das alte Motto des Silicon Valley,
+
+45
+00:02:13,560 --> 00:02:16,010
+dann könnten sich die Widerlegung von Daten
+
+46
+00:02:16,010 --> 00:02:19,085
+, die Ihnen sagen, dass Ihre Annahmen falsch sind,
+
+47
+00:02:19,085 --> 00:02:23,990
+als die wertvollsten Daten von allen herausstellen.
+
+48
+00:02:23,990 --> 00:02:27,200
+Nun müssen verschiedene Annahmen
+
+49
+00:02:27,200 --> 00:02:29,570
+mit unterschiedlichen Ansätzen getestet werden.
+
+50
+00:02:29,570 --> 00:02:32,090
+Mit anderen Worten, es gibt verschiedene Arten
+
+51
+00:02:32,090 --> 00:02:34,735
+von Experimenten, die wir uns vorstellen können.
+
+52
+00:02:34,735 --> 00:02:37,565
+Für einige Annahmen verfügen
+
+53
+00:02:37,565 --> 00:02:39,895
+Sie beispielsweise möglicherweise bereits über nützliche Daten. In
+
+54
+00:02:39,895 --> 00:02:42,235
+Ordnung, also wollen wir es benutzen.
+
+55
+00:02:42,235 --> 00:02:44,330
+Wenn Sie damit
+
+56
+00:02:44,330 --> 00:02:47,155
+Gedankenexperimente durchführen können, verwenden Sie es.
+
+57
+00:02:47,155 --> 00:02:49,340
+Dies sind die Experimente, die
+
+58
+00:02:49,340 --> 00:02:51,965
+Strategieberater traditionell durchführen.
+
+59
+00:02:51,965 --> 00:02:55,295
+Die Art der traditionellen Analyse hilft uns dabei.
+
+60
+00:02:55,295 --> 00:02:57,440
+Dabei werden vorhandene Daten genutzt
+
+61
+00:02:57,440 --> 00:02:59,905
+, um Urteile über die Zukunft zu fällen.
+
+62
+00:02:59,905 --> 00:03:02,960
+Wir beginnen immer mit solchen
+
+63
+00:03:02,960 --> 00:03:06,140
+Experimenten, weil sie die kostengünstigste
+
+64
+00:03:06,140 --> 00:03:10,315
+und am wenigsten aufdringliche Art von Experimenten sind.
+
+65
+00:03:10,315 --> 00:03:13,535
+Aber wenn wir diese relativen Daten nicht haben,
+
+66
+00:03:13,535 --> 00:03:16,445
+müssen wir zu Feldexperimenten übergehen.
+
+67
+00:03:16,445 --> 00:03:18,170
+Das heißt, Experimente,
+
+68
+00:03:18,170 --> 00:03:20,300
+bei denen Sie vor Ort sind,
+
+69
+00:03:20,300 --> 00:03:21,830
+die Sicherheit
+
+70
+00:03:21,830 --> 00:03:23,915
+Ihres Büros und Ihrer Excel-Tabellen verlassen,
+
+71
+00:03:23,915 --> 00:03:26,375
+um mit echten Kunden
+
+72
+00:03:26,375 --> 00:03:28,565
+oder anderen wichtigen Stakeholdern zu interagieren.
+
+73
+00:03:28,565 --> 00:03:32,450
+Die einfachste Form dieser anderen Experimente besteht darin,
+
+74
+00:03:32,450 --> 00:03:34,550
+den Markt zu simulieren
+
+75
+00:03:34,550 --> 00:03:37,025
+, indem wir Gespräche mit Kunden führen
+
+76
+00:03:42,070 --> 00:03:43,790
+und Low-Fidelity-Prototypen verwenden, um ihnen zu helfen, Ihnen genaues Feedback zu geben. In Schritt
+
+77
+00:03:43,790 --> 00:03:46,370
+12 werden wir näher auf diese Prototypen eingehen.
+
+78
+00:03:46,370 --> 00:03:50,780
+Die genauesten Experimente von allen
+
+79
+00:03:50,780 --> 00:03:52,710
+gehören jedoch zur dritten Kategorie.
+
+80
+00:03:52,710 --> 00:03:54,895
+Dies sind Experimente, die auf
+
+81
+00:03:54,895 --> 00:03:57,040
+dem tatsächlichen Markt durchgeführt werden,
+
+82
+00:03:57,040 --> 00:04:02,000
+indem möglichst originalgetreuere Prototypen zum Verkauf angeboten werden.
+
+83
+00:04:02,000 --> 00:04:04,990
+Für einige Annahmen, insbesondere solche, die
+
+84
+00:04:04,990 --> 00:04:08,035
+auf dem Verbraucherverhalten der Interessengruppen basieren,
+
+85
+00:04:08,035 --> 00:04:12,365
+sind diese für einen genauen Test unerlässlich.
+
+86
+00:04:12,365 --> 00:04:14,890
+Sie sind jedoch auch die
+
+87
+00:04:14,890 --> 00:04:17,290
+teuerste und zeitaufwändigste
+
+88
+00:04:17,290 --> 00:04:18,835
+Art von Experimenten.
+
+89
+00:04:18,835 --> 00:04:20,845
+Deshalb wollen wir sie für
+
+90
+00:04:20,845 --> 00:04:25,015
+unsere stärksten neuen Konzepte aufsparen und die ersten beiden Arten, zuerst die
+
+91
+00:04:25,015 --> 00:04:28,715
+Gedanken- und die Simulationsexperimente, verwenden,
+
+92
+00:04:28,715 --> 00:04:31,880
+um zu versuchen, die weniger erfolgreichen Ideen auszusortieren.
+
+93
+00:04:31,880 --> 00:04:35,265
+Wir möchten immer den kostengünstigsten und
+
+94
+00:04:35,265 --> 00:04:38,275
+risikoärmsten Ansatz wählen, um die Arbeit zu erledigen,
+
+95
+00:04:38,275 --> 00:04:40,955
+und wir möchten auch immer
+
+96
+00:04:40,955 --> 00:04:44,790
+mit Ihren wichtigsten Annahmen beginnen.
+
+97
+00:04:45,430 --> 00:04:48,965
+All diese Experimente beginnen mit der Prämisse, dass
+
+98
+00:04:48,965 --> 00:04:51,140
+jedes neue Konzept, das Sie entwickelt haben,
+
+99
+00:04:51,140 --> 00:04:53,750
+tatsächlich eine Hypothese ist,
+
+100
+00:04:53,750 --> 00:04:56,750
+eine gut fundierte Vermutung darüber,
+
+101
+00:04:56,750 --> 00:05:00,215
+was Ihre Stakeholder wünschen und was sie schätzen werden.
+
+102
+00:05:00,215 --> 00:05:04,010
+Wie jede Hypothese basiert ein neues Konzept auf
+
+103
+00:05:04,010 --> 00:05:09,020
+einigen Annahmen darüber, was eine Idee attraktiv macht.
+
+104
+00:05:09,020 --> 00:05:11,735
+Wenn Innovationsprojekte scheitern,
+
+105
+00:05:11,735 --> 00:05:14,180
+liegt das immer daran, dass
+
+106
+00:05:14,180 --> 00:05:15,770
+sich die Realität
+
+107
+00:05:15,770 --> 00:05:18,160
+als anders herausstellt, als Sie dachten.
+
+108
+00:05:18,160 --> 00:05:21,890
+Vielleicht wollen Kunden kein neues Angebot oder
+
+109
+00:05:21,890 --> 00:05:23,870
+Stakeholder ignorieren den neuen Prozess
+
+110
+00:05:23,870 --> 00:05:25,790
+ganz oder unterlaufen ihn.
+
+111
+00:05:25,790 --> 00:05:28,580
+Vielleicht kann Ihr Unternehmen es ausführen,
+
+112
+00:05:28,580 --> 00:05:30,530
+oder wichtige Partner mögen es nicht
+
+113
+00:05:30,530 --> 00:05:33,115
+oder Konkurrenten kopieren es schnell.
+
+114
+00:05:33,115 --> 00:05:36,685
+Neue Konzepte auf den Markt zu bringen, um zu sehen, ob sie sich verkaufen,
+
+115
+00:05:36,685 --> 00:05:37,970
+ist ein riskanter und
+
+116
+00:05:37,970 --> 00:05:40,580
+potenziell sehr teurer Ansatz,
+
+117
+00:05:40,580 --> 00:05:45,610
+den Sie für alle außer den attraktivsten vermeiden sollten.

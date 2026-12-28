@@ -1,0 +1,239 @@
+1
+00:00:01,445 --> 00:00:02,652
+Hola de nuevo.
+
+2
+00:00:02,652 --> 00:00:05,533
+Ahora ya conoce los métodos de investigación
+
+3
+00:00:05,533 --> 00:00:08,470
+que se utilizan habitualmente en el campo de la UX.
+
+4
+00:00:08,470 --> 00:00:11,017
+Con muchos métodos diferentes entre los que elegir,
+
+5
+00:00:11,017 --> 00:00:13,800
+puede resultar complicado saber qué método utilizar.
+
+6
+00:00:13,800 --> 00:00:15,450
+Le tenemos cubierto.
+
+7
+00:00:15,450 --> 00:00:19,745
+A continuación, repasaremos los beneficios e inconvenientes de los métodos de investigación,
+
+8
+00:00:19,745 --> 00:00:24,590
+como la investigación secundaria, las entrevistas, las encuestas y los estudios de usabilidad.
+
+9
+00:00:24,590 --> 00:00:28,050
+También hablaremos de por qué elegir un método en lugar de otro.
+
+10
+00:00:29,190 --> 00:00:31,170
+¿Recuerda lo que hemos mencionado antes?
+
+11
+00:00:31,170 --> 00:00:35,720
+El método de investigación que elijamos dependerá de la pregunta a la que intentemos dar respuesta.
+
+12
+00:00:35,720 --> 00:00:40,366
+Si acabamos de empezar con un proyecto, es posible que utilicemos la investigación secundaria
+
+13
+00:00:40,366 --> 00:00:45,370
+para conocer las estadísticas, los hechos y las cifras que ya existen sobre nuestros usuarios.
+
+14
+00:00:45,370 --> 00:00:49,100
+Por ejemplo, imagine que está diseñando una aplicación de presupuestos.
+
+15
+00:00:49,100 --> 00:00:53,590
+Es posible que desee revisar las tendencias históricas de gasto de la gente de veintitantos años.
+
+16
+00:00:53,590 --> 00:00:58,440
+O puede que quiera saber en qué gastan realmente su dinero estos jóvenes adultos.
+
+17
+00:00:58,440 --> 00:01:02,470
+Lo más probable es que ya exista un estudio creíble al respecto.
+
+18
+00:01:02,470 --> 00:01:06,120
+Encontrar uno puede ahorrar tiempo y dinero a su equipo.
+
+19
+00:01:06,120 --> 00:01:09,960
+Además, ¿por qué rehacer un trabajo que ya se ha hecho?
+
+20
+00:01:10,080 --> 00:01:13,601
+Otra cosa interesante de la investigación secundaria es que es inmediatamente
+
+21
+00:01:13,601 --> 00:01:15,030
+accesible.
+
+22
+00:01:15,030 --> 00:01:18,400
+Usualmente todo lo que necesita es una buena conexión a Internet.
+
+23
+00:01:18,400 --> 00:01:24,280
+Por último, la investigación secundaria puede utilizarse para respaldar su propia investigación primaria.
+
+24
+00:01:24,280 --> 00:01:26,825
+Si los usuarios mencionaron algo durante las entrevistas,
+
+25
+00:01:26,825 --> 00:01:30,490
+puede que quiera encontrar una investigación secundaria que lo respalde.
+
+26
+00:01:30,490 --> 00:01:34,190
+Pero la investigación secundaria también tiene sus inconvenientes.
+
+27
+00:01:34,190 --> 00:01:38,368
+La investigación secundaria no le permite observar a los usuarios interactuando con su
+
+28
+00:01:38,368 --> 00:01:40,020
+aplicación de presupuestos.
+
+29
+00:01:40,020 --> 00:01:44,950
+Por lo tanto, no tendrá comentarios sobre cómo se sienten los usuarios con su producto.
+
+30
+00:01:44,950 --> 00:01:47,730
+A continuación, hablemos de las entrevistas.
+
+31
+00:01:47,730 --> 00:01:51,200
+Las entrevistas le permiten comprender qué piensan los usuarios y por qué.
+
+32
+00:01:52,210 --> 00:01:56,640
+Durante las entrevistas, también existe la oportunidad de hacer preguntas de seguimiento y
+
+33
+00:01:56,640 --> 00:01:59,790
+comprender realmente la experiencia del usuario.
+
+34
+00:01:59,790 --> 00:02:03,890
+El principal inconveniente es que las entrevistas requieren mucho tiempo y dinero.
+
+35
+00:02:03,890 --> 00:02:06,541
+Esto significa que acabará teniendo un tamaño de muestra pequeño,
+
+36
+00:02:06,541 --> 00:02:09,390
+lo que puede ser arriesgado cuando se lanza un producto nuevo.
+
+37
+00:02:10,620 --> 00:02:12,960
+Una solución intermedia son las encuestas.
+
+38
+00:02:12,960 --> 00:02:14,415
+Como hemos aprendido antes,
+
+39
+00:02:14,415 --> 00:02:19,320
+las encuestas nos permiten obtener comentarios de un tamaño de muestra mayor de usuarios.
+
+40
+00:02:19,320 --> 00:02:23,860
+Otras ventajas de las encuestas son que son rápidas y baratas.
+
+41
+00:02:23,860 --> 00:02:26,780
+Podemos conocer las perspectivas de muchos usuarios muy rápidamente.
+
+42
+00:02:27,860 --> 00:02:32,890
+Una gran desventaja de utilizar encuestas es que los comentarios de los usuarios son limitados.
+
+43
+00:02:32,890 --> 00:02:35,630
+Las preguntas de las encuestas no permiten obtener comentarios en profundidad.
+
+44
+00:02:36,820 --> 00:02:40,720
+Por último, pero no por ello menos importante, pensemos en los estudios de usabilidad.
+
+45
+00:02:40,720 --> 00:02:45,370
+Los estudios de usabilidad nos permiten observar de primera mano la interacción de los usuarios
+
+46
+00:02:45,370 --> 00:02:46,750
+con nuestro producto.
+
+47
+00:02:46,750 --> 00:02:50,860
+Nuestros diseños tienen sentido para nosotros porque somos quienes los hemos creado.
+
+48
+00:02:50,860 --> 00:02:54,640
+Pero eso no garantiza que tengan sentido para todos los usuarios.
+
+49
+00:02:54,640 --> 00:02:58,741
+Los estudios de usabilidad evitan que nuestras suposiciones se interpongan en el camino de reconocer
+
+50
+00:02:58,741 --> 00:03:01,190
+la experiencia real del usuario.
+
+51
+00:03:01,190 --> 00:03:05,270
+Además, los estudios de usabilidad permiten al usuario dar comentarios en profundidad.
+
+52
+00:03:06,280 --> 00:03:10,781
+El inconveniente de los estudios de usabilidad es que sólo miden una cosa:
+
+53
+00:03:10,781 --> 00:03:13,580
+la facilidad de uso del producto.
+
+54
+00:03:13,580 --> 00:03:17,183
+Otro inconveniente de los estudios de usabilidad es que son caros,
+
+55
+00:03:17,183 --> 00:03:22,230
+porque hay que llevar a los usuarios a un laboratorio y pagarles por su tiempo.
+
+56
+00:03:22,230 --> 00:03:26,550
+Por último, la forma en que un usuario interactúa con su producto en un entorno de laboratorio
+
+57
+00:03:26,550 --> 00:03:30,260
+es diferente de cómo lo utilizará realmente en la vida real.
+
+58
+00:03:30,260 --> 00:03:34,066
+De acuerdo, ahora ya tiene una comprensión básica de los beneficios y
+
+59
+00:03:34,066 --> 00:03:37,630
+desventajas de cuatro métodos comunes de investigación sobre el usuario.
+
+60
+00:03:37,630 --> 00:03:41,690
+A continuación, cambiaremos de marcha e identificaremos los sesgos en la investigación sobre UX.

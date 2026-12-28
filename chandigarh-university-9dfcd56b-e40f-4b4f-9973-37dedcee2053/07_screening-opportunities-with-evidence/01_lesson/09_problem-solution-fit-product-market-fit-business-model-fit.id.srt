@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+Kita sekarang akan berbicara tentang Lean Startup, Seperti yang telah kami sebutkan, metodologi
+
+2
+00:00:10,343 --> 00:00:17,517
+untuk mengelola perusahaan yang sudah mengetahui model bisnisnya berbeda dari yang sekarang kami
+
+3
+00:00:17,517 --> 00:00:26,526
+temukan menjadi lebih baik ketika kami melakukan kewirausahaan atau start-up. Dan metodologi yang telah
+
+4
+00:00:26,559 --> 00:00:35,101
+mendominasi pemikiran pengusaha dan yang telah mereka gunakan. pengusaha yang sangat sukses.
+
+5
+00:00:35,201 --> 00:00:45,145
+Inilah yang disebut Lean Startup. Lean Startup adalah metodologi yang didasarkan
+
+6
+00:00:45,245 --> 00:00:52,819
+pada banyak konsep yang di tahun 80-an kami bekerja dengan Lean Manufacturing, produsen Belt. Dan
+
+7
+00:00:52,852 --> 00:00:59,859
+ada karakter, penulis buku... yang omong-omong ada dalam bacaan yang direkomendasikan
+
+8
+00:00:59,893 --> 00:01:06,399
+dari kursus ini, tepatnya yang ada di Lean Startup, yang ditulis oleh Eric Ries, yang
+
+9
+00:01:06,733 --> 00:01:12,405
+membawa kita dari cara menggunakan metodologi ini untuk dapat menyesuaikan metodologi dengan start-up
+
+10
+00:01:12,439 --> 00:01:19,345
+dan bukan perusahaan. Dan itu adalah coba-coba. Jadi kita harus memahami konsep
+
+11
+00:01:19,379 --> 00:01:25,385
+iterasi dan berputar. Ini berjalan dengan pasar, belajar darinya, mengoreksi apa yang
+
+12
+00:01:25,552 --> 00:01:34,394
+saya yakini, kembali. Dan dengan cara yang sangat ramping, mampu mempelajari dan memodi
+
+13
+00:01:34,694 --> 00:01:40,233
+fikasi ide-ide awal atau hipotesis awal yang dengannya saya percaya bahwa bisnis saya
+
+14
+00:01:40,266 --> 00:01:49,342
+akan berhasil. Lean Startup dapat dikonseptualisasikan sebagai tiga metodologi
+
+15
+00:01:49,375 --> 00:01:57,317
+dalam Lean. Salah satunya adalah metodologi yang disediakan oleh Steve Blank, yaitu pengembangan
+
+16
+00:01:57,350 --> 00:02:05,592
+klien atau penemuan klien. Dia memberi tahu kita bahwa kita harus terlebih dahulu menemukan klien
+
+17
+00:02:05,625 --> 00:02:11,264
+dan memvalidasinya. Di situlah proses pencarian wirausahawan, eksperimen
+
+18
+00:02:11,297 --> 00:02:17,504
+wirausahawan, masuk. untuk membangun perusahaan yang merupakan eksekusi, untuk memiliki perusahaan, menjual,
+
+19
+00:02:17,537 --> 00:02:24,677
+menjual dan menjual untuk berada dalam perjalanan untuk memiliki perusahaan. Juga, bagian dari Lean Startup adalah
+
+20
+00:02:24,677 --> 00:02:29,549
+melakukan rekayasa tangkas. Rekayasa tangkas adalah memiliki produk, tetapi bukan memiliki
+
+21
+00:02:29,582 --> 00:02:35,588
+produk akhir untuk dapat menjualnya, tetapi belajar membuat produk minimum yang layak. dan dengan
+
+22
+00:02:35,622 --> 00:02:40,360
+produk yang layak ini, bawa ke pasar dan minta umpan balik dan kembali lagi untuk
+
+23
+00:02:40,527 --> 00:02:47,200
+membuat modifikasi dan dengan demikian proses pergi dan datang, pivot, iterasi
+
+24
+00:02:47,267 --> 00:02:55,108
+untuk dapat benar-benar mengetahui lebih tepat apa yang dicari pelanggan dalam suatu produk. Dan akhirnya,
+
+25
+00:02:55,141 --> 00:03:04,684
+alat yang menyatukan semua beberapa metodologi ini adalah
+
+26
+00:03:04,717 --> 00:03:10,723
+kanvas model bisnis yang kita bicarakan di bagian Osterwalder sebelumnya.
+
+27
+00:03:10,757 --> 00:03:18,565
+Ketika kita menggunakan Le
+
+28
+00:03:18,665 --> 00:03:23,403
+an Satrtup, pertama-tama kita ingin membuat validasi, untuk menemukan masalah yang mewujudkan masalah dengan solusi. Itulah yang kami sebut umpan solusi masalah, umpan solusi masalah.
+
+29
+00:03:23,836 --> 00:03:30,643
+Dan ada masalah yang dimiliki orang, yang dimiliki klien Anda, dan itu relevan dan itu
+
+30
+00:03:30,710 --> 00:03:35,315
+penting bagi banyak orang. Dan itu langkah pertama. Sebelum memikirkan teknologi, sebelum
+
+31
+00:03:35,348 --> 00:03:41,454
+memikirkan produk atau layanan fisik, kita akan jatuh cinta dengan masalah itu terlebih
+
+32
+00:03:41,621 --> 00:03:50,029
+dahulu. Dan untuk itu kita harus meninggalkan gedung dan berbicara dengan banyak klien saya yang menurut saya
+
+33
+00:03:50,029 --> 00:03:58,271
+memiliki masalah atau kebutuhan itu. Dan saya punya solusi untuk memecahkan masalah itu. Dan di sini kita masuk ke dalam
+
+34
+00:03:58,338 --> 00:04:00,106
+inovasi. Ada inovasi.
+
+35
+00:04:04,244 --> 00:04:09,249
+sesuatu yang dapat meningkatkan bagaimana masalah ini saat ini sedang diselesaikan. Dan itu adalah
+
+36
+00:04:09,249 --> 00:04:14,320
+tahap pertama dari proses lean learning. Untuk dapat memvalidasi jika ada masalah
+
+37
+00:04:14,387 --> 00:04:18,925
+dan jika saya memiliki solusi yang menyelesaikan masalah itu. Setelah ini divalidasi, kami pergi
+
+38
+00:04:18,992 --> 00:04:26,666
+ke pasar untuk melihat apakah ada produk dalam stok. Saya berani mengatakan bahwa... Tapi pertama-tama, memvalid
+
+39
+00:04:26,699 --> 00:04:34,307
+asi masalah. Kedua, saya berani membangun produk atau layanan untuk dapat menyajikannya kepada
+
+40
+00:04:34,340 --> 00:04:39,812
+klien dan belajar darinya. Dan ini disebut kecocokan pasar produk.
+
+41
+00:04:39,846 --> 00:04:48,688
+Dapatkah saya membangun produk atau layanan yang benar-benar memecahkan masalah dan memberikan
+
+42
+00:04:48,721 --> 00:04:56,262
+proposal nilai ke segmen klien itu? Dan saya harus melakukannya dengan konsep
+
+43
+00:04:56,296 --> 00:05:08,641
+produk yang layak. Saya membangun sesuatu yang merupakan jalan pintas untuk belajar lebih cepat dan lebih murah tentang apa yang
+
+44
+00:05:08,775 --> 00:05:16,316
+diinginkan klien. Jadi dengan metodologi ini, Pasar Produk cocok menggabungkan produk minimum yang layak,
+
+45
+00:05:16,349 --> 00:05:23,289
+yang tidak lebih dari produk sederhana yang memiliki beberapa proposal nilai dan yang saya sajikan
+
+46
+00:05:23,289 --> 00:05:29,395
+kepada klien sehingga dari sana kita dapat mulai memperbaikinya dan menemukan produk atau layanan
+
+47
+00:05:29,429 --> 00:05:35,702
+yang dia inginkan. Itu adalah bagian kedua dari metodologi. Kemudian, setelah saya memiliki produk
+
+48
+00:05:35,735 --> 00:05:40,406
+dan klien memberi tahu saya di mana itu, di mana saya ingin membelinya, maka ketika saya sudah memilikinya,
+
+49
+00:05:41,874 --> 00:05:47,647
+saya dapat mulai membuat validasi akhir dari model bisnis. Jika ada
+
+50
+00:05:47,647 --> 00:05:57,156
+model bisnis yang cocok, dengan kata lain, jika saya bisa mendapatkan uang dan saya bisa membuat bisnis yang berkelanjutan tepat waktu.
+
+51
+00:05:59,192 --> 00:06:05,398
+Dan kami menyebut bagian ini kecocokan model bisnis. Dan bagaimana kita melakukan semua ini? Kami punya, itu tidak
+
+52
+00:06:05,431 --> 00:06:09,635
+dilakukan dengan pencarian Google, itu tidak dilakukan dengan pencarian internet. Hal ini dilakukan di luar gedung.
+
+53
+00:06:09,669 --> 00:06:16,008
+Saya harus keluar di setiap tahap, di luar gedung, untuk berbicara dengan orang-orang, dengan segmen klien,
+
+54
+00:06:16,042 --> 00:06:23,950
+dengan manusia, dengan manusia, baik untuk memvalidasi masalah saya, untuk memvalidasi apakah saya memiliki solusi,
+
+55
+00:06:24,384 --> 00:06:31,991
+untuk memvalidasi ketika saya membangun produk minimum yang layak, jika memiliki karakteristik yang
+
+56
+00:06:32,058 --> 00:06:38,364
+diminta klien, untuk memvalidasi jika ada pasar. dan akhirnya untuk memvalidasi apakah saya akan menghasilkan
+
+57
+00:06:38,531 --> 00:06:43,069
+uang dengan ide bisnis ini. Jadi itu adalah tiga tahapan. Ingat produk pasar cocok dengan
+
+58
+00:06:43,102 --> 00:06:51,077
+solusi masalah dan model bisnis yang cocok. Bagaimana saya melakukannya? meninggalkan gedung,
+
+59
+00:06:51,110 --> 00:06:56,582
+melakukan wawancara. Dan Anda juga perlu memiliki struktur untuk melakukan wawancara ini. R
+
+60
+00:06:56,582 --> 00:07:02,321
+encanakan wawancara, lakukan wawancara, lakukan wawancara, dan setelah Anda memiliki data, Anda kembali
+
+61
+00:07:02,388 --> 00:07:08,594
+ke gedung, menafsirkannya, dan mulai memodifikasi hipotesis awal yang Anda miliki. Di mana Anda men
+
+62
+00:07:08,628 --> 00:07:18,438
+uliskannya? Di kanvas model bisnis Anda. Jadi ini adalah ringkasan tentang bagaimana kita hidup Lean Startups.
+
+63
+00:07:18,671 --> 00:07:24,377
+dan apa yang kami temukan adalah bahwa dengan metodologi ini kami mengurangi
+
+64
+00:07:24,377 --> 00:07:25,244
+kemungkinan kegagalan.

@@ -1,0 +1,286 @@
+1
+00:00:01,445 --> 00:00:02,652
+Hi again.
+
+2
+00:00:02,652 --> 00:00:05,533
+So now you've been introduced
+to research methods
+
+3
+00:00:05,533 --> 00:00:08,470
+that are commonly used in the field of UX.
+
+4
+00:00:08,470 --> 00:00:11,017
+With lots of different
+methods to choose from,
+
+5
+00:00:11,017 --> 00:00:13,800
+it can be tricky to know
+which method to use.
+
+6
+00:00:13,800 --> 00:00:15,450
+We've got you covered.
+
+7
+00:00:15,450 --> 00:00:19,745
+Coming up, we'll go over the benefits and
+drawbacks of research methods,
+
+8
+00:00:19,745 --> 00:00:24,590
+like secondary research, interviews,
+surveys, and usability studies.
+
+9
+00:00:24,590 --> 00:00:28,050
+We'll also discuss why you'd
+choose one method over another.
+
+10
+00:00:29,190 --> 00:00:31,170
+Remember what we mentioned earlier?
+
+11
+00:00:31,170 --> 00:00:35,720
+The research method we choose depends
+on the question we're trying to answer.
+
+12
+00:00:35,720 --> 00:00:40,366
+If we're just getting started with
+a project, we might use secondary research
+
+13
+00:00:40,366 --> 00:00:45,370
+to know the stats, facts, and figures
+that already exist about our users.
+
+14
+00:00:45,370 --> 00:00:49,100
+For example,
+imagine you're designing a budgeting app.
+
+15
+00:00:49,100 --> 00:00:53,590
+You might want to review historical
+spending trends of folks in their 20s.
+
+16
+00:00:53,590 --> 00:00:58,440
+Or you may want to learn what these young
+adults actually spend their money on.
+
+17
+00:00:58,440 --> 00:01:02,470
+Chances are, a credible study
+on this already exists.
+
+18
+00:01:02,470 --> 00:01:06,120
+Finding one can save your team
+time and money.
+
+19
+00:01:06,120 --> 00:01:09,960
+Plus, why redo work
+that's already been done?
+
+20
+00:01:10,080 --> 00:01:13,601
+Another cool thing about secondary
+research is that it's immediately
+
+21
+00:01:13,601 --> 00:01:15,030
+accessible.
+
+22
+00:01:15,030 --> 00:01:18,400
+Usually all you need is
+a good internet connection.
+
+23
+00:01:18,400 --> 00:01:24,280
+Last, secondary research can be used
+to back up your own primary research.
+
+24
+00:01:24,280 --> 00:01:26,825
+If users mentioned something
+during interviews,
+
+25
+00:01:26,825 --> 00:01:30,490
+you might want to find secondary
+research to back it up.
+
+26
+00:01:30,490 --> 00:01:34,190
+But there are also drawbacks
+to secondary research.
+
+27
+00:01:34,190 --> 00:01:38,368
+Secondary research doesn't allow you
+to observe users interacting with your
+
+28
+00:01:38,368 --> 00:01:40,020
+budgeting app.
+
+29
+00:01:40,020 --> 00:01:44,950
+So you will not have feedback on
+how users feel about your product.
+
+30
+00:01:44,950 --> 00:01:47,730
+Next, let's talk about interviews.
+
+31
+00:01:47,730 --> 00:01:51,200
+Interviews allow you to understand
+what users think and why.
+
+32
+00:01:52,210 --> 00:01:56,640
+During interviews, there is also an
+opportunity to ask follow-up questions and
+
+33
+00:01:56,640 --> 00:01:59,790
+really understand the user's experience.
+
+34
+00:01:59,790 --> 00:02:03,890
+The main drawback is that interviews
+take a lot of time and money.
+
+35
+00:02:03,890 --> 00:02:06,541
+This means you'll end up
+with a small sample size,
+
+36
+00:02:06,541 --> 00:02:09,390
+which can be risky when
+launching a brand new product.
+
+37
+00:02:10,620 --> 00:02:12,960
+A compromise is surveys.
+
+38
+00:02:12,960 --> 00:02:14,415
+As we learned earlier,
+
+39
+00:02:14,415 --> 00:02:19,320
+surveys allow us to get feedback
+from a larger sample size of users.
+
+40
+00:02:19,320 --> 00:02:23,860
+Other benefits of surveys are they
+are fast and inexpensive.
+
+41
+00:02:23,860 --> 00:02:26,780
+You can hear perspectives from
+a lot of users very quickly.
+
+42
+00:02:27,860 --> 00:02:32,890
+One big drawback to using surveys is
+that feedback from users is limited.
+
+43
+00:02:32,890 --> 00:02:35,630
+Survey questions don't allow for
+in-depth feedback.
+
+44
+00:02:36,820 --> 00:02:40,720
+Last but not least,
+let's think about usability studies.
+
+45
+00:02:40,720 --> 00:02:45,370
+Usability studies allow us to observe
+first-hand user interaction
+
+46
+00:02:45,370 --> 00:02:46,750
+with our product.
+
+47
+00:02:46,750 --> 00:02:50,860
+Our designs make sense to us because
+we're the ones who created them.
+
+48
+00:02:50,860 --> 00:02:54,640
+But that doesn't guarantee
+they'll make sense to every user.
+
+49
+00:02:54,640 --> 00:02:58,741
+Usability studies keep our assumptions
+from getting in the way of acknowledging
+
+50
+00:02:58,741 --> 00:03:01,190
+the user's actual experience.
+
+51
+00:03:01,190 --> 00:03:05,270
+In addition, usability studies let
+the user give in-depth feedback.
+
+52
+00:03:06,280 --> 00:03:10,781
+The drawback to usability studies is
+that they only measure one thing:
+
+53
+00:03:10,781 --> 00:03:13,580
+how easy the product is to use.
+
+54
+00:03:13,580 --> 00:03:17,183
+Another drawback to usability
+studies is that they are expensive,
+
+55
+00:03:17,183 --> 00:03:22,230
+because you have to bring users into
+a lab and reimburse them for their time.
+
+56
+00:03:22,230 --> 00:03:26,550
+Finally, how a user interacts with
+your product in a lab environment
+
+57
+00:03:26,550 --> 00:03:30,260
+is different than how they will
+actually use it in real life.
+
+58
+00:03:30,260 --> 00:03:34,066
+Alright, now you've got a basic
+understanding of the benefits and
+
+59
+00:03:34,066 --> 00:03:37,630
+drawbacks of four common
+user research methods.
+
+60
+00:03:37,630 --> 00:03:41,690
+Next, we'll shift gears and
+identify biases in UX research.

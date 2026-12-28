@@ -1,0 +1,259 @@
+1
+00:00:01,140 --> 00:00:02,440
+Hola de nuevo.
+
+2
+00:00:02,440 --> 00:00:06,880
+Antes hemos explicado por qué es importante explorar varias ideas antes de
+
+3
+00:00:06,880 --> 00:00:08,840
+decidirse por una solución.
+
+4
+00:00:08,840 --> 00:00:12,940
+Utilizar las estadísticas de las auditorías competitivas es una forma de idear.
+
+5
+00:00:12,940 --> 00:00:18,006
+Ahora vamos a explorar otra forma de enfocar el proceso de ideación, conocida como
+
+6
+00:00:18,006 --> 00:00:19,550
+el ejercicio "¿Cómo podríamos?"
+
+7
+00:00:19,550 --> 00:00:24,453
+Cómo podríamos es una actividad de design thinking que se utiliza para traducir los problemas en
+
+8
+00:00:24,453 --> 00:00:28,840
+oportunidades de diseño. Desglosémoslo.
+
+9
+00:00:28,840 --> 00:00:31,689
+La palabra "cómo" nos anima a explorar un montón de
+
+10
+00:00:31,689 --> 00:00:37,240
+ideas en lugar de avanzar con una sola idea para la solución.
+
+11
+00:00:37,240 --> 00:00:41,040
+La palabra "cómo" sugiere que aún no tenemos una respuesta.
+
+12
+00:00:41,040 --> 00:00:45,764
+La palabra "podríamos" hace hincapié en que nuestras ideas son posibles soluciones,
+
+13
+00:00:45,764 --> 00:00:48,140
+no la única solución.
+
+14
+00:00:48,140 --> 00:00:51,796
+Por último, la palabra "nosotros" sugiere un esfuerzo de colaboración.
+
+15
+00:00:51,796 --> 00:00:54,651
+Surgir con ideas requiere trabajo en equipo.
+
+16
+00:00:55,740 --> 00:00:58,240
+Recuerde nuestro ejemplo de antes.
+
+17
+00:00:58,240 --> 00:01:03,030
+Olivia es una madre que necesita una forma de montar en bicicleta con su hijo Luca de 2 años porque
+
+18
+00:01:03,030 --> 00:01:05,040
+no puede montar en su propia bicicleta.
+
+19
+00:01:05,040 --> 00:01:09,040
+Se nos ocurrieron muchas soluciones potenciales para la necesidad de Olivia.
+
+20
+00:01:09,040 --> 00:01:14,440
+Intentemos aportar algunas ideas más utilizando el ejercicio Cómo podríamos.
+
+21
+00:01:14,440 --> 00:01:20,240
+Por ejemplo, ¿Cómo podríamos diseñar un asiento para que un niño monte en bicicleta con un adulto?
+
+22
+00:01:20,240 --> 00:01:22,940
+Bueno, esa es una pregunta bastante amplia.
+
+23
+00:01:22,940 --> 00:01:23,770
+¿Qué le parece:
+
+24
+00:01:23,770 --> 00:01:29,567
+¿Cómo podríamos diseñar un asiento seguro y orientado hacia delante que se sujete a la bicicleta de un adulto, para
+
+25
+00:01:29,567 --> 00:01:35,340
+que un niño pueda elegir entre montar o dormir mientras un adulto recorre un sendero de montaña?
+
+26
+00:01:35,340 --> 00:01:37,740
+De acuerdo, eso es demasiado específico.
+
+27
+00:01:37,740 --> 00:01:39,240
+Pruebe con esto en su lugar.
+
+28
+00:01:39,240 --> 00:01:42,572
+¿Cómo podríamos diseñar un asiento seguro y cómodo para
+
+29
+00:01:42,572 --> 00:01:45,740
+que un niño monte en bicicleta con un adulto?
+
+30
+00:01:45,740 --> 00:01:49,346
+El enunciado de esta última pregunta es lo que buscamos
+
+31
+00:01:49,346 --> 00:01:51,740
+durante un ejercicio de "cómo podríamos".
+
+32
+00:01:51,740 --> 00:01:55,602
+La pregunta debe ser específica al describir las necesidades del usuario, pero
+
+33
+00:01:55,602 --> 00:01:59,030
+aún así dejar espacio para la innovación en el producto final.
+
+34
+00:01:59,030 --> 00:02:02,650
+Esto significa que la pregunta es lo suficientemente amplia como para dejar espacio a soluciones
+
+35
+00:02:02,650 --> 00:02:04,090
+que podrían no ser evidentes todavía.
+
+36
+00:02:05,090 --> 00:02:09,560
+Como sabemos, durante la fase de ideación, queremos que se nos ocurran muchas ideas.
+
+37
+00:02:09,560 --> 00:02:11,233
+Así que para este ejercicio,
+
+38
+00:02:11,233 --> 00:02:14,897
+queremos que se nos ocurran muchas preguntas de tipo How Might We, no sólo una.
+
+39
+00:02:15,897 --> 00:02:19,883
+Dar con preguntas de tipo How Might We puede ser complicado.
+
+40
+00:02:19,883 --> 00:02:24,824
+Para ayudarnos, la Escuela de Diseño de la Universidad de Stanford esboza un montón de maneras
+
+41
+00:02:24,824 --> 00:02:27,020
+de crear frases How Might We.
+
+42
+00:02:27,020 --> 00:02:30,440
+Algunas de ellas incluyen: amplificar lo bueno.
+
+43
+00:02:30,440 --> 00:02:34,932
+Por ejemplo, ¿Cómo podríamos crear una experiencia de viaje para que padres e
+
+44
+00:02:34,932 --> 00:02:37,510
+hijos disfruten juntos?
+
+45
+00:02:37,510 --> 00:02:39,340
+Explore lo contrario.
+
+46
+00:02:39,340 --> 00:02:43,216
+¿Cómo podríamos diseñar una bicicleta para que un niño de 2 años monte en bici con un adulto, en lugar
+
+47
+00:02:43,216 --> 00:02:48,120
+de nuestro encuadre original de un adulto que quiere montar en bici con un niño de 2 años?
+
+48
+00:02:48,120 --> 00:02:50,040
+Cambiar un status quo.
+
+49
+00:02:50,040 --> 00:02:55,028
+¿Cómo podríamos mejorar las opciones de transporte público en la ciudad natal de Olivia para
+
+50
+00:02:55,028 --> 00:03:00,640
+que tenga otras opciones además de la bicicleta? Y descomponga el punto de vista en piezas.
+
+51
+00:03:00,640 --> 00:03:03,350
+¿Cómo podríamos hacer que una niña de 2 años se sintiera cómoda en una bicicleta?
+
+52
+00:03:03,350 --> 00:03:07,540
+¿Cómo podríamos viajar fácilmente del punto A al punto B?
+
+53
+00:03:07,540 --> 00:03:12,000
+Hay más formas de replantear el problema que también se tratan en las lecturas del curso.
+
+54
+00:03:12,000 --> 00:03:14,000
+Hacer preguntas del tipo "¿Cómo podríamos?"
+
+55
+00:03:14,000 --> 00:03:17,750
+es sólo una forma de idear y abordar un problema de diseño.
+
+56
+00:03:17,750 --> 00:03:20,786
+Puede resultarles muy útil a usted y a su equipo,
+
+57
+00:03:20,786 --> 00:03:24,440
+o puede que encuentre otro ejercicio que funcione mejor.
+
+58
+00:03:24,440 --> 00:03:29,419
+En cualquier caso, replantear la necesidad del usuario como una pregunta puede ayudarle a pensar en sus usuarios
+
+59
+00:03:29,419 --> 00:03:31,040
+y en sus necesidades de una forma nueva.
+
+60
+00:03:32,040 --> 00:03:34,990
+A continuación, hablaremos de otro proceso de ideación:
+
+61
+00:03:34,990 --> 00:03:36,140
+Sketching.
+
+62
+00:03:36,140 --> 00:03:38,600
+Sketching es justo lo que parece:
+
+63
+00:03:38,600 --> 00:03:42,362
+Dibujar sus posibles soluciones al problema de diseño. A continuación,
+
+64
+00:03:42,362 --> 00:03:46,870
+repasaremos una forma popular y útil de esbozar que se llama Ochos locos.
+
+65
+00:03:46,870 --> 00:03:47,761
+¡Emociónese!

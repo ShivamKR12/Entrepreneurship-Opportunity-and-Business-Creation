@@ -1,0 +1,331 @@
+1
+00:00:00,230 --> 00:00:03,330
+Hola y bienvenidos de nuevo.
+
+2
+00:00:03,330 --> 00:00:06,030
+Vale, pues has aprendido a identificar
+
+3
+00:00:06,030 --> 00:00:07,830
+los riesgos de tu proyecto y a evaluarlos
+
+4
+00:00:07,830 --> 00:00:10,515
+mediante una matriz de probabilidad e impacto.
+
+5
+00:00:10,515 --> 00:00:13,949
+Ahora que sabe qué riesgos requieren su atención,
+
+6
+00:00:13,949 --> 00:00:16,710
+¿cómo decide qué hacer al respecto?
+
+7
+00:00:16,710 --> 00:00:20,375
+Aquí es donde entra en juego la planificación de la mitigación de riesgos.
+
+8
+00:00:20,375 --> 00:00:22,440
+La planificación de la mitigación
+
+9
+00:00:22,440 --> 00:00:24,180
+de riesgos consiste en encontrar formas de eliminar
+
+10
+00:00:24,180 --> 00:00:28,185
+o reducir el impacto de los posibles riesgos en su proyecto.
+
+11
+00:00:28,185 --> 00:00:31,380
+Hay cuatro formas comunes de mitigar el riesgo.
+
+12
+00:00:31,380 --> 00:00:34,575
+Puedes evitarlo, aceptarlo,
+
+13
+00:00:34,575 --> 00:00:38,250
+reducirlo o controlarlo o transferirlo.
+
+14
+00:00:38,650 --> 00:00:42,730
+Analicemos cada opción usando el ejemplo de Office Green.
+
+15
+00:00:42,730 --> 00:00:46,480
+A veces se puede evitar el riesgo por completo.
+
+16
+00:00:46,490 --> 00:00:49,550
+Por ejemplo, si descubres que
+
+17
+00:00:49,550 --> 00:00:52,340
+cierto contratista con el que has considerado trabajar
+
+18
+00:00:52,340 --> 00:00:54,170
+en tu proyecto de Office Green
+
+19
+00:00:54,170 --> 00:00:56,389
+tiene mala reputación por cumplir con los plazos,
+
+20
+00:00:56,389 --> 00:00:58,040
+puedes optar
+
+21
+00:00:58,040 --> 00:01:01,210
+por evitar ese riesgo contratando a otro contratista.
+
+22
+00:01:01,210 --> 00:01:03,680
+También puedes aceptar el riesgo,
+
+23
+00:01:03,680 --> 00:01:05,270
+especialmente los que consideres de
+
+24
+00:01:05,270 --> 00:01:07,775
+baja probabilidad e impacto.
+
+25
+00:01:07,775 --> 00:01:10,430
+En este caso, acepta
+
+26
+00:01:10,430 --> 00:01:13,330
+la posibilidad de que se produzca este riesgo.
+
+27
+00:01:13,330 --> 00:01:16,280
+Has accedido a supervisarlo durante todo el proyecto y,
+
+28
+00:01:16,280 --> 00:01:17,720
+en última instancia, aceptarás
+
+29
+00:01:17,720 --> 00:01:20,065
+el riesgo si se produce.
+
+30
+00:01:20,065 --> 00:01:23,730
+Por ejemplo, tal vez el proveedor de su planta le diga
+
+31
+00:01:23,730 --> 00:01:25,290
+que uno de los estilos de macetas
+
+32
+00:01:25,290 --> 00:01:27,400
+que ha solicitado está pendiente de entrega.
+
+33
+00:01:27,400 --> 00:01:30,620
+El proveedor confía en que tendrá tiempo de
+
+34
+00:01:30,620 --> 00:01:32,270
+reabastecer las macetas sin
+
+35
+00:01:32,270 --> 00:01:33,965
+retrasar el cronograma del proyecto,
+
+36
+00:01:33,965 --> 00:01:37,265
+pero si hay un problema con cada envío de existencias,
+
+37
+00:01:37,265 --> 00:01:38,870
+esto podría retrasar las entregas a
+
+38
+00:01:38,870 --> 00:01:41,005
+sus clientes hasta dos días.
+
+39
+00:01:41,005 --> 00:01:43,880
+En lugar de empezar de nuevo con un nuevo proveedor,
+
+40
+00:01:43,880 --> 00:01:47,390
+decide que tiene más sentido aceptar el riesgo.
+
+41
+00:01:47,390 --> 00:01:49,490
+No sería ideal que se
+
+42
+00:01:49,490 --> 00:01:52,430
+produjera este retraso, pero eres flexible y sabes
+
+43
+00:01:52,430 --> 00:01:54,800
+que aceptar este riesgo te ahorrará a ti y a
+
+44
+00:01:54,800 --> 00:01:57,545
+tu equipo el dolor de cabeza de incorporar a un nuevo proveedor,
+
+45
+00:01:57,545 --> 00:01:59,525
+lo que podría tardar dos semanas.
+
+46
+00:01:59,525 --> 00:02:01,625
+Otra forma de mitigar un riesgo
+
+47
+00:02:01,625 --> 00:02:03,995
+es reducirlo o controlarlo.
+
+48
+00:02:03,995 --> 00:02:05,930
+Personalmente, me gusta usar
+
+49
+00:02:05,930 --> 00:02:08,815
+un árbol de decisiones al crear planes de mitigación.
+
+50
+00:02:08,815 --> 00:02:12,380
+Un árbol de decisiones es un diagrama de flujo que ayuda a visualizar
+
+51
+00:02:12,380 --> 00:02:13,790
+el impacto más amplio de
+
+52
+00:02:13,790 --> 00:02:15,790
+una decisión en el resto del proyecto.
+
+53
+00:02:15,790 --> 00:02:19,400
+Por ejemplo, decide contratar a
+
+54
+00:02:19,400 --> 00:02:21,260
+un contratista con reputación de no cumplir con los plazos
+
+55
+00:02:21,260 --> 00:02:23,785
+porque sabe que hace un gran trabajo.
+
+56
+00:02:23,785 --> 00:02:26,810
+En este caso, puede crear un diagrama de flujo rápido que
+
+57
+00:02:26,810 --> 00:02:28,160
+visualice los riesgos y las
+
+58
+00:02:28,160 --> 00:02:30,190
+posibles opciones para abordarlos, por
+
+59
+00:02:30,190 --> 00:02:32,935
+ejemplo, ponerse en contacto con el contratista todos los días,
+
+60
+00:02:32,935 --> 00:02:35,395
+ya sea por correo electrónico o mediante reuniones.
+
+61
+00:02:35,395 --> 00:02:39,040
+En última instancia, puedes optar por
+
+62
+00:02:39,040 --> 00:02:40,690
+celebrar reuniones de control diarias con el equipo para
+
+63
+00:02:40,690 --> 00:02:43,050
+asegurarte de que están al tanto de sus tareas.
+
+64
+00:02:43,050 --> 00:02:46,710
+Por último, puede optar por transferir el riesgo.
+
+65
+00:02:46,710 --> 00:02:49,585
+Por ejemplo, ha determinado
+
+66
+00:02:49,585 --> 00:02:52,285
+que es demasiado arriesgado intentar cultivar plantas
+
+67
+00:02:52,285 --> 00:02:55,330
+en Office Green debido a la posibilidad de que el
+
+68
+00:02:55,330 --> 00:02:56,890
+mal tiempo o las plagas puedan
+
+69
+00:02:56,890 --> 00:02:59,030
+afectar negativamente a su producto.
+
+70
+00:02:59,030 --> 00:03:01,990
+En su lugar, ha tomado la decisión de transferir
+
+71
+00:03:01,990 --> 00:03:05,155
+el riesgo a otra parte o partes.
+
+72
+00:03:05,155 --> 00:03:08,379
+Al subcontratar la producción de la planta a proveedores locales,
+
+73
+00:03:08,379 --> 00:03:10,030
+tiene el poder de cambiar de
+
+74
+00:03:10,030 --> 00:03:12,495
+proveedor si hay un problema con la calidad.
+
+75
+00:03:12,495 --> 00:03:14,300
+Cuando transfieres el riesgo,
+
+76
+00:03:14,300 --> 00:03:18,395
+no corres el riesgo de perder tiempo, recursos y dinero.
+
+77
+00:03:18,395 --> 00:03:20,780
+En resumen, cuatro formas comunes de
+
+78
+00:03:20,780 --> 00:03:22,925
+mitigar un riesgo son: evitarlo,
+
+79
+00:03:22,925 --> 00:03:27,390
+aceptarlo, reducirlo o controlarlo o transferirlo.
+
+80
+00:03:27,390 --> 00:03:30,230
+El uso de una de estas cuatro estrategias puede ayudarlo a
+
+81
+00:03:30,230 --> 00:03:33,620
+controlar de manera efectiva los riesgos de su proyecto.
+
+82
+00:03:33,620 --> 00:03:35,960
+Próximamente, analizaremos cómo
+
+83
+00:03:35,960 --> 00:03:39,600
+documentar estos riesgos en un plan de gestión de riesgos.

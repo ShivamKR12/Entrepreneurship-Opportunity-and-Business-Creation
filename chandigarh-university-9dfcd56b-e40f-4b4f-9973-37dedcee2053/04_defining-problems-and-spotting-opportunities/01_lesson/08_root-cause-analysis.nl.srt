@@ -1,0 +1,519 @@
+1
+00:00:00,000 --> 00:00:01,920
+Stel je een scenario voor waarin je
+
+2
+00:00:01,920 --> 00:00:04,260
+het probleem van een lekkende leiding oplost door
+
+3
+00:00:04,260 --> 00:00:06,720
+een robotdweil te gebruiken om
+
+4
+00:00:06,720 --> 00:00:09,860
+snel en vrijwel onmiddellijk van de natte vloer af te komen.
+
+5
+00:00:09,860 --> 00:00:13,220
+De vloer is droog en je beschouwt het probleem als opgelost.
+
+6
+00:00:13,220 --> 00:00:15,560
+Maar ben je tot de kern van het probleem gekomen?
+
+7
+00:00:15,560 --> 00:00:17,480
+Nee. Je hebt nooit
+
+8
+00:00:17,480 --> 00:00:19,300
+het echte probleem van de lekkende leiding aangepakt.
+
+9
+00:00:19,300 --> 00:00:20,940
+Er lekt nog steeds water. Ben
+
+10
+00:00:20,940 --> 00:00:23,140
+je ooit in een situatie
+
+11
+00:00:23,140 --> 00:00:25,520
+terechtgekomen waarin je te maken hebt met een terugkerend probleem en
+
+12
+00:00:25,520 --> 00:00:27,340
+het voelt alsof je alleen
+
+13
+00:00:27,340 --> 00:00:30,195
+de symptomen aanpakt zonder echt tot het kernprobleem te komen?
+
+14
+00:00:30,195 --> 00:00:32,705
+In de stressvolle wereld van het oplossen van problemen
+
+15
+00:00:32,705 --> 00:00:34,960
+is het gemakkelijk om verstrikt te raken in het behandelen van
+
+16
+00:00:34,960 --> 00:00:38,270
+symptomen in plaats van de onderliggende problemen aan te pakken.
+
+17
+00:00:38,270 --> 00:00:41,370
+Maar als je een complex probleem probeert op te lossen,
+
+18
+00:00:41,370 --> 00:00:44,980
+is het cruciaal om het waarom achter het wat te begrijpen.
+
+19
+00:00:44,980 --> 00:00:46,560
+In deze video
+
+20
+00:00:46,560 --> 00:00:49,420
+verken je het analyseproces van de hoofdoorzaak
+
+21
+00:00:49,420 --> 00:00:52,080
+en een van de technieken voor probleemidentificatie,
+
+22
+00:00:52,080 --> 00:00:53,650
+de vijf waarom's.
+
+23
+00:00:53,650 --> 00:00:55,760
+Je zult ontdekken hoe ze je kunnen helpen om
+
+24
+00:00:55,760 --> 00:00:58,280
+de diepere lagen van een probleem te ontdekken en
+
+25
+00:00:58,280 --> 00:01:00,580
+verder te gaan dan oplossingen op oppervlakkig niveau om
+
+26
+00:01:00,580 --> 00:01:03,600
+een effectievere en duurzamere oplossing te bieden.
+
+27
+00:01:03,600 --> 00:01:06,060
+Laten we eens kijken naar een praktijkvoorbeeld van
+
+28
+00:01:06,060 --> 00:01:07,880
+een klein maar bloeiend bedrijf
+
+29
+00:01:07,880 --> 00:01:10,000
+dat voor een moeilijke uitdaging stond.
+
+30
+00:01:10,000 --> 00:01:11,860
+Hun verkopen daalden.
+
+31
+00:01:11,860 --> 00:01:15,380
+Het verkoopteam heeft onvermoeibaar gewerkt om de doelstellingen te halen.
+
+32
+00:01:15,380 --> 00:01:17,700
+Ze kregen extra bonussen,
+
+33
+00:01:17,700 --> 00:01:21,260
+extra verkooptrainingen en dagelijkse motiverende gesprekken aangeboden.
+
+34
+00:01:21,260 --> 00:01:24,735
+Toch bleven de verkoopcijfers dalen.
+
+35
+00:01:24,735 --> 00:01:28,730
+De directie was verbijsterd en de paniek sloeg toe. Tijdens
+
+36
+00:01:28,730 --> 00:01:32,250
+een spoedvergadering
+
+37
+00:01:32,250 --> 00:01:34,230
+besloot Jane, de CEO, dat in plaats van
+
+38
+00:01:34,230 --> 00:01:36,430
+te proberen te raden wat het probleem is,
+
+39
+00:01:36,430 --> 00:01:38,090
+het beter zou zijn om
+
+40
+00:01:38,090 --> 00:01:41,130
+de beproefde techniek voor oorzakenanalyse te gebruiken
+
+41
+00:01:41,130 --> 00:01:43,970
+om de redenen achter de omzetdaling te achterhalen.
+
+42
+00:01:46,330 --> 00:01:48,090
+Laten we, voordat we kijken wat Jane vervolgens doet, de essentie van de
+
+43
+00:01:48,090 --> 00:01:50,565
+hoofdoorzaakanalyse of RCA begrijpen.
+
+44
+00:01:50,565 --> 00:01:54,730
+In de kern is RCA een gestructureerde methode die wordt gebruikt om
+
+45
+00:01:54,730 --> 00:01:56,030
+de onderliggende oorzaken van
+
+46
+00:01:56,030 --> 00:01:59,205
+een probleem te vinden in plaats van alleen naar de symptomen te kijken.
+
+47
+00:01:59,205 --> 00:02:02,500
+Het omvat het afpellen van de lagen van een probleem,
+
+48
+00:02:02,500 --> 00:02:04,640
+het identificeren van bijdragende factoren
+
+49
+00:02:04,640 --> 00:02:06,380
+en het achterhalen van de hoofdoorzaak,
+
+50
+00:02:06,380 --> 00:02:09,365
+de fundamentele reden waarom het probleem bestaat.
+
+51
+00:02:09,365 --> 00:02:11,360
+Laten we teruggaan naar Jane's verhaal.
+
+52
+00:02:11,360 --> 00:02:14,300
+Jane heeft een divers team van mensen samengesteld om
+
+53
+00:02:14,300 --> 00:02:17,520
+inzichten te verschaffen met behulp van medewerkers uit de verkoop
+
+54
+00:02:17,520 --> 00:02:21,000
+, marketing, klantenservice en productontwikkeling.
+
+55
+00:02:21,000 --> 00:02:24,405
+Elk lid bracht een uniek perspectief naar de tafel.
+
+56
+00:02:24,405 --> 00:02:26,785
+Gewapend met whiteboards, plaknotities
+
+57
+00:02:26,785 --> 00:02:29,010
+en de vastberadenheid om de zaak op te lossen,
+
+58
+00:02:29,010 --> 00:02:32,190
+begonnen ze aan hun onderzoek naar de hoofdoorzaken.
+
+59
+00:02:32,190 --> 00:02:33,790
+Het team begon met een duidelijke
+
+60
+00:02:33,790 --> 00:02:36,510
+omschrijving van het probleem; afnemende verkopen.
+
+61
+00:02:36,510 --> 00:02:38,590
+Ze hebben echter geen
+
+62
+00:02:38,590 --> 00:02:40,930
+overhaaste conclusies getrokken over de oorzaken.
+
+63
+00:02:40,930 --> 00:02:42,650
+In plaats daarvan concentreerden ze zich op
+
+64
+00:02:42,650 --> 00:02:44,730
+het verzamelen van feiten en inzichten uit
+
+65
+00:02:44,730 --> 00:02:46,950
+veel verschillende bronnen en begonnen ze
+
+66
+00:02:46,950 --> 00:02:50,160
+de beroemde vijf waaromvragen te stellen.
+
+67
+00:02:50,160 --> 00:02:52,065
+Waarom dalen de verkopen?
+
+68
+00:02:52,065 --> 00:02:54,950
+Omdat klanten minder kopen dan voorheen.
+
+69
+00:02:54,950 --> 00:02:57,270
+Waarom kopen klanten minder?
+
+70
+00:02:57,270 --> 00:03:00,195
+Omdat de kwaliteit van het product is afgenomen.
+
+71
+00:03:00,195 --> 00:03:02,020
+Waarom is de productkwaliteit
+
+72
+00:03:02,020 --> 00:03:05,220
+gedaald als gevolg van een verandering in materialen?
+
+73
+00:03:05,220 --> 00:03:07,440
+Waarom zijn de materialen veranderd?
+
+74
+00:03:07,440 --> 00:03:11,265
+Omdat de prijzen de afgelopen zes maanden sterk zijn gestegen.
+
+75
+00:03:11,265 --> 00:03:14,070
+Waarom zijn de materiaalprijzen gestegen?
+
+76
+00:03:14,070 --> 00:03:17,740
+Omdat we onze betalingstermijnen hebben verlengd tot 90 dagen.
+
+77
+00:03:17,740 --> 00:03:19,920
+Door herhaaldelijk te vragen waarom
+
+78
+00:03:19,920 --> 00:03:22,840
+het team een fundamenteel probleem heeft ontdekt:
+
+79
+00:03:22,840 --> 00:03:25,420
+een recente verandering in productiematerialen
+
+80
+00:03:25,420 --> 00:03:28,200
+heeft een negatieve invloed gehad op de productkwaliteit.
+
+81
+00:03:28,200 --> 00:03:30,340
+Het team onderzocht verder de impact
+
+82
+00:03:30,340 --> 00:03:32,490
+van de verandering in productiematerialen.
+
+83
+00:03:32,490 --> 00:03:34,880
+Ze ontdekten dat de nieuwe materialen
+
+84
+00:03:34,880 --> 00:03:38,400
+weliswaar kosteneffectief waren, maar niet voldeden aan de kwaliteitsnormen
+
+85
+00:03:38,400 --> 00:03:40,480
+die hun trouwe klanten verwachtten.
+
+86
+00:03:40,480 --> 00:03:43,520
+Het was een factor die bijdroeg aan de daling van de verkoop.
+
+87
+00:03:43,520 --> 00:03:45,540
+Maar door nog verder te onderzoeken,
+
+88
+00:03:45,540 --> 00:03:47,380
+kwamen ze erachter wat de oorzaak
+
+89
+00:03:47,380 --> 00:03:49,610
+was. Een domino-effect. Het
+
+90
+00:03:49,610 --> 00:03:51,720
+onderhandelen over langere betalingstermijnen
+
+91
+00:03:51,720 --> 00:03:54,280
+leidde tot een sterke stijging van de materiaalprijzen,
+
+92
+00:03:54,280 --> 00:03:55,760
+wat leidde tot een verandering in de
+
+93
+00:03:55,760 --> 00:03:58,520
+productmaterialen om de winstmarges op peil te houden,
+
+94
+00:03:58,520 --> 00:04:01,040
+wat leidde tot een daling van de productkwaliteit,
+
+95
+00:04:01,040 --> 00:04:03,100
+wat leidde tot een daling van de verkoop.
+
+96
+00:04:03,100 --> 00:04:05,600
+De toepassing van een basiskostenanalyse via
+
+97
+00:04:05,600 --> 00:04:07,220
+de Five Whys-techniek
+
+98
+00:04:07,220 --> 00:04:10,620
+bracht de echte reden achter hun dalende verkopen aan het licht.
+
+99
+00:04:10,620 --> 00:04:12,800
+Het was niet een gebrek aan marketinginspanningen
+
+100
+00:04:12,800 --> 00:04:15,085
+of een plotselinge verschuiving in de voorkeuren van consumenten,
+
+101
+00:04:15,085 --> 00:04:16,620
+het was het tastbare probleem in
+
+102
+00:04:16,620 --> 00:04:19,550
+het productieproces dat van invloed was op de productkwaliteit.
+
+103
+00:04:19,550 --> 00:04:21,820
+Na het identificeren van de hoofdoorzaak van
+
+104
+00:04:21,820 --> 00:04:24,060
+het probleem en de factoren die hieraan bijdragen,
+
+105
+00:04:24,060 --> 00:04:27,220
+zou het team ook een praktische oplossing kunnen aanbevelen.
+
+106
+00:04:27,220 --> 00:04:30,560
+Om terug te keren naar het vorige productiemateriaal en
+
+107
+00:04:30,560 --> 00:04:32,820
+kortingen te krijgen voor kortere betalingstermijnen
+
+108
+00:04:32,820 --> 00:04:35,100
+of om alternatieve leveranciers te zoeken.
+
+109
+00:04:35,100 --> 00:04:37,980
+Als gevolg hiervan zou de productkwaliteit verbeteren, de
+
+110
+00:04:37,980 --> 00:04:40,060
+klanttevredenheid toenemen
+
+111
+00:04:40,060 --> 00:04:43,410
+en de verkoop van producten opnieuw beginnen te stijgen.
+
+112
+00:04:43,410 --> 00:04:46,500
+Wat zijn de belangrijkste conclusies uit Jane's verhaal?
+
+113
+00:04:46,500 --> 00:04:48,620
+In plaats van zich te concentreren op de symptomen, stelde een
+
+114
+00:04:48,620 --> 00:04:51,160
+analyse van de hoofdoorzaak het team in staat
+
+115
+00:04:51,160 --> 00:04:54,570
+om de hoofdoorzaak van het probleem te identificeren en aan te pakken. Door
+
+116
+00:04:54,570 --> 00:04:57,400
+de multifunctionele samenwerking konden
+
+117
+00:04:57,400 --> 00:04:58,800
+ze het probleem
+
+118
+00:04:58,800 --> 00:05:00,440
+vanuit veel verschillende perspectieven bekijken
+
+119
+00:05:00,440 --> 00:05:03,140
+en ervoor zorgen dat niets over het hoofd werd gezien.
+
+120
+00:05:03,140 --> 00:05:05,880
+In plaats van te vertrouwen op aannames en gissingen,
+
+121
+00:05:05,880 --> 00:05:07,960
+verzamelde het team belangrijke gegevens
+
+122
+00:05:07,960 --> 00:05:10,280
+over de wijziging van het productiemateriaal,
+
+123
+00:05:10,280 --> 00:05:11,760
+wat cruciaal was om
+
+124
+00:05:11,760 --> 00:05:14,370
+de hoofdoorzaak van het probleem vast te stellen.
+
+125
+00:05:14,370 --> 00:05:17,860
+Het verhaal van dalende verkopen toonde ons de kracht
+
+126
+00:05:17,860 --> 00:05:21,520
+van een analyse van de hoofdoorzaken en de vijfwaarom-techniek.
+
+127
+00:05:21,520 --> 00:05:24,640
+In ons eigen leven, zowel persoonlijk als professioneel,
+
+128
+00:05:26,460 --> 00:05:28,820
+kan het begrijpen van het waarom achter onze uitdagingen de sleutel zijn om het
+
+129
+00:05:28,820 --> 00:05:30,480
+verhaal tot op de bodem uit te zoeken en
+
+130
+00:05:30,480 --> 00:05:33,900
+effectieve en duurzame oplossingen te vinden.

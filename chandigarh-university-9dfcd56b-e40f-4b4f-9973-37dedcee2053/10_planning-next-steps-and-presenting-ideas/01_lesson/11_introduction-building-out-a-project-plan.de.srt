@@ -1,0 +1,231 @@
+1
+00:00:00,320 --> 00:00:03,465
+Willkommen zurück. Bisher
+
+2
+00:00:03,465 --> 00:00:05,400
+hätten Sie eine Projektcharta
+
+3
+00:00:05,400 --> 00:00:07,590
+für den Tablet-Rollout von Sauce and Spoon abschließen sollen.
+
+4
+00:00:07,590 --> 00:00:09,330
+Die Projektcharta hilft Ihnen dabei,
+
+5
+00:00:09,330 --> 00:00:11,490
+wichtige Projektinformationen zu organisieren,
+
+6
+00:00:11,490 --> 00:00:14,399
+einen Framework für die zu erledigende Arbeit zu schaffen
+
+7
+00:00:14,399 --> 00:00:17,460
+und diese Details an die erforderlichen Personen weiterzugeben.
+
+8
+00:00:17,460 --> 00:00:20,639
+Sobald die Projektcharta erstellt und bestätigt ist,
+
+9
+00:00:20,639 --> 00:00:23,640
+verwenden Sie sie, um mit der Projektplanungsphase zu beginnen.
+
+10
+00:00:23,640 --> 00:00:25,545
+In den kommenden Aktivitäten
+
+11
+00:00:25,545 --> 00:00:27,990
+werden wir von der Initiierungsphase
+
+12
+00:00:27,990 --> 00:00:30,825
+des Projektlebenszyklus zur Planungsphase übergehen.
+
+13
+00:00:30,825 --> 00:00:32,730
+Hier setzen Sie Ihr Wissen und Ihre
+
+14
+00:00:32,730 --> 00:00:34,650
+Fähigkeiten ein, um an einem Projektplan zu arbeiten,
+
+15
+00:00:34,650 --> 00:00:36,240
+der das zentrale Artefakt ist, das
+
+16
+00:00:36,240 --> 00:00:39,105
+ein Projektmanager während der Planungsphase erstellt.
+
+17
+00:00:39,105 --> 00:00:42,320
+Die meisten Projekte erfassen Anforderungen in diesem Artefakt.
+
+18
+00:00:42,320 --> 00:00:44,990
+Der Projektplan, den Sie für Sauce and Spoon erstellen, wird
+
+19
+00:00:44,990 --> 00:00:47,734
+ein wichtiger Bestandteil Ihres Projektmanagement-Portfolios sein.
+
+20
+00:00:47,734 --> 00:00:49,820
+Es wird Ihre Fähigkeit unter Beweis stellen,
+
+21
+00:00:49,820 --> 00:00:53,750
+ein großes Projekt in eine Reihe von erreichbaren, kleineren Aufgaben zu unterteilen.
+
+22
+00:00:53,750 --> 00:00:55,415
+Bevor wir beginnen, schauen
+
+23
+00:00:55,415 --> 00:00:57,580
+wir uns das Projektszenario an.
+
+24
+00:00:57,580 --> 00:00:59,420
+Sauce and Spoon ist eine kleine
+
+25
+00:00:59,420 --> 00:01:02,330
+, aber wachsende Restaurantkette mit fünf Standorten.
+
+26
+00:01:02,330 --> 00:01:03,890
+Sie haben Peta als ihren
+
+27
+00:01:03,890 --> 00:01:05,960
+ersten internen Projektmanager engagiert, um
+
+28
+00:01:05,960 --> 00:01:08,660
+das Pilotprojekt für Tabletop-Tablet-Menüs
+
+29
+00:01:08,660 --> 00:01:10,400
+an zwei ihrer Standorte zu starten.
+
+30
+00:01:10,400 --> 00:01:12,800
+Während des gesamten Kurses werden Sie Peta dabei beobachten, wie sie
+
+31
+00:01:12,800 --> 00:01:14,930
+daran arbeitet, dieses Projekt im Rahmen des Umfangs,
+
+32
+00:01:14,930 --> 00:01:16,820
+der Zeit und des Budgets abzuschließen.
+
+33
+00:01:16,820 --> 00:01:19,100
+Sie erstellen Projektmanagementdokumente
+
+34
+00:01:19,100 --> 00:01:20,390
+auf der Grundlage des Szenarios,
+
+35
+00:01:20,390 --> 00:01:23,180
+so als ob Sie der Projektmanager wären.
+
+36
+00:01:23,180 --> 00:01:25,445
+Während Sie diese Materialien durcharbeiten,
+
+37
+00:01:25,445 --> 00:01:27,200
+möchten Sie sich möglicherweise Notizen zu den
+
+38
+00:01:27,200 --> 00:01:28,730
+Projektdetails machen, um
+
+39
+00:01:28,730 --> 00:01:30,515
+einige der Aktivitäten abzuschließen.
+
+40
+00:01:30,515 --> 00:01:32,885
+Die von Ihnen erstellten Projektmanagement-Dokumente
+
+41
+00:01:32,885 --> 00:01:34,550
+helfen Ihnen dabei, Ihre Fähigkeiten zu üben, indem Sie
+
+42
+00:01:34,550 --> 00:01:37,010
+sie auf ein reales Szenario anwenden.
+
+43
+00:01:37,010 --> 00:01:39,260
+Diese Dokumente bieten Ihnen auch
+
+44
+00:01:39,260 --> 00:01:42,830
+ein Portfolio, mit dem Sie bei einem zukünftigen Vorstellungsgespräch sprechen können.
+
+45
+00:01:42,830 --> 00:01:45,049
+In der nächsten Gruppe von Aktivitäten
+
+46
+00:01:45,049 --> 00:01:46,790
+analysieren Sie Konversationen
+
+47
+00:01:46,790 --> 00:01:48,260
+, E-Mails und andere Formen der
+
+48
+00:01:48,260 --> 00:01:50,900
+Dokumentation, um einen Projektplan zu erstellen.
+
+49
+00:01:50,900 --> 00:01:52,415
+Im weiteren Verlauf
+
+50
+00:01:52,415 --> 00:01:53,780
+werden Sie Aufgaben und
+
+51
+00:01:53,780 --> 00:01:56,765
+Meilensteine innerhalb des Tablet-Rollouts „Sauce and Spoon“ identifizieren.
+
+52
+00:01:56,765 --> 00:01:58,400
+Sie werden auch
+
+53
+00:01:58,400 --> 00:02:00,470
+effektive Kommunikationstechniken demonstrieren,
+
+54
+00:02:00,470 --> 00:02:03,680
+z. B. die richtigen Fragen stellen und Empathie üben,
+
+55
+00:02:03,680 --> 00:02:05,390
+was Ihnen hilft, genaue
+
+56
+00:02:05,390 --> 00:02:07,340
+Zeitschätzungen für jede Aufgabe vorzunehmen.
+
+57
+00:02:07,340 --> 00:02:08,930
+Bereit loszulegen?
+
+58
+00:02:08,930 --> 00:02:11,400
+Triff mich im nächsten Video.

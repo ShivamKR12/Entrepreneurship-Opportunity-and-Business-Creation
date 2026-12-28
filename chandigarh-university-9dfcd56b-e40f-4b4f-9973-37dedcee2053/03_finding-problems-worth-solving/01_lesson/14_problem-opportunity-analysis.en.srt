@@ -1,0 +1,1309 @@
+1
+00:00:00,266 --> 00:00:05,200
+[MUSIC]
+
+2
+00:00:11,446 --> 00:00:16,787
+Once goals have been defined, and
+quantitative measures of success
+
+3
+00:00:16,787 --> 00:00:21,576
+have been defined and
+articulated as objective statements,
+
+4
+00:00:21,576 --> 00:00:26,917
+as well as in ensuring that our
+stakeholders have an understanding of
+
+5
+00:00:26,917 --> 00:00:32,466
+the capabilities of the solutions
+that we may be seeking to implement.
+
+6
+00:00:32,466 --> 00:00:37,900
+It's important now that we focus
+on the problems and opportunities,
+
+7
+00:00:37,900 --> 00:00:43,334
+those issues that are the gaps between
+the goals and objectives that we
+
+8
+00:00:43,334 --> 00:00:49,050
+wish to realize from our current state and
+our current situation.
+
+9
+00:00:49,050 --> 00:00:55,553
+These problem and opportunity statements
+are critical components of requirements.
+
+10
+00:00:55,553 --> 00:00:58,648
+Clearly articulating the problems or
+
+11
+00:00:58,648 --> 00:01:03,291
+opportunities is essential
+in ensuring the following,
+
+12
+00:01:03,291 --> 00:01:09,587
+that the defined delta between the goal
+and the current state is understood.
+
+13
+00:01:09,587 --> 00:01:13,553
+To define plan and execute the initiative,
+
+14
+00:01:13,553 --> 00:01:18,494
+understanding what exactly
+we are trying to address.
+
+15
+00:01:18,494 --> 00:01:23,522
+It's important in ensuring that there
+is clarity about both the selection and
+
+16
+00:01:23,522 --> 00:01:28,473
+implication of approaches, options,
+and decisions that have been made for
+
+17
+00:01:28,473 --> 00:01:29,706
+this initiative.
+
+18
+00:01:29,706 --> 00:01:35,921
+And it's critical that we understand
+how the fulfillment of goals and
+
+19
+00:01:35,921 --> 00:01:40,038
+objectives are realized
+by this initiative.
+
+20
+00:01:40,038 --> 00:01:44,598
+As it reads, all members of a project
+team must be able to clearly
+
+21
+00:01:44,598 --> 00:01:50,090
+understand how each initiative we
+work on is addressing key questions.
+
+22
+00:01:50,090 --> 00:01:55,280
+These can include answering
+what problems are we solving,
+
+23
+00:01:55,280 --> 00:02:01,934
+and what problems do our customers have
+that this opportunity can address?
+
+24
+00:02:01,934 --> 00:02:06,606
+To help in standardizing
+our ability in articulating
+
+25
+00:02:06,606 --> 00:02:10,769
+either a problem or
+an opportunity statement.
+
+26
+00:02:10,769 --> 00:02:15,543
+We introduced the idea of a syntax for
+each of these,
+
+27
+00:02:15,543 --> 00:02:22,488
+that will help to ensure standards in
+how the information that we collect and
+
+28
+00:02:22,488 --> 00:02:27,478
+illicit can be framed in such
+a way that both problem and
+
+29
+00:02:27,478 --> 00:02:31,085
+opportunity statements can be clear.
+
+30
+00:02:31,085 --> 00:02:38,382
+Can be understood, and can be used by all
+stakeholders who need to leverage them.
+
+31
+00:02:38,382 --> 00:02:41,081
+As a problem statement.
+
+32
+00:02:41,081 --> 00:02:43,895
+Problem statements begin by
+describing the nature and
+
+33
+00:02:43,895 --> 00:02:48,300
+the extent of the problem that we
+are seeking to address in current state.
+
+34
+00:02:48,300 --> 00:02:51,723
+Problem statements should
+also identify the factors or
+
+35
+00:02:51,723 --> 00:02:56,690
+variables that are contributing to the
+problem that we may be currently facing.
+
+36
+00:02:56,690 --> 00:03:04,101
+When we capture this information, we can
+frame it using the following syntax.
+
+37
+00:03:04,101 --> 00:03:05,836
+Syntax can be as follows.
+
+38
+00:03:05,836 --> 00:03:11,934
+Currently, the problem of
+something affects someone,
+
+39
+00:03:11,934 --> 00:03:16,633
+the impact of which occurs what and
+where and
+
+40
+00:03:16,633 --> 00:03:24,398
+when opportunity statements don't
+simply focus on the current state.
+
+41
+00:03:24,398 --> 00:03:29,488
+But they acknowledge where we have
+an opportunity for advancement or
+
+42
+00:03:29,488 --> 00:03:34,938
+progress beyond our current state
+capabilities or existing processes.
+
+43
+00:03:34,938 --> 00:03:40,235
+Opportunity statements are intended
+to articulate the opportunities that
+
+44
+00:03:40,235 --> 00:03:45,279
+may allow us to extend our capabilities,
+extend our service offering or
+
+45
+00:03:45,279 --> 00:03:49,433
+generate value beyond what we
+are currently able to today.
+
+46
+00:03:49,433 --> 00:03:53,250
+The syntax for an opportunity
+statement can be as follows.
+
+47
+00:03:53,250 --> 00:03:57,876
+The opportunity is to do
+something that will enable someone
+
+48
+00:03:57,876 --> 00:04:02,779
+to achieve something again beyond
+their use of capabilities,
+
+49
+00:04:02,779 --> 00:04:07,773
+services or their realization of
+value as best practice to think
+
+50
+00:04:07,773 --> 00:04:13,064
+about in completing either a problem or
+an opportunity statement.
+
+51
+00:04:13,064 --> 00:04:17,586
+We want to ensure the following
+best practices are followed.
+
+52
+00:04:17,586 --> 00:04:22,614
+Statements must be supported
+by evidence and data.
+
+53
+00:04:22,614 --> 00:04:28,716
+Both qualitative and quantitative data and
+measures can be used.
+
+54
+00:04:28,716 --> 00:04:35,971
+We want to make sure that this data and
+evidence is up to date and relevant.
+
+55
+00:04:35,971 --> 00:04:40,378
+The one thing we do not
+want to do is recommend
+
+56
+00:04:40,378 --> 00:04:45,240
+a specific solution or way of solution.
+
+57
+00:04:45,240 --> 00:04:50,728
+We do not want to indicate that
+the problem is that we haven't taken
+
+58
+00:04:50,728 --> 00:04:55,824
+the following solution approach,
+or we've not implemented
+
+59
+00:04:55,824 --> 00:05:00,737
+the following specific function or
+feature of a solution.
+
+60
+00:05:00,737 --> 00:05:05,029
+Remember, when we're
+analyzing our current state,
+
+61
+00:05:05,029 --> 00:05:10,628
+we're trying to evaluate what
+are the problems that currently exist,
+
+62
+00:05:10,628 --> 00:05:15,683
+based on processes that may have
+been engineered years before.
+
+63
+00:05:15,683 --> 00:05:20,817
+In many cases across numerous sectors,
+including healthcare,
+
+64
+00:05:20,817 --> 00:05:25,150
+education, banking,
+insurance, and government.
+
+65
+00:05:25,150 --> 00:05:30,210
+Many of the processes that
+you may be exploring today
+
+66
+00:05:30,210 --> 00:05:36,767
+have likely been in place for years,
+in some cases a decade or more.
+
+67
+00:05:36,767 --> 00:05:42,579
+So, our objective in explaining
+the problem is to identify
+
+68
+00:05:42,579 --> 00:05:48,984
+what the issues with the process
+as it exists in current state is.
+
+69
+00:05:48,984 --> 00:05:55,446
+Possibly if a process was created five
+years ago, seven years ago, 10 years ago,
+
+70
+00:05:55,446 --> 00:06:01,180
+there was a good chance that the process
+at that time that was implemented,
+
+71
+00:06:01,180 --> 00:06:06,003
+may have been created to support
+a certain number of cycles, or
+
+72
+00:06:06,003 --> 00:06:08,916
+a certain number of transactions, or
+
+73
+00:06:08,916 --> 00:06:13,501
+even as an assumed number of clients or
+customers or users.
+
+74
+00:06:13,501 --> 00:06:18,561
+And over the course of a period of time,
+it may simply
+
+75
+00:06:18,561 --> 00:06:23,621
+be that that process has
+actually become overused or
+
+76
+00:06:23,621 --> 00:06:28,911
+that the number of cycles
+simply exceed that processes
+
+77
+00:06:28,911 --> 00:06:33,860
+capability to continue
+to successfully execute.
+
+78
+00:06:33,860 --> 00:06:38,251
+So we don't want to recommend
+the inclusion of a solution or
+
+79
+00:06:38,251 --> 00:06:40,408
+a specific way of solution.
+
+80
+00:06:40,408 --> 00:06:44,430
+In that we also want to
+avoid circular reasoning or
+
+81
+00:06:44,430 --> 00:06:49,370
+argumentation, or
+the implication of a solution.
+
+82
+00:06:49,370 --> 00:06:53,858
+We don't want to say
+the problem is that robotics
+
+83
+00:06:53,858 --> 00:06:58,244
+process automation has
+not been implemented.
+
+84
+00:06:58,244 --> 00:07:03,075
+We think back to the processes that
+we may be analyzing today if they
+
+85
+00:07:03,075 --> 00:07:07,821
+were stood up 10 years ago,
+there was a good chance that very few
+
+86
+00:07:07,821 --> 00:07:11,297
+people may have been
+aware of this technology.
+
+87
+00:07:11,297 --> 00:07:14,788
+So as a result, the process exists and
+
+88
+00:07:14,788 --> 00:07:19,480
+the process had come to
+exist to support the goals,
+
+89
+00:07:19,480 --> 00:07:24,282
+the objectives, and
+the addressing of problems and
+
+90
+00:07:24,282 --> 00:07:27,794
+opportunities at that point in time.
+
+91
+00:07:27,794 --> 00:07:32,754
+So we don't want to state that the problem
+is that we don't have an RPA solution
+
+92
+00:07:32,754 --> 00:07:34,260
+implemented.
+
+93
+00:07:34,260 --> 00:07:39,647
+We need to be clear on what exactly
+within how the current process
+
+94
+00:07:39,647 --> 00:07:46,557
+operates an RPA solution can address the
+underlying issues that are being faced.
+
+95
+00:07:48,327 --> 00:07:51,560
+Now that you've been
+provided the syntax for
+
+96
+00:07:51,560 --> 00:07:56,495
+how to create a problem and
+opportunity statement, it's important
+
+97
+00:07:56,495 --> 00:08:01,752
+that we now evaluate the actual steps
+that we should follow in drafting.
+
+98
+00:08:01,752 --> 00:08:08,380
+The syntax statements best practices
+can be defined in the steps below.
+
+99
+00:08:08,380 --> 00:08:13,379
+Number one, to ensure that we
+understand who we are trying
+
+100
+00:08:13,379 --> 00:08:15,836
+to address the problem for.
+
+101
+00:08:15,836 --> 00:08:21,385
+We always want to start by conducting
+stakeholder identification and
+
+102
+00:08:21,385 --> 00:08:24,494
+then analysis of those stakeholders.
+
+103
+00:08:24,494 --> 00:08:28,441
+Understand who they are,
+what they are doing,
+
+104
+00:08:28,441 --> 00:08:32,496
+why they do it ,when they do it and
+how they do it.
+
+105
+00:08:32,496 --> 00:08:37,500
+It's critical to define
+clearly what is happening and
+
+106
+00:08:37,500 --> 00:08:40,328
+who the identified problems or
+
+107
+00:08:40,328 --> 00:08:45,780
+who potential opportunities
+have the greatest impact on.
+
+108
+00:08:45,780 --> 00:08:50,759
+Number two,
+we want to analyze fully the current
+
+109
+00:08:50,759 --> 00:08:55,382
+state that those stakeholders experience.
+
+110
+00:08:55,382 --> 00:09:01,037
+We do this by evaluating many of the types
+of inputs that we may have captured,
+
+111
+00:09:01,037 --> 00:09:05,130
+collected or
+analyzed through our discovery process.
+
+112
+00:09:05,130 --> 00:09:09,731
+How is it that somebody interacts or
+executes the process?
+
+113
+00:09:09,731 --> 00:09:14,730
+How does somebody interact with
+the systems or the interfaces?
+
+114
+00:09:14,730 --> 00:09:18,715
+How does somebody ensure
+that the rules and
+
+115
+00:09:18,715 --> 00:09:24,362
+standards are being followed and
+what critical information
+
+116
+00:09:24,362 --> 00:09:29,464
+do stakeholders need from
+the current state process.
+
+117
+00:09:29,464 --> 00:09:33,214
+When we are clear on that current state,
+
+118
+00:09:33,214 --> 00:09:38,840
+we then rework that part of that
+process to determine exactly
+
+119
+00:09:38,840 --> 00:09:44,269
+where within it those problems and
+or opportunities are.
+
+120
+00:09:44,269 --> 00:09:50,486
+There is a good chance that the entire
+process itself is not the problem.
+
+121
+00:09:50,486 --> 00:09:55,475
+Often times we see that there
+may be incremental issues
+
+122
+00:09:55,475 --> 00:10:00,572
+that exist within a specific
+portion of the process that
+
+123
+00:10:00,572 --> 00:10:05,237
+may themselves then result
+in significant impacts
+
+124
+00:10:05,237 --> 00:10:09,809
+downstream of where that
+issue itself may arise.
+
+125
+00:10:09,809 --> 00:10:17,046
+So our job is to identify where those
+specific points of pain may exist.
+
+126
+00:10:17,046 --> 00:10:18,611
+And from there do and
+
+127
+00:10:18,611 --> 00:10:23,952
+perform root cause analysis to
+identify what are all of the potential
+
+128
+00:10:23,952 --> 00:10:29,495
+factors that are contributing to
+those problems that are being faced.
+
+129
+00:10:31,365 --> 00:10:33,891
+Once we do that root cause analysis,
+
+130
+00:10:33,891 --> 00:10:37,722
+we want to validate those problems and
+opportunities.
+
+131
+00:10:37,722 --> 00:10:42,427
+We want to be able to socialize
+this with our stakeholders.
+
+132
+00:10:42,427 --> 00:10:47,459
+We need to be able to validate this
+information with our subject matter
+
+133
+00:10:47,459 --> 00:10:53,194
+experts and those who may more completely
+and fully understand the processes.
+
+134
+00:10:53,194 --> 00:10:59,483
+The systems and user interfaces,
+the standards, rules and regulations and
+
+135
+00:10:59,483 --> 00:11:05,982
+who understand the importance of the
+information that we are trying to manage.
+
+136
+00:11:05,982 --> 00:11:11,245
+Once those problems and
+opportunities have been validated,
+
+137
+00:11:11,245 --> 00:11:17,214
+we can then create draft statements and
+once again socialize these and
+
+138
+00:11:17,214 --> 00:11:20,668
+refine them until we realize approval.
+
+139
+00:11:20,668 --> 00:11:23,059
+It is these approved problem and
+
+140
+00:11:23,059 --> 00:11:27,486
+opportunity statements that are so
+important to us because
+
+141
+00:11:27,486 --> 00:11:32,279
+everything else that this initiative
+is going to work to solve.
+
+142
+00:11:32,279 --> 00:11:39,676
+And address will have to point back to
+these problems and opportunity statements.
+
+143
+00:11:39,676 --> 00:11:45,172
+So as I said, these are probably
+one of the most important types
+
+144
+00:11:45,172 --> 00:11:52,236
+of requirements that we have to define
+because everything else we do is created.
+
+145
+00:11:52,236 --> 00:11:56,560
+And everything else we produce
+from a requirements and
+
+146
+00:11:56,560 --> 00:12:01,918
+specifications perspective is
+helping us to realize the issues and
+
+147
+00:12:01,918 --> 00:12:05,961
+opportunities that were
+taking time to draft now.
+
+148
+00:12:05,961 --> 00:12:10,318
+So clarity in understanding what
+we are attempting to solve is
+
+149
+00:12:10,318 --> 00:12:15,365
+paramount in defining our success
+moving forward in this initiative.
+
+150
+00:12:18,392 --> 00:12:23,166
+There are a number of critical
+techniques that we can apply in
+
+151
+00:12:23,166 --> 00:12:28,127
+ensuring that we understand fully
+the root cause analysis that
+
+152
+00:12:28,127 --> 00:12:34,047
+are contributing to the problems and
+opportunities that we may be facing.
+
+153
+00:12:34,047 --> 00:12:37,983
+As I reads root cause analysis
+is used to identify and
+
+154
+00:12:37,983 --> 00:12:43,272
+evaluate the underlying causes of
+the problems that we need to solve.
+
+155
+00:12:43,272 --> 00:12:47,805
+Root cause analysis provides and defines
+techniques that will assist the business
+
+156
+00:12:47,805 --> 00:12:51,248
+analyst in defining our problem and
+opportunity statements.
+
+157
+00:12:51,248 --> 00:12:57,286
+And root cause analysis is used for really
+the following types of perspectives and
+
+158
+00:12:57,286 --> 00:13:01,762
+leverages the techniques that
+we will take time to explore.
+
+159
+00:13:01,762 --> 00:13:06,131
+We can conduct root cause analysis
+reactively or proactively.
+
+160
+00:13:06,131 --> 00:13:10,725
+Reactive analysis means identifying
+the root causes of an occurring
+
+161
+00:13:10,725 --> 00:13:14,456
+problem in which we may be
+seeking a corrective action.
+
+162
+00:13:14,456 --> 00:13:18,446
+Proactive analysis
+generally means identifying
+
+163
+00:13:18,446 --> 00:13:22,626
+potential problem areas for
+preventative action.
+
+164
+00:13:22,626 --> 00:13:27,362
+These are often articulated
+as opportunities.
+
+165
+00:13:27,362 --> 00:13:31,622
+The critical techniques that we want
+to explore in the coming slides
+
+166
+00:13:31,622 --> 00:13:34,548
+will include focusing
+on question layering.
+
+167
+00:13:34,548 --> 00:13:39,518
+Understanding how to critically structure
+the questions of asking the who,
+
+168
+00:13:39,518 --> 00:13:41,811
+what, why, where, when, how and
+
+169
+00:13:41,811 --> 00:13:47,026
+then understanding how to dig deeper
+from asking those preliminary questions.
+
+170
+00:13:47,026 --> 00:13:50,834
+Current state analysis and
+when conducting current state analysis.
+
+171
+00:13:50,834 --> 00:13:54,369
+This does not just mean
+mapping the activities and
+
+172
+00:13:54,369 --> 00:13:58,841
+tasks in a format that is
+understandable by all stakeholders.
+
+173
+00:13:58,841 --> 00:14:03,307
+But it also means taking the time to
+perform activity analysis that is
+
+174
+00:14:03,307 --> 00:14:08,159
+conducting a deeper dive understanding
+of each of the critical activities
+
+175
+00:14:08,159 --> 00:14:12,099
+that are involved within our
+current state, how they work?
+
+176
+00:14:12,099 --> 00:14:12,964
+Who supports them?
+
+177
+00:14:12,964 --> 00:14:13,956
+What are the inputs?
+
+178
+00:14:13,956 --> 00:14:15,442
+What are the outputs?
+
+179
+00:14:15,442 --> 00:14:19,713
+What are those elements that
+will help to guide structure and
+
+180
+00:14:19,713 --> 00:14:23,912
+what are the assets that help
+to support those activities?
+
+181
+00:14:23,912 --> 00:14:28,561
+We can also perform analysis on
+understanding cycle time that is in
+
+182
+00:14:28,561 --> 00:14:32,722
+understanding how long the entire
+process cycle may take.
+
+183
+00:14:32,722 --> 00:14:37,363
+As well as in clearly defining
+how long each critical
+
+184
+00:14:37,363 --> 00:14:40,529
+activity of that process may take.
+
+185
+00:14:40,529 --> 00:14:43,686
+We also want to explain value analysis and
+
+186
+00:14:43,686 --> 00:14:48,285
+value analysis will help us to
+understand and put measure and
+
+187
+00:14:48,285 --> 00:14:53,983
+value associated with each of the critical
+tasks that we may be exploring.
+
+188
+00:14:53,983 --> 00:14:58,647
+SWOT analysis as we learned within
+discovery is another fantastic
+
+189
+00:14:58,647 --> 00:15:03,072
+technique that we can also and
+continue to refine on and apply.
+
+190
+00:15:03,072 --> 00:15:08,041
+As we're understanding the root
+cause issues that we are seeking
+
+191
+00:15:08,041 --> 00:15:12,664
+to speak to within our problem and
+opportunity statements.
+
+192
+00:15:12,664 --> 00:15:17,114
+Specific root cause analysis
+techniques can include five wise and
+
+193
+00:15:17,114 --> 00:15:18,788
+fishbone diagramming.
+
+194
+00:15:18,788 --> 00:15:24,245
+And even six thinking hats, which is
+another technique that allows us as
+
+195
+00:15:24,245 --> 00:15:30,060
+facilitators to ask for our stakeholders
+to put on different perspectives or
+
+196
+00:15:30,060 --> 00:15:34,191
+to analyze the situation
+from various perspectives.
+
+197
+00:15:34,191 --> 00:15:38,580
+The six thinking hats
+represent the six different
+
+198
+00:15:38,580 --> 00:15:43,713
+perspectives that one can
+evaluate a situation based on.
+
+199
+00:15:45,294 --> 00:15:49,350
+Generally we want to ensure
+that we're implementing best
+
+200
+00:15:49,350 --> 00:15:53,664
+practice when introducing a root
+cause analysis technique.
+
+201
+00:15:53,664 --> 00:15:57,853
+Generally the root cause analysis
+technique consist of the following
+
+202
+00:15:57,853 --> 00:15:59,170
+critical activities.
+
+203
+00:16:00,290 --> 00:16:03,394
+We need to define a problem
+statement definition,
+
+204
+00:16:03,394 --> 00:16:05,857
+describing the issues to be addressed.
+
+205
+00:16:05,857 --> 00:16:11,334
+We need to ensure that we execute
+data collection regarding the nature,
+
+206
+00:16:11,334 --> 00:16:15,029
+magnitude, location and
+timing of the effect.
+
+207
+00:16:15,029 --> 00:16:22,101
+We need cause identification,
+investigating the patterns of effect, and
+
+208
+00:16:22,101 --> 00:16:30,400
+we need to then take action identification
+in defining potential corrective measures.
+
+209
+00:16:30,400 --> 00:16:33,919
+Some of the techniques that we
+will quickly speak through and
+
+210
+00:16:33,919 --> 00:16:38,749
+that are also referenced within the BABOK
+chapter 10 where we focus on techniques
+
+211
+00:16:38,749 --> 00:16:41,730
+will include some of the following.
+
+212
+00:16:41,730 --> 00:16:47,530
+The fishbone diagram is
+known as the Ishikawa or
+
+213
+00:16:47,530 --> 00:16:50,880
+cause and effect diagram.
+
+214
+00:16:50,880 --> 00:16:55,844
+And this is used to identify and organize
+the potential causes of a problem.
+
+215
+00:16:55,844 --> 00:16:59,796
+It helps to put focus on
+the cause of the problem and
+
+216
+00:16:59,796 --> 00:17:05,648
+serve as a map that depicts the possible
+cause and effect relationships.
+
+217
+00:17:05,648 --> 00:17:08,225
+To build a cause and effect diagram,
+
+218
+00:17:08,225 --> 00:17:13,553
+it is recommended that you follow
+the steps that are outlined on this slide.
+
+219
+00:17:13,553 --> 00:17:17,803
+The steps are also defined
+within the BABOK, chapter 10.
+
+220
+00:17:20,840 --> 00:17:25,751
+Another technique that is
+critically important in conducting
+
+221
+00:17:25,751 --> 00:17:30,330
+root cause analysis includes
+the five whys analysis.
+
+222
+00:17:30,330 --> 00:17:35,145
+The five whys techniques represents or
+is an approach that allows us to
+
+223
+00:17:35,145 --> 00:17:39,308
+ask a series of questions that
+we use to explore the nature and
+
+224
+00:17:39,308 --> 00:17:41,936
+the causes of an underlying problem.
+
+225
+00:17:41,936 --> 00:17:44,866
+Questions are repeatedly asked to get to
+
+226
+00:17:44,866 --> 00:17:48,755
+the root cause of the problem
+we are seeking to solve.
+
+227
+00:17:48,755 --> 00:17:54,538
+Five whys technique is probably one of
+the simplest facilitation techniques and
+
+228
+00:17:54,538 --> 00:17:57,692
+tools that we have to understand problems.
+
+229
+00:17:57,692 --> 00:18:03,472
+Specifically when we have the opportunity
+to engage with specific stakeholders
+
+230
+00:18:03,472 --> 00:18:08,660
+through interviewing or through
+meetings or facilitation workshops.
+
+231
+00:18:08,660 --> 00:18:13,181
+It's named the five whys
+technique because it often
+
+232
+00:18:13,181 --> 00:18:18,119
+takes that many to truly reach
+the root cause of an issue.
+
+233
+00:18:18,119 --> 00:18:23,123
+Make sure you follow the steps
+described on this slide in
+
+234
+00:18:23,123 --> 00:18:28,030
+practicing and
+in executing were five whys analysis.
+
+235
+00:18:28,030 --> 00:18:33,014
+Begin with the problem,
+ask why somebody, a stakeholder or
+
+236
+00:18:33,014 --> 00:18:38,796
+sme may believe that this is a problem and
+capture their information.
+
+237
+00:18:38,796 --> 00:18:46,140
+And then repeatedly ask again and continue
+to capture ideas below that first idea.
+
+238
+00:18:46,140 --> 00:18:52,029
+You want to continue this process
+until the actual root cause
+
+239
+00:18:52,029 --> 00:18:58,988
+of the issue does become more clearly
+evident for everyone involved.
+
+240
+00:18:58,988 --> 00:19:04,492
+A critical technique that we have
+already introduced through the discovery
+
+241
+00:19:04,492 --> 00:19:10,008
+process is that of understanding and
+analyzing the current state process.
+
+242
+00:19:10,008 --> 00:19:15,803
+As it reads, analysis of current
+state assesses a process for
+
+243
+00:19:15,803 --> 00:19:19,259
+its efficiency and effectiveness,
+
+244
+00:19:19,259 --> 00:19:25,068
+as well as its ability to identify
+opportunities for change.
+
+245
+00:19:25,068 --> 00:19:29,980
+We tend to leverage current state
+process analysis in trying to
+
+246
+00:19:29,980 --> 00:19:34,996
+work towards defining critical
+process improvement methods.
+
+247
+00:19:34,996 --> 00:19:39,986
+These can include the definition
+of value stream mapping,
+
+248
+00:19:39,986 --> 00:19:44,080
+conducting statistical analysis and
+control,
+
+249
+00:19:44,080 --> 00:19:47,873
+to simulate processes
+in identifying how and
+
+250
+00:19:47,873 --> 00:19:51,687
+what occurs through process and situation.
+
+251
+00:19:51,687 --> 00:19:56,994
+In benchmarking, in working to
+define clearly what best practice
+
+252
+00:19:56,994 --> 00:20:01,838
+may exist with competitors or
+across an industry or sector.
+
+253
+00:20:01,838 --> 00:20:06,406
+And in establishing process
+standard frameworks.
+
+254
+00:20:08,761 --> 00:20:14,568
+Generally, when we conduct
+current state process analysis,
+
+255
+00:20:14,568 --> 00:20:21,248
+we want to ensure that we take the time
+to evaluate what may be occurring,
+
+256
+00:20:21,248 --> 00:20:28,169
+how it's occurring, and who is involved
+through current state process.
+
+257
+00:20:28,169 --> 00:20:32,759
+We tend to use current state
+analysis to achieve the following.
+
+258
+00:20:32,759 --> 00:20:37,328
+To help in identifying gaps within
+the process and identify areas for
+
+259
+00:20:37,328 --> 00:20:38,991
+specific improvement.
+
+260
+00:20:38,991 --> 00:20:43,995
+To identify the root causes of
+the gaps and improvement areas.
+
+261
+00:20:43,995 --> 00:20:48,561
+To identify why things may
+be happening as they are and
+
+262
+00:20:48,561 --> 00:20:54,760
+why is it that through a process,
+we may realize that there are defects.
+
+263
+00:20:54,760 --> 00:20:59,692
+That there is waiting, that there
+is occurring, or that we may have
+
+264
+00:20:59,692 --> 00:21:05,060
+individuals or stakeholders, or
+individuals involved in the process,
+
+265
+00:21:05,060 --> 00:21:10,337
+who may not be fully utilizing their
+skills, who may be underutilized,
+
+266
+00:21:10,337 --> 00:21:16,160
+or who may simply not be performing tasks
+that they should be performing at all.
+
+267
+00:21:16,160 --> 00:21:20,083
+We also want to evaluate the current
+state process to generate and
+
+268
+00:21:20,083 --> 00:21:22,960
+evaluate options and
+alternative solutions.
+
+269
+00:21:22,960 --> 00:21:27,454
+We want to evaluate and
+see different points of view for
+
+270
+00:21:27,454 --> 00:21:32,351
+how and where this process
+could potentially be improved.

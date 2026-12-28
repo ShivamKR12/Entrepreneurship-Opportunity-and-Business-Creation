@@ -1,0 +1,1791 @@
+1
+00:00:10,040 --> 00:00:12,450
+Välkommen till modul 4 i
+
+2
+00:00:12,450 --> 00:00:14,805
+entreprenörskap, lägger grunden.
+
+3
+00:00:14,805 --> 00:00:16,620
+I lektion 1 kommer jag att
+
+4
+00:00:16,620 --> 00:00:19,035
+prata om kundens upptäcktsprocess.
+
+5
+00:00:19,035 --> 00:00:20,820
+Jag har nämnt kundupptäckt
+
+6
+00:00:20,820 --> 00:00:22,500
+i ett par av våra tidigare lektioner,
+
+7
+00:00:22,500 --> 00:00:24,660
+men nu ska jag gräva i ämnet.
+
+8
+00:00:24,660 --> 00:00:27,210
+Kundupptäckt är avgörande eftersom
+
+9
+00:00:27,210 --> 00:00:29,789
+det är det bästa sättet för företagare att
+
+10
+00:00:29,789 --> 00:00:31,800
+avgöra om de kommer att kunna uppnå
+
+11
+00:00:31,800 --> 00:00:34,820
+produktmarknadsanpassning och om deras affärsmodell är potentiellt
+
+12
+00:00:34,820 --> 00:00:37,190
+livskraftig innan de måste börja spendera
+
+13
+00:00:37,190 --> 00:00:38,765
+mycket pengar för att bygga produkten
+
+14
+00:00:38,765 --> 00:00:40,505
+och starta företaget.
+
+15
+00:00:40,505 --> 00:00:44,000
+Här är vårt ordmoln för den här lektionen för kundupptäckt.
+
+16
+00:00:44,000 --> 00:00:46,130
+Som du kan se handlar processen om
+
+17
+00:00:46,130 --> 00:00:48,350
+att göra antaganden om den lösning som
+
+18
+00:00:48,350 --> 00:00:50,855
+kunderna behöver och sedan försöka bekräfta att
+
+19
+00:00:50,855 --> 00:00:53,725
+dessa antaganden är korrekta genom att fråga dem. För
+
+20
+00:00:53,725 --> 00:00:55,260
+inte så länge sedan
+
+21
+00:00:55,260 --> 00:00:57,230
+verkade den konventionella visdomen vara att det
+
+22
+00:00:57,230 --> 00:00:59,150
+bästa sättet att starta ett startföretag
+
+23
+00:00:59,150 --> 00:01:00,785
+var att sätta upp i ditt garage,
+
+24
+00:01:00,785 --> 00:01:03,155
+bygga en prototyp medan du är i stealth-läge
+
+25
+00:01:03,155 --> 00:01:06,170
+och sedan introducera din färdiga lösning på marknaden.
+
+26
+00:01:06,170 --> 00:01:07,910
+Kundupptäckt är verkligen
+
+27
+00:01:07,910 --> 00:01:09,425
+motsatsen till det tillvägagångssättet.
+
+28
+00:01:09,425 --> 00:01:11,510
+Det handlar om att prata med kunder
+
+29
+00:01:11,510 --> 00:01:13,865
+så många du kan för att se till att du
+
+30
+00:01:13,865 --> 00:01:16,370
+förstår deras behov och de lösningar som de skulle vara
+
+31
+00:01:16,370 --> 00:01:19,775
+villiga att köpa innan du börjar bygga något.
+
+32
+00:01:19,775 --> 00:01:21,620
+Om du får reda på att de flesta av
+
+33
+00:01:21,620 --> 00:01:22,970
+dina affärsmodellantaganden
+
+34
+00:01:22,970 --> 00:01:24,620
+är korrekta är det bra.
+
+35
+00:01:24,620 --> 00:01:26,090
+Dina chanser att starta
+
+36
+00:01:26,090 --> 00:01:29,125
+ett framgångsrikt företag är mycket högre än de var.
+
+37
+00:01:29,125 --> 00:01:30,860
+Om du upptäcker att de flesta av
+
+38
+00:01:30,860 --> 00:01:32,270
+dina antaganden är felaktiga, är
+
+39
+00:01:32,270 --> 00:01:33,500
+du fortfarande bättre.
+
+40
+00:01:33,500 --> 00:01:36,080
+Det är inte för sent för dig att ändra din produkt,
+
+41
+00:01:36,080 --> 00:01:38,150
+din intäktsmodell eller någon annan del av
+
+42
+00:01:38,150 --> 00:01:41,060
+affärsmodellen och starta processen om.
+
+43
+00:01:41,060 --> 00:01:43,130
+Vid det här laget bör ni alla
+
+44
+00:01:43,130 --> 00:01:45,470
+förstå att en start inte är ett företag.
+
+45
+00:01:45,470 --> 00:01:47,720
+Det är en grupp människor som letar
+
+46
+00:01:47,720 --> 00:01:50,120
+efter en livskraftig och skalbar affärsmodell.
+
+47
+00:01:50,120 --> 00:01:52,145
+Detta är det grundläggande konceptet
+
+48
+00:01:52,145 --> 00:01:54,815
+bakom Lean Startup-strategin för entreprenörskap.
+
+49
+00:01:54,815 --> 00:01:58,085
+I början har du väldigt få fakta.
+
+50
+00:01:58,085 --> 00:02:00,320
+Allt du har är dina idéer och
+
+51
+00:02:00,320 --> 00:02:01,970
+de antaganden du har gjort om hur du
+
+52
+00:02:01,970 --> 00:02:04,295
+gör dem till en livskraftig verksamhet.
+
+53
+00:02:04,295 --> 00:02:07,100
+Kundupptäckt bygger på förutsättningen att
+
+54
+00:02:07,100 --> 00:02:09,785
+istället för att bara göra antaganden och springa med dem,
+
+55
+00:02:09,785 --> 00:02:11,780
+de måste utmanas innan du
+
+56
+00:02:11,780 --> 00:02:14,225
+verkligen är redo att förbinda dig till en affärsmodell.
+
+57
+00:02:14,225 --> 00:02:17,195
+Om dina antaganden valideras är det bra,
+
+58
+00:02:17,195 --> 00:02:19,010
+om de har visat sig vara felaktiga måste du göra
+
+59
+00:02:19,010 --> 00:02:21,380
+ändringar i affärsmodellen och försöka igen.
+
+60
+00:02:21,380 --> 00:02:23,600
+Det sätt som du validerar eller motbevisar
+
+61
+00:02:23,600 --> 00:02:26,464
+dina antaganden är genom att prata med riktiga kunder,
+
+62
+00:02:26,464 --> 00:02:28,400
+du lyssnar på deras svar
+
+63
+00:02:28,400 --> 00:02:30,345
+och du observerar deras beteende.
+
+64
+00:02:30,345 --> 00:02:33,080
+Du kan utföra experiment genom att mäta hur
+
+65
+00:02:33,080 --> 00:02:34,100
+de reagerar på olika
+
+66
+00:02:34,100 --> 00:02:36,545
+strategier som du överväger.
+
+67
+00:02:36,545 --> 00:02:39,925
+Antagandena som du testar är ganska viktiga.
+
+68
+00:02:39,925 --> 00:02:41,420
+De inkluderar antaganden om
+
+69
+00:02:41,420 --> 00:02:44,810
+det verkliga värdeförslaget som kunderna söker,
+
+70
+00:02:44,810 --> 00:02:47,915
+kundsegmentet som behöver en lösning,
+
+71
+00:02:47,915 --> 00:02:50,090
+de kanaler som är tillgängliga för dig,
+
+72
+00:02:50,090 --> 00:02:51,740
+arten av relationen
+
+73
+00:02:51,740 --> 00:02:53,255
+du borde ha med dina kunder
+
+74
+00:02:53,255 --> 00:02:54,860
+och den intäktsmodell som kommer att
+
+75
+00:02:54,860 --> 00:02:57,275
+fånga mest värde för ditt företag.
+
+76
+00:02:57,275 --> 00:02:59,090
+Ni som är bekanta med
+
+77
+00:02:59,090 --> 00:03:01,729
+Alex Osterwalders affärsmodell Canvas,
+
+78
+00:03:01,729 --> 00:03:03,260
+kommer att inse att alla
+
+79
+00:03:03,260 --> 00:03:05,435
+dessa föremål finns på höger sida av Canvas,
+
+80
+00:03:05,435 --> 00:03:07,475
+den kundvända sidan.
+
+81
+00:03:07,475 --> 00:03:09,410
+Nu gör du också
+
+82
+00:03:09,410 --> 00:03:11,720
+antaganden om vänster sida av duken.
+
+83
+00:03:11,720 --> 00:03:12,830
+Men sättet du bör testa
+
+84
+00:03:12,830 --> 00:03:15,065
+dessa antaganden är genom att prata med partners
+
+85
+00:03:15,065 --> 00:03:18,245
+, leverantörer och andra istället för kunder.
+
+86
+00:03:18,245 --> 00:03:21,680
+Jag använder ordet antaganden mycket i den här lektionen,
+
+87
+00:03:21,680 --> 00:03:24,440
+om du föredrar kan du kalla dem hypoteser.
+
+88
+00:03:24,440 --> 00:03:26,780
+Den vetenskapliga metoden handlar om att skapa
+
+89
+00:03:26,780 --> 00:03:28,490
+en hypotes och sedan
+
+90
+00:03:28,490 --> 00:03:31,405
+genomföra ett experiment för att se om det kan bekräftas.
+
+91
+00:03:31,405 --> 00:03:34,210
+Det är i huvudsak vad vi gör här också.
+
+92
+00:03:34,210 --> 00:03:37,220
+Som en hypotes är det bästa sättet för dig att göra
+
+93
+00:03:37,220 --> 00:03:38,450
+ett antagande i form av
+
+94
+00:03:38,450 --> 00:03:40,610
+ett uttalande, inte en fråga.
+
+95
+00:03:40,610 --> 00:03:43,115
+En fråga kan inte bevisas eller motbevisas,
+
+96
+00:03:43,115 --> 00:03:44,480
+men ett uttalande kan
+
+97
+00:03:44,480 --> 00:03:46,855
+fastställas vara antingen sant eller falskt.
+
+98
+00:03:46,855 --> 00:03:49,265
+Vilken typ av antaganden pratar jag om?
+
+99
+00:03:49,265 --> 00:03:50,930
+Jag ger dig en lista till att börja med.
+
+100
+00:03:50,930 --> 00:03:52,700
+Jag tror att du håller med om att det här är
+
+101
+00:03:52,700 --> 00:03:54,620
+ganska viktiga antaganden om
+
+102
+00:03:54,620 --> 00:03:56,405
+någon av dem visar sig vara osant,
+
+103
+00:03:56,405 --> 00:03:58,655
+hela din affärsmodell är i fara.
+
+104
+00:03:58,655 --> 00:04:01,155
+Du kan fylla i blankorna själv.
+
+105
+00:04:01,155 --> 00:04:02,980
+Ett av de första antagandena handlar
+
+106
+00:04:02,980 --> 00:04:04,779
+om dina målkunder.
+
+107
+00:04:04,779 --> 00:04:09,130
+De bästa målkunderna från min lösning är tomma.
+
+108
+00:04:09,130 --> 00:04:11,830
+Du bör fylla i blanketten med så mycket detaljer
+
+109
+00:04:11,830 --> 00:04:14,080
+du kan om vem du tror att de är,
+
+110
+00:04:14,080 --> 00:04:16,975
+vad de har gemensamt, och så vidare.
+
+111
+00:04:16,975 --> 00:04:20,395
+Mina målkunder behöver en lösning för att vara tom.
+
+112
+00:04:20,395 --> 00:04:22,960
+Detta skulle vara en beskrivning av behovet eller problemet,
+
+113
+00:04:22,960 --> 00:04:24,490
+hur viktigt det är och
+
+114
+00:04:24,490 --> 00:04:27,145
+varför de skulle betala för en lösning på det.
+
+115
+00:04:27,145 --> 00:04:32,160
+Andra lösningar har inte varit tillfredsställande eftersom de är tomma.
+
+116
+00:04:32,160 --> 00:04:33,820
+Här skulle du ange varför du tror att
+
+117
+00:04:33,820 --> 00:04:35,290
+din lösning kommer att accepteras av
+
+118
+00:04:35,290 --> 00:04:36,910
+dina kunder och varför du
+
+119
+00:04:36,910 --> 00:04:39,325
+tror att du har en konkurrensfördel.
+
+120
+00:04:39,325 --> 00:04:43,815
+Kunder kommer att köpa min lösning om den innehåller tom.
+
+121
+00:04:43,815 --> 00:04:46,430
+Detta skulle inkludera de viktigaste fördelarna som du behöver
+
+122
+00:04:46,430 --> 00:04:47,690
+leverera och de viktigaste
+
+123
+00:04:47,690 --> 00:04:50,465
+funktionerna som lösningen måste innehålla.
+
+124
+00:04:50,465 --> 00:04:52,970
+Här är några fler. De inkluderar
+
+125
+00:04:52,970 --> 00:04:54,140
+de antaganden du gör om
+
+126
+00:04:54,140 --> 00:04:56,050
+marknadsförings- och distributionskanalerna
+
+127
+00:04:56,050 --> 00:04:58,290
+som kommer att vara effektiva för att nå dina kunder,
+
+128
+00:04:58,290 --> 00:05:00,770
+prisstrategin som fungerar för dig,
+
+129
+00:05:00,770 --> 00:05:03,800
+arten av den intäktsmodell som du bör använda
+
+130
+00:05:03,800 --> 00:05:04,940
+och de risker du måste
+
+131
+00:05:04,940 --> 00:05:07,415
+ta itu med för att verksamheten ska lyckas.
+
+132
+00:05:07,415 --> 00:05:11,210
+Här är Steve Blanks kundupptäcktmanifest.
+
+133
+00:05:11,210 --> 00:05:14,900
+Det finns inga fakta inuti din byggnad, så gå ut.
+
+134
+00:05:14,900 --> 00:05:18,200
+Du behöver fakta för att bevisa eller motbevisa ditt antagande.
+
+135
+00:05:18,200 --> 00:05:21,425
+Många av dessa fakta ligger hos dina kunder.
+
+136
+00:05:21,425 --> 00:05:23,690
+Du måste komma ut ur byggnaden och prata med
+
+137
+00:05:23,690 --> 00:05:26,775
+dessa kunder för att få dessa fakta.
+
+138
+00:05:26,775 --> 00:05:30,295
+Kundupptäckt är en process som måste hanteras.
+
+139
+00:05:30,295 --> 00:05:31,570
+Du
+
+140
+00:05:31,570 --> 00:05:32,965
+intervjuar inte bara kunder för det.
+
+141
+00:05:32,965 --> 00:05:34,600
+Du måste sätta mål för
+
+142
+00:05:34,600 --> 00:05:37,615
+processen och hålla fokus på att uppnå dem.
+
+143
+00:05:37,615 --> 00:05:39,625
+Ett av dina viktigaste mål
+
+144
+00:05:39,625 --> 00:05:41,230
+är att bekräfta eller motbevisa
+
+145
+00:05:41,230 --> 00:05:42,550
+dina antaganden om vad som krävs för
+
+146
+00:05:42,550 --> 00:05:44,725
+att uppnå produktmarknadspassning.
+
+147
+00:05:44,725 --> 00:05:47,020
+Du bör ställa rätt frågor till
+
+148
+00:05:47,020 --> 00:05:49,690
+rätt kunder för att uppnå detta mål.
+
+149
+00:05:49,690 --> 00:05:52,480
+Ett annat mål är att förstå de viktigaste
+
+150
+00:05:52,480 --> 00:05:53,800
+funktionerna som du behöver ha i
+
+151
+00:05:53,800 --> 00:05:55,585
+din produkt för att den ska vara acceptabel.
+
+152
+00:05:55,585 --> 00:05:58,045
+Du kommer att ställa olika frågor för detta.
+
+153
+00:05:58,045 --> 00:05:59,920
+Det finns många andra mål
+
+154
+00:05:59,920 --> 00:06:01,870
+relaterade till din go-to-market strategi.
+
+155
+00:06:01,870 --> 00:06:03,400
+De inkluderar att bekräfta eller
+
+156
+00:06:03,400 --> 00:06:04,690
+motbevisa dina antaganden om
+
+157
+00:06:04,690 --> 00:06:06,445
+de bästa sätten att marknadsföra pris
+
+158
+00:06:06,445 --> 00:06:08,935
+och sälja dina produkter och tjänster.
+
+159
+00:06:08,935 --> 00:06:12,145
+Kundupptäckt är inte försäljning.
+
+160
+00:06:12,145 --> 00:06:14,395
+Ditt mål är att få de fakta du behöver,
+
+161
+00:06:14,395 --> 00:06:16,510
+inte att sälja just nu.
+
+162
+00:06:16,510 --> 00:06:18,130
+Det är viktigt för dig att fullt ut
+
+163
+00:06:18,130 --> 00:06:20,185
+förstå dina kunders behov
+
+164
+00:06:20,185 --> 00:06:21,640
+innan du ber dem om
+
+165
+00:06:21,640 --> 00:06:24,415
+deras reaktioner på dina produkter eller tjänster.
+
+166
+00:06:24,415 --> 00:06:26,620
+Processen börjar med att identifiera
+
+167
+00:06:26,620 --> 00:06:29,200
+de viktigaste antagandena som du behöver validera.
+
+168
+00:06:29,200 --> 00:06:31,720
+Låt oss fokusera på kundsegmentet först.
+
+169
+00:06:31,720 --> 00:06:33,340
+Skriv ner de antaganden du
+
+170
+00:06:33,340 --> 00:06:35,125
+gör om dina målkunder.
+
+171
+00:06:35,125 --> 00:06:38,305
+Detta skulle inkludera: vem målkunderna är,
+
+172
+00:06:38,305 --> 00:06:40,150
+hur många av dem det finns,
+
+173
+00:06:40,150 --> 00:06:42,040
+vilka av dem skulle troligen
+
+174
+00:06:42,040 --> 00:06:44,590
+vara tidiga adoptörer, och så vidare.
+
+175
+00:06:44,590 --> 00:06:46,450
+Vilka antaganden gör du om
+
+176
+00:06:46,450 --> 00:06:48,775
+vikten eller storleken på problemet?
+
+177
+00:06:48,775 --> 00:06:50,560
+Är det verkligen viktigt för dem?
+
+178
+00:06:50,560 --> 00:06:52,420
+Tror du att de anser att det är
+
+179
+00:06:52,420 --> 00:06:54,850
+en hajbit eller en myggbit?
+
+180
+00:06:54,850 --> 00:06:57,790
+Tror du att de skulle betrakta din produkt som
+
+181
+00:06:57,790 --> 00:07:01,075
+ett behov att ha eller en trevlig lösning?
+
+182
+00:07:01,075 --> 00:07:02,830
+Hur mycket värde tror du att de
+
+183
+00:07:02,830 --> 00:07:05,125
+skulle lägga på din lösning?
+
+184
+00:07:05,125 --> 00:07:07,660
+Återigen, dokumentera dina antaganden
+
+185
+00:07:07,660 --> 00:07:08,935
+så att du kan testa dem.
+
+186
+00:07:08,935 --> 00:07:10,990
+De inkluderar förmodligen antaganden om
+
+187
+00:07:10,990 --> 00:07:14,770
+hur redo eller ivriga kunder är att köpa en ny lösning, de
+
+188
+00:07:14,770 --> 00:07:17,095
+funktioner som de behövde inkludera, de
+
+189
+00:07:17,095 --> 00:07:19,060
+kanaler som skulle fungera bäst för dig att
+
+190
+00:07:19,060 --> 00:07:20,935
+bygga efterfrågan, stänga försäljningen,
+
+191
+00:07:20,935 --> 00:07:23,079
+och leverera dina produkter och tjänster, och
+
+192
+00:07:23,079 --> 00:07:24,910
+hur köpbeslut
+
+193
+00:07:24,910 --> 00:07:27,145
+kommer att fattas och vem som påverkar dem.
+
+194
+00:07:27,145 --> 00:07:29,335
+Baserat på dessa viktiga antaganden
+
+195
+00:07:29,335 --> 00:07:31,390
+kan du börja bygga listan med frågor
+
+196
+00:07:31,390 --> 00:07:34,195
+du vill ställa i kundintervjuer.
+
+197
+00:07:34,195 --> 00:07:37,360
+Nu måste du få kunder att prata med dig.
+
+198
+00:07:37,360 --> 00:07:39,565
+Som vi diskuterade i en tidigare lektion
+
+199
+00:07:39,565 --> 00:07:41,320
+är det troligt att du redan känner
+
+200
+00:07:41,320 --> 00:07:43,995
+människor som skulle vara intresserade av din lösning.
+
+201
+00:07:43,995 --> 00:07:45,540
+Det beror på att din erfarenhet i
+
+202
+00:07:45,540 --> 00:07:47,310
+din bransch och din förståelse
+
+203
+00:07:47,310 --> 00:07:49,020
+av problemet kan ha hjälpt dig att
+
+204
+00:07:49,020 --> 00:07:51,350
+komma med din startidé i första hand.
+
+205
+00:07:51,350 --> 00:07:53,410
+Det är dock inte en bra idé
+
+206
+00:07:53,410 --> 00:07:54,910
+att prata med för många människor som
+
+207
+00:07:54,910 --> 00:07:56,410
+du redan känner när du
+
+208
+00:07:56,410 --> 00:07:58,330
+gör kundupptäcktsintervjuer.
+
+209
+00:07:58,330 --> 00:08:00,610
+Du kan verkligen inte placera mycket lager i
+
+210
+00:08:00,610 --> 00:08:01,930
+intervjuer med människor som
+
+211
+00:08:01,930 --> 00:08:03,550
+du anser vara nära vänner.
+
+212
+00:08:03,550 --> 00:08:05,440
+Det är för troligt att svaret du
+
+213
+00:08:05,440 --> 00:08:08,095
+får kommer att vara vad de tror att du vill höra.
+
+214
+00:08:08,095 --> 00:08:10,120
+För att få verkligt objektiva svar
+
+215
+00:08:10,120 --> 00:08:12,700
+måste du prata med människor som inte känner dig.
+
+216
+00:08:12,700 --> 00:08:16,600
+Be dina vänner och nära kontakter om hänvisningar.
+
+217
+00:08:16,600 --> 00:08:18,640
+De kan förmodligen ansluta dig till människor i
+
+218
+00:08:18,640 --> 00:08:21,010
+branschen som du inte redan känner till.
+
+219
+00:08:21,010 --> 00:08:23,410
+Du bör gå dit dina kunder är.
+
+220
+00:08:23,410 --> 00:08:25,600
+Det kan finnas konferenser, mässor,
+
+221
+00:08:25,600 --> 00:08:28,210
+och till och med branschmöten som du kan delta där du
+
+222
+00:08:28,210 --> 00:08:31,285
+kan hitta många personer att intervjua samtidigt.
+
+223
+00:08:31,285 --> 00:08:33,220
+Golvet på själva mässan
+
+224
+00:08:33,220 --> 00:08:35,245
+kanske inte är det bästa stället att genomföra en intervju,
+
+225
+00:08:35,245 --> 00:08:36,730
+men du kan boka tid för
+
+226
+00:08:36,730 --> 00:08:39,115
+en en-mot-en-intervju vid ett senare tillfälle.
+
+227
+00:08:39,115 --> 00:08:43,314
+Om du startar en konsumentinriktad eller B2C-verksamhet
+
+228
+00:08:43,314 --> 00:08:45,280
+finns det förmodligen många platser nära
+
+229
+00:08:45,280 --> 00:08:47,770
+dig där du kan hitta potentiella kunder.
+
+230
+00:08:47,770 --> 00:08:50,755
+Du kanske vill göra det som kallas bakhåll för främlingar.
+
+231
+00:08:50,755 --> 00:08:52,720
+Det handlar om att närma sig människor när de befinner sig i
+
+232
+00:08:52,720 --> 00:08:56,065
+situationer som tyder på att de kan vara kunder.
+
+233
+00:08:56,065 --> 00:08:57,670
+Detta kan inkludera att presentera
+
+234
+00:08:57,670 --> 00:08:58,990
+dig själv medan du väntar i kö
+
+235
+00:08:58,990 --> 00:09:00,370
+på kaféet och ber om
+
+236
+00:09:00,370 --> 00:09:02,020
+några minuter av sin tid.
+
+237
+00:09:02,020 --> 00:09:04,300
+Det kan vara bättre att presentera dig själv för människor
+
+238
+00:09:04,300 --> 00:09:06,580
+när de är på parkeringsplatsen i en järnaffär,
+
+239
+00:09:06,580 --> 00:09:08,830
+eller till och med när de är inne i butiken och tittar på
+
+240
+00:09:08,830 --> 00:09:11,665
+dina konkurrenters produkter i hyllorna.
+
+241
+00:09:11,665 --> 00:09:13,780
+Du skulle bli förvånad över hur hjälpsamma
+
+242
+00:09:13,780 --> 00:09:16,345
+vissa människor kommer att vara när du ber dem om råd.
+
+243
+00:09:16,345 --> 00:09:19,375
+Vad folk inte gillar är en oönskad säljpitch,
+
+244
+00:09:19,375 --> 00:09:21,835
+så kom ihåg att du inte försöker sälja någonting ännu.
+
+245
+00:09:21,835 --> 00:09:23,890
+Be bara om deras råd
+
+246
+00:09:23,890 --> 00:09:25,360
+och det är mer troligt att du får
+
+247
+00:09:25,360 --> 00:09:27,160
+dem att gå med på att prata med dig.
+
+248
+00:09:27,160 --> 00:09:28,765
+Om du är student,
+
+249
+00:09:28,765 --> 00:09:31,180
+som alla som tar den här klassen verkligen är,
+
+250
+00:09:31,180 --> 00:09:33,085
+har du ett extra kort du kan spela.
+
+251
+00:09:33,085 --> 00:09:34,420
+Låt dem veta att du är en student
+
+252
+00:09:34,420 --> 00:09:35,830
+som arbetar med ett klassprojekt.
+
+253
+00:09:35,830 --> 00:09:38,380
+Folk gillar att ge råd till studenter.
+
+254
+00:09:38,380 --> 00:09:40,810
+Använd de nätverk som du har tillgängliga för
+
+255
+00:09:40,810 --> 00:09:42,805
+dig för att hitta potentiella intervjuämnen,
+
+256
+00:09:42,805 --> 00:09:44,815
+inklusive skolans alumnnätverk,
+
+257
+00:09:44,815 --> 00:09:47,005
+om du är student eller alun.
+
+258
+00:09:47,005 --> 00:09:49,510
+LinkedIn, Facebook och andra sociala mediegrupper
+
+259
+00:09:49,510 --> 00:09:51,010
+kan också fungera för dig.
+
+260
+00:09:53,200 --> 00:09:54,925
+Om du startar ett B2B-företag
+
+261
+00:09:54,925 --> 00:09:56,410
+och du behöver prata med chefer, måste
+
+262
+00:09:56,410 --> 00:09:58,630
+du förmodligen ta itu med portvakter inom många företag.
+
+263
+00:09:58,630 --> 00:10:01,150
+Portvakten kan vara en verkställande assistent
+
+264
+00:10:01,150 --> 00:10:03,970
+eller en schemaläggare för VD eller en avdelningschef.
+
+265
+00:10:03,970 --> 00:10:06,700
+Be den personen att ansluta dig till de personer som
+
+266
+00:10:06,700 --> 00:10:08,350
+ansvarar för olika funktionella
+
+267
+00:10:08,350 --> 00:10:09,625
+områden inom företaget,
+
+268
+00:10:09,625 --> 00:10:11,575
+om du inte redan vet vem de är. Det
+
+269
+00:10:11,575 --> 00:10:14,110
+är mer troligt att du får tillbaka dina samtal om
+
+270
+00:10:14,110 --> 00:10:16,960
+du kan säga att den verkställande assistenten hänvisade dig.
+
+271
+00:10:16,960 --> 00:10:19,255
+Nu, här är ett annat förslag till dig.
+
+272
+00:10:19,255 --> 00:10:21,550
+Det är mycket troligt att några av de personer som du
+
+273
+00:10:21,550 --> 00:10:23,020
+vill intervjua vill kolla in
+
+274
+00:10:23,020 --> 00:10:25,000
+dig innan de går med på ett möte.
+
+275
+00:10:25,000 --> 00:10:26,784
+De letar upp mig på LinkedIn,
+
+276
+00:10:26,784 --> 00:10:28,630
+så se till att din profil är aktuell och
+
+277
+00:10:28,630 --> 00:10:30,895
+säger vad du vill ha den till om din start.
+
+278
+00:10:30,895 --> 00:10:32,425
+De kommer dock inte att stanna där.
+
+279
+00:10:32,425 --> 00:10:34,810
+De kommer att vilja kolla in din företagswebbplats.
+
+280
+00:10:34,810 --> 00:10:36,220
+Det är en bra anledning för dig att få
+
+281
+00:10:36,220 --> 00:10:38,020
+en professionell webbplats eller
+
+282
+00:10:38,020 --> 00:10:40,090
+målsida åtminstone inrättad.
+
+283
+00:10:40,090 --> 00:10:42,835
+Ge dem webbadressen så att de kan hitta den.
+
+284
+00:10:42,835 --> 00:10:44,560
+Det behöver inte säga för mycket,
+
+285
+00:10:44,560 --> 00:10:47,365
+men det borde räcka för att visa dem att du är legitim.
+
+286
+00:10:47,365 --> 00:10:49,240
+När du väl är i en intervju,
+
+287
+00:10:49,240 --> 00:10:50,845
+vilka frågor ska du ställa?
+
+288
+00:10:50,845 --> 00:10:51,820
+Du vill se till att
+
+289
+00:10:51,820 --> 00:10:53,340
+den feedback du får är värdefull,
+
+290
+00:10:53,340 --> 00:10:54,890
+något du kan agera på.
+
+291
+00:10:54,890 --> 00:10:56,780
+Vad tycker du om min produkt är
+
+292
+00:10:56,780 --> 00:10:58,595
+inte en fråga som du bör leda med.
+
+293
+00:10:58,595 --> 00:11:00,175
+Den enda som är värre är,
+
+294
+00:11:00,175 --> 00:11:03,325
+vad tycker du om min produkt, mamma?
+
+295
+00:11:03,325 --> 00:11:05,350
+Börja med att beskriva
+
+296
+00:11:05,350 --> 00:11:06,700
+syftet med mötet eller intervjun,
+
+297
+00:11:06,700 --> 00:11:08,680
+och be dem använda sina egna ord
+
+298
+00:11:08,680 --> 00:11:10,990
+för att beskriva problemet du är intresserad av.
+
+299
+00:11:10,990 --> 00:11:12,310
+Du kanske får reda på att det finns
+
+300
+00:11:12,310 --> 00:11:14,740
+ett relaterat problem som du inte hade tänkt på.
+
+301
+00:11:14,740 --> 00:11:18,205
+Här är några exempel på några öppna frågor.
+
+302
+00:11:18,205 --> 00:11:21,295
+Hur påverkar problemet dig eller ditt företag?
+
+303
+00:11:21,295 --> 00:11:23,560
+Svaret på denna fråga kan berätta mycket om
+
+304
+00:11:23,560 --> 00:11:25,945
+hur mycket de bryr sig om att hitta en lösning,
+
+305
+00:11:25,945 --> 00:11:28,585
+och hur mycket de kan vara villiga att betala för att lösa det.
+
+306
+00:11:28,585 --> 00:11:31,825
+Hur ofta eller när har du problemet?
+
+307
+00:11:31,825 --> 00:11:33,415
+Detta ger dig lite inblick i
+
+308
+00:11:33,415 --> 00:11:34,990
+när och var du måste nå dem
+
+309
+00:11:34,990 --> 00:11:36,940
+via dina marknadsföringskanaler så att
+
+310
+00:11:36,940 --> 00:11:39,790
+du kan fånga dem när de är redo att köpa.
+
+311
+00:11:39,790 --> 00:11:41,980
+Hur skulle du jämföra denna lösning
+
+312
+00:11:41,980 --> 00:11:43,570
+med andra potentiella lösningar?
+
+313
+00:11:43,570 --> 00:11:45,610
+Detta ger dig en bra uppfattning om hur du kan
+
+314
+00:11:45,610 --> 00:11:46,870
+skilja din produkt
+
+315
+00:11:46,870 --> 00:11:49,105
+från dina konkurrenters produkter.
+
+316
+00:11:49,105 --> 00:11:51,685
+Hur viktigt är problemet?
+
+317
+00:11:51,685 --> 00:11:54,145
+Hur mycket kostar problemet ditt företag
+
+318
+00:11:54,145 --> 00:11:57,160
+och hur mycket har du budgeterat för att hitta en lösning?
+
+319
+00:11:57,160 --> 00:11:58,510
+Dessa frågor hjälper dig
+
+320
+00:11:58,510 --> 00:12:00,655
+att börja fatta prisbeslut.
+
+321
+00:12:00,655 --> 00:12:02,650
+Vilka funktioner är nödvändiga
+
+322
+00:12:02,650 --> 00:12:04,345
+för att lösningen ska fungera för dig?
+
+323
+00:12:04,345 --> 00:12:06,550
+Svaret på den här hjälper dig att avgöra vad
+
+324
+00:12:06,550 --> 00:12:08,905
+du gör och inte behöver ha i din MVP,
+
+325
+00:12:08,905 --> 00:12:12,005
+och i version 1.0 av din produkt.
+
+326
+00:12:12,005 --> 00:12:14,490
+Var och hur skulle du förvänta dig att
+
+327
+00:12:14,490 --> 00:12:16,470
+köpa en lösning på detta problem?
+
+328
+00:12:16,470 --> 00:12:17,670
+Detta hjälper dig att räkna ut
+
+329
+00:12:17,670 --> 00:12:18,870
+de försäljningskanaler du behöver
+
+330
+00:12:18,870 --> 00:12:20,565
+använda och den intäktsmodell
+
+331
+00:12:20,565 --> 00:12:22,595
+som skulle vara den mest acceptabla.
+
+332
+00:12:22,595 --> 00:12:25,645
+Vem skulle behöva vara involverad i köpbeslutet?
+
+333
+00:12:25,645 --> 00:12:27,340
+Detta kommer att berätta hur komplex
+
+334
+00:12:27,340 --> 00:12:29,200
+din försäljningsprocess sannolikt kommer att vara,
+
+335
+00:12:29,200 --> 00:12:32,650
+och om din slutanvändare verkligen är din kund eller inte.
+
+336
+00:12:32,650 --> 00:12:34,810
+Vad mer borde jag ha frågat dig?
+
+337
+00:12:34,810 --> 00:12:36,250
+Denna fråga kan avslöja
+
+338
+00:12:36,250 --> 00:12:37,840
+några viktiga frågor som du inte har
+
+339
+00:12:37,840 --> 00:12:39,340
+övervägt som kan leda till
+
+340
+00:12:39,340 --> 00:12:41,140
+både problem och möjligheter.
+
+341
+00:12:41,140 --> 00:12:44,320
+Det hjälper dig också att planera din nästa intervju.
+
+342
+00:12:44,320 --> 00:12:46,480
+Här är några råd om hur du får
+
+343
+00:12:46,480 --> 00:12:47,950
+ut det mesta av dina intervjuer.
+
+344
+00:12:47,950 --> 00:12:50,965
+Först, personligen, en-mot-en-möten är bäst.
+
+345
+00:12:50,965 --> 00:12:52,360
+Virtuella möten är bättre än
+
+346
+00:12:52,360 --> 00:12:54,370
+ingenting och vi vet alla hur man har dem nu.
+
+347
+00:12:54,370 --> 00:12:56,170
+Fortfarande, det är svårt att läsa
+
+348
+00:12:56,170 --> 00:12:58,945
+kundernas kroppsspråk via deras webbkamera.
+
+349
+00:12:58,945 --> 00:13:01,390
+Gruppmöten kan vara ett problem.
+
+350
+00:13:01,390 --> 00:13:04,120
+De gör det för lätt för en person att dominera
+
+351
+00:13:04,120 --> 00:13:05,830
+konversationen medan alla andra
+
+352
+00:13:05,830 --> 00:13:08,065
+nickar och håller med om vad ledaren sa.
+
+353
+00:13:08,065 --> 00:13:10,630
+Detta gäller särskilt om gruppen inkluderar personer som
+
+354
+00:13:10,630 --> 00:13:13,585
+arbetar för samma företag och en av dem är chefen.
+
+355
+00:13:13,585 --> 00:13:16,150
+Ställ öppna frågor och be dem
+
+356
+00:13:16,150 --> 00:13:18,445
+dela historier om sina erfarenheter.
+
+357
+00:13:18,445 --> 00:13:20,200
+Deras svar ger dig
+
+358
+00:13:20,200 --> 00:13:21,760
+mer information än vad du
+
+359
+00:13:21,760 --> 00:13:24,205
+kunde ha fått med ett snabbt ja eller nej.
+
+360
+00:13:24,205 --> 00:13:27,265
+Lyssna noga och observera deras kroppsspråk.
+
+361
+00:13:27,265 --> 00:13:29,020
+Om möjligt kan det vara
+
+362
+00:13:29,020 --> 00:13:30,640
+bra att ha någon med dig att ta
+
+363
+00:13:30,640 --> 00:13:31,990
+anteckningar så att du kan hålla
+
+364
+00:13:31,990 --> 00:13:34,765
+fokus på din interaktion med kunden.
+
+365
+00:13:34,765 --> 00:13:38,170
+Kom ihåg att kundupptäckt inte är försäljning.
+
+366
+00:13:38,170 --> 00:13:40,000
+Beskriv inte din lösning för
+
+367
+00:13:40,000 --> 00:13:43,445
+tidigt och förvandla inte mötet till en säljpitch.
+
+368
+00:13:43,445 --> 00:13:45,675
+Vid slutet av mötet,
+
+369
+00:13:45,675 --> 00:13:47,760
+kom ihåg att fråga om det finns något annat
+
+370
+00:13:47,760 --> 00:13:50,550
+de vill dela som du inte har frågat om ännu,
+
+371
+00:13:50,550 --> 00:13:53,390
+och se om du kan få dem att hänvisa dig till någon annan.
+
+372
+00:13:53,390 --> 00:13:55,420
+Jag vill säga några ord
+
+373
+00:13:55,420 --> 00:13:57,835
+om din minsta livskraftiga produkt eller MVP.
+
+374
+00:13:57,835 --> 00:13:59,110
+Som jag har nämnt tidigare
+
+375
+00:13:59,110 --> 00:14:01,240
+är det den enklaste och mest grundläggande versionen
+
+376
+00:14:01,240 --> 00:14:03,445
+av produkten eller tjänsten som du kan leverera.
+
+377
+00:14:03,445 --> 00:14:07,090
+Syftet är att visa tillräckligt värde för kunderna
+
+378
+00:14:07,090 --> 00:14:08,680
+så att de kan bestämma om de
+
+379
+00:14:08,680 --> 00:14:10,975
+skulle använda det eller inte och förhoppningsvis betala för det.
+
+380
+00:14:10,975 --> 00:14:13,330
+Det är ett sätt att få tidig feedback från
+
+381
+00:14:13,330 --> 00:14:14,950
+kunder för att vägleda dig
+
+382
+00:14:14,950 --> 00:14:17,185
+i utvecklingen av dina framtida produkter.
+
+383
+00:14:17,185 --> 00:14:19,270
+Det kanske inte alls är en produkt.
+
+384
+00:14:19,270 --> 00:14:20,530
+Den minsta livskraftiga produkten för
+
+385
+00:14:20,530 --> 00:14:22,120
+Dropbox var en video som folk
+
+386
+00:14:22,120 --> 00:14:23,500
+kunde titta på och en knapp som de kunde
+
+387
+00:14:23,500 --> 00:14:25,795
+klicka för att säga att de var intresserade.
+
+388
+00:14:25,795 --> 00:14:29,050
+Återigen, presentera inte din lösning förrän du
+
+389
+00:14:29,050 --> 00:14:31,870
+förstår lösningen som de verkligen behöver.
+
+390
+00:14:31,870 --> 00:14:33,820
+När du väl har kommit till den punkten
+
+391
+00:14:33,820 --> 00:14:36,010
+kan det dock vara värdefullt att använda din MVP
+
+392
+00:14:36,010 --> 00:14:38,500
+under kundupptäckt för att visa
+
+393
+00:14:38,500 --> 00:14:41,260
+den lösning du bygger och för att få kunderna att
+
+394
+00:14:41,260 --> 00:14:44,695
+ge feedback om vad som fungerar och vad som inte fungerar för dem.
+
+395
+00:14:44,695 --> 00:14:47,679
+När en kund börjar interagera med din MVP
+
+396
+00:14:47,679 --> 00:14:49,390
+kan det vara svårt att få dem att återvända
+
+397
+00:14:49,390 --> 00:14:51,760
+sitt fokus till själva problemet.
+
+398
+00:14:51,760 --> 00:14:53,830
+Berätta för kunden att du vill
+
+399
+00:14:53,830 --> 00:14:55,495
+att de ska ge ärlig feedback.
+
+400
+00:14:55,495 --> 00:14:57,475
+Det finns ingen anledning för dem att vara artiga.
+
+401
+00:14:57,475 --> 00:15:00,145
+Om de säger att de gillar din produkt,
+
+402
+00:15:00,145 --> 00:15:02,335
+antar inte bara att de är villiga att köpa.
+
+403
+00:15:02,335 --> 00:15:04,150
+Det är stor skillnad mellan att gilla
+
+404
+00:15:04,150 --> 00:15:06,310
+en produkt och att vara villig att betala för den.
+
+405
+00:15:06,310 --> 00:15:08,200
+Först efter att du är ganska säker på
+
+406
+00:15:08,200 --> 00:15:10,030
+att din lösning skulle uppfylla deras behov,
+
+407
+00:15:10,030 --> 00:15:11,380
+bör du fråga dem om det är något
+
+408
+00:15:11,380 --> 00:15:12,940
+som de skulle vara villiga att betala för.
+
+409
+00:15:12,940 --> 00:15:16,480
+Om de säger nej, se till att du förstår varför inte.
+
+410
+00:15:16,480 --> 00:15:19,150
+Om de säger ja, du är fortfarande inte klar,
+
+411
+00:15:19,150 --> 00:15:20,950
+du måste fråga vilken process de
+
+412
+00:15:20,950 --> 00:15:23,110
+måste gå igenom för att få köpet godkänt,
+
+413
+00:15:23,110 --> 00:15:25,914
+vilken prissättning och intäktsmodell som skulle vara acceptabel
+
+414
+00:15:25,914 --> 00:15:29,120
+och vilka kanaler som skulle vara vettiga för dem.
+
+415
+00:15:29,120 --> 00:15:31,515
+När du har pratat med flera kunder
+
+416
+00:15:31,515 --> 00:15:32,820
+kommer du att upptäcka några mönster
+
+417
+00:15:32,820 --> 00:15:34,065
+i svaren du får.
+
+418
+00:15:34,065 --> 00:15:36,570
+Det är bra. Det är vad du hoppas på.
+
+419
+00:15:36,570 --> 00:15:37,980
+Se bara till att du har pratat med
+
+420
+00:15:37,980 --> 00:15:41,195
+tillräckligt många kunder för att dra en solid slutsats.
+
+421
+00:15:41,195 --> 00:15:44,395
+Försök att intervjua minst 5-10 kunder och
+
+422
+00:15:44,395 --> 00:15:45,955
+bedöma sedan vad du har lärt dig.
+
+423
+00:15:45,955 --> 00:15:47,770
+Använd kvantifierbara mätvärden för att
+
+424
+00:15:47,770 --> 00:15:49,570
+se om du når enighet.
+
+425
+00:15:49,570 --> 00:15:51,940
+Om den klara majoriteten av de människor du pratar med
+
+426
+00:15:51,940 --> 00:15:54,294
+bekräftar ett av dina viktigaste antaganden,
+
+427
+00:15:54,294 --> 00:15:57,280
+markera det som sant och börja testa andra.
+
+428
+00:15:57,280 --> 00:15:58,870
+Om en klar majoritet
+
+429
+00:15:58,870 --> 00:16:00,669
+motbevisar ett av dina antaganden,
+
+430
+00:16:00,669 --> 00:16:02,530
+fråga dig själv vilka förändringar du behöver
+
+431
+00:16:02,530 --> 00:16:04,765
+göra i din modell innan du fortsätter.
+
+432
+00:16:04,765 --> 00:16:06,535
+Om du är någonstans i mitten,
+
+433
+00:16:06,535 --> 00:16:08,170
+förfina dina frågor med vad du har
+
+434
+00:16:08,170 --> 00:16:11,275
+lärt dig och prata med 5-10 fler kunder.
+
+435
+00:16:11,275 --> 00:16:14,110
+När du har intervjuat kunder ett tag
+
+436
+00:16:14,110 --> 00:16:15,895
+bör du kunna börja nollställa
+
+437
+00:16:15,895 --> 00:16:18,070
+vem dina tidiga adoptörer kommer att vara.
+
+438
+00:16:18,070 --> 00:16:20,290
+När du upptäcker att mer än hälften av de personer du
+
+439
+00:16:20,290 --> 00:16:22,480
+pratar med är potentiella tidiga adoptörer
+
+440
+00:16:22,480 --> 00:16:24,460
+vet du att du är på rätt väg.
+
+441
+00:16:24,460 --> 00:16:26,080
+Du kommer förmodligen att intervjua
+
+442
+00:16:26,080 --> 00:16:29,365
+minst 20 eller 30 kunder innan du kommer till denna punkt.
+
+443
+00:16:29,365 --> 00:16:32,230
+Här är en bok som jag rekommenderar för att hjälpa dig
+
+444
+00:16:32,230 --> 00:16:33,790
+att bättre förstå hur du får bra resultat
+
+445
+00:16:33,790 --> 00:16:35,440
+från dina kundupptäcktsintervjuer.
+
+446
+00:16:35,440 --> 00:16:38,620
+Det heter Talking to Humans av Gift Constable.
+
+447
+00:16:38,620 --> 00:16:40,720
+Tidiga adopterkunder kommer att vara
+
+448
+00:16:40,720 --> 00:16:43,760
+i fokus i vår nästa lektion.

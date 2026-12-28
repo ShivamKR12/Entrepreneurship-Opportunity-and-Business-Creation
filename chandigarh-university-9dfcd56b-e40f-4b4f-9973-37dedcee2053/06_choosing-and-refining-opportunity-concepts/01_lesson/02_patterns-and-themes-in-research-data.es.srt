@@ -1,0 +1,203 @@
+1
+00:00:01,240 --> 00:00:02,320
+Bienvenido de nuevo.
+
+2
+00:00:02,320 --> 00:00:06,440
+Soy Michael y puede que me recuerde del primer curso del Programa.
+
+3
+00:00:06,440 --> 00:00:09,510
+En este vídeo, ayudaré a su instructor,
+
+4
+00:00:09,510 --> 00:00:14,140
+Jason presentando los siguientes pasos para procesar los datos del estudio de usabilidad.
+
+5
+00:00:14,140 --> 00:00:18,667
+Ya ha aprendido a reunir todos los datos de su investigación en un solo lugar
+
+6
+00:00:18,667 --> 00:00:22,340
+y a organizarlos para que sean fáciles de entender.
+
+7
+00:00:22,340 --> 00:00:24,934
+Ahora es el momento de encontrar temas en esos datos.
+
+8
+00:00:24,934 --> 00:00:28,840
+Para ello nos haremos dos preguntas clave.
+
+9
+00:00:28,840 --> 00:00:32,997
+¿Qué patrones comunes ha identificado en los datos que ha recopilado y
+
+10
+00:00:32,997 --> 00:00:35,551
+qué le han dicho sobre el diseño del producto?
+
+11
+00:00:36,740 --> 00:00:38,340
+Para identificar los temas.
+
+12
+00:00:38,340 --> 00:00:41,840
+El mejor lugar para empezar es con su diagrama de afinidad.
+
+13
+00:00:41,840 --> 00:00:46,398
+Como ya comentamos en un vídeo anterior los diagramas de afinidad, le ayudan a organizar
+
+14
+00:00:46,398 --> 00:00:51,740
+los datos de las hojas de cálculo de toma de notas en grandes agrupaciones o patrones.
+
+15
+00:00:51,740 --> 00:00:56,840
+Utilizamos notas adhesivas de colores para crear representaciones visuales de estos patrones.
+
+16
+00:00:56,840 --> 00:01:01,495
+Después de crear su diagrama de afinidad, dedique algún tiempo a observar qué notas adhesivas
+
+17
+00:01:01,495 --> 00:01:04,769
+se han agrupado en categorías.
+
+18
+00:01:04,769 --> 00:01:09,588
+Las áreas del diagrama de afinidad con varias notas adhesivas suelen representar
+
+19
+00:01:09,588 --> 00:01:12,761
+un patrón y, más adelante, cada patrón se convierte en un Tema.
+
+20
+00:01:14,140 --> 00:01:19,068
+Examinemos el diagrama de afinidad de la aplicación de paseadores de perros creado a partir de nuestro estudio de usabilidad,
+
+21
+00:01:19,068 --> 00:01:22,060
+hubo cinco participantes que se unieron al estudio.
+
+22
+00:01:22,060 --> 00:01:27,440
+Así que buscar agrupaciones de tres a cinco notas adhesivas es un buen punto de partida.
+
+23
+00:01:27,440 --> 00:01:30,231
+Hay tres notas adhesivas en la sección de programación en
+
+24
+00:01:30,231 --> 00:01:32,240
+la parte izquierda del Mapa.
+
+25
+00:01:32,240 --> 00:01:37,535
+Están relacionadas con la reserva, los paseadores de perros recurrentes o las sesiones múltiples.
+
+26
+00:01:37,535 --> 00:01:41,140
+Basándonos en esto hemos identificado nuestro primer patrón.
+
+27
+00:01:41,140 --> 00:01:42,215
+Continuemos.
+
+28
+00:01:42,215 --> 00:01:45,819
+Ahora comprobaremos el diagrama de afinidad para la reserva y
+
+29
+00:01:45,819 --> 00:01:51,040
+comprobaremos las tareas relacionadas en la esquina superior derecha del Mapa de afinidad.
+
+30
+00:01:51,040 --> 00:01:55,162
+Estas tareas estaban al final del flujo de usuarios y ahí tenemos otro grupo de
+
+31
+00:01:55,162 --> 00:02:00,540
+cuatro notas adhesivas relacionadas con frustraciones por no haber una página de confirmación.
+
+32
+00:02:00,540 --> 00:02:03,237
+Así que ahora que tenemos dos patrones claros,
+
+33
+00:02:03,237 --> 00:02:06,370
+¿cómo convertimos esta información en temas?
+
+34
+00:02:06,370 --> 00:02:11,124
+Necesitamos pensar en lo que estos patrones nos dicen sobre el diseño de los productos.
+
+35
+00:02:11,124 --> 00:02:16,030
+Empecemos por tomar los datos del patrón y luego ampliarlos.
+
+36
+00:02:16,030 --> 00:02:20,730
+Conectar el patrón con la experiencia del usuario es la mejor manera de hacerlo.
+
+37
+00:02:20,730 --> 00:02:26,540
+Por ejemplo, el primer patrón es poder reservar un paseador de perros repetidamente.
+
+38
+00:02:26,540 --> 00:02:28,340
+Así que nuestro tema podría ser.
+
+39
+00:02:28,340 --> 00:02:32,875
+La mayoría de los participantes creen que poder volver a hacer una reserva les ofrecería
+
+40
+00:02:32,875 --> 00:02:34,551
+más opciones en la aplicación.
+
+41
+00:02:35,810 --> 00:02:37,340
+Probemos con otro.
+
+42
+00:02:37,340 --> 00:02:41,618
+El segundo patrón que se observó en cuatro de cada cinco participantes fue estar
+
+43
+00:02:41,618 --> 00:02:45,761
+sorprendidos de que no haya una página de confirmación antes de completar el pago.
+
+44
+00:02:46,840 --> 00:02:48,840
+Así que nuestro tema principal podría ser.
+
+45
+00:02:48,840 --> 00:02:51,574
+La mayoría de los participantes quieren confirmar los detalles de
+
+46
+00:02:51,574 --> 00:02:54,740
+la Sesión de paseo del perro antes de reservar.
+
+47
+00:02:54,740 --> 00:02:58,361
+Gracias a que nuestros datos están organizados en el diagrama de afinidad,
+
+48
+00:02:58,361 --> 00:03:00,840
+podemos identificar rápidamente los temas.
+
+49
+00:03:00,840 --> 00:03:05,040
+Este es uno de los grandes beneficios de crear diagramas de afinidad.
+
+50
+00:03:05,040 --> 00:03:08,540
+Ahora ya sabe cómo encontrar temas en los datos.
+
+51
+00:03:08,540 --> 00:03:13,360
+A continuación, aprenderemos a elaborar estadísticas basadas en los temas que identifique

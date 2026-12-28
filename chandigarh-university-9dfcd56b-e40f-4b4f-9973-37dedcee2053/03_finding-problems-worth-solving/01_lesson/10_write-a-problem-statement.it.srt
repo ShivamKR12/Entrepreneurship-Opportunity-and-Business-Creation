@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+Scrivere una dichiarazione del problema la aiuta a mettere
+
+2
+00:00:02,400 --> 00:00:04,740
+insieme i fatti chiave del problema,
+
+3
+00:00:04,740 --> 00:00:06,074
+e a fornire una descrizione concisa,
+
+4
+00:00:06,074 --> 00:00:08,175
+accurata del problema.
+
+5
+00:00:08,175 --> 00:00:09,780
+Per scrivere una dichiarazione di problema,
+
+6
+00:00:09,780 --> 00:00:12,840
+dovrebbe includere informazioni chiave sul chi,
+
+7
+00:00:12,840 --> 00:00:15,705
+quando, dove e cosa della situazione,
+
+8
+00:00:15,705 --> 00:00:18,420
+e omettere le cause della situazione,
+
+9
+00:00:18,420 --> 00:00:20,235
+come il perché e il come,
+
+10
+00:00:20,235 --> 00:00:22,980
+e non prevedere soluzioni, poiché è troppo presto nel
+
+11
+00:00:22,980 --> 00:00:26,130
+processo per iniziare a identificare le potenziali soluzioni.
+
+12
+00:00:26,130 --> 00:00:28,260
+Questa tecnica Agile la aiuta a
+
+13
+00:00:28,260 --> 00:00:30,975
+articolare chiaramente ciò che vuole ottenere.
+
+14
+00:00:30,975 --> 00:00:34,120
+Ecco alcune dichiarazioni di problema.

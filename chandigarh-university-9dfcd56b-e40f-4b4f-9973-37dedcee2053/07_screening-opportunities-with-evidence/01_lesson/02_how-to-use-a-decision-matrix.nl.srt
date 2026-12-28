@@ -1,0 +1,319 @@
+1
+00:00:06,500 --> 00:00:10,380
+In deze video leer je hoe je
+
+2
+00:00:10,380 --> 00:00:12,840
+een beslissingsmatrix gebruikt om
+
+3
+00:00:12,840 --> 00:00:16,740
+het meest veelbelovende idee voor je cursusproject te kiezen.
+
+4
+00:00:16,740 --> 00:00:19,560
+Voor deze sessie heb je een kopie nodig van
+
+5
+00:00:19,560 --> 00:00:23,340
+een beslissingsmatrix waarmee je in realtime kunt werken.
+
+6
+00:00:23,340 --> 00:00:24,840
+Dus hier is stap één. Maak een
+
+7
+00:00:24,840 --> 00:00:28,350
+lijst van alle opties waarover je brainstormt,
+
+8
+00:00:28,350 --> 00:00:32,130
+zoals de weglabels in de eerste kolom van de tabel.
+
+9
+00:00:32,130 --> 00:00:35,520
+Noem vervolgens de factoren waarmee je
+
+10
+00:00:35,520 --> 00:00:38,385
+rekening moet houden als de kolomkoppen
+
+11
+00:00:38,385 --> 00:00:41,640
+aan de bovenkant van je tabel.
+
+12
+00:00:41,640 --> 00:00:45,709
+Deze factoren kunnen de ontwerpprincipes van blockchain zijn,
+
+13
+00:00:45,709 --> 00:00:49,115
+zoals integriteit of betrouwbaarheid.
+
+14
+00:00:49,115 --> 00:00:51,620
+Andere factoren kunnen zijn: gedistribueerde
+
+15
+00:00:51,620 --> 00:00:54,990
+macht, afgestemde prikkels, veiligheid,
+
+16
+00:00:54,990 --> 00:00:57,860
+privacy van individuen, behoud
+
+17
+00:00:57,860 --> 00:01:01,220
+van eigendomsrechten of inclusiviteit.
+
+18
+00:01:01,220 --> 00:01:04,220
+Of het kunnen meer typische technische factoren zijn,
+
+19
+00:01:04,220 --> 00:01:09,810
+zoals schaalbaarheid, latentie, energieverbruik, grootte, omvang
+
+20
+00:01:09,810 --> 00:01:12,105
+van de geïnstalleerde basis,
+
+21
+00:01:12,105 --> 00:01:16,889
+transactiekosten, interoperabiliteit, opensourceprotocollen,
+
+22
+00:01:16,889 --> 00:01:22,590
+particuliere netwerken versus geautoriseerde netwerken, enzovoort.
+
+23
+00:01:22,590 --> 00:01:26,535
+OK, goed. Hier is stap twee.
+
+24
+00:01:26,535 --> 00:01:30,545
+Baan je een weg naar beneden in elke kolom van je tabel.
+
+25
+00:01:30,545 --> 00:01:33,710
+Geef elke optie een score van nul tot
+
+26
+00:01:33,710 --> 00:01:37,085
+vijf voor elke factor in je beslissing.
+
+27
+00:01:37,085 --> 00:01:41,150
+Laten we zeggen dat nul slecht is en vijf uitstekend.
+
+28
+00:01:41,150 --> 00:01:45,035
+Je hoeft niet voor elke optie een andere score te geven.
+
+29
+00:01:45,035 --> 00:01:47,605
+We rangschikken de opties hier niet,
+
+30
+00:01:47,605 --> 00:01:50,285
+we scoren ze alleen.
+
+31
+00:01:50,285 --> 00:01:52,790
+Dus als al je opties zijn,
+
+32
+00:01:52,790 --> 00:01:55,580
+zeg maar goed voor een bepaalde factor,
+
+33
+00:01:55,580 --> 00:02:00,125
+dan is het prima om ze een score van bijvoorbeeld drie te geven.
+
+34
+00:02:00,125 --> 00:02:02,170
+Laten we nu naar stap drie gaan.
+
+35
+00:02:02,170 --> 00:02:03,770
+Hier ga je
+
+36
+00:02:03,770 --> 00:02:05,990
+het relatieve belang van
+
+37
+00:02:05,990 --> 00:02:08,855
+alle factoren in je beslissing bepalen.
+
+38
+00:02:08,855 --> 00:02:11,330
+Zoals sommige factoren belangrijker zijn dan
+
+39
+00:02:11,330 --> 00:02:14,285
+andere voor je doelgroep.
+
+40
+00:02:14,285 --> 00:02:16,410
+Markeer deze als getallen,
+
+41
+00:02:16,410 --> 00:02:18,415
+van nul tot vijf,
+
+42
+00:02:18,415 --> 00:02:21,050
+waarbij nul betekent dat de factor niet
+
+43
+00:02:21,050 --> 00:02:23,810
+belangrijk is bij je uiteindelijke beslissing,
+
+44
+00:02:23,810 --> 00:02:28,340
+en vijf betekent dat het van cruciaal belang is, een must-have.
+
+45
+00:02:28,340 --> 00:02:31,895
+Je kunt factoren van hetzelfde gewicht krijgen.
+
+46
+00:02:31,895 --> 00:02:34,610
+Nogmaals, dit is geen rankingsoefening.
+
+47
+00:02:34,610 --> 00:02:37,880
+De factoren beveiliging en
+
+48
+00:02:37,880 --> 00:02:40,130
+privacy van persoonsgegevens kunnen bijvoorbeeld
+
+49
+00:02:40,130 --> 00:02:42,745
+beide essentieel zijn voor uw doelmarkt,
+
+50
+00:02:42,745 --> 00:02:44,840
+maar de transparantie van activiteiten op
+
+51
+00:02:44,840 --> 00:02:48,515
+het netwerk is dat misschien niet.
+
+52
+00:02:48,515 --> 00:02:52,610
+Oké, nu voor stap vier,
+
+53
+00:02:52,610 --> 00:02:56,720
+vermenigvuldig hier elk van je scores uit
+
+54
+00:02:56,720 --> 00:03:01,340
+stap twee met de waarden berekend in stap drie,
+
+55
+00:03:01,340 --> 00:03:06,160
+voor het product, het relatieve belang van de factoren.
+
+56
+00:03:06,160 --> 00:03:08,995
+Dit geeft je gewogen scores
+
+57
+00:03:08,995 --> 00:03:12,400
+voor elke mening op basis van elke factor.
+
+58
+00:03:12,400 --> 00:03:14,185
+Ik zeg dat nog eens,
+
+59
+00:03:14,185 --> 00:03:18,010
+vermenigvuldig de score voor elke optie met
+
+60
+00:03:18,010 --> 00:03:23,000
+de score voor elke beslissingsfactor in elk vakje.
+
+61
+00:03:23,000 --> 00:03:26,040
+We eindigen met stap vijf.
+
+62
+00:03:26,040 --> 00:03:28,660
+Voeg de gewogen scores
+
+63
+00:03:28,660 --> 00:03:32,350
+over de rijen toe voor elk van je opties.
+
+64
+00:03:32,350 --> 00:03:36,070
+De optie met de hoogste score is
+
+65
+00:03:36,070 --> 00:03:40,210
+waarschijnlijk de beste optie.
+
+66
+00:03:40,210 --> 00:03:42,040
+Maar hier is een professionele tip,
+
+67
+00:03:42,040 --> 00:03:43,720
+misschien zegt je gevoel dat
+
+68
+00:03:43,720 --> 00:03:47,075
+de topscore-optie niet echt de beste score is,
+
+69
+00:03:47,075 --> 00:03:51,080
+en dat is oké, want dit was een proces om
+
+70
+00:03:51,080 --> 00:03:55,580
+je te helpen bepalen wat belangrijk is en wat niet.
+
+71
+00:03:55,580 --> 00:03:59,840
+Denk aan de scores die je op elke rij hebt gegeven,
+
+72
+00:03:59,840 --> 00:04:02,810
+denk aan de wegingen die je aan elke kolom hebt toegekend.
+
+73
+00:04:02,810 --> 00:04:05,750
+Je gevoel vertelt je misschien dat sommige factoren echt
+
+74
+00:04:05,750 --> 00:04:08,920
+belangrijker voor je zijn dan je eerst dacht.
+
+75
+00:04:08,920 --> 00:04:11,510
+Vraag jezelf ook af of een optie met
+
+76
+00:04:11,510 --> 00:04:16,025
+een lage score op een factor echt op je lijstje thuishoort.
+
+77
+00:04:16,025 --> 00:04:18,590
+Kortom, de beslissingsmatrix
+
+78
+00:04:18,590 --> 00:04:21,860
+helpt u bij het kiezen van verschillende opties waarbij
+
+79
+00:04:21,860 --> 00:04:25,880
+u verschillende factoren moet afwegen.
+
+80
+00:04:25,880 --> 00:04:31,050
+Heb je nog vragen? Ga naar het discussieforum, kan praten.

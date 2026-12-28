@@ -1,0 +1,539 @@
+1
+00:00:00,000 --> 00:00:02,220
+Bir projenin başarısı genellikle
+
+2
+00:00:02,220 --> 00:00:05,860
+doğru sorunu tespit etme yeteneğine bağlıdır.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein,
+
+4
+00:00:08,070 --> 00:00:10,160
+dünyayı kurtarmak için bir saat verildiğinde,
+
+5
+00:00:10,160 --> 00:00:13,000
+sorunu tanımlamak için 59 dakikamı harcayacağımı belirtti.
+
+6
+00:00:13,000 --> 00:00:16,200
+Hızlı tempolu bir iş senaryosunda bir sorunu çözmek için
+
+7
+00:00:16,200 --> 00:00:18,040
+saati nasıl kullanırsınız?
+
+8
+00:00:18,040 --> 00:00:19,460
+Bir soruna verilen yaygın
+
+9
+00:00:19,460 --> 00:00:21,620
+bir ilk tepki,
+
+10
+00:00:23,460 --> 00:00:26,135
+kök nedene odaklanmak yerine sonuçlara atlamak ve semptomları düzeltmeye çalışmaktır. A@@
+
+11
+00:00:26,135 --> 00:00:28,430
+yağınızda bir kabarcık olduğunda, üzerine
+
+12
+00:00:28,430 --> 00:00:30,490
+bir yara bandı yapıştırır mısınız yoksa
+
+13
+00:00:30,490 --> 00:00:32,750
+ayakkabılarınızı daha rahat olanlar için değiştirir misiniz?
+
+14
+00:00:32,750 --> 00:00:35,030
+Ayakkabılar, ele almanız gereken sorundur.
+
+15
+00:00:35,030 --> 00:00:37,190
+Kabarcık sadece bir semptomdur.
+
+16
+00:00:37,190 --> 00:00:40,925
+Farklı ayakkabılara geçiş yapmak artık kabarcıklara neden olmaz. Bir
+
+17
+00:00:43,000 --> 00:00:45,620
+iş problemini yanlış tanımlamanın iki örneğine bakalım ve yanlış
+
+18
+00:00:45,620 --> 00:00:48,020
+teşhisin
+
+19
+00:00:50,240 --> 00:00:53,660
+boşa harcanan kaynaklar, yanlış yerleştirilmiş çabalar ve
+
+20
+00:00:53,660 --> 00:00:56,360
+nihayetinde bir projenin başarısızlığı dahil olmak üzere bir dizi soruna nasıl yol açabileceğini düşünelim.
+
+21
+00:00:56,360 --> 00:00:58,820
+İlk olarak,
+
+22
+00:00:58,820 --> 00:01:00,560
+büyük bir ilaç şirketinin
+
+23
+00:01:00,560 --> 00:01:03,320
+çalışan verimliliğinde bir düşüşle mücadele ettiği ve
+
+24
+00:01:03,320 --> 00:01:05,580
+ilaç onay sürecinin
+
+25
+00:01:05,580 --> 00:01:07,795
+tamamlanmasının daha uzun sürdüğü bir senaryoyu düşünün.
+
+26
+00:01:07,795 --> 00:01:10,000
+İlk tepki,
+
+27
+00:01:12,100 --> 00:01:13,860
+çevrimiçi bir
+
+28
+00:01:13,860 --> 00:01:17,035
+ilaç dokümantasyonu oluşturarak süreci otomatikleştirmenin işlem süresini hızlandıracağını varsaymak olabilir.
+
+29
+00:01:17,035 --> 00:01:21,130
+Bununla birlikte, yetenekli bir iş analisti, temel
+
+30
+00:01:21,130 --> 00:01:23,290
+sorunun
+
+31
+00:01:23,290 --> 00:01:26,990
+bireylerin üretkenliğinde veya sürecin kendisinde
+
+32
+00:01:26,990 --> 00:01:29,650
+değil, belgelerin kalitesinde ve
+
+33
+00:01:29,650 --> 00:01:31,550
+gerekli bilgileri
+
+34
+00:01:31,550 --> 00:01:33,750
+toplamak için gereken aşırı kontrollerde yattığını ortaya çıkarabilir.
+
+35
+00:01:33,750 --> 00:01:35,830
+Çözüm,
+
+36
+00:01:39,510 --> 00:01:43,030
+tutarlılığı ve eksiksizliği sağlamak için ilaç dokümantasyonu için standartlaştırılmış bir şablon oluşturmayı ve
+
+37
+00:01:43,030 --> 00:01:44,870
+çalışanları
+
+38
+00:01:44,870 --> 00:01:46,950
+bu şablonları doğru bir şekilde nasıl dolduracakları konusunda eğitmek için atölye çalışmaları yürütmeyi içerebilir..
+
+39
+00:01:48,370 --> 00:01:50,270
+İş analistinin müdahalesi olmadan, bu durumda, kur
+
+40
+00:01:50,270 --> 00:01:52,130
+uluş
+
+41
+00:01:52,130 --> 00:01:55,030
+otomasyon güncellemelerine zaman ve para yatırabilir.
+
+42
+00:01:55,030 --> 00:01:57,290
+Bu yanlış odaklanma,
+
+43
+00:01:57,290 --> 00:01:59,750
+gerçek sorunu ele almaz ve
+
+44
+00:02:01,990 --> 00:02:04,770
+belgeleri iyileştirmek ve aşırı kontrolleri azaltmak için kullanılabilecek kaynakları yönlendirir.
+
+45
+00:02:04,770 --> 00:02:06,250
+İkinci örnek için,
+
+46
+00:02:06,250 --> 00:02:09,800
+1971'den kalma gerçek bir projeyi ele alalım.
+
+47
+00:02:09,800 --> 00:02:12,730
+Norveç hükümeti ile işbirliği içinde
+
+48
+00:02:12,730 --> 00:02:14,610
+Dünya Bankası, Kenya'daki Turkana
+
+49
+00:02:17,750 --> 00:02:22,050
+Gölü çevresinde yaşayan yarı göçebe bir kabile olan Turkana halkının yaşamlarını iyileştirmek için bir proje başlattı.
+
+50
+00:02:22,050 --> 00:02:25,690
+Projenin fikri, Turkana balıkçılarının Nil levrek
+
+51
+00:02:25,690 --> 00:02:29,545
+ve tilapia denilen göl balıklarını yakalamasıydı.
+
+52
+00:02:29,545 --> 00:02:32,490
+Daha sonra dondurulmuş balıkları Kenya şehirlerinde satacak
+
+53
+00:02:32,490 --> 00:02:36,070
+ve avlarını diğer Afrika ülkelerine ihraç edeceklerdi.
+
+54
+00:02:36,070 --> 00:02:38,560
+Dondurulmuş balık planı,
+
+55
+00:02:41,140 --> 00:02:43,780
+yerel balıkçıların bu balıkları
+
+56
+00:02:43,780 --> 00:02:47,020
+Ferguson Körfezi'nde ve yakındaki Turkana Koyu'nda yakaladığını öğrenen Norveçli danışmanlar tarafından geliştirildi.
+
+57
+00:02:47,020 --> 00:02:49,740
+22 milyon dolarlık bir yatırım
+
+58
+00:02:49,740 --> 00:02:53,040
+büyük bir balık işleme tesisi inşa etti.
+
+59
+00:02:54,640 --> 00:02:57,320
+Projenin beklenen sonuçları, balıkçılık
+
+60
+00:02:57,320 --> 00:02:59,380
+ve balık işleme yoluyla yaratılan işlerin gelirleri
+
+61
+00:02:59,380 --> 00:03:02,660
+artıracağı ve yerel yoksulluğu azaltacağıydı.
+
+62
+00:03:02,660 --> 00:03:04,795
+Harika bir girişim gibi görünüyor?
+
+63
+00:03:04,795 --> 00:03:08,240
+Hayır. Proje devasa bir başarısızlıktı.
+
+64
+00:03:08,240 --> 00:03:09,780
+Balık işleme tesisi
+
+65
+00:03:09,780 --> 00:03:12,080
+tamamlandıktan kısa bir süre sonra kapandı ve
+
+66
+00:03:12,080 --> 00:03:15,080
+önemli yatırımı değersiz hale getirdi.
+
+67
+00:03:15,080 --> 00:03:18,200
+Proje,
+
+68
+00:03:18,200 --> 00:03:20,815
+temel sorun değil, bir semptom olan yerel yoksulluğu düzeltmeye odaklandı.
+
+69
+00:03:20,815 --> 00:03:23,750
+Turkana yarı göçebe bir halktı.
+
+70
+00:03:23,750 --> 00:03:26,430
+Öncelikle
+
+71
+00:03:26,430 --> 00:03:29,055
+sığırlarının sütü ve eti ile ve nadiren balıklarla besleniyorlardı.
+
+72
+00:03:29,055 --> 00:03:31,970
+Balıkçılık aşağılayıcı bir meslek olarak kabul edildi.
+
+73
+00:03:31,970 --> 00:03:34,030
+Bazı yerel balıkçılar
+
+74
+00:03:34,030 --> 00:03:35,970
+Ferguson Körfezi'nde balık yakalarken,
+
+75
+00:03:35,970 --> 00:03:38,010
+bunlar sadece sığır sahibi
+
+76
+00:03:38,010 --> 00:03:39,790
+olmayan Turkana yerlileriydi.
+
+77
+00:03:39,790 --> 00:03:41,730
+Öngörülemeyen bir
+
+78
+00:03:41,730 --> 00:03:43,750
+diğer sorun, balık dondurma tesisinin
+
+79
+00:03:46,010 --> 00:03:48,450
+tüm Turkana ilçesinde bulunandan daha fazla elektriğe ihtiyaç duyması
+
+80
+00:03:48,450 --> 00:03:50,930
+ve yüksek soğutma maliyetleri nedeniyle hiç kim
+
+81
+00:03:50,930 --> 00:03:53,710
+senin dondurulmuş balıkları satın alamamasıydı.
+
+82
+00:03:53,710 --> 00:03:56,050
+Projenin uygulanmasının
+
+83
+00:03:56,050 --> 00:03:59,035
+daha da ciddi yansımaları da oldu.
+
+84
+00:03:59,035 --> 00:04:01,460
+İyi niyetli danışmanlar
+
+85
+00:04:01,460 --> 00:04:03,775
+Turkana halkının çoğunu göl kıyısına getirdiler, onlara
+
+86
+00:04:03,775 --> 00:04:06,850
+tekneler verdiler ve onlara balık tutmayı öğrettiler. Pro@@
+
+87
+00:04:06,850 --> 00:04:08,880
+jenin başarısızlığıyla,
+
+88
+00:04:08,880 --> 00:04:11,620
+bu insanlar
+
+89
+00:04:11,620 --> 00:04:14,840
+kendilerini destekleyecek araçlardan yoksun kaldılar ve hayatta kalmak için gıda yardımına başvurmak zorunda kaldılar.
+
+90
+00:04:14,840 --> 00:04:18,140
+Proje sadece önemli miktarda para israf etmekle kalmadı, aynı
+
+91
+00:04:18,140 --> 00:04:20,120
+zamanda durumu daha da kötüleştirdi.
+
+92
+00:04:20,120 --> 00:04:22,940
+İlgili
+
+93
+00:04:22,940 --> 00:04:25,040
+tüm tarafları dahil ederek kapsamlı bir sorun analizi yapılsaydı,
+
+94
+00:04:25,040 --> 00:04:27,820
+proje asla uygulanabilir sayılmazdı.
+
+95
+00:04:27,820 --> 00:04:30,240
+Durumun derinliklerine inmek ve
+
+96
+00:04:30,240 --> 00:04:32,880
+çözümün fizibilitesini araştırmak,
+
+97
+00:04:32,880 --> 00:04:35,400
+balıkçılığın
+
+98
+00:04:35,400 --> 00:04:38,380
+mevsimsel ve uzun vadede sürdürülemez olduğunu,
+
+99
+00:04:38,380 --> 00:04:41,680
+soğutma tesisinin çalıştırılmasının ekonomik olmadığını
+
+100
+00:04:41,680 --> 00:04:44,720
+ve yarı göçebe bir kabilenin balıkçılığa girmesi fikrinin pratik bir olas
+
+101
+00:04:44,720 --> 00:04:48,095
+ılık olmadığını gösterecekti.
+
+102
+00:04:48,095 --> 00:04:49,920
+Ekip,
+
+103
+00:04:53,520 --> 00:04:55,980
+Türkana halkının kültürel ve ekonomik dinamikleriyle çelişen bir çözüm için milyonları israf etmekten kaçınabilirdi.
+
+104
+00:04:55,980 --> 00:04:57,920
+Bu iki örnek,
+
+105
+00:04:57,920 --> 00:05:01,420
+sorunların yanlış tanımlanmasının potansiyel sonuçlarını göstermektedir.
+
+106
+00:05:01,420 --> 00:05:03,520
+İster
+
+107
+00:05:03,520 --> 00:05:05,380
+verimliliğin düşmesinin incelikleriyle uğraşıyor olun, ister
+
+108
+00:05:07,280 --> 00:05:10,100
+Turkana projesi gibi tarihsel başarısızlıklardan ders alıyor olun, mesaj açıktır.
+
+109
+00:05:15,680 --> 00:05:17,660
+Projenin başlarında tüm ilgili tarafların doğru bir şekilde tanımlanması ve katılımı,
+
+110
+00:05:17,660 --> 00:05:19,040
+iş analistinin temel sorumluluklarıdır.
+
+111
+00:05:19,040 --> 00:05:20,960
+Doğru bir
+
+112
+00:05:20,960 --> 00:05:22,620
+problem tanımı olmadan bir projeye başlamak, harit
+
+113
+00:05:22,620 --> 00:05:24,930
+asız bir yolculuğa çıkmak gibidir.
+
+114
+00:05:24,930 --> 00:05:26,760
+Bir hedefe ulaşabilir ve
+
+115
+00:05:26,760 --> 00:05:29,160
+yanlış yerde olduğunuzu keşfedebilirsiniz.
+
+116
+00:05:29,160 --> 00:05:30,580
+Don
+
+117
+00:05:30,580 --> 00:05:33,780
+durulmuş balık projesinde yapılan hatalar bahsedilemeyecek kadar çok.
+
+118
+00:05:33,780 --> 00:05:35,520
+Analistler,
+
+119
+00:05:35,520 --> 00:05:38,660
+Turkana halkının nasıl yaşadıklarını ve
+
+120
+00:05:38,660 --> 00:05:41,580
+balıkçılığı yaşam biçimleri olarak algılamalarını daha derinlemesine araştırmış ve
+
+121
+00:05:41,580 --> 00:05:43,575
+Dünya Bankası'nın
+
+122
+00:05:43,575 --> 00:05:45,560
+yoksulluğun temel sorun olduğu yönündeki varsayımlarına meydan okumalardı,
+
+123
+00:05:45,560 --> 00:05:48,525
+proje çok farklı bir sonuç alırdı.
+
+124
+00:05:48,525 --> 00:05:50,570
+Sonuç olarak,
+
+125
+00:05:50,570 --> 00:05:53,270
+tüm ilgili taraflarla etkileşim kurmak, araştırma soruları sormak
+
+126
+00:05:53,270 --> 00:05:55,540
+ve zorlu varsayımlar,
+
+127
+00:05:55,540 --> 00:05:57,010
+iş analistlerinin
+
+128
+00:05:57,010 --> 00:05:59,170
+farklı bakış açılarından içgörüler edinmesine,
+
+129
+00:05:59,170 --> 00:06:01,350
+gizli zorlukları ortaya çıkarmasına ve
+
+130
+00:06:03,470 --> 00:06:04,910
+iş ortamının karmaşık dinamiklerini anlamasına olanak tanır.
+
+131
+00:06:04,910 --> 00:06:08,710
+Bu kapsamlı analiz, önyargılı kavramların
+
+132
+00:06:08,710 --> 00:06:12,850
+veya sınırlı bakış açılarının tanımlanan sorunları çarpıtmamasını sağlar.
+
+133
+00:06:12,850 --> 00:06:15,710
+Aynı zamanda
+
+134
+00:06:15,710 --> 00:06:18,690
+sadece yüzeysel düzeltmeler değil, aynı
+
+135
+00:06:18,690 --> 00:06:22,710
+zamanda doğru sorunları ele alan doğru çözümler önermek için bir temel görevi görür.

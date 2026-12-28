@@ -1,0 +1,447 @@
+1
+00:00:00,110 --> 00:00:03,060
+Bon retour. Vous connaissez maintenant
+
+2
+00:00:03,060 --> 00:00:05,010
+quelques types courants de biais qui
+
+3
+00:00:05,010 --> 00:00:07,410
+peuvent entrer en jeu lors des études d'utilisabilité.
+
+4
+00:00:07,410 --> 00:00:10,080
+Gardez à l'esprit qu'être conscient de
+
+5
+00:00:10,080 --> 00:00:12,980
+tels biais est en fait la première étape pour les réduire.
+
+6
+00:00:12,980 --> 00:00:14,910
+Nous sommes donc déjà sur la bonne voie.
+
+7
+00:00:14,910 --> 00:00:17,580
+Dans cette vidéo, nous explorerons des stratégies permettant de
+
+8
+00:00:17,580 --> 00:00:20,725
+réduire vos propres biais lors de la réalisation d'études d'utilisabilité.
+
+9
+00:00:20,725 --> 00:00:23,160
+La première chose que vous pouvez faire pour surmonter les préjugés est d'
+
+10
+00:00:23,160 --> 00:00:26,220
+identifier et d'admettre vos propres biais.
+
+11
+00:00:26,220 --> 00:00:27,855
+Dans le cadre de notre travail,
+
+12
+00:00:27,855 --> 00:00:30,210
+les concepteurs UX formulent de nombreuses hypothèses,
+
+13
+00:00:30,210 --> 00:00:31,770
+mais nous les testons et
+
+14
+00:00:31,770 --> 00:00:34,290
+les révisons lorsque nous recevons de nouvelles informations.
+
+15
+00:00:34,290 --> 00:00:36,555
+En reconnaissant vos propres préjugés,
+
+16
+00:00:36,555 --> 00:00:39,120
+vous pouvez être plus objectif et remettre en question
+
+17
+00:00:39,120 --> 00:00:42,085
+vos hypothèses lorsque vous menez une étude d'utilisabilité.
+
+18
+00:00:42,085 --> 00:00:44,240
+Par exemple, imaginez que vous
+
+19
+00:00:44,240 --> 00:00:46,550
+concevez un site Web qui vend des sacs à main.
+
+20
+00:00:46,550 --> 00:00:48,275
+Avant de concevoir le site Web,
+
+21
+00:00:48,275 --> 00:00:48,890
+commençons par
+
+22
+00:00:48,890 --> 00:00:51,365
+une petite introspection ou une introspection.
+
+23
+00:00:51,365 --> 00:00:54,470
+Assurez-vous d'avoir une feuille de papier et un stylo à portée de main.
+
+24
+00:00:54,470 --> 00:00:56,915
+Mettez la vidéo en pause si vous devez vous procurer des fournitures.
+
+25
+00:00:56,915 --> 00:01:00,110
+Pensez aux sacs à main et répondez aux questions suivantes.
+
+26
+00:01:00,110 --> 00:01:01,700
+Nous vous donnerons dix secondes pour
+
+27
+00:01:01,700 --> 00:01:03,845
+écrire des idées pour chacun d'entre eux.
+
+28
+00:01:03,845 --> 00:01:06,720
+Qui utilise des sacs à main ?
+
+29
+00:01:15,770 --> 00:01:19,300
+Comment sont utilisés les sacs à main ?
+
+30
+00:01:28,120 --> 00:01:31,220
+Quelles autres pensées avez-vous quand
+
+31
+00:01:31,220 --> 00:01:34,440
+vous pensez au mot sacs à main ?
+
+32
+00:01:43,610 --> 00:01:46,785
+Passons en revue ce que vous avez écrit.
+
+33
+00:01:46,785 --> 00:01:48,150
+Lorsqu'on vous a posé la question
+
+34
+00:01:48,150 --> 00:01:49,670
+« Qui utilise des sacs à main », avez-vous cité
+
+35
+00:01:49,670 --> 00:01:52,040
+un certain groupe de personnes, comme les femmes ?
+
+36
+00:01:52,040 --> 00:01:55,120
+Avez-vous pensé que les hommes pouvaient également porter des sacs à main ?
+
+37
+00:01:55,120 --> 00:01:56,660
+Si vous avez principalement pensé aux
+
+38
+00:01:56,660 --> 00:01:58,550
+sacs à main utilisés par les femmes,
+
+39
+00:01:58,550 --> 00:02:00,200
+vous avez peut-être un biais selon lequel les hommes
+
+40
+00:02:00,200 --> 00:02:02,135
+ne sont pas intéressés par les sacs à main.
+
+41
+00:02:02,135 --> 00:02:04,010
+Dans certaines cultures, il est courant que les
+
+42
+00:02:04,010 --> 00:02:06,235
+hommes utilisent des sacs à main tous les jours.
+
+43
+00:02:06,235 --> 00:02:07,895
+Lorsqu'on vous a demandé
+
+44
+00:02:07,895 --> 00:02:09,455
+« Comment sont utilisés les sacs à main »,
+
+45
+00:02:09,455 --> 00:02:12,005
+avez-vous indiqué pour emporter du rouge à lèvres
+
+46
+00:02:12,005 --> 00:02:13,370
+, des clés ou un portefeuille ?
+
+47
+00:02:13,370 --> 00:02:15,035
+D'après ce que vous avez indiqué,
+
+48
+00:02:15,035 --> 00:02:16,310
+vous pouvez avoir un biais selon lequel
+
+49
+00:02:16,310 --> 00:02:18,665
+les sacs à main sont utilisés pour transporter certains articles.
+
+50
+00:02:18,665 --> 00:02:22,115
+Parfois, des sacs à main sont utilisés pour transporter des chiens ou votre déjeuner.
+
+51
+00:02:22,115 --> 00:02:24,245
+Connaître tous vos préjugés
+
+52
+00:02:24,245 --> 00:02:26,419
+demandera beaucoup de travail et de réflexion.
+
+53
+00:02:26,419 --> 00:02:28,805
+Cela peut même être difficile et inconfortable.
+
+54
+00:02:28,805 --> 00:02:31,400
+Cet exercice n'est qu'un exemple simple
+
+55
+00:02:31,400 --> 00:02:34,105
+pour vous faire réfléchir à vos préjugés.
+
+56
+00:02:34,105 --> 00:02:37,280
+Être conscient de vos propres préjugés peut vous aider à éviter de vous faire
+
+57
+00:02:37,280 --> 00:02:38,780
+une opinion avant d'
+
+58
+00:02:38,780 --> 00:02:40,640
+avoir obtenu les résultats de vos recherches.
+
+59
+00:02:40,640 --> 00:02:42,590
+Lorsque vous menez des études d'utilisabilité,
+
+60
+00:02:42,590 --> 00:02:44,450
+veillez à formuler les questions de manière
+
+61
+00:02:44,450 --> 00:02:47,030
+à permettre une diversité de réponses.
+
+62
+00:02:47,030 --> 00:02:50,360
+La prochaine chose que vous pouvez faire pour réduire les biais lors de la réalisation
+
+63
+00:02:50,360 --> 00:02:52,325
+d'études d'utilisabilité est de trouver
+
+64
+00:02:52,325 --> 00:02:55,150
+des participants parmi un échantillon représentatif.
+
+65
+00:02:55,150 --> 00:02:57,260
+Le petit groupe de participants
+
+66
+00:02:57,260 --> 00:02:59,330
+avec lequel vous menez votre étude d'utilisabilité
+
+67
+00:02:59,330 --> 00:03:01,630
+doit représenter votre groupe d'utilisateurs clé
+
+68
+00:03:01,630 --> 00:03:03,805
+ainsi que des groupes d'utilisateurs souvent marginalisés.
+
+69
+00:03:04,805 --> 00:03:07,765
+Ensuite, définissez au préalable les critères de recherche. Vous vous
+
+70
+00:03:07,765 --> 00:03:09,190
+souvenez quand vous avez créé
+
+71
+00:03:09,190 --> 00:03:10,930
+un plan pour votre étude d'utilisabilité ?
+
+72
+00:03:10,930 --> 00:03:13,090
+Certains des éléments clés étaient axés sur
+
+73
+00:03:13,090 --> 00:03:15,429
+les objectifs et les questions de recherche.
+
+74
+00:03:15,429 --> 00:03:17,590
+En établissant des objectifs de recherche avec
+
+75
+00:03:17,590 --> 00:03:20,095
+votre équipe avant le début de l'étude d'utilisabilité
+
+76
+00:03:20,095 --> 00:03:21,400
+, vous réduisez le risque que des
+
+77
+00:03:21,400 --> 00:03:24,640
+biais de conception vous mènent sur le mauvais chemin d'accès.
+
+78
+00:03:24,640 --> 00:03:28,290
+Formulez également les questions d'entretien de manière réfléchie.
+
+79
+00:03:28,290 --> 00:03:29,785
+Si nous demandons à un participant : «
+
+80
+00:03:29,785 --> 00:03:31,470
+Aimez-vous l'expérience du design ? » Il se
+
+81
+00:03:31,470 --> 00:03:33,970
+peut que nous n'obtenions pas toutes les informations dont nous avons besoin.
+
+82
+00:03:33,970 --> 00:03:35,410
+Répondez à des
+
+83
+00:03:35,410 --> 00:03:38,245
+questions ouvertes et non suggestives, comme « comment ça s'est passé ? »
+
+84
+00:03:38,245 --> 00:03:40,240
+« Quelle a été votre expérience »
+
+85
+00:03:40,240 --> 00:03:43,720
+ou « Qu'est-ce qui a fonctionné et qu'est-ce qui n'a pas fonctionné pour vous et pourquoi ? »
+
+86
+00:03:43,720 --> 00:03:46,100
+N'oubliez pas que l'objectif des études d'utilisabilité est
+
+87
+00:03:46,100 --> 00:03:48,710
+d'obtenir des commentaires honnêtes de la part des participants.
+
+88
+00:03:48,710 --> 00:03:50,600
+Ensuite, laissez les participants
+
+89
+00:03:50,600 --> 00:03:53,330
+s'exprimer pleinement et avec leurs propres mots.
+
+90
+00:03:53,330 --> 00:03:54,890
+Pendant l'étude d'utilisabilité
+
+91
+00:03:54,890 --> 00:03:56,480
+, assurez-vous de comprendre
+
+92
+00:03:56,480 --> 00:03:58,370
+exactement ce que les participants ressentent et pourquoi.
+
+93
+00:03:58,370 --> 00:03:59,870
+Comme nous en avons discuté plus tôt,
+
+94
+00:03:59,870 --> 00:04:02,975
+si vous avez besoin de plus de précisions sur ce que dit un participant,
+
+95
+00:04:02,975 --> 00:04:04,820
+posez une question complémentaire.
+
+96
+00:04:04,820 --> 00:04:07,925
+Enfin, faites attention à votre langage corporel.
+
+97
+00:04:07,925 --> 00:04:09,530
+Vous vous souvenez du biais d'amabilité ?
+
+98
+00:04:09,530 --> 00:04:11,920
+Beaucoup d'entre nous plaisent aux gens.
+
+99
+00:04:11,920 --> 00:04:14,180
+Si vous réagissez favorablement à quelque chose alors
+
+100
+00:04:14,180 --> 00:04:16,715
+que vous êtes le modérateur en hochant la tête ou en souriant,
+
+101
+00:04:16,715 --> 00:04:18,710
+cela peut encourager les participants à partager des
+
+102
+00:04:18,710 --> 00:04:21,560
+commentaires qui leur apporteront davantage de hochements de tête ou de sourires. Un
+
+103
+00:04:21,560 --> 00:04:23,600
+tel langage corporel peut biaiser
+
+104
+00:04:23,600 --> 00:04:26,125
+les commentaires des participants.
+
+105
+00:04:26,125 --> 00:04:29,810
+Identifier vos propres biais et la manière dont vos actions peuvent
+
+106
+00:04:29,810 --> 00:04:32,030
+influencer les participants est un long processus
+
+107
+00:04:32,030 --> 00:04:33,665
+qui demande beaucoup de pratique.
+
+108
+00:04:33,665 --> 00:04:36,080
+Vous avez découvert certains des biais les plus courants dans la
+
+109
+00:04:36,080 --> 00:04:39,760
+recherche UX et des stratégies efficaces pour les combattre.
+
+110
+00:04:39,760 --> 00:04:42,590
+Vous avez donc déjà pris un bon départ.
+
+111
+00:04:42,590 --> 00:04:44,600
+Prochainement, nous apprendrons à
+
+112
+00:04:44,600 --> 00:04:47,670
+prendre des notes lors d'une étude d'utilisabilité.

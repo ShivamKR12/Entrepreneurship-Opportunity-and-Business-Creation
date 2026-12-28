@@ -1,0 +1,1644 @@
+1
+00:00:00,460 --> 00:00:04,980
+In this lesson you're gonna learn the who,
+what, where, when and
+
+2
+00:00:04,980 --> 00:00:06,710
+how of how people work.
+
+3
+00:00:07,950 --> 00:00:09,380
+Why is this important?
+
+4
+00:00:09,380 --> 00:00:13,490
+This is important because we want
+to understand how people work and
+
+5
+00:00:13,490 --> 00:00:18,570
+the context in which they work, so
+that we can design meaningful experiences
+
+6
+00:00:18,570 --> 00:00:20,920
+that are accessible to
+the most number of people.
+
+7
+00:00:20,920 --> 00:00:25,100
+So there's a couple things to
+understand about understanding people.
+
+8
+00:00:25,100 --> 00:00:29,260
+One is they can work individually or
+they can work in groups.
+
+9
+00:00:29,260 --> 00:00:32,710
+And then a second is that they
+often do sequences of actions.
+
+10
+00:00:32,710 --> 00:00:36,910
+So they may be brushing their teeth and
+smiling at the same time.
+
+11
+00:00:36,910 --> 00:00:40,050
+They may be talking on the phone and
+writing at the same time.
+
+12
+00:00:40,050 --> 00:00:42,650
+All design experiences involve two things.
+
+13
+00:00:42,650 --> 00:00:47,380
+The first one is people and
+the second one is sequences of events.
+
+14
+00:00:47,380 --> 00:00:52,080
+Let me give you a case study to illustrate
+how designed experiences involve people
+
+15
+00:00:52,080 --> 00:00:53,220
+and sequences.
+
+16
+00:00:53,220 --> 00:00:55,690
+Consider the following case study.
+
+17
+00:00:55,690 --> 00:00:58,150
+This was based on a project
+on which I was working.
+
+18
+00:00:58,150 --> 00:01:02,470
+We're trying to redesign the refueling
+experience at the gasoline pump.
+
+19
+00:01:03,550 --> 00:01:08,640
+It's an experience that we do very often
+and we probably don't think a lot about.
+
+20
+00:01:08,640 --> 00:01:10,870
+And we actually probably
+don't enjoy that much.
+
+21
+00:01:10,870 --> 00:01:13,990
+That's precisely why we're trying
+to redesign the experience.
+
+22
+00:01:13,990 --> 00:01:16,520
+To understand how people pump gas,
+
+23
+00:01:16,520 --> 00:01:19,320
+we followed a technique
+called the ride along.
+
+24
+00:01:19,320 --> 00:01:23,830
+I sat in the back of Nick's car here,
+the camera in my hands and
+
+25
+00:01:23,830 --> 00:01:28,780
+observed all the activities he did
+to pump gas at the gas station.
+
+26
+00:01:28,780 --> 00:01:32,960
+But it wasn't just me and Nick, right next
+to me was his three month old daughter who
+
+27
+00:01:32,960 --> 00:01:35,560
+was getting a little fussy and
+wasn't quite sure if she was ready for
+
+28
+00:01:35,560 --> 00:01:36,080
+this errand.
+
+29
+00:01:37,670 --> 00:01:42,420
+So we got to the gas station and
+there Nick was pumping gas.
+
+30
+00:01:42,420 --> 00:01:44,880
+But he couldn't just pump gas and
+think about anything.
+
+31
+00:01:44,880 --> 00:01:48,768
+Simultaneously, he was trying to entertain
+his daughter who was getting more and
+
+32
+00:01:48,768 --> 00:01:49,396
+more fussy.
+
+33
+00:01:49,396 --> 00:01:53,369
+This is a great example about thinking
+about how people are often engaged with
+
+34
+00:01:53,369 --> 00:01:56,610
+each other while interacting
+with an experience.
+
+35
+00:01:56,610 --> 00:01:57,830
+So in the case of Nick,
+
+36
+00:01:57,830 --> 00:02:01,690
+he wasn't just pumping alone he was
+also trying to entertain his daughter.
+
+37
+00:02:01,690 --> 00:02:03,620
+While entertaining his daughter,
+
+38
+00:02:03,620 --> 00:02:07,190
+Nick had to go through a sequence
+of events while pumping gas.
+
+39
+00:02:07,190 --> 00:02:13,180
+He first had to turn off the car
+then he had to pay into the system.
+
+40
+00:02:13,180 --> 00:02:15,803
+He had to figure out did he
+want to use a credit card or
+
+41
+00:02:15,803 --> 00:02:18,796
+pay inside as the little sticky
+note on there instructed.
+
+42
+00:02:18,796 --> 00:02:21,820
+He would have to go inside if
+he wanted to pay with cash.
+
+43
+00:02:21,820 --> 00:02:27,130
+He then had to type in his
+zip code into the screen and
+
+44
+00:02:27,130 --> 00:02:29,370
+then he was able to start pumping gas.
+
+45
+00:02:29,370 --> 00:02:34,550
+Oh, but wait first, he dropped
+the lid to the gasoline container.
+
+46
+00:02:34,550 --> 00:02:36,710
+Haven't we all done that a million times?
+
+47
+00:02:36,710 --> 00:02:38,760
+But is it designed for that experience?
+
+48
+00:02:38,760 --> 00:02:39,880
+No.
+
+49
+00:02:39,880 --> 00:02:44,710
+So after he picks up the lid, he puts it
+back up and because he knows he's going to
+
+50
+00:02:44,710 --> 00:02:48,550
+be picking up his daughter shortly,
+he puts some hand sanitizer on his hands.
+
+51
+00:02:48,550 --> 00:02:50,670
+Again, notice the sequence of events.
+
+52
+00:02:50,670 --> 00:02:57,200
+So pumping gas is not as simple as paying
+and putting the gas pump into car for
+
+53
+00:02:57,200 --> 00:03:01,310
+Nick, there's a whole other series of
+events that happen simultaneously.
+
+54
+00:03:01,310 --> 00:03:06,480
+It was critical for us to understand all
+these bits and pieces to understand and
+
+55
+00:03:06,480 --> 00:03:10,179
+really think carefully how could we
+make this experience easier for Nick?
+
+56
+00:03:12,190 --> 00:03:15,630
+Here he is with his daughter,
+who finally at the end was done with it.
+
+57
+00:03:15,630 --> 00:03:19,350
+Now, Nick thought he was gonna go on and
+do grocery shopping and
+
+58
+00:03:19,350 --> 00:03:22,240
+do the dry cleaning but
+his daughter had had enough.
+
+59
+00:03:22,240 --> 00:03:23,730
+So that was the end of that errand.
+
+60
+00:03:23,730 --> 00:03:26,070
+It was a total of ten
+minutes of his time and
+
+61
+00:03:26,070 --> 00:03:27,820
+that was the work he got done on Saturday.
+
+62
+00:03:28,970 --> 00:03:29,470
+He drove away.
+
+63
+00:03:31,110 --> 00:03:33,040
+So what can we learn by this?
+
+64
+00:03:33,040 --> 00:03:36,140
+From looking at this and
+going on this ride along,
+
+65
+00:03:36,140 --> 00:03:40,960
+we can learn that it's not enough just to
+think about what it means to pump gas.
+
+66
+00:03:40,960 --> 00:03:43,630
+You often have to follow
+in people's footsteps and
+
+67
+00:03:43,630 --> 00:03:47,010
+see all the different processes and
+steps they go through and
+
+68
+00:03:47,010 --> 00:03:51,290
+the challenges they face in doing
+what seems like a very simple task.
+
+69
+00:03:52,370 --> 00:03:54,390
+We thought refueling gas was easy.
+
+70
+00:03:54,390 --> 00:03:56,350
+Not quite so for Nick.
+
+71
+00:03:56,350 --> 00:03:59,250
+So why do we do design research?
+
+72
+00:03:59,250 --> 00:04:00,580
+Well, let's think of it this way.
+
+73
+00:04:01,710 --> 00:04:03,330
+Here's a street in my town.
+
+74
+00:04:03,330 --> 00:04:04,690
+There's two banks on this town.
+
+75
+00:04:06,180 --> 00:04:09,210
+They both hold my money and
+will keep it securely.
+
+76
+00:04:09,210 --> 00:04:12,460
+But when I go into one bank,
+they remember my name and
+
+77
+00:04:12,460 --> 00:04:15,290
+they know how much I like to
+take out on a weekly basis.
+
+78
+00:04:15,290 --> 00:04:18,930
+Whether if I go to the other bank,
+they dont know who I am.
+
+79
+00:04:18,930 --> 00:04:22,600
+One bank provides me a meaningful
+experience where as the other one,
+
+80
+00:04:22,600 --> 00:04:25,400
+I am just another number.
+
+81
+00:04:25,400 --> 00:04:28,550
+Technically they both provide
+the same experience but
+
+82
+00:04:28,550 --> 00:04:30,430
+I prefer one over the other.
+
+83
+00:04:30,430 --> 00:04:33,370
+A second reason we do design
+research is because we want to make
+
+84
+00:04:33,370 --> 00:04:35,440
+experiences more accessible to everyone.
+
+85
+00:04:36,550 --> 00:04:37,660
+One of these banks
+
+86
+00:04:38,800 --> 00:04:43,340
+there's an automatic door that opens
+up when I'm going in with my stroller.
+
+87
+00:04:43,340 --> 00:04:46,640
+So I don't have to hold the door and
+navigate in.
+
+88
+00:04:46,640 --> 00:04:49,938
+The other bank,
+I always have to find somebody to help or
+
+89
+00:04:49,938 --> 00:04:52,824
+awkwardly open the door and
+try to move my way in.
+
+90
+00:04:52,824 --> 00:04:59,450
+Well one bank has made it easier for
+me to access its services than the other.
+
+91
+00:04:59,450 --> 00:05:03,030
+So the two reasons for doing design
+research, one is create more meaningful
+
+92
+00:05:03,030 --> 00:05:07,260
+experiences and second is to make
+them more accessible to more people.
+
+93
+00:05:07,260 --> 00:05:09,891
+Once you've decided you
+want to do design research,
+
+94
+00:05:09,891 --> 00:05:12,409
+the first important thing
+is to come up with a plan.
+
+95
+00:05:12,409 --> 00:05:15,594
+Now, I don't know about you but
+I like to just run out there and
+
+96
+00:05:15,594 --> 00:05:18,166
+see what's going on but
+I find if I get out there and
+
+97
+00:05:18,166 --> 00:05:21,310
+I'm not prepared with a list of
+questions I often miss a lot.
+
+98
+00:05:22,610 --> 00:05:26,740
+So I sit back down and I write down
+all the questions I possibly have.
+
+99
+00:05:26,740 --> 00:05:30,605
+Now, often when I start a project,
+I have a fair amount of information but
+
+100
+00:05:30,605 --> 00:05:33,360
+there's many questions I don't know.
+
+101
+00:05:33,360 --> 00:05:36,260
+So first you're gonna wanna
+generate a list of questions.
+
+102
+00:05:36,260 --> 00:05:40,209
+Remember how we started this lesson
+with a who, what, where, when and how?
+
+103
+00:05:40,209 --> 00:05:42,070
+You're going to wanna start
+with those questions.
+
+104
+00:05:43,600 --> 00:05:46,520
+Don't worry right now about being
+repetitive with your questions,
+
+105
+00:05:46,520 --> 00:05:48,030
+we can weed those out later.
+
+106
+00:05:48,030 --> 00:05:50,883
+Get them all down on paper.
+
+107
+00:05:50,883 --> 00:05:54,398
+The very first question you're
+gonna wanna start with is the who.
+
+108
+00:05:54,398 --> 00:05:56,900
+Who are the people involved?
+
+109
+00:05:56,900 --> 00:05:59,580
+There's a number of people
+involved in any one system,
+
+110
+00:05:59,580 --> 00:06:05,360
+as we learned from that initial case study
+of Nick refueling his car with gasoline.
+
+111
+00:06:05,360 --> 00:06:07,940
+When we think about the people involved,
+we wanna think about
+
+112
+00:06:07,940 --> 00:06:12,310
+both the people who are directly
+involved as well as indirectly involved.
+
+113
+00:06:12,310 --> 00:06:16,090
+Let's consider a case study from when
+I was working in the toy industry.
+
+114
+00:06:16,090 --> 00:06:19,660
+I was working on a toy for
+five to ten year old boys.
+
+115
+00:06:19,660 --> 00:06:22,899
+So we first started before
+we began our research,
+
+116
+00:06:22,899 --> 00:06:26,840
+we started thinking who are all
+the people involved in this?
+
+117
+00:06:26,840 --> 00:06:30,380
+Well at the center were kids.
+
+118
+00:06:30,380 --> 00:06:33,160
+Of course, who are kids connected to?
+
+119
+00:06:33,160 --> 00:06:34,400
+They're connected to parents.
+
+120
+00:06:36,000 --> 00:06:38,150
+Well kids don't like to play alone.
+
+121
+00:06:38,150 --> 00:06:39,650
+They often like to play with friends.
+
+122
+00:06:42,390 --> 00:06:44,816
+Who else could we be missing?
+
+123
+00:06:44,816 --> 00:06:47,710
+Kids interact with teachers everyday.
+
+124
+00:06:47,710 --> 00:06:49,700
+They might have something
+to say about this toy.
+
+125
+00:06:51,250 --> 00:06:53,550
+Oh, and
+of course the people who sell the toy.
+
+126
+00:06:53,550 --> 00:06:55,144
+Let's call them the store owners.
+
+127
+00:06:59,207 --> 00:07:00,920
+That's good for now.
+
+128
+00:07:00,920 --> 00:07:02,760
+Considering this group of people.
+
+129
+00:07:02,760 --> 00:07:07,410
+The next thing we wanna think about is
+what is the relationship between these?
+
+130
+00:07:07,410 --> 00:07:08,940
+Well let's see.
+
+131
+00:07:08,940 --> 00:07:11,528
+Parents often provide for kids.
+
+132
+00:07:13,357 --> 00:07:15,632
+Friends often play with kids.
+
+133
+00:07:17,848 --> 00:07:20,180
+Store owners want to sell to kids.
+
+134
+00:07:21,620 --> 00:07:25,260
+And teachers want, well to teach the kids.
+
+135
+00:07:25,260 --> 00:07:28,560
+Now that we understand the equal system
+of who might be involve in this and
+
+136
+00:07:28,560 --> 00:07:30,160
+the relationship between them.
+
+137
+00:07:30,160 --> 00:07:32,830
+We can start to create
+a set of research questions
+
+138
+00:07:32,830 --> 00:07:34,580
+testing out these
+different relationships and
+
+139
+00:07:34,580 --> 00:07:38,710
+understanding how they relate to the new
+experience that we're gonna design.
+
+140
+00:07:38,710 --> 00:07:40,850
+As we're preparing our
+research questions or
+
+141
+00:07:40,850 --> 00:07:43,480
+one I wanna think about each
+one of those stake holders so
+
+142
+00:07:43,480 --> 00:07:47,330
+we're gonna think, what are the kids
+needs, wants and desires?
+
+143
+00:07:47,330 --> 00:07:49,570
+What are the parents needs,
+wants and desires?
+
+144
+00:07:49,570 --> 00:07:53,230
+The teachers, the store owners,
+the toy manufacturers.
+
+145
+00:07:53,230 --> 00:07:55,240
+We're gonna wanna think
+through each of those.
+
+146
+00:07:55,240 --> 00:07:57,880
+If we just think about one
+stakeholder exclusively,
+
+147
+00:07:57,880 --> 00:07:59,941
+we may miss an opportunity for redesign.
+
+148
+00:07:59,941 --> 00:08:04,940
+And an opportunity to create meaning for
+the vast majority of the stakeholders.
+
+149
+00:08:04,940 --> 00:08:08,010
+After we've considered the relationship
+between the stakeholders,
+
+150
+00:08:08,010 --> 00:08:11,940
+we then wanna think take the deeper
+look at each individual stakeholder and
+
+151
+00:08:11,940 --> 00:08:15,150
+think about what are their needs,
+wants, and desires?
+
+152
+00:08:15,150 --> 00:08:19,820
+So when kids are playing with toys,
+what do they need and want to do?
+
+153
+00:08:19,820 --> 00:08:21,910
+What else could they be doing?
+
+154
+00:08:21,910 --> 00:08:25,810
+When parents see their kids playing
+with toys, what are they needing and
+
+155
+00:08:25,810 --> 00:08:27,260
+wanting to be doing?
+
+156
+00:08:27,260 --> 00:08:30,770
+Parents maybe wanting to make dinner
+while kids are playing with toys.
+
+157
+00:08:30,770 --> 00:08:34,250
+Is there a way to design a toy that
+satisfies both the needs of the parents
+
+158
+00:08:34,250 --> 00:08:35,560
+and the needs of the kids?
+
+159
+00:08:35,560 --> 00:08:38,780
+The next thing we'll wanna do is think
+about what are competitive products?
+
+160
+00:08:38,780 --> 00:08:43,730
+Competitive products are alternatives that
+the kids could be doing in this case,
+
+161
+00:08:43,730 --> 00:08:45,590
+if they weren't playing with the toy.
+
+162
+00:08:45,590 --> 00:08:50,230
+They could be reading a book, watching
+a movie, perhaps playing around outside.
+
+163
+00:08:50,230 --> 00:08:52,938
+Well I wanna think about what are all
+the other experiences that they
+
+164
+00:08:52,938 --> 00:08:53,611
+could be doing?
+
+165
+00:08:53,611 --> 00:08:58,460
+Again, to understand the context in
+which play occurs for these children.
+
+166
+00:08:58,460 --> 00:09:01,150
+Hopefully, this has given you
+some ideas about how to generate
+
+167
+00:09:01,150 --> 00:09:02,280
+a large list of question?
+
+168
+00:09:02,280 --> 00:09:08,010
+Next, what you will wanna do before
+you go into the research field is lay
+
+169
+00:09:08,010 --> 00:09:12,740
+out clearly what all your assumptions are
+about the group you're going to observe.
+
+170
+00:09:13,880 --> 00:09:15,800
+Why do we want to lay out assumptions?
+
+171
+00:09:15,800 --> 00:09:19,150
+We want to do this because if you're
+not clear with yourself about what your
+
+172
+00:09:19,150 --> 00:09:23,900
+assumptions are, you may fail to
+see something that's quite obvious.
+
+173
+00:09:23,900 --> 00:09:25,500
+Let me give you a case study.
+
+174
+00:09:25,500 --> 00:09:28,300
+This was a story that comes
+from when I was working
+
+175
+00:09:28,300 --> 00:09:32,370
+to redesign the interface of a train
+ticket purchasing application.
+
+176
+00:09:33,920 --> 00:09:37,560
+And my assumption was to get on
+the train you need to purchase a ticket.
+
+177
+00:09:38,710 --> 00:09:41,150
+Seems like a reasonable assumption for me.
+
+178
+00:09:41,150 --> 00:09:46,390
+Well I was trying to purchase
+the ticket but as I was trying
+
+179
+00:09:46,390 --> 00:09:51,240
+to purchase the ticket unsuccessfully mind
+you, the train was coming down the track.
+
+180
+00:09:51,240 --> 00:09:54,830
+Well I didn't have a lot of time, I
+wanted to get on the train and so I said,
+
+181
+00:09:54,830 --> 00:09:57,690
+well let's see what happens
+if I don't purchase a ticket.
+
+182
+00:09:57,690 --> 00:10:03,260
+So I jump on the train and I ride for
+a 40 minute ride up to the city.
+
+183
+00:10:03,260 --> 00:10:06,284
+And as I'm on the train I'm thinking,
+looking around,
+
+184
+00:10:06,284 --> 00:10:10,325
+seeing a bunch of signs that say if you
+don't have a ticket you will be fined.
+
+185
+00:10:10,325 --> 00:10:12,690
+I didn't have a ticket and
+nobody was fining me.
+
+186
+00:10:12,690 --> 00:10:14,130
+So I went up to the conductor and
+
+187
+00:10:14,130 --> 00:10:17,560
+I asked the conductor Sir,
+what happens if I don't have a ticket?
+
+188
+00:10:17,560 --> 00:10:21,239
+And he told me with a very serious face,
+you will be severely fined.
+
+189
+00:10:22,900 --> 00:10:27,170
+I thanked him for answering my question
+and went and took a seat back down.
+
+190
+00:10:27,170 --> 00:10:28,210
+Now, this was interesting to me.
+
+191
+00:10:28,210 --> 00:10:33,360
+He never asked me if I had a ticket which
+I didn't but I wasn't severely fined.
+
+192
+00:10:33,360 --> 00:10:36,280
+So clearly an assumption that I had and
+many others have,
+
+193
+00:10:36,280 --> 00:10:39,150
+is that you need a ticket
+to ride this train.
+
+194
+00:10:39,150 --> 00:10:42,860
+Well, I wasn't able to work the machine
+in time, so I rode the train anyway.
+
+195
+00:10:44,850 --> 00:10:48,590
+That's something that I couldn't have
+learned without actually having gone out.
+
+196
+00:10:48,590 --> 00:10:51,670
+I would have always assumed that you
+needed a ticket to ride the train.
+
+197
+00:10:51,670 --> 00:10:56,240
+Now that you have your research questions
+set, it's time to pick the research method
+
+198
+00:10:56,240 --> 00:11:00,030
+that will fit best with
+the question you need to answer.
+
+199
+00:11:00,030 --> 00:11:02,510
+This is a very exciting part for me.
+
+200
+00:11:02,510 --> 00:11:05,480
+There's hundreds of research
+methods that you could choose from.
+
+201
+00:11:05,480 --> 00:11:08,084
+Today in this lesson,
+I'm just gonna cover three.
+
+202
+00:11:08,084 --> 00:11:10,996
+I'm gonna start with the one that
+I like to do at the start of
+
+203
+00:11:10,996 --> 00:11:12,710
+every research project.
+
+204
+00:11:12,710 --> 00:11:14,540
+It's called safari.
+
+205
+00:11:14,540 --> 00:11:17,430
+The reason it's called
+safari is it's meant to
+
+206
+00:11:17,430 --> 00:11:20,770
+suggest that you're going to an exotic
+place that you've never been before.
+
+207
+00:11:21,790 --> 00:11:24,830
+Well, here's an example of
+a safari I wanna share with you.
+
+208
+00:11:24,830 --> 00:11:26,969
+Perhaps some of you have
+gone on this safari before.
+
+209
+00:11:28,580 --> 00:11:33,130
+This is my safari to go get a cup of
+coffee at the McDonald's drive-thru.
+
+210
+00:11:33,130 --> 00:11:37,510
+When I started the safari I wanted to
+approach it as if I had never been
+
+211
+00:11:37,510 --> 00:11:40,770
+to a McDonald's before and
+never ordered a coffee.
+
+212
+00:11:40,770 --> 00:11:44,430
+So the very first thing I had to do
+is figure out where the store was.
+
+213
+00:11:44,430 --> 00:11:48,090
+I was able to identify it
+by these golden arches.
+
+214
+00:11:48,090 --> 00:11:50,390
+And the sign that said Drive-Thru.
+
+215
+00:11:50,390 --> 00:11:54,120
+I pulled my car over to the side of
+the road and I approached the driveway.
+
+216
+00:11:55,120 --> 00:11:58,646
+As I approached I saw
+a menu in front of me.
+
+217
+00:11:58,646 --> 00:12:02,650
+It was quite confusing to a person
+who had never seen it before.
+
+218
+00:12:02,650 --> 00:12:05,750
+Again, I was trying to imagine what
+if I had never seen this before.
+
+219
+00:12:05,750 --> 00:12:08,500
+So many options and
+all I wanted was a simple coffee.
+
+220
+00:12:09,880 --> 00:12:12,750
+There was also a glare you
+will notice on the screen so
+
+221
+00:12:12,750 --> 00:12:16,670
+it made it especially hard to
+see what all my options were.
+
+222
+00:12:16,670 --> 00:12:20,680
+Next, I saw a prepare to order
+sign I think pulled forward and
+
+223
+00:12:20,680 --> 00:12:25,030
+I saw a small box that said confirm order.
+
+224
+00:12:25,030 --> 00:12:29,570
+A very garbled box game out of the box,
+I think she said what's your order?
+
+225
+00:12:30,870 --> 00:12:34,300
+Guessing that is what she said,
+I said, a coffee, please.
+
+226
+00:12:34,300 --> 00:12:36,270
+She offered me a small or a large.
+
+227
+00:12:36,270 --> 00:12:37,910
+I responded with a large and
+
+228
+00:12:37,910 --> 00:12:41,890
+then I believe she told me it would
+cost $1.35, but I wasn't quite sure.
+
+229
+00:12:43,120 --> 00:12:45,400
+So I pulled around the corner, and
+
+230
+00:12:45,400 --> 00:12:48,060
+at this point I had to wait
+behind a couple of cars.
+
+231
+00:12:48,060 --> 00:12:51,200
+I hadn't anticipated that I would have had
+to wait cuz I didn't see the cars ahead of
+
+232
+00:12:51,200 --> 00:12:51,950
+me before hand.
+
+233
+00:12:52,980 --> 00:12:53,990
+As I was waiting,
+
+234
+00:12:53,990 --> 00:12:57,720
+I searched through my coin purse to find
+what I thought was the amount that I owed.
+
+235
+00:12:59,360 --> 00:13:01,623
+I pulled up to the sign, I paid.
+
+236
+00:13:01,623 --> 00:13:04,697
+Lifting up the money with
+the coins falling out of my hand,
+
+237
+00:13:04,697 --> 00:13:07,480
+to the window that was
+about a food above me.
+
+238
+00:13:07,480 --> 00:13:10,620
+The woman caught the coins just
+before they fell out of my hand.
+
+239
+00:13:10,620 --> 00:13:15,866
+And in exchange, she handed me
+a scalding hot coffee with sugar and
+
+240
+00:13:15,866 --> 00:13:21,222
+milk and a mix stick precariously
+perched on top I pulled that down.
+
+241
+00:13:21,222 --> 00:13:25,000
+As I'm pulling this down she said,
+thank you, encouraging me to move on.
+
+242
+00:13:27,110 --> 00:13:30,960
+Very carefully, I put the hot
+coffee into my drink container,
+
+243
+00:13:30,960 --> 00:13:32,409
+restarted my car and moved forward.
+
+244
+00:13:33,550 --> 00:13:36,080
+That's a service safari to McDonald's.
+
+245
+00:13:36,080 --> 00:13:39,050
+Again, something we think
+of as pretty simple but
+
+246
+00:13:39,050 --> 00:13:43,950
+when I went through each step and broke
+it down it was quite complex to navigate.
+
+247
+00:13:43,950 --> 00:13:48,580
+After I've done a safari which helps me
+just understand the basic lay of the land
+
+248
+00:13:48,580 --> 00:13:52,790
+I then often transition to a research
+technique called observations.
+
+249
+00:13:52,790 --> 00:13:57,480
+Observations are about looking all
+around you and really immersing
+
+250
+00:13:57,480 --> 00:14:00,680
+yourself in an environment and
+seeing how different people interact.
+
+251
+00:14:02,360 --> 00:14:05,970
+When you arrive for an observation if
+its a formal observation you'll wanna
+
+252
+00:14:05,970 --> 00:14:08,930
+introduce yourself and
+explain to people why you're there.
+
+253
+00:14:08,930 --> 00:14:13,360
+Be very clear to explain that you're there
+to watch how people are engaging you're
+
+254
+00:14:13,360 --> 00:14:15,170
+not evaluating them but
+
+255
+00:14:15,170 --> 00:14:17,529
+merely understanding how to
+make the experience better.
+
+256
+00:14:18,710 --> 00:14:22,220
+Let me illustrate the observation
+technique from a recent
+
+257
+00:14:22,220 --> 00:14:24,250
+project I did with a supermarket.
+
+258
+00:14:24,250 --> 00:14:27,260
+We were trying to make
+the checkout experience easier.
+
+259
+00:14:28,470 --> 00:14:31,590
+Here I am sitting at the end
+of the supermarket aisle for
+
+260
+00:14:31,590 --> 00:14:34,270
+hours watching people come through.
+
+261
+00:14:34,270 --> 00:14:38,230
+Now you may say to yourself, what
+could you possibly have seen in hours.
+
+262
+00:14:38,230 --> 00:14:39,950
+Fascinating things.
+
+263
+00:14:39,950 --> 00:14:43,520
+I learned that certain people are offered
+help out with their groceries and
+
+264
+00:14:43,520 --> 00:14:45,060
+certain people are not.
+
+265
+00:14:45,060 --> 00:14:49,860
+Some people like to talk with the grocers,
+other prefer not to talk with them.
+
+266
+00:14:49,860 --> 00:14:53,900
+I learned that some people like to
+push multiple shopping carts out and
+
+267
+00:14:53,900 --> 00:14:55,670
+others prefer not to.
+
+268
+00:14:55,670 --> 00:15:00,290
+So multiple observations without having
+been there, I couldn't have observed.
+
+269
+00:15:00,290 --> 00:15:01,220
+While in the grocery store,
+
+270
+00:15:01,220 --> 00:15:04,290
+I had a certain set of questions
+that I wanted to be sure to ask.
+
+271
+00:15:04,290 --> 00:15:08,320
+I wanted to be sure to know,
+who are all the stakeholders?
+
+272
+00:15:08,320 --> 00:15:12,940
+What is the language that's used
+between the service provider and
+
+273
+00:15:12,940 --> 00:15:14,190
+the person purchasing their gift?
+
+274
+00:15:15,190 --> 00:15:18,200
+When does the interaction
+really succeed and go well?
+
+275
+00:15:18,200 --> 00:15:19,950
+And when does it fail?
+
+276
+00:15:19,950 --> 00:15:23,380
+It often failed,
+I observed when the service provider,
+
+277
+00:15:23,380 --> 00:15:27,630
+the checkout counter person, offered
+more services than the person wanted.
+
+278
+00:15:27,630 --> 00:15:30,950
+Another question I asked was how
+did they position their bodies?
+
+279
+00:15:30,950 --> 00:15:32,441
+How did they position their hands?
+
+280
+00:15:32,441 --> 00:15:35,660
+[COUGH] There's a lot to manage
+when you're going grocery shopping.
+
+281
+00:15:35,660 --> 00:15:38,388
+I wanted to understand how did
+they manage the groceries,
+
+282
+00:15:38,388 --> 00:15:40,849
+the shopping cart while
+working with the keyboard.
+
+283
+00:15:43,978 --> 00:15:48,752
+Also during the observation I was
+careful to do something that I call 360
+
+284
+00:15:48,752 --> 00:15:50,290
+degree observations.
+
+285
+00:15:50,290 --> 00:15:54,380
+So while that initial photo I showed you
+was taken from the checkout counter,
+
+286
+00:15:54,380 --> 00:15:58,209
+I made sure to move all around the store,
+to get photos from all different angles.
+
+287
+00:15:59,630 --> 00:16:04,890
+When you're doing an observation you wanna
+be sure to do what I call 360 degree
+
+288
+00:16:04,890 --> 00:16:07,560
+observations, that is
+taking photographs and
+
+289
+00:16:07,560 --> 00:16:10,440
+making observations from
+every possible angle.
+
+290
+00:16:10,440 --> 00:16:12,500
+Don't be afraid to ask for
+
+291
+00:16:12,500 --> 00:16:17,100
+permission to go in the back room to
+see how the shelves are stocked or
+
+292
+00:16:17,100 --> 00:16:22,720
+to go where the groceries
+come into the supermarket.
+
+293
+00:16:22,720 --> 00:16:26,930
+It's important to see all parts of the
+system, to understand how they interact.
+
+294
+00:16:28,150 --> 00:16:31,790
+The next thing you wanna be sure to do
+when you're doing observations is look for
+
+295
+00:16:31,790 --> 00:16:33,210
+workarounds.
+
+296
+00:16:33,210 --> 00:16:35,040
+I love workarounds.
+
+297
+00:16:35,040 --> 00:16:39,600
+Work arounds to me are clever
+ways that average people
+
+298
+00:16:39,600 --> 00:16:44,340
+use to over come some of the failures that
+we as designers make in the products.
+
+299
+00:16:45,350 --> 00:16:49,090
+On the far left here, you'll see a girl
+who didn't have a hair rubber band and
+
+300
+00:16:49,090 --> 00:16:52,370
+instead of a hair rubber band she stuck
+a pencil in her hair to keep it up and
+
+301
+00:16:52,370 --> 00:16:52,920
+out of her face.
+
+302
+00:16:53,930 --> 00:16:58,630
+The next picture is of a woman I
+observed at church last Sunday.
+
+303
+00:16:58,630 --> 00:17:00,108
+So didn't have a place to put her jacket.
+
+304
+00:17:00,108 --> 00:17:03,927
+It was a hot day, and so she put it
+over the back of her wheelchair.
+
+305
+00:17:03,927 --> 00:17:06,868
+So as to keep her coat
+from not wrinkling and
+
+306
+00:17:06,868 --> 00:17:10,226
+her lap from not getting
+too hot from the jacket.
+
+307
+00:17:10,226 --> 00:17:13,156
+This was not the intended design
+of the wheelchair design, but yet
+
+308
+00:17:13,156 --> 00:17:15,290
+it worked very well for her.
+
+309
+00:17:15,290 --> 00:17:17,780
+The last one is an interesting one.
+
+310
+00:17:17,780 --> 00:17:21,290
+With the proliferation of smart phones,
+so much is going digital.
+
+311
+00:17:21,290 --> 00:17:25,470
+And yet I find that people struggle
+often to create quick notes
+
+312
+00:17:25,470 --> 00:17:26,990
+of things they need to remember.
+
+313
+00:17:26,990 --> 00:17:29,640
+Here's a case where a person
+put a piece of sticky tape
+
+314
+00:17:29,640 --> 00:17:31,240
+on the outside of their phone case.
+
+315
+00:17:31,240 --> 00:17:33,580
+And wrote a note of something
+they'd like to remember,
+
+316
+00:17:33,580 --> 00:17:36,810
+rather than taking the time to
+digitally enter it into their phone.
+
+317
+00:17:36,810 --> 00:17:40,620
+Also, while doing observations, you're
+gonna really wanna look at body language.
+
+318
+00:17:40,620 --> 00:17:44,080
+Sometimes people will be saying
+one thing but feeling another.
+
+319
+00:17:44,080 --> 00:17:47,520
+So for example,
+when I do this do I look happy?
+
+320
+00:17:47,520 --> 00:17:49,660
+No, I'm frustrated, I'm angry.
+
+321
+00:17:49,660 --> 00:17:52,310
+When I do this, am I happy?
+
+322
+00:17:52,310 --> 00:17:53,240
+Yeah.
+
+323
+00:17:53,240 --> 00:17:55,230
+People's hunched shoulders.
+
+324
+00:17:55,230 --> 00:17:56,940
+Often means they're not happy.
+
+325
+00:17:56,940 --> 00:18:00,610
+Crossed arms, usually closed minded,
+not open minded.
+
+326
+00:18:00,610 --> 00:18:04,456
+So while you may see one person with
+their arms closed and saying yes,
+
+327
+00:18:04,456 --> 00:18:09,120
+I wanna hear your ideas, you wanna trust
+your instincts in reading body language.
+
+328
+00:18:09,120 --> 00:18:11,260
+That's often what people are feeling.
+
+329
+00:18:11,260 --> 00:18:13,880
+Lastly, you're gonna wanna look for
+triggers for behavior.
+
+330
+00:18:13,880 --> 00:18:15,190
+So this is to say,
+
+331
+00:18:15,190 --> 00:18:18,810
+what are the things that cue people
+to do things a little differently.
+
+332
+00:18:18,810 --> 00:18:21,910
+An obvious trigger that we've
+all experienced is a fire alarm.
+
+333
+00:18:21,910 --> 00:18:23,450
+A fire alarm goes off.
+
+334
+00:18:23,450 --> 00:18:26,090
+People often get up and
+leave the building.
+
+335
+00:18:26,090 --> 00:18:27,920
+That's a very obvious trigger.
+
+336
+00:18:27,920 --> 00:18:29,990
+A lot more triggers are even more subtle.
+
+337
+00:18:29,990 --> 00:18:33,090
+When somebody enters the room,
+do people stand up?
+
+338
+00:18:33,090 --> 00:18:35,580
+Do they stand up for
+everybody that enters the room?
+
+339
+00:18:35,580 --> 00:18:39,090
+What are the subtle triggers that
+evoke a different behavior for people.
+
+340
+00:18:39,090 --> 00:18:42,090
+Last you may ask,
+what if I don't see anything?
+
+341
+00:18:42,090 --> 00:18:45,690
+Well, I'm gonna encourage you
+to take a new perspective.
+
+342
+00:18:45,690 --> 00:18:50,046
+So when you're done watching this video,
+here's what I'd like you to do,
+
+343
+00:18:50,046 --> 00:18:51,966
+get down on your knees like this.
+
+344
+00:18:51,966 --> 00:18:54,060
+Pretend you're a five year old.
+
+345
+00:18:54,060 --> 00:18:57,050
+Look at the world around you,
+what do you see differently?
+
+346
+00:18:57,050 --> 00:18:59,290
+Some things are easier to reach,
+right in front of you.
+
+347
+00:18:59,290 --> 00:19:00,520
+Other things are harder.
+
+348
+00:19:00,520 --> 00:19:01,860
+You see the world in a whole new way.
+
+349
+00:19:03,810 --> 00:19:07,050
+So if you're ever feeling like you're
+not seeing something interesting,
+
+350
+00:19:07,050 --> 00:19:08,500
+take a new perspective.
+
+351
+00:19:08,500 --> 00:19:09,720
+I guarantee you'll see something.

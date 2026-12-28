@@ -1,0 +1,747 @@
+1
+00:00:00,000 --> 00:00:02,475
+Vad är en efterfråganhypotes?
+
+2
+00:00:02,475 --> 00:00:03,540
+Var passar det in i
+
+3
+00:00:03,540 --> 00:00:06,195
+denna större bild av att driva en pipeline med
+
+4
+00:00:06,195 --> 00:00:09,180
+hypotesdriven utveckling? Hur
+
+5
+00:00:09,180 --> 00:00:10,650
+förbättrar detta arbete hälsan
+
+6
+00:00:10,650 --> 00:00:12,255
+hos din pipeline och dina resultat?
+
+7
+00:00:12,255 --> 00:00:14,970
+Låt oss ta en titt på det. Nu, om du bara kommer iväg,
+
+8
+00:00:14,970 --> 00:00:16,050
+om du gör specialiseringen,
+
+9
+00:00:16,050 --> 00:00:17,460
+kommer du bara från den
+
+10
+00:00:17,460 --> 00:00:18,870
+hypotesdrivna utvecklingskursen,
+
+11
+00:00:18,870 --> 00:00:20,130
+detta kommer att bli lite granskning,
+
+12
+00:00:20,130 --> 00:00:21,180
+men då kommer vi att gå in på några
+
+13
+00:00:21,180 --> 00:00:22,440
+fina nya exempel och
+
+14
+00:00:22,440 --> 00:00:25,455
+lite djupare förklaring av praxis.
+
+15
+00:00:25,455 --> 00:00:28,710
+Vi har vår produktpipeline.
+
+16
+00:00:28,710 --> 00:00:30,330
+Vi är inom detta område av
+
+17
+00:00:30,330 --> 00:00:32,960
+kontinuerlig design, och vi frågar,
+
+18
+00:00:32,960 --> 00:00:34,790
+hur kan vi förbättra den del av
+
+19
+00:00:34,790 --> 00:00:36,830
+funktioner som vi släpper som är värdefulla för användaren, den
+
+20
+00:00:36,830 --> 00:00:38,630
+havsnivån av engagemang vid
+
+21
+00:00:38,630 --> 00:00:40,880
+eller över vårt mål, vår avsikt?
+
+22
+00:00:40,880 --> 00:00:42,950
+Ofta, istället för att gå igenom
+
+23
+00:00:42,950 --> 00:00:44,060
+hela denna pipeline och bygga
+
+24
+00:00:44,060 --> 00:00:45,335
+mycket saker och släppa det,
+
+25
+00:00:45,335 --> 00:00:47,030
+försöker vi ta reda på hur vi kan
+
+26
+00:00:47,030 --> 00:00:49,280
+kortsluta detta för att minimera avfallet.
+
+27
+00:00:49,280 --> 00:00:51,035
+Det är vad vi är ute efter med att
+
+28
+00:00:51,035 --> 00:00:53,480
+testa efterfråganhypotesen och arbetet kring
+
+29
+00:00:53,480 --> 00:00:56,180
+detta kommer från en bok av Eric Ries som heter
+
+30
+00:00:56,180 --> 00:00:59,360
+Lean Startup och nu många andra utövare också,
+
+31
+00:00:59,360 --> 00:01:01,220
+det har verkligen förändrat hur
+
+32
+00:01:01,220 --> 00:01:03,425
+vi gör innovation, gör startups.
+
+33
+00:01:03,425 --> 00:01:05,290
+Går in lite mer i detalj här.
+
+34
+00:01:05,290 --> 00:01:07,580
+Tanken är att vi redan
+
+35
+00:01:09,950 --> 00:01:11,490
+innan har testat och definierat en rätt problemhypotes.
+
+36
+00:01:11,490 --> 00:01:13,670
+Vi har en mycket specifik användare i åtanke som vi kan
+
+37
+00:01:13,670 --> 00:01:16,040
+screena efter med en screeningfråga som Trent,
+
+38
+00:01:16,040 --> 00:01:19,820
+teknikern, och vi har ett jobb som ska göras hypotes,
+
+39
+00:01:19,820 --> 00:01:22,445
+en bild av vad som finns på Trent A-listan,
+
+40
+00:01:22,445 --> 00:01:24,530
+och var är spänningen mellan
+
+41
+00:01:24,530 --> 00:01:26,540
+hans befintliga jobb som ska göras som är viktiga för
+
+42
+00:01:26,540 --> 00:01:28,490
+honom och de nuvarande alternativen,
+
+43
+00:01:28,490 --> 00:01:30,275
+vilket är något som vi kan fastställa
+
+44
+00:01:30,275 --> 00:01:32,240
+med kvalitativa intervjuer,
+
+45
+00:01:32,240 --> 00:01:33,980
+men där vi ställde icke-ledande frågor
+
+46
+00:01:33,980 --> 00:01:36,175
+och vi ser vad vi tenderar att göra höra.
+
+47
+00:01:36,175 --> 00:01:39,470
+Här övergick vi till denna idé om efterfrågestning.
+
+48
+00:01:39,470 --> 00:01:41,000
+Vi frågar, har vi
+
+49
+00:01:41,000 --> 00:01:43,730
+ett förslag som är bättre nog än
+
+50
+00:01:43,730 --> 00:01:45,530
+de nuvarande alternativen för att göra det
+
+51
+00:01:45,530 --> 00:01:47,180
+här jobbet där vi
+
+52
+00:01:47,180 --> 00:01:48,560
+kommer att få handling från användarens sida.
+
+53
+00:01:48,560 --> 00:01:49,910
+Och det fantastiska med Lean Startup
+
+54
+00:01:49,910 --> 00:01:51,260
+eftersom det ger oss några sätt att göra
+
+55
+00:01:51,260 --> 00:01:52,745
+det utan att gå igenom
+
+56
+00:01:52,745 --> 00:01:54,725
+och bygga en helt stor hel produkt.
+
+57
+00:01:54,725 --> 00:01:56,945
+Nu, ett sätt att titta på detta,
+
+58
+00:01:56,945 --> 00:01:58,420
+som jag tycker är användbart,
+
+59
+00:01:58,420 --> 00:02:00,855
+är med BJ Foggs Curve.
+
+60
+00:02:00,855 --> 00:02:04,080
+BJ Fogg är fakultetsmedlem vid Stanford Business School,
+
+61
+00:02:04,080 --> 00:02:06,140
+och han har den här kurvan som
+
+62
+00:02:06,140 --> 00:02:08,540
+i princip säger att det finns ett samband mellan
+
+63
+00:02:08,540 --> 00:02:13,010
+motivation eller verkligen inramning av den som efterfrågan och förmåga,
+
+64
+00:02:13,010 --> 00:02:14,720
+vilket är precis motsatsen till användbarhet.
+
+65
+00:02:14,720 --> 00:02:16,475
+Förmåga är hur lätt är något,
+
+66
+00:02:16,475 --> 00:02:19,670
+användbarhet på en kurva är hur svårt är det?
+
+67
+00:02:19,670 --> 00:02:20,975
+Föreställ dig en punkt här uppe.
+
+68
+00:02:20,975 --> 00:02:23,360
+Detta är ett botemedel mot cancer,
+
+69
+00:02:23,360 --> 00:02:24,500
+mycket svårt att hantera,
+
+70
+00:02:24,500 --> 00:02:26,515
+men du är mycket motiverad att få det,
+
+71
+00:02:26,515 --> 00:02:28,170
+och det här är en tuggummi,
+
+72
+00:02:28,170 --> 00:02:30,275
+och vad detta säger oss är att
+
+73
+00:02:30,275 --> 00:02:33,080
+dessa två saker är inbördes relaterade, men de är olika.
+
+74
+00:02:33,080 --> 00:02:35,510
+Det som är användbart med det är att
+
+75
+00:02:35,510 --> 00:02:38,030
+tänka på hur vi skiljer ut dessa saker så att
+
+76
+00:02:38,030 --> 00:02:40,670
+vi inte förvirrar problemet samtidigt som vi erkänner
+
+77
+00:02:40,670 --> 00:02:42,230
+att när vi ser ut i
+
+78
+00:02:42,230 --> 00:02:44,150
+naturen och vår analysfältanalys,
+
+79
+00:02:44,150 --> 00:02:45,950
+låt oss säga att användare gör eller inte gör något.
+
+80
+00:02:45,950 --> 00:02:47,630
+Det kommer att vara en kombination av
+
+81
+00:02:47,630 --> 00:02:49,890
+efterfrågan eller motivation och förmåga.
+
+82
+00:02:49,890 --> 00:02:51,635
+Men i praktiken kommer jag att säga att
+
+83
+00:02:51,635 --> 00:02:54,485
+lag tenderar att testas här och över test här,
+
+84
+00:02:54,485 --> 00:02:56,450
+det är de praktiska resultaten.
+
+85
+00:02:56,450 --> 00:02:59,195
+Med efterfrågestning på detta sätt
+
+86
+00:02:59,195 --> 00:03:00,620
+säger vi i princip,
+
+87
+00:03:00,620 --> 00:03:02,525
+okej, vi har en idé som är en,
+
+88
+00:03:02,525 --> 00:03:07,380
+i vårt fall är det en validerad problemhypotes,
+
+89
+00:03:07,380 --> 00:03:09,200
+och vi har en efterfråganhypotes
+
+90
+00:03:09,200 --> 00:03:10,590
+som bara är i enkla termer
+
+91
+00:03:10,590 --> 00:03:13,610
+av om vi erbjuder
+
+92
+00:03:13,610 --> 00:03:16,175
+den här appen till Trent, teknikern, låt oss säga, då kommer han att
+
+93
+00:03:16,175 --> 00:03:18,840
+använda den och använda den för att beställa de flesta av sina delar.
+
+94
+00:03:22,415 --> 00:03:24,275
+Det är så enkelt, men bara att förklara den avsikten
+
+95
+00:03:24,275 --> 00:03:26,605
+i det testbara forumet kommer att ta dig
+
+96
+00:03:26,605 --> 00:03:28,835
+långt mot denna praxis,
+
+97
+00:03:28,835 --> 00:03:30,860
+och då är detta den intressanta delen,
+
+98
+00:03:30,860 --> 00:03:32,180
+MVP: s minsta livskraftiga
+
+99
+00:03:32,180 --> 00:03:33,770
+produkt som du kanske har hört talas om,
+
+100
+00:03:33,770 --> 00:03:36,185
+och är tanken är att det är ett fordon för att testa efterfrågan, inte 1.0.
+
+101
+00:03:36,185 --> 00:03:38,560
+Det är en stor skillnad. [ohörbart] är en sak.
+
+102
+00:03:38,560 --> 00:03:40,910
+1.0 och MVP är inte samma sak på
+
+103
+00:03:40,910 --> 00:03:42,020
+ett sätt som de är motsatser eftersom
+
+104
+00:03:42,020 --> 00:03:43,310
+hela idén med en MVP är,
+
+105
+00:03:43,310 --> 00:03:45,830
+hur testar vi efterfrågan och validerar eller
+
+106
+00:03:45,830 --> 00:03:48,470
+ogiltigförklarar den utan att bygga en massa programvara.
+
+107
+00:03:48,470 --> 00:03:50,570
+Det är verkligen praxis,
+
+108
+00:03:50,570 --> 00:03:52,735
+god praxis som vi är ute efter med detta.
+
+109
+00:03:52,735 --> 00:03:55,880
+Här är några arketyper av dessa MVP: er.
+
+110
+00:03:55,880 --> 00:03:58,130
+Det här är inte alla typer av MVP: er de är,
+
+111
+00:03:58,130 --> 00:03:59,675
+och om du använder andra termer
+
+112
+00:03:59,675 --> 00:04:01,625
+för något som låter liknande är det bra.
+
+113
+00:04:01,625 --> 00:04:02,990
+Ord är felaktiga instrument,
+
+114
+00:04:02,990 --> 00:04:05,700
+men det är värt att göra.
+
+115
+00:04:05,700 --> 00:04:08,145
+Röktester är din klassiska MVP.
+
+116
+00:04:08,145 --> 00:04:09,330
+Om vi funderar på att göra
+
+117
+00:04:09,330 --> 00:04:13,095
+en biltvätt i appkastning, Kalifornien,
+
+118
+00:04:13,095 --> 00:04:16,100
+kan vi köra annonser för användare
+
+119
+00:04:16,100 --> 00:04:17,585
+som söker efter biltvätt i det området
+
+120
+00:04:17,585 --> 00:04:19,260
+och se om folk klickar igenom på vår biltvätt,
+
+121
+00:04:19,260 --> 00:04:21,185
+och det gör att vi kan testa
+
+122
+00:04:21,185 --> 00:04:23,520
+om de letar efter ett alternativ eller inte.
+
+123
+00:04:23,520 --> 00:04:25,910
+Det ger oss ganska bra handlingsbara bevis
+
+124
+00:04:25,910 --> 00:04:27,235
+att ta till nästa steg.
+
+125
+00:04:27,235 --> 00:04:30,050
+Jag skulle säga att slutsatsvärdet där är ganska högt.
+
+126
+00:04:30,050 --> 00:04:31,490
+Observationsdjupet
+
+127
+00:04:31,490 --> 00:04:32,935
+är dock ganska lågt.
+
+128
+00:04:32,935 --> 00:04:34,210
+Varför klickade någon på det?
+
+129
+00:04:34,210 --> 00:04:35,530
+Varför klickade inte någon på det?
+
+130
+00:04:35,530 --> 00:04:36,730
+Vet verkligen inte mycket om.
+
+131
+00:04:36,730 --> 00:04:39,040
+Vi vet väldigt lite om den användaren.
+
+132
+00:04:39,040 --> 00:04:40,390
+Det finns någon där ute på internet.
+
+133
+00:04:40,390 --> 00:04:41,935
+Vi vet inte riktigt mycket.
+
+134
+00:04:41,935 --> 00:04:45,780
+Detta nästa mönster ger oss mycket fler observationer.
+
+135
+00:04:45,780 --> 00:04:47,840
+Det är här vi kan skapa användarupplevelsen.
+
+136
+00:04:47,840 --> 00:04:49,340
+På HVAC in a Hurry,
+
+137
+00:04:49,340 --> 00:04:50,915
+detta skulle vara något som att
+
+138
+00:04:50,915 --> 00:04:52,460
+följa teknikerna runt
+
+139
+00:04:52,460 --> 00:04:53,600
+med en mobiltelefon och bara säga,
+
+140
+00:04:53,600 --> 00:04:55,115
+Hej, om du behöver en del beställd,
+
+141
+00:04:55,115 --> 00:04:58,020
+Jag går bara ur vägen och hanterar det åt dig.
+
+142
+00:04:58,020 --> 00:04:59,720
+Få dig svaret, få dig beställningen klar,
+
+143
+00:04:59,720 --> 00:05:01,955
+och vi ser bara hur den upplevelsen är.
+
+144
+00:05:01,955 --> 00:05:03,245
+När behöver de oss för att göra det?
+
+145
+00:05:03,245 --> 00:05:04,970
+Vad mer gör de vid den tiden?
+
+146
+00:05:04,970 --> 00:05:06,870
+Vilka andra frågor kommer upp i den processen?
+
+147
+00:05:06,870 --> 00:05:08,630
+Detta är ett sätt att lära sig om
+
+148
+00:05:08,630 --> 00:05:11,255
+kundupplevelsen innan vi går iväg och bygger saker,
+
+149
+00:05:11,255 --> 00:05:13,000
+en mycket bra idé,
+
+150
+00:05:13,000 --> 00:05:15,905
+och det ger oss utmärkt djup på observation.
+
+151
+00:05:15,905 --> 00:05:17,990
+Den giltiga slutsatsen är dock ganska låg.
+
+152
+00:05:17,990 --> 00:05:19,430
+Det här är verkligen en förbättrad mycket om
+
+153
+00:05:19,430 --> 00:05:21,575
+efterfrågan eftersom här är vi med den här personen.
+
+154
+00:05:21,575 --> 00:05:22,790
+Om vi frågar dem, Hallå,
+
+155
+00:05:22,790 --> 00:05:24,335
+vill du att vi ska göra det åt dig,
+
+156
+00:05:24,335 --> 00:05:25,970
+då kommer de förmodligen bara att säga det ja,
+
+157
+00:05:25,970 --> 00:05:27,710
+för att undvika det obekväma med okänt,
+
+158
+00:05:27,710 --> 00:05:29,980
+vi får ett falskt positivt.
+
+159
+00:05:29,980 --> 00:05:33,260
+Slutligen är Wizard of Oz ett mönster där vi bygger
+
+160
+00:05:33,260 --> 00:05:35,750
+ett gränssnitt som ser ut som en riktig sak,
+
+161
+00:05:35,750 --> 00:05:37,835
+men sedan fejkar vi interaktionen bakom det.
+
+162
+00:05:37,835 --> 00:05:40,070
+Form exempel, om vi sa, Hallå,
+
+163
+00:05:40,070 --> 00:05:42,050
+vi ska försöka textbaserat gränssnitt
+
+164
+00:05:42,050 --> 00:05:44,345
+så att tekniker kan skriva en bot,
+
+165
+00:05:44,345 --> 00:05:45,665
+men det är verkligen en riktig person.
+
+166
+00:05:45,665 --> 00:05:48,270
+Det är trollkarlen, och de smsar tillbaka.
+
+167
+00:05:48,270 --> 00:05:50,330
+Tekniker kan ta frågor som,
+
+168
+00:05:50,330 --> 00:05:52,520
+hur mycket är den här delen och när
+
+169
+00:05:52,520 --> 00:05:54,800
+kan vi få den och textboten,
+
+170
+00:05:54,800 --> 00:05:56,630
+den riktiga personen kommer att skriva tillbaka till dem.
+
+171
+00:05:56,630 --> 00:05:59,270
+Det är som att visa att vi i en concierge
+
+172
+00:05:59,270 --> 00:06:00,620
+presenterar något för användaren som
+
+173
+00:06:00,620 --> 00:06:02,600
+ser ut som en riktig produkt.
+
+174
+00:06:02,600 --> 00:06:04,580
+Men det är faktiskt inte att arbeta
+
+175
+00:06:04,580 --> 00:06:06,190
+som en trollkarl bakom kulisserna
+
+176
+00:06:06,190 --> 00:06:08,870
+och göra jobbet, och det är ett annat bra sätt att testa efterfrågan,
+
+177
+00:06:08,870 --> 00:06:10,010
+eller bara åtminstone förstå
+
+178
+00:06:10,010 --> 00:06:11,540
+kundresan innan
+
+179
+00:06:11,540 --> 00:06:13,720
+vi går ut och faktiskt bygger saker.
+
+180
+00:06:13,720 --> 00:06:17,180
+Det är grunderna i vad vi menar med efterfrågestning.
+
+181
+00:06:17,180 --> 00:06:19,190
+Hur det passar in i den större bilden
+
+182
+00:06:19,190 --> 00:06:20,510
+av hypotesdriven utveckling
+
+183
+00:06:20,510 --> 00:06:22,040
+när vi behöver den och
+
+184
+00:06:22,040 --> 00:06:24,050
+hur god praxis det faktiskt ser ut.
+
+185
+00:06:24,050 --> 00:06:25,250
+Nu ska vi ta en titt på
+
+186
+00:06:25,250 --> 00:06:26,600
+några specifika exempel på hur man
+
+187
+00:06:26,600 --> 00:06:30,270
+packar upp det och faktiskt kör några av dessa experiment.

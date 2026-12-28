@@ -1,0 +1,55 @@
+1
+00:00:00,000 --> 00:00:02,400
+Escribir un planteamiento del problema le ayuda a
+
+2
+00:00:02,400 --> 00:00:04,740
+reunir los hechos clave del problema
+
+3
+00:00:04,740 --> 00:00:06,074
+y a proporcionar una
+
+4
+00:00:06,074 --> 00:00:08,175
+descripción concisa y precisa del problema.
+
+5
+00:00:08,175 --> 00:00:09,780
+Para redactar un planteamiento
+
+6
+00:00:09,780 --> 00:00:12,840
+del problema, debes incluir información clave sobre quién,
+
+7
+00:00:12,840 --> 00:00:15,705
+cuándo, dónde y qué de la situación,
+
+8
+00:00:15,705 --> 00:00:18,420
+omitir las causas de la situación (por
+
+9
+00:00:18,420 --> 00:00:20,235
+ejemplo, por qué y cómo)
+
+10
+00:00:20,235 --> 00:00:22,980
+y no predecir las soluciones, ya que es demasiado pronto
+
+11
+00:00:22,980 --> 00:00:26,130
+para empezar a identificar las posibles soluciones.
+
+12
+00:00:26,130 --> 00:00:28,260
+Esta técnica ágil le ayuda a
+
+13
+00:00:28,260 --> 00:00:30,975
+articular claramente lo que quiere lograr.
+
+14
+00:00:30,975 --> 00:00:34,120
+Veamos algunos planteamientos de problemas.

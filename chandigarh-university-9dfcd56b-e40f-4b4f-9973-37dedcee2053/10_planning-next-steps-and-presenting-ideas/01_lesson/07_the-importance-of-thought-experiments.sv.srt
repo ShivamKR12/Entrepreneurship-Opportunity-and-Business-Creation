@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,207
+I hypotesdrivet tänkande
+
+2
+00:00:04,207 --> 00:00:08,871
+finns det två typer av experiment.
+
+3
+00:00:08,871 --> 00:00:13,978
+Fältexperiment, som gör att vi kan generera nya data som inte fanns
+
+4
+00:00:13,978 --> 00:00:19,019
+tidigare och tankeexperiment, som vi använder data som redan finns.
+
+5
+00:00:19,019 --> 00:00:23,997
+I den här videon vill jag prata om att genomföra tankeexperiment.
+
+6
+00:00:23,997 --> 00:00:26,233
+För dem utanför vetenskapen
+
+7
+00:00:26,233 --> 00:00:32,352
+kan begreppet att använda tankeexperiment för att fatta beslut verka ganska främmande.
+
+8
+00:00:32,352 --> 00:00:36,896
+Men det är en grundläggande färdighet som du måste använda för att fatta
+
+9
+00:00:36,896 --> 00:00:40,381
+beslut under osäkerhetsförhållanden.
+
+10
+00:00:40,381 --> 00:00:45,099
+Vi vet till exempel att det är det föredragna tänkande läget som används av
+
+11
+00:00:45,099 --> 00:00:48,764
+strategikonsulter i deras dagliga arbete.
+
+12
+00:00:48,764 --> 00:00:52,808
+I miljöer med betydande pågående förändringar
+
+13
+00:00:52,808 --> 00:00:56,666
+är det ett stort problem att svara på fel fråga.
+
+14
+00:00:56,666 --> 00:01:01,417
+Och vi vet ofta inte vad de bästa alternativa lösningarna är när vi
+
+15
+00:01:01,417 --> 00:01:02,774
+startar processen.
+
+16
+00:01:02,774 --> 00:01:07,626
+På grund av detta traditionella tillvägagångssätt för beslutsfattande
+
+17
+00:01:07,626 --> 00:01:11,701
+där vi först noggrant definierar det ena problemet,
+
+18
+00:01:11,701 --> 00:01:16,554
+lägger ut ett omfattande utbud av alternativa lösningar och
+
+19
+00:01:16,554 --> 00:01:22,586
+sedan väljer den förmodligen optimala, fungerar bara inte så bra.
+
+20
+00:01:22,586 --> 00:01:27,460
+Under dessa omständigheter fungerar ett hypotesdrivet tillvägagångssätt mycket
+
+21
+00:01:27,460 --> 00:01:32,256
+bättre eftersom det löser problemet på ett sätt som är iterativt.
+
+22
+00:01:32,256 --> 00:01:36,942
+Det vill säga, vi väljer bara en lovande hypotetisk
+
+23
+00:01:36,942 --> 00:01:41,412
+lösning tidigt i processen och sedan går vi ut och
+
+24
+00:01:41,412 --> 00:01:45,790
+får data för att se om våra data bekräftar eller vägrar det.
+
+25
+00:01:45,790 --> 00:01:50,749
+Detta är naturligtvis bara en beskrivning av den vetenskapliga metoden som de flesta av
+
+26
+00:01:50,749 --> 00:01:53,122
+oss lärde oss i grundskolan.
+
+27
+00:01:53,122 --> 00:01:57,432
+En metod som först fokuserar på kreativ generering av
+
+28
+00:01:57,432 --> 00:02:02,553
+alternativa hypoteser och sedan på deras efterföljande validering eller
+
+29
+00:02:02,553 --> 00:02:05,180
+motbevisning genom användning av data.
+
+30
+00:02:05,180 --> 00:02:10,133
+Tankeexperiment kräver att vi mycket noggrant överväger vår
+
+31
+00:02:10,133 --> 00:02:13,786
+definition av den fråga vi vill svara på.
+
+32
+00:02:13,786 --> 00:02:17,988
+Sedan för att konstruera en rad specifika testbara och
+
+33
+00:02:17,988 --> 00:02:22,102
+handlingsbara potentiella svar på den frågan.
+
+34
+00:02:22,102 --> 00:02:27,286
+Och sedan slutligen för att testa den matrisen genom att samla in data för att avgöra
+
+35
+00:02:27,286 --> 00:02:31,630
+vilket svar som bäst förklarar situationen.
+
+36
+00:02:31,630 --> 00:02:36,944
+Det är en process av iteration och lärande där både definitionen
+
+37
+00:02:36,944 --> 00:02:42,090
+av problemet och lösningen inte är snyggt uppdelade.
+
+38
+00:02:42,090 --> 00:02:47,857
+Snarare skapar testprocessen möjligheter att omforma och skärpa
+
+39
+00:02:47,857 --> 00:02:53,463
+definitionen av problemet, samt att förfina våra hypoteser när vi går.

@@ -1,0 +1,411 @@
+1
+00:00:01,170 --> 00:00:05,330
+Vi kommer att täcka detta sista element i Canvas kostnadsstruktur.
+
+2
+00:00:05,330 --> 00:00:08,810
+Och så här kan det se ut för Aktivera frågesport.
+
+3
+00:00:08,810 --> 00:00:13,471
+De har denna bedömningsutveckling för att skapa frågesporterna.
+
+4
+00:00:13,471 --> 00:00:16,969
+Och denna produktutveckling för att skapa plattformen som användarna använder för att köra
+
+5
+00:00:16,969 --> 00:00:19,090
+dem, och de använder för att hantera dem.
+
+6
+00:00:19,090 --> 00:00:22,810
+Båda dessa är vad som kallas fasta kostnader.
+
+7
+00:00:22,810 --> 00:00:27,650
+Så de är relativt fasta, vilket innebär att om de lägger till en annan kund,
+
+8
+00:00:27,650 --> 00:00:29,890
+har de inte riktigt mycket extra kostnader här.
+
+9
+00:00:31,310 --> 00:00:35,010
+Medan en rörlig kostnad är en, som marknadsföring,
+
+10
+00:00:35,010 --> 00:00:37,280
+där särskilt om de använder betalda medier,
+
+11
+00:00:37,280 --> 00:00:40,840
+särskilt om de använder betala per klickmedia, är det mycket varierande.
+
+12
+00:00:40,840 --> 00:00:44,270
+Så vi spenderar ytterligare två dollar, vi får en kund till.
+
+13
+00:00:44,270 --> 00:00:46,370
+Vi spenderar ytterligare $2, vi får ytterligare en kund.
+
+14
+00:00:46,370 --> 00:00:46,950
+Det är variabelt.
+
+15
+00:00:46,950 --> 00:00:49,170
+Medan produktutvecklingen är, byggde vi den,
+
+16
+00:00:49,170 --> 00:00:52,200
+låt oss nu försöka sälja så många människor genom den som möjligt.
+
+17
+00:00:52,200 --> 00:00:55,940
+Det är en uppenbar grundläggande sak att tänka på med dina kostnader.
+
+18
+00:00:57,420 --> 00:01:00,890
+Dessa allmänna och administrativa är vanligtvis fasta kostnader.
+
+19
+00:01:00,890 --> 00:01:03,348
+Det här är som redovisning och HR,
+
+20
+00:01:03,348 --> 00:01:07,359
+sådana saker som är en del av att driva ett företag.
+
+21
+00:01:07,359 --> 00:01:09,718
+Jag menar, de är lite varierande med hur stort ditt företag är,
+
+22
+00:01:09,718 --> 00:01:10,870
+men de är relativt fasta.
+
+23
+00:01:12,020 --> 00:01:16,059
+Support är en annan sak som jag inte lagt in här.
+
+24
+00:01:16,059 --> 00:01:20,996
+Och kanske konsultation eller någon form av onboarding, saker de gör för hand.
+
+25
+00:01:20,996 --> 00:01:21,700
+Vad tror du att de är?
+
+26
+00:01:23,090 --> 00:01:26,990
+Jag skulle säga variabel eftersom de korrelerar ganska direkt med hur många
+
+27
+00:01:26,990 --> 00:01:27,900
+kunder de har.
+
+28
+00:01:27,900 --> 00:01:29,290
+Fler kunder, mer support,
+
+29
+00:01:29,290 --> 00:01:32,010
+mer onboardinghjälp, färre kunder och färre.
+
+30
+00:01:32,010 --> 00:01:36,200
+Så du vill tänka på det och hur dessa saker relaterar till intäkter.
+
+31
+00:01:36,200 --> 00:01:38,500
+Det är det som verkligen är avgörande.
+
+32
+00:01:38,500 --> 00:01:40,383
+En bra lins att komma tillbaka till för
+
+33
+00:01:40,383 --> 00:01:44,713
+detta kan vara dessa tre slags grundläggande tillväxtmotorer.
+
+34
+00:01:44,713 --> 00:01:47,774
+Genom att de är ett bra sätt att tänka på hur vi
+
+35
+00:01:47,774 --> 00:01:50,910
+behöver våra intäkter för att para ihop med våra kostnader.
+
+36
+00:01:50,910 --> 00:01:57,430
+Om det betalas tittar vi verkligen på förhållandet mellan marknadsföring och
+
+37
+00:01:57,430 --> 00:02:02,470
+drivande prenumerationsintäkter, vilket verkligen är deras huvudsakliga inkomstkälla.
+
+38
+00:02:02,470 --> 00:02:05,380
+De har antagit att de kanske kan få remissavgifter
+
+39
+00:02:05,380 --> 00:02:08,040
+om de säljer andra saker eller annonser på sin plattform.
+
+40
+00:02:08,040 --> 00:02:10,600
+Men det är inte något de fokuserar på just nu eftersom
+
+41
+00:02:10,600 --> 00:02:13,380
+det inte har något att göra med deras kärnproduktmarknadspassform.
+
+42
+00:02:13,380 --> 00:02:17,040
+Och det är inte ens klart att det har att göra med deras affärsmodell.
+
+43
+00:02:17,040 --> 00:02:18,750
+Den betalda motorn är, verkligen,
+
+44
+00:02:18,750 --> 00:02:21,640
+vi tittar på förhållandet mellan dessa två saker.
+
+45
+00:02:21,640 --> 00:02:25,370
+Är vår kostnad för att förvärva en ny kund mindre än
+
+46
+00:02:25,370 --> 00:02:28,570
+livstidsvärdet för hur mycket vi tjänar på den kunden?
+
+47
+00:02:30,130 --> 00:02:35,384
+Om motorn är klibbig, vad vi verkligen tittar på är detta livstidsvärde och
+
+48
+00:02:35,384 --> 00:02:38,875
+hur det korrelerar med hur vi hanterar saker.
+
+49
+00:02:38,875 --> 00:02:42,593
+Som saker som händer i kundresan, och
+
+50
+00:02:42,593 --> 00:02:46,144
+att vi kan behöva spendera extra pengar på support, eller
+
+51
+00:02:46,144 --> 00:02:51,560
+till och med typ av proaktiv rådgivning och sånt, som är varierande.
+
+52
+00:02:51,560 --> 00:02:54,294
+Och fungerar det faktiskt?
+
+53
+00:02:54,294 --> 00:02:57,893
+Om vi ringer en kund som vi ser är inaktiv och visar dem kärleken, och
+
+54
+00:02:57,893 --> 00:03:01,553
+frågar dem, hej, kan vi hjälpa dig att använda plattformen, vad som händer,
+
+55
+00:03:01,553 --> 00:03:04,440
+snarare än att bara skicka ett e-postmeddelande till dem som buggar dem.
+
+56
+00:03:04,440 --> 00:03:08,540
+Leder det till mer aktivitet och ett större livstidsvärde, eller inte?
+
+57
+00:03:08,540 --> 00:03:13,198
+Det är sådana saker vi kanske vill testa och fokusera våra tester på.
+
+58
+00:03:13,198 --> 00:03:17,640
+Och viralt, vi tittar verkligen på den här kundresan, och
+
+59
+00:03:17,640 --> 00:03:20,740
+vårt arbete med marknadsföring kommer att bli lite mer fixat.
+
+60
+00:03:20,740 --> 00:03:24,300
+För det vi försöker göra är att organisera kundresan förmodligen
+
+61
+00:03:24,300 --> 00:03:29,810
+online, så att kunderna gör experiment som ökar deras
+
+62
+00:03:29,810 --> 00:03:34,450
+benägenhet att dela och prata om plattformen organiskt och öka intäkterna.
+
+63
+00:03:34,450 --> 00:03:38,810
+Så vi kommer att ha kanske mer av en slags fast kostnad eftersom vi
+
+64
+00:03:38,810 --> 00:03:42,490
+i grunden är ett infrastrukturföretag och vi har en relativt fast kundresa
+
+65
+00:03:42,490 --> 00:03:46,030
+för att försöka förstärka detta, åtminstone i Enable Quizzes fall.
+
+66
+00:03:46,030 --> 00:03:50,356
+När du tänker på kostnader är en annan sak som jag skulle överväga, och
+
+67
+00:03:50,356 --> 00:03:55,196
+en plats där kostnaderna går ur kontroll, särskilt med mogna företag är,
+
+68
+00:03:55,196 --> 00:03:59,621
+om vi bygger något nytt och vi inte vet att det är innovativt.
+
+69
+00:03:59,621 --> 00:04:02,070
+Så per definition vet vi inte om det kommer att fungera.
+
+70
+00:04:02,070 --> 00:04:07,230
+Tänker vi på kostnader på ett sätt som minimerar osäkerheten kring dem?
+
+71
+00:04:07,230 --> 00:04:12,290
+Om vi till exempel ska bygga en pratande cykelkompass, den typen av, kommer jag att
+
+72
+00:04:12,290 --> 00:04:16,940
+kalla det skalvänlig arvsyn på hur vi skulle göra det här, vi skriver en lång plan,
+
+73
+00:04:16,940 --> 00:04:21,880
+vi fördelar budget till det, vi får ner kostnaderna så låga som vi kan.
+
+74
+00:04:21,880 --> 00:04:26,890
+Vi packar upp det och oroar oss för massivt skalbar distribution.
+
+75
+00:04:26,890 --> 00:04:28,810
+Kanske har vi fokusgrupper.
+
+76
+00:04:28,810 --> 00:04:32,190
+Och då hoppas vi att det lyckas.
+
+77
+00:04:32,190 --> 00:04:36,740
+Men alla nya produkter, särskilt i dagens hyperkonkurrenskraftiga snabbrörliga miljö,
+
+78
+00:04:36,740 --> 00:04:40,360
+har bara typ av måttliga odds för framgång, individuellt.
+
+79
+00:04:40,360 --> 00:04:44,400
+Medan det mer innovationsvänliga tillvägagångssättet är att vi går ut och
+
+80
+00:04:44,400 --> 00:04:47,970
+vi observerar personas och problemscenarier, och vi börjar bara från det.
+
+81
+00:04:47,970 --> 00:04:49,396
+Vi lär oss om dessa saker.
+
+82
+00:04:49,396 --> 00:04:51,738
+Vi får reda på vad som verkligen finns på deras A-lista och
+
+83
+00:04:51,738 --> 00:04:55,050
+om vi ser ett viktigt problem som har ett svagt alternativ.
+
+84
+00:04:55,050 --> 00:04:56,093
+I så fall
+
+85
+00:04:56,093 --> 00:05:00,930
+använder vi en produktproxy för att testa om kunden verkligen är engagerad.
+
+86
+00:05:00,930 --> 00:05:06,080
+Till exempel, med den talande cykelkompassen, kanske vi lämnar en telefon som vi har
+
+87
+00:05:06,080 --> 00:05:10,065
+ringt till och slår på platsspårning, till en cyklist.
+
+88
+00:05:10,065 --> 00:05:14,190
+Och vi kan spåra dem och vi ger dem muntlig vägledning när de behöver det,
+
+89
+00:05:14,190 --> 00:05:15,130
+eftersom de tar en resa.
+
+90
+00:05:15,130 --> 00:05:17,940
+Och vi ser om de gillar det eller inte, de bryr sig om det.
+
+91
+00:05:17,940 --> 00:05:21,761
+Vilt opraktiskt, inte skalbart alls, på något sätt, men
+
+92
+00:05:21,761 --> 00:05:23,472
+mycket innovationsvänligt.
+
+93
+00:05:23,472 --> 00:05:27,017
+eftersom det hjälper oss att inte slösa mycket pengar på att potentiellt göra
+
+94
+00:05:27,017 --> 00:05:29,690
+allt detta och få något som inte säljer.
+
+95
+00:05:30,940 --> 00:05:35,730
+Och sedan i den innovationsvänliga miljön skalar vi iterativt upp
+
+96
+00:05:35,730 --> 00:05:39,850
+vår utveckling av denna sak baserat på de bevis som vi ser från kunden.
+
+97
+00:05:39,850 --> 00:05:43,740
+Och så det här är lite av ett slags makroskopiskt tillvägagångssätt som också
+
+98
+00:05:43,740 --> 00:05:45,350
+hjälper dig att minimera kostnaderna.
+
+99
+00:05:45,350 --> 00:05:48,180
+Och jag skulle vara säker på att tänka på det om
+
+100
+00:05:48,180 --> 00:05:52,950
+ditt affärsmodellinnovationsprojekt har att göra med att gå ut och
+
+101
+00:05:52,950 --> 00:05:56,850
+göra något nytt och ompröva verksamheten på det sättet.
+
+102
+00:05:56,850 --> 00:06:00,177
+Så det är några idéer om kostnader, var du ska fokusera, vad du ska tänka på,
+
+103
+00:06:00,177 --> 00:06:01,493
+frågor att ställa dig själv.

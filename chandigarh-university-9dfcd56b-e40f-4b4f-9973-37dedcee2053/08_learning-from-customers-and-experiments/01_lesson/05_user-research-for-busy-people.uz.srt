@@ -1,0 +1,487 @@
+1
+00:00:00,740 --> 00:00:04,627
+Biz yaxshi foydalanuvchi hikoyalar ahamiyati haqida gapirdi ayting, har ik
+
+2
+00:00:04,627 --> 00:00:09,560
+kala epchil jamoa bilan ishingiz uchun sifatli langar nuqtasini ta'minlash sifatida.
+
+3
+00:00:09,560 --> 00:00:14,134
+Va uni chaqirish uchun bir signal turdagi sifatida, Agar, albatta,
+
+4
+00:00:14,134 --> 00:00:18,134
+o'chirib borish va biror narsa qurish uchun etarli bilmayman qachon va nima qilish kerak, faqat
+
+5
+00:00:18,134 --> 00:00:21,789
+borib va foydalanuvchilar haqida ba'zi kashfiyot qilish vaqt bir oz sarflash hisoblanadi.
+
+6
+00:00:21,789 --> 00:00:24,141
+Va biz maxsus qanday haqida gapirdi,
+
+7
+00:00:24,141 --> 00:00:28,220
+har bir foydalanuvchi hikoya bir persona va amalga oshirilishi bir ish uchun qaytib ip kerak.
+
+8
+00:00:28,220 --> 00:00:32,775
+Har biri bizning taklifimiz tufayli va
+
+9
+00:00:32,775 --> 00:00:38,610
+ularning bajariladigan ishlaridan biriga bizning takliflarimiz munosabatlarimiz tufayli mijoz uchun muhim deb biladigan bu sinovdan o'tkaziladigan mukofotga ega bo'lishi kerak.
+
+10
+00:00:38,610 --> 00:00:39,915
+Shunday qilib, muammo yo'q, to'g'rimi?
+
+11
+00:00:39,915 --> 00:00:40,731
+Siz shunchaki ketasiz va buni qilasiz. Xo'@@
+
+12
+00:00:40,731 --> 00:00:43,941
+sh, ko'pchiligimiz topish, biz bitta odam boshlang'ich ekanmiz yoki
+
+13
+00:00:43,941 --> 00:00:48,640
+biz 100,000 kishi kompaniyasida ishlayotgan bo'lsak ham, tadqiqot qilish uchun vaqt topish har doim qiyin.
+
+14
+00:00:48,640 --> 00:00:53,131
+Siz, masalan, manfaatdor tomonlaringizdan, bu kabi narsalarni eshitasiz.
+
+15
+00:00:53,131 --> 00:00:55,930
+Xo'sh, biz bu ajoyib bo'lardik, lekin hozir vaqtimiz yo'q.
+
+16
+00:00:55,930 --> 00:01:00,714
+O'ylaymanki, biz allaqachon ba'zi klip artga ega bo'ldik va ba'zi personas yaratdik.
+
+17
+00:01:00,714 --> 00:01:02,338
+Biz buni amalga oshirishimiz kerak.
+
+18
+00:01:02,338 --> 00:01:05,372
+Biz bundan ilmiy loyiha tuzishni xohlamaymiz.
+
+19
+00:01:05,372 --> 00:01:08,936
+Va bu narsalar ortida mukammal qonuniy his-tuyg'ular bor. Ehtimol,
+
+20
+00:01:08,936 --> 00:01:13,666
+ular iqtisodiy jihatdan unchalik
+
+21
+00:01:13,666 --> 00:01:18,059
+ahamiyatli bo'lmagan, yaxshi bajarilmagan, ehtimol oldindan katta tadqiqotlar bo'lgan tadqiqotlar bilan yomon tajribalarga ega bo'lishgan.
+
+22
+00:01:18,059 --> 00:01:22,182
+Va ular bir oz qurol uyatchan odamsiz, Agar ehtimol topish moyil olaman nima bo'ladi.
+
+23
+00:01:22,182 --> 00:01:26,087
+Va shunga qaramay, statistika bizning foydamizga emas, agar biz ko'p
+
+24
+00:01:26,087 --> 00:01:30,090
+chiqindilar sodir bo'lishiga ishonsak, biz foydalanuvchi haqida etarlicha bilmaymiz. Shunday qilib
+
+25
+00:01:30,090 --> 00:01:34,610
+, biz
+
+26
+00:01:34,610 --> 00:01:42,500
+geometrik ko'proq vaqt va pul sarflash oldin, biz bir narsa foydalanuvchi uchun muhim ekanligini ishonch hosil qilish uchun faqat etarli ish qilayotgan bo'lishi kerak, deb bu fikr obuna faraz, dasturiy ta'minot uni qurish.
+
+27
+00:01:42,500 --> 00:01:47,478
+Xo'sh, uzlu
+
+28
+00:01:47,478 --> 00:01:49,659
+ksiz dizayn doirasida ushbu tadqiqot usullari haqida bir oz ko'proq gaplashaylik.
+
+29
+00:01:49,659 --> 00:01:54,542
+Biz gaplashdik, uchta asosiy narsa bor, haqiqatan ham biz hozirgacha gaplashgan narsam
+
+30
+00:01:54,542 --> 00:02:02,856
+iz va ushbu maxsus kursga qaratilgan narsamiz bu, biz qanday qilib chiqib, mavzu bor joyda mavzu intervyularini qanday qilamiz degan savol,
+
+31
+00:02:02,856 --> 00:02:06,340
+biz ekranlaymiz va bu mavzu intervyularini qilamiz. Masalan,
+
+32
+00:02:06,340 --> 00:02:07,880
+biz ulardan so'radik,
+
+33
+00:02:07,880 --> 00:02:12,010
+bu HVAC ta'mirlashni yakunlashning eng qiyin uchta narsa nima?
+
+34
+00:02:12,010 --> 00:02:13,970
+Biz boshqa hech narsa demaymiz, ularga aytmaymiz.
+
+35
+00:02:13,970 --> 00:02:16,679
+Biz ularga dasturiy ta'minot ustida ishlayotganimizni aytmas edik va es
+
+36
+00:02:16,679 --> 00:02:19,191
+hitganimizni ko'ramiz, bu siz bilib olayotgan asbobdir.
+
+37
+00:02:19,191 --> 00:02:22,911
+Bu biz buning uchun foydalanadigan asbob va siz bu haqda katta ish qilmaysiz.
+
+38
+00:02:22,911 --> 00:02:24,631
+Siz tushdan keyin olishingiz mumkin, bir kun olishingiz mumkin.
+
+39
+00:02:24,631 --> 00:02:27,024
+Bu haftalik sprint bo'lishi shart emas.
+
+40
+00:02:27,024 --> 00:02:29,501
+Va siz bunga gipoteza sifatida qarashingiz kerak.
+
+41
+00:02:29,501 --> 00:02:33,230
+Bu siz shaxsni yaratganingizga o'xshamaydi va bu tsement poydevorini yotqizishga o'xshaydi.
+
+42
+00:02:33,230 --> 00:02:36,667
+Bu o'sha paytda sizda bo'lgan savollarga javob beradigan aktivdir.
+
+43
+00:02:36,667 --> 00:02:41,019
+Va bu juda normal va mukammal bashor
+
+44
+00:02:41,019 --> 00:02:48,451
+at qilinadigan vaziyatga uchrayapsiz, bu tadqiqot va siz yaratgan shaxslar hozirda sizda mavjud bo'lgan savollarga javob bermaydi va bu yaxshi.
+
+45
+00:02:48,451 --> 00:02:50,680
+Bu shunchaki borib, ularni yangilashingiz kerakligining signalidir.
+
+46
+00:02:50,680 --> 00:02:54,186
+Endi sizda bo'lishi kerakligini biladigan javoblarni oling. Bu
+
+47
+00:02:54,186 --> 00:02:58,072
+erda biz aytayotgan talab gipotezasini tezda takrorlaymiz, biz
+
+48
+00:02:58,072 --> 00:03:00,540
+da shaxs buni xohlashiga dalil bormi?
+
+49
+00:03:00,540 --> 00:03:03,980
+Buni amalga oshirish uchun MVP-lardan va oriq ishga tushirish vositalaridan qanday foydalanamiz. Bu
+
+50
+00:03:03,980 --> 00:03:06,567
+biz keyingi kursda Mutaxassislik gi
+
+51
+00:03:06,567 --> 00:03:10,598
+potezasiga asoslangan rivojlanish, shuningdek, undan keyingi kurs
+
+52
+00:03:10,598 --> 00:03:12,778
+da, agil analitikada ancha ko'proq vaqt sarflaymiz.
+
+53
+00:03:12,778 --> 00:03:16,636
+Lekin aslida nima qilyapmiz foydalanuv
+
+54
+00:03:16,636 --> 00:03:18,318
+chiga tanlov berilgan va
+
+55
+00:03:18,318 --> 00:03:22,396
+ular bu taklifga qiziqish bildirgan tanlovni amalga oshiradigan tajribalar yaratishdir.
+
+56
+00:03:22,396 --> 00:03:25,182
+Men sizga bir soniya ichida bir misol va buning hisoblagich misolini ko'rsataman.
+
+57
+00:03:25,182 --> 00:03:29,803
+Va keyin, nihoyat, biz bitta
+
+58
+00:03:29,803 --> 00:03:34,370
+mavzu mavjudligi testlarini amalga, bu mavjudligi gipotezasi bor, biz to'g'ri muammo haqida tashvishlanmayapmiz.
+
+59
+00:03:34,370 --> 00:03:35,890
+Biz talabdan tashvishlanmaymiz.
+
+60
+00:03:35,890 --> 00:03:39,211
+Biz maxsus savolga javob qaratilgan odamsiz,
+
+61
+00:03:39,211 --> 00:03:40,973
+foydalanuvchi ushbu dasturiy ta'minotdan foydalanishi mumkin. Mutaxassisligi
+
+62
+00:03:40,973 --> 00:03:44,753
+davomida bu narsalar barcha, Agar tushdan keyin, albatta, qanday o'rgan
+
+63
+00:03:44,753 --> 00:03:48,473
+asiz va siz faqat pick up va bor ayting
+
+64
+00:03:48,473 --> 00:03:51,806
+savollarga javob berish uchun faqat etarli tadqiqot qilish mumkin qaerda etarli amaliyot olishingiz mumkin.
+
+65
+00:03:51,806 --> 00:03:54,767
+Va umid qilamanki
+
+66
+00:03:54,767 --> 00:03:59,479
+, siz ushbu odatdan qulaysiz va yaxshi dizayn tadqiqotlari va mijozlarni yaxshi kashf qilish yuz
+
+67
+00:03:59,479 --> 00:04:03,810
+aga kelishi mumkin bo'lgan savollarga javob beradigan narsa emas degan fikr bilan qulaysiz.
+
+68
+00:04:03,810 --> 00:04:07,608
+Hozir siz uchun muhim bo'lgan savollarga javob berish uchun etarli tadqiqot
+
+69
+00:04:07,608 --> 00:04:08,140
+bo'lgan narsa.
+
+70
+00:04:08,140 --> 00:04:11,040
+Ko'proq juda ko'p, kamroq juda oz.
+
+71
+00:04:11,040 --> 00:04:15,483
+Bu erda haqiqatan ham qiziqarli hikoya, Phillips men ishonadigan fokus guruhiga ega edi, u
+
+72
+00:04:15,483 --> 00:04:19,591
+erda ular yoshlar bor edi va siz ularning yangi boombox dizaynlariga qaraysiz.
+
+73
+00:04:19,591 --> 00:04:23,217
+Va ular yangi sariq bor edi ular qilish o'ylab edi so'
+
+74
+00:04:23,217 --> 00:04:25,340
+radi, hey, bolalar bu sariq bir yoqadimi?
+
+75
+00:04:25,340 --> 00:04:28,285
+Va ularning barchasi, albatta, ha, bu ajoyib eshitiladi, deyishdi.
+
+76
+00:04:28,285 --> 00:04:31,289
+Bunda ishtirok etganim uchun hozir mening 30 dollari
+
+77
+00:04:31,289 --> 00:04:35,306
+m bor va bugungi kunda yoshlar televizorda tomosha qilayotgan narsalarni tomosha qilish uchun uyga boraman.
+
+78
+00:04:35,306 --> 00:04:38,974
+Ular topildi-da, nima ular ham ularga boombox taklif edi, Ular
+
+79
+00:04:38,974 --> 00:04:42,951
+aslida chiqib yo'lda bir olishi mumkin edi, qiziqarli sort va nima sodir bo'lganini bilasiz?
+
+80
+00:04:44,340 --> 00:04:45,890
+Hammasi qora boomboxni olib ketishdi.
+
+81
+00:04:45,890 --> 00:04:47,215
+Xo'sh, nima uchun shunday?
+
+82
+00:04:47,215 --> 00:04:50,131
+Ular shundaymi, nima uchun ular bu moderatorga yolg'on gapirishdi?
+
+83
+00:04:50,131 --> 00:04:55,723
+Xo'sh, bu sababi shundaki, biz bu turli tadqiqot usullariga qaraganimizda,
+
+84
+00:04:55,723 --> 00:05:00,250
+bu erda nima qilayotganimiz va bu erda nima qilayotganimiz o'rtasida farq bor.
+
+85
+00:05:00,250 --> 00:05:04,040
+Agar biz faqat borib, mavzu intervyularini qilsak va mavzuni so'rashimiz mumkin bo'lsa,
+
+86
+00:05:04,040 --> 00:05:07,830
+endi sizning muammolaringizni tushunganimizdan so'ng, siz bulardan birini sotib olishni va
+
+87
+00:05:07,830 --> 00:05:09,054
+ishonchli javob olishni xohlaysizmi.
+
+88
+00:05:09,054 --> 00:05:12,230
+Bu juda yaxshi bo'lar edi, haqiqatan ham shunday bo'ladi, lekin biz buni qila olmaymiz.
+
+89
+00:05:12,230 --> 00:05:17,780
+Va shuning uchun bu kabi sariq boombox hikoyasi bizga nima uchun biz o'sha narsalarni qilishimiz kerakligini ko'rsatadi.
+
+90
+00:05:17,780 --> 00:05:22,717
+Shunday qilib, men sizning talab gipotezangizni
+
+91
+00:05:22,717 --> 00:05:26,073
+mavzu intervyularingiz bilan hozir bilib olayotgan materialdan farq qiladigan deb o'ylayman.
+
+92
+00:05:26,073 --> 00:05:27,932
+Keyinchalik kurs bunga e'tibor qaratiladi.
+
+93
+00:05:27,932 --> 00:05:32,223
+Ammo bir yo'li shundaki, biz har doim bu talab gipotezasini shunday ramkalashni xohlaymiz,
+
+94
+00:05:32,223 --> 00:05:36,271
+agar biz persona uchun biror narsa qilsak, ular ma'lum tarzda javob berishadi.
+
+95
+00:05:36,271 --> 00:05:39,570
+Va faqat ularni so'rash o'rniga, buni gipotetik sifatida xohlaysizmi?
+
+96
+00:05:39,570 --> 00:05:42,001
+Biz ularga haqiqiy tanlov taqdim etishim
+
+97
+00:05:42,001 --> 00:05:48,131
+iz kerak va bu Google AdWords yaratishni va internetda kimdir uni bosganmi yoki qilmasligini ko'rishni anglatishi mumkin.
+
+98
+00:05:48,131 --> 00:05:50,813
+Bu degani korxona kontekstida degani mumkin, hey, yaxshi,
+
+99
+00:05:50,813 --> 00:05:54,180
+Agar bu haqiqatan ham muhim deb hisoblasangiz,
+
+100
+00:05:54,180 --> 00:05:55,810
+litsenziyalar yoki biror narsa uchun oldindan to'lash haqida nima deb o'ylaysiz?
+
+101
+00:05:55,810 --> 00:05:59,762
+Lekin biz albatta oxirida ularning resurslarida bu haqda ko'proq bilib olamiz,
+
+102
+00:05:59,762 --> 00:06:04,025
+lekin u biz qilgan ishlardan ham farq qiladigan fanlar bilan gaplashayotgan qaerda bu erda
+
+103
+00:06:04,025 --> 00:06:05,654
+qiladigan ishlardan farq qiladi.
+
+104
+00:06:05,654 --> 00:06:07,191
+Biz foydalanish qobiliyatini sinovdan o'tkazmoqdamiz,
+
+105
+00:06:07,191 --> 00:06:10,340
+bu haqda keyinchalik ixtisoslashuvda ham bilib Mutaxassislik. Shunday qilib,
+
+106
+00:06:10,340 --> 00:06:14,483
+punchline shundaki, tadqiqotlaringizni qanday qaratishni bilib oling
+
+107
+00:06:14,483 --> 00:06:17,905
+va sizda mavjud bo'lgan savollarga javob berishni bilib oling, shunchaki siz oldin ba'zi tadqiqotlar
+
+108
+00:06:17,905 --> 00:06:21,807
+qilganingiz uchun bu sizning barcha savollarga javob berishni anglatmaydi degani emas va bu odati
+
+109
+00:06:21,807 --> 00:06:22,728
+y holdir.
+
+110
+00:06:22,728 --> 00:06:24,510
+Va buni amalga oshirish uchun vaqt ajratishga harakat qiling.
+
+111
+00:06:24,510 --> 00:06:27,483
+Ayniqsa, siz buni amalga oshirish uchun ko'proq
+
+112
+00:06:27,483 --> 00:06:29,538
+amaliyot olganingizda juda ko'p vaqt talab qilinishi shart emas.
+
+113
+00:06:29,538 --> 00:06:32,057
+Va bir necha albatta resurslar, Agar kabi his bo'lsa,
+
+114
+00:06:32,057 --> 00:06:34,476
+Men hozir bu haqida ko'proq bilish istayman va bu yaxshi.
+
+115
+00:06:34,476 --> 00:06:39,192
+Bir, siz bu yerda
+
+116
+00:06:39,192 --> 00:06:40,430
+Erika Hall ismli ayol tomonidan Just Enough Research nomli suhbatga havola ko'rishingiz mumkin.
+
+117
+00:06:40,430 --> 00:06:43,600
+Bu juda yaxshi nutq, asosan, shu mavzu haqida.
+
+118
+00:06:43,600 --> 00:06:47,315
+Va keyin ikkinchi havola men
+
+119
+00:06:47,315 --> 00:06:48,041
+chop etgan mijozlarni kashf qilish qo'llanmasiga.
+
+120
+00:06:48,041 --> 00:06:51,600
+Qay
+
+121
+00:06:51,600 --> 00:06:55,442
+si bir aldash xiyla bir turdagi bor, bu uch xil turdagi surishtiruv qilish haqida pishirish kitoblari majmui, deb uzluksiz dizayn
+
+122
+00:06:55,442 --> 00:06:57,861
+jarayonida qaerda ekanligingizga va hozirda qanday savollarga ega ekanligingizga qarab.

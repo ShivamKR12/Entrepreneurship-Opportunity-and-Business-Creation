@@ -1,0 +1,295 @@
+1
+00:00:01,199 --> 00:00:07,649
+İkinci modüle hoş geldiniz. Başlamadan önce,
+
+2
+00:00:07,649 --> 00:00:13,499
+modül bir'de başardıklarımızı hızlıca gözden geçirelim. Her şeyden önce,
+
+3
+00:00:18,569 --> 00:00:25,199
+çok fazla müşteri veya destekçiyi çekebilecek yeni bir ürün veya hizmet oluşturabileceğimiz, derinden önemsediğimiz bir inovasyon mücadelesi seçtik. Sonra sürekli bir sayfalık meydan okuma
+
+4
+00:00:25,199 --> 00:00:31,619
+ifadesi yazdık, eldeki zorluğu açıkça tanımlayan. Bundan sonra,
+
+5
+00:00:31,619 --> 00:00:37,649
+deneyimimize ve sezgilerimize dayanarak bir ön fikir veya çözüm seçtik. Bu
+
+6
+00:00:37,649 --> 00:00:42,719
+,
+
+7
+00:00:42,719 --> 00:00:48,809
+Coursera programının bir parçası olarak tamamlamamız gereken proje teslim edilebilir bir iş modeli tuvali oluştururken bize rehberlik edecek. Ayrıca animasyonlu videoyu
+
+8
+00:00:48,929 --> 00:00:54,929
+iş fikrinden iş modeline kadar izliyoruz. Beth ve Carl"ın hikayesini anlatıyor, ve
+
+9
+00:00:54,929 --> 00:01:01,739
+baby
+
+10
+00:01:01,739 --> 00:01:06,299
+boomers"a hizmet veren yeni bir seyahat acentesi fikri, bir iş modeli inşa etmenin parkta bir yürüyüş olmayacağını öğrendik,
+
+11
+00:01:06,299 --> 00:01:14,189
+ihtiyacımız olan tek şey yaratıcılığımız, çalışma istekliliği ve fikrimiz için bir tutku. Öyleyse,
+
+12
+00:01:14,669 --> 00:01:19,799
+birinci modülde öğrendiklerimizi akılda tutarak, bir
+
+13
+00:01:19,799 --> 00:01:21,839
+numaralı yapı taşına, müşteri segmentlerine dalalım.
+
+14
+00:01:28,050 --> 00:01:33,330
+Temel düzeyde, müşteri segmentleri,
+
+15
+00:01:33,330 --> 00:01:40,950
+ulaşmayı ve hizmet etmeyi amaçladığınız farklı insan gruplarını veya işletmeleri veya kuruluşları temsil eder,
+
+16
+00:01:40,980 --> 00:01:46,380
+herhangi bir iş modelinin kalbini oluşturan karlı müşteriler olduğunu hatırlamak önemlidir.
+
+17
+00:01:46,380 --> 00:01:52,710
+Birçok girişimcinin bildiği gibi, tüm müşteriler iyi müşteri değildir.
+
+18
+00:01:52,710 --> 00:01:59,040
+Müşterileri en iyi şekilde tatmin etmek, onları ortak ihtiyaçlara,
+
+19
+00:01:59,460 --> 00:02:06,210
+sorunlara veya davranışlara göre farklı segmentlere ayırmak en iyisidir. Başarılı girişimciler ve yenilikçiler,
+
+20
+00:02:06,210 --> 00:02:13,440
+hangi müşteri segmentlerine hizmet vereceği ve hangi segmentlerin göz ardı edileceği konusunda bilinçli kararlar alırlar. Liderlik
+
+21
+00:02:13,440 --> 00:02:18,570
+konusunda dünyanın ünlü uzmanı ve yazarı Jim Collins'in
+
+22
+00:02:19,170 --> 00:02:24,270
+söylediği gibi, büyük liderlerin ortak noktasının her güne
+
+23
+00:02:24,270 --> 00:02:31,680
+yapılacaklar listesini yazarak başlama yeteneği olduğunu söylüyor. Ve en önemlisi, ne yapılmaması gerekenler listesi yazmak.
+
+24
+00:02:31,680 --> 00:02:37,380
+Bu nedenle,
+
+25
+00:02:45,960 --> 00:02:53,430
+yeni işimiz veya yeni inovasyonumuz için başlangıç noktası olarak yalnızca bir müşteri segmenti seçmeniz şiddetle tavsiye edilir. müşteri segmentleri genellikle üç kategoriye ayrılır. İlki, kitle pazarı olarak adlandırılan şeydir. Burası,
+
+26
+00:02:53,430 --> 00:03:01,860
+geniş ölçüde benzer ihtiyaçları olan büyük bir gruba odaklandığımız yerdir. Sonraki, niş pazarlar. Bazen çok özel ihtiyaçları
+
+27
+00:03:01,860 --> 00:03:08,940
+olan çok özel bir grubun ihtiyaçlarını karşılamak daha iyidir.
+
+28
+00:03:08,940 --> 00:03:14,970
+Ve sonuncusu bölümlere ayrılmış pazarlar. Bu, kitle ve niş pazarlar arasında bir yere düşer.
+
+29
+00:03:15,540 --> 00:03:23,700
+Burası çok az farklı ihtiyaçları olan grupları birbirinden ayırdığımız yerdir.
+
+30
+00:03:23,700 --> 00:03:28,980
+Birinci modülde belirttiğim gibi, çalıştığım
+
+31
+00:03:28,980 --> 00:03:35,070
+Kennesaw Eyalet Üniversitesi'nde yapmam gereken bir projeyi tamamlamanız gerekmesinin adil olduğunu düşündüm,
+
+32
+00:03:35,070 --> 00:03:46,320
+öğrencilere pratik işe hazır bilgi sağlama konusunda tutkuluyuz. Bizim meydan okumamız nedir? Bu kadar
+
+33
+00:03:46,320 --> 00:03:52,260
+çok öğrenciyle, ve personel üzerinde sınırlı sayıda kariyer planlama danışmanı?
+
+34
+00:03:52,260 --> 00:04:00,390
+Her yıl 34.000 öğrencinin
+
+35
+00:04:00,390 --> 00:04:07,500
+hayallerindeki işleri ve kariyerleri bulmasına nasıl yardımcı olabiliriz? Bizim fikrimiz nedir? Yenilikçi
+
+36
+00:04:07,530 --> 00:04:14,370
+ve girişimci olmaya çalışan bir grubumuz var. Bu arada, bir başkasının
+
+37
+00:04:14,400 --> 00:04:21,990
+sahip olduğu bir organizasyonun içinde girişimci olmaya çalışırken bir iç girişimcisiniz. Ona bir tutam şov verin, iç girişimci
+
+38
+00:04:21,990 --> 00:04:27,870
+kelimesini icat eden üçüncü, iç girişimcileri
+
+39
+00:04:29,520 --> 00:04:36,330
+çok büyük bir üniversitenin içinde yenilikçiler ve girişimcilerden oluşan bir ekip olarak yapan hayalperestler olarak tanımlar..
+
+40
+00:04:42,750 --> 00:04:48,900
+Yenilikçi bir çevrimiçi oyunlaştırma platformu kullanarak araştırma onaylı kariyer planlama bilgi ve becerileri sunan bir kariyere hazır mobil öğrenme programı geliştirmek istiyoruz..
+
+41
+00:04:54,120 --> 00:05:01,740
+Tamam, bu fikri göz önünde bulundurarak, müşteri segmentlerimiz kim olacak Geçici olarak
+
+42
+00:05:01,740 --> 00:05:09,870
+yedi müşteri segmenti belirledik.
+
+43
+00:05:09,870 --> 00:05:15,780
+İlki lise öğrencileri ve son sınıf öğrencileri. Düşünce, belki de kariyer planlama sürecine
+
+44
+00:05:15,780 --> 00:05:21,720
+lise düzeyinde başlamamız gerektiğidir.. Düşünce şu ki, kariyer planlaması şu anda yapılırsa,
+
+45
+00:05:21,720 --> 00:05:28,530
+gençlerin doğru üniversiteyi ve doğru ana dalını seçme şansları daha yüksek olacaktır. müşteri
+
+46
+00:05:28,530 --> 00:05:33,990
+segmenti iki, üniversite birinci sınıf öğrencileri ve ikinci sınıf öğrencileri başka bir olası müşteri
+
+47
+00:05:33,990 --> 00:05:41,610
+segmentidir, yanı sıra üniversite öğrencileri ve son sınıf öğrencileri.
+
+48
+00:05:41,610 --> 00:05:49,620
+Belki de bu aşamada
+
+49
+00:05:49,620 --> 00:05:54,930
+genç bir kişi kariyer planlama tavsiyelerine en açık olanıdır. müşteri segmenti numaralı
+
+50
+00:05:54,990 --> 00:06:00,570
+lise öğrencilerinin dört ebeveyni, düşünce, öğrencilerin
+
+51
+00:06:00,570 --> 00:06:05,940
+kendileri yerine öğrencilerin ebeveynlerinin, daha karlı, daha motive bir müşteri segmenti olabileceğidir. Bu nedenle, üniversite öğrencilerinin ebeveynleri
+
+52
+00:06:05,940 --> 00:06:14,340
+beş numaralı müşteri segmenti olacaktır. Altı numaralı bir diğer önemli müşteri segmenti,
+
+53
+00:06:14,340 --> 00:06:19,260
+yıllarca süren askerlik hizmetinden sonra kamusal hayata dönen askeri gazilerimize kariyer planlama hizmetleri sunmaktır.
+
+54
+00:06:19,260 --> 00:06:24,630
+, ve hayallerindeki ikinci işi veya kariyeri bulmak için yardıma ihtiyaç duyabilir.
+
+55
+00:06:27,570 --> 00:06:33,120
+Ve yedi numaralı son müşteri segmenti,
+
+56
+00:06:33,120 --> 00:06:40,800
+aynı zorlukla mücadele eden diğer kolejler ve üniversiteler olabilir. Tamam, karar vermek çok cazip,
+
+57
+00:06:41,220 --> 00:06:45,960
+tüm bu müşteri segmentlerine ulaşmaya ve hizmet etmeye çalışalım. Hepsi önemli,
+
+58
+00:06:46,080 --> 00:06:51,450
+ve hepsinin kariyer planlaması konusunda yardıma ihtiyacı var. Ancak, öğrendiğimiz gibi,
+
+59
+00:06:51,450 --> 00:06:58,740
+sadece bir müşteri segmenti seçerek başlamak en iyisidir. Ve eğer başarılı olursak ve ancak o zaman
+
+60
+00:06:58,740 --> 00:07:06,450
+işi genişletmeyi ve diğer segmentlere ulaşmayı düşüneceğiz. Tamam.
+
+61
+00:07:06,450 --> 00:07:14,340
+İş modeli tuval projem için, beş numaralı müşteri segmentini seçmeye karar verdim,
+
+62
+00:07:14,340 --> 00:07:18,840
+üniversite çağındaki öğrencilerin ebeveynleri,
+
+63
+00:07:18,870 --> 00:07:24,570
+kariyer hazırlığı mobil öğrenme programını satın almakla en çok ilgileneceklerini düşünüyorum. Bu müşteri
+
+64
+00:07:24,570 --> 00:07:30,570
+segmentinin ortak noktası, çocukları için derin bir sevgi,
+
+65
+00:07:30,570 --> 00:07:36,240
+tatmin edici bir kariyer bulmalarına yardımcı olmak için güçlü bir istek ve
+
+66
+00:07:36,240 --> 00:07:42,900
+çocuklarının üniversite eğitimine yaptıkları yatırımlardan iyi bir getiri elde etme konusunda yoğun bir ilgi. Bu faktörler nedeniyle, bu müşteri
+
+67
+00:07:42,900 --> 00:07:48,660
+segmenti, çok kaliteli bir Kariyer
+
+68
+00:07:48,660 --> 00:07:59,160
+Planlama Programı için adil bir fiyat ödemeye en çok motive olmuş olabilir. Ardından, modül iki ödeviniz hakkında konuşalım. İlk olarak,
+
+69
+00:07:59,160 --> 00:08:03,720
+tartışmaya katıldığınızdan ve soruyu cevapladığınızdan emin olun. İş modelinizi
+
+70
+00:08:08,580 --> 00:08:18,030
+görselleştirme başlıklı animasyon videosunu izlerken Walt tarafından öğrendiğim en önemli şey nedir? İkincisi, iki başvuru ödevi vardır. Şimdi
+
+71
+00:08:18,030 --> 00:08:23,700
+fikrinizi göz önünde bulundurarak,
+
+72
+00:08:23,730 --> 00:08:29,670
+fikrinizle en çok ilgilenebilecek müşteri segmentlerini belirleme sırası sizde. Ardından,
+
+73
+00:08:29,670 --> 00:08:36,840
+en önemli olduğunu düşündüğünüz bir müşteri segmentini seçme konusunda önemli bir karar verin. İyi şanslar ve
+
+74
+00:08:36,840 --> 00:08:39,480
+üçüncü modülün başında tekrar bir araya geleceğiz

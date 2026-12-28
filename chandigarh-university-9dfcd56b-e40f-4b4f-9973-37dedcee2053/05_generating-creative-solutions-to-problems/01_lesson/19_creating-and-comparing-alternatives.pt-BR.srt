@@ -1,0 +1,555 @@
+1
+00:00:01,275 --> 00:00:06,307
+Neste vídeo, gostaria de falar sobre 
+o poder de criar e comparar alternativas.
+
+2
+00:00:06,307 --> 00:00:08,723
+E, para fazer isso, vou compartilhar com vocês
+uma pesquisa
+
+3
+00:00:08,723 --> 00:00:13,572
+que o Steven Dow fez comigo
+como pós-doutorando na Universidade de Stanford.
+
+4
+00:00:14,741 --> 00:00:18,340
+Quando você está projetando algo,
+faz mais sentido ir atrás de qualidade
+
+5
+00:00:18,340 --> 00:00:21,940
+e tentar criar o melhor design possível?
+
+6
+00:00:21,940 --> 00:00:29,131
+Ou faz mais sentido ir atrás de quantidade primeiro,
+como caminho para testar, aprender e entender?
+
+7
+00:00:29,131 --> 00:00:34,967
+Tem uma história que o Bayles e o Orland contam sobre
+um professor de arte que divide a turma ao meio,
+
+8
+00:00:34,967 --> 00:00:37,046
+e diz para uma metade da turma:
+
+9
+00:00:37,046 --> 00:00:42,779
+"Você será avaliado exclusivamente
+pela qualidade do seu melhor trabalho."
+
+10
+00:00:42,779 --> 00:00:44,557
+Ele diz para a outra metade da turma:
+
+11
+00:00:44,557 --> 00:00:48,281
+"Vocês serão avaliados pela quantidade
+de coisas que fizerem.
+
+12
+00:00:48,281 --> 00:00:52,446
+Não importa o quão bom seja,
+só importa quantos vocês farão."
+
+13
+00:00:52,446 --> 00:00:57,799
+E o que esse professor descobriu foi que enquanto o grupo da quantidade estava ocupado lidando com pilhas de trabalho
+
+14
+00:00:57,799 --> 00:00:59,842
+e aprendendo com seus erros,
+
+15
+00:00:59,842 --> 00:01:02,613
+o grupo da qualidade sentou para discutir
+teorias, e ao final do dia
+
+16
+00:01:02,613 --> 00:01:07,705
+eles não tinham muito para mostrar sobre seus esforços 
+além de teorias pomposas e pilhas de argila sem vida.
+
+17
+00:01:07,705 --> 00:01:14,096
+Sendo assim, nossa intuição nos diz que produzir rapidamente várias alternativas tem grande valia.
+
+18
+00:01:14,096 --> 00:01:19,095
+E, para explorar isso mais a fundo, o Steven e eu
+pedimos pessoas para criarem dispositivos de queda para ovos.
+
+19
+00:01:19,095 --> 00:01:21,096
+Talvez você já tenha feito isso quando estava no ensino médio.
+
+20
+00:01:21,096 --> 00:01:23,898
+Se você não fez, é muito divertido
+e eu recomendo que você tente.
+
+21
+00:01:23,898 --> 00:01:25,708
+E o que você pode fazer com um dispositivo
+de queda para ovos?
+
+22
+00:01:25,708 --> 00:01:30,286
+Você vai construir uma engenhoca
+que protegerá um ovo de uma queda.
+
+23
+00:01:30,286 --> 00:01:36,432
+Aqui nós jogamos um pela janela do meu escritório no terceiro andar 
+e, surpreendentemente, o ovo sobreviveu.
+
+24
+00:01:36,432 --> 00:01:42,083
+Nós testamos variações desse design com um monte de pessoas
+e elas inventaram todo tipo de coisas.
+
+25
+00:01:42,083 --> 00:01:47,588
+Elas tiveram ideias boas e ruins,
+algumas soluções criativas e outras sem nenhuma criatividade.
+
+26
+00:01:47,588 --> 00:01:50,460
+E algo muito interessante é que,
+
+27
+00:01:50,460 --> 00:01:58,479
+no geral, as pessoas escolhem
+uma ideia no começo e ficam com ela até o fim.
+
+28
+00:01:58,479 --> 00:02:02,582
+Aqui estão alguns participantes
+falando sobre suas experiências.
+
+29
+00:02:02,582 --> 00:02:07,395
+"Não, não sei, por alguma razão essa parece
+ser a única ideia.
+
+30
+00:02:07,395 --> 00:02:12,163
+Precisa ter uma plataforma
+e então, se possível, faremos o acolchoamento com os materiais.
+
+31
+00:02:12,163 --> 00:02:14,286
+Não vejo outra alternativa."
+
+32
+00:02:14,286 --> 00:02:18,331
+"Não sou bom em pensar fora da caixa,
+
+33
+00:02:18,331 --> 00:02:21,977
+então eu tive uma ideia
+e ia tentar fazê-la funcionar."
+
+34
+00:02:21,977 --> 00:02:27,512
+"Eu meio que fui na ideia do paraquedas,
+que era o que eu tinha em mente desde o começo."
+
+35
+00:02:27,512 --> 00:02:33,249
+"Esta é a melhor abordagem
+para um projeto assim."
+
+36
+00:02:34,172 --> 00:02:38,970
+O que vemos aqui é um exemplo do que
+Karl Duncker chamou de "fixação funcional".
+
+37
+00:02:38,970 --> 00:02:44,585
+Em vários experimentos que ele fez nos anos 40,
+ele deu às pessoas tarefas como esta:
+
+38
+00:02:44,585 --> 00:02:50,103
+"Prenda a vela à parede de modo que
+nenhuma cera pingue sobre a mesa."
+
+39
+00:02:50,103 --> 00:02:53,352
+Dez, vinte por cento das pessoas descobriram como.
+
+40
+00:02:53,352 --> 00:03:03,245
+Pare um pouco
+e veja se você consegue descobrir.
+
+41
+00:03:03,245 --> 00:03:07,665
+A solução - como alguns de vocês descobriram,
+mas aposto que muitos não -
+
+42
+00:03:07,665 --> 00:03:13,495
+é pegar a caixa que contém as tachas
+e usar como recipiente para a vela.
+
+43
+00:03:13,495 --> 00:03:16,619
+Isso protegerá a mesa contra os pingos de cera.
+
+44
+00:03:16,619 --> 00:03:24,239
+E o interessante é que, como as tachas
+estão dentro da caixa, não vemos a caixa.
+
+45
+00:03:24,239 --> 00:03:29,640
+Se você der às pessoas as mesmas coisas,
+mas com as tachas fora da caixa,
+
+46
+00:03:29,640 --> 00:03:33,851
+de repente a caixa vira um recurso óbvio
+
+47
+00:03:33,851 --> 00:03:37,074
+e praticamente todo mundo
+resolve o mesmo problema.
+
+48
+00:03:37,074 --> 00:03:39,463
+Então, o Stephen e eu começamos
+a tentar descobrir
+
+49
+00:03:39,463 --> 00:03:44,788
+se conseguíamos melhorar o processo criativo das pessoas,
+de modo que elas explorassem mais alternativas.
+
+50
+00:03:44,788 --> 00:03:49,533
+E uma das coisas que fizemos foi forçar as pessoas
+a criar múltiplas alternativas em paralelo.
+
+51
+00:03:49,533 --> 00:03:52,162
+Chamamos isso de "Prototipagem Paralela".
+
+52
+00:03:52,162 --> 00:03:58,653
+E, neste estudo em particular, pedimos para as pessoas
+criarem anúncios gráficos para a web.
+
+53
+00:03:58,653 --> 00:04:01,509
+Então, nós vamos colocar as pessoas
+sob uma das duas condições:
+
+54
+00:04:01,509 --> 00:04:07,824
+Ou você vai estar sob uma condição serial,
+em que criará iterativamente 6 protótipos do começo ao fim;
+
+55
+00:04:07,824 --> 00:04:13,635
+ou sob uma condição paralela, em que criará
+três alternativas, receberá feedback,
+criará mais duas,
+
+56
+00:04:13,635 --> 00:04:16,080
+receberá feedback, e então fará a versão final.
+
+57
+00:04:16,080 --> 00:04:20,834
+Devo esclarecer que o tempo disponibilizado
+foi exatamente o mesmo para as duas condições,
+
+58
+00:04:20,834 --> 00:04:24,506
+e nas duas condições as pessoas receberam
+a mesma quantidade de feedbacks.
+
+59
+00:04:24,506 --> 00:04:27,631
+A única diferença foi quando
+e como elas receberam.
+
+60
+00:04:29,354 --> 00:04:33,709
+E, novamente, as pessoas criaram
+vários tipos de coisas. Ideias criativas e ideias ruins,
+
+61
+00:04:33,709 --> 00:04:41,923
+bem executadas e mal executadas, e, no geral,
+pudemos medir, usando web analytics,
+
+62
+00:04:41,923 --> 00:04:46,617
+pela taxa de cliques
+que tivemos com aqueles anúncios.
+
+63
+00:04:46,617 --> 00:04:52,580
+E assim, nos últimos anos,
+publicamos milhões de anúncios na web.
+
+64
+00:04:52,580 --> 00:04:57,868
+E o que vemos é que, no geral,
+os participantes sujeitos ao método paralelo -
+
+65
+00:04:57,868 --> 00:05:02,806
+aqueles que foram forçados a criar várias alternativas
+em paralelo - tiveram uma taxa de cliques mais alta.
+
+66
+00:05:02,806 --> 00:05:07,168
+Os anúncios que eles criaram foram mais clicados
+que os anúncios dos que estavam sob a condição serial.
+
+67
+00:05:07,168 --> 00:05:13,247
+E não somente isso, mas as pessoas que clicaram
+naqueles anúncios e foram para o site em seguida
+
+68
+00:05:13,247 --> 00:05:16,329
+passaram muito mais tempo naquele site.
+
+69
+00:05:16,329 --> 00:05:21,500
+E o que isso quer dizer é que estamos
+captando as pessoas certas por meio desses anúncios.
+
+70
+00:05:22,039 --> 00:05:27,799
+Também tivemos especialistas - tanto profissionais
+de publicidade, quanto clientes do site -
+
+71
+00:05:27,799 --> 00:05:34,171
+avaliando a qualidade dos anúncios. E os especialistas
+também julgaram a qualidade dos anúncios paralelos
+como sendo mais alta.
+
+72
+00:05:34,171 --> 00:05:38,720
+E depois tivemos um público online avaliando
+os anúncios pela diversidade.
+
+73
+00:05:38,720 --> 00:05:42,592
+E o que vemos é que os anúncios
+na condição paralela são mais diversos.
+
+74
+00:05:44,330 --> 00:05:48,625
+E então, por que a condição paralela
+produz melhores resultados?
+
+75
+00:05:49,379 --> 00:05:53,754
+Acho que uma coisa importante que
+a condição paralela faz
+
+76
+00:05:53,754 --> 00:05:56,904
+é que separa seu ego da sua criação.
+
+77
+00:05:56,904 --> 00:06:02,655
+Se eu tenho apenas uma ideia e você criticá-la,
+vou tratar isso como um feedback sobre mim.
+
+78
+00:06:02,655 --> 00:06:06,412
+Mas, se eu tenho múltiplas ideias
+e sou criticado,
+
+79
+00:06:06,412 --> 00:06:12,150
+posso ver que é um feedback sobre a ideia,
+e não sobre mim como pessoa.
+
+80
+00:06:12,150 --> 00:06:18,083
+Além disso, criando múltiplas alternativas, as pessoas
+ficam automaticamente inspiradas a comparar as suas criações
+
+81
+00:06:18,083 --> 00:06:23,213
+experimentar e transferir o que aprenderam com um 
+design à medida que evoluem com ele.
+
+82
+00:06:24,029 --> 00:06:27,173
+E vemos que isso se aplica a uma grande variedade de situações.
+
+83
+00:06:27,173 --> 00:06:30,847
+Por exemplo, na pesquisa da Dendre Gentner
+sobre negociação empresarial,
+
+84
+00:06:30,847 --> 00:06:34,524
+ela pediu que participantes lessem
+casos da faculdade de administração.
+
+85
+00:06:34,524 --> 00:06:40,286
+Uns deveriam ler os casos um de cada vez
+e pensar neles individualmente,
+
+86
+00:06:40,286 --> 00:06:44,555
+outros deveriam ler dois casos por vez
+e compará-los.
+
+87
+00:06:44,555 --> 00:06:49,219
+E ela descobriu que quando as pessoas
+comparavam dois casos,
+
+88
+00:06:49,219 --> 00:06:53,057
+a fim de contrastá-los e
+ver as similaridade,
+
+89
+00:06:53,057 --> 00:06:58,804
+elas conseguiam extrair três vezes
+mais conhecimento desses casos
+
+90
+00:06:58,804 --> 00:07:04,506
+e transferir para uma nova tarefa de negociação.
+
+91
+00:07:04,506 --> 00:07:10,410
+Então, o que tiramos disso é que talvez
+haja grandes vantagens em se criar múltiplas alternativas,
+
+92
+00:07:10,410 --> 00:07:13,980
+especialmente para equipes de projeto
+e não apenas para projetos individuais.
+
+93
+00:07:13,980 --> 00:07:18,925
+Sendo assim, o próximo experimento que fizemos abordou o compartilhamento de múltiplas alternativas.
+
+94
+00:07:20,064 --> 00:07:23,846
+Mesma ideia central,
+mas com um novo cliente agora.
+
+95
+00:07:23,846 --> 00:07:27,048
+E nós vamos pedir às pessoas
+para: ou criarem e compartilharem vários,
+
+96
+00:07:27,048 --> 00:07:29,423
+ou criarem vários e compartilharem o melhor,
+
+97
+00:07:29,423 --> 00:07:32,319
+ou criarem e compartilharem apenas um.
+
+98
+00:07:32,319 --> 00:07:35,758
+Os participantes criaram
+vários designs diferentes.
+
+99
+00:07:35,758 --> 00:07:37,781
+E o que você pode ver é que
+
+100
+00:07:37,781 --> 00:07:42,327
+a condição "compartilhar múltiplos" supera drasticamente as outras duas outras condições.
+
+101
+00:07:42,327 --> 00:07:48,257
+Ou seja, ser capaz de criar e compartilhar vários designs
+tem benefícios significativos para as equipes.
+
+102
+00:07:48,257 --> 00:07:50,826
+E há inúmeras razões para isso.
+
+103
+00:07:50,826 --> 00:07:55,117
+Eu gostaria de pontuar uma em particular, que é o aumento da harmonia do grupo.
+
+104
+00:07:55,117 --> 00:07:59,745
+Quando perguntamos às pessoas como elas se sentiam 
+em relação aos seus colegas, tanto antes quanto depois da tarefa,
+
+105
+00:07:59,745 --> 00:08:06,784
+na condição "criar e compartilhar um",
+as pessoas se sentiram pior em relação ao colega no final.
+
+106
+00:08:06,784 --> 00:08:13,907
+A abordagem do design único pode criar
+inimizade e hostilidade entre colegas,
+
+107
+00:08:13,907 --> 00:08:19,404
+ao passo que, ao criar e compartilhar múltiplos designs,
+as pessoas gostaram mais de seus colegas no final.
+
+108
+00:08:20,465 --> 00:08:25,290
+Um benefício importante de se compartilhar múltiplos designs,
+tanto para os usuários quanto para os designers,
+
+109
+00:08:25,290 --> 00:08:30,898
+é que alternativas oferecem um vocabulário
+para se falar sobre os possíveis designs.
+
+110
+00:08:30,898 --> 00:08:35,072
+Como Tohidi e seus colegas mostraram,
+isso pode ser especialmente valioso para usuários,
+
+111
+00:08:35,072 --> 00:08:38,220
+porque eles não sabem
+quantos designs possíveis existem.
+
+112
+00:08:38,220 --> 00:08:42,407
+Dessa forma, múltiplas alternativas
+propiciam esse vocabulário.
+
+113
+00:08:43,268 --> 00:08:46,559
+Eu espero que a aula de hoje tenha
+fornecido a vocês as ferramentas conceituais
+
+114
+00:08:46,559 --> 00:08:49,490
+que justificam a importância de se criar
+várias alternativas diferentes.
+
+115
+00:08:49,490 --> 00:08:53,302
+E espero que isso seja realmente útil a vocês
+ao longo dos seus projetos de design.
+
+116
+00:08:53,302 --> 00:08:56,640
+Até a próxima.
+Tradução: Gisele Lopes | Revisão: Bárbara Darques

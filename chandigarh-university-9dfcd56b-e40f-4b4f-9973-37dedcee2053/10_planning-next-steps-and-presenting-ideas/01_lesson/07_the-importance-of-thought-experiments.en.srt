@@ -1,0 +1,187 @@
+1
+00:00:00,000 --> 00:00:04,207
+In hypothesis driven thinking,
+
+2
+00:00:04,207 --> 00:00:08,871
+there are two kinds of experiments.
+
+3
+00:00:08,871 --> 00:00:13,978
+Field experiments, which allow us to
+generate new data that didn't exist
+
+4
+00:00:13,978 --> 00:00:19,019
+before and thought experiments,
+which we use data that already exists.
+
+5
+00:00:19,019 --> 00:00:23,997
+In this video, I want to talk about
+conducting thought experiments.
+
+6
+00:00:23,997 --> 00:00:26,233
+For those outside of science,
+
+7
+00:00:26,233 --> 00:00:32,352
+the concept of using thought experiments
+to make decisions can seem quite foreign.
+
+8
+00:00:32,352 --> 00:00:36,896
+But it's a fundamental skill
+that you'll need to use to make
+
+9
+00:00:36,896 --> 00:00:40,381
+decisions under conditions of uncertainty.
+
+10
+00:00:40,381 --> 00:00:45,099
+For example, we know that it's
+the preferred thinking mode used by
+
+11
+00:00:45,099 --> 00:00:48,764
+strategy consultants in
+their day to day work.
+
+12
+00:00:48,764 --> 00:00:52,808
+In environments of
+significant ongoing change,
+
+13
+00:00:52,808 --> 00:00:56,666
+answering the wrong
+question is a big problem.
+
+14
+00:00:56,666 --> 00:01:01,417
+And we often don't know what the best
+alternative solutions are when we
+
+15
+00:01:01,417 --> 00:01:02,774
+start the process.
+
+16
+00:01:02,774 --> 00:01:07,626
+Because of this traditional
+approaches to decision making
+
+17
+00:01:07,626 --> 00:01:11,701
+where we first carefully
+define the one problem,
+
+18
+00:01:11,701 --> 00:01:16,554
+lay out a comprehensive range
+of alternative solutions and
+
+19
+00:01:16,554 --> 00:01:22,586
+then select the supposedly one optimal
+one, just don't work very well.
+
+20
+00:01:22,586 --> 00:01:27,460
+In these circumstances,
+a hypothesis driven approach works much
+
+21
+00:01:27,460 --> 00:01:32,256
+better because it solves the problem
+in a way that's iterative.
+
+22
+00:01:32,256 --> 00:01:36,942
+That is,
+we select just one promising hypothetical
+
+23
+00:01:36,942 --> 00:01:41,412
+solution early in the process and
+then we go out and
+
+24
+00:01:41,412 --> 00:01:45,790
+get data to see if our data confirms or
+refuse it.
+
+25
+00:01:45,790 --> 00:01:50,749
+This is of course just a description
+of the scientific method that most of
+
+26
+00:01:50,749 --> 00:01:53,122
+us learned in elementary school.
+
+27
+00:01:53,122 --> 00:01:57,432
+A method that focuses first
+on the creative generation of
+
+28
+00:01:57,432 --> 00:02:02,553
+alternative hypotheses and
+then on their subsequent validation or
+
+29
+00:02:02,553 --> 00:02:05,180
+refuting through the use of data.
+
+30
+00:02:05,180 --> 00:02:10,133
+Thought experiments require us
+to consider very carefully our
+
+31
+00:02:10,133 --> 00:02:13,786
+definition of the question
+we want to answer.
+
+32
+00:02:13,786 --> 00:02:17,988
+Then to construct an array
+of specific testable and
+
+33
+00:02:17,988 --> 00:02:22,102
+actionable potential
+answers to that question.
+
+34
+00:02:22,102 --> 00:02:27,286
+And then finally to test that array
+by gathering data to determine
+
+35
+00:02:27,286 --> 00:02:31,630
+which one answer best explains
+the situation at hand.
+
+36
+00:02:31,630 --> 00:02:36,944
+It's a process of iteration and
+learning in which both the definition
+
+37
+00:02:36,944 --> 00:02:42,090
+of the problem and the solution
+are not neatly compartmentalized.
+
+38
+00:02:42,090 --> 00:02:47,857
+Rather, the testing process creates
+opportunities to reshape and to sharpen
+
+39
+00:02:47,857 --> 00:02:53,463
+the definition of the problem, as well
+as to refine our hypotheses as we go.

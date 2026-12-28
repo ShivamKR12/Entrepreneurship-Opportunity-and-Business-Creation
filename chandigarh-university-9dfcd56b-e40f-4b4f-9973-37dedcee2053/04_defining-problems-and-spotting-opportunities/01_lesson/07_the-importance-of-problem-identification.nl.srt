@@ -1,0 +1,599 @@
+1
+00:00:00,000 --> 00:00:02,220
+Het succes van een project
+
+2
+00:00:02,220 --> 00:00:05,860
+hangt vaak af van het vermogen om het juiste probleem te identificeren.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein merkte op dat als
+
+4
+00:00:08,070 --> 00:00:10,160
+ik één uur had om de wereld te redden,
+
+5
+00:00:10,160 --> 00:00:13,000
+ik 59 minuten zou besteden aan het definiëren van het probleem.
+
+6
+00:00:16,200 --> 00:00:18,040
+Hoe zou u het uur gebruiken om een probleem op te lossen in een snel bedrijfsscenario?
+
+7
+00:00:18,040 --> 00:00:19,460
+Een veel voorkomende eerste reactie op
+
+8
+00:00:19,460 --> 00:00:21,620
+een probleem is om overhaaste conclusies te trekken en
+
+9
+00:00:21,620 --> 00:00:23,460
+te proberen de symptomen te verhelpen
+
+10
+00:00:23,460 --> 00:00:26,135
+in plaats van je te concentreren op de oorzaak.
+
+11
+00:00:26,135 --> 00:00:28,430
+Als je een blaar op je voet hebt,
+
+12
+00:00:28,430 --> 00:00:30,490
+plak je daar dan een pleister op of
+
+13
+00:00:30,490 --> 00:00:32,750
+vervang je je schoenen voor comfortabelere schoenen?
+
+14
+00:00:32,750 --> 00:00:35,030
+De schoenen zijn het probleem dat je moet aanpakken.
+
+15
+00:00:35,030 --> 00:00:37,190
+De blaar is slechts een symptoom.
+
+16
+00:00:37,190 --> 00:00:40,925
+Als je naar andere schoenen wisselt, heb je geen blaren meer.
+
+17
+00:00:40,925 --> 00:00:43,000
+Laten we eens kijken naar twee voorbeelden van
+
+18
+00:00:43,000 --> 00:00:45,620
+het verkeerd identificeren van een bedrijfsprobleem en
+
+19
+00:00:45,620 --> 00:00:48,020
+bekijken hoe een verkeerde diagnose
+
+20
+00:00:48,020 --> 00:00:50,240
+kan leiden tot een cascade van problemen,
+
+21
+00:00:50,240 --> 00:00:53,660
+waaronder verspilde middelen, misplaatste inspanningen
+
+22
+00:00:53,660 --> 00:00:56,360
+en uiteindelijk het mislukken van een project.
+
+23
+00:00:56,360 --> 00:00:58,820
+Overweeg eerst een scenario waarin
+
+24
+00:00:58,820 --> 00:01:00,560
+een groot farmaceutisch bedrijf
+
+25
+00:01:00,560 --> 00:01:03,320
+worstelt met een daling van de productiviteit van werknemers,
+
+26
+00:01:03,320 --> 00:01:05,580
+waardoor een goedkeuringsproces voor geneesmiddelen
+
+27
+00:01:05,580 --> 00:01:07,795
+steeds langer duurt.
+
+28
+00:01:07,795 --> 00:01:10,000
+Een eerste reactie zou kunnen zijn om aan te nemen
+
+29
+00:01:10,000 --> 00:01:12,100
+dat het automatiseren van het
+
+30
+00:01:12,100 --> 00:01:13,860
+proces door het online indienen van
+
+31
+00:01:13,860 --> 00:01:17,035
+geneesmiddelendocumentatie de verwerkingstijd zal versnellen.
+
+32
+00:01:17,035 --> 00:01:21,130
+Een ervaren bedrijfsanalist zou echter kunnen ontdekken dat
+
+33
+00:01:21,130 --> 00:01:23,290
+het kernprobleem niet ligt in
+
+34
+00:01:23,290 --> 00:01:26,990
+de productiviteit van individuen of het proces zelf,
+
+35
+00:01:26,990 --> 00:01:29,650
+maar in de kwaliteit van de documentatie en
+
+36
+00:01:29,650 --> 00:01:31,550
+de buitensporige controles die nodig zijn om
+
+37
+00:01:31,550 --> 00:01:33,750
+de nodige informatie te verzamelen.
+
+38
+00:01:33,750 --> 00:01:35,830
+De oplossing zou kunnen bestaan uit het creëren van
+
+39
+00:01:35,830 --> 00:01:39,510
+een gestandaardiseerd sjabloon voor geneesmiddelendocumentatie om
+
+40
+00:01:39,510 --> 00:01:43,030
+consistentie en volledigheid te garanderen, en het geven van workshops
+
+41
+00:01:43,030 --> 00:01:44,870
+om werknemers
+
+42
+00:01:44,870 --> 00:01:46,950
+te trainen in het nauwkeurig invullen van deze sjablonen.
+
+43
+00:01:46,950 --> 00:01:48,370
+Zonder tussenkomst van
+
+44
+00:01:48,370 --> 00:01:50,270
+de bedrijfsanalist zou
+
+45
+00:01:50,270 --> 00:01:52,130
+de organisatie in dit geval
+
+46
+00:01:52,130 --> 00:01:55,030
+tijd en geld kunnen investeren in automatiseringsupdates.
+
+47
+00:01:55,030 --> 00:01:57,290
+Die onjuiste focus is niet gericht op
+
+48
+00:01:57,290 --> 00:01:59,750
+het echte probleem en maakt een omleiding van
+
+49
+00:01:59,750 --> 00:02:01,990
+middelen die kunnen worden gebruikt om de
+
+50
+00:02:01,990 --> 00:02:04,770
+documentatie te verbeteren en buitensporige controles te verminderen.
+
+51
+00:02:06,250 --> 00:02:09,800
+Laten we voor het tweede voorbeeld eens kijken naar een echt project uit 1971.
+
+52
+00:02:09,800 --> 00:02:12,730
+In samenwerking met de Noorse regering is
+
+53
+00:02:12,730 --> 00:02:14,610
+de Wereldbank begonnen aan
+
+54
+00:02:14,610 --> 00:02:17,750
+een project om het leven van de Turkana-bevolking,
+
+55
+00:02:17,750 --> 00:02:22,050
+een semi-nomadische stam die rond het Turkanameer in Kenia leeft, te verbeteren.
+
+56
+00:02:22,050 --> 00:02:25,690
+Het idee van het project was dat de Turkana-vissers
+
+57
+00:02:25,690 --> 00:02:29,545
+meervissen zouden vangen, genaamd Nijlbaars en tilapia.
+
+58
+00:02:29,545 --> 00:02:32,490
+Vervolgens verkochten ze de bevroren vis in steden in Kenia
+
+59
+00:02:32,490 --> 00:02:36,070
+en exporteerden ze hun vangst ook naar andere Afrikaanse landen.
+
+60
+00:02:36,070 --> 00:02:38,560
+De regeling voor diepgevroren vis is ontwikkeld
+
+61
+00:02:38,560 --> 00:02:41,140
+door Noorse consultants die hebben vernomen
+
+62
+00:02:41,140 --> 00:02:43,780
+dat lokale vissers deze vis hebben gevangen in de
+
+63
+00:02:43,780 --> 00:02:47,020
+Golf van Ferguson en in de buurt van Lake Turkana Cove.
+
+64
+00:02:47,020 --> 00:02:49,740
+Met een investering van $22 miljoen
+
+65
+00:02:49,740 --> 00:02:53,040
+werd een grote visverwerkingsfabriek gebouwd.
+
+66
+00:02:53,040 --> 00:02:54,640
+De verwachte resultaten van
+
+67
+00:02:54,640 --> 00:02:57,320
+het project waren dat banen gecreëerd door
+
+68
+00:02:57,320 --> 00:02:59,380
+visserij en visverwerking de
+
+69
+00:02:59,380 --> 00:03:02,660
+inkomens zouden verhogen en de lokale armoede zouden verminderen.
+
+70
+00:03:02,660 --> 00:03:04,795
+Lijkt me een geweldig initiatief?
+
+71
+00:03:04,795 --> 00:03:08,240
+Nee. Het project was een enorme mislukking.
+
+72
+00:03:08,240 --> 00:03:09,780
+De visverwerkingsfabriek
+
+73
+00:03:09,780 --> 00:03:12,080
+werd kort na de voltooiing gesloten,
+
+74
+00:03:12,080 --> 00:03:15,080
+waardoor de aanzienlijke investering waardeloos werd.
+
+75
+00:03:15,080 --> 00:03:18,200
+Het project was gericht op het oplossen van lokale armoede,
+
+76
+00:03:18,200 --> 00:03:20,815
+een symptoom, niet het kernprobleem.
+
+77
+00:03:20,815 --> 00:03:23,750
+De Turkana waren een semi-nomadisch volk.
+
+78
+00:03:23,750 --> 00:03:26,430
+Ze voedden zich voornamelijk met melk en vlees
+
+79
+00:03:26,430 --> 00:03:29,055
+van hun vee en zelden met vis.
+
+80
+00:03:29,055 --> 00:03:31,970
+Vissen werd beschouwd als een denigrerende roeping.
+
+81
+00:03:31,970 --> 00:03:34,030
+Terwijl sommige lokale vissers
+
+82
+00:03:34,030 --> 00:03:35,970
+vis vingen in de Golf van Ferguson,
+
+83
+00:03:35,970 --> 00:03:38,010
+waren dit alleen de inwoners van Turkana
+
+84
+00:03:38,010 --> 00:03:39,790
+die geen vee hadden.
+
+85
+00:03:39,790 --> 00:03:41,730
+Een ander onvoorzien probleem
+
+86
+00:03:41,730 --> 00:03:43,750
+was dat de visvriesinstallatie
+
+87
+00:03:43,750 --> 00:03:46,010
+meer elektriciteit nodig
+
+88
+00:03:46,010 --> 00:03:48,450
+had dan in het hele Turkana-district beschikbaar was,
+
+89
+00:03:48,450 --> 00:03:50,930
+en vanwege de hoge koelkosten
+
+90
+00:03:50,930 --> 00:03:53,710
+kon niemand het zich veroorloven de bevroren vis te kopen.
+
+91
+00:03:53,710 --> 00:03:56,050
+De uitvoering van het project
+
+92
+00:03:56,050 --> 00:03:59,035
+had ook andere, nog ernstigere gevolgen.
+
+93
+00:03:59,035 --> 00:04:01,460
+De goedwillende adviseurs brachten
+
+94
+00:04:01,460 --> 00:04:03,775
+veel Turkana-mensen naar de oever van het meer,
+
+95
+00:04:03,775 --> 00:04:06,850
+gaven ze boten en leerden hen vissen.
+
+96
+00:04:06,850 --> 00:04:08,880
+Door het mislukken van het project
+
+97
+00:04:08,880 --> 00:04:11,620
+hadden deze mensen geen middelen meer om in
+
+98
+00:04:11,620 --> 00:04:14,840
+hun levensonderhoud te voorzien en moesten ze zich tot voedselhulp wenden om te overleven.
+
+99
+00:04:14,840 --> 00:04:18,140
+Het project verspilde niet alleen een aanzienlijke som geld,
+
+100
+00:04:18,140 --> 00:04:20,120
+maar maakte de situatie ook nog erger.
+
+101
+00:04:20,120 --> 00:04:22,940
+Als er een grondige probleemanalyse was uitgevoerd
+
+102
+00:04:22,940 --> 00:04:25,040
+waarbij alle betrokken partijen waren betrokken,
+
+103
+00:04:25,040 --> 00:04:27,820
+zou het project nooit als levensvatbaar zijn beschouwd. Als we
+
+104
+00:04:27,820 --> 00:04:30,240
+dieper in de situatie graven en
+
+105
+00:04:30,240 --> 00:04:32,880
+de haalbaarheid van de oplossing onderzoeken,
+
+106
+00:04:32,880 --> 00:04:35,400
+zou dat hebben
+
+107
+00:04:35,400 --> 00:04:38,380
+uitgewezen dat de visserij seizoensgebonden was en op lange termijn niet duurzaam was, dat
+
+108
+00:04:38,380 --> 00:04:41,680
+de koelinstallatie niet economisch te beheren was
+
+109
+00:04:41,680 --> 00:04:44,720
+en dat het idee om een semi-nomadische stam
+
+110
+00:04:44,720 --> 00:04:48,095
+te laten gaan vissen geen praktische mogelijkheid was.
+
+111
+00:04:48,095 --> 00:04:49,920
+Het team had kunnen voorkomen dat
+
+112
+00:04:49,920 --> 00:04:51,740
+miljoenen zouden worden verspild aan een oplossing die in
+
+113
+00:04:51,740 --> 00:04:53,520
+strijd is met de culturele en
+
+114
+00:04:53,520 --> 00:04:55,980
+economische dynamiek van het Turkana-volk.
+
+115
+00:04:55,980 --> 00:04:57,920
+Deze twee voorbeelden illustreren
+
+116
+00:04:57,920 --> 00:05:01,420
+de mogelijke gevolgen van het verkeerd identificeren van problemen.
+
+117
+00:05:01,420 --> 00:05:03,520
+Of u nu te maken hebt met de fijne kneepjes
+
+118
+00:05:03,520 --> 00:05:05,380
+van een dalende productiviteit of
+
+119
+00:05:05,380 --> 00:05:07,280
+leert van historische mislukkingen zoals het
+
+120
+00:05:07,280 --> 00:05:10,100
+Turkana-project, de boodschap is duidelijk.
+
+121
+00:05:10,100 --> 00:05:13,540
+Nauwkeurige probleemidentificatie en betrokkenheid van
+
+122
+00:05:13,540 --> 00:05:15,680
+alle betrokken partijen in een vroeg stadium van
+
+123
+00:05:15,680 --> 00:05:17,660
+het project zijn de belangrijkste verantwoordelijkheden
+
+124
+00:05:17,660 --> 00:05:19,040
+van de bedrijfsanalist.
+
+125
+00:05:19,040 --> 00:05:20,960
+Aan een project beginnen zonder
+
+126
+00:05:20,960 --> 00:05:22,620
+een goede probleemdefinitie
+
+127
+00:05:22,620 --> 00:05:24,930
+is als op reis gaan zonder kaart.
+
+128
+00:05:24,930 --> 00:05:26,760
+U kunt een bestemming bereiken en
+
+129
+00:05:26,760 --> 00:05:29,160
+ontdekken dat u zich op de verkeerde plaats bevindt.
+
+130
+00:05:29,160 --> 00:05:30,580
+De fouten die zijn gemaakt met
+
+131
+00:05:30,580 --> 00:05:33,780
+het project voor bevroren vis zijn te talrijk om op te noemen.
+
+132
+00:05:33,780 --> 00:05:35,520
+Als de analisten
+
+133
+00:05:35,520 --> 00:05:38,660
+dieper hadden onderzocht hoe de Turkana-bevolking leefde en wat hun perceptie was
+
+134
+00:05:38,660 --> 00:05:41,580
+van de visserij als hun manier van leven, en
+
+135
+00:05:41,580 --> 00:05:43,575
+de veronderstellingen van de Wereldbank
+
+136
+00:05:43,575 --> 00:05:45,560
+dat armoede het kernprobleem was, hadden betwist,
+
+137
+00:05:45,560 --> 00:05:48,525
+zou het project een heel ander resultaat hebben gehad.
+
+138
+00:05:48,525 --> 00:05:50,570
+Kortom, door met
+
+139
+00:05:50,570 --> 00:05:53,270
+alle relevante partijen samen te werken, indringende vragen te stellen
+
+140
+00:05:53,270 --> 00:05:55,540
+en aannames uit
+
+141
+00:05:55,540 --> 00:05:57,010
+te dagen, kunnen de bedrijfsanalisten
+
+142
+00:05:57,010 --> 00:05:59,170
+inzichten verkrijgen vanuit verschillende perspectieven,
+
+143
+00:05:59,170 --> 00:06:01,350
+verborgen uitdagingen ontdekken en
+
+144
+00:06:01,350 --> 00:06:03,470
+de ingewikkelde dynamiek
+
+145
+00:06:03,470 --> 00:06:04,910
+van de bedrijfsomgeving begrijpen.
+
+146
+00:06:04,910 --> 00:06:08,710
+Deze grondige analyse zorgt ervoor dat vooropgezette ideeën
+
+147
+00:06:08,710 --> 00:06:12,850
+of beperkte gezichtspunten de geïdentificeerde problemen niet vertekenen.
+
+148
+00:06:12,850 --> 00:06:15,710
+Het dient ook als basis voor het voorstellen van
+
+149
+00:06:15,710 --> 00:06:18,690
+oplossingen die niet alleen oppervlakkige oplossingen zijn,
+
+150
+00:06:18,690 --> 00:06:22,710
+maar de juiste oplossingen die de juiste problemen aanpakken.

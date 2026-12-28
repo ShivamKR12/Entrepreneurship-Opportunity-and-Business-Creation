@@ -1,0 +1,599 @@
+1
+00:00:00,000 --> 00:00:02,220
+Le succès d'un projet
+
+2
+00:00:02,220 --> 00:00:05,860
+dépend souvent de la capacité à identifier le bon problème.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein a fait remarquer que si je
+
+4
+00:00:08,070 --> 00:00:10,160
+disposais d'une heure pour sauver le monde,
+
+5
+00:00:10,160 --> 00:00:13,000
+je passerais 59 minutes à définir le problème.
+
+6
+00:00:13,000 --> 00:00:16,200
+Pour résoudre un problème dans le cadre d'un scénario commercial en évolution rapide,
+
+7
+00:00:16,200 --> 00:00:18,040
+comment utiliseriez-vous cette heure ?
+
+8
+00:00:18,040 --> 00:00:19,460
+Une première réaction courante à
+
+9
+00:00:19,460 --> 00:00:21,620
+un problème est de tirer des conclusions hâtives et
+
+10
+00:00:21,620 --> 00:00:23,460
+d'essayer de corriger les symptômes
+
+11
+00:00:23,460 --> 00:00:26,135
+plutôt que de se concentrer sur la cause première.
+
+12
+00:00:26,135 --> 00:00:28,430
+Lorsque vous avez une ampoule sur votre pied,
+
+13
+00:00:28,430 --> 00:00:30,490
+mettez-vous un pansement dessus ou
+
+14
+00:00:30,490 --> 00:00:32,750
+changez-vous de chaussures pour des chaussures plus confortables ?
+
+15
+00:00:32,750 --> 00:00:35,030
+Les chaussures sont le problème que vous devez résoudre.
+
+16
+00:00:35,030 --> 00:00:37,190
+La cloque n'est qu'un symptôme.
+
+17
+00:00:37,190 --> 00:00:40,925
+En changeant de chaussures, vous n'aurez plus de cloques.
+
+18
+00:00:40,925 --> 00:00:43,000
+Examinons deux exemples d'
+
+19
+00:00:43,000 --> 00:00:45,620
+identification erronée d'un problème commercial et voyons
+
+20
+00:00:45,620 --> 00:00:48,020
+comment un diagnostic erroné
+
+21
+00:00:48,020 --> 00:00:50,240
+peut entraîner une cascade de problèmes,
+
+22
+00:00:50,240 --> 00:00:53,660
+notamment un gaspillage de ressources, des efforts mal placés
+
+23
+00:00:53,660 --> 00:00:56,360
+et, en fin de compte, l'échec d'un projet. Tout
+
+24
+00:00:56,360 --> 00:00:58,820
+d'abord, considérez le scénario dans lequel
+
+25
+00:00:58,820 --> 00:01:00,560
+une grande société pharmaceutique
+
+26
+00:01:00,560 --> 00:01:03,320
+doit
+
+27
+00:01:05,580 --> 00:01:07,795
+faire face à une baisse de la productivité de ses employés, ce qui se traduit par un processus d'approbation des médicaments de plus en plus long.
+
+28
+00:01:07,795 --> 00:01:10,000
+Une première réaction pourrait être de supposer
+
+29
+00:01:10,000 --> 00:01:12,100
+que l'automatisation du processus en
+
+30
+00:01:12,100 --> 00:01:13,860
+créant une soumission en ligne de la
+
+31
+00:01:13,860 --> 00:01:17,035
+documentation sur les médicaments accélérera le temps de traitement.
+
+32
+00:01:17,035 --> 00:01:21,130
+Cependant, un analyste commercial qualifié pourrait découvrir que
+
+33
+00:01:21,130 --> 00:01:23,290
+le problème fondamental ne réside pas dans
+
+34
+00:01:23,290 --> 00:01:26,990
+la productivité des individus ou dans le processus lui-même,
+
+35
+00:01:26,990 --> 00:01:29,650
+mais dans la qualité de la documentation et
+
+36
+00:01:29,650 --> 00:01:31,550
+les contrôles excessifs requis pour
+
+37
+00:01:31,550 --> 00:01:33,750
+collecter les informations nécessaires.
+
+38
+00:01:33,750 --> 00:01:35,830
+La solution pourrait consister
+
+39
+00:01:35,830 --> 00:01:39,510
+à créer un modèle normalisé pour la documentation des médicaments afin de garantir
+
+40
+00:01:39,510 --> 00:01:43,030
+la cohérence et l'exhaustivité et
+
+41
+00:01:43,030 --> 00:01:44,870
+à organiser des ateliers pour former les employés
+
+42
+00:01:44,870 --> 00:01:46,950
+à remplir ces modèles avec précision.
+
+43
+00:01:46,950 --> 00:01:48,370
+Sans l'intervention de
+
+44
+00:01:48,370 --> 00:01:50,270
+l'analyste commercial, dans ce cas,
+
+45
+00:01:50,270 --> 00:01:52,130
+l'organisation pourrait investir du
+
+46
+00:01:52,130 --> 00:01:55,030
+temps et de l'argent dans les mises à jour de l'automatisation.
+
+47
+00:01:55,030 --> 00:01:57,290
+Cette orientation erronée ne règle pas
+
+48
+00:01:57,290 --> 00:01:59,750
+le véritable problème et détourne des
+
+49
+00:01:59,750 --> 00:02:01,990
+ressources qui pourraient être utilisées pour améliorer
+
+50
+00:02:01,990 --> 00:02:04,770
+la documentation et réduire les contrôles excessifs.
+
+51
+00:02:04,770 --> 00:02:06,250
+Pour le deuxième exemple,
+
+52
+00:02:06,250 --> 00:02:09,800
+considérons un projet réel datant de 1971.
+
+53
+00:02:09,800 --> 00:02:12,730
+En collaboration avec le gouvernement norvégien,
+
+54
+00:02:12,730 --> 00:02:14,610
+la Banque mondiale a lancé
+
+55
+00:02:14,610 --> 00:02:17,750
+un projet visant à améliorer la vie du peuple Turkana,
+
+56
+00:02:17,750 --> 00:02:22,050
+une tribu semi-nomade vivant autour du lac Turkana au Kenya.
+
+57
+00:02:22,050 --> 00:02:25,690
+L'idée du projet était que les pêcheurs du Turkana
+
+58
+00:02:25,690 --> 00:02:29,545
+attrapent des poissons de lac appelés perche du Nil et tilapia.
+
+59
+00:02:29,545 --> 00:02:32,490
+Ils vendaient ensuite le poisson congelé dans les villes du Kenya
+
+60
+00:02:32,490 --> 00:02:36,070
+et exportaient également leurs prises vers d'autres pays africains.
+
+61
+00:02:36,070 --> 00:02:38,560
+Le programme de poisson congelé a été développé
+
+62
+00:02:38,560 --> 00:02:41,140
+par des consultants norvégiens qui ont appris
+
+63
+00:02:41,140 --> 00:02:43,780
+que des pêcheurs locaux capturaient ces poissons dans le
+
+64
+00:02:43,780 --> 00:02:47,020
+golfe de Ferguson et à proximité de la crique du lac Turkana.
+
+65
+00:02:47,020 --> 00:02:49,740
+Un investissement de 22 millions de dollars
+
+66
+00:02:49,740 --> 00:02:53,040
+a permis de construire une grande usine de transformation du poisson.
+
+67
+00:02:53,040 --> 00:02:54,640
+Les résultats escomptés du
+
+68
+00:02:54,640 --> 00:02:57,320
+projet étaient que les emplois créés grâce à
+
+69
+00:02:57,320 --> 00:02:59,380
+la pêche et à la transformation du poisson
+
+70
+00:02:59,380 --> 00:03:02,660
+augmenteraient les revenus et réduiraient la pauvreté locale.
+
+71
+00:03:02,660 --> 00:03:04,795
+Cela vous semble être une bonne initiative ?
+
+72
+00:03:04,795 --> 00:03:08,240
+Non. Le projet s'est soldé par un échec cuisant.
+
+73
+00:03:08,240 --> 00:03:09,780
+L'usine de transformation du poisson
+
+74
+00:03:09,780 --> 00:03:12,080
+a fermé ses portes peu de temps après son achèvement,
+
+75
+00:03:12,080 --> 00:03:15,080
+ce qui a rendu cet important investissement inutile.
+
+76
+00:03:15,080 --> 00:03:18,200
+Le projet s'est concentré sur la lutte contre la pauvreté locale, qui
+
+77
+00:03:18,200 --> 00:03:20,815
+est un symptôme et non le problème principal.
+
+78
+00:03:20,815 --> 00:03:23,750
+Les Turkana étaient un peuple semi-nomade.
+
+79
+00:03:23,750 --> 00:03:26,430
+Ils se nourrissaient principalement de lait et
+
+80
+00:03:26,430 --> 00:03:29,055
+de viande de bétail et rarement de poisson.
+
+81
+00:03:29,055 --> 00:03:31,970
+La pêche était considérée comme une vocation péjorative.
+
+82
+00:03:31,970 --> 00:03:34,030
+Alors que certains pêcheurs locaux
+
+83
+00:03:35,970 --> 00:03:38,010
+pêchaient du poisson dans le golfe de Ferguson, seuls les habitants de Turkana
+
+84
+00:03:38,010 --> 00:03:39,790
+ne possédaient aucun bétail.
+
+85
+00:03:39,790 --> 00:03:41,730
+Un autre problème imprévu
+
+86
+00:03:41,730 --> 00:03:43,750
+était que l'usine de congélation du poisson
+
+87
+00:03:43,750 --> 00:03:46,010
+nécessitait plus d'électricité que ce qui
+
+88
+00:03:46,010 --> 00:03:48,450
+était disponible dans l'ensemble du district de Turkana,
+
+89
+00:03:48,450 --> 00:03:50,930
+et en raison des coûts de réfrigération élevés,
+
+90
+00:03:50,930 --> 00:03:53,710
+personne n'avait les moyens d'acheter le poisson congelé.
+
+91
+00:03:53,710 --> 00:03:56,050
+La mise en œuvre du projet
+
+92
+00:03:56,050 --> 00:03:59,035
+a également eu d'autres répercussions encore plus graves.
+
+93
+00:03:59,035 --> 00:04:01,460
+Les consultants bien intentionnés ont amené
+
+94
+00:04:01,460 --> 00:04:03,775
+de nombreux Turkanas au bord du lac,
+
+95
+00:04:03,775 --> 00:04:06,850
+leur ont donné des bateaux et leur ont appris à pêcher.
+
+96
+00:04:06,850 --> 00:04:08,880
+En raison de l'échec du projet,
+
+97
+00:04:08,880 --> 00:04:11,620
+ces personnes se sont retrouvées sans les moyens de
+
+98
+00:04:11,620 --> 00:04:14,840
+subvenir à leurs besoins et ont dû recourir à l'aide alimentaire pour survivre.
+
+99
+00:04:14,840 --> 00:04:18,140
+Le projet a non seulement gaspillé une importante somme d'argent,
+
+100
+00:04:18,140 --> 00:04:20,120
+mais il a également aggravé la situation.
+
+101
+00:04:20,120 --> 00:04:22,940
+Si une analyse approfondie du problème avait été menée,
+
+102
+00:04:22,940 --> 00:04:25,040
+impliquant toutes les parties concernées,
+
+103
+00:04:25,040 --> 00:04:27,820
+le projet n'aurait jamais été considéré comme viable.
+
+104
+00:04:27,820 --> 00:04:30,240
+Une analyse plus approfondie de la situation
+
+105
+00:04:30,240 --> 00:04:32,880
+et l'étude de la faisabilité de la solution
+
+106
+00:04:32,880 --> 00:04:35,400
+auraient révélé que la pêche était
+
+107
+00:04:35,400 --> 00:04:38,380
+saisonnière et non durable à long terme, que l'exploitation de
+
+108
+00:04:38,380 --> 00:04:41,680
+l'installation frigorifique n'était pas rentable
+
+109
+00:04:41,680 --> 00:04:44,720
+et que l'idée de faire
+
+110
+00:04:44,720 --> 00:04:48,095
+participer une tribu semi-nomade à la pêche n'était pas une possibilité pratique.
+
+111
+00:04:48,095 --> 00:04:49,920
+L'équipe aurait pu éviter de
+
+112
+00:04:49,920 --> 00:04:51,740
+gaspiller des millions pour une solution
+
+113
+00:04:51,740 --> 00:04:53,520
+contraire à la
+
+114
+00:04:53,520 --> 00:04:55,980
+dynamique culturelle et économique du peuple turkana.
+
+115
+00:04:55,980 --> 00:04:57,920
+Ces deux exemples illustrent
+
+116
+00:04:57,920 --> 00:05:01,420
+les conséquences potentielles d'une mauvaise identification des problèmes.
+
+117
+00:05:01,420 --> 00:05:03,520
+Que vous soyez confronté aux complexités d'une
+
+118
+00:05:03,520 --> 00:05:05,380
+baisse de productivité ou que vous tiriez des
+
+119
+00:05:05,380 --> 00:05:07,280
+leçons d'échecs historiques tels que le
+
+120
+00:05:07,280 --> 00:05:10,100
+projet Turkana, le message est clair.
+
+121
+00:05:10,100 --> 00:05:13,540
+L'identification précise des problèmes et l'engagement de
+
+122
+00:05:13,540 --> 00:05:15,680
+toutes les parties concernées dès
+
+123
+00:05:15,680 --> 00:05:17,660
+le début du projet sont les principales responsabilités
+
+124
+00:05:17,660 --> 00:05:19,040
+de l'analyste commercial.
+
+125
+00:05:19,040 --> 00:05:20,960
+Se lancer dans un projet sans
+
+126
+00:05:20,960 --> 00:05:22,620
+définition adéquate du problème,
+
+127
+00:05:22,620 --> 00:05:24,930
+c'est comme partir en voyage sans carte.
+
+128
+00:05:24,930 --> 00:05:26,760
+Vous pouvez atteindre une destination et
+
+129
+00:05:26,760 --> 00:05:29,160
+découvrir que vous n'êtes pas au bon endroit.
+
+130
+00:05:29,160 --> 00:05:30,580
+Les erreurs commises dans le cadre
+
+131
+00:05:30,580 --> 00:05:33,780
+du projet relatif au poisson congelé sont trop nombreuses pour être mentionnées.
+
+132
+00:05:33,780 --> 00:05:35,520
+Si les analystes avaient étudié de
+
+133
+00:05:35,520 --> 00:05:38,660
+manière plus approfondie le mode de vie des habitants du Turkana et
+
+134
+00:05:38,660 --> 00:05:41,580
+leur perception de la pêche comme mode de vie et avaient contesté
+
+135
+00:05:41,580 --> 00:05:43,575
+les hypothèses de la Banque mondiale
+
+136
+00:05:43,575 --> 00:05:45,560
+selon lesquelles la pauvreté était le principal problème,
+
+137
+00:05:45,560 --> 00:05:48,525
+le projet aurait eu un résultat très différent.
+
+138
+00:05:48,525 --> 00:05:50,570
+En conclusion, le dialogue avec
+
+139
+00:05:50,570 --> 00:05:53,270
+toutes les parties concernées, le fait de poser des questions approfondies
+
+140
+00:05:53,270 --> 00:05:55,540
+et de remettre en question
+
+141
+00:05:55,540 --> 00:05:57,010
+les hypothèses permettent aux analystes commerciaux d'obtenir
+
+142
+00:05:57,010 --> 00:05:59,170
+des informations sous différents angles, de
+
+143
+00:05:59,170 --> 00:06:01,350
+découvrir des défis cachés et de
+
+144
+00:06:01,350 --> 00:06:03,470
+comprendre la dynamique complexe
+
+145
+00:06:03,470 --> 00:06:04,910
+de l'environnement commercial.
+
+146
+00:06:04,910 --> 00:06:08,710
+Cette analyse approfondie garantit que les idées préconçues
+
+147
+00:06:08,710 --> 00:06:12,850
+ou les points de vue limités ne faussent pas les problèmes identifiés.
+
+148
+00:06:12,850 --> 00:06:15,710
+Il sert également de base pour proposer
+
+149
+00:06:15,710 --> 00:06:18,690
+des solutions qui ne sont pas simplement des solutions superficielles,
+
+150
+00:06:18,690 --> 00:06:22,710
+mais les bonnes solutions qui répondent aux bons problèmes.

@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,207
+Trong tư duy định hướng giả thuyết,
+
+2
+00:00:04,207 --> 00:00:08,871
+có hai loại thí nghiệm.
+
+3
+00:00:08,871 --> 00:00:13,978
+Các thí nghiệm thực địa, cho phép chúng tôi tạo ra dữ liệu mới không tồn tại
+
+4
+00:00:13,978 --> 00:00:19,019
+trước đây và các thí nghiệm suy nghĩ, mà chúng tôi sử dụng dữ liệu đã tồn tại.
+
+5
+00:00:19,019 --> 00:00:23,997
+Trong video này, tôi muốn nói về việc tiến hành các thí nghiệm suy nghĩ.
+
+6
+00:00:23,997 --> 00:00:26,233
+Đối với những người bên ngoài khoa học,
+
+7
+00:00:26,233 --> 00:00:32,352
+khái niệm sử dụng các thí nghiệm tư tưởng để đưa ra quyết định có vẻ khá xa lạ.
+
+8
+00:00:32,352 --> 00:00:36,896
+Nhưng đó là một kỹ năng cơ bản mà bạn sẽ cần sử dụng để đưa ra
+
+9
+00:00:36,896 --> 00:00:40,381
+quyết định trong điều kiện không chắc chắn.
+
+10
+00:00:40,381 --> 00:00:45,099
+Ví dụ, chúng tôi biết rằng đó là chế độ tư duy ưa thích được các chuyên
+
+11
+00:00:45,099 --> 00:00:48,764
+gia tư vấn chiến lược sử dụng trong công việc hàng ngày của họ.
+
+12
+00:00:48,764 --> 00:00:52,808
+Trong môi trường thay đổi đáng kể liên tục,
+
+13
+00:00:52,808 --> 00:00:56,666
+trả lời sai câu hỏi là một vấn đề lớn.
+
+14
+00:00:56,666 --> 00:01:01,417
+Và chúng ta thường không biết giải pháp thay thế tốt nhất là gì khi chúng ta
+
+15
+00:01:01,417 --> 00:01:02,774
+bắt đầu quá trình.
+
+16
+00:01:02,774 --> 00:01:07,626
+Bởi vì cách tiếp cận truyền thống để ra quyết định
+
+17
+00:01:07,626 --> 00:01:11,701
+, trước tiên chúng ta xác định cẩn thận một vấn đề
+
+18
+00:01:11,701 --> 00:01:16,554
+, đưa ra một loạt các giải pháp thay thế toàn diện và
+
+19
+00:01:16,554 --> 00:01:22,586
+sau đó chọn giải pháp được cho là tối ưu, chỉ là không hoạt động tốt lắm.
+
+20
+00:01:22,586 --> 00:01:27,460
+Trong những trường hợp này, cách tiếp cận dựa trên giả thuyết hoạt động
+
+21
+00:01:27,460 --> 00:01:32,256
+tốt hơn nhiều vì nó giải quyết vấn đề theo cách lặp đi lặp lại.
+
+22
+00:01:32,256 --> 00:01:36,942
+Đó là, chúng tôi chỉ chọn một
+
+23
+00:01:36,942 --> 00:01:41,412
+giải pháp giả thuyết đầy hứa hẹn sớm trong quá trình và sau đó chúng tôi đi ra ngoài và
+
+24
+00:01:41,412 --> 00:01:45,790
+lấy dữ liệu để xem liệu dữ liệu của chúng tôi có xác nhận hay từ chối nó hay không.
+
+25
+00:01:45,790 --> 00:01:50,749
+Tất nhiên đây chỉ là một mô tả về phương pháp khoa học mà hầu hết
+
+26
+00:01:50,749 --> 00:01:53,122
+chúng ta đã học ở trường tiểu học.
+
+27
+00:01:53,122 --> 00:01:57,432
+Một phương pháp tập trung đầu tiên vào việc tạo ra các
+
+28
+00:01:57,432 --> 00:02:02,553
+giả thuyết thay thế một cách sáng tạo và sau đó vào việc xác nhận hoặc bác bỏ
+
+29
+00:02:02,553 --> 00:02:05,180
+sau đó thông qua việc sử dụng dữ liệu.
+
+30
+00:02:05,180 --> 00:02:10,133
+Các thí nghiệm tư duy đòi hỏi chúng ta phải xem xét rất cẩn thận
+
+31
+00:02:10,133 --> 00:02:13,786
+định nghĩa của chúng ta về câu hỏi mà chúng ta muốn trả lời.
+
+32
+00:02:13,786 --> 00:02:17,988
+Sau đó, xây dựng một mảng các
+
+33
+00:02:17,988 --> 00:02:22,102
+câu trả lời tiềm năng có thể kiểm tra và có thể hành động cụ thể cho câu hỏi đó.
+
+34
+00:02:22,102 --> 00:02:27,286
+Và cuối cùng là kiểm tra mảng đó bằng cách thu thập dữ liệu để xác định
+
+35
+00:02:27,286 --> 00:02:31,630
+câu trả lời nào giải thích tốt nhất tình huống hiện tại.
+
+36
+00:02:31,630 --> 00:02:36,944
+Đó là một quá trình lặp lại và học hỏi, trong đó cả định nghĩa
+
+37
+00:02:36,944 --> 00:02:42,090
+của vấn đề và giải pháp đều không được phân chia gọn gàng.
+
+38
+00:02:42,090 --> 00:02:47,857
+Thay vào đó, quá trình thử nghiệm tạo ra cơ hội để định hình lại và làm sắc nét
+
+39
+00:02:47,857 --> 00:02:53,463
+định nghĩa của vấn đề, cũng như tinh chỉnh các giả thuyết của chúng ta khi chúng ta tiến hành.

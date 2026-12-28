@@ -1,0 +1,231 @@
+1
+00:00:00,320 --> 00:00:03,465
+Bem vindo de volta. Até agora,
+
+2
+00:00:03,465 --> 00:00:05,400
+você deveria ter concluído um contrato de projeto
+
+3
+00:00:05,400 --> 00:00:07,590
+para o lançamento do tablet Sauce and Spoon.
+
+4
+00:00:07,590 --> 00:00:09,330
+O estatuto do projeto ajuda você a
+
+5
+00:00:09,330 --> 00:00:11,490
+organizar informações vitais do projeto,
+
+6
+00:00:11,490 --> 00:00:14,399
+criar uma estrutura para o trabalho que precisa ser feito
+
+7
+00:00:14,399 --> 00:00:17,460
+e comunicar esses detalhes às pessoas necessárias.
+
+8
+00:00:17,460 --> 00:00:20,639
+Depois que o contrato do projeto for criado e confirmado,
+
+9
+00:00:20,639 --> 00:00:23,640
+você o usará para iniciar a fase de planejamento do projeto.
+
+10
+00:00:23,640 --> 00:00:25,545
+Nas próximas atividades,
+
+11
+00:00:25,545 --> 00:00:27,990
+progrediremos da fase inicial do
+
+12
+00:00:27,990 --> 00:00:30,825
+ciclo de vida do projeto para a fase de planejamento.
+
+13
+00:00:30,825 --> 00:00:32,730
+Aqui, você colocará seus conhecimentos e
+
+14
+00:00:32,730 --> 00:00:34,650
+habilidades em prática em um plano de projeto,
+
+15
+00:00:34,650 --> 00:00:36,240
+que é o artefato central que
+
+16
+00:00:36,240 --> 00:00:39,105
+um gerente de projeto constrói durante a fase de planejamento.
+
+17
+00:00:39,105 --> 00:00:42,320
+A maioria dos projetos captura os requisitos desse artefato.
+
+18
+00:00:42,320 --> 00:00:44,990
+O plano de projeto que você criar para Sauce and Spoon será
+
+19
+00:00:44,990 --> 00:00:47,734
+uma parte essencial do seu portfólio de gerenciamento de projetos.
+
+20
+00:00:47,734 --> 00:00:49,820
+Isso demonstrará sua capacidade de dividir
+
+21
+00:00:49,820 --> 00:00:53,750
+um grande projeto em um conjunto de tarefas menores e realizáveis.
+
+22
+00:00:53,750 --> 00:00:55,415
+Antes de começarmos,
+
+23
+00:00:55,415 --> 00:00:57,580
+vamos analisar o cenário do projeto.
+
+24
+00:00:57,580 --> 00:00:59,420
+Sauce and Spoon é uma
+
+25
+00:00:59,420 --> 00:01:02,330
+rede de restaurantes pequena, mas crescente, com cinco locais.
+
+26
+00:01:02,330 --> 00:01:03,890
+Eles contrataram a Peta como sua
+
+27
+00:01:03,890 --> 00:01:05,960
+primeira gerente de projeto interna para lançar
+
+28
+00:01:05,960 --> 00:01:08,660
+o piloto de menus para tablets de mesa
+
+29
+00:01:08,660 --> 00:01:10,400
+em dois de seus locais.
+
+30
+00:01:10,400 --> 00:01:12,800
+Ao longo do curso, você observará Peta enquanto ela
+
+31
+00:01:12,800 --> 00:01:14,930
+trabalha para concluir este projeto dentro do escopo,
+
+32
+00:01:14,930 --> 00:01:16,820
+no prazo e dentro do orçamento.
+
+33
+00:01:16,820 --> 00:01:19,100
+Você criará documentos de gerenciamento de projetos
+
+34
+00:01:19,100 --> 00:01:20,390
+com base no cenário, da
+
+35
+00:01:20,390 --> 00:01:23,180
+mesma forma que faria se fosse o gerente de projetos.
+
+36
+00:01:23,180 --> 00:01:25,445
+Ao trabalhar com esses materiais,
+
+37
+00:01:25,445 --> 00:01:27,200
+talvez você queira fazer anotações sobre
+
+38
+00:01:27,200 --> 00:01:28,730
+os detalhes do projeto para
+
+39
+00:01:28,730 --> 00:01:30,515
+concluir algumas das atividades.
+
+40
+00:01:30,515 --> 00:01:32,885
+Os documentos de gerenciamento de projetos que você criar
+
+41
+00:01:32,885 --> 00:01:34,550
+ajudarão você a praticar suas habilidades
+
+42
+00:01:34,550 --> 00:01:37,010
+aplicando-as a um cenário do mundo real.
+
+43
+00:01:37,010 --> 00:01:39,260
+Esses documentos também fornecerão
+
+44
+00:01:39,260 --> 00:01:42,830
+um portfólio para você conversar durante uma futura entrevista de emprego.
+
+45
+00:01:42,830 --> 00:01:45,049
+No próximo grupo de atividades,
+
+46
+00:01:45,049 --> 00:01:46,790
+você analisará conversas
+
+47
+00:01:46,790 --> 00:01:48,260
+, e-mails e outras formas de
+
+48
+00:01:48,260 --> 00:01:50,900
+documentação para criar um plano de projeto.
+
+49
+00:01:50,900 --> 00:01:52,415
+Ao continuar,
+
+50
+00:01:52,415 --> 00:01:53,780
+você identificará tarefas e
+
+51
+00:01:53,780 --> 00:01:56,765
+marcos no lançamento do tablet Sauce and Spoon.
+
+52
+00:01:56,765 --> 00:01:58,400
+Você também demonstrará
+
+53
+00:01:58,400 --> 00:02:00,470
+técnicas de comunicação eficazes,
+
+54
+00:02:00,470 --> 00:02:03,680
+como fazer as perguntas certas e praticar empatia, o
+
+55
+00:02:03,680 --> 00:02:05,390
+que o ajudará a fazer
+
+56
+00:02:05,390 --> 00:02:07,340
+estimativas de tempo precisas para cada tarefa.
+
+57
+00:02:07,340 --> 00:02:08,930
+Pronto para começar?
+
+58
+00:02:08,930 --> 00:02:11,400
+Me encontre no próximo vídeo.

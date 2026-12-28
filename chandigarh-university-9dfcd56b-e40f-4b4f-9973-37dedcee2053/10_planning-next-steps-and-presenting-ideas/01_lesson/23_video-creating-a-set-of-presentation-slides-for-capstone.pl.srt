@@ -1,0 +1,255 @@
+1
+00:00:00,000 --> 00:00:07,223
+[MUZYKA]
+
+2
+00:00:07,223 --> 00:00:11,220
+>> Zacznijmy pracę nad drugą częścią tego kamienia milowego dla Twojego projektu.
+
+3
+00:00:12,260 --> 00:00:14,680
+Naszym celem jest zapoznanie się z podstawowymi wytycznymi dotyczącymi
+
+4
+00:00:14,680 --> 00:00:17,750
+tworzenia slajdów i wykorzystania konturu do
+
+5
+00:00:17,750 --> 00:00:21,810
+mini-biznesplanu, aby stworzyć zestaw slajdów do prezentacji.
+
+6
+00:00:22,950 --> 00:00:26,380
+Aby rozpocząć, spójrz na zarys swojego planu i
+
+7
+00:00:26,380 --> 00:00:29,080
+utwórz pusty slajd dla każdego głównego nagłówka.
+
+8
+00:00:30,200 --> 00:00:33,500
+Nie martw się jeszcze o sekcje marketingowe i finansowe.
+
+9
+00:00:33,500 --> 00:00:35,740
+Porozmawiamy o tym później. Na
+
+10
+00:00:35,740 --> 00:00:37,150
+razie możesz po prostu zostawić je puste.
+
+11
+00:00:38,770 --> 00:00:42,697
+Następnie pomyśl o głównych punktach, które chcesz wprowadzić w każdej sekcji.
+
+12
+00:00:42,697 --> 00:00:46,430
+Napisz główne punkty dla każdej sekcji.
+
+13
+00:00:46,430 --> 00:00:48,220
+Możesz użyć listy punktowanej, jeśli chcesz,
+
+14
+00:00:48,220 --> 00:00:52,670
+ale nie musisz tego robić, jeśli wolisz używać więcej obrazów.
+
+15
+00:00:52,670 --> 00:00:57,710
+Jeśli masz więcej niż trzy punkty na sekcję, utwórz kolejny slajd.
+
+16
+00:00:57,710 --> 00:01:02,390
+Tak właściwie, w przypadku prezentacji przedstawiającej pomysł, możesz chcieć mieć tylko jeden główny
+
+17
+00:01:02,390 --> 00:01:07,020
+punkt na slajd z kilkoma podpunktami, jak przykład tutaj.
+
+18
+00:01:09,427 --> 00:01:12,477
+Jak dowiedziałeś się na naszym kursie prezentacji,
+
+19
+00:01:12,477 --> 00:01:15,840
+celem slajdów jest pomoc w wyjaśnieniu twoich pomysłów.
+
+20
+00:01:16,950 --> 00:01:21,075
+Slajdy nie powinny zastąpić tego, co mówisz.
+
+21
+00:01:21,075 --> 00:01:24,326
+Mają wspierać to, co mówisz.
+
+22
+00:01:24,326 --> 00:01:26,087
+Spójrz na zarys swojego planu i
+
+23
+00:01:26,087 --> 00:01:30,910
+zastanów się, jak wizualizacja może pomóc komuś zrozumieć, co mówisz.
+
+24
+00:01:30,910 --> 00:01:34,138
+Na przykład, gdy wyjaśniasz swój produkt lub
+
+25
+00:01:34,138 --> 00:01:38,060
+usługę, prawdopodobnie dobrym pomysłem jest posiadanie diagramu lub obrazu.
+
+26
+00:01:39,090 --> 00:01:41,730
+Pamiętasz filtr wody GRAYL?
+
+27
+00:01:41,730 --> 00:01:44,460
+Wyjaśnienie, jak działa filtr, jest znacznie łatwiejsze
+
+28
+00:01:44,460 --> 00:01:46,340
+, jeśli możesz pokazać taki diagram.
+
+29
+00:01:48,050 --> 00:01:52,890
+Pamiętaj, nie pokazałbyś slajdu i nie powiedziałbyś, spójrz na to.
+
+30
+00:01:52,890 --> 00:01:55,580
+Pokazałbyś slajd i wyjaśnisz w tym samym czasie.
+
+31
+00:01:57,940 --> 00:02:02,460
+Teraz spójrz ponownie na punkty, które chcesz zrobić na każdym slajdzie.
+
+32
+00:02:02,460 --> 00:02:05,100
+Zadaj sobie pytanie, czy naprawdę potrzebuję tego tekstu?
+
+33
+00:02:06,250 --> 00:02:08,900
+Jeśli zdecydujesz, że tekst będzie pomocny i
+
+34
+00:02:08,900 --> 00:02:13,100
+chcesz go zachować, zadaj sobie pytanie, czy mogę go skrócić?
+
+35
+00:02:14,630 --> 00:02:19,620
+Pamiętaj, że używanie prostych fraz rzeczownikowych lub czasowników zamiast zdań
+
+36
+00:02:19,620 --> 00:02:21,870
+może zmniejszyć ilość tekstu na ekranie.
+
+37
+00:02:24,150 --> 00:02:29,480
+Jeśli masz listę punktowaną, sprawdź, czy struktura jest spójna.
+
+38
+00:02:29,480 --> 00:02:34,590
+Oznacza to, że używasz wszystkich fraz rzeczownikowych, lub wszystkie wyrażenia
+
+39
+00:02:34,590 --> 00:02:36,450
+czasownikowe lub wszystkie pytania na liście.
+
+40
+00:02:38,720 --> 00:02:40,010
+Jak nauczyłeś się wcześniej,
+
+41
+00:02:40,010 --> 00:02:43,920
+gdy już masz tekst na slajdach, pomyśl o czytelności.
+
+42
+00:02:45,170 --> 00:02:50,700
+Upewnij się, że czcionka jest wystarczająco duża, aby ją przeczytać, upewnij się, że czcionka jest spójna,
+
+43
+00:02:50,700 --> 00:02:53,600
+co oznacza, że ma ten sam styl, rozmiar i kolor.
+
+44
+00:02:55,240 --> 00:03:00,830
+Teraz, kiedy tworzę slajdy do prezentacji, zawsze dochodzę do projektu wizualnego jako ostatni.
+
+45
+00:03:00,830 --> 00:03:04,560
+To coś, na co ludzie mogą spędzać zbyt dużo czasu.
+
+46
+00:03:04,560 --> 00:03:07,700
+Dlatego chcę się upewnić, że moje treści są gotowe jako pierwsze.
+
+47
+00:03:09,010 --> 00:03:11,520
+Nie musisz teraz kończyć ostatecznego projektu, aby osiągnąć
+
+48
+00:03:11,520 --> 00:03:14,289
+kamień milowy w tym tygodniu, więc możesz po prostu zachować prostotę.
+
+49
+00:03:15,370 --> 00:03:20,240
+Jeśli jednak chcesz stworzyć projekt, upewnij się, że tekst
+
+50
+00:03:20,240 --> 00:03:26,080
+dobrze kontrastuje z tłem i pamiętaj, aby upewnić się,
+
+51
+00:03:26,080 --> 00:03:28,426
+że slajdy nie są zbyt zajęte, aby rozpraszało odbiorców.
+
+52
+00:03:30,120 --> 00:03:34,430
+Sprawdź, czy masz wystarczająco dużo białego lub pustego miejsca między tekstem
+
+53
+00:03:34,430 --> 00:03:35,880
+, aby wyróżniał się bardziej.
+
+54
+00:03:36,920 --> 00:03:41,250
+I na koniec upewnij się, że wszelkie obrazy, w tym obrazy tła,
+
+55
+00:03:41,250 --> 00:03:45,377
+które chcesz dołączyć, nie odwracają uwagi od tego, co chcesz powiedzieć.
+
+56
+00:03:47,120 --> 00:03:49,790
+W tej chwili nie musisz dodawać żadnej animacji, ale
+
+57
+00:03:49,790 --> 00:03:54,329
+znowu, jeśli chcesz to zrobić teraz, upewnij się, że jest to proste i nie rozprasza.
+
+58
+00:03:55,580 --> 00:03:58,400
+Często najlepsza jest prosta animacja odsłonięcia.
+
+59
+00:04:00,220 --> 00:04:04,520
+Kiedy prześlesz swoje slajdy, inne osoby w kursie przekażą Ci opinię
+
+60
+00:04:04,520 --> 00:04:07,630
+, abyś mógł upewnić się, że slajdy prezentacji będą skuteczne.
+
+61
+00:04:08,700 --> 00:04:11,129
+Skorzystaj z opinii, aby wprowadzić ulepszenia do slajdów.
+
+62
+00:04:12,510 --> 00:04:14,650
+Powodzenia i baw się dobrze, tworząc slajdy.
+
+63
+00:04:14,650 --> 00:04:18,299
+I pamiętaj, zachowaj jasność i prostotę, ale także baw się dobrze.
+
+64
+00:04:18,299 --> 00:04:23,379
+[MUZYKA]

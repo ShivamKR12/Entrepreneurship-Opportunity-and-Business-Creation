@@ -1,0 +1,275 @@
+1
+00:00:00,000 --> 00:00:04,472
+di sinilah kesenangan dimulai, kemungkinan Anda harus
+
+2
+00:00:04,472 --> 00:00:07,660
+membangun beberapa data dari sumber yang berbeda.
+
+3
+00:00:07,660 --> 00:00:08,963
+Dalam pengalaman kami.
+
+4
+00:00:08,963 --> 00:00:12,691
+Sistem akuntansi internal jarang berisi data.
+
+5
+00:00:12,691 --> 00:00:15,576
+Anda perlu melakukan tes hipotesis.
+
+6
+00:00:15,576 --> 00:00:20,000
+Sekarang gagasan membangun data untuk membuat angka mungkin
+
+7
+00:00:20,000 --> 00:00:24,716
+terdengar mengejutkan bagi Anda, tetapi percayalah, itu bukan hal baru.
+
+8
+00:00:24,716 --> 00:00:29,485
+Ini biasanya hanya tentang mengambil potongan-potongan data yang berbeda.
+
+9
+00:00:29,485 --> 00:00:33,049
+Anda mendapatkan beberapa bagian penting yang hilang dan
+
+10
+00:00:33,049 --> 00:00:38,557
+menempatkan semua itu bersama dengan beberapa logika strategis yang kuat dalam pengalaman saya,
+
+11
+00:00:38,557 --> 00:00:42,931
+inilah sebabnya mengapa konsultan strategi adalah organisasi yang disewa
+
+12
+00:00:42,931 --> 00:00:47,640
+sayangnya tidak mengizinkan karyawan mereka sendiri untuk membangun data.
+
+13
+00:00:47,640 --> 00:00:50,985
+Hanya orang luar dengan harga tinggi yang diberi kebebasan itu.
+
+14
+00:00:50,985 --> 00:00:57,179
+Nah, kami akan mengubahnya saat Anda merancang eksperimen pemikiran Anda,
+
+15
+00:00:57,179 --> 00:01:02,230
+berikan perhatian khusus pada data yang bisa membuktikan bahwa Anda salah.
+
+16
+00:01:02,230 --> 00:01:06,880
+Tidak ada yang dapat Anda lakukan untuk mengurangi risiko yang terlibat dengan
+
+17
+00:01:06,880 --> 00:01:10,879
+inovasi yang lebih kuat daripada
+
+18
+00:01:10,879 --> 00:01:15,450
+memperhatikan sinyal bahwa asumsi Anda mungkin salah.
+
+19
+00:01:15,450 --> 00:01:20,754
+Semakin eksplisit Anda tentang seperti apa sinyal-sinyal itu,
+
+20
+00:01:20,754 --> 00:01:26,708
+semakin baik kemungkinan mereka akan berhasil melalui mekanisme penolakan Anda.
+
+21
+00:01:26,708 --> 00:01:30,798
+Perlu diingat bahwa untuk menguji ide-ide tentang masa depan,
+
+22
+00:01:30,798 --> 00:01:36,168
+kita harus membuat tebakan terdidik tentang apa yang kita yakini solusi optimal
+
+23
+00:01:36,168 --> 00:01:41,472
+untuk masalah yang diberikan mungkin adalah resep semacam itu tentang masa depan.
+
+24
+00:01:41,472 --> 00:01:46,004
+Namun, tidak pernah bisa dibuktikan benar di masa sekarang.
+
+25
+00:01:46,004 --> 00:01:51,131
+Cara prinsip-prinsip ilmiah sejati seperti mengatakan gravitasi, yang
+
+26
+00:01:51,131 --> 00:01:56,256
+terbaik yang bisa kita lakukan adalah mengumpulkan bukti yang menguji argumen kita
+
+27
+00:01:56,256 --> 00:02:01,286
+dengan cukup meyakinkan, bahwa pemangku kepentingan penting percaya
+
+28
+00:02:01,286 --> 00:02:05,735
+bahwa kisah kita tentang masa depan layak dikejar,
+
+29
+00:02:05,735 --> 00:02:10,763
+meskipun fokus kita pada masa depan, satu-satunya tempat kita dapat mencari
+
+30
+00:02:10,763 --> 00:02:16,595
+bukti untuk mendukung dugaan kita tentang masa depan adalah dari masa lalu.
+
+31
+00:02:16,595 --> 00:02:19,963
+Jadi, sampai kita melakukan percobaan lapangan,
+
+32
+00:02:19,963 --> 00:02:24,730
+kita hanya dapat menggunakan data dari masa lalu untuk memikirkan masa depan dan
+
+33
+00:02:24,730 --> 00:02:29,685
+pada titik tertentu data masa lalu tidak akan cukup baik dan
+
+34
+00:02:29,685 --> 00:02:33,258
+kita perlu pindah ke eksperimen lapangan.
+
+35
+00:02:33,258 --> 00:02:36,213
+Pertimbangkan paralelnya dengan praktik medis.
+
+36
+00:02:36,213 --> 00:02:42,881
+Seorang dokter melihat pasien menunjukkan berbagai gejala berdasarkan gejalanya.
+
+37
+00:02:42,881 --> 00:02:48,774
+Dokter mengembangkan diagnosis atau benar-benar definisi masalah
+
+38
+00:02:48,774 --> 00:02:53,752
+tentang penyakit apa yang mendasari yang menyebabkan gejala-gejala tersebut,
+
+39
+00:02:53,752 --> 00:02:59,847
+berdasarkan beberapa penyelidikan ke dalam data apa yang ada baik mengkonfirmasi atau
+
+40
+00:02:59,847 --> 00:03:02,507
+membantah diagnosisnya.
+
+41
+00:03:02,507 --> 00:03:06,109
+Dokter mengembangkan rekomendasi.
+
+42
+00:03:06,109 --> 00:03:11,127
+Rekomendasi itu adalah solusi hipotetis tentang cara terbaik
+
+43
+00:03:11,127 --> 00:03:16,504
+untuk mengobati penyakit, tetapi benar-benar sampai dokter bertindak dan
+
+44
+00:03:16,504 --> 00:03:21,970
+benar-benar mengobati penyakit, kita tidak akan benar-benar tahu apakah
+
+45
+00:03:21,970 --> 00:03:26,643
+definisi mereka tentang masalah dan solusi yang menyertainya benar.
+
+46
+00:03:26,643 --> 00:03:31,047
+Pendekatan ini, kami juga menemukan dalam karya profesional lain
+
+47
+00:03:31,047 --> 00:03:34,459
+seperti psikoanalis dan arsitek dan detektif.
+
+48
+00:03:39,712 --> 00:03:44,679
+Perlu dicatat poin menarik bahwa dua
+
+49
+00:03:44,679 --> 00:03:49,647
+pencipta paling terkenal dari profesi ini, Sir Arthur, Conan Doyle dan
+
+50
+00:03:49,647 --> 00:03:54,327
+Sigmund Freud adalah dokter terlatih yang percaya bahwa
+
+51
+00:03:54,327 --> 00:03:59,389
+petunjuk yang tampaknya sepele dalam kasus Sherlock Holmes dan
+
+52
+00:03:59,389 --> 00:04:04,483
+gejala, dalam kasus Freud dapat mengungkapkan kebenaran tersembunyi yang hanya dapat diakses melalui pengamatan tidak langsung yang cermat.
+
+53
+00:04:04,483 --> 00:04:11,571
+Jadi mari kita mundur sekarang dan tinjau langkah-langkah untuk melakukan eksperimen pemikiran.
+
+54
+00:04:11,571 --> 00:04:15,667
+Pertama mulailah dengan hipotesis yang ingin Anda uji,
+
+55
+00:04:15,667 --> 00:04:21,715
+pastikan itu cukup spesifik dan berharga untuk diuji dan
+
+56
+00:04:21,715 --> 00:04:26,118
+dapat didukung atau disangkal oleh data.
+
+57
+00:04:26,118 --> 00:04:28,402
+Kedua, identifikasi datanya.
+
+58
+00:04:28,402 --> 00:04:33,257
+Anda perlu mengujinya, memperhatikan disk,
+
+59
+00:04:33,257 --> 00:04:38,640
+membentangkan data Dan mencari tahu di mana Anda akan menemukan data itu hari ini.
+
+60
+00:04:38,640 --> 00:04:42,671
+3, dapatkan, kumpulkan data Anda.
+
+61
+00:04:42,671 --> 00:04:46,489
+Keempat, lihat sejauh mana data yang Anda kumpulkan.
+
+62
+00:04:46,489 --> 00:04:50,521
+Baik mendukung atau membantah hipotesis Anda dan
+
+63
+00:04:50,521 --> 00:04:57,743
+kemudian Anda melanjutkan untuk menyempurnakan hipotesis Anda berdasarkan apa yang telah Anda pelajari.
+
+64
+00:04:57,743 --> 00:05:01,871
+Sekarang kita mundur dan bertanya pada diri sendiri, apakah kita puas atau
+
+65
+00:05:01,871 --> 00:05:06,195
+apakah kita perlu mencoba dan menemukan beberapa data tambahan yang ada?
+
+66
+00:05:06,195 --> 00:05:10,386
+Atau apakah kita pada tahap di mana kita benar-benar harus keluar dan
+
+67
+00:05:10,386 --> 00:05:13,313
+melakukan eksperimen lapangan yang sebenarnya?
+
+68
+00:05:13,313 --> 00:05:15,109
+Itu saja yang ada untuk itu.
+
+69
+00:05:15,109 --> 00:05:20,860
+Jadi, saatnya untuk mulai bekerja dan mulai menyalurkan Sherlock Holmes batin Anda sendiri

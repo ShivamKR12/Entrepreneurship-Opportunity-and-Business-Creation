@@ -1,0 +1,239 @@
+1
+00:00:01,445 --> 00:00:02,652
+Xin chào lần nữa.
+
+2
+00:00:02,652 --> 00:00:05,533
+Vì vậy, bây giờ bạn đã được giới thiệu về
+
+3
+00:00:05,533 --> 00:00:08,470
+các phương pháp nghiên cứu thường được sử dụng trong lĩnh vực UX.
+
+4
+00:00:08,470 --> 00:00:11,017
+Với rất nhiều phương pháp khác nhau để lựa chọn,
+
+5
+00:00:11,017 --> 00:00:13,800
+có thể khó để biết nên sử dụng phương pháp nào.
+
+6
+00:00:13,800 --> 00:00:15,450
+Chúng tôi đã giúp bạn.
+
+7
+00:00:15,450 --> 00:00:19,745
+Sắp tới, chúng ta sẽ xem xét những lợi ích và nhược điểm của các phương pháp nghiên cứu,
+
+8
+00:00:19,745 --> 00:00:24,590
+như nghiên cứu thứ cấp, phỏng vấn, khảo sát và nghiên cứu khả năng sử dụng.
+
+9
+00:00:24,590 --> 00:00:28,050
+Chúng tôi cũng sẽ thảo luận lý do tại sao bạn chọn phương pháp này hơn một phương pháp khác.
+
+10
+00:00:29,190 --> 00:00:31,170
+Bạn có nhớ những gì chúng tôi đã đề cập trước đó không?
+
+11
+00:00:31,170 --> 00:00:35,720
+Phương pháp nghiên cứu chúng tôi chọn phụ thuộc vào câu hỏi mà chúng tôi đang cố gắng trả lời.
+
+12
+00:00:35,720 --> 00:00:40,366
+Nếu chúng ta mới bắt đầu với một dự án, chúng ta có thể sử dụng nghiên cứu thứ cấp
+
+13
+00:00:40,366 --> 00:00:45,370
+để biết số liệu thống kê, sự thật và số liệu đã tồn tại về người dùng của chúng ta.
+
+14
+00:00:45,370 --> 00:00:49,100
+Ví dụ, hãy tưởng tượng bạn đang thiết kế một ứng dụng lập ngân sách.
+
+15
+00:00:49,100 --> 00:00:53,590
+Bạn có thể muốn xem lại xu hướng chi tiêu lịch sử của những người ở độ tuổi 20.
+
+16
+00:00:53,590 --> 00:00:58,440
+Hoặc bạn có thể muốn tìm hiểu những gì những người trẻ tuổi này thực sự chi tiền của họ vào.
+
+17
+00:00:58,440 --> 00:01:02,470
+Rất có thể, một nghiên cứu đáng tin cậy về điều này đã tồn tại.
+
+18
+00:01:02,470 --> 00:01:06,120
+Tìm một cái có thể tiết kiệm thời gian và tiền bạc cho nhóm của bạn.
+
+19
+00:01:06,120 --> 00:01:09,960
+Thêm vào đó, tại sao làm lại công việc đã được thực hiện?
+
+20
+00:01:10,080 --> 00:01:13,601
+Một điều thú vị khác về nghiên cứu thứ cấp là nó có thể truy cập ngay lập tức
+
+21
+00:01:13,601 --> 00:01:15,030
+.
+
+22
+00:01:15,030 --> 00:01:18,400
+Thông thường tất cả những gì bạn cần là một kết nối internet tốt.
+
+23
+00:01:18,400 --> 00:01:24,280
+Cuối cùng, nghiên cứu thứ cấp có thể được sử dụng để hỗ trợ nghiên cứu chính của riêng bạn.
+
+24
+00:01:24,280 --> 00:01:26,825
+Nếu người dùng đề cập đến điều gì đó trong các cuộc phỏng vấn,
+
+25
+00:01:26,825 --> 00:01:30,490
+bạn có thể muốn tìm nghiên cứu thứ cấp để sao lưu nó.
+
+26
+00:01:30,490 --> 00:01:34,190
+Nhưng cũng có những hạn chế đối với nghiên cứu thứ cấp.
+
+27
+00:01:34,190 --> 00:01:38,368
+Nghiên cứu thứ cấp không cho phép bạn quan sát người dùng tương tác với
+
+28
+00:01:38,368 --> 00:01:40,020
+ứng dụng lập ngân sách của bạn.
+
+29
+00:01:40,020 --> 00:01:44,950
+Vì vậy, bạn sẽ không có phản hồi về cách người dùng cảm nhận về sản phẩm của bạn.
+
+30
+00:01:44,950 --> 00:01:47,730
+Tiếp theo, hãy nói về các cuộc phỏng vấn.
+
+31
+00:01:47,730 --> 00:01:51,200
+Phỏng vấn cho phép bạn hiểu những gì người dùng nghĩ và tại sao.
+
+32
+00:01:52,210 --> 00:01:56,640
+Trong các cuộc phỏng vấn, cũng có cơ hội để đặt câu hỏi tiếp theo và
+
+33
+00:01:56,640 --> 00:01:59,790
+thực sự hiểu trải nghiệm của người dùng.
+
+34
+00:01:59,790 --> 00:02:03,890
+Hạn chế chính là các cuộc phỏng vấn mất rất nhiều thời gian và tiền bạc.
+
+35
+00:02:03,890 --> 00:02:06,541
+Điều này có nghĩa là bạn sẽ có một kích thước mẫu nhỏ,
+
+36
+00:02:06,541 --> 00:02:09,390
+điều này có thể gây rủi ro khi tung ra một sản phẩm hoàn toàn mới.
+
+37
+00:02:10,620 --> 00:02:12,960
+Một sự thỏa hiệp là khảo sát.
+
+38
+00:02:12,960 --> 00:02:14,415
+Như chúng ta đã biết trước đó,
+
+39
+00:02:14,415 --> 00:02:19,320
+các cuộc khảo sát cho phép chúng tôi nhận được phản hồi từ một số lượng người dùng mẫu lớn hơn.
+
+40
+00:02:19,320 --> 00:02:23,860
+Những lợi ích khác của các cuộc khảo sát là chúng nhanh chóng và không tốn kém.
+
+41
+00:02:23,860 --> 00:02:26,780
+Bạn có thể nghe quan điểm từ rất nhiều người dùng rất nhanh chóng.
+
+42
+00:02:27,860 --> 00:02:32,890
+Một nhược điểm lớn của việc sử dụng các cuộc khảo sát là phản hồi từ người dùng bị hạn chế.
+
+43
+00:02:32,890 --> 00:02:35,630
+Các câu hỏi khảo sát không cho phép phản hồi chuyên sâu.
+
+44
+00:02:36,820 --> 00:02:40,720
+Cuối cùng nhưng không kém phần quan trọng, hãy nghĩ về các nghiên cứu khả năng sử dụng.
+
+45
+00:02:40,720 --> 00:02:45,370
+Các nghiên cứu về khả năng sử dụng cho phép chúng tôi quan sát trực tiếp sự tương tác của người dùng
+
+46
+00:02:44,370 --> 00:02:46,750
+với sản phẩm của chúng tôi.
+
+47
+00:02:46,750 --> 00:02:50,860
+Thiết kế của chúng tôi có ý nghĩa đối với chúng tôi bởi vì chúng tôi là người tạo ra chúng.
+
+48
+00:02:50,860 --> 00:02:54,640
+Nhưng điều đó không đảm bảo chúng sẽ có ý nghĩa đối với mọi người dùng.
+
+49
+00:02:54,640 --> 00:02:58,741
+Các nghiên cứu về khả năng sử dụng giữ cho các giả định của chúng tôi không cản trở việc thừa nhận
+
+50
+00:02:58,741 --> 00:03:01,190
+trải nghiệm thực tế của người dùng.
+
+51
+00:03:01,190 --> 00:03:05,270
+Ngoài ra, các nghiên cứu khả năng sử dụng cho phép người dùng đưa ra phản hồi chuyên sâu.
+
+52
+00:03:06,280 --> 00:03:10,781
+Hạn chế của các nghiên cứu khả năng sử dụng là chúng chỉ đo lường một điều:
+
+53
+00:03:10,781 --> 00:03:13,580
+sản phẩm dễ sử dụng như thế nào.
+
+54
+00:03:13,580 --> 00:03:17,183
+Một nhược điểm khác đối với các nghiên cứu khả năng sử dụng là chúng đắt tiền,
+
+55
+00:03:17,183 --> 00:03:22,230
+bởi vì bạn phải đưa người dùng vào phòng thí nghiệm và hoàn trả cho họ thời gian của họ.
+
+56
+00:03:22,230 --> 00:03:26,550
+Cuối cùng, cách người dùng tương tác với sản phẩm của bạn trong môi trường phòng thí nghiệm
+
+57
+00:03:26,550 --> 00:03:30,260
+khác với cách họ thực sự sẽ sử dụng nó trong cuộc sống thực.
+
+58
+00:03:30,260 --> 00:03:34,066
+Được rồi, bây giờ bạn đã có một sự hiểu biết cơ bản về lợi ích và
+
+59
+00:03:34,066 --> 00:03:37,630
+nhược điểm của bốn phương pháp nghiên cứu người dùng phổ biến.
+
+60
+00:03:37,630 --> 00:03:41,690
+Tiếp theo, chúng tôi sẽ chuyển số và xác định thành kiến trong nghiên cứu UX.

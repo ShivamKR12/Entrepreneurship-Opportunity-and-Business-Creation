@@ -1,0 +1,323 @@
+1
+00:00:01,730 --> 00:00:05,070
+Jobs to be Done là một cách tiếp cận khác mà bạn có thể
+
+2
+00:00:05,070 --> 00:00:09,315
+sử dụng để tương phản hoặc như một người bạn đồng hành với Phân tích Gap.
+
+3
+00:00:09,315 --> 00:00:13,080
+Đây là một cách tiếp cận đổi mới dựa trên kết quả
+
+4
+00:00:13,080 --> 00:00:14,880
+sử dụng tầm quan trọng và
+
+5
+00:00:14,880 --> 00:00:17,430
+sự hài lòng để định lượng các cơ hội tương tự như
+
+6
+00:00:17,430 --> 00:00:18,900
+Phân tích khoảng cách nhưng thông qua
+
+7
+00:00:18,900 --> 00:00:20,485
+một lăng kính khác một chút.
+
+8
+00:00:20,485 --> 00:00:22,560
+Ở đây, toán học là bạn sẽ lấy
+
+9
+00:00:22,560 --> 00:00:24,690
+điểm quan trọng đó và sau đó thêm
+
+10
+00:00:24,690 --> 00:00:26,250
+vào đó mức tối đa của mức độ
+
+11
+00:00:26,250 --> 00:00:29,655
+quan trọng trừ đi sự hài lòng hoặc 0
+
+12
+00:00:29,655 --> 00:00:31,930
+, bất kỳ yếu tố nào trong số đó cao hơn,
+
+13
+00:00:31,930 --> 00:00:34,725
+và điều đó sẽ cho bạn điểm cơ hội.
+
+14
+00:00:34,725 --> 00:00:39,290
+Điều này làm, là nó mang lại cho bạn cảm giác về một đánh giá.
+
+15
+00:00:39,290 --> 00:00:40,970
+Bạn có thể sử dụng 0-10,
+
+16
+00:00:40,970 --> 00:00:43,130
+ví dụ, cho mỗi xếp hạng.
+
+17
+00:00:43,130 --> 00:00:47,105
+Những gì bạn có thể làm từ đó là gán điểm
+
+18
+00:00:47,105 --> 00:00:50,240
+bằng công thức này cho
+
+19
+00:00:50,240 --> 00:00:51,320
+các tính năng hoặc
+
+20
+00:00:51,320 --> 00:00:52,835
+hàm khác nhau mà bạn đang xem xét.
+
+21
+00:00:52,835 --> 00:00:54,805
+Điểm cao hơn là tốt hơn.
+
+22
+00:00:54,805 --> 00:00:56,570
+Bạn có thể
+
+23
+00:00:56,570 --> 00:00:58,730
+phân biệt thêm những tính năng bạn có thể muốn
+
+24
+00:00:58,730 --> 00:01:00,830
+ưu tiên hoặc những lợi ích bạn có thể
+
+25
+00:01:00,830 --> 00:01:03,860
+muốn nhấn mạnh so với những tính năng khác.
+
+26
+00:01:03,860 --> 00:01:07,145
+Trong định nghĩa Jobs to be Done này, những
+
+27
+00:01:07,145 --> 00:01:10,275
+gì chúng ta thấy ở đây là phương pháp luận của nó,
+
+28
+00:01:10,275 --> 00:01:11,970
+cách bạn có thể nhìn vào khách hàng
+
+29
+00:01:11,970 --> 00:01:13,695
+và lý do tại sao họ mua sản phẩm.
+
+30
+00:01:13,695 --> 00:01:15,120
+Mục đích là gì?
+
+31
+00:01:15,120 --> 00:01:16,940
+Nhiệm vụ hoặc công việc
+
+32
+00:01:16,940 --> 00:01:19,195
+mà bạn muốn sản phẩm đó làm cho bạn là gì?
+
+33
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen cũng đã
+
+34
+00:01:21,140 --> 00:01:22,520
+thực hiện một số công việc trong lĩnh vực này và đã
+
+35
+00:01:22,520 --> 00:01:25,700
+thúc đẩy cách tiếp cận này của Jobs to be Done.
+
+36
+00:01:25,700 --> 00:01:28,445
+Nó không chỉ là, bạn cần một trình cải tiến trình chiếu
+
+37
+00:01:28,445 --> 00:01:31,625
+hay một trình nhấp chuột, mà là, tại sao bạn cần nó,
+
+38
+00:01:31,625 --> 00:01:33,125
+và bạn sẽ sử dụng nó để làm gì, và
+
+39
+00:01:33,125 --> 00:01:35,330
+lợi ích và mục đích là gì, và những
+
+40
+00:01:35,330 --> 00:01:36,470
+tính năng và
+
+41
+00:01:36,470 --> 00:01:38,510
+chức năng nào quan trọng đối với bạn với điều đó? Một
+
+42
+00:01:38,510 --> 00:01:41,850
+lần nữa, đó là một cách khác để suy nghĩ về lý do tại sao.
+
+43
+00:01:42,620 --> 00:01:47,435
+Kết quả có vượt trội hơn nhu cầu hoặc lợi ích của khách hàng không?
+
+44
+00:01:47,435 --> 00:01:51,320
+Chắc hẳn. Khi bạn nghĩ về khách hàng,
+
+45
+00:01:51,320 --> 00:01:53,060
+họ thường hơi
+
+46
+00:01:53,060 --> 00:01:56,710
+mơ hồ hoặc không chính xác trong ngôn ngữ mà họ chọn,
+
+47
+00:01:56,710 --> 00:01:58,505
+và điều chúng ta muốn nhận ra
+
+48
+00:01:58,505 --> 00:02:00,710
+với công việc của mình trong quản lý sản phẩm,
+
+49
+00:02:00,710 --> 00:02:02,750
+là chúng ta cần hiểu cách
+
+50
+00:02:02,750 --> 00:02:05,465
+phân biệt và đào sâu vào đó một chút.
+
+51
+00:02:05,465 --> 00:02:08,090
+Bằng cách đó, chúng tôi có thể giúp xác định những nhu cầu này
+
+52
+00:02:08,090 --> 00:02:10,405
+bằng cách hiểu rõ hơn về chính công việc
+
+53
+00:02:10,405 --> 00:02:13,430
+và tại sao bạn lại muốn làm điều đó?
+
+54
+00:02:13,660 --> 00:02:18,245
+Một câu trích dẫn ngắn gọn, tôi sẽ đọc cùng với bạn ở đây,
+
+55
+00:02:18,245 --> 00:02:21,860
+“Khi bạn lần đầu tiên bắt đầu cố gắng giải quyết một vấn đề,
+
+56
+00:02:21,860 --> 00:02:25,220
+các giải pháp đầu tiên bạn đưa ra rất phức tạp,
+
+57
+00:02:25,220 --> 00:02:26,990
+và hầu hết mọi người dừng lại ở đó.
+
+58
+00:02:26,990 --> 00:02:28,580
+Nhưng nếu bạn tiếp tục,
+
+59
+00:02:28,580 --> 00:02:30,095
+và sống với vấn đề
+
+60
+00:02:30,095 --> 00:02:32,480
+và bóc nhiều lớp hành tây hơn, đôi khi
+
+61
+00:02:32,480 --> 00:02:35,060
+bạn có thể tìm ra một
+
+62
+00:02:35,060 --> 00:02:37,625
+số giải pháp rất thanh lịch và đơn giản.
+
+63
+00:02:37,625 --> 00:02:39,800
+Hầu hết mọi người chỉ không dành
+
+64
+00:02:39,800 --> 00:02:42,715
+thời gian hoặc năng lượng để đạt được điều đó.
+
+65
+00:02:42,715 --> 00:02:45,410
+Tôi sẽ cho bạn một chút thời gian để suy ngẫm về
+
+66
+00:02:45,410 --> 00:02:48,650
+người mà bạn có thể nghĩ rằng đây là,
+
+67
+00:02:48,650 --> 00:02:52,630
+hoặc có lẽ là công ty mà bạn có thể nghĩ đến,
+
+68
+00:02:52,630 --> 00:02:58,910
+người cung cấp các sản phẩm thanh lịch và đơn giản.
+
+69
+00:02:58,910 --> 00:03:04,470
+Điều này giải quyết các vấn đề hấp dẫn và làm tốt.
+
+70
+00:03:05,110 --> 00:03:09,305
+Steve Jobs, người sáng lập Apple,
+
+71
+00:03:09,305 --> 00:03:12,680
+là người mà câu nói này được gán cho.
+
+72
+00:03:12,680 --> 00:03:14,630
+Một lần nữa, hãy suy nghĩ về điều đó một chút trong
+
+73
+00:03:14,630 --> 00:03:16,745
+bối cảnh nó sẽ diễn ra như thế nào?
+
+74
+00:03:16,745 --> 00:03:18,320
+Bạn sẵn sàng bỏ ra bao nhiêu nỗ lực
+
+75
+00:03:18,320 --> 00:03:20,530
+để hiểu lý do tại sao
+
+76
+00:03:20,530 --> 00:03:23,090
+và làm thế nào để có được số
+
+77
+00:03:23,090 --> 00:03:25,975
+lượng tính năng tối thiểu bạn có thể cần để giải quyết vấn đề đó.
+
+78
+00:03:25,975 --> 00:03:29,460
+Làm cho nó dễ dàng để thiết kế,
+
+79
+00:03:29,460 --> 00:03:32,280
+làm cho nó dễ sử dụng hơn,
+
+80
+00:03:32,280 --> 00:03:34,195
+sau đó mọi người có thể dự đoán, đồng
+
+81
+00:03:34,195 --> 00:03:38,010
+thời làm một công việc tuyệt vời trong việc giải quyết vấn đề đó.

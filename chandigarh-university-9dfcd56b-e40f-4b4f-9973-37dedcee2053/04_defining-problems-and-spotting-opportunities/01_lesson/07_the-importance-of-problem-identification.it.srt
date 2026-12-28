@@ -1,0 +1,595 @@
+1
+00:00:00,000 --> 00:00:02,220
+Il successo di un progetto
+
+2
+00:00:02,220 --> 00:00:05,860
+dipende spesso dalla capacità di individuare il problema giusto.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein ha osservato che se
+
+4
+00:00:08,070 --> 00:00:10,160
+avessi un'ora per salvare il mondo,
+
+5
+00:00:10,160 --> 00:00:13,000
+impiegherei 59 minuti a definire il problema.
+
+6
+00:00:13,000 --> 00:00:16,200
+Per risolvere un problema in uno scenario aziendale frenetico,
+
+7
+00:00:16,200 --> 00:00:18,040
+come useresti l'ora?
+
+8
+00:00:18,040 --> 00:00:19,460
+Una prima reazione comune a
+
+9
+00:00:19,460 --> 00:00:21,620
+un problema è trarre conclusioni affrettate e
+
+10
+00:00:21,620 --> 00:00:23,460
+tentare di risolvere i sintomi
+
+11
+00:00:23,460 --> 00:00:26,135
+piuttosto che concentrarsi sulla causa principale.
+
+12
+00:00:26,135 --> 00:00:28,430
+Quando hai una vescica sul piede,
+
+13
+00:00:28,430 --> 00:00:30,490
+ci metti un cerotto o
+
+14
+00:00:30,490 --> 00:00:32,750
+cambi le scarpe con altre più comode?
+
+15
+00:00:32,750 --> 00:00:35,030
+Le scarpe sono il problema da affrontare.
+
+16
+00:00:35,030 --> 00:00:37,190
+La vescica è solo un sintomo.
+
+17
+00:00:37,190 --> 00:00:40,925
+Il passaggio a scarpe diverse non provoca più vesciche.
+
+18
+00:00:40,925 --> 00:00:43,000
+Diamo un'occhiata a due esempi di
+
+19
+00:00:43,000 --> 00:00:45,620
+identificazione errata di un problema aziendale e
+
+20
+00:00:45,620 --> 00:00:48,020
+consideriamo come una diagnosi errata
+
+21
+00:00:48,020 --> 00:00:50,240
+possa portare a una serie di problemi,
+
+22
+00:00:50,240 --> 00:00:53,660
+tra cui spreco di risorse, sforzi fuori luogo
+
+23
+00:00:53,660 --> 00:00:56,360
+e, in ultima analisi, il fallimento di un progetto.
+
+24
+00:00:56,360 --> 00:00:58,820
+Innanzitutto, consideriamo uno scenario in cui
+
+25
+00:00:58,820 --> 00:01:00,560
+una grande azienda farmaceutica è
+
+26
+00:01:00,560 --> 00:01:03,320
+alle prese con un calo della produttività dei dipendenti, con il
+
+27
+00:01:03,320 --> 00:01:05,580
+risultato che il
+
+28
+00:01:05,580 --> 00:01:07,795
+completamento del processo di approvazione dei farmaci richiede sempre più tempo.
+
+29
+00:01:07,795 --> 00:01:10,000
+Una prima reazione potrebbe essere quella di supporre
+
+30
+00:01:10,000 --> 00:01:12,100
+che l'automazione del processo
+
+31
+00:01:12,100 --> 00:01:13,860
+creando un invio online della
+
+32
+00:01:13,860 --> 00:01:17,035
+documentazione sui farmaci accelererà i tempi di elaborazione.
+
+33
+00:01:17,035 --> 00:01:21,130
+Tuttavia, un esperto analista aziendale potrebbe scoprire che
+
+34
+00:01:21,130 --> 00:01:23,290
+il problema principale non risiede nella
+
+35
+00:01:23,290 --> 00:01:26,990
+produttività degli individui o nel processo stesso,
+
+36
+00:01:26,990 --> 00:01:29,650
+ma nella qualità della documentazione e negli
+
+37
+00:01:29,650 --> 00:01:31,550
+eccessivi controlli necessari per
+
+38
+00:01:31,550 --> 00:01:33,750
+raccogliere le informazioni necessarie.
+
+39
+00:01:33,750 --> 00:01:35,830
+La soluzione potrebbe comportare la creazione di
+
+40
+00:01:35,830 --> 00:01:39,510
+un modello standardizzato per la documentazione sui farmaci per garantire
+
+41
+00:01:39,510 --> 00:01:43,030
+coerenza e completezza e lo svolgimento di workshop
+
+42
+00:01:43,030 --> 00:01:44,870
+per formare i dipendenti su come
+
+43
+00:01:44,870 --> 00:01:46,950
+compilare accuratamente questi modelli.
+
+44
+00:01:46,950 --> 00:01:48,370
+Senza l'intervento
+
+45
+00:01:48,370 --> 00:01:50,270
+dell'analista aziendale, in questo caso,
+
+46
+00:01:50,270 --> 00:01:52,130
+l'organizzazione potrebbe investire
+
+47
+00:01:52,130 --> 00:01:55,030
+tempo e denaro negli aggiornamenti dell'automazione.
+
+48
+00:01:55,030 --> 00:01:57,290
+Questa attenzione errata non
+
+49
+00:01:57,290 --> 00:01:59,750
+risolve il problema reale e distoglie
+
+50
+00:01:59,750 --> 00:02:01,990
+risorse che potrebbero essere utilizzate per migliorare la
+
+51
+00:02:01,990 --> 00:02:04,770
+documentazione e ridurre i controlli eccessivi.
+
+52
+00:02:04,770 --> 00:02:06,250
+Per il secondo esempio,
+
+53
+00:02:06,250 --> 00:02:09,800
+consideriamo un progetto effettivo del 1971.
+
+54
+00:02:09,800 --> 00:02:12,730
+In collaborazione con il governo norvegese,
+
+55
+00:02:12,730 --> 00:02:14,610
+la Banca Mondiale ha avviato
+
+56
+00:02:14,610 --> 00:02:17,750
+un progetto per migliorare la vita del popolo Turkana,
+
+57
+00:02:17,750 --> 00:02:22,050
+una tribù semi-nomade che vive intorno al lago Turkana in Kenya.
+
+58
+00:02:22,050 --> 00:02:25,690
+L'idea del progetto era che i pescatori del Turkana
+
+59
+00:02:25,690 --> 00:02:29,545
+catturassero pesci di lago chiamati persico del Nilo e tilapia.
+
+60
+00:02:29,545 --> 00:02:32,490
+Avrebbero poi venduto il pesce congelato nelle città del Kenya
+
+61
+00:02:32,490 --> 00:02:36,070
+ed esportato il pescato anche in altri paesi africani.
+
+62
+00:02:36,070 --> 00:02:38,560
+Il programma per il pesce congelato è stato sviluppato
+
+63
+00:02:38,560 --> 00:02:41,140
+da consulenti norvegesi che hanno appreso
+
+64
+00:02:41,140 --> 00:02:43,780
+che i pescatori locali pescavano questi pesci nel
+
+65
+00:02:43,780 --> 00:02:47,020
+Golfo di Ferguson e nella vicina baia del lago Turkana.
+
+66
+00:02:47,020 --> 00:02:49,740
+Un investimento di 22 milioni di dollari ha
+
+67
+00:02:49,740 --> 00:02:53,040
+costruito un grande impianto di lavorazione del pesce.
+
+68
+00:02:53,040 --> 00:02:54,640
+I risultati attesi
+
+69
+00:02:54,640 --> 00:02:57,320
+del progetto erano che i posti di lavoro creati attraverso la
+
+70
+00:02:57,320 --> 00:02:59,380
+pesca e la lavorazione del pesce avrebbero
+
+71
+00:02:59,380 --> 00:03:02,660
+aumentato i redditi e ridotto la povertà locale.
+
+72
+00:03:02,660 --> 00:03:04,795
+Ti sembra un'ottima iniziativa?
+
+73
+00:03:04,795 --> 00:03:08,240
+No. Il progetto è stato un fallimento colossale.
+
+74
+00:03:08,240 --> 00:03:09,780
+L'impianto di lavorazione del pesce è stato
+
+75
+00:03:09,780 --> 00:03:12,080
+chiuso poco dopo il completamento,
+
+76
+00:03:12,080 --> 00:03:15,080
+rendendo inutile il notevole investimento.
+
+77
+00:03:15,080 --> 00:03:18,200
+Il progetto si è concentrato sulla risoluzione della povertà locale,
+
+78
+00:03:18,200 --> 00:03:20,815
+un sintomo, non il problema principale.
+
+79
+00:03:20,815 --> 00:03:23,750
+I Turkana erano un popolo semi-nomade.
+
+80
+00:03:23,750 --> 00:03:26,430
+Si nutrivano principalmente di latte e carne
+
+81
+00:03:26,430 --> 00:03:29,055
+dei loro bovini e raramente di pesce.
+
+82
+00:03:29,055 --> 00:03:31,970
+La pesca era considerata una vocazione dispregiativa.
+
+83
+00:03:31,970 --> 00:03:34,030
+Mentre alcuni pescatori locali pescavano
+
+84
+00:03:34,030 --> 00:03:35,970
+pesce nel Golfo di Ferguson,
+
+85
+00:03:35,970 --> 00:03:38,010
+erano solo gli abitanti del Turkana
+
+86
+00:03:38,010 --> 00:03:39,790
+che non possedevano alcun bestiame.
+
+87
+00:03:39,790 --> 00:03:41,730
+Un altro problema imprevisto
+
+88
+00:03:41,730 --> 00:03:43,750
+era che l'impianto di congelamento del pesce
+
+89
+00:03:46,010 --> 00:03:48,450
+richiedeva più elettricità di quella disponibile in tutto il distretto di Turkana
+
+90
+00:03:48,450 --> 00:03:50,930
+e, a causa degli elevati costi di refrigerazione,
+
+91
+00:03:50,930 --> 00:03:53,710
+nessuno poteva permettersi di acquistare il pesce congelato.
+
+92
+00:03:53,710 --> 00:03:56,050
+L'attuazione del progetto
+
+93
+00:03:56,050 --> 00:03:59,035
+ha avuto anche altre ripercussioni ancora più gravi.
+
+94
+00:03:59,035 --> 00:04:01,460
+I consulenti ben intenzionati portarono
+
+95
+00:04:01,460 --> 00:04:03,775
+molti Turkana sulla riva del lago,
+
+96
+00:04:03,775 --> 00:04:06,850
+diedero loro delle barche e insegnarono loro a pescare.
+
+97
+00:04:06,850 --> 00:04:08,880
+Con il fallimento del progetto,
+
+98
+00:04:08,880 --> 00:04:11,620
+quelle persone sono rimaste senza i mezzi per
+
+99
+00:04:11,620 --> 00:04:14,840
+mantenersi e hanno dovuto ricorrere agli aiuti alimentari per sopravvivere.
+
+100
+00:04:14,840 --> 00:04:18,140
+Il progetto non solo ha sprecato una notevole somma di denaro,
+
+101
+00:04:18,140 --> 00:04:20,120
+ma ha peggiorato la situazione.
+
+102
+00:04:20,120 --> 00:04:22,940
+Se fosse stata condotta un'analisi approfondita del problema,
+
+103
+00:04:22,940 --> 00:04:25,040
+coinvolgendo tutte le parti interessate,
+
+104
+00:04:25,040 --> 00:04:27,820
+il progetto non sarebbe mai stato considerato fattibile.
+
+105
+00:04:30,240 --> 00:04:32,880
+Analizzando più a fondo la situazione e
+
+106
+00:04:32,880 --> 00:04:35,400
+studiando la fattibilità della soluzione
+
+107
+00:04:35,400 --> 00:04:38,380
+sarebbe risultato che la pesca era
+
+108
+00:04:38,380 --> 00:04:41,680
+stagionale e insostenibile a lungo termine, che l'
+
+109
+00:04:41,680 --> 00:04:44,720
+impianto di refrigerazione non era economico da gestire
+
+110
+00:04:44,720 --> 00:04:48,095
+e che l'idea di convincere una tribù seminomade a dedicarsi alla pesca non era una possibilità pratica.
+
+111
+00:04:48,095 --> 00:04:49,920
+Il team avrebbe potuto evitare di
+
+112
+00:04:49,920 --> 00:04:51,740
+sperperare milioni per una soluzione in
+
+113
+00:04:51,740 --> 00:04:53,520
+conflitto con le
+
+114
+00:04:53,520 --> 00:04:55,980
+dinamiche culturali ed economiche del popolo Turkana.
+
+115
+00:04:55,980 --> 00:04:57,920
+Questi due esempi illustrano
+
+116
+00:04:57,920 --> 00:05:01,420
+le potenziali conseguenze di un'errata identificazione dei problemi.
+
+117
+00:05:01,420 --> 00:05:03,520
+Che si tratti di affrontare la complessità del
+
+118
+00:05:03,520 --> 00:05:05,380
+calo della produttività o di
+
+119
+00:05:05,380 --> 00:05:07,280
+imparare da fallimenti storici come il
+
+120
+00:05:07,280 --> 00:05:10,100
+progetto Turkana, il messaggio è chiaro.
+
+121
+00:05:10,100 --> 00:05:13,540
+L'identificazione accurata dei problemi e il coinvolgimento di
+
+122
+00:05:13,540 --> 00:05:15,680
+tutte le parti interessate nelle prime fasi
+
+123
+00:05:15,680 --> 00:05:17,660
+del progetto sono responsabilità chiave
+
+124
+00:05:17,660 --> 00:05:19,040
+dell'analista aziendale.
+
+125
+00:05:19,040 --> 00:05:20,960
+Intraprendere un progetto senza
+
+126
+00:05:20,960 --> 00:05:22,620
+una corretta definizione del problema
+
+127
+00:05:22,620 --> 00:05:24,930
+è come intraprendere un viaggio senza una mappa.
+
+128
+00:05:24,930 --> 00:05:26,760
+Potresti raggiungere una destinazione e
+
+129
+00:05:26,760 --> 00:05:29,160
+scoprire di essere nel posto sbagliato.
+
+130
+00:05:29,160 --> 00:05:30,580
+Gli errori commessi con
+
+131
+00:05:30,580 --> 00:05:33,780
+il progetto sul pesce congelato sono troppo numerosi per essere menzionati.
+
+132
+00:05:33,780 --> 00:05:35,520
+Se gli analisti avessero esplorato
+
+133
+00:05:35,520 --> 00:05:38,660
+più a fondo il
+
+134
+00:05:38,660 --> 00:05:41,580
+modo in cui vivevano i Turkana e la loro percezione della pesca come stile di vita e avessero contestato
+
+135
+00:05:41,580 --> 00:05:43,575
+le ipotesi della Banca Mondiale
+
+136
+00:05:43,575 --> 00:05:45,560
+secondo cui la povertà era il problema principale,
+
+137
+00:05:45,560 --> 00:05:48,525
+il progetto avrebbe avuto un risultato molto diverso.
+
+138
+00:05:50,570 --> 00:05:53,270
+In conclusione, interagire con
+
+139
+00:05:53,270 --> 00:05:55,540
+tutte le parti interessate, porre domande approfondite
+
+140
+00:05:55,540 --> 00:05:57,010
+e presupposti sfidanti consente
+
+141
+00:05:57,010 --> 00:05:59,170
+agli analisti aziendali di acquisire
+
+142
+00:05:59,170 --> 00:06:01,350
+informazioni da diverse prospettive,
+
+143
+00:06:01,350 --> 00:06:03,470
+scoprire sfide nascoste e
+
+144
+00:06:03,470 --> 00:06:04,910
+comprendere le complesse dinamiche dell'ambiente aziendale.
+
+145
+00:06:04,910 --> 00:06:08,710
+Questa analisi approfondita garantisce che nozioni preconcette
+
+146
+00:06:08,710 --> 00:06:12,850
+o punti di vista limitati non distorcano i problemi identificati.
+
+147
+00:06:12,850 --> 00:06:15,710
+Serve anche come base per proporre
+
+148
+00:06:15,710 --> 00:06:18,690
+soluzioni che non sono solo correzioni superficiali,
+
+149
+00:06:18,690 --> 00:06:22,710
+ma le soluzioni giuste che affrontano i problemi giusti.

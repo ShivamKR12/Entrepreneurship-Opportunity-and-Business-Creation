@@ -1,0 +1,1015 @@
+1
+00:00:00,266 --> 00:00:05,200
+[MUSIQI] Məqsə
+
+2
+00:00:11,446 --> 00:00:16,787
+dlər müəyyən edildikdən və uğurun kəmiyyət ölçü
+
+3
+00:00:16,787 --> 00:00:21,576
+ləri obyektiv bəyanatlar kimi müəyyən edildikdən və ifadə edildikdən sonra,
+
+4
+00:00:21,576 --> 00:00:26,917
+həmçinin maraqlı tərəflərimizin həyata
+
+5
+00:00:26,917 --> 00:00:32,466
+keçirməyə çalışdığımız həllərin imkanlarını başa düşməsini təmin etmək üçün.
+
+6
+00:00:32,466 --> 00:00:37,900
+İndi bizim problemlərə və imkanlara diqqət yetirməyimiz vacibdir, bu məsə
+
+7
+00:00:37,900 --> 00:00:43,334
+lələrə, indiki vəziyyətimizdən və
+
+8
+00:00:43,334 --> 00:00:49,050
+hazırkı vəziyyətimizdən həyata keçirmək istədiyimiz məqsəd və vəziyyətlər arasındakı boşluqlar təşkil edir.
+
+9
+00:00:49,050 --> 00:00:55,553
+Bu problem və fürsət bəyanatları tələblərin kritik komponentləridir.
+
+10
+00:00:55,553 --> 00:00:58,648
+Problemləri və ya imkanları aydın
+
+11
+00:00:58,648 --> 00:01:03,291
+şəkildə ifadə etmək aşağıdakıları təmin etmək,
+
+12
+00:01:03,291 --> 00:01:09,587
+məqsəd ilə mövcud vəziyyət arasındakı müəyyən deltanın başa düşülməsini təmin etmək üçün vacibdir.
+
+13
+00:01:09,587 --> 00:01:13,553
+Nəyə həll etməyə çalışdığımızı başa düşərək tə
+
+14
+00:01:13,553 --> 00:01:18,494
+şəbbüsü müəyyənləşdirmək və həyata keçirmək.
+
+15
+00:01:18,494 --> 00:01:29,706
+Bu təşəbbüs üçün qəbul edilən yanaşmaların, variantların və qərarların həm seçimi, həm də nəticəsi ilə bağlı aydınlığın olmasını təmin etmək vacibdir.
+
+16
+00:01:29,706 --> 00:01:35,921
+Hədəf və vəzifələrin yerinə yetirilməsinin
+
+17
+00:01:35,921 --> 00:01:40,038
+bu təşəbbüs ilə necə həyata keçirildiyini başa düşməyimiz çox vacibdir.
+
+18
+00:01:40,038 --> 00:01:44,598
+Deyildiyi kimi, layihə qrupunun bütün üzvləri üzərində işlədiy
+
+19
+00:01:44,598 --> 00:01:50,090
+imiz hər bir təşəbbüsün əsas sualları necə həll etdiyini aydın şəkildə başa düşməlidirlər.
+
+20
+00:01:50,090 --> 00:01:55,280
+Bunlara hansı problemləri həll etdiyimizi cavablandırmaq və mü
+
+21
+00:01:55,280 --> 00:02:01,934
+ştərilərimizin bu fürsətin həll edə biləcəyi hansı problemləri var?
+
+22
+00:02:01,934 --> 00:02:06,606
+Bir problemi və ya fürsət bəyanatını ifadə etmək qabili
+
+23
+00:02:06,606 --> 00:02:10,769
+yyətimizi standartlaşdırmağa kömək etmək.
+
+24
+00:02:10,769 --> 00:02:15,543
+Biz bunların hər biri üçün topladığımız və qanunsuz
+
+25
+00:02:15,543 --> 00:02:22,488
+məlumatların
+
+26
+00:02:22,488 --> 00:02:27,478
+həm problem, həm də
+
+27
+00:02:27,478 --> 00:02:31,085
+fürsət ifadələrinin aydın ola biləcəyi şəkildə necə formalaşdırıla biləcəyinə dair standartları təmin etməyə kömək edəcək bir sintaksis ideyasını təqdim etdik.
+
+28
+00:02:31,085 --> 00:02:38,382
+Anlaşıla bilər və onlardan istifadə etməli olan bütün maraqlı tərəflər tərəfindən istifadə edilə bilər.
+
+29
+00:02:38,382 --> 00:02:41,081
+Problem bəyanatı kimi.
+
+30
+00:02:41,081 --> 00:02:43,895
+Problem ifadələri mövcud vəziyyətdə həll etməyə çalış
+
+31
+00:02:43,895 --> 00:02:48,300
+dığımız problemin mahiyyətini və dərəcəsini təsvir etməklə başlayır.
+
+32
+00:02:48,300 --> 00:02:51,723
+Problem ifadələri hazırda qarşılaşa biləcəyimiz
+
+33
+00:02:51,723 --> 00:02:56,690
+problemə töhfə verən amilləri və ya dəyişənləri də müəyyən etməlidir.
+
+34
+00:02:56,690 --> 00:03:04,101
+Bu məlumatı tutduğumuz zaman aşağıdakı sintaksisdən istifadə edərək çərçivəyə gətirə bilərik.
+
+35
+00:03:04,101 --> 00:03:05,836
+Sintaksis aşağıdakı kimi ola bilər.
+
+36
+00:03:05,836 --> 00:03:11,934
+Hal-hazır
+
+37
+00:03:11,934 --> 00:03:24,398
+da bir şeyin problemi kiməsə təsir edir, onun təsiri nə və harada və nə vaxt baş verir fürsət bəyanatları sadəcə mövcud vəziyyətə yönəlmir.
+
+38
+00:03:24,398 --> 00:03:29,488
+Ancaq hazırkı dövlət imkanlarımızdan və ya mövcud
+
+39
+00:03:29,488 --> 00:03:34,938
+proseslərimizdən kənarda irəliləmək və ya irəliləmək üçün fürsətimizin olduğu yer
+
+40
+00:03:34,938 --> 00:03:40,235
+Fürsə
+
+41
+00:03:40,235 --> 00:03:49,433
+t bəyanatları imkanlarımızı genişləndirməyə, xidmət təklifimizi genişləndirməyə və ya hazırda bacardığımızdan daha çox dəyər yaratmağa imkan verə biləcək imkanları ifadə etmək məqsədi daşıyır.
+
+42
+00:03:49,433 --> 00:03:53,250
+Fürsət bəyanatının sintaksisi aşağıdakı kimi ola bilər. Fürsə@@
+
+43
+00:03:53,250 --> 00:04:02,779
+t, kimsə bir
+
+44
+00:04:02,779 --> 00:04:13,064
+problemi və ya fürsət bəyanatını tamamlamaqda düşünmək üçün ən yaxşı təcrübə olaraq imkanlarından, xidmətlərdən və ya dəyərin həyata keçirilməsindən kənarda yenidən bir şeyə nail olmasına imkan verəcək bir şey etməkdir.
+
+45
+00:04:13,064 --> 00:04:17,586
+Aşağıdakı ən yaxşı təcrübələrə əməl olunmasını təmin etmək istəyirik.
+
+46
+00:04:17,586 --> 00:04:22,614
+Bəyanatlar sübut və məlumatlarla dəstəklənməlidir.
+
+47
+00:04:22,614 --> 00:04:28,716
+Həm keyfiyyət, həm də kəmiyyət məlumatları və ölçüləri istifadə edilə bilər.
+
+48
+00:04:28,716 --> 00:04:35,971
+Bu məlumatların və sübutların müasir və uyğun olduğundan əmin olmaq istəyirik.
+
+49
+00:04:35,971 --> 00:04:40,378
+Etmək istəmədiyimiz bir şey müəyyən bir həll və ya hə
+
+50
+00:04:40,378 --> 00:04:45,240
+ll yolunu tövsiyə etməkdir.
+
+51
+00:04:45,240 --> 00:04:50,728
+Problemin aşağıdakı həll yan
+
+52
+00:04:50,728 --> 00:04:55,824
+aşmasını tətbiq etmədiyimiz və ya aşağı
+
+53
+00:04:55,824 --> 00:05:00,737
+dakı xüsusi funksiyanı və ya həll xüsusiyyətini həyata keçirmədiyimiz olduğunu göstərmək istəmirik.
+
+54
+00:05:00,737 --> 00:05:05,029
+Unut
+
+55
+00:05:05,029 --> 00:05:15,683
+mayın ki, mövcud vəziyyətimizi təhlil edərkən illər əvvəl mühəndislik edilmiş proseslərə əsaslanaraq hazırda mövcud olan problemlərin nə olduğunu qiymətləndirməyə çalışırıq.
+
+56
+00:05:15,683 --> 00:05:20,817
+Bir çox hallarda səhiyyə, təhsil,
+
+57
+00:05:20,817 --> 00:05:25,150
+bank, sığorta və hökumət daxil olmaqla çoxsaylı sektorlarda.
+
+58
+00:05:25,150 --> 00:05:30,210
+Bu gün araşdırdığınız proseslərin
+
+59
+00:05:30,210 --> 00:05:36,767
+çoxu çox güman ki, illərdir, bəzi hallarda on və ya daha çox müddətdir davam edir.
+
+60
+00:05:36,767 --> 00:05:42,579
+Beləliklə, problemi izah etməkdə məqsədimiz, mövcud vəziyyətdə
+
+61
+00:05:42,579 --> 00:05:48,984
+mövcud olduğu kimi proseslə bağlı problemlərin nə olduğunu müəyyən etməkdir.
+
+62
+00:05:48,984 --> 00:05:55,446
+Bəlkə də bir proses beş il əvvəl, yed
+
+63
+00:05:55,446 --> 00:06:01,180
+di il əvvəl, 10 il əvvəl yaradılırsa,
+
+64
+00:06:01,180 --> 00:06:06,003
+o dövrdə həyata keçirilən prosesin müəyyən sayda dövrü və ya müəyyən sayda əmə
+
+65
+00:06:06,003 --> 00:06:08,916
+liyyatları dəstəkləmək üçün yaradılmasının yaxşı bir şansı var idi və ya hə
+
+66
+00:06:08,916 --> 00:06:13,501
+tta müştəri və ya müştəri və ya istifadəçilər. Və
+
+67
+00:06:13,501 --> 00:06:18,561
+bir müddət ərzində bu
+
+68
+00:06:18,561 --> 00:06:23,621
+prosesin həqiqətən həddindən artıq istifadə edilməsi və ya
+
+69
+00:06:23,621 --> 00:06:28,911
+dövrlərin sayının sadəcə proseslərin u
+
+70
+00:06:28,911 --> 00:06:33,860
+ğurla icrasına davam etmək qabiliyyətini aşması ola bilər.
+
+71
+00:06:33,860 --> 00:06:38,251
+Beləliklə, bir həllin və ya müəyyən bir həll yolunun daxil edilməsini
+
+72
+00:06:38,251 --> 00:06:40,408
+tövsiyə etmək istəmirik.
+
+73
+00:06:40,408 --> 00:06:44,430
+Bununla da dairəvi düşüncədən və ya mübahisədən və
+
+74
+00:06:44,430 --> 00:06:49,370
+ya bir həllin nəticəsindən qaçmaq istəyirik.
+
+75
+00:06:49,370 --> 00:06:53,858
+Problemin robototexnika
+
+76
+00:06:53,858 --> 00:06:58,244
+prosesinin avtomatlaşdırılmasının həyata keçirilməməsi olduğunu söyləmək istəmirik. Bu
+
+77
+00:06:58,244 --> 00:07:03,075
+gün təhlil edə biləcəyimiz proses
+
+78
+00:07:03,075 --> 00:07:07,821
+ləri düşünürük, 10 il əvvəl ayağa qalxdıqlarsa, çox az
+
+79
+00:07:07,821 --> 00:07:11,297
+insanın bu texnologiyadan xəbərdar olması şansı var idi.
+
+80
+00:07:11,297 --> 00:07:14,788
+Nəticədə, proses mövcuddur və proses həmin
+
+81
+00:07:14,788 --> 00:07:27,794
+nöqtədə məqsədləri, vəzifələri və problemlərin və imkanların həllinə dəstək olmaq üçün mövcud oldu.
+
+82
+00:07:27,794 --> 00:07:32,754
+Beləliklə, problemin RPA həllinin həyata keçirilməməsidir ki, demək istəmi
+
+83
+00:07:32,754 --> 00:07:34,260
+rik.
+
+84
+00:07:34,260 --> 00:07:39,647
+Mövcud prosesin necə işlədiyi çərçivədə RPA həllinin qarşılaşdığı
+
+85
+00:07:39,647 --> 00:07:46,557
+əsas məsələləri həll edə biləcəyi barədə aydın olmalıyıq.
+
+86
+00:07:48,327 --> 00:07:51,560
+İn
+
+87
+00:07:51,560 --> 00:08:01,752
+di sizə problem və fürsət bəyanatının necə yaradılacağına dair sintaksis verildikdən sonra hazırlamaqda izləməli olduğumuz faktiki addımları qiymətləndirməyimiz vacibdir.
+
+88
+00:08:01,752 --> 00:08:08,380
+Sintaksis ifadələrinin ən yaxşı təcrübələri aşağıdakı addımlarda müəyyən edilə bilər.
+
+89
+00:08:08,380 --> 00:08:13,379
+Bir nömrəli, problemi kim üçün həll etməyə çalışdığımızı başa düş
+
+90
+00:08:13,379 --> 00:08:15,836
+məyimizi təmin etmək üçün.
+
+91
+00:08:15,836 --> 00:08:21,385
+Biz həmişə maraqlı tərəflərin müəyyənləşdirilməsi və sonra həmin maraqlı tərəflərin tə
+
+92
+00:08:21,385 --> 00:08:24,494
+hlili aparmaqla başlamaq istəyirik.
+
+93
+00:08:24,494 --> 00:08:28,441
+Kim olduqlarını, nə etdiklərini, ni
+
+94
+00:08:28,441 --> 00:08:32,496
+yə etdiklərini, nə vaxt etdiklərini və necə etdiklərini anlayın.
+
+95
+00:08:32,496 --> 00:08:37,500
+Nə baş verdiyini və müəyyən edilmiş
+
+96
+00:08:37,500 --> 00:08:40,328
+problemlərin kimə və ya
+
+97
+00:08:40,328 --> 00:08:45,780
+potensial imkanların kimə ən böyük təsir göstərdiyini dəqiq müəyyənləşdirmək çox vacibdir.
+
+98
+00:08:45,780 --> 00:08:50,759
+İkinci nömrəli, bu maraqlı tərəflərin yaşadıqları mövcud
+
+99
+00:08:50,759 --> 00:08:55,382
+vəziyyəti tam təhlil etmək istəyirik.
+
+100
+00:08:55,382 --> 00:09:01,037
+Bunu kəşf
+
+101
+00:09:01,037 --> 00:09:05,130
+prosesimiz vasitəsilə tutduğumuz, topladığımız və ya təhlil etdiyimiz bir çox giriş növünü qiymətləndirməklə edirik.
+
+102
+00:09:05,130 --> 00:09:09,731
+Kimsə prosesi qarşılıqlı əlaqədə saxlayır və ya icra edir?
+
+103
+00:09:09,731 --> 00:09:14,730
+Kimsə sistemlərlə və ya interfeyslərlə necə qarşılıqlı əlaqədə olur?
+
+104
+00:09:14,730 --> 00:09:18,715
+Kimsə qaydalar və
+
+105
+00:09:18,715 --> 00:09:24,362
+standartlara əməl olunmasını necə təmin edir və mövcud döv
+
+106
+00:09:24,362 --> 00:09:29,464
+lət prosesindən maraqlı tərəflərin hansı kritik məlumatlara ehtiyacı var.
+
+107
+00:09:29,464 --> 00:09:33,214
+Mövcud vəziyyəti
+
+108
+00:09:33,214 --> 00:09:38,840
+aydın olduqda, bu
+
+109
+00:09:38,840 --> 00:09:44,269
+problemlərin və ya imkanların harada olduğunu dəqiq müəyyənləşdirmək üçün bu prosesin bu hissəsini yenidən işləyirik.
+
+110
+00:09:44,269 --> 00:09:50,486
+Bütün prosesin özünün problem olmadığı yaxşı bir şans var.
+
+111
+00:09:50,486 --> 00:09:55,475
+Çox vaxt
+
+112
+00:09:55,475 --> 00:10:00,572
+proses
+
+113
+00:10:00,572 --> 00:10:05,237
+in müəyyən bir hissəsində mövcud olan artan problemlərin ola biləcəyini görürük ki, onlar daha sonra bu
+
+114
+00:10:05,237 --> 00:10:09,809
+problemin özünün ortaya çıxa biləcəyi yerdən aşağı axınlarda əhəmiyyətli təsirlərlə nəticələnə bilər.
+
+115
+00:10:09,809 --> 00:10:17,046
+Beləliklə, işimiz bu xüsusi ağrı nöqtələrinin harada mövcud ola biləcəyini müəyyən etməkdir.
+
+116
+00:10:17,046 --> 00:10:18,611
+Və oradan qarşılaş
+
+117
+00:10:18,611 --> 00:10:23,952
+ılan
+
+118
+00:10:23,952 --> 00:10:29,495
+problemlərə kömək edən potensial amillərin hamısını müəyyən etmək üçün kök səbəb təhlilini edin və həyata keçirin.
+
+119
+00:10:31,365 --> 00:10:33,891
+Bu kök səbəb təhlilini etdikdən sonra bu
+
+120
+00:10:33,891 --> 00:10:37,722
+problemləri və imkanları təsdiqləmək istəyirik.
+
+121
+00:10:37,722 --> 00:10:42,427
+Bunu maraqlı tərəflərimizlə ünsiyyətləndirə bilmək istəyirik.
+
+122
+00:10:42,427 --> 00:10:47,459
+Bu məlumatları mövzu mütə
+
+123
+00:10:47,459 --> 00:10:53,194
+xəssislərimizlə və prosesləri daha tam və tam başa düşə bilənlərlə təsdiqləyə bilməliyik.
+
+124
+00:10:53,194 --> 00:10:59,483
+Sistemlər və istifadəçi interfeysləri, standartlar, qaydalar və qaydalar və
+
+125
+00:10:59,483 --> 00:11:05,982
+idarə etməyə çalışdığımız məlumatların əhəmiyyətini anlayanlar. Bu
+
+126
+00:11:05,982 --> 00:11:11,245
+problemlər və imkanlar təsdiqləndikdən sonra bəyanatların
+
+127
+00:11:11,245 --> 00:11:17,214
+layihələri yarada və təsdiqini
+
+128
+00:11:17,214 --> 00:11:20,668
+başa düşənə qədər bunları bir daha sosiallaşdıra və təkmilləşdirə bilərik.
+
+129
+00:11:20,668 --> 00:11:23,059
+Məhz bu təsdiqlənmiş problem və
+
+130
+00:11:23,059 --> 00:11:27,486
+fürsət bəyanatları bizim üçün çox vacib
+
+131
+00:11:27,486 --> 00:11:32,279
+dir, çünki bu təşəbbüsün həlli üçün işləyəcəyi hər şey.
+
+132
+00:11:32,279 --> 00:11:39,676
+Və ünvanlar bu problemlərə və fürsət bəyanatlarına işarə etməli olacaq.
+
+133
+00:11:39,676 --> 00:11:45,172
+Beləliklə, dediyim kimi, bunlar yəqin ki,
+
+134
+00:11:45,172 --> 00:11:52,236
+müəyyən etməli olduğumuz ən vacib tələblərdən biridir, çünki etdiyimiz hər şey yaradılıb.
+
+135
+00:11:52,236 --> 00:11:56,560
+Və tələblər və
+
+136
+00:11:56,560 --> 00:12:01,918
+spesifikasiyalar baxımından istehsal etdiyimiz hər şey indi hazırlamaq üçün vaxt aparan məsələ
+
+137
+00:12:01,918 --> 00:12:05,961
+ləri və imkanları həyata keçirməyimizə kömək edir.
+
+138
+00:12:05,961 --> 00:12:10,318
+Beləliklə, həll etməyə çalışdığımızı başa düşməkdə aydınlıq
+
+139
+00:12:10,318 --> 00:12:15,365
+bu təşəbbüsdə irəliləyən uğurumuzu müəyyənləşdirməkdə vacibdir. Qarşılaş@@
+
+140
+00:12:18,392 --> 00:12:23,166
+a biləcəyimiz
+
+141
+00:12:23,166 --> 00:12:34,047
+problem və imkanlara töhfə verən kök səbəb təhlilini tam başa düşməyimizi təmin etmək üçün tətbiq edə biləcəyimiz bir sıra kritik üsullar var.
+
+142
+00:12:34,047 --> 00:12:37,983
+Oxuduğum kimi kök səbəb təhlili həll etməli olduğum
+
+143
+00:12:37,983 --> 00:12:43,272
+uz problemlərin əsas səbəblərini müəyyən etmək və qiymətləndirmək üçün istifadə olunur.
+
+144
+00:12:43,272 --> 00:12:47,805
+Kök səbəb təhlili biznes
+
+145
+00:12:47,805 --> 00:12:51,248
+analitiklərinə problem və fürsət bəyanatlarımızı müəyyənləşdirməkdə kömək edəcək üsulları təqdim edir və müəyyən edir.
+
+146
+00:12:51,248 --> 00:12:57,286
+Və kök səbəb təhlili həqiqətən aşağıdakı növ perspektivlər üçün istifadə olunur və
+
+147
+00:12:57,286 --> 00:13:01,762
+araşdırmaq üçün vaxt ayıracağımız üsullardan istifadə edir.
+
+148
+00:13:01,762 --> 00:13:06,131
+Kök səbəb analizini reaktiv və ya proaktiv şəkildə apara bilərik.
+
+149
+00:13:06,131 --> 00:13:10,725
+Reaktiv analiz, düzəldici tədbir axtara biləcəyimiz meydana
+
+150
+00:13:10,725 --> 00:13:14,456
+gələn problemin kök səbəblərini müəyyənləşdirmək deməkdir.
+
+151
+00:13:14,456 --> 00:13:18,446
+Proaktiv analiz ümumiyyətlə profilaktik tədbirlər üçün
+
+152
+00:13:18,446 --> 00:13:22,626
+potensial problem sahələrinin müəyyənləşdirilməsi deməkdir.
+
+153
+00:13:22,626 --> 00:13:27,362
+Bunlar çox vaxt imkanlar kimi ifadə olunur.
+
+154
+00:13:27,362 --> 00:13:31,622
+Gələcək slaydlarda araşdırmaq istədiyimiz kritik üsullara sual tə
+
+155
+00:13:31,622 --> 00:13:34,548
+bəqələrinə diqqət yetirmək daxildir.
+
+156
+00:13:34,548 --> 00:13:39,518
+Kim, nə, niyə, harada,
+
+157
+00:13:39,518 --> 00:13:41,811
+nə vaxt, necə soruşmaq suallarını tənqidi şəkildə necə
+
+158
+00:13:41,811 --> 00:13:47,026
+qurulacağını başa düşmək və sonra bu ilkin sualları verməkdən daha dərindən necə qazanmağı başa düşmək.
+
+159
+00:13:47,026 --> 00:13:50,834
+Cari vəziyyət təhlili və cari vəziyyət təhlili apararkən.
+
+160
+00:13:50,834 --> 00:13:54,369
+Bu, sadəcə fəaliyyətlərin və tapşırıqların bütün maraq
+
+161
+00:13:54,369 --> 00:13:58,841
+lı tərəflər tərəfindən başa düşülən formatda xəritələşdirilməsi demək deyil.
+
+162
+00:13:58,841 --> 00:14:03,307
+Ancaq bu, həm də
+
+163
+00:14:03,307 --> 00:14:12,099
+mövcud vəziyyətimizdə iştirak edən kritik fəaliyyətlərin hər birini daha dərindən başa düşən fəaliyyət təhlilini aparmaq üçün vaxt ayırmaq deməkdir, onlar necə işləyir?
+
+164
+00:14:12,099 --> 00:14:12,964
+Onları kim dəstəkləyir?
+
+165
+00:14:12,964 --> 00:14:13,956
+Girişlər nədir?
+
+166
+00:14:13,956 --> 00:14:15,442
+Nəticələr nədir?
+
+167
+00:14:15,442 --> 00:14:19,713
+Quruluşu istiqamətləndirməyə kömək edəcək elementlər hansılardır və
+
+168
+00:14:19,713 --> 00:14:23,912
+bu fəaliyyətləri dəstəkləməyə kömək edən aktivlər hansılardır?
+
+169
+00:14:23,912 --> 00:14:32,722
+Bütün proses dövrünün nə qədər davam edə biləcəyini başa düşməkdə olan dövr müddətini başa düşmək üçün də analiz edə bilərik.
+
+170
+00:14:32,722 --> 00:14:37,363
+Həm də bu
+
+171
+00:14:37,363 --> 00:14:40,529
+prosesin hər bir kritik fəaliyyətinin nə qədər davam edə biləcəyini dəqiq müəyyənləşdirməkdə.
+
+172
+00:14:40,529 --> 00:14:43,686
+Həm də dəyər təhlili və dəyər təhlili araşdırdığ
+
+173
+00:14:43,686 --> 00:14:48,285
+ımız
+
+174
+00:14:48,285 --> 00:14:53,983
+kritik vəzifələrin hər biri ilə əlaqəli ölçü və dəyəri başa düşməyə və qoymağa kömək edəcəyini izah etmək istəyirik.
+
+175
+00:14:53,983 --> 00:14:58,647
+Kəşf çərçivəsində öyrəndiyimiz kimi SWOT təhlili, təkmilləşdirməyə və tətbiq etməyə davam
+
+176
+00:14:58,647 --> 00:15:03,072
+edə biləcəyimiz başqa bir fantastik texnikadır. Problem
+
+177
+00:15:03,072 --> 00:15:08,041
+və fürsət bəyanatlarımızda danışmağa çalışdığ
+
+178
+00:15:08,041 --> 00:15:12,664
+ımız əsas səbəb problemlərini başa düşdüyümüz zaman.
+
+179
+00:15:12,664 --> 00:15:17,114
+Xüsusi kök səbəb təhlili üsullarına beş müdrik və balıq sümüyü di
+
+180
+00:15:17,114 --> 00:15:18,788
+aqramı daxil ola bilər.
+
+181
+00:15:18,788 --> 00:15:24,245
+Və hətta altı düşüncə şlyapası, bu da
+
+182
+00:15:24,245 --> 00:15:30,060
+fasilitatorlar olaraq maraqlı tərəflərdən fərqli perspektivlər göstərmələrini və ya
+
+183
+00:15:30,060 --> 00:15:34,191
+vəziyyəti müxtəlif nöqteklərdən təhlil etmələrini xahiş etməyə imkan verən başqa bir texnikadır.
+
+184
+00:15:34,191 --> 00:15:38,580
+Altı düşüncə papağı, bir vəziyyəti əsasında
+
+185
+00:15:38,580 --> 00:15:43,713
+qiymətləndirə biləcəyi altı fərqli perspektivi təmsil edir.
+
+186
+00:15:45,294 --> 00:15:49,350
+Ümumiyyətlə,
+
+187
+00:15:49,350 --> 00:15:53,664
+kök səbəb təhlili texnikasını tətbiq edərkən ən yaxşı təcrübəni tətbiq etdiyimizi təmin etmək istəyirik.
+
+188
+00:15:53,664 --> 00:15:57,853
+Ümumiyyətlə kök səbəb təhlili texnikası aşağıdakı
+
+189
+00:15:57,853 --> 00:15:59,170
+kritik fəaliyyətlərdən ibarətdir.
+
+190
+00:16:00,290 --> 00:16:03,394
+Həll ediləcək məsələləri təsvir edən problem i
+
+191
+00:16:03,394 --> 00:16:05,857
+fadəsi tərifini təyin etməliyik.
+
+192
+00:16:05,857 --> 00:16:11,334
+Təsirin təbiəti, böyüklüyü, yeri və vaxtı ilə
+
+193
+00:16:11,334 --> 00:16:15,029
+bağlı məlumat toplamağımızı təmin etməliyik.
+
+194
+00:16:15,029 --> 00:16:22,101
+Səbəbin müəyyənləşdirilməsinə, təsir nümunələrini araşdırmağa
+
+195
+00:16:22,101 --> 00:16:30,400
+ehtiyacımız var və sonra potensial düzəldici tədbirlərin müəyyən edilməsində tədbirlərin müəyyənləşdirilməsinə ehtiyacımız var.
+
+196
+00:16:30,400 --> 00:16:33,919
+Tez danışacağımız və texnikalara
+
+197
+00:16:33,919 --> 00:16:38,749
+diqqət yetirdiyimiz BABOK 10-cu fəslində də istinad edilən
+
+198
+00:16:38,749 --> 00:16:41,730
+bəzi üsullar aşağıdakılardan bəzilərini əhatə edəcəkdir.
+
+199
+00:16:41,730 --> 00:16:47,530
+Balıq sümüyü diaqramı Ishikawa və ya səbəb və nəticə diaqramı kimi tan
+
+200
+00:16:47,530 --> 00:16:50,880
+ınır.
+
+201
+00:16:50,880 --> 00:16:55,844
+Və bu, problemin potensial səbəblərini müəyyən etmək və təşkil etmək üçün istifadə olunur.
+
+202
+00:16:55,844 --> 00:16:59,796
+Problemin səbəbinə diqqət yetirməyə və mümkün səbəb-nəticə əlaqələrini təsvir
+
+203
+00:16:59,796 --> 00:17:05,648
+edən bir xəritə kimi xidmət etməyə kömək edir.
+
+204
+00:17:05,648 --> 00:17:08,225
+Səbəb və nəticə diaqramı qurmaq üçün
+
+205
+00:17:08,225 --> 00:17:13,553
+bu slaydda göstərilən addımları yerinə yetirməyiniz tövsiyə olunur.
+
+206
+00:17:13,553 --> 00:17:17,803
+Addımlar həmçinin BABOK, 10-cu fəsil daxilində müəyyən edilmişdir. Kök
+
+207
+00:17:20,840 --> 00:17:30,330
+səbəb analizinin aparılmasında kritik əhəmiyyətli olan başqa bir texnika beş niyə analizini əhatə edir.
+
+208
+00:17:30,330 --> 00:17:35,145
+Beş niyə texnikası
+
+209
+00:17:35,145 --> 00:17:41,936
+əsas problemin təbiətini və səbəblərini araşdırmaq üçün istifadə etdiyimiz bir sıra suallar verməyə imkan verən bir yanaşmanı təmsil edir və ya təşkil edir.
+
+210
+00:17:41,936 --> 00:17:44,866
+Həll etmək istədiyimiz
+
+211
+00:17:44,866 --> 00:17:48,755
+problemin kök səbəbinə çatmaq üçün dəfələrlə suallar verilir.
+
+212
+00:17:48,755 --> 00:17:54,538
+Beş niyə texnikası, ehtimal ki, problemləri başa düşmək üçün lazım olan ən sadə asanlaşdır
+
+213
+00:17:54,538 --> 00:17:57,692
+ma üsullarından və vasitələrindən biridir.
+
+214
+00:17:57,692 --> 00:18:03,472
+Xüsusilə müsahibə yolu ilə və ya görüşlər və ya asanlaşdırma seminarları
+
+215
+00:18:03,472 --> 00:18:08,660
+vasitəsilə xüsusi maraqlı tərəflərlə əlaqə qurmaq imkanımız olduqda.
+
+216
+00:18:08,660 --> 00:18:13,181
+Beş niyə texnikası adlandırılır, çünki bir
+
+217
+00:18:13,181 --> 00:18:18,119
+problemin əsas səbəbinə həqiqətən çatmaq üçün çox vaxt çox vaxt lazımdır.
+
+218
+00:18:18,119 --> 00:18:23,123
+Təcrübə və beş niyə
+
+219
+00:18:23,123 --> 00:18:28,030
+analizini icra edərkən bu slaydda təsvir olunan addımları yerinə yetirdiyinizə əmin olun.
+
+220
+00:18:28,030 --> 00:18:33,014
+Problemdən başlayın, kimsə, maraqlı tərəf və ya bir şirkətin niyə bunun
+
+221
+00:18:33,014 --> 00:18:38,796
+problem olduğuna inana biləcəyini və məlumatlarını əldə edə biləcəyini soruşun.
+
+222
+00:18:38,796 --> 00:18:46,140
+Və sonra dəfələrlə yenidən soruşun və bu ilk ideyanın altındakı fikirləri çəkməyə davam edin.
+
+223
+00:18:46,140 --> 00:18:52,029
+Pro
+
+224
+00:18:52,029 --> 00:18:58,988
+blemin əsl kök səbəbi iştirak edən hər kəs üçün daha aydın görünənə qədər bu prosesi davam etdirmək istəyirsiniz.
+
+225
+00:18:58,988 --> 00:19:04,492
+Artıq kəşf prosesi vasitəsilə təqdim etdiyimiz kritik
+
+226
+00:19:04,492 --> 00:19:10,008
+bir texnika mövcud vəziyyət prosesini başa düşmək və təhlil etməkdir.
+
+227
+00:19:10,008 --> 00:19:15,803
+Deyildiyi kimi, mövcud vəziyyətin təhlili proses
+
+228
+00:19:15,803 --> 00:19:19,259
+in səmərəliliyi və effektivliyini, elə
+
+229
+00:19:19,259 --> 00:19:25,068
+cə də dəyişiklik imkanlarını müəyyən etmək qabiliyyətini qiymətləndirir. Kri@@
+
+230
+00:19:25,068 --> 00:19:29,980
+tik prosesin təkmilləşdirilməsi üsullarını müəyyənləşdirməyə
+
+231
+00:19:29,980 --> 00:19:34,996
+çalışarkən mövcud vəziyyət prosesinin təhlilindən istifadə etməyə meylliyik.
+
+232
+00:19:34,996 --> 00:19:39,986
+Bunlara dəyər axınının xəritələşdirilməsinin tərifi,
+
+233
+00:19:39,986 --> 00:19:44,080
+statistik analiz və nəzarət aparılması,
+
+234
+00:19:44,080 --> 00:19:47,873
+proses və vəziyyət
+
+235
+00:19:47,873 --> 00:19:51,687
+vasitəsilə necə və nələrin baş verdiyini müəyyən etmək proseslərini simulyasiya etmək daxildir.
+
+236
+00:19:51,687 --> 00:19:56,994
+Qiymətləndirmədə, rəqiblərlə və ya bir sənaye və
+
+237
+00:19:56,994 --> 00:20:01,838
+ya sektorda hansı ən yaxşı təcrübənin mövcud ola biləcəyini dəqiq müəyyənləşdirmək üçün çalışarkən.
+
+238
+00:20:01,838 --> 00:20:06,406
+Və proses standart çərçivələrinin yaradılmasında. Ümumi@@
+
+239
+00:20:08,761 --> 00:20:14,568
+yyətlə, cari vəziyyət prosesinin təhlilini apararkən, nə
+
+240
+00:20:14,568 --> 00:20:21,248
+lərin baş verə biləcəyini, necə baş verdiyini və
+
+241
+00:20:21,248 --> 00:20:28,169
+mövcud vəziyyət prosesində kimin iştirak etdiyini qiymətləndirmək üçün vaxt ayırmağımızı təmin etmək istəyirik.
+
+242
+00:20:28,169 --> 00:20:32,759
+Aşağıdakılara nail olmaq üçün mövcud vəziyyət analizindən istifadə etməyə meylliyik.
+
+243
+00:20:32,759 --> 00:20:37,328
+Proses daxilində boşluqların müəyyənləşdirilməsinə və xüsusi təkmilləşdirmə sahələrini müəyy
+
+244
+00:20:37,328 --> 00:20:38,991
+ənləşdirməyə kömək etmək.
+
+245
+00:20:38,991 --> 00:20:43,995
+Boşluqların və təkmilləşdirmə sahələrinin kök səbəblərini müəyyən etmək.
+
+246
+00:20:43,995 --> 00:20:48,561
+İşlərin niyə olduğu kimi baş verə biləcəyini və ni
+
+247
+00:20:48,561 --> 00:20:54,760
+yə bunun səbəbini müəyyən etmək üçün bir proses vasitəsilə qüsurların olduğunu başa düşə bilərik. Gözlə@@
+
+248
+00:20:54,760 --> 00:20:59,692
+mə, baş verdiyini və ya
+
+249
+00:20:59,692 --> 00:21:05,060
+prosesdə iştirak edən, bacar
+
+250
+00:21:05,060 --> 00:21:10,337
+ıqlarını tam istifadə edə bilməyən, az istifadə edilə bilən və ya ümumiyyə
+
+251
+00:21:10,337 --> 00:21:16,160
+tlə yerinə yetirməli olduqları vəzifələri yerinə yetirməyən şəxslərimiz və ya maraqlı tərəflərimiz ola biləcəyimiz fərdlərimiz ola bilər.
+
+252
+00:21:16,160 --> 00:21:20,083
+Variantları və alternativ həlləri yaratmaq və qiymətləndirmək üçün mövcud vəziyyət proses
+
+253
+00:21:20,083 --> 00:21:22,960
+ini də qiymətləndirmək istəyirik.
+
+254
+00:21:22,960 --> 00:21:32,351
+Bu prosesin potensial olaraq necə və harada təkmilləşdirilə biləcəyi ilə bağlı fərqli baxışları qiymətləndirmək və görmək istəyirik.

@@ -1,0 +1,255 @@
+1
+00:00:00,000 --> 00:00:07,223
+[ZENE]
+
+2
+00:00:07,223 --> 00:00:11,220
+>> Kezdjük el a projekt mérföldkövének második részén dolgozni.
+
+3
+00:00:12,260 --> 00:00:14,680
+Célunk, hogy áttekintsük a
+
+4
+00:00:14,680 --> 00:00:17,750
+diák létrehozására vonatkozó alapvető irányelveket, és a
+
+5
+00:00:17,750 --> 00:00:21,810
+mini-üzleti terv vázlatának felhasználásával készítsünk diákat a prezentációhoz.
+
+6
+00:00:22,950 --> 00:00:26,380
+Először nézze meg a terv vázlatát, és hozzon
+
+7
+00:00:26,380 --> 00:00:29,080
+létre egy üres diát az egyes fő címsorokhoz.
+
+8
+00:00:30,200 --> 00:00:33,500
+Még ne aggódjon a marketing és a pénzügyi szekció miatt.
+
+9
+00:00:33,500 --> 00:00:35,740
+Erről később többet fogunk beszélni.
+
+10
+00:00:35,740 --> 00:00:37,150
+Egyelőre csak üresen hagyhatja őket.
+
+11
+00:00:38,770 --> 00:00:42,697
+Ezután gondolja át azokat a főbb pontokat, amelyeket az egyes szakaszokban meg szeretne említeni.
+
+12
+00:00:42,697 --> 00:00:46,430
+Írja be az egyes szakaszok főbb pontjait.
+
+13
+00:00:46,430 --> 00:00:48,220
+Ha szeretné, használhat felsorolt listát, de
+
+14
+00:00:48,220 --> 00:00:52,670
+nem kell, ha több képet szeretne használni.
+
+15
+00:00:52,670 --> 00:00:57,710
+Ha szakaszonként háromnál több pont van, hozzon létre egy másik diát.
+
+16
+00:00:57,710 --> 00:01:02,390
+Valójában egy ötletet bemutató prezentációhoz érdemes
+
+17
+00:01:02,390 --> 00:01:07,020
+diánként csak egy fő pontot tartalmazni néhány alponttal, mint például az itt látható példa.
+
+18
+00:01:09,427 --> 00:01:12,477
+Amint azt az előadásokról szóló tanfolyamunkon tanul
+
+19
+00:01:12,477 --> 00:01:15,840
+ta, a diák célja az, hogy segítsen elmagyarázni ötleteit.
+
+20
+00:01:16,950 --> 00:01:21,075
+A diáknak nem szabad helyettesíteniük azt, amit mondasz.
+
+21
+00:01:21,075 --> 00:01:24,326
+Támogatniuk kellene, amit mondasz.
+
+22
+00:01:24,326 --> 00:01:26,087
+Nézze meg a terv vázlatát, és
+
+23
+00:01:26,087 --> 00:01:30,910
+gondolja át, hogyan segíthet egy vizuális kép valakinek megérteni, amit mond.
+
+24
+00:01:30,910 --> 00:01:34,138
+Például, amikor elmagyarázza termékét vagy
+
+25
+00:01:34,138 --> 00:01:38,060
+szolgáltatását, valószínűleg jó ötlet, ha van egy diagram vagy kép.
+
+26
+00:01:39,090 --> 00:01:41,730
+Emlékszel a GRAYL vízszűrőre?
+
+27
+00:01:41,730 --> 00:01:44,460
+A szűrő működésének megmagyarázása sokkal könnyebb,
+
+28
+00:01:44,460 --> 00:01:46,340
+ha ilyen diagramot tud megjeleníteni.
+
+29
+00:01:48,050 --> 00:01:52,890
+Ne feledje, hogy nem csak a diát mutatnád meg, és azt mondanád, nézd meg ezt.
+
+30
+00:01:52,890 --> 00:01:55,580
+Megmutatná a diát, és egyszerre elmagyarázná.
+
+31
+00:01:57,940 --> 00:02:02,460
+Most nézze meg újra azokat a pontokat, amelyeket minden dián szeretne megadni.
+
+32
+00:02:02,460 --> 00:02:05,100
+Kérdezd meg magadtól, tényleg szükségem van erre a szövegre?
+
+33
+00:02:06,250 --> 00:02:08,900
+Ha úgy dönt, hogy a szöveg hasznos lesz, és
+
+34
+00:02:08,900 --> 00:02:13,100
+meg akarja tartani, akkor kérdezd meg magadtól, rövidebbé tehetem?
+
+35
+00:02:14,630 --> 00:02:19,620
+Ne feledje, hogy mondatok helyett egyszerű főnév- vagy igekifejezések használata
+
+36
+00:02:19,620 --> 00:02:21,870
+csökkentheti a képernyőn megjelenő szöveg mennyiségét.
+
+37
+00:02:24,150 --> 00:02:29,480
+Ha van felsorolt lista, ellenőrizze, hogy a szerkezet konzisztens-e.
+
+38
+00:02:29,480 --> 00:02:34,590
+Vagyis vagy az összes főnévmondatot, vagy az összes ige-mondatot vagy a
+
+39
+00:02:34,590 --> 00:02:36,450
+listán szereplő összes kérdést használja.
+
+40
+00:02:38,720 --> 00:02:40,010
+Mint korábban megtudta, mi
+
+41
+00:02:40,010 --> 00:02:43,920
+után a szövege megtalálható a diákon, gondoljon az olvashatóságra.
+
+42
+00:02:45,170 --> 00:02:50,700
+Győződjön meg róla, hogy a betűtípus elég nagy az olvasáshoz, győződjön meg arról, hogy a betűtípus konzisztens,
+
+43
+00:02:50,700 --> 00:02:53,600
+vagyis azonos stílusú, méretű és színű.
+
+44
+00:02:55,240 --> 00:03:00,830
+Most, amikor diákat készítek prezentációkhoz, mindig utoljára kerülök a vizuális tervezéshez.
+
+45
+00:03:00,830 --> 00:03:04,560
+Ez olyasmi, amire az emberek túl sok időt tölthetnek.
+
+46
+00:03:04,560 --> 00:03:07,700
+Tehát először meg akarom győződni arról, hogy készen álljam a tartalmat.
+
+47
+00:03:09,010 --> 00:03:11,520
+A heti
+
+48
+00:03:11,520 --> 00:03:14,289
+mérföldkőhöz nem kell most elkészítenie a végleges tervet, így egyszerűen megteheti.
+
+49
+00:03:15,370 --> 00:03:20,240
+Ha azonban tervet szeretne létrehozni, győző
+
+50
+00:03:20,240 --> 00:03:26,080
+djön meg róla, hogy a szöveg jól ellentétes a háttérrel, és ne felej
+
+51
+00:03:26,080 --> 00:03:28,426
+tse el ellenőrizni, hogy a diák ne legyenek túl elfoglaltak, hogy ez zavarja a közönséget.
+
+52
+00:03:30,120 --> 00:03:34,430
+Ellenőrizze, hogy van-e elegendő fehér vagy üres hely a szöveg között
+
+53
+00:03:34,430 --> 00:03:35,880
+, hogy jobban kiemelkedjen.
+
+54
+00:03:36,920 --> 00:03:41,250
+Végül pedig győződjön meg arról, hogy a
+
+55
+00:03:41,250 --> 00:03:45,377
+felvenni kívánt képek, beleértve a háttérképeket is, ne vonják el a figyelmet attól, amit mondani szeretne.
+
+56
+00:03:47,120 --> 00:03:49,790
+Jelenleg nem kell animációt hozzáadnia, de
+
+57
+00:03:49,790 --> 00:03:54,329
+ha ezt most szeretné megtenni, győződjön meg róla, hogy egyszerű és ne zavarja a figyelmet.
+
+58
+00:03:55,580 --> 00:03:58,400
+Gyakran csak egy egyszerű feltáró animáció a legjobb.
+
+59
+00:04:00,220 --> 00:04:04,520
+Amikor elküldi diáit, a tanfolyamon részt vevő más személyek visszajelzést adnak Önnek,
+
+60
+00:04:04,520 --> 00:04:07,630
+hogy megbizonyosodjon arról, hogy prezentációs diái hatékonyak lesznek.
+
+61
+00:04:08,700 --> 00:04:11,129
+Használja a visszajelzéseket a diák javításához.
+
+62
+00:04:12,510 --> 00:04:14,650
+Sok szerencsét, és érezd jól magad a diák létrehozásában.
+
+63
+00:04:14,650 --> 00:04:18,299
+És ne feledje, legyen tiszta és egyszerű, de érezd jól magad is.
+
+64
+00:04:18,299 --> 00:04:23,379
+[ZENE]

@@ -1,0 +1,40 @@
+Welcome back. I'm Michael and you may remember me
+from the first course of the program. In this video,
+I'll be helping out your instructor, Jason by presenting the next steps for
+processing data from the usability study. You've now learned how to gather all of
+the data from your research in one place and organize it so
+that it's easy to understand. Now it's time to find themes in that data. To do this we'll ask
+ourselves two key questions. What common patterns have you identified
+in the data that you've collected and what did they tell you
+about the product design? To identify themes? The best place to start is
+with your affinity diagram. As we discussed in an earlier video
+affinity diagrams, help you organize the data from the note taking spreadsheets
+into broad groupings or patterns. We use colorful sticky notes to create
+visual representations of these patterns. After creating your affinity diagram, take
+some time to observe which sticky notes have been grouped
+together into categories. Areas of the affinity diagram with
+multiple sticky notes usually represent a pattern and
+later each pattern becomes a theme. Let's examine the dog walker app affinity
+diagram created from our usability study, there were five participants
+who joined the study. So looking for groupings of three to five
+sticky notes is a good place to start. There are three sticky notes
+in the scheduling section on the left side of the map. These are related to booking, recurring
+dog walkers or multiple sessions. Based on this we have
+identified our first pattern. Let's keep going. Now we'll check the affinity diagram for
+the booking and check out related tasks on the upper
+right hand corner of the affinity map. These tasks were at the end of the user
+flow and there we have another group of four sticky notes related to frustrations
+about there not being a confirmation page. So now that we have two clear patterns, how do we turn this
+information into themes? We need to think about what these patterns
+tell us about the products design. Start by taking the data from
+the pattern and then expanding on it. Connecting the pattern to the user's
+experience is the best way to do this. For example, the first pattern is being
+able to book a dog walker repeatedly. So our theme might be. Most participants feel that being able to
+make a re occurring booking would offer them more options on the app. Let's try another one. The second pattern be observed for
+four out of five participants was being surprised there is no confirmation
+page before completing checkout. So our main theme might be. Most participants want to
+confirm the details for the dog walking session before booking. Thanks to our data being
+organized in the affinity diagram, we can quickly identify themes. This is one of the great benefits
+of creating affinity diagrams. All right now,
+you know how to find themes in data. Next, we'll learn how to come up with
+insights based on the themes you identify

@@ -1,0 +1,711 @@
+1
+00:00:00,000 --> 00:00:02,220
+The success of a project often
+
+2
+00:00:02,220 --> 00:00:05,860
+depends on the ability to
+pinpoint the right problem.
+
+3
+00:00:05,860 --> 00:00:08,070
+Albert Einstein remarked,
+
+4
+00:00:08,070 --> 00:00:10,160
+given one hour to
+save the world,
+
+5
+00:00:10,160 --> 00:00:13,000
+I would spend 59 minutes
+defining the problem.
+
+6
+00:00:13,000 --> 00:00:16,200
+To solve a problem in a
+fast-paced business scenario,
+
+7
+00:00:16,200 --> 00:00:18,040
+how would you use the hour?
+
+8
+00:00:18,040 --> 00:00:19,460
+A common first reaction to
+
+9
+00:00:19,460 --> 00:00:21,620
+a problem is to jump
+to conclusions and
+
+10
+00:00:21,620 --> 00:00:23,460
+attempt to fix the symptoms
+
+11
+00:00:23,460 --> 00:00:26,135
+rather than focusing
+on the root cause.
+
+12
+00:00:26,135 --> 00:00:28,430
+When you have a
+blister on your foot,
+
+13
+00:00:28,430 --> 00:00:30,490
+do you stick a band-aid on it or
+
+14
+00:00:30,490 --> 00:00:32,750
+change your shoes for
+more comfortable ones?
+
+15
+00:00:32,750 --> 00:00:35,030
+The shoes are the problem
+you need to address.
+
+16
+00:00:35,030 --> 00:00:37,190
+The blister is just a symptom.
+
+17
+00:00:37,190 --> 00:00:40,925
+Swapping to different shoes
+results in no more blisters.
+
+18
+00:00:40,925 --> 00:00:43,000
+Let's look at two examples of
+
+19
+00:00:43,000 --> 00:00:45,620
+misidentifying a
+business problem and
+
+20
+00:00:45,620 --> 00:00:48,020
+consider how a misdiagnosis
+
+21
+00:00:48,020 --> 00:00:50,240
+can lead to a cascade of issues,
+
+22
+00:00:50,240 --> 00:00:53,660
+including wasted resources,
+misplaced efforts,
+
+23
+00:00:53,660 --> 00:00:56,360
+and ultimately the
+failure of a project.
+
+24
+00:00:56,360 --> 00:00:58,820
+First, consider a scenario where
+
+25
+00:00:58,820 --> 00:01:00,560
+a large pharmaceutical company
+
+26
+00:01:00,560 --> 00:01:03,320
+struggles with a decline
+in employee productivity,
+
+27
+00:01:03,320 --> 00:01:05,580
+resulting in a drug
+approval process
+
+28
+00:01:05,580 --> 00:01:07,795
+taking longer and
+longer to complete.
+
+29
+00:01:07,795 --> 00:01:10,000
+A first reaction
+might be to assume
+
+30
+00:01:10,000 --> 00:01:12,100
+that automating the process by
+
+31
+00:01:12,100 --> 00:01:13,860
+creating an online submission of
+
+32
+00:01:13,860 --> 00:01:17,035
+drug documentation will speed
+up the processing time.
+
+33
+00:01:17,035 --> 00:01:21,130
+However, a skilled business
+analyst could uncover that
+
+34
+00:01:21,130 --> 00:01:23,290
+the root issue lies not in
+
+35
+00:01:23,290 --> 00:01:26,990
+the productivity of individuals
+or the process itself,
+
+36
+00:01:26,990 --> 00:01:29,650
+but in the quality
+of documentation and
+
+37
+00:01:29,650 --> 00:01:31,550
+the excessive checks required to
+
+38
+00:01:31,550 --> 00:01:33,750
+collect the necessary
+information.
+
+39
+00:01:33,750 --> 00:01:35,830
+The solution could
+involve creating
+
+40
+00:01:35,830 --> 00:01:39,510
+a standardized template for
+drug documentation to ensure
+
+41
+00:01:39,510 --> 00:01:43,030
+consistency and completeness
+and conducting workshops
+
+42
+00:01:43,030 --> 00:01:44,870
+to train employees on how
+
+43
+00:01:44,870 --> 00:01:46,950
+to accurately fill
+out these templates.
+
+44
+00:01:46,950 --> 00:01:48,370
+Without the intervention of
+
+45
+00:01:48,370 --> 00:01:50,270
+the business analyst,
+in this case,
+
+46
+00:01:50,270 --> 00:01:52,130
+the organization might invest
+
+47
+00:01:52,130 --> 00:01:55,030
+time and money on
+automation updates.
+
+48
+00:01:55,030 --> 00:01:57,290
+That incorrect focus does not
+
+49
+00:01:57,290 --> 00:01:59,750
+address the real
+issue and diverts
+
+50
+00:01:59,750 --> 00:02:01,990
+resources that could
+be used to improve
+
+51
+00:02:01,990 --> 00:02:04,770
+documentation and reduce
+excessive checks.
+
+52
+00:02:04,770 --> 00:02:06,250
+For the second example,
+
+53
+00:02:06,250 --> 00:02:09,800
+let's consider an actual
+project from 1971.
+
+54
+00:02:09,800 --> 00:02:12,730
+In collaboration with the
+Norwegian government,
+
+55
+00:02:12,730 --> 00:02:14,610
+the World Bank embarked on
+
+56
+00:02:14,610 --> 00:02:17,750
+a project to improve the
+lives of the Turkana people,
+
+57
+00:02:17,750 --> 00:02:22,050
+a semi-nomadic tribe living
+around Lake Turkana in Kenya.
+
+58
+00:02:22,050 --> 00:02:25,690
+The idea of the project was
+for the Turkana fishermen to
+
+59
+00:02:25,690 --> 00:02:29,545
+catch lake fish called
+Nile perch and tilapia.
+
+60
+00:02:29,545 --> 00:02:32,490
+They would then sell the
+frozen fish in Kenya cities
+
+61
+00:02:32,490 --> 00:02:36,070
+and also export their catch
+to other African countries.
+
+62
+00:02:36,070 --> 00:02:38,560
+The frozen fish
+scheme was developed
+
+63
+00:02:38,560 --> 00:02:41,140
+by Norwegian
+consultants who learned
+
+64
+00:02:41,140 --> 00:02:43,780
+that local fishermen
+caught these fish in
+
+65
+00:02:43,780 --> 00:02:47,020
+Ferguson's Gulf and
+nearby Lake Turkana Cove.
+
+66
+00:02:47,020 --> 00:02:49,740
+An investment of $22 million
+
+67
+00:02:49,740 --> 00:02:53,040
+constructed a large
+fish processing plant.
+
+68
+00:02:53,040 --> 00:02:54,640
+The expected results of
+
+69
+00:02:54,640 --> 00:02:57,320
+the project was that
+jobs created through
+
+70
+00:02:57,320 --> 00:02:59,380
+fishing and fish
+processing would
+
+71
+00:02:59,380 --> 00:03:02,660
+increase incomes and
+reduce local poverty.
+
+72
+00:03:02,660 --> 00:03:04,795
+Seems like a great initiative?
+
+73
+00:03:04,795 --> 00:03:08,240
+No. The project was
+a colossal failure.
+
+74
+00:03:08,240 --> 00:03:09,780
+The fish processing plant
+
+75
+00:03:09,780 --> 00:03:12,080
+closed down shortly
+after the completion,
+
+76
+00:03:12,080 --> 00:03:15,080
+rendering the substantial
+investment worthless.
+
+77
+00:03:15,080 --> 00:03:18,200
+The project focused on
+fixing local poverty,
+
+78
+00:03:18,200 --> 00:03:20,815
+a symptom, not the core problem.
+
+79
+00:03:20,815 --> 00:03:23,750
+The Turkana were a
+semi-nomadic people.
+
+80
+00:03:23,750 --> 00:03:26,430
+They fed primarily
+on milk and meat
+
+81
+00:03:26,430 --> 00:03:29,055
+of their cattle and
+seldom on fish.
+
+82
+00:03:29,055 --> 00:03:31,970
+Fishing was considered
+a derogatory vocation.
+
+83
+00:03:31,970 --> 00:03:34,030
+While some local
+fishermen caught
+
+84
+00:03:34,030 --> 00:03:35,970
+fish in Ferguson's Gulf,
+
+85
+00:03:35,970 --> 00:03:38,010
+these were only
+the Turkana locals
+
+86
+00:03:38,010 --> 00:03:39,790
+who didn't own any cattle.
+
+87
+00:03:39,790 --> 00:03:41,730
+A further unforeseen issue
+
+88
+00:03:41,730 --> 00:03:43,750
+was that the fish freezing plant
+
+89
+00:03:43,750 --> 00:03:46,010
+required more electricity than
+
+90
+00:03:46,010 --> 00:03:48,450
+was available in the
+whole Turkana district,
+
+91
+00:03:48,450 --> 00:03:50,930
+and due to the high
+refrigeration costs,
+
+92
+00:03:50,930 --> 00:03:53,710
+nobody could afford to
+buy the frozen fish.
+
+93
+00:03:53,710 --> 00:03:56,050
+The implementation
+of the project also
+
+94
+00:03:56,050 --> 00:03:59,035
+had other even more
+severe repercussions.
+
+95
+00:03:59,035 --> 00:04:01,460
+The well meaning
+consultants brought
+
+96
+00:04:01,460 --> 00:04:03,775
+many of the Turkana
+people to the lakeshore,
+
+97
+00:04:03,775 --> 00:04:06,850
+gave them boats, and
+taught them how to fish.
+
+98
+00:04:06,850 --> 00:04:08,880
+With the failure of the project,
+
+99
+00:04:08,880 --> 00:04:11,620
+those people were left
+without the means to support
+
+100
+00:04:11,620 --> 00:04:14,840
+themselves and had to turn
+to food aid to survive.
+
+101
+00:04:14,840 --> 00:04:18,140
+The project not only wasted
+a substantial sum of money,
+
+102
+00:04:18,140 --> 00:04:20,120
+but it made the situation worse.
+
+103
+00:04:20,120 --> 00:04:22,940
+Had a thorough problem
+analysis been conducted,
+
+104
+00:04:22,940 --> 00:04:25,040
+engaging all the
+concerned parties,
+
+105
+00:04:25,040 --> 00:04:27,820
+the project would never have
+been considered viable.
+
+106
+00:04:27,820 --> 00:04:30,240
+Digging deeper into
+the situation and
+
+107
+00:04:30,240 --> 00:04:32,880
+investigating the
+feasibility of the solution
+
+108
+00:04:32,880 --> 00:04:35,400
+would have indicated
+that the fishing was
+
+109
+00:04:35,400 --> 00:04:38,380
+seasonal and unsustainable
+in the long term,
+
+110
+00:04:38,380 --> 00:04:41,680
+the refrigeration plant
+was uneconomical to run,
+
+111
+00:04:41,680 --> 00:04:44,720
+and the idea of getting
+a semi-nomadic tribe
+
+112
+00:04:44,720 --> 00:04:48,095
+to take up fishing was not
+a practical possibility.
+
+113
+00:04:48,095 --> 00:04:49,920
+The team could have avoided
+
+114
+00:04:49,920 --> 00:04:51,740
+squandering millions
+on a solution
+
+115
+00:04:51,740 --> 00:04:53,520
+conflicting with
+the cultural and
+
+116
+00:04:53,520 --> 00:04:55,980
+economic dynamics of
+the Turkana people.
+
+117
+00:04:55,980 --> 00:04:57,920
+These two examples illustrate
+
+118
+00:04:57,920 --> 00:05:01,420
+the potential consequences
+of misidentifying problems.
+
+119
+00:05:01,420 --> 00:05:03,520
+Whether you are dealing
+with the intricacies
+
+120
+00:05:03,520 --> 00:05:05,380
+of declining productivity or
+
+121
+00:05:05,380 --> 00:05:07,280
+learning from historical
+failures like
+
+122
+00:05:07,280 --> 00:05:10,100
+Turkana project, the
+message is clear.
+
+123
+00:05:10,100 --> 00:05:13,540
+Accurate problem identification
+and engagement of
+
+124
+00:05:13,540 --> 00:05:15,680
+all concerned parties early in
+
+125
+00:05:15,680 --> 00:05:17,660
+the project are key
+responsibilities
+
+126
+00:05:17,660 --> 00:05:19,040
+of the business analyst.
+
+127
+00:05:19,040 --> 00:05:20,960
+Embarking on a project without
+
+128
+00:05:20,960 --> 00:05:22,620
+a proper problem definition
+
+129
+00:05:22,620 --> 00:05:24,930
+is like going on a
+journey without a map.
+
+130
+00:05:24,930 --> 00:05:26,760
+You may reach a destination and
+
+131
+00:05:26,760 --> 00:05:29,160
+discover that you are
+in the wrong place.
+
+132
+00:05:29,160 --> 00:05:30,580
+The mistakes made with
+
+133
+00:05:30,580 --> 00:05:33,780
+the frozen fish project are
+too numerous to mention.
+
+134
+00:05:33,780 --> 00:05:35,520
+If the analysts explored in
+
+135
+00:05:35,520 --> 00:05:38,660
+more depth how Turkana people
+lived and their perception
+
+136
+00:05:38,660 --> 00:05:41,580
+of fishing as their way
+of life and challenged
+
+137
+00:05:41,580 --> 00:05:43,575
+the assumptions
+of the World Bank
+
+138
+00:05:43,575 --> 00:05:45,560
+that poverty was
+the core problem,
+
+139
+00:05:45,560 --> 00:05:48,525
+the project would have had
+a very different outcome.
+
+140
+00:05:48,525 --> 00:05:50,570
+In conclusion, engaging with
+
+141
+00:05:50,570 --> 00:05:53,270
+all relevant parties,
+asking probing questions,
+
+142
+00:05:53,270 --> 00:05:55,540
+and challenging
+assumptions allow
+
+143
+00:05:55,540 --> 00:05:57,010
+the business analysts to gain
+
+144
+00:05:57,010 --> 00:05:59,170
+insights from different
+perspectives,
+
+145
+00:05:59,170 --> 00:06:01,350
+uncover hidden challenges, and
+
+146
+00:06:01,350 --> 00:06:03,470
+understand the
+intricate dynamics
+
+147
+00:06:03,470 --> 00:06:04,910
+of the business environment.
+
+148
+00:06:04,910 --> 00:06:08,710
+This thorough analysis ensures
+that preconceived notions
+
+149
+00:06:08,710 --> 00:06:12,850
+or limited viewpoints do not
+skew identified problems.
+
+150
+00:06:12,850 --> 00:06:15,710
+It also serves as a
+bedrock for proposing
+
+151
+00:06:15,710 --> 00:06:18,690
+solutions that are not
+just superficial fixes,
+
+152
+00:06:18,690 --> 00:06:22,710
+but the right solutions that
+address the right problems.

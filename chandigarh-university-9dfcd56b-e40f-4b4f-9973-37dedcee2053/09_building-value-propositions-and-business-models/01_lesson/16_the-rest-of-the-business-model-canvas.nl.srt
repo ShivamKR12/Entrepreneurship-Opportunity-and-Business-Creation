@@ -1,0 +1,295 @@
+1
+00:00:00,516 --> 00:00:06,140
+We hebben de volledige rechterkant van het canvas van het bedrijfsmodel behandeld en
+
+2
+00:00:06,140 --> 00:00:09,360
+nu is het tijd om naar links te gaan, hoewel we
+
+3
+00:00:09,360 --> 00:00:12,200
+daar in deze cursus niet zoveel tijd aan zullen besteden.
+
+4
+00:00:12,200 --> 00:00:15,810
+De reden is niet omdat het niet belangrijk is, maar omdat het
+
+5
+00:00:15,810 --> 00:00:19,640
+belangrijkste is om een product op de markt te brengen wanneer je voor het eerst begint.
+
+6
+00:00:19,640 --> 00:00:22,390
+En daar willen we ons een beetje op concentreren en
+
+7
+00:00:22,390 --> 00:00:25,450
+deze andere elementen zullen, ik citeer, voor zichzelf zorgen.
+
+8
+00:00:26,490 --> 00:00:30,610
+De andere kant van het doek betreft wat je de interne elementen van
+
+9
+00:00:30,610 --> 00:00:31,440
+het bedrijf zou kunnen noemen. Tot
+
+10
+00:00:31,440 --> 00:00:33,960
+nu toe hebben we ons gericht op de externe elementen.
+
+11
+00:00:33,960 --> 00:00:36,950
+Wat we onze klanten als waarde gaan bieden, aan
+
+12
+00:00:36,950 --> 00:00:41,260
+welke klanten we het gaan aanbieden, hoe we het aan hen gaan aanbieden en
+
+13
+00:00:41,260 --> 00:00:43,450
+hoe we door hen betaald zullen worden.
+
+14
+00:00:43,450 --> 00:00:47,020
+Nu gaan we het hebben over hoe we deze waarde gaan leveren.
+
+15
+00:00:47,020 --> 00:00:47,720
+Wie gaat dat doen?
+
+16
+00:00:47,720 --> 00:00:49,670
+Hoeveel gaat het kosten om dit te doen?
+
+17
+00:00:49,670 --> 00:00:51,410
+Wat hebben we daarvoor nodig?
+
+18
+00:00:51,410 --> 00:00:55,220
+En dat is waar de andere kant van het doek over gaat, de interne elementen.
+
+19
+00:00:55,220 --> 00:00:59,810
+Het eerste vakje hier aan de linkerkant van het doek is wat we
+
+20
+00:00:59,810 --> 00:01:01,840
+kernactiviteiten noemen.
+
+21
+00:01:01,840 --> 00:01:05,360
+Kernactiviteiten zijn wat zijn je kerncompetenties?
+
+22
+00:01:05,360 --> 00:01:08,050
+Wat zijn de dingen waar je echt goed in bent?
+
+23
+00:01:08,050 --> 00:01:09,110
+Waar moet je je op concentreren?
+
+24
+00:01:10,440 --> 00:01:11,620
+Is het productie?
+
+25
+00:01:11,620 --> 00:01:14,820
+Bent u een weergaloze, goedkope fabrikant?
+
+26
+00:01:14,820 --> 00:01:15,950
+Is het softwareontwikkeling?
+
+27
+00:01:15,950 --> 00:01:20,980
+Heb je een goed gezichtsvermogen voor welke software gebruikers tevreden zal stellen?
+
+28
+00:01:20,980 --> 00:01:22,800
+Is het persoonlijke service?
+
+29
+00:01:22,800 --> 00:01:27,720
+Is het uw vermogen om
+
+30
+00:01:27,720 --> 00:01:28,820
+uw medewerkers een effectievere klantenservice-ervaring te bieden?
+
+31
+00:01:28,820 --> 00:01:30,880
+Dat zijn kernactiviteiten.
+
+32
+00:01:30,880 --> 00:01:35,040
+En het definiëren van kernactiviteiten hangt natuurlijk samen met de rest van je
+
+33
+00:01:35,040 --> 00:01:37,985
+bedrijfsmodel, maar is ook een functie van waar je goed in bent.
+
+34
+00:01:40,539 --> 00:01:42,740
+De volgende zijn belangrijke partners.
+
+35
+00:01:42,740 --> 00:01:47,140
+Uw partners zijn de mensen die met u samenwerken om waarde te creëren in uw bedrijf.
+
+36
+00:01:47,140 --> 00:01:49,090
+Een heel belangrijk soort partner zijn uw leveranciers.
+
+37
+00:01:49,090 --> 00:01:50,880
+Wie zijn je leveranciers?
+
+38
+00:01:50,880 --> 00:01:55,850
+Wie anders gaat met u samenwerken aan andere niet-kernonderdelen van uw bedrijf?
+
+39
+00:01:55,850 --> 00:01:57,560
+Dit worden allemaal je partners.
+
+40
+00:01:57,560 --> 00:02:00,360
+En met partners, wat krijg je van hen
+
+41
+00:02:00,360 --> 00:02:02,420
+en wat geef je ze?
+
+42
+00:02:02,420 --> 00:02:04,530
+Want partnerschap is tweerichtingsverkeer. Wat
+
+43
+00:02:06,500 --> 00:02:12,180
+uw bedrijfsmodel betreft, welke middelen heeft u nodig?
+
+44
+00:02:12,180 --> 00:02:15,550
+Uiteraard financiële middelen, maar fysieke middelen.
+
+45
+00:02:15,550 --> 00:02:17,730
+Heeft u productieruimte nodig?
+
+46
+00:02:17,730 --> 00:02:18,790
+Intellectueel eigendom?
+
+47
+00:02:18,790 --> 00:02:21,390
+Heb je patenten of handelsmerken nodig?
+
+48
+00:02:21,390 --> 00:02:23,620
+Wat heb je nodig op het gebied van human resources?
+
+49
+00:02:23,620 --> 00:02:25,500
+Als je geweldige webontwikkelaars nodig hebt,
+
+50
+00:02:25,500 --> 00:02:28,980
+zul je het waarschijnlijk niet goed doen om je bedrijf op Antarctica op te zetten.
+
+51
+00:02:30,090 --> 00:02:33,410
+Dus dat soort overwegingen, wat zijn de middelen die je nodig hebt?
+
+52
+00:02:33,410 --> 00:02:38,400
+En dan tot slot de kostenstructuur die de keerzijde van de inkomsten is.
+
+53
+00:02:38,400 --> 00:02:43,460
+Wat zijn de belangrijkste kosten en het belangrijkste is dat u het ding voor
+
+54
+00:02:43,460 --> 00:02:46,050
+minder dan een prijs maakt wanneer u het verkoopt.
+
+55
+00:02:46,050 --> 00:02:48,470
+Want als je dat niet kunt, heb je geen bedrijf.
+
+56
+00:02:48,470 --> 00:02:52,470
+Dit is dus allemaal aan de linkerkant en het is een soort evenwichtsoefening.
+
+57
+00:02:52,470 --> 00:02:55,070
+De belangrijkste activiteiten zijn: wat ga je doen?
+
+58
+00:02:55,070 --> 00:02:59,480
+De belangrijkste bronnen zijn: wat ga je zelf doen?
+
+59
+00:02:59,480 --> 00:03:02,440
+En de belangrijkste partners
+
+60
+00:03:02,440 --> 00:03:05,400
+zijn wat anderen zullen doen en je moet uitzoeken waar je het beste in bent.
+
+61
+00:03:05,400 --> 00:03:08,910
+Wat zijn de dingen die je kosteneffectief kunt opzetten?
+
+62
+00:03:08,910 --> 00:03:13,680
+Wat zijn de dingen die je beter van iemand anders kunt krijgen en
+
+63
+00:03:13,680 --> 00:03:15,360
+zo'n evenwichtsoefening kunt doen.
+
+64
+00:03:15,360 --> 00:03:17,970
+Dat is veel waar de linkerkant van het doek over gaat.
+
+65
+00:03:19,360 --> 00:03:21,170
+De belangrijkste conclusies hier zijn dus
+
+66
+00:03:21,170 --> 00:03:24,030
+dat de linkerkant de binnenkant van het bedrijfsmodel beschrijft.
+
+67
+00:03:25,090 --> 00:03:27,960
+Het vertelt wat je nodig hebt om producten voor je klanten te genereren en
+
+68
+00:03:27,960 --> 00:03:28,660
+aan hen te leveren.
+
+69
+00:03:29,670 --> 00:03:32,380
+Het heeft te maken met wat je zelf moet doen.
+
+70
+00:03:32,380 --> 00:03:35,290
+En wat moet je gebruiken voor andere aspecten van het bedrijf.
+
+71
+00:03:35,290 --> 00:03:36,850
+Wie moet je gebruiken?
+
+72
+00:03:36,850 --> 00:03:39,410
+En hoeveel gaat het allemaal kosten?
+
+73
+00:03:39,410 --> 00:03:42,260
+Dit zijn de vragen die aan de linkerkant van het bedrijfsmodel staan.
+
+74
+00:03:42,260 --> 00:03:42,760
+Dank je wel.

@@ -1,0 +1,307 @@
+1
+00:00:07,960 --> 00:00:12,520
+Na het bekijken van deze video ben je in staat om de beperkingen van vanity metrics te identificeren,
+
+2
+00:00:12,520 --> 00:00:14,721
+de waarde van actionable metrics te beschrijven en
+
+3
+00:00:14,721 --> 00:00:18,240
+voorbeelden van actionable metrics te noemen.
+
+4
+00:00:18,240 --> 00:00:20,910
+Bewaar vanity metrics.
+
+5
+00:00:20,910 --> 00:00:24,660
+Vanity metrics zijn goed om je geweldig te voelen, maar slecht om actie te ondernemen.
+
+6
+00:00:24,660 --> 00:00:28,000
+Bedenk bijvoorbeeld de metriek van "hits" op een website.
+
+7
+00:00:28,000 --> 00:00:31,730
+Je zou kunnen uitroepen: "Dit is geweldig, we hebben 10.000 hits op onze website!"
+
+8
+00:00:31,730 --> 00:00:34,120
+Maar... wat betekent een hit?
+
+9
+00:00:34,120 --> 00:00:36,060
+Wat vertegenwoordigt een hit?
+
+10
+00:00:36,060 --> 00:00:38,890
+Klikte één persoon nerveus 10.000 keer?
+
+11
+00:00:38,890 --> 00:00:42,230
+Klikken 10.000 mensen één keer en gaan ze weer weg?
+
+12
+00:00:42,230 --> 00:00:43,640
+Dat weet je niet.
+
+13
+00:00:43,640 --> 00:00:47,080
+Je weet niet welke actie je nu moet ondernemen, omdat je niet weet welke actie
+
+14
+00:00:47,080 --> 00:00:51,929
+de bezoekers naar je website heeft geleid en dus weet je ook niet welke
+
+15
+00:00:51,929 --> 00:00:54,010
+actie je nu moet ondernemen.
+
+16
+00:00:54,010 --> 00:00:57,300
+Het aantal kliks alleen is geen bruikbare metriek.
+
+17
+00:00:57,300 --> 00:01:01,420
+Het geeft activiteit aan, maar je weet niet of het goede of slechte activiteit is.
+
+18
+00:01:01,420 --> 00:01:05,830
+In de meeste gevallen is het geen bruikbare metriek.
+
+19
+00:01:05,830 --> 00:01:10,230
+In plaats daarvan wil je bruikbare metriek gebruiken.
+
+20
+00:01:10,230 --> 00:01:14,530
+Bedenk dit: stel je voor dat je een nieuwe feature toevoegt aan je website, en je introduceert
+
+21
+00:01:14,530 --> 00:01:20,180
+deze in eerste instantie met behulp van A/B split testing waarbij 50% van de klanten in groep B de nieuwe feature te zien krijgt
+
+22
+00:01:20,180 --> 00:01:22,920
+en de andere 50% in groep A niet.
+
+23
+00:01:22,920 --> 00:01:28,170
+Een paar dagen later vergelijk je de omzet die je hebt verdiend met elke klantengroep,
+
+24
+00:01:28,170 --> 00:01:33,380
+waarbij je opmerkt dat groep B 20% meer omzet per klant heeft.
+
+25
+00:01:33,380 --> 00:01:35,500
+Denk aan alle beslissingen die je kunt nemen.
+
+26
+00:01:35,500 --> 00:01:39,939
+Het ligt voor de hand dat je die feature wilt uitrollen naar 100% van je klanten om te beginnen
+
+27
+00:01:39,939 --> 00:01:42,189
+met het verhogen van de omzet van al je klanten.
+
+28
+00:01:42,189 --> 00:01:45,549
+Je kunt blijven experimenteren met meer van dit soort features.
+
+29
+00:01:45,549 --> 00:01:48,000
+Nu heb je een oorzaak en gevolg.
+
+30
+00:01:48,000 --> 00:01:53,730
+Je weet wat je hebt gedaan en je kunt actie ondernemen om min of meer hetzelfde gewenste resultaat te krijgen.
+
+31
+00:01:53,730 --> 00:01:57,799
+Bedenk dat je waarschijnlijk ook iets hebt ontdekt dat bijzonder waardevol is voor
+
+32
+00:01:57,799 --> 00:01:59,009
+je klanten.
+
+33
+00:01:59,009 --> 00:02:04,340
+Dit is de kracht van bruikbare meetgegevens; dus zorg ervoor dat je meetgegevens bruikbaar zijn.
+
+34
+00:02:04,340 --> 00:02:07,189
+Hier zijn een paar voorbeelden van bruikbare statistieken.
+
+35
+00:02:07,189 --> 00:02:11,170
+Deze komen van Eric Ries, auteur van The Lean Startup.
+
+36
+00:02:11,170 --> 00:02:13,010
+Verkort de time-to-market voor nieuwe features.
+
+37
+00:02:13,010 --> 00:02:16,980
+Het is heel belangrijk om nieuwe features zo
+
+38
+00:02:16,980 --> 00:02:19,560
+snel mogelijk op de markt te kunnen brengen om je klanten blij te maken.
+
+39
+00:02:19,560 --> 00:02:21,750
+Verhoog de algehele beschikbaarheid van het product.
+
+40
+00:02:21,750 --> 00:02:25,300
+Het maakt niet uit welke nieuwe features je introduceert als het product niet beschikbaar is
+
+41
+00:02:25,300 --> 00:02:27,840
+voor je klanten om ze te gebruiken.
+
+42
+00:02:27,840 --> 00:02:30,440
+Verminder de tijd die het kost om een softwarerelease te implementeren.
+
+43
+00:02:30,440 --> 00:02:34,866
+Dit is onderdeel van de eerste metric, maar richt zich op de implementatie zodra de release klaar is om te
+
+44
+00:02:34,866 --> 00:02:35,866
+verzenden.
+
+45
+00:02:36,173 --> 00:02:40,640
+Het percentage defecten dat wordt gedetecteerd tijdens testen vóór productie verhogen.
+
+46
+00:02:40,640 --> 00:02:44,630
+Het is erg belangrijk om defecten zo vroeg mogelijk te detecteren.
+
+47
+00:02:44,630 --> 00:02:49,340
+Een andere manier om hiernaar te kijken is defecten op productieniveau verminderen.
+
+48
+00:02:49,340 --> 00:02:52,120
+Efficiënter gebruik maken van hardware-infrastructuur.
+
+49
+00:02:52,120 --> 00:02:54,390
+Dit heeft direct invloed op je kosten van verkochte goederen.
+
+50
+00:02:54,390 --> 00:02:59,200
+Als je de kosten verlaagt, betekent dat meer winst, dus het efficiënt gebruiken van de middelen die je al
+
+51
+00:02:59,200 --> 00:03:02,690
+hebt is iets wat je kunt meten en waar je naar kunt handelen.
+
+52
+00:03:02,690 --> 00:03:06,690
+En het snel geven van feedback over prestaties en gebruikers aan de productmanager.
+
+53
+00:03:06,690 --> 00:03:11,416
+Het hebben van informatie op het juiste moment is belangrijk om weloverwogen beslissingen te kunnen nemen.
+
+54
+00:03:12,546 --> 00:03:18,530
+Tijdens haar lezing in 2017 getiteld "Tools Won't Fix Your Broken DevOps", identificeerde Nicole Forsgren
+
+55
+00:03:18,530 --> 00:03:22,470
+wat zij beschouwt als de top vier van bruikbare meetgegevens.
+
+56
+00:03:22,470 --> 00:03:24,660
+De eerste is de gemiddelde doorlooptijd.
+
+57
+00:03:24,660 --> 00:03:28,300
+Hoe lang duurt het voordat een idee in productie gaat?
+
+58
+00:03:28,300 --> 00:03:32,290
+Hoe lang duurt het vanaf het moment dat je stakeholder om de nieuwe Feature vraagt
+
+59
+00:03:32,290 --> 00:03:34,710
+om die Feature in hun handen te krijgen?
+
+60
+00:03:34,710 --> 00:03:36,500
+De tweede is releasefrequentie.
+
+61
+00:03:36,500 --> 00:03:38,420
+Hoe snel kun je dingen releasen?
+
+62
+00:03:38,420 --> 00:03:41,500
+Hoopelijk zo snel als je nodig hebt en niet eerder.
+
+63
+00:03:41,500 --> 00:03:46,640
+Je wilt niet onderbroken worden door een concurrent en er lang over doen om te reageren.
+
+64
+00:03:46,640 --> 00:03:49,070
+De derde is het mislukkingspercentage van veranderingen.
+
+65
+00:03:49,070 --> 00:03:52,120
+Hoe vaak mislukken ze als je dingen uitbrengt?
+
+66
+00:03:52,120 --> 00:03:56,900
+Je wilt er zeker van zijn dat, hoewel je ze sneller kunt uitbrengen, veranderingen niet mislukken
+
+67
+00:03:56,900 --> 00:03:58,240
+als ze worden uitgerold.
+
+68
+00:03:58,240 --> 00:04:02,570
+Snelheid is zinloos als het het systeem destabiliseert.
+
+69
+00:04:02,570 --> 00:04:04,870
+De vierde, de gemiddelde hersteltijd.
+
+70
+00:04:04,870 --> 00:04:08,460
+Hoe lang duurt het als iets faalt om te herstellen van de fout?
+
+71
+00:04:08,460 --> 00:04:13,330
+In plaats van je zorgen te maken over de gemiddelde hersteltijd, wil je veerkrachtig zijn om te falen
+
+72
+00:04:13,330 --> 00:04:16,250
+en snel herstellen als het gebeurt.
+
+73
+00:04:16,250 --> 00:04:20,910
+In deze video heb je geleerd dat vanity metrics op het eerste gezicht aantrekkelijk kunnen zijn, maar
+
+74
+00:04:20,910 --> 00:04:23,323
+beperkte bruikbare inzichten bieden.
+
+75
+00:04:23,323 --> 00:04:28,800
+Actionable metrics bieden zinvolle manieren om je proces te meten en naar doelen toe te werken.
+
+76
+00:04:28,800 --> 00:04:34,889
+De bruikbare metrics voor DevOps zijn onder andere gemiddelde doorlooptijd, releasefrequentie, faalpercentage van wijzigingen,
+
+77
+00:04:34,889 --> 00:04:36,868
+en gemiddelde hersteltijd.

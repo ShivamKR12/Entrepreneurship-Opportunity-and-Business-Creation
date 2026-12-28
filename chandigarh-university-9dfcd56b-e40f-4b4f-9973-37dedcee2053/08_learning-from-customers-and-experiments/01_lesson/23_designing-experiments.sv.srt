@@ -1,0 +1,327 @@
+1
+00:00:01,680 --> 00:00:05,370
+Vi har tittat på hur olika MVP-fordon presterar när det gäller
+
+2
+00:00:05,370 --> 00:00:07,150
+observationsdjupet och
+
+3
+00:00:07,150 --> 00:00:10,960
+mängden slutsatser de kan ge dig om din efterfrågahypotes.
+
+4
+00:00:10,960 --> 00:00:16,180
+Ett annat bra sätt att titta på det är att vi får är vi efter varför
+
+5
+00:00:16,180 --> 00:00:18,560
+i vilket fall vi behöver kvalitativa bevis och då
+
+6
+00:00:18,560 --> 00:00:21,290
+till exempel, concierge MVP passar bra.
+
+7
+00:00:21,290 --> 00:00:25,720
+Eller vill vi verkligen bara se vilka beteenden användaren
+
+8
+00:00:25,720 --> 00:00:30,660
+visar i vilket fall vi är mer efter vad,
+
+9
+00:00:30,660 --> 00:00:33,020
+särskilt om vi specifikt vet vad vi vill leta efter.
+
+10
+00:00:34,770 --> 00:00:39,592
+När eleverna går ut går rådgivare ut och jag och och de har skapat en intervjukille.
+
+11
+00:00:39,592 --> 00:00:43,970
+De kommer förhoppningsvis att arbeta först med sin persona deras problem eller
+
+12
+00:00:43,970 --> 00:00:45,150
+jobb som ska göras hypotes.
+
+13
+00:00:45,150 --> 00:00:46,790
+De intervjuar ämnen och
+
+14
+00:00:46,790 --> 00:00:50,160
+de flesta kan inte motstå frestelsen att bara fråga ämnet.
+
+15
+00:00:50,160 --> 00:00:51,667
+Hej, vill du köpa den här saken jag försöker göra?
+
+16
+00:00:51,667 --> 00:00:53,774
+Och att det inte är något fel med det men
+
+17
+00:00:53,774 --> 00:00:57,267
+verkligheten är att användare inte är bra på att förutsäga sitt framtida beteende, och
+
+18
+00:00:57,267 --> 00:00:59,660
+de kommer också att berätta vad du vill höra.
+
+19
+00:00:59,660 --> 00:01:03,790
+Det finns den här fantastiska historien om Yellow Walkman där
+
+20
+00:01:03,790 --> 00:01:07,060
+Sony höll en fokusgrupp där det fanns gula och svarta Walkmans.
+
+21
+00:01:07,060 --> 00:01:09,150
+De funderade på att göra den här nya gula Walkman eller
+
+22
+00:01:09,150 --> 00:01:11,040
+funderade på hur de ska marknadsföra den och
+
+23
+00:01:11,040 --> 00:01:13,660
+de frågade ämnena vilken skulle du föredra den gula eller den svarta?
+
+24
+00:01:13,660 --> 00:01:16,510
+Alla sa att det gula ser bra ut.
+
+25
+00:01:16,510 --> 00:01:18,150
+Och sedan på väg ut dessutom,
+
+26
+00:01:18,150 --> 00:01:20,180
+Jag skulle betala dem för att vara i denna fokusgrupp.
+
+27
+00:01:20,180 --> 00:01:21,030
+De sa hej, vet du vad?
+
+28
+00:01:21,030 --> 00:01:23,260
+Du kan ha en Walkman, du kan ha en gul eller svart.
+
+29
+00:01:23,260 --> 00:01:28,560
+Alla tog den svarta och upptäckten av det är att användare kommer att berätta
+
+30
+00:01:28,560 --> 00:01:32,520
+vad du vill höra, särskilt om deras inkomstbesvärliga situation,
+
+31
+00:01:32,520 --> 00:01:35,060
+som de nästan alltid är när du gör den här typen av forskning och
+
+32
+00:01:35,060 --> 00:01:37,400
+att vi verkligen behöver verktygen för Lean Startup.
+
+33
+00:01:37,400 --> 00:01:42,400
+Vi behöver någon form av bevis som är ett värdeutbyte för att verkligen göra
+
+34
+00:01:42,400 --> 00:01:47,290
+någon form av användbara handlingsbara slutsatser om vår efterfrågan eller värdehypotes.
+
+35
+00:01:47,290 --> 00:01:48,670
+Hur gör vi egentligen det?
+
+36
+00:01:48,670 --> 00:01:51,570
+Vi kommer att gå igenom en experimentmall här.
+
+37
+00:01:51,570 --> 00:01:54,890
+Och det här är egentligen bara en allmän typ av checklista för att
+
+38
+00:01:54,890 --> 00:01:58,230
+tänka igenom hur du ska köra ett av dessa experiment.
+
+39
+00:01:59,730 --> 00:02:01,842
+Först och främst vill du identifiera vilken hypotes detta test.
+
+40
+00:02:01,842 --> 00:02:06,917
+Och vi har tittat på vad dessa kan vara från
+
+41
+00:02:06,917 --> 00:02:11,854
+VVS i bråttom exempel på aktiverade
+
+42
+00:02:11,854 --> 00:02:17,340
+frågesportsexempel, men dessa saker är i form
+
+43
+00:02:17,340 --> 00:02:22,294
+av om vi gör X så kommer din kund att göra Z-sak.
+
+44
+00:02:22,294 --> 00:02:25,340
+Så vi vill att detta inte alltid behöver vara formatet.
+
+45
+00:02:25,340 --> 00:02:29,330
+Men du vill se till att vad som än är din idé om orsak och verkan och
+
+46
+00:02:29,330 --> 00:02:32,880
+vem du ska göra detta för att de är tydliga och
+
+47
+00:02:32,880 --> 00:02:34,360
+avgränsar det här uppe i hypotesen.
+
+48
+00:02:34,360 --> 00:02:37,950
+Annars är det lätt att tappa skogen genom träden när du
+
+49
+00:02:37,950 --> 00:02:40,850
+går igenom detaljerna här ett annat felläge.
+
+50
+00:02:40,850 --> 00:02:45,990
+Jag ser mycket om du tydligt skärmar för det ämne du vill ha i dessa tester?
+
+51
+00:02:45,990 --> 00:02:51,236
+Dina resultat kommer sannolikt att vara mycket inkonsekventa eftersom det betyder mycket
+
+52
+00:02:51,236 --> 00:02:56,762
+om du kör ett test för en morförälder kontra en gymnasieelever eller
+
+53
+00:02:56,762 --> 00:03:02,780
+en person som sitter hemma varje natt kontra går ut på middag varje kväll.
+
+54
+00:03:02,780 --> 00:03:07,365
+Och det finns ett utrymme här för att göra några allmänna anteckningar om hur testet kommer att
+
+55
+00:03:07,365 --> 00:03:12,033
+fungera och sedan vill du se till att du har några viktiga mätvärden identifierade.
+
+56
+00:03:12,033 --> 00:03:16,196
+Och det här är vilken observation du kommer att instrumera i den här saken
+
+57
+00:03:16,196 --> 00:03:19,655
+för att fatta ett beslut om det är positivt eller negativt och
+
+58
+00:03:19,655 --> 00:03:21,910
+det är det som är nästa sak här.
+
+59
+00:03:23,410 --> 00:03:26,130
+Vad är tröskeln för ett sant kontra ett fall?
+
+60
+00:03:26,130 --> 00:03:31,000
+Så till exempel, låt oss säga att du bara kör ett enkelt AdWords-test och att
+
+61
+00:03:31,000 --> 00:03:34,410
+det är bra att sätta en rad i sanden och deras jämförbara saker där ute som du
+
+62
+00:03:34,410 --> 00:03:39,070
+kan hitta om vad som utgör ett misslyckande kontra en framgång i förväg.
+
+63
+00:03:39,070 --> 00:03:41,830
+Även om du inte är positiv
+
+64
+00:03:41,830 --> 00:03:45,410
+är det praktiska fyndet att om du inte har en linje i sanden typ av mått.
+
+65
+00:03:45,410 --> 00:03:48,380
+Du kommer att det är väldigt svårt att få för vana att fatta beslut på detta sätt.
+
+66
+00:03:48,380 --> 00:03:51,130
+Du kan alltid omvärdera dem, men det är bra att ha en arbetströskel.
+
+67
+00:03:51,130 --> 00:03:55,450
+Så till exempel kan vi säga bra, för den här kampanjen
+
+68
+00:03:55,450 --> 00:03:58,425
+vill vi se minst fem procent klickfrekvens till vår webbplats.
+
+69
+00:03:58,425 --> 00:04:03,096
+Annars är det ett misslyckande vi kommer att iterera och göra något annat.
+
+70
+00:04:03,096 --> 00:04:05,460
+Vad ska du göra om resultaten är sanna kontra falska?
+
+71
+00:04:05,460 --> 00:04:07,486
+Det är verkligen viktigt att veta detta så
+
+72
+00:04:07,486 --> 00:04:11,920
+att vi kan gå nedströms i vår produktpipeline och tänka på vad som är nästa och
+
+73
+00:04:11,920 --> 00:04:16,477
+om vi inte vet handlingsbarheten i detta resultat, då kommer det att bli riktigt svårt
+
+74
+00:04:16,477 --> 00:04:20,278
+för det att möjliggöra Agile Analytics målmedveten iteration i vår förmåga att
+
+75
+00:04:20,278 --> 00:04:23,929
+fatta bra beslut och tänka fram till den plats vi vill komma till.
+
+76
+00:04:25,529 --> 00:04:27,930
+Och så finns det äntligen några anteckningar om hur mycket pengar tid kommer det att ta?
+
+77
+00:04:27,930 --> 00:04:29,705
+Hur lång tid tar det att springa?
+
+78
+00:04:29,705 --> 00:04:34,500
+Och det här är bra saker att ha både för planering och även för att kanske skissa på
+
+79
+00:04:34,500 --> 00:04:37,970
+några av dessa och tänka på vilken du faktiskt vill köra.
+
+80
+00:04:37,970 --> 00:04:41,270
+Okej i nästa video kommer vi att gå igenom ett specifikt exempel på detta så
+
+81
+00:04:41,270 --> 00:04:45,190
+att du kan börja tänka på hur du kan tillämpa detta tillvägagångssätt för att
+
+82
+00:04:45,190 --> 00:04:47,040
+testa din efterfrågahypotes.

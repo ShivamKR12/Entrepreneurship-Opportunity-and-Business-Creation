@@ -1,0 +1,467 @@
+1
+00:00:04,040 --> 00:00:07,560
+Jadi, sekarang Anda siap untuk beralih dari
+
+2
+00:00:07,560 --> 00:00:09,690
+pembuatan ide ke pengujian dengan
+
+3
+00:00:09,690 --> 00:00:12,345
+proyek Anda. Pekerjaan yang mengasyikkan.
+
+4
+00:00:12,345 --> 00:00:14,430
+Kami mengeksplorasi dua pertanyaan terakhir yang
+
+5
+00:00:14,430 --> 00:00:16,275
+akan kami lihat dalam kursus ini,
+
+6
+00:00:16,275 --> 00:00:19,830
+apa yang membuat kagum dan apa yang berhasil melalui kisah
+
+7
+00:00:19,830 --> 00:00:24,060
+pekerjaan IBM untuk mendesain ulang pengalaman pameran dagang mereka.
+
+8
+00:00:24,060 --> 00:00:26,585
+Kami melihat bagaimana penelitian front end mereka
+
+9
+00:00:26,585 --> 00:00:28,760
+ke dalam interaksi dan pembelajaran manusia,
+
+10
+00:00:28,760 --> 00:00:30,950
+diterjemahkan ke dalam serangkaian
+
+11
+00:00:30,950 --> 00:00:35,200
+prototipe yang kemudian disatukan dalam peluncuran pembelajaran.
+
+12
+00:00:35,200 --> 00:00:38,690
+Sekarang, pada langkah 11 kita akan mengambil serbet Anda
+
+13
+00:00:38,690 --> 00:00:42,625
+satu per satu dan melakukan proses yang sama.
+
+14
+00:00:42,625 --> 00:00:44,540
+Kami akan mulai dengan memeriksa
+
+15
+00:00:44,540 --> 00:00:47,360
+mengapa menurut Anda konsep baru Anda bagus.
+
+16
+00:00:47,360 --> 00:00:49,370
+Dengan kata lain, Anda akan
+
+17
+00:00:49,370 --> 00:00:51,860
+memunculkan asumsi kunci
+
+18
+00:00:51,860 --> 00:00:54,410
+yang mendasari daya tarik
+
+19
+00:00:54,410 --> 00:00:56,935
+masing-masing konsep bisnis baru Anda.
+
+20
+00:00:56,935 --> 00:01:00,800
+Kemudian, pikirkan tentang cara mengumpulkan data untuk menguji
+
+21
+00:01:00,800 --> 00:01:02,600
+asumsi ini dan menilai
+
+22
+00:01:02,600 --> 00:01:05,600
+kemungkinan bahwa itu benar-benar benar.
+
+23
+00:01:05,600 --> 00:01:08,990
+Cara lain untuk berpikir tentang apa yang akan kita lakukan,
+
+24
+00:01:08,990 --> 00:01:11,735
+adalah memikirkan apa yang dilakukan para ilmuwan.
+
+25
+00:01:11,735 --> 00:01:16,840
+Ketika kita ingin mencoba dan secara aktif membatalkan hipotesis kita.
+
+26
+00:01:16,840 --> 00:01:19,820
+Artinya, kami memberikan perhatian khusus
+
+27
+00:01:19,820 --> 00:01:23,530
+mengapa asumsi kami mungkin tidak benar.
+
+28
+00:01:23,530 --> 00:01:25,985
+Sekarang, sebagai manajer tentu saja,
+
+29
+00:01:25,985 --> 00:01:28,870
+kami selalu berharap bahwa ide-ide kami bagus.
+
+30
+00:01:28,870 --> 00:01:31,910
+Tetapi jika sebenarnya kunci sukses adalah
+
+31
+00:01:31,910 --> 00:01:35,750
+dengan cepat dan efisien menyingkirkan ide-ide buruk,
+
+32
+00:01:35,750 --> 00:01:38,875
+maka kita harus memikirkan hipotesis nol.
+
+33
+00:01:38,875 --> 00:01:40,760
+Pikirkan kembali diskusi kita tentang
+
+34
+00:01:40,760 --> 00:01:43,280
+pemodal ventura dan mereka
+
+35
+00:01:44,390 --> 00:01:47,675
+adalah 10 proyek yang mereka tahu bahwa kurang dari dua akan berubah menjadi yang baik.
+
+36
+00:01:47,675 --> 00:01:50,945
+Masalahnya adalah mereka tidak bisa tahu yang mana dua sebelumnya.
+
+37
+00:01:50,945 --> 00:01:55,040
+Jadi mengalihkan perhatian mereka untuk mencari tahu delapan mana yang harus
+
+38
+00:01:55,040 --> 00:01:59,320
+dihentikan penyelidikan sama pentingnya.
+
+39
+00:01:59,320 --> 00:02:01,280
+Mungkin lebih dari itu,
+
+40
+00:02:01,280 --> 00:02:04,220
+untuk mengurangi risiko dan memaksimalkan
+
+41
+00:02:04,220 --> 00:02:08,305
+investasi daripada mencari tahu mana dua pemenang.
+
+42
+00:02:08,305 --> 00:02:11,205
+Jika Anda ingin gagal dengan cepat dan murah,
+
+43
+00:02:11,205 --> 00:02:13,560
+moto Silicon Valley lama itu,
+
+44
+00:02:13,560 --> 00:02:16,010
+kemudian menyangkal data yang
+
+45
+00:02:16,010 --> 00:02:19,085
+memberi tahu Anda bahwa asumsi Anda salah,
+
+46
+00:02:19,085 --> 00:02:23,990
+mungkin berubah menjadi data yang paling berharga dari semuanya.
+
+47
+00:02:23,990 --> 00:02:27,200
+Sekarang, asumsi yang berbeda
+
+48
+00:02:27,200 --> 00:02:29,570
+perlu diuji menggunakan pendekatan yang berbeda.
+
+49
+00:02:29,570 --> 00:02:32,090
+Dengan kata lain, ada berbagai
+
+50
+00:02:32,090 --> 00:02:34,735
+jenis eksperimen yang bisa kita bayangkan.
+
+51
+00:02:34,735 --> 00:02:37,565
+Untuk beberapa asumsi misalnya,
+
+52
+00:02:37,565 --> 00:02:39,895
+Anda mungkin sudah memiliki data yang berguna.
+
+53
+00:02:39,895 --> 00:02:42,235
+Baiklah, jadi kami ingin menggunakannya.
+
+54
+00:02:42,235 --> 00:02:44,330
+Jika itu memungkinkan Anda untuk melakukan
+
+55
+00:02:44,330 --> 00:02:47,155
+eksperimen pemikiran, gunakan itu.
+
+56
+00:02:47,155 --> 00:02:49,340
+Ini adalah jenis eksperimen yang
+
+57
+00:02:49,340 --> 00:02:51,965
+secara tradisional dilakukan oleh konsultan strategi.
+
+58
+00:02:51,965 --> 00:02:55,295
+Analisis tradisional yang baik membantu kita.
+
+59
+00:02:55,295 --> 00:02:57,440
+Itu menggunakan data yang ada
+
+60
+00:02:57,440 --> 00:02:59,905
+untuk membuat penilaian tentang masa depan.
+
+61
+00:02:59,905 --> 00:03:02,960
+Kami selalu memulai dengan
+
+62
+00:03:02,960 --> 00:03:06,140
+eksperimen semacam ini karena mereka adalah jenis eksperimen yang paling murah,
+
+63
+00:03:06,140 --> 00:03:10,315
+dan paling tidak mengganggu untuk dilakukan.
+
+64
+00:03:10,315 --> 00:03:13,535
+Tetapi jika kita tidak memiliki data relatif itu,
+
+65
+00:03:13,535 --> 00:03:16,445
+maka kita perlu pindah ke eksperimen lapangan.
+
+66
+00:03:16,445 --> 00:03:18,170
+Yaitu, eksperimen yang
+
+67
+00:03:18,170 --> 00:03:20,300
+melibatkan keluar ke lapangan,
+
+68
+00:03:20,300 --> 00:03:21,830
+keluar dari keamanan
+
+69
+00:03:21,830 --> 00:03:23,915
+kantor Anda dan spreadsheet Excel Anda
+
+70
+00:03:23,915 --> 00:03:26,375
+untuk berinteraksi dengan pelanggan nyata
+
+71
+00:03:26,375 --> 00:03:28,565
+atau pemangku kepentingan utama lainnya.
+
+72
+00:03:28,565 --> 00:03:32,450
+Bentuk paling sederhana dari eksperimen lain ini adalah
+
+73
+00:03:32,450 --> 00:03:34,550
+mensimulasikan pasar dengan
+
+74
+00:03:34,550 --> 00:03:37,025
+melakukan percakapan dengan pelanggan,
+
+75
+00:03:37,025 --> 00:03:39,920
+menggunakan prototipe kesetiaan rendah
+
+76
+00:03:39,920 --> 00:03:42,070
+untuk membantu mereka memberi Anda umpan balik yang akurat,
+
+77
+00:03:42,070 --> 00:03:43,790
+dan kami akan berbicara lebih banyak pada langkah
+
+78
+00:03:43,790 --> 00:03:46,370
+12 tentang prototipe ini.
+
+79
+00:03:46,370 --> 00:03:50,780
+Jenis eksperimen yang paling akurat dari semuanya,
+
+80
+00:03:50,780 --> 00:03:52,710
+berada dalam kategori ketiga.
+
+81
+00:03:52,710 --> 00:03:54,895
+Ini adalah eksperimen yang dilakukan
+
+82
+00:03:54,895 --> 00:03:57,040
+di pasar aktual dengan
+
+83
+00:03:57,040 --> 00:04:02,000
+menawarkan prototipe kesetiaan yang lebih tinggi untuk dijual jika memungkinkan.
+
+84
+00:04:02,000 --> 00:04:04,990
+Untuk beberapa asumsi, terutama yang
+
+85
+00:04:04,990 --> 00:04:08,035
+didasarkan pada perilaku konsumen pemangku kepentingan,
+
+86
+00:04:08,035 --> 00:04:12,365
+ini penting untuk mendapatkan tes yang akurat.
+
+87
+00:04:12,365 --> 00:04:14,890
+Namun, mereka juga merupakan
+
+88
+00:04:17,290 --> 00:04:18,835
+jenis eksperimen yang paling mahal dan paling memakan waktu untuk dilakukan.
+
+89
+00:04:18,835 --> 00:04:20,845
+Jadi kami ingin menyimpannya untuk
+
+90
+00:04:20,845 --> 00:04:25,015
+konsep baru terkuat kami dan menggunakan dua jenis pertama,
+
+91
+00:04:25,015 --> 00:04:28,715
+eksperimen Pemikiran dan Simulasi terlebih dahulu,
+
+92
+00:04:28,715 --> 00:04:31,880
+untuk mencoba dan menyingkirkan ide-ide yang kurang berhasil.
+
+93
+00:04:31,880 --> 00:04:35,265
+Kami selalu ingin memilih biaya terendah,
+
+94
+00:04:35,265 --> 00:04:38,275
+pendekatan risiko terendah untuk menyelesaikan pekerjaan,
+
+95
+00:04:38,275 --> 00:04:40,955
+dan kami juga selalu ingin memulai
+
+96
+00:04:40,955 --> 00:04:44,790
+dengan asumsi Anda yang paling kritis.
+
+97
+00:04:45,430 --> 00:04:48,965
+Semua eksperimen ini dimulai dengan premis bahwa
+
+98
+00:04:48,965 --> 00:04:51,140
+konsep baru apa pun yang Anda kembangkan
+
+99
+00:04:51,140 --> 00:04:53,750
+sebenarnya adalah hipotesis,
+
+100
+00:04:53,750 --> 00:04:56,750
+tebakan yang terinformasi tentang
+
+101
+00:04:56,750 --> 00:05:00,215
+apa yang diinginkan pemangku kepentingan Anda dan apa yang akan mereka hargai.
+
+102
+00:05:00,215 --> 00:05:04,010
+Seperti hipotesis apa pun, konsep baru dibangun di atas
+
+103
+00:05:04,010 --> 00:05:09,020
+beberapa asumsi tentang apa yang membuat sebuah ide menarik.
+
+104
+00:05:09,020 --> 00:05:11,735
+Ketika proyek inovasi gagal,
+
+105
+00:05:11,735 --> 00:05:14,180
+itu selalu karena
+
+106
+00:05:14,180 --> 00:05:15,770
+kenyataan ternyata
+
+107
+00:05:15,770 --> 00:05:18,160
+berbeda dari yang Anda kira.
+
+108
+00:05:18,160 --> 00:05:21,890
+Mungkin pelanggan tidak menginginkan penawaran baru atau
+
+109
+00:05:21,890 --> 00:05:23,870
+pemangku kepentingan mengabaikan proses baru
+
+110
+00:05:23,870 --> 00:05:25,790
+sama sekali atau menumbangkannya.
+
+111
+00:05:25,790 --> 00:05:28,580
+Mungkin organisasi Anda dapat menjalankannya,
+
+112
+00:05:28,580 --> 00:05:30,530
+atau mitra penting tidak menyukainya
+
+113
+00:05:30,530 --> 00:05:33,115
+atau pesaing menyalinnya dengan cepat.
+
+114
+00:05:33,115 --> 00:05:36,685
+Meluncurkan konsep baru untuk melihat apakah mereka menjual,
+
+115
+00:05:36,685 --> 00:05:37,970
+adalah
+
+116
+00:05:37,970 --> 00:05:40,580
+pendekatan berisiko dan berpotensi sangat mahal yang
+
+117
+00:05:40,580 --> 00:05:45,610
+ingin Anda hindari untuk semua kecuali yang paling menarik.

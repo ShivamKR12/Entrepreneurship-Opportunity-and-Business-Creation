@@ -1,0 +1,255 @@
+1
+00:00:03,303 --> 00:00:10,310
+Vi kommer nu att prata om Lean Startup, Som vi redan har nämnt
+
+2
+00:00:10,343 --> 00:00:17,517
+skiljer sig metoderna för att hantera ett företag som redan känner
+
+3
+00:00:17,517 --> 00:00:26,526
+till sin affärsmodell från de som vi nu har upptäckt vara bättre när vi gör ett entreprenörskap eller en nystart. Och en metod som har dominerat
+
+4
+00:00:26,559 --> 00:00:35,101
+entreprenörernas tänkande och är den de har användat. mycket framgångsrika företagare.
+
+5
+00:00:35,201 --> 00:00:45,145
+Det har varit den här som heter Lean Startup. Lean Startup är en metodik som bygger
+
+6
+00:00:45,245 --> 00:00:52,819
+på många koncept som vi på 80-talet arbetade med Lean Manufacturing, Belt tillverkare. Och
+
+7
+00:00:52,852 --> 00:00:59,859
+det fanns en karaktär, författaren till boken... som förresten är i den rekommenderade läsningen
+
+8
+00:00:59,893 --> 00:01:06,399
+av denna kurs, är just den på Lean Startup, skriven av Eric Ries, som
+
+9
+00:01:06,733 --> 00:01:12,405
+tar oss från hur man använder denna metod för att kunna anpassa metodiken till en nystart
+
+10
+00:01:12,439 --> 00:01:19,345
+och inte ett företag. Och det är försök och fel. Så vi måste förstå begreppet
+
+11
+00:01:19,379 --> 00:01:25,385
+iterationer och svängning. Det går med marknaden, lär av det, korrigerar vad
+
+12
+00:01:25,552 --> 00:01:34,394
+jag trodde, gå tillbaka. Och på mycket magert sätt, att kunna lära sig och modifiera
+
+13
+00:01:34,694 --> 00:01:40,233
+de ursprungliga idéerna eller de initiala hypoteserna som jag trodde att mitt företag
+
+14
+00:01:40,266 --> 00:01:49,342
+skulle lyckas med. Lean Startup kan konceptualiseras som tre metoder
+
+15
+00:01:49,375 --> 00:01:57,317
+inom Lean. Den ena är en metod som tillhandahålls av Steve Blank, som är
+
+16
+00:01:57,350 --> 00:02:05,592
+utvecklingen av klienten eller upptäckten av klienten. Han berättar att vi först måste upptäcka en klient
+
+17
+00:02:05,625 --> 00:02:11,264
+och validera den. Det är där entreprenörens sökprocess, entreprenör
+
+18
+00:02:11,297 --> 00:02:17,504
+ens experiment, kommer in. att bygga ett företag som är utförandet, att ha ett företag, sälja, sälja
+
+19
+00:02:17,537 --> 00:02:24,677
+och sälja för att vara på väg att ha ett företag. En del av Lean Startup är också
+
+20
+00:02:24,677 --> 00:02:29,549
+att göra agil ingenjörskonst. Agile engineering är att ha en produkt, men inte att ha den slutliga
+
+21
+00:02:29,582 --> 00:02:35,588
+produkten för att kunna sälja den, utan att lära sig att göra en livskraftig minimiprodukt. och med
+
+22
+00:02:35,622 --> 00:02:40,360
+denna livskraftiga produkt, ta den till marknaden och be om feedback och komma tillbaka igen för att
+
+23
+00:02:40,527 --> 00:02:47,200
+göra ändringar och därmed en process att gå och komma, en pivot, en iteration för
+
+24
+00:02:47,267 --> 00:02:55,108
+att verkligen kunna veta mer exakt vad en kund letar efter i en produkt. Och slutligen
+
+25
+00:02:55,141 --> 00:03:04,684
+är verktyget som samlar alla dessa par metoder affärsmodell
+
+26
+00:03:04,717 --> 00:03:10,723
+duken som vi pratade om i föregående avsnitt av Osterwalder.
+
+27
+00:03:10,757 --> 00:03:18,565
+När vi använder Lean
+
+28
+00:03:18,665 --> 00:03:23,403
+Satrtup vill vi först göra en validering, för att hitta ett problem som förkroppsligar ett problem med en lösning. Det är vad vi kallar problemlösningsmatningen, matningen av problemlösningen.
+
+29
+00:03:23,836 --> 00:03:30,643
+Och det finns ett problem som människor har, som din klient har, och det är relevant och som
+
+30
+00:03:30,710 --> 00:03:35,315
+betyder något för många människor. Och det är det första steget. Innan vi tänker på teknik, innan vi
+
+31
+00:03:35,348 --> 00:03:41,454
+tänker på en fysisk produkt eller tjänst, kommer vi att bli kär i problemet
+
+32
+00:03:41,621 --> 00:03:50,029
+först. Och för det måste vi lämna byggnaden och prata med många av mina kunder som jag tror
+
+33
+00:03:50,029 --> 00:03:58,271
+har det problemet eller behovet. Och jag har lösningen för att lösa det problemet. Och här går vi in i
+
+34
+00:03:58,338 --> 00:04:00,106
+innovation. Det finns innovation.
+
+35
+00:04:04,244 --> 00:04:09,249
+något som kan förbättra hur detta problem för närvarande löses. Och det är det
+
+36
+00:04:09,249 --> 00:04:14,320
+första steget i Lean Learning-processen. För att kunna validera om det finns ett problem
+
+37
+00:04:14,387 --> 00:04:18,925
+och om jag har lösningen som löser det problemet. När detta har validerats går vi till
+
+38
+00:04:18,992 --> 00:04:26,666
+marknaden för att se om det finns en produkt i lager. Jag vågar säga att... Men först, validera
+
+39
+00:04:26,699 --> 00:04:34,307
+problemet. För det andra vågar jag bygga en produkt eller en tjänst för att kunna presentera den för
+
+40
+00:04:34,340 --> 00:04:39,812
+klienten och lära av den. Och detta kallas produktmarknadens passform.
+
+41
+00:04:39,846 --> 00:04:48,688
+Kan jag bygga en produkt eller en tjänst som verkligen löser problemet och levererar ett värde
+
+42
+00:04:48,721 --> 00:04:56,262
+förslag till det segmentet av klienten? Och jag måste göra det med begreppet en livskraftig
+
+43
+00:04:56,296 --> 00:05:08,641
+produkt. Jag bygger något som är en genväg för att lära mig snabbare och billigare om vad en kund
+
+44
+00:05:08,775 --> 00:05:16,316
+vill ha. Så med denna metod passar produktmarknaden med den livskraftiga minimiprodukten,
+
+45
+00:05:16,349 --> 00:05:23,289
+som inte är mer än en enkel produkt som har något värdeförslag och som jag presenterar
+
+46
+00:05:23,289 --> 00:05:29,395
+för kunden så att vi därifrån kan börja förbättra den och hitta den produkt eller tjänst
+
+47
+00:05:29,429 --> 00:05:35,702
+som han vill ha. Det är den andra delen av metoden. Senare, när jag har produkten
+
+48
+00:05:35,735 --> 00:05:40,406
+och kunderna berättar var den är, var jag vill köpa den, då när jag redan har den,
+
+49
+00:05:41,874 --> 00:05:47,647
+kan jag börja göra den slutliga valideringen av affärsmodellen. Om det finns en affärs
+
+50
+00:05:47,647 --> 00:05:57,156
+modell som passar, med andra ord, om jag kan tjäna pengar och jag kan göra ett hållbart företag i tid.
+
+51
+00:05:59,192 --> 00:06:05,398
+Och vi kallar den här delen affärsmodellens passform. Och hur gör vi allt detta? Vi har, det
+
+52
+00:06:05,431 --> 00:06:09,635
+görs inte med Google-sökningar, det görs inte med internetsökningar. Det görs utanför byggnaden.
+
+53
+00:06:09,669 --> 00:06:16,008
+Jag måste gå ut i varje steg, utanför byggnaden, för att prata med människor, med kundsegment, med människor,
+
+54
+00:06:16,042 --> 00:06:23,950
+med människor, både för att validera mitt problem, för att validera om jag har lösningen, för
+
+55
+00:06:24,384 --> 00:06:31,991
+att validera när jag bygger en livskraftig minimiprodukt, om den har de egenskaper som en klient
+
+56
+00:06:32,058 --> 00:06:38,364
+ber om, för att validera om det finns en marknad. och slutligen för att validera om jag ska tjäna
+
+57
+00:06:38,531 --> 00:06:43,069
+pengar med denna affärsidé. Så det är de tre stadierna. Kom ihåg att marknads
+
+58
+00:06:43,102 --> 00:06:51,077
+produkten passar problemlösningens passform och affärsmodellen passar. Hur gör jag det? lämna byggnaden,
+
+59
+00:06:51,110 --> 00:06:56,582
+genomföra intervjuer. Och du måste också ha en struktur för att göra dessa intervjuer. Planera
+
+60
+00:06:56,582 --> 00:07:02,321
+intervjun, landa intervjun, genomför intervjun, och när du har data återvänder du
+
+61
+00:07:02,388 --> 00:07:08,594
+till byggnaden, tolkar den och börjar ändra de ursprungliga hypoteserna du hade. Var
+
+62
+00:07:08,628 --> 00:07:18,438
+har du skrivit dem? I din affärsmodellduk. Så det här är en sammanfattning av hur vi lever Lean Startups.
+
+63
+00:07:18,671 --> 00:07:24,377
+och vad vi har upptäckt är att med denna metod minskar vi
+
+64
+00:07:24,377 --> 00:07:25,244
+sannolikheten för misslyckande.

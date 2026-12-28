@@ -1,0 +1,283 @@
+1
+00:00:01,730 --> 00:00:05,070
+Yapılacak İşler,
+
+2
+00:00:05,070 --> 00:00:09,315
+aksine veya Boşluk Analizine eşlik eden olarak kullanabileceğiniz farklı bir yaklaşımdır.
+
+3
+00:00:09,315 --> 00:00:13,080
+Bu,
+
+4
+00:00:17,430 --> 00:00:18,900
+Boşluk Analizine benzer fırsatları ölçmek için önem ve memnuniyeti kullanan, ancak
+
+5
+00:00:18,900 --> 00:00:20,485
+biraz farklı bir mercekle sonuç odaklı bir inovasyon yaklaşımıdır..
+
+6
+00:00:20,485 --> 00:00:22,560
+Burada matematik, o
+
+7
+00:00:22,560 --> 00:00:24,690
+önemli puanı alacağınız ve daha sonra bu
+
+8
+00:00:29,655 --> 00:00:31,930
+faktörlerden hangisi daha yüksekse, eksi memnuniyet veya 0'ın maksimum önemini ekleyeceksiniz
+
+9
+00:00:31,930 --> 00:00:34,725
+ve bu size bir fırsat puanı verecektir.
+
+10
+00:00:34,725 --> 00:00:39,290
+Bu ne işe yarar, size bir derecelendirme duygusu veriyor mu.
+
+11
+00:00:40,970 --> 00:00:43,130
+Örneğin, her derecelendirme için 0-10 kullanabilirsiniz.
+
+12
+00:00:43,130 --> 00:00:47,105
+Oradan yapabileceğiniz şey,
+
+13
+00:00:47,105 --> 00:00:50,240
+bu formülü kullanarak
+
+14
+00:00:51,320 --> 00:00:52,835
+düşündüğünüz çeşitli özelliklere veya işlevlere bir puan atamaktır.
+
+15
+00:00:52,835 --> 00:00:54,805
+Daha yüksek puanlar daha iyidir.
+
+16
+00:00:56,570 --> 00:00:58,730
+Hangi özelliklere
+
+17
+00:00:58,730 --> 00:01:00,830
+öncelik vermek isteyebileceğinizi veya diğerlerine göre hangi faydaları
+
+18
+00:01:00,830 --> 00:01:03,860
+vurgulamak isteyebileceğinizi daha da ayırt edebilirsiniz.
+
+19
+00:01:03,860 --> 00:01:07,145
+Bu Yapılacak İşler tanımında,
+
+20
+00:01:07,145 --> 00:01:10,275
+burada gördüğümüz şey onun metodolojisi
+
+21
+00:01:10,275 --> 00:01:11,970
+, müşterilere nasıl bakabileceğiniz
+
+22
+00:01:11,970 --> 00:01:13,695
+ve neden ürün satın aldıklarıdır.
+
+23
+00:01:13,695 --> 00:01:15,120
+Amacı ne?
+
+24
+00:01:15,120 --> 00:01:16,940
+Bu
+
+25
+00:01:16,940 --> 00:01:19,195
+ürünün sizin için yapmasını istediğiniz görev veya iş nedir?
+
+26
+00:01:19,195 --> 00:01:21,140
+Clayton Christensen de
+
+27
+00:01:21,140 --> 00:01:22,520
+bu alanda bazı çalışmalar yaptı ve Yapılacak
+
+28
+00:01:22,520 --> 00:01:25,700
+İşlerin bu yaklaşımını destekledi.
+
+29
+00:01:25,700 --> 00:01:28,445
+Bu sadece, bir slayt ilerleticiye
+
+30
+00:01:28,445 --> 00:01:31,625
+veya bir tıklayıcıya ihtiyacınız var mı, iyi, neden ihtiyacınız var
+
+31
+00:01:31,625 --> 00:01:33,125
+ve onu ne için kullanacaksınız,
+
+32
+00:01:33,125 --> 00:01:35,330
+fayda ve amaç nedir ve
+
+33
+00:01:35,330 --> 00:01:36,470
+hangi özellik ve
+
+34
+00:01:36,470 --> 00:01:38,510
+işlevler sizin için önemlidir?
+
+35
+00:01:38,510 --> 00:01:41,850
+Yine, nedenini düşünmenin başka bir yolu.
+
+36
+00:01:42,620 --> 00:01:47,435
+Sonuçlar müşteri ihtiyaçlarından veya faydalarından üstün mü?
+
+37
+00:01:47,435 --> 00:01:51,320
+Muhtemelen. Müşterileri düşündüğünüzde,
+
+38
+00:01:53,060 --> 00:01:56,710
+seçtikleri dilde genellikle biraz belirsiz veya kesin değildirler
+
+39
+00:01:56,710 --> 00:01:58,505
+ve
+
+40
+00:01:58,505 --> 00:02:00,710
+ürün yönetimindeki işimizle tanımak istediğimiz şey,
+
+41
+00:02:02,750 --> 00:02:05,465
+orada nasıl farklılaşacağımızı ve biraz kazacağımızı anlamamız gerektiğidir.
+
+42
+00:02:05,465 --> 00:02:08,090
+Bu şekilde,
+
+43
+00:02:08,090 --> 00:02:10,405
+işin kendisini daha iyi anlayarak bu ihtiyaçları tanımlamaya yardımcı olabiliriz
+
+44
+00:02:10,405 --> 00:02:13,430
+ve neden bu şeyi yapmak istiyorsunuz?
+
+45
+00:02:13,660 --> 00:02:18,245
+Kısa bir alıntı, burada sizinle birlikte okuyacağım,
+
+46
+00:02:18,245 --> 00:02:21,860
+“Bir sorunu çözmeye ilk başladığınızda,
+
+47
+00:02:21,860 --> 00:02:25,220
+bulduğunuz ilk çözümler çok karmaşıktır
+
+48
+00:02:25,220 --> 00:02:26,990
+ve çoğu insan orada durur.
+
+49
+00:02:26,990 --> 00:02:28,580
+Ancak devam ederseniz
+
+50
+00:02:28,580 --> 00:02:30,095
+ve sorunla yaşarsanız
+
+51
+00:02:30,095 --> 00:02:32,480
+ve soğandan daha fazla katman
+
+52
+00:02:32,480 --> 00:02:35,060
+soyarsanız, çoğu zaman
+
+53
+00:02:35,060 --> 00:02:37,625
+çok zarif ve basit çözümlere ulaşabilirsiniz.
+
+54
+00:02:37,625 --> 00:02:39,800
+Çoğu insan
+
+55
+00:02:39,800 --> 00:02:42,715
+oraya ulaşmak için zaman veya enerji harcamaz.”
+
+56
+00:02:42,715 --> 00:02:45,410
+Size
+
+57
+00:02:45,410 --> 00:02:48,650
+bunun olduğunu düşündüğünüz kişiyi
+
+58
+00:02:48,650 --> 00:02:52,630
+veya belki de aklınıza gelebilecek,
+
+59
+00:02:52,630 --> 00:02:58,910
+zarif ve sade ürünler sunan şirketi düşünmeniz için bir dakika vereceğim.
+
+60
+00:02:58,910 --> 00:03:04,470
+Bu zorlayıcı sorunları çözer ve iyi yapar.
+
+61
+00:03:05,110 --> 00:03:09,305
+Apple'ın kurucusu Steve Jobs,
+
+62
+00:03:09,305 --> 00:03:12,680
+bu alıntının kime atfedildiği kişidir.
+
+63
+00:03:12,680 --> 00:03:14,630
+Tekrar, bunu biraz
+
+64
+00:03:14,630 --> 00:03:16,745
+ne alacağı bağlamında düşünün?
+
+65
+00:03:18,320 --> 00:03:20,530
+Nedenini anlamak için ne kadar çaba harcamak istiyorsunuz?,
+
+66
+00:03:20,530 --> 00:03:23,090
+ve bu
+
+67
+00:03:23,090 --> 00:03:25,975
+sorunu çözmek için ihtiyaç duyabileceğiniz minimum sayıda özelliği nasıl elde edeceğinizi.
+
+68
+00:03:25,975 --> 00:03:29,460
+Tasarlamayı kolaylaştırın,
+
+69
+00:03:29,460 --> 00:03:32,280
+kullanımı kolaylaştırın,
+
+70
+00:03:32,280 --> 00:03:34,195
+o zaman insanlar bu
+
+71
+00:03:34,195 --> 00:03:38,010
+sorunu çözmede harika bir iş çıkarırken tahmin edebilir.

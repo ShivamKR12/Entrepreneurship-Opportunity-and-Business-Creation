@@ -1,0 +1,363 @@
+1
+00:00:00,408 --> 00:00:04,116
+Kontynuujmy ten przewodnik po wywiadzie tutaj, przyjrzymy się
+
+2
+00:00:04,116 --> 00:00:08,031
+kilku pytaniom, szczególnie związanym z naszą pracą do wykonania, hipotezą.
+
+3
+00:00:08,031 --> 00:00:12,618
+Teraz, jak wspomniałem, jest w porządku, jeśli jest jakaś redundancja z tymi pytaniami,
+
+4
+00:00:12,618 --> 00:00:14,985
+zwłaszcza jeśli jest to logiczna redundancja.
+
+5
+00:00:14,985 --> 00:00:19,367
+Podmiot może odpowiedzieć na dokładnie to samo, zasadniczo to samo pytanie,
+
+6
+00:00:19,367 --> 00:00:21,567
+inaczej później na rozmowie kwalifikacyjnej.
+
+7
+00:00:21,567 --> 00:00:23,552
+Ponieważ myślą o różnych rzeczach,
+
+8
+00:00:23,552 --> 00:00:26,205
+może trochę lepiej rozumieją, czego szukasz.
+
+9
+00:00:26,205 --> 00:00:31,039
+I podobnie, logicznie podobne pytanie zadane w nieco inny sposób,
+
+10
+00:00:31,039 --> 00:00:33,578
+czasami daje lepsze odpowiedzi.
+
+11
+00:00:33,578 --> 00:00:36,017
+Porozmawiajmy trochę bardziej szczegółowo,
+
+12
+00:00:36,017 --> 00:00:39,818
+o tym, jak to może działać z niektórymi formularzami pytań, które tutaj mamy.
+
+13
+00:00:39,818 --> 00:00:43,023
+Oto ogólny cel, rodzaj ogólnego pytania ramowego dla
+
+14
+00:00:43,023 --> 00:00:43,971
+H-back w pośpiechu.
+
+15
+00:00:43,971 --> 00:00:49,888
+Możemy, jeśli rozmawiamy z technikiem Trentem,
+
+16
+00:00:49,888 --> 00:00:54,646
+możemy zapytać, opowiedzieć mi o twoim procesie
+
+17
+00:00:54,646 --> 00:00:59,417
+naprawy, jak sobie radzisz?
+
+18
+00:00:59,417 --> 00:01:03,633
+A potem możemy zapytać, jeśli nie słyszymy o częściach zamiennych, ale
+
+19
+00:01:03,633 --> 00:01:05,858
+chcemy usłyszeć od nich o tym.
+
+20
+00:01:05,858 --> 00:01:09,112
+Możemy zapytać o coś,
+
+21
+00:01:09,112 --> 00:01:14,881
+jak radzisz sobie z koniecznością uzyskania części zamiennych?
+
+22
+00:01:14,881 --> 00:01:19,345
+Ale zawsze lepiej jest zacząć od czegoś bardziej ogólnego i zawęzić do
+
+23
+00:01:19,345 --> 00:01:24,591
+rzeczy bardziej szczegółowych, aby zminimalizować prowadzenie tematu, a najlepiej go uniknąć.
+
+24
+00:01:24,591 --> 00:01:29,579
+Teraz to następne pytanie brzmi: próbujemy poradzić sobie z napięciem między hipotetycznie
+
+25
+00:01:29,579 --> 00:01:34,589
+zadaniami do wykonania, które z nimi utożsamiliśmy, a istniejącymi alternatywami.
+
+26
+00:01:34,589 --> 00:01:41,560
+Więc możemy ich zapytać, co jest trudne w ukończeniu pracy?
+
+27
+00:01:41,560 --> 00:01:47,848
+Prawdopodobnie najbardziej ogólne pytanie, jakie moglibyśmy zadać,
+
+28
+00:01:47,848 --> 00:01:54,529
+co jest trudne w upewnieniu się, że klient jest zadowolony,
+
+29
+00:01:54,529 --> 00:02:01,480
+zadowolony, co jest trudne w pracy z wysyłką?
+
+30
+00:02:01,480 --> 00:02:06,136
+Teraz, być może nie będziesz musiał używać wszystkich tych pytań w każdym wywiadzie i
+
+31
+00:02:06,136 --> 00:02:07,863
+jest to całkowicie normalne.
+
+32
+00:02:07,863 --> 00:02:11,626
+Więc niektóre tematy są bardzo rozmowne i dadzą ci wiele,
+
+33
+00:02:11,626 --> 00:02:14,304
+niektóre tematy musisz utrzymywać je w ruchu.
+
+34
+00:02:14,304 --> 00:02:16,997
+Z coraz większą liczbą takich pytań,
+
+35
+00:02:16,997 --> 00:02:20,962
+aby pomóc im rozpakować to, co zaczęli ci mówić.
+
+36
+00:02:20,962 --> 00:02:24,847
+Ta pięć najtrudniejszych rzeczy również, możesz to pominąć, jeśli masz kogoś,
+
+37
+00:02:24,847 --> 00:02:28,255
+kto po prostu idzie naprzód i przekazuje tego rodzaju informacje na temat,
+
+38
+00:02:28,255 --> 00:02:30,972
+tak to robię, ale ta część jest naprawdę trudna.
+
+39
+00:02:30,972 --> 00:02:37,768
+Ale tutaj znowu zawężamy się, stajemy się bardziej szczegółowi,
+
+40
+00:02:37,768 --> 00:02:41,957
+a pytanie tutaj może brzmieć: cóż, dobrze,
+
+41
+00:02:41,957 --> 00:02:48,661
+powiedz mi, jakie są pięć najtrudniejszych rzeczy w zakończeniu naprawy?
+
+42
+00:02:48,661 --> 00:02:52,278
+Jakie są pięć najtrudniejszych rzeczy w pracy z wysyłką,
+
+43
+00:02:52,278 --> 00:02:53,966
+o zadowoleniu klienta?
+
+44
+00:02:53,966 --> 00:02:57,800
+Gdybyśmy ich zapytali, a oni dadzą nam ogólną odpowiedź, taką jak, cóż, nie wiem,
+
+45
+00:02:57,800 --> 00:03:01,595
+po prostu czasami są ciężarówką, nie są naprawione tak dobrze, jak bym chciał lub cokolwiek innego.
+
+46
+00:03:01,595 --> 00:03:03,900
+Następnie możesz zadać im te pięć najważniejszych rzeczy,
+
+47
+00:03:03,900 --> 00:03:08,011
+aby zorientować się, że chcesz dać im kilka różnych rzeczy i znowu,
+
+48
+00:03:08,011 --> 00:03:10,715
+czasami właściwego pytania nie ma na tej liście.
+
+49
+00:03:10,715 --> 00:03:13,522
+Możesz coś od nich usłyszeć i poprosić, aby opowiedzieli Ci więcej, więc
+
+50
+00:03:13,522 --> 00:03:14,724
+ważne jest to.
+
+51
+00:03:14,724 --> 00:03:19,200
+Ten przewodnik po rozmowie kwalifikacyjnej, pomaga
+
+52
+00:03:19,200 --> 00:03:22,619
+ukształtować rozmowę kwalifikacyjną i nie przegapić niczego, i wybrać najlepszy zestaw pytań, aby zadać dany temat.
+
+53
+00:03:22,619 --> 00:03:26,215
+Aby nie być czymś takim, musisz upewnić się, że zawsze zadajesz wszystkie
+
+54
+00:03:26,215 --> 00:03:30,125
+te pytania w kolejności, a więc masz dane porównawcze lub coś takiego.
+
+55
+00:03:30,125 --> 00:03:35,899
+Tutaj znowu, możesz całkowicie pominąć to pytanie,
+
+56
+00:03:35,899 --> 00:03:40,197
+ale jakie pięć najważniejszych rzeczy
+
+57
+00:03:40,197 --> 00:03:45,175
+chciałbyś zrobić lepiej w tym roku z naprawami?
+
+58
+00:03:45,175 --> 00:03:48,632
+To znowu dochodzi do ich rodzaju napięcia, ich aspiracji,
+
+59
+00:03:48,632 --> 00:03:52,592
+napięcia między tym, jak się rzeczy mają, jak lubią być bez prowadzenia ich.
+
+60
+00:03:52,592 --> 00:03:56,654
+A jeśli jesteś zaskoczony, że nie słyszałeś jakiejś rzeczy, możesz zapytać,
+
+61
+00:03:56,654 --> 00:03:59,129
+dlaczego takiej i takiej rzeczy nie ma na twojej liście,
+
+62
+00:03:59,129 --> 00:04:02,771
+słyszałem to od innych tematów, czy to wiodące pytanie?
+
+63
+00:04:02,771 --> 00:04:04,653
+Tak, to bardzo wiodące, ale jest w porządku,
+
+64
+00:04:04,653 --> 00:04:06,692
+ponieważ jest na końcu przewodnika po wywiadzie.
+
+65
+00:04:06,692 --> 00:04:12,209
+Więc nie jest to stronnicze nic innego, słyszałeś już na ten temat, więc
+
+66
+00:04:12,209 --> 00:04:17,365
+oto kilka pomysłów na redagowanie i korzystanie z przewodnika po wywiadzie z prawdziwymi tematami.
+
+67
+00:04:17,365 --> 00:04:20,138
+Kolejną kwestią jest to, jak robisz notatki,
+
+68
+00:04:20,138 --> 00:04:21,792
+gdzie robisz to osobiście?
+
+69
+00:04:21,792 --> 00:04:24,716
+Lubię po prostu szybki typ, zrobię dużo literówek, a
+
+70
+00:04:24,716 --> 00:04:26,837
+potem posprzątam transkrypcję później.
+
+71
+00:04:26,837 --> 00:04:30,530
+Temat ostatecznie nie będzie miał nic przeciwko wpisaniu, w większości przypadków jest w porządku,
+
+72
+00:04:30,530 --> 00:04:32,591
+niektórzy ludzie nagrywają wywiady.
+
+73
+00:04:32,591 --> 00:04:36,144
+Uważam, że to, co dzieje się tam w praktyce, mimo że możesz wysyłać te
+
+74
+00:04:36,144 --> 00:04:40,116
+rzeczy głównie do zautomatyzowanych usług transkrypcji i dokonać ich transkrypcji.
+
+75
+00:04:40,116 --> 00:04:43,169
+Wydaje się, że nikt, z którym kiedykolwiek pracowałem, nigdy nie ma czasu, aby wrócić i
+
+76
+00:04:43,169 --> 00:04:45,164
+właściwie zrobić cokolwiek z tymi transkrypcjami.
+
+77
+00:04:45,164 --> 00:04:48,199
+Więc osobiście, Lubię go pisać, trochę bałaganu,
+
+78
+00:04:48,199 --> 00:04:50,326
+od razu je posprzątać, a
+
+79
+00:04:50,326 --> 00:04:54,250
+zwłaszcza oddzielić części, które moim zdaniem są naprawdę centralne w tamtym czasie.
+
+80
+00:04:54,250 --> 00:04:58,094
+Chociaż posiadanie dobrej dokładnej transkrypcji jest ważne, aby mieć przy sobie,
+
+81
+00:04:58,094 --> 00:05:02,067
+możesz do niego wrócić, gdy zmieni się twoje spojrzenie na to, co ważne.
+
+82
+00:05:02,067 --> 00:05:05,935
+Wreszcie, jeśli masz drugą osobę, która pójdzie z tobą i robi notatki,
+
+83
+00:05:05,935 --> 00:05:07,976
+to wspaniała rzecz, którą możesz zrobić.
+
+84
+00:05:07,976 --> 00:05:09,972
+Ale tam znowu, upewniłbym się, że zbiegam się z tą osobą,
+
+85
+00:05:09,972 --> 00:05:11,181
+upewnij się, że rozumiesz jej notatki.
+
+86
+00:05:11,181 --> 00:05:14,916
+Jeśli to ty, kto podejmie kolejne kroki, aby stworzyć osobowość,
+
+87
+00:05:14,916 --> 00:05:15,902
+zadania do wykonania.
+
+88
+00:05:15,902 --> 00:05:20,442
+W porządku, więc proszę, rozważ wyjście i rozmowę z niektórymi tematami,
+
+89
+00:05:20,442 --> 00:05:23,709
+Myślę, że będziesz zaskoczony w ciekawy sposób.
+
+90
+00:05:23,709 --> 00:05:28,121
+I bez względu, powodzenia w pracy nad tworzeniem lepszej osobowości,
+
+91
+00:05:28,121 --> 00:05:30,044
+i hipotezy pracy do wykonania.

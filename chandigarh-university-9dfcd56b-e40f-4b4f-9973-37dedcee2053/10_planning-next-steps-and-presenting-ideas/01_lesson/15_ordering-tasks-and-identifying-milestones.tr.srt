@@ -1,0 +1,427 @@
+1
+00:00:00,000 --> 00:00:03,270
+Tekrar hoşgeldin. Şimdiye kadar
+
+2
+00:00:03,270 --> 00:00:06,240
+proje planınıza görevler belirlediniz ve eklediniz.
+
+3
+00:00:07,950 --> 00:00:09,765
+İlgili proje belgelerinden,
+
+4
+00:00:09,765 --> 00:00:12,945
+çevrimiçi araştırmalardan ve proje ekibindeki diğer kişilerden bilgi topladınız.
+
+5
+00:00:12,945 --> 00:00:15,450
+Bu videoda,
+
+6
+00:00:15,450 --> 00:00:17,010
+görev listenizi nasıl sıralayacağınızı tartışacağım ve
+
+7
+00:00:17,010 --> 00:00:19,845
+kilometre taşlarını belirlemek için çeşitli teknikleri paylaşacağım.
+
+8
+00:00:19,845 --> 00:00:21,510
+Belki de
+
+9
+00:00:21,510 --> 00:00:23,400
+kendi başınıza birkaç kilometre taşı belirlediniz.
+
+10
+00:00:23,400 --> 00:00:26,160
+Bu teknikler, bu
+
+11
+00:00:26,160 --> 00:00:29,070
+videodan sonra etkinlik üzerinde çalışırken aklınızda bulundurmanız faydalı olacaktır. Gö@@
+
+12
+00:00:29,070 --> 00:00:32,055
+rev listenizi sıralamakla başlayalım.
+
+13
+00:00:32,055 --> 00:00:35,939
+Şimdiye kadar, uzun bir proje görevleri listesine sahip olmalısınız.
+
+14
+00:00:35,939 --> 00:00:37,485
+Listeyi tamamlamak için şu ana
+
+15
+00:00:37,485 --> 00:00:39,430
+kadar sahip olduklarınızı gözden geçirin.
+
+16
+00:00:39,430 --> 00:00:42,080
+Daha
+
+17
+00:00:42,080 --> 00:00:44,840
+küçük alt görevlere ayrılabilecek kalan daha büyük görevleri kontrol edin
+
+18
+00:00:44,840 --> 00:00:47,275
+ve bu görevleri listenize ekleyin.
+
+19
+00:00:47,275 --> 00:00:48,770
+Proje
+
+20
+00:00:48,770 --> 00:00:52,025
+planınızda gerekli tüm proje görevlerini listelediğinizi düşündüğ
+
+21
+00:00:52,025 --> 00:00:53,780
+ünüzde, bir sonraki adım
+
+22
+00:00:53,780 --> 00:00:56,675
+görevleri tamamlanması gereken sıraya göre düzenlemektir.
+
+23
+00:00:56,675 --> 00:00:59,510
+Uygun görev sırasını belirlemek,
+
+24
+00:00:59,510 --> 00:01:02,420
+her görev için başlangıç ve bitiş tarihleri atamanıza yardımcı olacaktır.
+
+25
+00:01:02,420 --> 00:01:05,060
+Önceliği belirlerken,
+
+26
+00:01:05,060 --> 00:01:07,625
+önce temel işlem sırasını göz önünde bulundurun.
+
+27
+00:01:07,625 --> 00:01:11,825
+Başka bir deyişle, doğal görev sırası nedir?
+
+28
+00:01:11,825 --> 00:01:15,050
+Herhangi bir bağımlılık veya önkoşul var mı?
+
+29
+00:01:15,050 --> 00:01:17,900
+Örneğin, personeli
+
+30
+00:01:17,900 --> 00:01:21,200
+tabletleri yüklenmeden ve test edilmeden önce nasıl kullanacakları konusunda eğitemezsiniz. Görevleri
+
+31
+00:01:21,200 --> 00:01:23,405
+sıralamanıza yardımcı olmak
+
+32
+00:01:23,405 --> 00:01:25,910
+için, bir göreve sahip olan
+
+33
+00:01:28,685 --> 00:01:30,710
+her kişinin bağımlılıklarını veya ön koşullarını ortaya çıkarmak için ekibinizle görüşebilirsiniz.
+
+34
+00:01:30,710 --> 00:01:32,720
+Her kişiye işlerine
+
+35
+00:01:32,720 --> 00:01:35,195
+başlamadan önce ne olması gerektiğini sorabilirsiniz.
+
+36
+00:01:35,195 --> 00:01:37,310
+Benzer şekilde,
+
+37
+00:01:37,310 --> 00:01:38,840
+internette “
+
+38
+00:01:38,840 --> 00:01:43,075
+yeni donanım başlatmak için ön koşullar” gibi terimlerle bilgi arayabilirsiniz.
+
+39
+00:01:43,075 --> 00:01:45,560
+Sırayı düşündükten sonra,
+
+40
+00:01:45,560 --> 00:01:48,890
+proje planınızdaki görevleri bunu yansıtacak şekilde ayarlayın.
+
+41
+00:01:48,890 --> 00:01:51,560
+Bunu yapmak için,
+
+42
+00:01:51,560 --> 00:01:55,175
+görevlerinizin sırasını ayarlamak için elektronik tablo satırlarını yeniden düzenlemeniz yeterlidir.
+
+43
+00:01:55,175 --> 00:01:57,440
+Örneğin, menü tabletlerinin
+
+44
+00:01:57,440 --> 00:01:59,840
+farklı modellerini araştırma görevinin, menü tableti
+
+45
+00:02:02,240 --> 00:02:04,900
+tedarikçisi ile bir sözleşme imzalanma görevinden önce gerçekleşmesi gerekir.
+
+46
+00:02:04,900 --> 00:02:06,600
+Mantıklı, değil mi?
+
+47
+00:02:06,600 --> 00:02:09,170
+Muhtemelen
+
+48
+00:02:10,820 --> 00:02:12,860
+olası her seçeneği araştırmadan önce tedarikçi ile bir sözleşme imzalamak istemezsiniz.
+
+49
+00:02:12,860 --> 00:02:14,690
+Görevleriniz düzene girdikten sonra,
+
+50
+00:02:14,690 --> 00:02:17,135
+kilometre taşlarını belirlemeye başlayacaksınız.
+
+51
+00:02:17,135 --> 00:02:19,640
+Kilometre taşlarının
+
+52
+00:02:19,640 --> 00:02:22,685
+proje programı içinde ilerlemeyi gösteren önemli noktalar olduğunu unutmayın.
+
+53
+00:02:22,685 --> 00:02:25,640
+Kilometre taşları genellikle projenin teslim
+
+54
+00:02:25,640 --> 00:02:28,565
+edilmesinin veya aşamasının tamamlanmasını ifade eder.
+
+55
+00:02:28,565 --> 00:02:32,074
+Görev listenizdeki kilometre taşlarını belirlemek için,
+
+56
+00:02:32,074 --> 00:02:34,820
+proje planında sizin
+
+57
+00:02:34,820 --> 00:02:37,935
+ve ekibinizin şimdiye kadar tamamlanan işi değerlendirebileceği noktaları belirleyin.
+
+58
+00:02:37,935 --> 00:02:39,910
+Örneğin,
+
+59
+00:02:39,910 --> 00:02:43,270
+menü tablet kurulumuyla ilgili birden fazla görev varsa,
+
+60
+00:02:43,270 --> 00:02:44,620
+bir kilometre taşı tab
+
+61
+00:02:46,330 --> 00:02:48,565
+letin sipariş etme yeteneklerinin ilk dahili test çalışması olabilir.
+
+62
+00:02:48,565 --> 00:02:50,920
+Bu tür kilometre taşları, daha
+
+63
+00:02:50,920 --> 00:02:53,815
+önce listelediğiniz bazı çıktılarla aynı olabilir. Kilometre taş@@
+
+64
+00:02:53,815 --> 00:02:57,040
+larını belirlemenin bir başka yolu,
+
+65
+00:02:57,040 --> 00:02:58,960
+paydaşlarınızın
+
+66
+00:02:58,960 --> 00:03:00,895
+özel ilgi duyduğu önemli görevleri belirlemektir.
+
+67
+00:03:00,895 --> 00:03:03,370
+Bunu yapmak için, paydaş
+
+68
+00:03:03,370 --> 00:03:05,560
+larla önceki görüşmelerdeki notlarınızı gözden geçirin
+
+69
+00:03:05,560 --> 00:03:08,335
+ve paydaşların
+
+70
+00:03:08,335 --> 00:03:09,775
+daha fazla bilgi edinmek istediği
+
+71
+00:03:09,775 --> 00:03:12,085
+veya tamamlandığında gözden geçirmek istedikleri görevleri belirleyin.
+
+72
+00:03:12,085 --> 00:03:14,470
+Paydaşınız, projedeki belirli bir göreve
+
+73
+00:03:14,470 --> 00:03:16,720
+veya noktaya büyük ilgi duyuyorsa,
+
+74
+00:03:16,720 --> 00:03:19,029
+bu görevi bir kilometre taşı olarak etiketleyin.
+
+75
+00:03:19,029 --> 00:03:21,160
+Örneğin, Sos
+
+76
+00:03:21,160 --> 00:03:23,360
+ve Kaşık paydaşlarından biri, bu
+
+77
+00:03:25,190 --> 00:03:28,705
+karar bütçeyi etkileyeceğinden bir tablet tedarikçisinin ne zaman seçildiğini bilmek isteyebilir.
+
+78
+00:03:28,705 --> 00:03:30,695
+Listenizi incelerken,
+
+79
+00:03:33,020 --> 00:03:34,460
+yüksek risk taşıyan veya bir
+
+80
+00:03:34,460 --> 00:03:37,145
+aşamanın veya büyük görevin tamamlandığını işaret eden görevleri de belirlemelisiniz.
+
+81
+00:03:37,145 --> 00:03:40,400
+Bu görevler genellikle kilometre taşları olarak kabul edilir,
+
+82
+00:03:40,400 --> 00:03:41,810
+çünkü
+
+83
+00:03:41,810 --> 00:03:43,820
+projenin genel ilerlemesi üzerinde büyük bir etkiye sahiptirler.
+
+84
+00:03:43,820 --> 00:03:47,270
+Örneğin,
+
+85
+00:03:47,270 --> 00:03:49,505
+menü tabletinin sipariş yeteneklerinin ilk başarılı test çalışması bir kilometre
+
+86
+00:03:49,505 --> 00:03:51,715
+taşı olarak kabul edilebilir.
+
+87
+00:03:51,715 --> 00:03:53,490
+İnanılmaz bir iş.
+
+88
+00:03:53,490 --> 00:03:56,150
+Gözden geçirelim.
+
+89
+00:03:56,150 --> 00:03:58,790
+Proje planınızda gerekli tüm görevleri listeledikten
+
+90
+00:03:58,790 --> 00:04:00,800
+sonra, görevleri
+
+91
+00:04:00,800 --> 00:04:03,515
+ekibinizin tamamlaması gereken sırayla yeniden düzenlemeniz gerekir.
+
+92
+00:04:03,515 --> 00:04:06,590
+Görevlerin doğal sırasını ve
+
+93
+00:04:08,120 --> 00:04:11,255
+her görev için bağımlılıkları veya ön koşulları dikkate almak da önemlidir.
+
+94
+00:04:11,255 --> 00:04:13,130
+Görevleriniz düzene girdikten sonra,
+
+95
+00:04:13,130 --> 00:04:15,515
+kilometre taşlarını belirlemeniz gerekir.
+
+96
+00:04:15,515 --> 00:04:19,250
+Kilometre taşlarını belirler
+
+97
+00:04:19,250 --> 00:04:21,110
+ken, proje planında şu ana
+
+98
+00:04:21,110 --> 00:04:23,595
+kadar tamamlanan işi değerlendirebileceğiniz,
+
+99
+00:04:25,340 --> 00:04:27,695
+paydaşların özel ilgi duyduğu görevleri belirleyebileceğiniz
+
+100
+00:04:27,695 --> 00:04:30,680
+ve yüksek risk taşıyan veya bir
+
+101
+00:04:30,680 --> 00:04:33,970
+aşamanın veya büyük görevin tamamlandığını işaret eden görevleri belirleyebileceğiniz noktaları belirlemek çok önemlidir.
+
+102
+00:04:33,970 --> 00:04:37,545
+Tamam, proje planına geri dönmeye hazır mısın?
+
+103
+00:04:37,545 --> 00:04:39,170
+Proje
+
+104
+00:04:39,170 --> 00:04:41,570
+görevleri listenizi yeniden sıralamak
+
+105
+00:04:41,570 --> 00:04:44,185
+ve proje kilometre taşlarınızı belirlemek için bir sonraki etkinliğe gidin.
+
+106
+00:04:44,185 --> 00:04:47,090
+Sonra,
+
+107
+00:04:47,090 --> 00:04:50,670
+her göreve zaman tahminleri eklemeye yönlendireceğim bir sonraki videoda benimle buluşun.

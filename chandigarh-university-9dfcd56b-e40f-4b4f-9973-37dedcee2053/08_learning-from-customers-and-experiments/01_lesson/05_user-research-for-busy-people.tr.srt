@@ -1,0 +1,487 @@
+1
+00:00:04,627 --> 00:00:09,560
+Hem çevik bir ekiple çalışmanız için kaliteli bir bağlantı noktası sağlamak olarak iyi kullanıcı hikayelerinin öneminden bahsettik.
+
+2
+00:00:09,560 --> 00:00:14,134
+Ve bunu söylemek için bir tür sinyal olarak, gerçekten gidip bir
+
+3
+00:00:14,134 --> 00:00:18,134
+şeyler inşa edecek kadar bilginiz olmadığında ve yapmanız gereken şey,
+
+4
+00:00:18,134 --> 00:00:21,789
+kullanıcılarınız hakkında biraz keşif yapmak ve gitmek için biraz zaman harcamaktır..
+
+5
+00:00:21,789 --> 00:00:24,141
+Ve özellikle nasıl olduğu hakkında konuştuk,
+
+6
+00:00:24,141 --> 00:00:28,220
+her kullanıcı hikayesi bir kişiye ve yapılacak bir işe geri dönmelidir.
+
+7
+00:00:28,220 --> 00:00:32,775
+Her biri, teklifimiz
+
+8
+00:00:32,775 --> 00:00:34,492
+ve yapılacak
+
+9
+00:00:34,492 --> 00:00:38,610
+işlerinden biriyle olan tekliflerimiz nedeniyle müşteri için önemli olduğunu bildiğimiz bu test edilebilir ödüle sahip olmalıdır.
+
+10
+00:00:38,610 --> 00:00:39,915
+Sorun değil, değil mi?
+
+11
+00:00:39,915 --> 00:00:40,731
+Sadece git ve bunu yap.
+
+12
+00:00:40,731 --> 00:00:43,941
+Çoğumuz, tek kişilik bir girişim olsak veya
+
+13
+00:00:43,941 --> 00:00:48,640
+100.000 kişilik bir şirkette çalışsak bile, araştırma yapmak için zaman bulmanın her zaman zor olduğunu anlıyoruz.
+
+14
+00:00:48,640 --> 00:00:53,131
+Örneğin, paydaşlarınızdan bunun gibi şeyler duyacaksınız.
+
+15
+00:00:53,131 --> 00:00:55,930
+Harika olurduk ama şu an vaktimiz yok.
+
+16
+00:00:55,930 --> 00:01:00,714
+Sanırım zaten biraz küçük resim aldık ve bazı karakterler yaptık.
+
+17
+00:01:00,714 --> 00:01:02,338
+Sadece bu işi halletmeliyiz. Bunun
+
+18
+00:01:02,338 --> 00:01:05,372
+dışında bir bilim projesi yapmak istemiyoruz.
+
+19
+00:01:05,372 --> 00:01:08,936
+Ve bunların arkasında tamamen meşru bir duygu var.
+
+20
+00:01:08,936 --> 00:01:13,666
+Muhtemelen ekonomik olarak çok
+
+21
+00:01:13,666 --> 00:01:18,059
+alakalı olmayan, iyi yapılmayan, belki de büyük bir araştırmaydı araştırmalarla ilgili kötü deneyimler yaşadılar.
+
+22
+00:01:18,059 --> 00:01:22,182
+Ve biraz utangaçlar, muhtemelen bulma eğiliminde olacağınız şey.
+
+23
+00:01:22,182 --> 00:01:26,087
+Yine de, istatistikler bizim lehimize değil, eğer çok fazla
+
+24
+00:01:26,087 --> 00:01:30,090
+israfın gerçekleştiğine inanırsak, kullanıcı hakkında yeterince şey bilmiyoruz.
+
+25
+00:01:30,090 --> 00:01:34,610
+Bu nedenle, bu fikre abone olduğumuzu varsayarsak,
+
+26
+00:01:38,855 --> 00:01:42,500
+geometrik olarak daha fazla zaman ve para harcamadan önce, yazılımda inşa etmeden önce kullanıcı için önemli bir şeyin önemli olduğunu bildiğimizden emin olmak için yeterli iş yapmamız gerektiğini varsayarsak.
+
+27
+00:01:42,500 --> 00:01:47,478
+Peki,
+
+28
+00:01:47,478 --> 00:01:49,659
+sürekli tasarım içinde bu araştırma yöntemleri hakkında biraz daha konuşalım.
+
+29
+00:01:49,659 --> 00:01:54,542
+Konuştuk, üç temel konu var, gerçekten şu ana
+
+30
+00:01:54,542 --> 00:01:58,529
+kadar konuştuğumuz şey ve bu özel kursa odaklandığımız şey bu,
+
+31
+00:01:58,529 --> 00:02:02,856
+nasıl dışarı çıktığımız ve bir konunun olduğu yerde konu görüşmeleri yaptığımız sorusu,
+
+32
+00:02:02,856 --> 00:02:06,340
+bu konu röportajlarını tarıyoruz ve yapıyoruz.
+
+33
+00:02:06,340 --> 00:02:07,880
+Örneğin onlara sorduk,
+
+34
+00:02:07,880 --> 00:02:12,010
+bu HVAC onarımlarını tamamlamanın en zor üç yanı nedir?
+
+35
+00:02:12,010 --> 00:02:13,970
+Başka bir şey söylemiyoruz, onlara söylemiyoruz.
+
+36
+00:02:13,970 --> 00:02:16,679
+Onlara mutlaka bir yazılım parçası üzerinde çalıştığımızı
+
+37
+00:02:16,679 --> 00:02:19,191
+söylemeyiz ve duyduklarımızı görürüz, öğrendiğiniz enstrüman budur.
+
+38
+00:02:19,191 --> 00:02:22,911
+Bunun için kullandığımız enstrüman bu ve bu konuda büyük bir anlaşma yapmıyorsunuz.
+
+39
+00:02:22,911 --> 00:02:24,631
+Öğleden sonra alabilirsin, bir gün alabilirsin.
+
+40
+00:02:24,631 --> 00:02:27,024
+Bir haftalık sprint olmak zorunda değil.
+
+41
+00:02:27,024 --> 00:02:29,501
+Ve bunu bir hipotez olarak ele almalısınız.
+
+42
+00:02:29,501 --> 00:02:33,230
+Bir kişilik yarattığın gibi değil ve bir çimento temeli atmak gibi.
+
+43
+00:02:33,230 --> 00:02:36,667
+O sırada sahip olduğunuz soruları cevaplayan bir varlıktır.
+
+44
+00:02:36,667 --> 00:02:41,019
+Ve bu
+
+45
+00:02:41,019 --> 00:02:44,091
+araştırmanın ve
+
+46
+00:02:44,091 --> 00:02:48,451
+yarattığınız kişilerin şu anda sahip olduğunuz soruları cevaplamadığı ve sorun olmadığı bir durumla karşılaşmanız tamamen normal ve mükemmel bir şekilde tahmin edilebilir.
+
+47
+00:02:48,451 --> 00:02:50,680
+Bu sadece gidip onları yenilemen gerektiğine dair bir işaret.
+
+48
+00:02:50,680 --> 00:02:54,186
+Şimdi sahip olmanız gerektiğini bildiğiniz cevapları alın.
+
+49
+00:02:54,186 --> 00:02:58,072
+Burada, söylediğimiz talep hipotezini hızlıca özetleyeceğiz,
+
+50
+00:02:58,072 --> 00:03:00,540
+kişiliğin bunu istediğine dair kanıtımız var mı?
+
+51
+00:03:00,540 --> 00:03:03,980
+Bunu yapmak için MVP"leri ve yalın başlangıç araçlarını nasıl kullanırız?.
+
+52
+00:03:03,980 --> 00:03:06,567
+Bu, bir sonraki kursta
+
+53
+00:03:06,567 --> 00:03:10,598
+uzmanlık hipotezi odaklı gelişimin yanı sıra
+
+54
+00:03:10,598 --> 00:03:12,778
+bundan sonraki kursta çevik analitikte çok daha fazla zaman harcayacağımız bir şey.
+
+55
+00:03:12,778 --> 00:03:16,636
+Ancak esasen yaptığımız şey,
+
+56
+00:03:16,636 --> 00:03:18,318
+kullanıcıya bir seçenek verildiği ve bu
+
+57
+00:03:18,318 --> 00:03:22,396
+teklifle ilgilendiklerini seçtikleri deneyler oluşturmaktır.
+
+58
+00:03:22,396 --> 00:03:25,182
+Size bir örnek ve bunun bir karşı örneğini bir saniye içinde göstereceğim.
+
+59
+00:03:25,182 --> 00:03:29,803
+Ve son olarak, tek
+
+60
+00:03:29,803 --> 00:03:34,370
+denekli kullanılabilirlik testleri yaptığımız bu kullanılabilirlik hipotezine sahibiz, doğru sorun hakkında endişelenmiyoruz.
+
+61
+00:03:34,370 --> 00:03:35,890
+Talep konusunda endişeli değiliz.
+
+62
+00:03:35,890 --> 00:03:39,211
+Özellikle şu soruyu cevaplamaya odaklandık:,
+
+63
+00:03:39,211 --> 00:03:40,973
+kullanıcı bu yazılımı kullanabilir mi.
+
+64
+00:03:40,973 --> 00:03:44,753
+Tüm bunlar uzmanlık boyunca,
+
+65
+00:03:44,753 --> 00:03:48,473
+bir öğleden sonra nasıl yapılacağını öğreneceksiniz ve sahip olduğunuz
+
+66
+00:03:48,473 --> 00:03:51,806
+soruları cevaplamak için yeterli araştırma yapabileceğiniz ve yeterince araştırma yapabileceğiniz yeterince pratik yapabilirsiniz.
+
+67
+00:03:51,806 --> 00:03:54,767
+Ve umarım bu alışkanlıkla rahat edersiniz ve
+
+68
+00:03:54,767 --> 00:03:59,479
+iyi tasarım araştırması ve iyi müşteri keşfi,
+
+69
+00:03:59,479 --> 00:04:03,810
+ortaya çıkabilecek olası herhangi bir soruyu karşılayan bir şey değildir.
+
+70
+00:04:07,608 --> 00:04:08,140
+Şu anda sizin için önemli olan soruları cevaplamak için yeterli araştırma olan bir şey.
+
+71
+00:04:08,140 --> 00:04:11,040
+Daha fazlası çok fazla, daha azı çok az.
+
+72
+00:04:11,040 --> 00:04:15,483
+İşte gerçekten ilginç bir hikaye, Phillips"in inandığım bir odak grubu
+
+73
+00:04:15,483 --> 00:04:19,591
+vardı, gençlerin olduğu ve yeni boombox tasarımlarına baktığınız yer.
+
+74
+00:04:19,591 --> 00:04:23,217
+Ve sormayı düşündükleri yeni sarı bir tane vardı, Hey,
+
+75
+00:04:23,217 --> 00:04:25,340
+bu sarı olanı beğendin mi?
+
+76
+00:04:25,340 --> 00:04:28,285
+Ve hepsi elbette evet dedi, kulağa harika geliyor.
+
+77
+00:04:28,285 --> 00:04:31,289
+Buna katıldığım için şimdi 30 dolarımı
+
+78
+00:04:31,289 --> 00:04:35,306
+alacağım ve bugünlerde televizyonda gençlerin izlediği her şeyi izlemek için eve gideceğim.
+
+79
+00:04:35,306 --> 00:04:38,974
+Yine de buldukları şey, onlara bir boombox da teklif etmeleriydi.,
+
+80
+00:04:38,974 --> 00:04:42,951
+aslında çıkarken bir tane alabilirlerdi, biraz ilginç ve ne olduğunu biliyorsun?
+
+81
+00:04:44,340 --> 00:04:45,890
+Hepsi kara boombox'ı aldı.
+
+82
+00:04:45,890 --> 00:04:47,215
+Yani, neden bu?
+
+83
+00:04:47,215 --> 00:04:50,131
+Onlar mıydı, neden bu moderatöre yalan söylediler?
+
+84
+00:04:50,131 --> 00:04:55,723
+Bu farklı araştırma yöntemlerine baktığımızda, burada yaptıklarımız ile
+
+85
+00:04:55,723 --> 00:05:00,250
+burada yaptıklarımız arasında bir fark olmasının nedeni budur.
+
+86
+00:05:00,250 --> 00:05:04,040
+Sadece gidip konu röportajlarını yapsaydık ve konuyu sorabilirsek,
+
+87
+00:05:04,040 --> 00:05:07,830
+şimdi sorunlarınızı anladığımıza göre, bunlardan birini satın alıp
+
+88
+00:05:07,830 --> 00:05:09,054
+güvenilir bir cevap almak ister miydiniz?
+
+89
+00:05:09,054 --> 00:05:12,230
+Bu çok daha iyi olurdu, gerçekten olurdu, ama bunu yapamayız.
+
+90
+00:05:12,230 --> 00:05:17,780
+Ve bu tür sarı boombox hikayesi bize bunları neden yapmamız gerektiğini gösteriyor.
+
+91
+00:05:17,780 --> 00:05:22,717
+Ve bu yüzden, talep hipotezinizi
+
+92
+00:05:22,717 --> 00:05:26,073
+konu görüşmeleriyle şu anda öğrendiğiniz materyalden farklı olarak düşünürdüm.
+
+93
+00:05:26,073 --> 00:05:27,932
+Daha sonra, kurs buna odaklanacak.
+
+94
+00:05:27,932 --> 00:05:32,223
+Ama bir yol şudur ki, bu talep hipotezini her zaman böyle çerçevelemek isteriz,
+
+95
+00:05:32,223 --> 00:05:36,271
+kişi için bir şey yaparsak, o zaman belirli bir şekilde cevap verirler.
+
+96
+00:05:36,271 --> 00:05:39,570
+Ve onlara sormak yerine, bunu varsayımsal olarak ister miydin?
+
+97
+00:05:39,570 --> 00:05:42,001
+Onlara gerçek bir seçim sunmalıyız ve
+
+98
+00:05:42,001 --> 00:05:44,564
+bu, bir Google AdWords koymak ve
+
+99
+00:05:44,564 --> 00:05:48,131
+internetteki birinin onu tıklayıp tıklamadığını görmek anlamına gelebilir.
+
+100
+00:05:48,131 --> 00:05:50,813
+Kurumsal bağlamda şunu söylemek anlamına gelebilir:, hey, iyi,
+
+101
+00:05:50,813 --> 00:05:54,180
+bunun gerçekten önemli olduğunu düşünüyorsanız,
+
+102
+00:05:54,180 --> 00:05:55,810
+bir grup lisans veya başka bir şey için ön ödeme hakkında ne düşünüyorsunuz?
+
+103
+00:05:55,810 --> 00:05:59,762
+Ancak elbette sonunda kaynaklarında bunun hakkında daha fazla şey öğreneceğiz, ancak
+
+104
+00:05:59,762 --> 00:06:04,025
+bu, yaptığımız işten farklı konularla konuştuğumuz yerde
+
+105
+00:06:04,025 --> 00:06:05,654
+yaptığımız işten farklı.
+
+106
+00:06:07,191 --> 00:06:10,340
+Uzmanlığın ilerleyen bölümlerinde de öğreneceğiniz kullanılabilirlik testi yapıyoruz.
+
+107
+00:06:14,483 --> 00:06:17,905
+Yani önemli nokta, araştırmanıza nasıl odaklanacağınızı öğrenin ve
+
+108
+00:06:17,905 --> 00:06:21,807
+sahip olduğunuz soruları cevaplayın, kabul edin, daha önce biraz araştırma yapmış olmanız,
+
+109
+00:06:21,807 --> 00:06:22,728
+bunun sahip olacağınız tüm soruları cevaplayacağı anlamına gelmez ve bu normaldir..
+
+110
+00:06:22,728 --> 00:06:24,510
+Ve bunu yapmak için zaman ayırmaya çalışın.
+
+111
+00:06:24,510 --> 00:06:27,483
+Özellikle bunu yapmak için daha fazla
+
+112
+00:06:27,483 --> 00:06:29,538
+pratik yaptığınızda, çok fazla zaman olması gerekmez.
+
+113
+00:06:29,538 --> 00:06:32,057
+Ve tabii ki birkaç kaynak, eğer istersen,
+
+114
+00:06:32,057 --> 00:06:34,476
+şimdi bunun hakkında daha fazla bilgi edinmek istiyorum ve sorun değil.
+
+115
+00:06:34,476 --> 00:06:39,192
+Bir,
+
+116
+00:06:39,192 --> 00:06:40,430
+Erika Hall adında bir kadının Just Enough Research adlı konuşmasının bağlantısını burada görebilirsiniz..
+
+117
+00:06:40,430 --> 00:06:43,600
+Bu mükemmel bir konuşma, esasen bu konu hakkında.
+
+118
+00:06:43,600 --> 00:06:47,315
+Ve sonra ikinci bağlantı
+
+119
+00:06:47,315 --> 00:06:48,041
+yayınladığım müşteri keşif el kitabına.
+
+120
+00:06:48,041 --> 00:06:51,600
+Bir tür hile hilesi olan, bu
+
+121
+00:06:51,600 --> 00:06:55,442
+sürekli tasarım
+
+122
+00:06:55,442 --> 00:06:57,861
+sürecinde nerede olduğunuza ve şu anda hangi sorularınız olduğuna bağlı olarak, bu üç farklı soruşturma türünün nasıl yapılacağına dair bir dizi yemek kitabı.

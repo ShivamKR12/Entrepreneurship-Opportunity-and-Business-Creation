@@ -1,0 +1,259 @@
+1
+00:00:01,140 --> 00:00:02,440
+Hallo nochmal.
+
+2
+00:00:02,440 --> 00:00:06,880
+Zuvor haben wir erklärt, warum es wichtig ist, mehrere Ideen zu prüfen, bevor Sie
+
+3
+00:00:06,880 --> 00:00:08,840
+sich für eine Lösung entscheiden.
+
+4
+00:00:08,840 --> 00:00:12,940
+Die Nutzung von Erkenntnissen aus Wettbewerbsprüfungen ist eine Möglichkeit, Ideen zu entwickeln.
+
+5
+00:00:12,940 --> 00:00:18,006
+Lassen Sie uns nun einen anderen Weg untersuchen, um den Ideenfindungsprozess anzugehen, bekannt als
+
+6
+00:00:18,006 --> 00:00:19,550
+„Wie könnten wir?“ trainieren.
+
+7
+00:00:19,550 --> 00:00:24,453
+How Might We ist eine Design-Thinking-Aktivität, mit der Probleme in
+
+8
+00:00:24,453 --> 00:00:28,840
+Gestaltungsmöglichkeiten umgewandelt werden. Lassen Sie uns das aufschlüsseln.
+
+9
+00:00:28,840 --> 00:00:31,689
+Das Wort „wie“ ermutigt uns, eine Reihe von
+
+10
+00:00:31,689 --> 00:00:37,240
+Ideen zu erforschen, anstatt mit nur einer Idee für die Lösung weiterzumachen.
+
+11
+00:00:37,240 --> 00:00:41,040
+Das Wort „wie“ deutet darauf hin, dass wir noch keine Antwort haben.
+
+12
+00:00:41,040 --> 00:00:45,764
+Das Wort „könnte“ betont, dass unsere Ideen mögliche Lösungen sind,
+
+13
+00:00:45,764 --> 00:00:48,140
+nicht die einzige Lösung.
+
+14
+00:00:48,140 --> 00:00:51,796
+Schließlich deutet das Wort „wir“ auf eine Zusammenarbeit hin.
+
+15
+00:00:51,796 --> 00:00:54,651
+Um Ideen zu entwickeln, ist Teamwork gefragt.
+
+16
+00:00:55,740 --> 00:00:58,240
+Denken Sie an unser Beispiel von vorhin zurück.
+
+17
+00:00:58,240 --> 00:01:03,030
+Olivia ist eine Mutter, die eine Möglichkeit braucht, mit ihrem 2-jährigen Luca Fahrrad zu fahren, weil
+
+18
+00:01:03,030 --> 00:01:05,040
+er nicht sein eigenes Fahrrad fahren kann.
+
+19
+00:01:05,040 --> 00:01:09,040
+Wir haben uns viele mögliche Lösungen für Olivias Bedürfnisse ausgedacht.
+
+20
+00:01:09,040 --> 00:01:14,440
+Lassen Sie uns versuchen, mithilfe der How Might We-Übung weitere Ideen zu entwickeln.
+
+21
+00:01:14,440 --> 00:01:20,240
+Wie könnten wir zum Beispiel einen Sitz entwerfen, damit ein Kind mit einem Erwachsenen Fahrrad fahren kann?
+
+22
+00:01:20,240 --> 00:01:22,940
+Nun, das ist eine ziemlich weit gefasste Frage.
+
+23
+00:01:22,940 --> 00:01:23,770
+Was ist mit:
+
+24
+00:01:23,770 --> 00:01:29,567
+Wie könnten wir einen sicheren, nach vorne gerichteten Sitz entwerfen, der am Fahrrad eines Erwachsenen befestigt wird,
+
+25
+00:01:29,567 --> 00:01:35,340
+sodass ein Kind wählen kann, ob es fahren oder schlafen möchte, während ein Erwachsener auf einem Bergweg fährt?
+
+26
+00:01:35,340 --> 00:01:37,740
+Okay, das ist zu spezifisch.
+
+27
+00:01:37,740 --> 00:01:39,240
+Versuche das stattdessen.
+
+28
+00:01:39,240 --> 00:01:42,572
+Wie könnten wir einen sicheren und bequemen Sitz entwerfen,
+
+29
+00:01:42,572 --> 00:01:45,740
+damit ein Kind mit einem Erwachsenen Fahrrad fahren kann?
+
+30
+00:01:45,740 --> 00:01:49,346
+Die Formulierung dieser letzten Frage ist das, wonach wir
+
+31
+00:01:49,346 --> 00:01:51,740
+bei einem Wie könnten wir trainieren suchen.
+
+32
+00:01:51,740 --> 00:01:55,602
+Die Frage sollte spezifisch sein und die Bedürfnisse des Nutzer beschreiben, aber
+
+33
+00:01:55,602 --> 00:01:59,030
+beim Endprodukt noch Raum für Innovationen bieten.
+
+34
+00:01:59,030 --> 00:02:02,650
+Dies bedeutet, dass die Frage breit genug ist, um Raum für Lösungen zu lassen
+
+35
+00:02:02,650 --> 00:02:04,090
+, die möglicherweise noch nicht offensichtlich sind.
+
+36
+00:02:05,090 --> 00:02:09,560
+Wie wir wissen, wollen wir während der Ideenfindung viele Ideen entwickeln.
+
+37
+00:02:09,560 --> 00:02:11,233
+Für diese Übung
+
+38
+00:02:11,233 --> 00:02:14,897
+wollen wir uns also viele „Wie könnten wir“ -Fragen stellen, nicht nur eine.
+
+39
+00:02:15,897 --> 00:02:19,883
+Es kann schwierig sein, Fragen zu stellen, wie wir könnten.
+
+40
+00:02:19,883 --> 00:02:24,824
+Um Ihnen zu helfen, skizziert die Design School der Stanford University eine Reihe von Möglichkeiten, wie Sie „
+
+41
+00:02:24,824 --> 00:02:27,020
+How Might We“ -Sätze erstellen können.
+
+42
+00:02:27,020 --> 00:02:30,440
+Einige von ihnen beinhalten: Amp up the Good.
+
+43
+00:02:30,440 --> 00:02:34,932
+Wie können wir zum Beispiel ein Reiseerlebnis schaffen, das Eltern und
+
+44
+00:02:34,932 --> 00:02:37,510
+Kind gemeinsam genießen können?
+
+45
+00:02:37,510 --> 00:02:39,340
+Erkunden Sie das Gegenteil.
+
+46
+00:02:39,340 --> 00:02:43,216
+Wie könnten wir ein Fahrrad entwerfen, mit dem ein 2-Jähriger mit einem Erwachsenen fahren kann, anstatt wie in
+
+47
+00:02:43,216 --> 00:02:48,120
+unserer ursprünglichen Vorstellung von einem Erwachsenen, der mit einem 2-Jährigen Fahrrad fahren möchte?
+
+48
+00:02:48,120 --> 00:02:50,040
+Änderung einen Status Quo.
+
+49
+00:02:50,040 --> 00:02:55,028
+Wie könnten wir die öffentlichen Verkehrsmittel in Olivias Heimatstadt verbessern
+
+50
+00:02:55,028 --> 00:03:00,640
+, damit sie andere Möglichkeiten als das Radfahren hat? Und zerbrich die Sichtweise in Stücke.
+
+51
+00:03:00,640 --> 00:03:03,350
+Wie können wir es einem 2-Jährigen auf dem Fahrrad bequem machen?
+
+52
+00:03:03,350 --> 00:03:07,540
+Wie können wir leicht von Punkt A nach Punkt B reisen?
+
+53
+00:03:07,540 --> 00:03:12,000
+Es gibt auch mehr Möglichkeiten, das in den Kurslektüren behandelte Problem neu zu formulieren.
+
+54
+00:03:12,000 --> 00:03:14,000
+Ich frage: „Wie könnten wir?“ Fragen
+
+55
+00:03:14,000 --> 00:03:17,750
+sind nur eine Möglichkeit, ein Designproblem zu entwickeln und anzugehen.
+
+56
+00:03:17,750 --> 00:03:20,786
+Es könnte für Sie und Ihr Team unglaublich hilfreich sein,
+
+57
+00:03:20,786 --> 00:03:24,440
+oder Sie finden vielleicht eine andere Übung, die besser funktioniert. Wie
+
+58
+00:03:24,440 --> 00:03:29,419
+auch immer, wenn Sie die Bedürfnisse des Benutzers als Frage umformulieren, können Sie Ihre Benutzer
+
+59
+00:03:29,419 --> 00:03:31,040
+und ihre Bedürfnisse auf eine neue Art und Weise betrachten.
+
+60
+00:03:32,040 --> 00:03:34,990
+Als Nächstes sprechen wir über einen weiteren Ideenfindungsprozess: das
+
+61
+00:03:34,990 --> 00:03:36,140
+Skizzieren.
+
+62
+00:03:36,140 --> 00:03:38,600
+Skizzieren ist genau das, wonach es sich anhört:
+
+63
+00:03:38,600 --> 00:03:42,362
+Ihre möglichen Lösungen für das Designproblem zu zeichnen. In Kürze
+
+64
+00:03:42,362 --> 00:03:46,870
+werden wir uns mit einer beliebten und nützlichen Methode zum Skizzieren befassen, die Crazy Eights heißt.
+
+65
+00:03:46,870 --> 00:03:47,761
+Freue dich!

@@ -1,0 +1,203 @@
+1
+00:00:00,110 --> 00:00:02,460
+C'est le moment que nous
+
+2
+00:00:02,460 --> 00:00:04,815
+attendions, tambour, s'il te plaît.
+
+3
+00:00:04,815 --> 00:00:07,455
+Nous sommes prêts à rédiger un énoncé du problème.
+
+4
+00:00:07,455 --> 00:00:10,035
+Un énoncé du problème est une description claire
+
+5
+00:00:10,035 --> 00:00:12,775
+des besoins de l'utilisateur auxquels il convient de répondre.
+
+6
+00:00:12,775 --> 00:00:15,125
+Les énoncés de problèmes permettent à l'équipe de se concentrer
+
+7
+00:00:15,125 --> 00:00:17,405
+sur le problème de l'utilisateur sur lequel elle doit se concentrer,
+
+8
+00:00:17,405 --> 00:00:19,540
+en donnant à chacun un objectif clair.
+
+9
+00:00:19,540 --> 00:00:23,010
+Un énoncé du problème fort est centré sur l'être humain.
+
+10
+00:00:23,010 --> 00:00:24,770
+Il doit être suffisamment large
+
+11
+00:00:24,770 --> 00:00:26,795
+pour permettre une certaine liberté de création,
+
+12
+00:00:26,795 --> 00:00:29,060
+mais suffisamment étroit pour pouvoir
+
+13
+00:00:29,060 --> 00:00:31,430
+être résolu par une solution de conception.
+
+14
+00:00:31,430 --> 00:00:35,255
+Les énoncés de problèmes peuvent être écrits à l'aide d'une formule simple.
+
+15
+00:00:35,255 --> 00:00:38,200
+Commencez par le nom de l'utilisateur.
+
+16
+00:00:38,200 --> 00:00:42,065
+Ajoutez une brève description des caractéristiques de l'utilisateur.
+
+17
+00:00:42,065 --> 00:00:44,795
+Décrivez clairement le besoin de l'utilisateur
+
+18
+00:00:44,795 --> 00:00:47,945
+et expliquez pourquoi il a ce besoin.
+
+19
+00:00:47,945 --> 00:00:50,795
+En d'autres termes, des renseignements sur l'utilisateur.
+
+20
+00:00:50,795 --> 00:00:54,980
+Par exemple, Amal est le nom de l'utilisateur.
+
+21
+00:00:54,980 --> 00:00:58,325
+Sa caractéristique d'utilisateur est qu'il est un athlète.
+
+22
+00:00:58,325 --> 00:01:00,380
+Son besoin d'utilisateur est qu'il
+
+23
+00:01:00,380 --> 00:01:02,660
+souhaite s'inscrire à un cours d'entraînement,
+
+24
+00:01:02,660 --> 00:01:05,000
+et les renseignements dont il a
+
+25
+00:01:05,000 --> 00:01:06,170
+besoin
+
+26
+00:01:06,170 --> 00:01:09,050
+sont que les cours d'entraînement se remplissent rapidement.
+
+27
+00:01:09,050 --> 00:01:12,815
+Quels enseignements pouvons-nous tirer d'un énoncé du problème efficace ?
+
+28
+00:01:12,815 --> 00:01:16,890
+Tout d'abord, les énoncés de problèmes nous aident à établir des objectifs.
+
+29
+00:01:16,890 --> 00:01:18,845
+Un énoncé du problème efficace
+
+30
+00:01:18,845 --> 00:01:21,350
+vous indique ce dont l'utilisateur a réellement besoin.
+
+31
+00:01:21,350 --> 00:01:24,695
+La définition claire et concise de l'objectif permet à
+
+32
+00:01:24,695 --> 00:01:26,015
+tous les membres de l'équipe de conception de les
+
+33
+00:01:26,015 --> 00:01:28,570
+intégrer et de se concentrer sur la même chose.
+
+34
+00:01:28,570 --> 00:01:30,710
+Deuxièmement, les énoncés de problèmes
+
+35
+00:01:30,710 --> 00:01:32,960
+nous aident à comprendre les contraintes.
+
+36
+00:01:32,960 --> 00:01:34,670
+Nous voulons savoir ce qui empêche
+
+37
+00:01:34,670 --> 00:01:37,120
+les utilisateurs de satisfaire leurs besoins.
+
+38
+00:01:37,120 --> 00:01:41,480
+Troisièmement, les énoncés de problèmes nous aident à définir les livrables.
+
+39
+00:01:41,480 --> 00:01:43,895
+Lorsque nous aurons enfin résolu le problème,
+
+40
+00:01:43,895 --> 00:01:45,680
+qu'aurons-nous à démontrer ?
+
+41
+00:01:45,680 --> 00:01:48,925
+Il est utile de savoir ce que produira notre solution.
+
+42
+00:01:48,925 --> 00:01:51,350
+Enfin, les énoncés de problèmes nous aident à
+
+43
+00:01:51,350 --> 00:01:53,660
+établir des critères de réussite.
+
+44
+00:01:53,660 --> 00:01:56,150
+Comment saurons-nous quand nous y parviendrons ?
+
+45
+00:01:56,150 --> 00:01:59,419
+Si votre objectif est d'ouvrir une porte, par exemple,
+
+46
+00:01:59,419 --> 00:02:01,070
+vous saurez que vous avez réussi lorsque vous
+
+47
+00:02:01,070 --> 00:02:03,065
+pourrez voir ce qu'il y a derrière la porte.
+
+48
+00:02:03,065 --> 00:02:04,820
+La plupart des problèmes de conception seront
+
+49
+00:02:04,820 --> 00:02:06,980
+plus compliqués que l'ouverture d'une porte,
+
+50
+00:02:06,980 --> 00:02:08,180
+mais le critère de
+
+51
+00:02:08,180 --> 00:02:11,520
+réussite devrait être tout aussi simple.

@@ -1,0 +1,523 @@
+1
+00:00:00,000 --> 00:00:01,920
+Immagina uno scenario in cui
+
+2
+00:00:01,920 --> 00:00:04,260
+risolvi il problema della perdita di un tubo
+
+3
+00:00:04,260 --> 00:00:06,720
+consegnando un robot lavapavimenti per
+
+4
+00:00:06,720 --> 00:00:09,860
+eliminare il pavimento bagnato rapidamente, quasi istantaneamente.
+
+5
+00:00:09,860 --> 00:00:13,220
+Il pavimento è asciutto e si considera risolto il problema.
+
+6
+00:00:13,220 --> 00:00:15,560
+Ma sei arrivato alla radice del problema?
+
+7
+00:00:15,560 --> 00:00:17,480
+No. Non hai mai affrontato
+
+8
+00:00:17,480 --> 00:00:19,300
+il vero problema della perdita del tubo.
+
+9
+00:00:19,300 --> 00:00:20,940
+Perde ancora acqua.
+
+10
+00:00:23,140 --> 00:00:25,520
+Ti sei mai trovato in una situazione in cui hai a che fare con un problema ricorrente e
+
+11
+00:00:25,520 --> 00:00:27,340
+ti sembra di affrontare solo
+
+12
+00:00:27,340 --> 00:00:30,195
+i sintomi senza arrivare veramente al problema principale?
+
+13
+00:00:30,195 --> 00:00:32,705
+Nel mondo stressante della risoluzione dei problemi,
+
+14
+00:00:32,705 --> 00:00:34,960
+è facile lasciarsi coinvolgere dal trattamento dei
+
+15
+00:00:34,960 --> 00:00:38,270
+sintomi piuttosto che affrontare i problemi alla radice.
+
+16
+00:00:38,270 --> 00:00:41,370
+Ma quando stai cercando di risolvere un problema complesso,
+
+17
+00:00:41,370 --> 00:00:44,980
+capisci il perché dietro ciò che è cruciale.
+
+18
+00:00:44,980 --> 00:00:46,560
+In questo video,
+
+19
+00:00:46,560 --> 00:00:49,420
+esplorerai il processo di analisi delle cause principali
+
+20
+00:00:49,420 --> 00:00:52,080
+e una delle tecniche di identificazione dei problemi,
+
+21
+00:00:52,080 --> 00:00:53,650
+i cinque perché.
+
+22
+00:00:53,650 --> 00:00:55,760
+Scoprirai come possono aiutarti a
+
+23
+00:00:55,760 --> 00:00:58,280
+scoprire gli strati più profondi di un problema e
+
+24
+00:00:58,280 --> 00:01:00,580
+andare oltre le soluzioni superficiali per
+
+25
+00:01:00,580 --> 00:01:03,600
+fornire una soluzione più efficace e duratura.
+
+26
+00:01:03,600 --> 00:01:06,060
+Diamo un'occhiata a un esempio reale di
+
+27
+00:01:06,060 --> 00:01:07,880
+un'azienda piccola ma fiorente
+
+28
+00:01:07,880 --> 00:01:10,000
+che ha dovuto affrontare una sfida difficile.
+
+29
+00:01:10,000 --> 00:01:11,860
+Le loro vendite stavano diminuendo.
+
+30
+00:01:11,860 --> 00:01:15,380
+Il team di vendita ha lavorato instancabilmente per raggiungere gli obiettivi.
+
+31
+00:01:15,380 --> 00:01:17,700
+Sono stati offerti bonus extra,
+
+32
+00:01:17,700 --> 00:01:21,260
+formazione aggiuntiva alla vendita e colloqui motivazionali giornalieri.
+
+33
+00:01:21,260 --> 00:01:24,735
+Eppure i numeri delle vendite hanno continuato a diminuire.
+
+34
+00:01:24,735 --> 00:01:28,730
+La direzione era perplessa e iniziò a farsi strada il panico.
+
+35
+00:01:28,730 --> 00:01:32,250
+In una riunione di emergenza, Jane, l'amministratore delegato,
+
+36
+00:01:32,250 --> 00:01:34,230
+ha deciso che piuttosto che
+
+37
+00:01:34,230 --> 00:01:36,430
+cercare di indovinare qual è il problema,
+
+38
+00:01:36,430 --> 00:01:38,090
+sarebbe stato meglio utilizzare
+
+39
+00:01:38,090 --> 00:01:41,130
+la collaudata tecnica di analisi delle cause principali
+
+40
+00:01:41,130 --> 00:01:43,970
+per scoprire le ragioni del calo delle vendite.
+
+41
+00:01:43,970 --> 00:01:46,330
+Prima di verificare cosa farà Jane dopo,
+
+42
+00:01:46,330 --> 00:01:48,090
+comprendiamo l'essenza dell'
+
+43
+00:01:48,090 --> 00:01:50,565
+analisi delle cause principali o RCA.
+
+44
+00:01:50,565 --> 00:01:54,730
+Fondamentalmente, l'RCA è un metodo strutturato utilizzato per trovare
+
+45
+00:01:54,730 --> 00:01:56,030
+le cause alla base di
+
+46
+00:01:56,030 --> 00:01:59,205
+un problema piuttosto che limitarsi a esaminare i sintomi.
+
+47
+00:01:59,205 --> 00:02:02,500
+Si tratta di rimuovere gli strati di un problema,
+
+48
+00:02:02,500 --> 00:02:04,640
+identificare i fattori che contribuiscono
+
+49
+00:02:04,640 --> 00:02:06,380
+e arrivare alla causa principale,
+
+50
+00:02:06,380 --> 00:02:09,365
+la ragione fondamentale per cui il problema esiste.
+
+51
+00:02:09,365 --> 00:02:11,360
+Torniamo alla storia di Jane.
+
+52
+00:02:11,360 --> 00:02:14,300
+Jane ha riunito un team eterogeneo di persone per
+
+53
+00:02:14,300 --> 00:02:17,520
+fornire approfondimenti utilizzando il personale delle vendite, del
+
+54
+00:02:17,520 --> 00:02:21,000
+marketing, del servizio clienti e dello sviluppo dei prodotti.
+
+55
+00:02:21,000 --> 00:02:24,405
+Ogni membro ha portato al tavolo una prospettiva unica.
+
+56
+00:02:24,405 --> 00:02:26,785
+Armati di lavagne, foglietti adesivi
+
+57
+00:02:26,785 --> 00:02:29,010
+e determinati a risolvere il caso,
+
+58
+00:02:29,010 --> 00:02:32,190
+hanno intrapreso il loro viaggio di analisi delle cause principali.
+
+59
+00:02:32,190 --> 00:02:33,790
+Il team ha iniziato
+
+60
+00:02:33,790 --> 00:02:36,510
+definendo chiaramente il problema: riduzione delle vendite.
+
+61
+00:02:36,510 --> 00:02:38,590
+Tuttavia, si sono astenuti dal
+
+62
+00:02:38,590 --> 00:02:40,930
+trarre conclusioni affrettate sulle cause.
+
+63
+00:02:40,930 --> 00:02:42,650
+Invece, si sono concentrati
+
+64
+00:02:42,650 --> 00:02:44,730
+sulla raccolta di fatti e approfondimenti da
+
+65
+00:02:44,730 --> 00:02:46,950
+molte fonti diverse e hanno iniziato a
+
+66
+00:02:46,950 --> 00:02:50,160
+porre le famose cinque domande sul perché.
+
+67
+00:02:50,160 --> 00:02:52,065
+Perché le vendite sono in calo?
+
+68
+00:02:52,065 --> 00:02:54,950
+Perché i clienti acquistano meno di prima.
+
+69
+00:02:54,950 --> 00:02:57,270
+Perché i clienti acquistano meno?
+
+70
+00:02:57,270 --> 00:03:00,195
+Perché la qualità del prodotto è diminuita.
+
+71
+00:03:00,195 --> 00:03:02,020
+Perché la qualità del prodotto
+
+72
+00:03:02,020 --> 00:03:05,220
+è diminuita a causa di un cambiamento nei materiali?
+
+73
+00:03:05,220 --> 00:03:07,440
+Perché i materiali sono cambiati?
+
+74
+00:03:07,440 --> 00:03:11,265
+Perché i prezzi sono aumentati notevolmente negli ultimi sei mesi.
+
+75
+00:03:11,265 --> 00:03:14,070
+Perché i prezzi dei materiali sono aumentati?
+
+76
+00:03:14,070 --> 00:03:17,740
+Perché abbiamo esteso i nostri termini di pagamento a 90 giorni.
+
+77
+00:03:17,740 --> 00:03:19,920
+Chiedendo ripetutamente perché
+
+78
+00:03:19,920 --> 00:03:22,840
+il team ha scoperto un problema fondamentale:
+
+79
+00:03:22,840 --> 00:03:25,420
+un recente cambiamento nei materiali di produzione
+
+80
+00:03:25,420 --> 00:03:28,200
+ha avuto un impatto negativo sulla qualità del prodotto.
+
+81
+00:03:28,200 --> 00:03:30,340
+Il team ha ulteriormente esplorato l'impatto
+
+82
+00:03:30,340 --> 00:03:32,490
+del cambiamento nei materiali di produzione.
+
+83
+00:03:32,490 --> 00:03:34,880
+Hanno scoperto che i nuovi materiali,
+
+84
+00:03:34,880 --> 00:03:38,400
+sebbene convenienti, non soddisfacevano gli standard di qualità
+
+85
+00:03:38,400 --> 00:03:40,480
+attesi dai loro affezionati clienti.
+
+86
+00:03:40,480 --> 00:03:43,520
+È stato un fattore che ha contribuito al calo delle vendite.
+
+87
+00:03:43,520 --> 00:03:45,540
+Ma indagando ulteriormente,
+
+88
+00:03:45,540 --> 00:03:47,380
+hanno scoperto la causa alla base
+
+89
+00:03:47,380 --> 00:03:49,610
+della causa. Un effetto domino. La
+
+90
+00:03:49,610 --> 00:03:51,720
+negoziazione di termini di pagamento più lunghi
+
+91
+00:03:51,720 --> 00:03:54,280
+ha causato un forte aumento dei prezzi dei materiali,
+
+92
+00:03:54,280 --> 00:03:55,760
+che ha portato a una modifica
+
+93
+00:03:55,760 --> 00:03:58,520
+dei materiali dei prodotti per mantenere i margini di profitto,
+
+94
+00:03:58,520 --> 00:04:01,040
+che ha portato a un calo della qualità dei prodotti,
+
+95
+00:04:01,040 --> 00:04:03,100
+che ha portato a un calo delle vendite.
+
+96
+00:04:03,100 --> 00:04:05,600
+L'applicazione dell'analisi dei costi alla radice attraverso
+
+97
+00:04:05,600 --> 00:04:07,220
+la tecnica dei cinque perché ha
+
+98
+00:04:07,220 --> 00:04:10,620
+scoperto il vero motivo del calo delle vendite.
+
+99
+00:04:10,620 --> 00:04:12,800
+Non è stata una mancanza di sforzi di marketing
+
+100
+00:04:12,800 --> 00:04:15,085
+o un improvviso cambiamento nelle preferenze dei consumatori,
+
+101
+00:04:15,085 --> 00:04:16,620
+è stato il problema tangibile nel
+
+102
+00:04:16,620 --> 00:04:19,550
+processo di produzione che influisce sulla qualità del prodotto.
+
+103
+00:04:19,550 --> 00:04:21,820
+Dopo aver identificato la causa principale
+
+104
+00:04:21,820 --> 00:04:24,060
+del problema e i fattori che contribuiscono,
+
+105
+00:04:24,060 --> 00:04:27,220
+il team potrebbe anche consigliare una soluzione pratica.
+
+106
+00:04:27,220 --> 00:04:30,560
+Per tornare al materiale di produzione precedente e ottenere
+
+107
+00:04:30,560 --> 00:04:32,820
+sconti per termini di pagamento più brevi
+
+108
+00:04:32,820 --> 00:04:35,100
+o cercare fornitori alternativi.
+
+109
+00:04:35,100 --> 00:04:37,980
+Di conseguenza, la qualità dei prodotti migliorerebbe, la
+
+110
+00:04:37,980 --> 00:04:40,060
+soddisfazione dei clienti aumenterebbe
+
+111
+00:04:40,060 --> 00:04:43,410
+e le vendite dei prodotti ricomincerebbero a salire.
+
+112
+00:04:43,410 --> 00:04:46,500
+Quali sono i punti salienti della storia di Jane?
+
+113
+00:04:46,500 --> 00:04:48,620
+Invece di concentrarsi sui sintomi, l'
+
+114
+00:04:48,620 --> 00:04:51,160
+analisi delle cause principali ha consentito
+
+115
+00:04:51,160 --> 00:04:54,570
+al team di identificare e affrontare la causa principale del problema.
+
+116
+00:04:54,570 --> 00:04:57,400
+La collaborazione interfunzionale ha permesso
+
+117
+00:04:57,400 --> 00:04:58,800
+loro di esaminare il problema
+
+118
+00:04:58,800 --> 00:05:00,440
+da molte prospettive diverse
+
+119
+00:05:00,440 --> 00:05:03,140
+e di assicurarsi che nulla venisse trascurato.
+
+120
+00:05:03,140 --> 00:05:05,880
+Invece di basarsi su ipotesi e congetture,
+
+121
+00:05:05,880 --> 00:05:07,960
+il team ha raccolto dati importanti
+
+122
+00:05:07,960 --> 00:05:10,280
+sulla modifica dei materiali di produzione
+
+123
+00:05:10,280 --> 00:05:11,760
+, fondamentali per
+
+124
+00:05:11,760 --> 00:05:14,370
+individuare la causa principale del problema.
+
+125
+00:05:14,370 --> 00:05:17,860
+La storia del calo delle vendite ci ha mostrato il potere
+
+126
+00:05:17,860 --> 00:05:21,520
+dell'analisi delle cause principali e della tecnica dei cinque perché.
+
+127
+00:05:21,520 --> 00:05:24,640
+Nella nostra vita, sia personale che professionale,
+
+128
+00:05:24,640 --> 00:05:26,460
+capire il perché delle
+
+129
+00:05:26,460 --> 00:05:28,820
+nostre sfide può essere la chiave per andare
+
+130
+00:05:28,820 --> 00:05:30,480
+a fondo della storia e
+
+131
+00:05:30,480 --> 00:05:33,900
+sbloccare soluzioni efficaci e durature.

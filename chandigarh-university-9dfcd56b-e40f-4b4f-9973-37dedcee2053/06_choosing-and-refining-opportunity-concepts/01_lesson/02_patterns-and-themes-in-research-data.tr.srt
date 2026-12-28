@@ -1,0 +1,203 @@
+1
+00:00:01,240 --> 00:00:02,320
+Tekrar hoşgeldin.
+
+2
+00:00:02,320 --> 00:00:06,440
+Ben Michael ve beni programın ilk kursundan hatırlayabilirsiniz.
+
+3
+00:00:06,440 --> 00:00:09,510
+Bu videoda,
+
+4
+00:00:09,510 --> 00:00:14,140
+kullanılabilirlik çalışmasından veri işlemek için sonraki adımları sunarak eğitmeniniz Jason'a yardımcı olacağım.
+
+5
+00:00:14,140 --> 00:00:18,667
+Artık araştırmanızdaki tüm verileri tek bir yerde nasıl toplayacağınızı
+
+6
+00:00:18,667 --> 00:00:22,340
+ve anlaşılması kolay olacak şekilde nasıl organize edeceğinizi öğrendiniz.
+
+7
+00:00:22,340 --> 00:00:24,934
+Şimdi bu verilerdeki temaları bulmanın zamanı geldi.
+
+8
+00:00:24,934 --> 00:00:28,840
+Bunu yapmak için kendimize iki önemli soru soracağız.
+
+9
+00:00:28,840 --> 00:00:32,997
+Topladığınız verilerde hangi ortak kalıpları belirlediniz ve
+
+10
+00:00:32,997 --> 00:00:35,551
+bunlar size ürün tasarımı hakkında ne anlattılar?
+
+11
+00:00:36,740 --> 00:00:38,340
+Temaları tanımlamak için mi?
+
+12
+00:00:38,340 --> 00:00:41,840
+Başlamak için en iyi yer yakınlık diyagramınızdır.
+
+13
+00:00:41,840 --> 00:00:46,398
+Daha önceki bir video yakınlık diyagramlarında tartıştığımız gibi, not alma elektronik
+
+14
+00:00:46,398 --> 00:00:51,740
+tablolarındaki verileri geniş gruplara veya kalıplara ayırmanıza yardımcı olur.
+
+15
+00:00:51,740 --> 00:00:56,840
+Bu desenlerin görsel temsillerini oluşturmak için renkli yapışkan notlar kullanıyoruz. Yakınlık
+
+16
+00:00:56,840 --> 00:01:01,495
+diyagramınızı oluşturduktan sonra, hangi yapışkan not
+
+17
+00:01:01,495 --> 00:01:04,769
+ların kategorilere ayrıldığını gözlemlemek için biraz zaman ayırın.
+
+18
+00:01:04,769 --> 00:01:09,588
+Birden fazla yapışkan nota sahip yakınlık diyagramının alanları genellikle
+
+19
+00:01:09,588 --> 00:01:12,761
+bir deseni temsil eder ve daha sonra her desen bir tema haline gelir. Kullan@@
+
+20
+00:01:14,140 --> 00:01:19,068
+ılabilirlik çalışmamızdan oluşturulan köpek gezdirici uygulaması yakınlık diyagramını incel
+
+21
+00:01:19,068 --> 00:01:22,060
+eyelim, çalışmaya katılan beş katılımcı vardı.
+
+22
+00:01:22,060 --> 00:01:27,440
+Bu nedenle, üç ila beş yapışkan nottan oluşan grupları aramak başlamak için iyi bir yerdir.
+
+23
+00:01:27,440 --> 00:01:30,231
+Haritanın
+
+24
+00:01:30,231 --> 00:01:32,240
+sol tarafındaki zamanlama bölümünde üç yapışkan not vardır.
+
+25
+00:01:32,240 --> 00:01:37,535
+Bunlar rezervasyon, yinelenen köpek yürüyüşçüleri veya birden fazla seansla ilgilidir.
+
+26
+00:01:37,535 --> 00:01:41,140
+Buna dayanarak ilk modelimizi belirledik.
+
+27
+00:01:41,140 --> 00:01:42,215
+Haydi devam edelim.
+
+28
+00:01:42,215 --> 00:01:45,819
+Şimdi rezervasyon için yakınlık diyagramını
+
+29
+00:01:45,819 --> 00:01:51,040
+kontrol edeceğiz ve yakınlık haritasının sağ üst köşesindeki ilgili görevleri kontrol edeceğiz.
+
+30
+00:01:51,040 --> 00:01:55,162
+Bu görevler kullanıcı akışının sonundaydı ve orada bir onay sayfası olmamasıyla ilgili
+
+31
+00:01:55,162 --> 00:02:00,540
+hayal kırıklıklarıyla ilgili dört yapışkan nottan oluşan başka bir grubumuz var.
+
+32
+00:02:00,540 --> 00:02:03,237
+Şimdi iki net modelimiz olduğuna göre,
+
+33
+00:02:03,237 --> 00:02:06,370
+bu bilgiyi nasıl temalara dönüştürebiliriz?
+
+34
+00:02:06,370 --> 00:02:11,124
+Bu kalıpların bize ürün tasarımı hakkında ne söylediğini düşünmemiz gerekiyor.
+
+35
+00:02:11,124 --> 00:02:16,030
+Verileri kalıptan alarak ve ardından genişleterek başlayın.
+
+36
+00:02:16,030 --> 00:02:20,730
+Modeli kullanıcının deneyimine bağlamak, bunu yapmanın en iyi yoludur.
+
+37
+00:02:20,730 --> 00:02:26,540
+Örneğin, ilk model, bir köpek gezdirici için tekrar tekrar rezervasyon yapabilmektir.
+
+38
+00:02:26,540 --> 00:02:28,340
+Yani temamız olabilir.
+
+39
+00:02:28,340 --> 00:02:32,875
+Çoğu katılımcı, yeniden gerçekleşen bir rezervasyon yapabilmenin onlara
+
+40
+00:02:32,875 --> 00:02:34,551
+uygulamada daha fazla seçenek sunacağını düşünüyor..
+
+41
+00:02:35,810 --> 00:02:37,340
+Bir tane daha deneyelim.
+
+42
+00:02:37,340 --> 00:02:41,618
+Beş katılımcıdan dördü için gözlemlenen ikinci model,
+
+43
+00:02:41,618 --> 00:02:45,761
+ödeme işlemini tamamlamadan önce onay sayfası olmamasına şaşırıyordu..
+
+44
+00:02:46,840 --> 00:02:48,840
+Yani ana temamız olabilir.
+
+45
+00:02:48,840 --> 00:02:51,574
+Çoğu katılımcı,
+
+46
+00:02:51,574 --> 00:02:54,740
+rezervasyon yapmadan önce köpek gezdirme seansının ayrıntılarını onaylamak ister.
+
+47
+00:02:54,740 --> 00:02:58,361
+Yakınlık diyagramında düzenlenen verilerimiz sayesinde
+
+48
+00:02:58,361 --> 00:03:00,840
+temaları hızlı bir şekilde tanımlayabiliriz.
+
+49
+00:03:00,840 --> 00:03:05,040
+Bu, yakınlık diyagramları oluşturmanın en büyük faydalarından biridir.
+
+50
+00:03:05,040 --> 00:03:08,540
+Şimdi, verilerdeki temaları nasıl bulacağınızı biliyorsunuz.
+
+51
+00:03:08,540 --> 00:03:13,360
+Ardından, tanımladığınız temalara dayalı olarak nasıl içgörüler elde edeceğimizi öğreneceğiz.

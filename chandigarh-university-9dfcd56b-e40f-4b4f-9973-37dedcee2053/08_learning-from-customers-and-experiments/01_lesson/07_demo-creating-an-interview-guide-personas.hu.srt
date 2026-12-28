@@ -1,0 +1,407 @@
+1
+00:00:01,440 --> 00:00:02,080
+Ebben a videóban meg
+
+2
+00:00:02,080 --> 00:00:05,220
+tanuljuk, hogyan kezdjük el az interjúútmutatónkat, és
+
+3
+00:00:05,220 --> 00:00:10,020
+konkrétan megvizsgáljuk a személyes hipotézishez kapcsolódó kérdéseket.
+
+4
+00:00:10,020 --> 00:00:13,040
+Emlékeztetőül, ez egy útmutató, nem kérdőív.
+
+5
+00:00:13,040 --> 00:00:17,146
+Tehát segít abban, hogy jobb kérdéseket tegyen fel a témával kapcsolatban, emlékezzen
+
+6
+00:00:17,146 --> 00:00:21,911
+arra, hogyan szeretné felhasználni az idejét a rendelkezésre álló idő múlásával,
+
+7
+00:00:21,911 --> 00:00:25,526
+és ezt szabadon meg kell iterálnia és változtatnia kell.
+
+8
+00:00:25,526 --> 00:00:28,680
+Nagyon általános kérdésekkel akarjuk kezdeni.
+
+9
+00:00:28,680 --> 00:00:32,870
+És egyébként a tárgyinterjút el kellett volna kezdeni, vagy
+
+10
+00:00:32,870 --> 00:00:36,080
+nem, talán a szűrőkérdésével.
+
+11
+00:00:36,080 --> 00:00:40,670
+Tehát ez egy egyszerű, tényszerű kérdés, megkérdezi az alanyokat, hogy győződjenek meg arról, hogy
+
+12
+00:00:40,670 --> 00:00:44,140
+valóban kapcsolódnak-e az Ön érdeklődésére.
+
+13
+00:00:44,140 --> 00:00:49,310
+Ebben az esetben az volt, hány HVAC munkát végzett az elmúlt hónapban.
+
+14
+00:00:51,470 --> 00:00:56,186
+Tehát az első kérdés, amelyet itt feltehetünk, elég általános
+
+15
+00:00:56,186 --> 00:01:00,048
+, például mesélj nekem arról, hogy HVAC technikus vagyok.
+
+16
+00:01:02,999 --> 00:01:06,050
+És akkor kérdezhetnénk a munkával kapcsolatban.
+
+17
+00:01:06,050 --> 00:01:12,930
+Mit szeretsz a legjobban, legkevésbé?
+
+18
+00:01:12,930 --> 00:01:18,370
+Mi van azzal a munkával, hogy nehéz, könnyű?
+
+19
+00:01:18,370 --> 00:01:20,030
+Ezek ismét csak jegyzetek. Fel@@
+
+20
+00:01:20,030 --> 00:01:23,510
+tehetően nem fogsz olvasni ebből az interjúútmutatóból.
+
+21
+00:01:24,950 --> 00:01:29,060
+És ha úgy érezzük, hogy nehézségekbe ütközünk a dolgo
+
+22
+00:01:29,060 --> 00:01:32,080
+k a témáról, csak
+
+23
+00:01:32,080 --> 00:01:37,040
+a sorozat ezen a pontján vezethetnénk őket egy kicsit olyan dolgokkal, mint amilyeneket hallottam.
+
+24
+00:01:37,040 --> 00:01:38,443
+Ez vonatkozik rád?
+
+25
+00:01:40,945 --> 00:01:45,135
+Aztán pontosabban megkérdezzük, milyen a munkájuk,
+
+26
+00:01:45,135 --> 00:01:50,050
+milyen az életben egy nap számukra, miközben ezeket a HVAC javításokat végzik.
+
+27
+00:01:50,050 --> 00:01:55,158
+Tehát megkérdezhetnénk valamit, hogy azt mondanád,
+
+28
+00:01:55,158 --> 00:02:01,486
+hogy van egy specialitása, egy sajátos munkája, amit végzel?
+
+29
+00:02:05,353 --> 00:02:11,195
+A HVAC kontextusban, vagy kérdezhetnénk valami ilyesmit,
+
+30
+00:02:11,195 --> 00:02:15,360
+meséljen nekem az utolsó munkájáról.
+
+31
+00:02:15,360 --> 00:02:18,848
+És ahogy megbeszéltük, valószínűleg ezt fogják mondani, nos
+
+32
+00:02:18,848 --> 00:02:22,290
+, eszembe jut ez a munka múlt keddi, de ez nem volt tipikus.
+
+33
+00:02:22,290 --> 00:02:23,050
+Ez rendben van.
+
+34
+00:02:23,050 --> 00:02:28,290
+Csak arra szeretné rávenni őket,
+
+35
+00:02:28,290 --> 00:02:31,330
+hogy ezen a ponton kezdjenek el a konkrétumokhoz vezetni, és kiegészítő kérdéseket érdemes feltenni,
+
+36
+00:02:31,330 --> 00:02:32,700
+hogy a megfelelő részletességet kaphasson erről.
+
+37
+00:02:32,700 --> 00:02:38,690
+Olyan dolgok vannak, mint, ki volt még benne?
+
+38
+00:02:38,690 --> 00:02:41,810
+A küldés, az ügyfél, ezek a dolgok nagyon fontosak lesznek számun
+
+39
+00:02:41,810 --> 00:02:47,090
+kra, amikor kitaláljuk, hogyan fejleszthetünk olyan szoftvert, amely szabványosítja
+
+40
+00:02:47,090 --> 00:02:49,720
+és automatizálja ezen emberek együttműködését.
+
+41
+00:02:49,720 --> 00:02:52,893
+És itt megkérdezhetnénk,
+
+42
+00:02:52,893 --> 00:02:58,260
+mi volt nehéz, könnyű ebben a munkában?
+
+43
+00:02:58,260 --> 00:03:01,810
+Vagy feltehetnénk nekik olyan normatív kérdéseket, mint például
+
+44
+00:03:01,810 --> 00:03:05,440
+, hogy ennek a munkának melyik része lehetett volna, szerinted jobban lehetett
+
+45
+00:03:05,440 --> 00:03:06,860
+volna elvégezni, vagy mit szeretett volna?
+
+46
+00:03:07,970 --> 00:03:12,050
+Most belépünk a gondolkodás, látás, érzés, tennivaló területre.
+
+47
+00:03:12,050 --> 00:03:16,720
+Tehát a gondolkodás részével, amint emlékszel, a feszültség között alakulunk ki, hogy
+
+48
+00:03:16,720 --> 00:03:19,870
+hogyan látják a dolgokat most, és azt, ahogy szeretnék, ha lennének.
+
+49
+00:03:19,870 --> 00:03:23,000
+Amikor megpróbáljuk elérni a feszültséget a dolgok között, hogy milyenek legyenek és
+
+50
+00:03:23,000 --> 00:03:27,530
+hogyan kell lenniük, valami könnyebb elkezdeni azzal, amilyennek ideális esetben lenniük kellene.
+
+51
+00:03:27,530 --> 00:03:32,308
+Hogyan kell ideálisan csinálni a dolgokat?
+
+52
+00:03:32,308 --> 00:03:35,779
+És remélhetőleg ismét ellenezzük azokat a konkrét példá
+
+53
+00:03:35,779 --> 00:03:38,530
+kat, amelyeket egymás után mentünk keresztül.
+
+54
+00:03:38,530 --> 00:03:44,790
+És akkor megkérdezhetjük, felhívhatjuk ezt a figyelmet, és megkérdezhetjük, hogy most hogyan zajlanak a dolgok?
+
+55
+00:03:44,790 --> 00:03:45,748
+Miben különbözik ez?
+
+56
+00:03:48,272 --> 00:03:49,698
+A gondolkodás, a látás, az
+
+57
+00:03:49,698 --> 00:03:53,870
+érzés, a cselekvés részével próbáljuk elérni, mi befolyásolja a nézőpontjukat.
+
+58
+00:03:53,870 --> 00:03:55,350
+Miért gondolták azt, amit gondolnak?
+
+59
+00:03:55,350 --> 00:03:56,553
+Társakkal folytatott beszélgetések?
+
+60
+00:03:56,553 --> 00:03:58,127
+Olyan dolgok, amiket olvasnak.
+
+61
+00:03:58,127 --> 00:04:04,227
+Tehát megkérdezhetjük tőlük, hogyan tudják meg, mi újdonság, mi történik?
+
+62
+00:04:07,594 --> 00:04:12,733
+És amikor azt akarjuk tudni, hogy melyik forrás a legbefolyásosabb, meg
+
+63
+00:04:12,733 --> 00:04:17,296
+kérdezhetsz valamit, szerinted ki csinálja a legjobban?
+
+64
+00:04:17,296 --> 00:04:22,880
+Ki karrierjét szeretné a legjobban utánozni? Az@@
+
+65
+00:04:25,260 --> 00:04:27,380
+tán amikor eljutunk a terepi részhez, remél
+
+66
+00:04:27,380 --> 00:04:32,340
+hetőleg sok konkrét példáról beszélhetünk ehhez a ponthoz,
+
+67
+00:04:32,340 --> 00:04:35,740
+hogy ne csak azt kérdezzük tőlük, hogy mit érzel, amikor ezeket a munkákat végzi?
+
+68
+00:04:35,740 --> 00:04:37,170
+Ez valószínűleg nem fog működni.
+
+69
+00:04:37,170 --> 00:04:42,380
+Valószínűleg a leghatékonyabb dolog, hogy ezt konkrét példákkal ellentétben végezzük.
+
+70
+00:04:43,720 --> 00:04:47,370
+Tehát ha még nem tettük meg, itt szeretnénk egy konkrét példát találni.
+
+71
+00:04:47,370 --> 00:04:52,328
+Meséljen arról, mikor végeztél utoljára javítá
+
+72
+00:04:52,328 --> 00:04:56,348
+st, vagy talán történt valami.
+
+73
+00:04:58,929 --> 00:05:03,921
+Ha úgy gondoljuk, hogy vannak bizonyos kiváltó tényezők, amelyekhez érzelmileg kapcsolódnak, és
+
+74
+00:05:03,921 --> 00:05:07,432
+akkor megkérdeznénk valami hasonlót, mi motivál téged? A
+
+75
+00:05:10,187 --> 00:05:15,045
+munka mely részei a legkifizetődőbbek?
+
+76
+00:05:16,518 --> 00:05:20,210
+Mert meg akarjuk győződni arról, hogy mi izgalmas a munkában,
+
+77
+00:05:20,210 --> 00:05:23,720
+mi motiválja őket, mi demotiválja őket a munkában.
+
+78
+00:05:25,080 --> 00:05:26,550
+Amikor eljutunk a teendő részhez, meg
+
+79
+00:05:26,550 --> 00:05:30,000
+akarjuk érni azokat a ténybeli sajátosságokat, amelyek törődnek bennünket.
+
+80
+00:05:30,000 --> 00:05:34,680
+Tehát megkérdezhetjük tőlük, hány munkát végeznek hetente?
+
+81
+00:05:36,760 --> 00:05:38,310
+Hány óra ez?
+
+82
+00:05:40,401 --> 00:05:43,992
+Mennyi idő vezetni?
+
+83
+00:05:43,992 --> 00:05:45,177
+Mennyi idő?
+
+84
+00:05:47,610 --> 00:05:53,730
+Most már itt említik, hogy ezek a dolgok nem egyediek.
+
+85
+00:05:53,730 --> 00:05:58,730
+Meg akarja győződni arról, hogy mindezt egy holisztikus személyiség összefüggésében ismeri.
+
+86
+00:05:58,730 --> 00:06:01,010
+És amikor valóban interjút készít az alanyokkal,
+
+87
+00:06:01,010 --> 00:06:05,570
+nagyon fontos, hogy nagyon, nagyon részletes jegyzeteket készítsen néhány okból.
+
+88
+00:06:05,570 --> 00:06:09,760
+Először is, ha úgy érzi, hogy
+
+89
+00:06:09,760 --> 00:06:12,258
+van válaszod a teendők kérdésére, akkor már tudjuk, hány munkát végeznek és így tovább.
+
+90
+00:06:12,258 --> 00:06:16,900
+Nos, előfordulhat, hogy jelentős eltérések vannak a személyiségekben, és
+
+91
+00:06:16,900 --> 00:06:21,590
+meg akar
+
+92
+00:06:22,810 --> 00:06:25,220
+od nézni a kapcsolatot olyan emberek között, akik sok munkát végeznek vagy viszonylag kevés munkát végeznek, és a többi dolgot, amit hallottál tőlük, ez az első ok.
+
+93
+00:06:26,380 --> 00:06:29,804
+És talán a legfontosabb ok, miért akarja meggyőződni arról, hogy
+
+94
+00:06:29,804 --> 00:06:32,312
+minden interjúban legalább megérintse ezeket a dolgokat.
+
+95
+00:06:32,312 --> 00:06:37,195
+És nagyon részletes megjegyzéseket kell tenni, hogy olyan dolgok, amelyek
+
+96
+00:06:37,195 --> 00:06:41,840
+egy ponton nem tűntek fontosnak számodra, valóban fontosnak bizonyulhatnak, ahogy a
+
+97
+00:06:41,840 --> 00:06:43,520
+projektről alkotott perspektívád fejlődik.
+
+98
+00:06:43,520 --> 00:06:46,436
+Tehát így szorítanánk ezeket az interjúútmutatókat, és is
+
+99
+00:06:46,436 --> 00:06:49,008
+mét csakúgy, mint sok más dolgot, amit csinálunk.
+
+100
+00:06:49,008 --> 00:06:52,540
+Ezeket megismételjük, amikor meglátjuk, mi működik számunkra.
+
+101
+00:06:52,540 --> 00:06:56,872
+A következő videóban megvizsgáljuk, hogyan lehet befejezni az interjúútmutatót
+
+102
+00:06:56,872 --> 00:07:01,157
+néhány kérdéssel, amelyek inkább a problémás forgatókönyvekre összpontosítanak.

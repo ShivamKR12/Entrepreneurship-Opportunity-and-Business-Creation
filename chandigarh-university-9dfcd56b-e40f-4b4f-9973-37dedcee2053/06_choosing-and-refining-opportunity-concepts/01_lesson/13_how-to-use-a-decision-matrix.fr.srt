@@ -1,0 +1,319 @@
+1
+00:00:06,500 --> 00:00:10,380
+Dans cette vidéo, vous apprendrez à utiliser
+
+2
+00:00:10,380 --> 00:00:12,840
+une matrice de décision pour choisir
+
+3
+00:00:12,840 --> 00:00:16,740
+l'idée la plus prometteuse pour votre projet de cours.
+
+4
+00:00:16,740 --> 00:00:19,560
+Pour cette session, vous aurez besoin d'une copie de
+
+5
+00:00:19,560 --> 00:00:23,340
+une matrice de décision avec laquelle vous pouvez travailler en temps réel.
+
+6
+00:00:23,340 --> 00:00:24,840
+Voici donc la première étape.
+
+7
+00:00:24,840 --> 00:00:28,350
+Dressez la liste de toutes les options que vous avez réfléchies,
+
+8
+00:00:28,350 --> 00:00:32,130
+comme les étiquettes de route dans la première colonne du tableau.
+
+9
+00:00:32,130 --> 00:00:35,520
+Ensuite, dressez la liste des facteurs que vous devez
+
+10
+00:00:35,520 --> 00:00:38,385
+prendre en compte comme les titres de colonne
+
+11
+00:00:38,385 --> 00:00:41,640
+en haut de votre tableau.
+
+12
+00:00:41,640 --> 00:00:45,709
+Ces facteurs peuvent être des principes de conception de la blockchain,
+
+13
+00:00:45,709 --> 00:00:49,115
+comme l'intégrité ou la confiance.
+
+14
+00:00:49,115 --> 00:00:51,620
+D'autres facteurs peuvent être le pouvoir distribué
+
+15
+00:00:51,620 --> 00:00:54,990
+, les incitations alignées, la sécurité,
+
+16
+00:00:54,990 --> 00:00:57,860
+la vie privée des individus, la préservation
+
+17
+00:00:57,860 --> 00:01:01,220
+des droits de propriété ou l'inclusivité.
+
+18
+00:01:01,220 --> 00:01:04,220
+Il peut aussi s'agir de facteurs techniques plus typiques,
+
+19
+00:01:04,220 --> 00:01:09,810
+comme l'évolutivité, la latence, l'énergie consommée, la taille,
+
+20
+00:01:09,810 --> 00:01:12,105
+la taille de la base installée,
+
+21
+00:01:12,105 --> 00:01:16,889
+les frais de transaction, l'interopérabilité, les protocoles à code source ouvert,
+
+22
+00:01:16,889 --> 00:01:22,590
+les réseaux privés par rapport aux réseaux autorisés, etc.
+
+23
+00:01:22,590 --> 00:01:26,535
+D'accord, c'est bien. Voici maintenant la deuxième étape.
+
+24
+00:01:26,535 --> 00:01:30,545
+Parcourez chaque colonne de votre tableau.
+
+25
+00:01:30,545 --> 00:01:33,710
+Attribuez à chaque option une note de zéro à
+
+26
+00:01:33,710 --> 00:01:37,085
+cinq pour chaque facteur de votre décision.
+
+27
+00:01:37,085 --> 00:01:41,150
+Disons que zéro est mauvais et cinq est excellent.
+
+28
+00:01:41,150 --> 00:01:45,035
+Vous n'avez pas besoin d'attribuer une note différente à chaque option.
+
+29
+00:01:45,035 --> 00:01:47,605
+Nous ne classons pas les options ici,
+
+30
+00:01:47,605 --> 00:01:50,285
+nous les notons simplement.
+
+31
+00:01:50,285 --> 00:01:52,790
+Donc si toutes vos options sont,
+
+32
+00:01:52,790 --> 00:01:55,580
+disons bonnes pour un facteur particulier,
+
+33
+00:01:55,580 --> 00:02:00,125
+vous pouvez leur donner une note de, disons trois.
+
+34
+00:02:00,125 --> 00:02:02,170
+Passons maintenant à la troisième étape.
+
+35
+00:02:02,170 --> 00:02:03,770
+Ici, vous allez calculer
+
+36
+00:02:03,770 --> 00:02:05,990
+l'importance relative de
+
+37
+00:02:05,990 --> 00:02:08,855
+tous les facteurs de votre décision.
+
+38
+00:02:08,855 --> 00:02:11,330
+Par exemple, certains facteurs sont plus importants que
+
+39
+00:02:11,330 --> 00:02:14,285
+d'autres pour votre public cible.
+
+40
+00:02:14,285 --> 00:02:16,410
+Inscrivez-les sous forme de chiffres,
+
+41
+00:02:16,410 --> 00:02:18,415
+de zéro à cinq,
+
+42
+00:02:18,415 --> 00:02:21,050
+où zéro signifie que le facteur n'est pas
+
+43
+00:02:21,050 --> 00:02:23,810
+important dans votre décision finale,
+
+44
+00:02:23,810 --> 00:02:28,340
+et cinq signifie qu'il est d'une importance cruciale, qu'il est indispensable.
+
+45
+00:02:28,340 --> 00:02:31,895
+Vous pouvez attribuer le même poids à plusieurs facteurs.
+
+46
+00:02:31,895 --> 00:02:34,610
+Encore une fois, il ne s'agit pas d'un exercice de classement.
+
+47
+00:02:34,610 --> 00:02:37,880
+Par exemple, les facteurs de sécurité et
+
+48
+00:02:37,880 --> 00:02:40,130
+de confidentialité des données personnelles peuvent
+
+49
+00:02:40,130 --> 00:02:42,745
+être tous deux essentiels pour votre marché cible,
+
+50
+00:02:42,745 --> 00:02:44,840
+mais la transparence de l'activité
+
+51
+00:02:44,840 --> 00:02:48,515
+à travers le réseau peut ne pas l'être.
+
+52
+00:02:48,515 --> 00:02:52,610
+Bon, passons maintenant à la quatrième étape :
+
+53
+00:02:52,610 --> 00:02:56,720
+multipliez chacun de vos scores de l'étape
+
+54
+00:02:56,720 --> 00:03:01,340
+deux par les valeurs calculées à l'étape trois,
+
+55
+00:03:01,340 --> 00:03:06,160
+pour le produit, l'importance relative des facteurs.
+
+56
+00:03:06,160 --> 00:03:08,995
+Vous obtenez ainsi des scores pondérés
+
+57
+00:03:08,995 --> 00:03:12,400
+pour chaque opinion par chaque facteur.
+
+58
+00:03:12,400 --> 00:03:14,185
+Je le répète,
+
+59
+00:03:14,185 --> 00:03:18,010
+multipliez le score de chaque option par
+
+60
+00:03:18,010 --> 00:03:23,000
+le score de chaque facteur de décision dans chaque case.
+
+61
+00:03:23,000 --> 00:03:26,040
+Nous terminons par la cinquième étape.
+
+62
+00:03:26,040 --> 00:03:28,660
+Additionnez les scores pondérés
+
+63
+00:03:28,660 --> 00:03:32,350
+dans les lignes pour chacune de vos options.
+
+64
+00:03:32,350 --> 00:03:36,070
+L'option ayant le score le plus élevé pourrait bien
+
+65
+00:03:36,070 --> 00:03:40,210
+être votre meilleure option.
+
+66
+00:03:40,210 --> 00:03:42,040
+Mais voici un conseil de pro,
+
+67
+00:03:42,040 --> 00:03:43,720
+peut-être que votre instinct vous dit
+
+68
+00:03:43,720 --> 00:03:47,075
+que l'option qui obtient le meilleur score n'est pas vraiment la meilleure,
+
+69
+00:03:47,075 --> 00:03:51,080
+et ce n'est pas grave, car ce processus a été conçu pour
+
+70
+00:03:51,080 --> 00:03:55,580
+vous aider à définir ce qui est important et ce qui ne l'est pas.
+
+71
+00:03:55,580 --> 00:03:59,840
+Pensez aux scores que vous avez attribués à chaque ligne,
+
+72
+00:03:59,840 --> 00:04:02,810
+pensez aux pondérations que vous avez attribuées à chaque colonne.
+
+73
+00:04:02,810 --> 00:04:05,750
+Votre intuition vous dira peut-être que certains facteurs sont vraiment plus
+
+74
+00:04:05,750 --> 00:04:08,920
+importants pour vous que vous ne le pensiez au départ.
+
+75
+00:04:08,920 --> 00:04:11,510
+Demandez-vous également si une option ayant
+
+76
+00:04:11,510 --> 00:04:16,025
+un faible score pour un facteur a vraiment sa place sur votre liste.
+
+77
+00:04:16,025 --> 00:04:18,590
+En résumé, la matrice de décision
+
+78
+00:04:18,590 --> 00:04:21,860
+vous aide à prendre une décision parmi plusieurs options pour lesquelles
+
+79
+00:04:21,860 --> 00:04:25,880
+vous devez peser plusieurs facteurs différents.
+
+80
+00:04:25,880 --> 00:04:31,050
+Des questions ? Allez sur le forum de discussion, vous pourrez en parler.

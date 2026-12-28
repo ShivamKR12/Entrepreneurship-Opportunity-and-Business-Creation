@@ -1,0 +1,395 @@
+1
+00:00:00,000 --> 00:00:17,799
+Sizning korxonangiz yoki startapingiz
+
+2
+00:00:17,799 --> 00:00:22,479
+uchun sizda bo'lishi mumkin bo'lgan muammolar yoki imkoniyatlar yoki g'oyalar kontekstida qiymat tushunchasini tushunganingiz
+
+3
+00:00:22,479 --> 00:00:28,760
+dan so'ng, men aslida mijozlar segmentatsiyasi va mijozlar personasi kontseptsiyasini sizga tanishtirmoqchiman.
+
+4
+00:00:28,760 --> 00:00:32,360
+Uning oxirida siz mijoz va qiymat va taklifni qurasiz.
+
+5
+00:00:32,360 --> 00:00:35,560
+Biz qiymat bilan boshladik va endi men mijozlarni segmentatsiya qilish uchun ketyapman.
+
+6
+00:00:35,560 --> 00:00:38,959
+Men segmentatsiyani tushuntirish uchun matematik tushunchadan foydalanmoqdaman.
+
+7
+00:00:38,959 --> 00:00:45,599
+Chiziq har ikki tomondan abadiylikka qadar cho'ziladi va chiziq segmentining ikkita so'nggi nuqtasi bor.
+
+8
+00:00:45,599 --> 00:00:48,020
+Shunday qilib, mijozlar segmenti shunga o'xshash narsadir.
+
+9
+00:00:48,020 --> 00:00:55,520
+Bu mikrokosmos yoki mavjud bo'lgan kattaroq mijozlar bazasining makrokosmosidir. Bugungi
+
+10
+00:00:55,919 --> 00:01:03,479
+kunda er yu
+
+11
+00:01:03,479 --> 00:01:09,239
+zida yashaydigan 8 milliard kishiga xizmat qilishni istagan har qanday startap bo'lishi mumkin deb o'ylamayman va shuning uchun biz barchamiz qaysi mijozlar
+
+12
+00:01:09,239 --> 00:01:14,680
+segmentiga xizmat qilmoqchi ekanligimiz haqida tanlovimizni amalga oshirishimiz kerak va bu mijozlarni segmentatsiya qilish uchun asos.
+
+13
+00:01:14,680 --> 00:01:18,680
+Mijozlarni segmentatsiya qilishdan oldin, sizga bozor segmentatsiyasi orqali olib borishga ruxsat bering va
+
+14
+00:01:18,680 --> 00:01:22,599
+mahsulotingizni ushbu bozorlardan biriga joylashtirishingiz kerak bo'ladi.
+
+15
+00:01:22,599 --> 00:01:27,199
+Ommaviy bozor, men aslida eng qattiqroq deb o'ylayman, bu bir xil mahsulot
+
+16
+00:01:27,199 --> 00:01:30,559
+iste'molchilarning katta guruhining ehtiyojlariga xizmat qiladi.
+
+17
+00:01:30,559 --> 00:01:37,480
+Xuddi shu mahsulot, ba'zan uni mobil telefoniya xizmati sifatida tasavvur qilishingiz mumkin. Mah@@
+
+18
+00:01:37,480 --> 00:01:41,680
+sulot bir xil, ehtimol rejalar boshqacha, shuning uchun ehtimol hatto u erda mahsulot haqiqatan ham
+
+19
+00:01:41,680 --> 00:01:47,440
+bir xil emas, lekin aytaylik, aytaylik, ba'zi iste'mol elektron mahsulotlari juda katta ommaviy bozorga xizmat qiladi.
+
+20
+00:01:47,440 --> 00:01:48,739
+Bu ommaviy bozor.
+
+21
+00:01:48,739 --> 00:01:53,300
+Bir marketolog o'zim sifatida men har doim bir tokcha bozor va
+
+22
+00:01:53,300 --> 00:01:55,339
+segmentlangan bozor bo'lgan ikkinchi va uchinchisi, zavqlandim. Ta'@@
+
+23
+00:01:55,339 --> 00:02:00,540
+rif bo'yicha bir tokcha bozor bir joyni maqsad qiladi, u kichik yoki ma'lum bir segmentni maqsad qiladi.
+
+24
+00:02:00,540 --> 00:02:03,639
+Buni hashamat kontekstida tasavvur qilish juda oson.
+
+25
+00:02:03,639 --> 00:02:11,380
+Bas, hashamatli bozor, u top-end avtomobil bo'lsin yoki u top-end zargarlik yoki top-end moda,
+
+26
+00:02:11,380 --> 00:02:15,460
+ular dunyodagi har bir mijozga xizmat istamayman, deb juda aniq.
+
+27
+00:02:15,460 --> 00:02:19,580
+Aslida, dizayn bo'yicha, ular bu hamma uchun mo'ljallanmaganini aytmoqchi.
+
+28
+00:02:19,580 --> 00:02:21,860
+Ular hashamatni shunday tasniflashadi.
+
+29
+00:02:21,860 --> 00:02:27,220
+Agar u hamma uchun mo'ljallangan bo'lib boshlasa, u qanday qilib hashamatli jozibadorga ega bo'ladi?
+
+30
+00:02:27,220 --> 00:02:28,580
+Shunday qilib, bu alohida bozor.
+
+31
+00:02:28,580 --> 00:02:35,139
+Va siz buni o'ylab payt, siz ehtimol avtomobillar, ehtimol kiy
+
+32
+00:02:35,139 --> 00:02:42,179
+im-kechak markalari, ehtimol zargarlik brendlari, ehtimol uy-joy, siz intilayotgan ko'chmas mulk turi, qaysi
+
+33
+00:02:42,179 --> 00:02:44,399
+hashamatli, qaysi tokcha.
+
+34
+00:02:44,399 --> 00:02:47,119
+Shunday qilib, bularning barchasi tokcha bozorni tashkil qiladi. Mart
+
+35
+00:02:47,119 --> 00:02:52,800
+bozorlari yuqori narxga va premium narxlarga asoslanganligi har doim ham to'g'ri emas.
+
+36
+00:02:52,800 --> 00:02:58,520
+Misol uchun, aytaylik, saratonning muayyan
+
+37
+00:02:58,520 --> 00:03:05,360
+shakli bilan og'rigan keksa fuqarolar uchun saraton davosi yoki bolalar uchun saraton davosi mavjud, pediatriya uchun pediatriyani saratonning o'ziga
+
+38
+00:03:05,360 --> 00:03:07,759
+xos turi uchun maqsad qilib qo'yadi.
+
+39
+00:03:07,759 --> 00:03:14,759
+Hatto ular tokcha bozorlardir, chunki ular ularga kerak bo'lgan mijozlar segmentining turiga qarab
+
+40
+00:03:14,759 --> 00:03:16,039
+tasniflanadi.
+
+41
+00:03:16,039 --> 00:03:20,440
+Asl tavsifimga qaytib, u ikkita so'nggi nuqtaga ega va u chiziq kabi cheksizlik emas
+
+42
+00:03:20,440 --> 00:03:22,960
+, balki ko'proq chiziq segmentiga o'xshaydi.
+
+43
+00:03:22,960 --> 00:03:29,279
+Segmentlangan bozor - bu turli mijozlar segmentlari uchun turli xil mahsulotlar mavjud.
+
+44
+00:03:29,279 --> 00:03:34,479
+Ular bir xil kompaniya yoki bir xil barqaror kelgan bo'lishi mumkin yoki bo'lmasligi mumkin, lekin turli
+
+45
+00:03:34,479 --> 00:03:38,399
+mijozlar segmentlari turli xil narsalarga muhtoj, chunki ular turli mahsulotlar ekansiz.
+
+46
+00:03:38,399 --> 00:03:42,039
+Va buni tushuntirish uchun oson misol aslida mobil telefonlardir.
+
+47
+00:03:42,039 --> 00:03:44,800
+Musiqani hamma narsadan ko'ra ko'proq qadrlaydigan ba'zilarimiz bor.
+
+48
+00:03:44,800 --> 00:03:48,000
+Ba'zilarimiz boshqa narsalardan ko'ra yaxshiroq kameralarni qadrlaymiz.
+
+49
+00:03:48,000 --> 00:03:53,720
+Hatto smartfon istamagan emas qadrlaymiz ba'zilarimiz, lekin
+
+50
+00:03:53,720 --> 00:03:58,320
+men har doim ekran vaqtining bu barrage istamayman, chunki menga eski xususiyati telefonimni qaytarib bering iltimos.
+
+51
+00:03:58,320 --> 00:04:00,360
+Shunday qilib, bu segmentlangan bozor.
+
+52
+00:04:00,360 --> 00:04:04,759
+Men aslida Samsung segmentli bozorning ajoyib namunasidir deb o'ylayman.
+
+53
+00:04:04,759 --> 00:04:10,240
+Uning yuqori darajali telefoni bor va u bo
+
+54
+00:04:10,240 --> 00:04:12,240
+zorning pastki uchida xususiyat telefonini ishlatib, yoki ehtimol hali ham qiladi.
+
+55
+00:04:12,240 --> 00:04:16,880
+Ammo u turli telefonlar, turli narxlar,
+
+56
+00:04:16,880 --> 00:04:18,440
+mijozlar segmentlarining turli to'plamlari uchun turli xil mahsulot xususiyatlariga ega.
+
+57
+00:04:18,440 --> 00:04:24,920
+Ko'p tomonlama platformalar sizning ikkita mijozlaringiz to'plamiga ega bo'lganlardir.
+
+58
+00:04:24,920 --> 00:04:29,079
+Masalan, taksi ilovasi uchun sizda chavandozlar va haydovchilar bo'lishi mumkin.
+
+59
+00:04:29,079 --> 00:04:33,160
+Elektron tijorat sayti uchun sizda sotuvchilar bor va sizda xaridorlar bor.
+
+60
+00:04:33,160 --> 00:04:37,559
+Kredit karta kompaniyasi uchun sizda bir tomonda savdo muassasalari va
+
+61
+00:04:37,559 --> 00:04:38,679
+boshqa tomonda iste'molchilar mavjud.
+
+62
+00:04:38,679 --> 00:04:45,079
+Shunday qilib, bu erda mijozlarning ikkala turini yollashingiz kerak bo'lgan bozor segmentining misollari mavjud.
+
+63
+00:04:45,079 --> 00:04:49,440
+Sotuvchi tomondan kelgan mijozlar va xaridor tomondan keladigan mijoz
+
+64
+00:04:49,440 --> 00:04:50,440
+lar mavjud. Bozor
+
+65
+00:04:50,440 --> 00:04:53,920
+segmentatsiyasi haqida juda keng nuqtai nazar.
+
+66
+00:04:53,920 --> 00:04:56,399
+Sizni mijozlarni segmentatsiya qilish orqali olib borishga ijozat bering.
+
+67
+00:04:56,399 --> 00:05:00,399
+Mijozlarni segmentlashingiz mumkin bo'lgan to'rtta o'zgaruvchi mavjud.
+
+68
+00:05:00,399 --> 00:05:05,399
+Va odatda siz mijozlar segmentini aniqlash uchun ulardan kamida ikkitasidan foydalanasiz.
+
+69
+00:05:05,399 --> 00:05:12,839
+Demografik mijozlar segmenti yoshi, daromadi, jinsi bo'yicha, birgalikdagi oila,
+
+70
+00:05:12,839 --> 00:05:20,399
+yadroviy oila, oilaning bosh ish haqi oluvchisining egallashi yoki oilaning ta'lim
+
+71
+00:05:20,399 --> 00:05:22,200
+maqomi bilan belgilanadi.
+
+72
+00:05:22,200 --> 00:05:27,040
+Bularning barchasi demografiya aniqlanishi mumkin bo'lgan o'zgaruvchilardir.
+
+73
+00:05:27,040 --> 00:05:33,079
+Shunday qilib, biz yoshlarni nishonga olishimiz mumkin, biz yosh qizlarni maqsad qilishimiz mumkin, moda mahsulotlari uchun emas, balki
+
+74
+00:05:33,079 --> 00:05:36,779
+faqat yosh qizlar va o'g'il bolalar uchun emas, masalan.
+
+75
+00:05:36,779 --> 00:05:39,239
+Demak, bu demografik segmentatsiya.
+
+76
+00:05:39,239 --> 00:05:44,279
+Ikkinchi o'lchov bo'lgan psixografik segmentatsiya turmush tarzi haqida.
+
+77
+00:05:44,279 --> 00:05:50,320
+Va sog'liqni saqlash ongli, ehtiros ongli, ochlik,
+
+78
+00:05:50,320 --> 00:05:57,359
+vaqt ochlik, qulaylik izlash, fitness izlash kabi so'zlarni o'ylaganingizda sizga intuitiv ravishda keladi.
+
+79
+00:05:57,359 --> 00:06:03,760
+Bularning barchasi bir xil demografik segment ichida, siz psixografik segmentlarni topasiz.
+
+80
+00:06:03,760 --> 00:06:09,399
+Shunday qilib, Hindistonning metro shaharlarida yashovchi 18 yosh
+
+81
+00:06:09,399 --> 00:06:13,160
+dan 30 yoshgacha bo'lgan yoshlar ichida sog'liqni saqlash xabardor bo'lgan bir to'da bo'ladi va sog'liqni saqlash ongli bo'lmagan yana bir kishi bo'ladi.
+
+82
+00:06:13,160 --> 00:06:18,440
+Shunday qilib, psixografik o'zgaruvchi sizning
+
+83
+00:06:18,559 --> 00:06:21,239
+auditoriyangizni faqat demografiyadan tashqarida tushunishga imkon beruvchi turmush tarzi o'zgaruvchisidir.
+
+84
+00:06:21,239 --> 00:06:27,320
+Geografiya, hind kontekstida juda muhim, 1,5 milliard kishi, har bir chekka, ehtimol, o'z-o'zidan bo
+
+85
+00:06:27,320 --> 00:06:31,679
+zor, har bir shahar albatta o'z-o'zidan bozordir.
+
+86
+00:06:31,679 --> 00:06:37,480
+Va shuning uchun, siz qaerdan boshlaysiz va qayer
+
+87
+00:06:37,480 --> 00:06:44,480
+ga uzayasiz, tadbirkorning rejalashtirishni boshlashi, uni rejalashtirishning bir qismi sifatida asoslashi juda muhimdir. Ox@@
+
+88
+00:06:44,480 --> 00:06:49,640
+irgisi xatti-harakatlar
+
+89
+00:06:54,239 --> 00:06:59,160
+dir, biz yuqori foydalanuvchilar bo'lgan odamlarni nishonga olmoqchimizmi, past foydalanuvchilar bo'lgan odamlarni nishonga olmoqchimizmi, tabiatan noz-ne'matli odamlarni nishonga olmoqchimizmi, ya'ni ular A mahsulotini sinab ko'rishadi va ular B mahsulotini sinab ko'rishadi yoki biz borib o'ta sodiq mijozni
+
+90
+00:06:59,160 --> 00:07:02,119
+qo'lga olishni xohlaymizmi.
+
+91
+00:07:02,119 --> 00:07:06,399
+Bu sizning mahsulotingizni ishga tushirganingizda yoki mahsulotingizni ishga tushirish
+
+92
+00:07:06,399 --> 00:07:10,359
+dan ancha oldin sizda mavjud bo'lgan tanlovlardir va siz maqsad qilmoqchi bo'lgan mijoz kimligini o'ylayapsiz.
+
+93
+00:07:10,359 --> 00:07:16,279
+Demografik, psixografik, geografik va xulq-atvor, bu mijozlarni ajratish
+
+94
+00:07:16,279 --> 00:07:18,880
+ingiz mumkin bo'lgan to'rtta sifat.
+
+95
+00:07:18,880 --> 00:07:27,079
+Bu erda qanday batafsil yoki bu erda mijozning shaxsini belgilashingiz mumkin qanchalik aniq.
+
+96
+00:07:27,079 --> 00:07:31,279
+Agar siz ko'zingizni yumsangiz, siz maqsad qilmoqchi bo'lgan mijozning rasmini olasiz va siz
+
+97
+00:07:31,279 --> 00:07:38,279
+odamlar kim ekanligi
+
+98
+00:07:43,200 --> 00:07:49,160
+haqida fikr olasiz, ularning tetikleyicilari nima, ularning to'siqlari nima, nima uchun ular hatto siz mavjud bo'lgan toifani hisobga olmoqdalar va bu darajadagi tafsilotlar sizda mavjud bo'lgan fikr haqida, sizning fikringiz uchun maqsadli mijoz haqida olsangiz,
+
+99
+00:07:49,160 --> 00:07:51,559
+unda siz borish uchun juda yaxshi joydasiz.

@@ -1,0 +1,463 @@
+1
+00:00:01,275 --> 00:00:06,307
+In questo video vorrei parlare del potere di creare e confrontare alternative.
+
+2
+00:00:06,307 --> 00:00:08,723
+E per farlo condividerò con me alcune ricerche
+
+3
+00:00:08,723 --> 00:00:13,572
+che Steven Dow ha svolto come borsista post-dottorato alla Stanford University.
+
+4
+00:00:14,741 --> 00:00:18,340
+Quando si progetta, ha più senso puntare sulla qualità
+
+5
+00:00:18,340 --> 00:00:21,940
+e cercare di trovare il miglior design possibile?
+
+6
+00:00:21,940 --> 00:00:29,131
+Oppure ha più senso puntare innanzitutto sulla quantità come percorso per cercare di imparare e capire?
+
+7
+00:00:29,131 --> 00:00:34,967
+Bayles e Orland raccontano una storia su un insegnante d'arte che divide la classe a metà
+
+8
+00:00:34,967 --> 00:00:37,046
+e racconta a metà della classe
+
+9
+00:00:37,046 --> 00:00:42,779
+: «Verrai valutato esclusivamente in base alla qualità della cosa migliore che realizzi».
+
+10
+00:00:42,779 --> 00:00:44,557
+All'altra metà della classe racconta
+
+11
+00:00:44,557 --> 00:00:48,281
+: «Verrai valutato in base alla quantità di cose che produci.
+
+12
+00:00:48,281 --> 00:00:52,446
+Non importa quanto sia buono; tutto ciò che conta è quanto guadagni».
+
+13
+00:00:52,446 --> 00:00:57,799
+E ciò che l'insegnante ha scoperto è che mentre il gruppo basato sulla quantità era impegnato a sfornare il nostro lavoro
+
+14
+00:00:57,799 --> 00:00:59,842
+e a imparare dai propri errori, il
+
+15
+00:00:59,842 --> 00:01:02,613
+gruppo che si occupava della qualità se ne stava seduto seduto a teorizzare, e alla fine
+
+16
+00:01:02,613 --> 00:01:07,705
+aveva ben poco da dimostrare per i propri sforzi se non teorie grandiose e mucchi di argilla morta.
+
+17
+00:01:07,705 --> 00:01:14,096
+Quindi questo ci dà l'intuizione che la rapida produzione di molte alternative abbia molto valore.
+
+18
+00:01:14,096 --> 00:01:19,095
+E per approfondire la questione, io e Steven abbiamo chiesto a qualcuno di creare dispositivi per far cadere le uova.
+
+19
+00:01:19,095 --> 00:01:21,096
+Potresti averlo fatto quando eri al liceo.
+
+20
+00:01:21,096 --> 00:01:23,898
+Se non l'hai fatto, è molto divertente e ti suggerisco di provarlo.
+
+21
+00:01:23,898 --> 00:01:25,708
+E quello che puoi fare con un dispositivo per far cadere le uova
+
+22
+00:01:25,708 --> 00:01:30,286
+è costruire un aggeggio che proteggerà un uovo dalla caduta.
+
+23
+00:01:30,286 --> 00:01:36,432
+Qui ne abbiamo buttato uno dalla finestra del mio ufficio al terzo piano e, guarda caso, l'uovo sopravvive.
+
+24
+00:01:36,432 --> 00:01:42,083
+E abbiamo testato un sacco di persone in merito a questo design e le persone hanno escogitato cose di ogni genere.
+
+25
+00:01:42,083 --> 00:01:47,588
+Hanno buone idee e cattive idee e soluzioni creative, e davvero prive di fantasia.
+
+26
+00:01:47,588 --> 00:01:50,460
+E una cosa davvero interessante è che,
+
+27
+00:01:50,460 --> 00:01:58,479
+nel complesso, le persone spesso scelgono un'idea nella fase iniziale e la seguono a loro scapito.
+
+28
+00:01:58,479 --> 00:02:02,582
+Ecco quindi un paio di partecipanti che parlano di quell'esperienza.
+
+29
+00:02:02,582 --> 00:02:07,395
+(No, non lo so, per qualche motivo questa è... questa sembra essere l'unica idea,
+
+30
+00:02:07,395 --> 00:02:12,163
+in quanto ci deve essere una piattaforma e poi, se possibile, sarà ricoperta dai materiali.
+
+31
+00:02:12,163 --> 00:02:14,286
+Io... non vedo altro modo.
+
+32
+00:02:14,286 --> 00:02:18,331
+>> Non sono molto bravo a pensare fuori dagli schemi,
+
+33
+00:02:18,331 --> 00:02:21,977
+quindi avevo solo un'idea e volevo provare a farla funzionare.
+
+34
+00:02:21,977 --> 00:02:27,512
+>> In un certo senso ho scelto l'intera idea del paracadute e quello che avevo fin dall'inizio. Quindi.
+
+35
+00:02:27,512 --> 00:02:33,249
+>> Questo è l'approccio migliore per un progetto di questo tipo.)
+
+36
+00:02:34,172 --> 00:02:38,970
+Quello che vediamo qui è un esempio di ciò che Karl Duncker chiamava «fissazione funzionale».
+
+37
+00:02:38,970 --> 00:02:44,585
+In una serie di esperimenti condotti negli anni '40, affidò alle persone compiti come questo:
+
+38
+00:02:44,585 --> 00:02:50,103
+«Attaccate la candela al muro in modo che la cera non goccioli sul tavolo». Il
+
+39
+00:02:50,103 --> 00:02:53,352
+dieci, venti percento delle persone l'ha capito.
+
+40
+00:02:53,352 --> 00:03:03,245
+Prenditi un momento e vedi se riesci a capirlo.
+
+41
+00:03:03,245 --> 00:03:07,665
+La soluzione, che avete in coppia, ma scommetto che molti non l'hanno fatto,
+
+42
+00:03:07,665 --> 00:03:13,495
+è prendere la scatola che contiene i puntini e usarla come contenitore per la candela.
+
+43
+00:03:13,495 --> 00:03:16,619
+Ciò eviterà che la cera goccioli sul tavolo.
+
+44
+00:03:16,619 --> 00:03:24,239
+E la cosa interessante è che, siccome i puntini sono in una scatola, noi non vediamo la scatola.
+
+45
+00:03:24,239 --> 00:03:29,640
+Se si dà alle persone la stessa identica impostazione, in cui i puntini sono fuori dagli schemi, all'
+
+46
+00:03:29,640 --> 00:03:33,851
+improvviso la scatola diventa ovviamente disponibile come risorsa
+
+47
+00:03:33,851 --> 00:03:37,074
+e quasi tutti risolvono esattamente lo stesso problema.
+
+48
+00:03:37,074 --> 00:03:39,463
+Quindi io e Stephen siamo partiti e abbiamo cercato di capire
+
+49
+00:03:39,463 --> 00:03:44,788
+se potevamo aumentare il processo di progettazione delle persone per indurle a esplorare altre alternative.
+
+50
+00:03:44,788 --> 00:03:49,533
+E una delle cose che abbiamo fatto è stata costringere le persone a trovare più alternative in parallelo. La
+
+51
+00:03:49,533 --> 00:03:52,162
+chiamiamo prototipazione parallela
+
+52
+00:03:52,162 --> 00:03:58,653
+e in questo particolare studio abbiamo chiesto a persone di progettare pubblicità grafiche per il web.
+
+53
+00:03:58,653 --> 00:04:01,509
+Quindi, metteremo le persone in una delle due condizioni seguenti:
+
+54
+00:04:01,509 --> 00:04:07,824
+o si troveranno in una condizione seriale, in cui verranno creati in modo iterativo sei prototipi dall'inizio alla fine;
+
+55
+00:04:07,824 --> 00:04:13,635
+o in una condizione parallela, in cui creerai tre alternative, otterrai feedback, ne creerai altri due,
+
+56
+00:04:13,635 --> 00:04:16,080
+riceverai feedback e poi ne creerai una finale.
+
+57
+00:04:16,080 --> 00:04:20,834
+Vorrei chiarire che la quantità di tempo disponibile era esattamente la stessa in entrambe le condizioni
+
+58
+00:04:20,834 --> 00:04:24,506
+e in entrambe le condizioni le persone hanno ricevuto esattamente la stessa quantità di feedback.
+
+59
+00:04:24,506 --> 00:04:27,631
+L'unica differenza è quando e come l'hanno ricevuto.
+
+60
+00:04:29,354 --> 00:04:33,709
+E, ancora una volta, le persone escogitano cose di ogni genere: idee creative e idee scadenti,
+
+61
+00:04:33,709 --> 00:04:41,923
+ben eseguite e mal eseguite, e, nel complesso, siamo in grado di misurare, utilizzando l'analisi web, la
+
+62
+00:04:41,923 --> 00:04:46,617
+percentuale di clic con cui le persone hanno cliccato su questi annunci pubblicitari.
+
+63
+00:04:46,617 --> 00:04:52,580
+E così, negli ultimi anni, abbiamo pubblicato milioni di annunci pubblicitari sul Web.
+
+64
+00:04:52,580 --> 00:04:57,868
+E ciò che vediamo, in termini aggregati, è che i partecipanti che hanno ricevuto una medicina di progettazione parallela,
+
+65
+00:04:57,868 --> 00:05:02,806
+costretti a creare più alternative in parallelo, hanno avuto una percentuale di clic più elevata:
+
+66
+00:05:02,806 --> 00:05:07,168
+gli annunci che hanno creato hanno ricevuto più clic rispetto agli annunci in condizioni seriali.
+
+67
+00:05:07,168 --> 00:05:13,247
+E non solo, ma le persone che hanno fatto clic su quegli annunci e poi sono andate sul sito
+
+68
+00:05:13,247 --> 00:05:16,329
+hanno successivamente trascorso molto più tempo su quel sito
+
+69
+00:05:16,329 --> 00:05:21,500
+e ciò ci sta dicendo che stiamo facendo sì che le persone giuste visualizzino quegli annunci.
+
+70
+00:05:22,039 --> 00:05:27,799
+Abbiamo inoltre chiesto a esperti, sia professionisti della pubblicità che clienti di questo sito Web, di
+
+71
+00:05:27,799 --> 00:05:34,171
+valutare la qualità degli annunci pubblicitari e gli esperti hanno anche valutato la qualità degli annunci paralleli come più elevata.
+
+72
+00:05:34,171 --> 00:05:38,720
+E poi abbiamo fatto valutare gli annunci da una folla online in base alla diversità degli annunci.
+
+73
+00:05:38,720 --> 00:05:42,592
+E ciò che vediamo è che anche gli annunci in modalità parallela sono più diversificati.
+
+74
+00:05:44,330 --> 00:05:48,625
+E allora perché un approccio parallelo produce risultati migliori?
+
+75
+00:05:49,379 --> 00:05:53,754
+Penso che una delle cose importanti della creazione di più alternative in
+
+76
+00:05:53,754 --> 00:05:56,904
+parallelo sia quella di separare il tuo ego da ciò che crei.
+
+77
+00:05:56,904 --> 00:06:02,655
+Se ho una sola idea e tu la critichi, la tratterò come un feedback su di me;
+
+78
+00:06:02,655 --> 00:06:06,412
+mentre se ho più idee diverse e ricevo critiche su di esse,
+
+79
+00:06:06,412 --> 00:06:12,150
+posso vedere che si tratta di feedback sulle idee e non di un referendum su di me come persona.
+
+80
+00:06:12,150 --> 00:06:18,083
+Inoltre, automaticamente, creando più alternative, le persone sono ispirate a confrontare ciò che hanno creato
+
+81
+00:06:18,083 --> 00:06:23,213
+e provare a trasferire ciò che hanno imparato da un progetto man mano che vanno avanti in futuro.
+
+82
+00:06:24,029 --> 00:06:27,173
+E vediamo questo trasferimento su un'ampia varietà di domini.
+
+83
+00:06:27,173 --> 00:06:30,847
+Ad esempio, nella ricerca di Dedre Gentner sulla negoziazione commerciale,
+
+84
+00:06:30,847 --> 00:06:34,524
+ha chiesto ai partecipanti di leggere i casi di business school
+
+85
+00:06:34,524 --> 00:06:40,286
+e ha chiesto alle persone di leggerli uno alla volta e di riflettere su ciascuno di essi singolarmente,
+
+86
+00:06:40,286 --> 00:06:44,555
+oppure ha chiesto a persone di leggerli due alla volta e confrontarli.
+
+87
+00:06:44,555 --> 00:06:49,219
+E ciò che ha scoperto è che far confrontare due casi,
+
+88
+00:06:49,219 --> 00:06:53,057
+per poterli confrontare e vedere le somiglianze,
+
+89
+00:06:53,057 --> 00:06:58,804
+ha portato a un triplo aumento della saggezza che erano in grado
+
+90
+00:06:58,804 --> 00:07:04,506
+di trarre da quei casi e trasferirli a un nuovo compito negoziale.
+
+91
+00:07:04,506 --> 00:07:10,410
+Quindi, ciò che abbiamo ottenuto è che forse ci sono dei grandi vantaggi nel creare più alternative,
+
+92
+00:07:10,410 --> 00:07:13,980
+specialmente per i team di progettazione e non solo per la progettazione individuale.
+
+93
+00:07:13,980 --> 00:07:18,925
+Quindi il prossimo esperimento che abbiamo eseguito ha riguardato la condivisione di più alternative.
+
+94
+00:07:20,064 --> 00:07:23,846
+Stessa idea di base: questa volta abbiamo un nuovo cliente.
+
+95
+00:07:23,846 --> 00:07:27,048
+E faremo in modo che le persone ne creino e ne condividano di più, ne
+
+96
+00:07:27,048 --> 00:07:29,423
+creino di più e condividano il loro meglio,
+
+97
+00:07:29,423 --> 00:07:32,319
+oppure ne creeranno e condivideranno solo uno.
+
+98
+00:07:32,319 --> 00:07:35,758
+I partecipanti hanno ideato molti design diversi.
+
+99
+00:07:35,758 --> 00:07:37,781
+E [quello che] puoi vedere è che
+
+100
+00:07:37,781 --> 00:07:42,327
+la condizione «condividi più» supera drasticamente le altre due condizioni.
+
+101
+00:07:42,327 --> 00:07:48,257
+Pertanto, la possibilità di creare e condividere più progetti presenta vantaggi particolarmente significativi per i team.
+
+102
+00:07:48,257 --> 00:07:50,826
+E ci sono diverse ragioni per questo.
+
+103
+00:07:50,826 --> 00:07:55,117
+Vorrei segnalarne uno in particolare, che è l'aumento del rapporto di gruppo.
+
+104
+00:07:55,117 --> 00:07:59,745
+Quando abbiamo chiesto alle persone cosa pensavano del loro compagno di squadra, sia prima che dopo l'attività,
+
+105
+00:07:59,745 --> 00:08:06,784
+nelle condizioni di creazione e condivisione di uno, le persone si sono sentite peggio per il loro compagno di squadra in seguito:
+
+106
+00:08:06,784 --> 00:08:13,907
+l'approccio progettuale unico può creare inimicizia tra i colleghi del team e ostilità,
+
+107
+00:08:13,907 --> 00:08:19,404
+mentre, quando creavano e condividevano più progetti, le persone si sentivano meglio con i propri compagni di squadra in seguito.
+
+108
+00:08:20,465 --> 00:08:25,290
+Un importante vantaggio della condivisione di più progetti, sia con gli utenti che con i designer,
+
+109
+00:08:25,290 --> 00:08:30,898
+è che le alternative forniscono un vocabolario per parlare dello spazio dei progetti possibili.
+
+110
+00:08:30,898 --> 00:08:35,072
+Come hanno dimostrato Tohidi e colleghi, ciò potrebbe essere particolarmente utile per gli utenti
+
+111
+00:08:35,072 --> 00:08:38,220
+perché gli utenti non sanno quale sia lo spazio dei possibili progetti.
+
+112
+00:08:38,220 --> 00:08:42,407
+Quindi avere più alternative fornisce questo vocabolario.
+
+113
+00:08:43,268 --> 00:08:46,559
+Spero che la conferenza di oggi vi abbia fornito gli strumenti concettuali
+
+114
+00:08:46,559 --> 00:08:49,490
+per spiegare perché è utile creare molte alternative diverse.
+
+115
+00:08:49,490 --> 00:08:53,302
+E spero che questo ti sia davvero utile durante i tuoi progetti di design.
+
+116
+00:08:53,302 --> 00:08:56,640
+Ci vediamo la prossima volta.

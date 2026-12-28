@@ -1,0 +1,607 @@
+1
+00:00:00,740 --> 00:00:04,627
+We've talked about the importance
+of good user stories,
+
+2
+00:00:04,627 --> 00:00:09,560
+both as providing a quality anchor
+point for your work with an agile team.
+
+3
+00:00:09,560 --> 00:00:14,134
+And as kind of a signal to call it out,
+when you really don't know enough to go
+
+4
+00:00:14,134 --> 00:00:18,134
+off and build something and
+what you need to do is just spend a little
+
+5
+00:00:18,134 --> 00:00:21,789
+bit of time going and
+doing some discovery about your users.
+
+6
+00:00:21,789 --> 00:00:24,141
+And we talked about specifically how,
+
+7
+00:00:24,141 --> 00:00:28,220
+every user story should thread back
+to a persona and a job to be done.
+
+8
+00:00:28,220 --> 00:00:32,775
+Each one should have this testable reward
+that we know is important to the customer
+
+9
+00:00:32,775 --> 00:00:34,492
+because of our proposition and
+
+10
+00:00:34,492 --> 00:00:38,610
+because of our propositions relationship
+to one of their jobs to be done.
+
+11
+00:00:38,610 --> 00:00:39,915
+So, no problem, right?
+
+12
+00:00:39,915 --> 00:00:40,731
+You just go off and do that.
+
+13
+00:00:40,731 --> 00:00:43,941
+Well, most of us find,
+even if we're single person startup or
+
+14
+00:00:43,941 --> 00:00:48,640
+we work at 100,000 person company, it's
+always hard to find time to do research.
+
+15
+00:00:48,640 --> 00:00:53,131
+You will hear, for example,
+from your stakeholders, things like this.
+
+16
+00:00:53,131 --> 00:00:55,930
+Well, we that'd be great, but
+we just don't have the time now.
+
+17
+00:00:55,930 --> 00:01:00,714
+I think we already got some clip art and
+made some personas.
+
+18
+00:01:00,714 --> 00:01:02,338
+We just gotta get this done.
+
+19
+00:01:02,338 --> 00:01:05,372
+We don't want to make
+a science project out of it.
+
+20
+00:01:05,372 --> 00:01:08,936
+And there's a perfectly legitimate
+sentiments behind those things.
+
+21
+00:01:08,936 --> 00:01:13,666
+They probably had bad experiences with
+research that wasn't economically very
+
+22
+00:01:13,666 --> 00:01:18,059
+relevant, that wasn't done well,
+that was maybe big research upfront.
+
+23
+00:01:18,059 --> 00:01:22,182
+And they're a little gun shy,
+is what you'll probably tend to find.
+
+24
+00:01:22,182 --> 00:01:26,087
+And yet, the statistics are not in our
+favor, if we believe that a lot of
+
+25
+00:01:26,087 --> 00:01:30,090
+the waste happens because,
+we don't know quite enough about the user.
+
+26
+00:01:30,090 --> 00:01:34,610
+So, assuming that we subscribe to this
+idea that we should be doing just enough
+
+27
+00:01:34,610 --> 00:01:38,855
+work to make sure we know something is
+important to the user before we spend
+
+28
+00:01:38,855 --> 00:01:42,500
+geometrically more time and
+money, building it in software.
+
+29
+00:01:42,500 --> 00:01:47,478
+Well, let's talk a little bit
+more about these research methods
+
+30
+00:01:47,478 --> 00:01:49,659
+within continuous design.
+
+31
+00:01:49,659 --> 00:01:54,542
+We've talked, there are three principal
+ones, really what we've talked about so
+
+32
+00:01:54,542 --> 00:01:58,529
+far and what we're kind of focused
+on this particular course is this,
+
+33
+00:01:58,529 --> 00:02:02,856
+question of how we go out and do subject
+interviews where we have a subject,
+
+34
+00:02:02,856 --> 00:02:06,340
+we screen and
+we do these subject interviews.
+
+35
+00:02:06,340 --> 00:02:07,880
+We asked them for instance,
+
+36
+00:02:07,880 --> 00:02:12,010
+what are the top three hardest things
+about completing these HVAC repairs?
+
+37
+00:02:12,010 --> 00:02:13,970
+We don't say anything else,
+we don't tell them.
+
+38
+00:02:13,970 --> 00:02:16,679
+We wouldn't necessarily tell them we're
+working on a piece of software and
+
+39
+00:02:16,679 --> 00:02:19,191
+we see what we hear, that's
+the instrument you're learning about.
+
+40
+00:02:19,191 --> 00:02:22,911
+That's the instrument we use for this and
+you don't make a big deal about it.
+
+41
+00:02:22,911 --> 00:02:24,631
+You can take an afternoon,
+you can take a day.
+
+42
+00:02:24,631 --> 00:02:27,024
+It doesn't have to be a weeklong sprint.
+
+43
+00:02:27,024 --> 00:02:29,501
+And you should treat this
+though as a hypothesis.
+
+44
+00:02:29,501 --> 00:02:33,230
+It's not like you make a persona and
+it's like laying a cement foundation.
+
+45
+00:02:33,230 --> 00:02:36,667
+It is an asset that answers
+questions that you had at the time.
+
+46
+00:02:36,667 --> 00:02:41,019
+And it is perfectly normal and perfectly
+predictable that you're going to run into
+
+47
+00:02:41,019 --> 00:02:44,091
+a situation, where that research and
+those personas you
+
+48
+00:02:44,091 --> 00:02:48,451
+created do not answer the questions that
+you have at the moment and that's fine.
+
+49
+00:02:48,451 --> 00:02:50,680
+It's just a signal that you should go and
+fresh them up.
+
+50
+00:02:50,680 --> 00:02:54,186
+Go get those answers that you
+now know you need to have.
+
+51
+00:02:54,186 --> 00:02:58,072
+Here, we'll just quickly recap with
+the demand hypothesis we're saying,
+
+52
+00:02:58,072 --> 00:03:00,540
+do we have evidence that
+the persona wants this?
+
+53
+00:03:00,540 --> 00:03:03,980
+How do we use MVPs and
+the tools of lean startup to go do that.
+
+54
+00:03:03,980 --> 00:03:06,567
+That's something we'll
+spend a lot more time on in
+
+55
+00:03:06,567 --> 00:03:10,598
+the next course in the specialization
+hypothesis driven development as well as
+
+56
+00:03:10,598 --> 00:03:12,778
+the course after that, agile analytics.
+
+57
+00:03:12,778 --> 00:03:16,636
+But essentially what we're doing
+is creating experiments where
+
+58
+00:03:16,636 --> 00:03:18,318
+the user is given a choice and
+
+59
+00:03:18,318 --> 00:03:22,396
+they make the choice that they're
+interested in that proposition.
+
+60
+00:03:22,396 --> 00:03:25,182
+I'll show you an example and
+a counter example of that in a second.
+
+61
+00:03:25,182 --> 00:03:29,803
+And then, finally, we have this
+usability hypothesis where we do single
+
+62
+00:03:29,803 --> 00:03:34,370
+subject usability tests,
+we're not worried about the right problem.
+
+63
+00:03:34,370 --> 00:03:35,890
+We're not worried about demand.
+
+64
+00:03:35,890 --> 00:03:39,211
+We're specifically focused on
+answering the question of,
+
+65
+00:03:39,211 --> 00:03:40,973
+can the user use this software.
+
+66
+00:03:40,973 --> 00:03:44,753
+All of these things throughout the
+specialization, you will learn how to do
+
+67
+00:03:44,753 --> 00:03:48,473
+in an afternoon and you can get practice
+enough where you can just pick up and
+
+68
+00:03:48,473 --> 00:03:51,806
+do just enough research to answer
+the questions that you've got.
+
+69
+00:03:51,806 --> 00:03:54,767
+And hope you'll get
+comfortable with that habit and
+
+70
+00:03:54,767 --> 00:03:59,479
+comfortable with the idea that good design
+research and good customer discovery,
+
+71
+00:03:59,479 --> 00:04:03,810
+isn't something that holds up to any
+possible question that might come up.
+
+72
+00:04:03,810 --> 00:04:07,608
+It's something that's just enough research
+to answer the questions that matter to you
+
+73
+00:04:07,608 --> 00:04:08,140
+right now.
+
+74
+00:04:08,140 --> 00:04:11,040
+More is too much, less is too little.
+
+75
+00:04:11,040 --> 00:04:15,483
+Here's a really interesting story,
+Phillips had a focus group I believe,
+
+76
+00:04:15,483 --> 00:04:19,591
+where they had young people and
+you look at their new boombox designs.
+
+77
+00:04:19,591 --> 00:04:23,217
+And they had a new yellow one they
+were thinking of making asked, hey,
+
+78
+00:04:23,217 --> 00:04:25,340
+do you guys like this yellow one?
+
+79
+00:04:25,340 --> 00:04:28,285
+And they all said of course yeah,
+that sounds great.
+
+80
+00:04:28,285 --> 00:04:31,289
+I'll have my $30 now for
+participating in this and
+
+81
+00:04:31,289 --> 00:04:35,306
+I'm going to go home to watch whatever
+young people watch on TV nowadays.
+
+82
+00:04:35,306 --> 00:04:38,974
+What they found though was that they
+also offered them a boombox, they could
+
+83
+00:04:38,974 --> 00:04:42,951
+actually take one on the way out, sort of
+interesting and you know what happened?
+
+84
+00:04:44,340 --> 00:04:45,890
+They all took the black boombox.
+
+85
+00:04:45,890 --> 00:04:47,215
+So, why is that?
+
+86
+00:04:47,215 --> 00:04:50,131
+Was it that they,
+why did they lie to this moderator?
+
+87
+00:04:50,131 --> 00:04:55,723
+Well, this is the reason why when we look
+at these different research methods,
+
+88
+00:04:55,723 --> 00:05:00,250
+there is a difference between what
+we do here and what we do here.
+
+89
+00:05:00,250 --> 00:05:04,040
+If we just went and did the subject
+interviews and we could ask the subject,
+
+90
+00:05:04,040 --> 00:05:07,830
+now that we understand your problems,
+would you like to buy one of these and
+
+91
+00:05:07,830 --> 00:05:09,054
+get a reliable answer.
+
+92
+00:05:09,054 --> 00:05:12,230
+That would be so much better,
+it really would, but we can't do that.
+
+93
+00:05:12,230 --> 00:05:17,780
+And so this kind of yellow boombox story
+shows us why we need to do those things.
+
+94
+00:05:17,780 --> 00:05:22,717
+And so, I would think about your demand
+hypothesis as distinct from the material
+
+95
+00:05:22,717 --> 00:05:26,073
+you're learning about now
+with subject interviews.
+
+96
+00:05:26,073 --> 00:05:27,932
+Later on, the course will focus on this.
+
+97
+00:05:27,932 --> 00:05:32,223
+But one way is that, we always want to
+frame these demand hypothesis like this,
+
+98
+00:05:32,223 --> 00:05:36,271
+if we do something for the persona then
+they will respond in a certain way.
+
+99
+00:05:36,271 --> 00:05:39,570
+And instead of just asking them,
+would you want this as a hypothetical?
+
+100
+00:05:39,570 --> 00:05:42,001
+We have to present them
+with a real choice and
+
+101
+00:05:42,001 --> 00:05:44,564
+that might mean putting
+up a Google AdWords and
+
+102
+00:05:44,564 --> 00:05:48,131
+seeing if somebody out there on
+the internet clicks on it or not.
+
+103
+00:05:48,131 --> 00:05:50,813
+It might mean in an enterprise
+context saying, hey, well,
+
+104
+00:05:50,813 --> 00:05:54,180
+if you think this is really important,
+what do you think about prepaying for
+
+105
+00:05:54,180 --> 00:05:55,810
+a bunch of licenses or something?
+
+106
+00:05:55,810 --> 00:05:59,762
+But we'll learn more about that in their
+resources at the end of course, but
+
+107
+00:05:59,762 --> 00:06:04,025
+it's different than the work that we do
+here where we're talking to subjects also
+
+108
+00:06:04,025 --> 00:06:05,654
+different than the work we do.
+
+109
+00:06:05,654 --> 00:06:07,191
+We're doing usability testing,
+
+110
+00:06:07,191 --> 00:06:10,340
+which you'll also learn about
+later in the specialization.
+
+111
+00:06:10,340 --> 00:06:14,483
+So the punchline is, learn how to focus
+your research and answer the questions you
+
+112
+00:06:14,483 --> 00:06:17,905
+have, acknowledged that,
+just because you did some research before,
+
+113
+00:06:17,905 --> 00:06:21,807
+that doesn't mean it's going to answer
+all the questions you'll ever have and
+
+114
+00:06:21,807 --> 00:06:22,728
+that's normal.
+
+115
+00:06:22,728 --> 00:06:24,510
+And try to make time to do it.
+
+116
+00:06:24,510 --> 00:06:27,483
+It doesn't necessarily need to
+be a lot of time especially,
+
+117
+00:06:27,483 --> 00:06:29,538
+when you get more practice to doing this.
+
+118
+00:06:29,538 --> 00:06:32,057
+And a couple of course resources,
+if you feel like,
+
+119
+00:06:32,057 --> 00:06:34,476
+I want to know more about this now and
+that's fine.
+
+120
+00:06:34,476 --> 00:06:39,192
+One, you can see a link here to a talk
+called Just Enough Research by a woman
+
+121
+00:06:39,192 --> 00:06:40,430
+named Erika Hall.
+
+122
+00:06:40,430 --> 00:06:43,600
+It's an excellent talk,
+essentially about this very topic.
+
+123
+00:06:43,600 --> 00:06:47,315
+And then the second link is to
+the customer discovery handbook that I
+
+124
+00:06:47,315 --> 00:06:48,041
+published.
+
+125
+00:06:48,041 --> 00:06:51,600
+Which has kind of a cheat cheat, a set
+of cookbooks about how to do these three
+
+126
+00:06:51,600 --> 00:06:55,442
+different types of inquiry, depending on
+where you are in that continuous design
+
+127
+00:06:55,442 --> 00:06:57,861
+process and
+what questions you have at the moment.

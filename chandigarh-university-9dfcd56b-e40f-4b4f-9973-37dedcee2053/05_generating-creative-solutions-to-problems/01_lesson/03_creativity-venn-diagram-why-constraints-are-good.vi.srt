@@ -1,0 +1,319 @@
+1
+00:00:00,000 --> 00:00:08,726
+[ÂM NHẠC]
+
+2
+00:00:08,726 --> 00:00:14,045
+Đây là một sơ đồ hoạt hình mà tôi đã thực
+
+3
+00:00:14,045 --> 00:00:19,284
+hiện cho thấy ba trong số các thực thể rộng lớn phải có để bất kỳ giải pháp nào có thể sáng tạo và hoạt động.
+
+4
+00:00:19,284 --> 00:00:24,136
+Ở bên phải màu vàng là kích thích, rõ ràng là cần phải có
+
+5
+00:00:24,136 --> 00:00:28,568
+một vấn đề được xác định rõ ràng để giải quyết và một lý do để giải quyết nó.
+
+6
+00:00:28,568 --> 00:00:33,173
+Và đó hẳn là vấn đề đúng đắn, mà tôi sẽ tìm hiểu thêm trong một thời gian khác khi tôi
+
+7
+00:00:33,173 --> 00:00:36,475
+thảo luận về giai đoạn xác định của phương pháp giải quyết vấn đề,
+
+8
+00:00:36,475 --> 00:00:38,829
+tư duy thiết kế chỉ sau một lát oo.
+
+9
+00:00:38,829 --> 00:00:43,006
+Cũng
+
+10
+00:00:43,006 --> 00:00:47,540
+được viết trong vòng tròn màu vàng đó có những ràng buộc, bởi vì những ràng buộc thực sự có thể giúp bạn sáng tạo hơn.
+
+11
+00:00:47,540 --> 00:00:51,680
+Đây là một phép ẩn dụ về lý do tại sao lại như vậy, khi tôi còn nhỏ, vợ tôi và
+
+12
+00:00:51,680 --> 00:00:56,513
+tôi tham gia một lớp dạy nuôi dạy con cái và giáo viên đã nói điều gì đó thú vị về các quy tắc và
+
+13
+00:00:56,513 --> 00:00:57,148
+một gia đình.
+
+14
+00:00:57,148 --> 00:01:02,013
+Người hướng dẫn nói, hãy tưởng tượng một sân chơi nhỏ nằm
+
+15
+00:01:02,013 --> 00:01:06,227
+giữa bốn con đường rất đông đúc trong thành phố với hàng tấn giao thông,
+
+16
+00:01:06,227 --> 00:01:10,280
+bây giờ vì bọn trẻ sợ hãi trước sự hỗn loạn của giao thông,
+
+17
+00:01:10,280 --> 00:01:14,738
+chúng tóm lại trong khu vực an toàn ngay trung tâm của sân chơi, nơi
+
+18
+00:01:14,738 --> 00:01:18,830
+xa nhất với những chiếc xe tải lớn và những chiếc xe ồn ào.
+
+19
+00:01:18,830 --> 00:01:23,482
+Bây giờ, hãy tưởng tượng rằng thành phố dựng một hàng rào cao xung quanh sân chơi đó,
+
+20
+00:01:23,482 --> 00:01:28,362
+một rào cản báo hiệu cho bọn trẻ rằng bất cứ nơi nào trong hàng rào này đều an toàn và
+
+21
+00:01:28,362 --> 00:01:29,480
+ổn để chơi.
+
+22
+00:01:29,480 --> 00:01:34,254
+Họ sẽ không giới
+
+23
+00:01:43,340 --> 00:01:46,281
+hạn mình ở trung tâm của sân chơi nữa, mà thay vào đó họ sẽ chạy thẳng đến hàng rào, thậm chí có thể là khí hậu và chế nhạo ô tô, bất cứ điểm nào là quy tắc của một gia đình mang lại cho trẻ em cấu trúc giống như sự ràng buộc của hàng rào.
+
+24
+00:01:46,281 --> 00:01:50,222
+Họ cho trẻ biết ranh giới của hành vi nào được chấp nhận và không chấp nhận được,
+
+25
+00:01:50,222 --> 00:01:52,230
+và những gì chúng được phép làm.
+
+26
+00:01:52,230 --> 00:01:54,600
+Đây là cách nó xảy ra với sự sáng tạo.
+
+27
+00:01:54,600 --> 00:01:58,742
+Các ràng buộc xác định ranh giới của
+
+28
+00:01:58,742 --> 00:02:02,830
+một dự án sáng tạo và khuôn khổ cho những gì bạn có thể làm và không thể làm.
+
+29
+00:02:02,830 --> 00:02:07,094
+Họ đưa ra cấu trúc và một số quy tắc không chỉ cho phép nhiều tư
+
+30
+00:02:07,094 --> 00:02:10,789
+duy linh hoạt bên trong chúng, những ràng buộc của chúng còn khơi dậy ý tưởng.
+
+31
+00:02:10,789 --> 00:02:15,143
+Ví dụ,
+
+32
+00:02:15,143 --> 00:02:19,060
+một ngày nọ, tôi đang làm việc với lớp mẫu giáo của con trai tôi tại trường mẫu giáo hợp tác của họ cách đây rất lâu, giáo viên của họ nói, được
+
+33
+00:02:19,060 --> 00:02:21,571
+rồi, các con, đã đến lúc sáng tạo, hãy sáng tạo.
+
+34
+00:02:21,571 --> 00:02:25,754
+Sau đó, tôi nghĩ cô ấy đi ra ngoài hút thuốc, bọn trẻ chỉ ngồi đó
+
+35
+00:02:25,754 --> 00:02:30,940
+không biết phải làm gì, và chúng không biết chúng phải làm gì.
+
+36
+00:02:30,940 --> 00:02:33,090
+Vì vậy, tôi đã đưa ra cho họ một số ràng buộc.
+
+37
+00:02:33,090 --> 00:02:35,881
+Họ phải vẽ một bức vẽ hoặc một tác phẩm điêu khắc bằng cách sử dụng một số màu sắc.
+
+38
+00:02:35,881 --> 00:02:39,638
+Và nó hẳn phải có ít nhất hai
+
+39
+00:02:39,638 --> 00:02:44,000
+thứ khác nhau tranh cãi như hai con bọ hoặc động vật hoặc con người là người ngoài hành tinh.
+
+40
+00:02:44,000 --> 00:02:46,882
+Một khi họ có những quy tắc đó, họ trở nên phấn khích và
+
+41
+00:02:46,882 --> 00:02:51,372
+họ rơi vào nhiệm vụ, và tất cả họ đều nghĩ ra những điều cực kỳ khác nhau mà tất cả đều
+
+42
+00:02:51,372 --> 00:02:53,066
+phù hợp với những ràng buộc.
+
+43
+00:02:53,066 --> 00:02:56,546
+Những ràng buộc cũng làm điều đó cho sự sáng tạo và giải quyết vấn đề.
+
+44
+00:02:56,546 --> 00:02:59,658
+Những hạn chế có thể hoạt động trong một ngân sách nhỏ,
+
+45
+00:02:59,658 --> 00:03:01,731
+họ có thể có thời hạn
+
+46
+00:03:01,731 --> 00:03:06,110
+hoặc phải làm việc với một người khác mà có thể bạn không muốn làm việc cùng.
+
+47
+00:03:06,110 --> 00:03:08,929
+Vì vậy, đó là vòng tròn màu vàng.
+
+48
+00:03:08,929 --> 00:03:12,635
+Ở dưới cùng của sơ đồ là vòng tròn kiến thức màu hồng,
+
+49
+00:03:12,635 --> 00:03:16,995
+bạn cần biết rất nhiều thứ về một vấn đề trước khi bạn có thể giải quyết nó, hoặc
+
+50
+00:03:16,995 --> 00:03:21,240
+ít nhất là có một số người trong phòng biết rất nhiều về nó.
+
+51
+00:03:21,240 --> 00:03:25,318
+Hãy tưởng tượng một nhóm họa sĩ biếm họa chuyên nghiệp, đừng xúc phạm,
+
+52
+00:03:25,318 --> 00:03:28,904
+tôi
+
+53
+00:03:28,904 --> 00:03:33,468
+là một họa sĩ biếm họa, có lẽ tôi tự gọi mình là một họa sĩ, và chúng tôi đang cố gắng giải quyết, nói lý do tại sao trẻ em lại bị bệnh trong trường học,
+
+54
+00:03:33,468 --> 00:03:37,820
+và trong một khu học chánh cụ thể và chúng ta có thể làm gì để giải quyết vấn đề này.
+
+55
+00:03:37,820 --> 00:03:41,621
+Chà, những họa sĩ biếm họa chúng ta chỉ không biết đủ về trường học, các chất độc hại
+
+56
+00:03:41,621 --> 00:03:42,881
+và nguyên nhân gây bệnh.
+
+57
+00:03:42,881 --> 00:03:48,170
+Vì vậy, bất kỳ ý tưởng nào chúng tôi đưa ra có thể là ngu ngốc.
+
+58
+00:03:48,170 --> 00:03:50,240
+Họ chắc chắn không có căn cứ trong thực tế.
+
+59
+00:03:50,240 --> 00:03:52,940
+Vì vậy, chuyên môn phải có mặt.
+
+60
+00:03:52,940 --> 00:03:58,342
+Nếu các họa sĩ hoạt hình hợp tác với các chuyên gia trong các lĩnh vực đó, họ có thể vẽ
+
+61
+00:03:58,342 --> 00:04:03,272
+sơ đồ từng bước giải thích nguyên nhân khiến trẻ bị bệnh
+
+62
+00:04:03,272 --> 00:04:07,140
+và làm áp phích về cách trẻ có thể khỏe mạnh và an toàn.
+
+63
+00:04:07,140 --> 00:04:10,720
+Cuối cùng bên trái là một vòng tròn màu xanh cho sự sáng tạo.
+
+64
+00:04:10,720 --> 00:04:15,639
+Cần phải có một cách để vượt qua bộ não theo chủ nghĩa tuân thủ và sợ hãi truyền thống của chúng ta,
+
+65
+00:04:15,639 --> 00:04:18,982
+nếu chúng ta hy vọng nghĩ ra bất cứ điều gì sáng tạo từ xa.
+
+66
+00:04:18,982 --> 00:04:24,631
+Điều này có nghĩa là có một tư duy vui tươi trong một môi trường thư giãn không phán xét để
+
+67
+00:04:24,631 --> 00:04:30,195
+động não và sử dụng các công cụ động não để tối ưu hóa luồng ý tưởng
+
+68
+00:04:30,195 --> 00:04:34,500
+và khả năng đưa ra giải pháp khả thi.
+
+69
+00:04:34,500 --> 00:04:38,712
+Bây giờ, giả sử bạn chỉ có hai trong số những vòng tròn này chứ không phải một vòng tròn thứ ba, việc
+
+70
+00:04:38,712 --> 00:04:40,920
+tìm kiếm ý tưởng trở nên khá tồi tệ.
+
+71
+00:04:40,920 --> 00:04:45,064
+Nếu bạn chỉ có những vòng tròn màu vàng và hồng, kích thích và kiến thức mà
+
+72
+00:04:45,064 --> 00:04:48,688
+không có sự sáng tạo, hầu hết các giải pháp bạn đưa ra sẽ không hiệu quả,
+
+73
+00:04:48,688 --> 00:04:51,940
+rất tầm thường và có thể đoán trước được.
+
+74
+00:04:51,940 --> 00:04:55,657
+Họ sẽ là một người tuyệt vời, khá được mong đợi.
+
+75
+00:04:55,657 --> 00:05:00,578
+Nếu bạn chỉ có kích thích màu vàng và màu xanh lam và sự sáng tạo, nhưng không có kiến thức,
+
+76
+00:05:00,578 --> 00:05:04,547
+thì những ý tưởng sẽ ngớ ngẩn và vô dụng, như ví dụ họa sĩ biếm họa của tôi.
+
+77
+00:05:04,547 --> 00:05:08,804
+Cuối cùng, nếu bạn chỉ có kiến thức và sáng tạo màu hồng và xanh lam,
+
+78
+00:05:08,804 --> 00:05:11,768
+nhưng không có vấn đề gì để giải quyết, không có kích thích,
+
+79
+00:05:11,768 --> 00:05:15,886
+thì có lẽ bạn là một nhà tư vấn sáng tạo đang tìm kiếm công việc.
+
+80
+00:05:19,948 --> 00:05:20,448
+[ÂM NHẠC]

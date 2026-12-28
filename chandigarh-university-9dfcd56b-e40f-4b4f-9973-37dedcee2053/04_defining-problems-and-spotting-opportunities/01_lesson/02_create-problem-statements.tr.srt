@@ -1,0 +1,195 @@
+1
+00:00:00,110 --> 00:00:02,460
+Beklediğimiz an geldi
+
+2
+00:00:02,460 --> 00:00:04,815
+, davul çalın lütfen.
+
+3
+00:00:04,815 --> 00:00:07,455
+Bir sorun ifadesi yazmaya hazırız.
+
+4
+00:00:07,455 --> 00:00:10,035
+Bir sorun ifadesi,
+
+5
+00:00:10,035 --> 00:00:12,775
+kullanıcının ele alınması gereken ihtiyaçlarının açık bir açıklamasıdır.
+
+6
+00:00:12,775 --> 00:00:15,125
+Sorun ifadeleri, ekibi
+
+7
+00:00:15,125 --> 00:00:17,405
+hangi kullanıcı sorununa odaklanacağı hizalar ve
+
+8
+00:00:17,405 --> 00:00:19,540
+herkese net bir hedef verir.
+
+9
+00:00:19,540 --> 00:00:23,010
+Güçlü bir problem ifadesi insan merkezlidir.
+
+10
+00:00:24,770 --> 00:00:26,795
+Yaratıcı özgürlüğe izin verecek kadar geniş,
+
+11
+00:00:26,795 --> 00:00:29,060
+ancak
+
+12
+00:00:29,060 --> 00:00:31,430
+bir tasarım çözümü ile çözülebilecek kadar dar olmalıdır.
+
+13
+00:00:31,430 --> 00:00:35,255
+Problem ifadeleri basit bir formül kullanılarak yazılabilir.
+
+14
+00:00:35,255 --> 00:00:38,200
+Kullanıcının adıyla başlayın.
+
+15
+00:00:38,200 --> 00:00:42,065
+Kullanıcının özelliklerinin kısa bir açıklamasını ekleyin. Kullan@@
+
+16
+00:00:42,065 --> 00:00:44,795
+ıcının ihtiyacını açıkça tanım
+
+17
+00:00:44,795 --> 00:00:47,945
+layın ve kullanıcının neden bu ihtiyacı olduğunu açıklayın.
+
+18
+00:00:47,945 --> 00:00:50,795
+Başka bir deyişle, kullanıcı hakkında bir fikir.
+
+19
+00:00:50,795 --> 00:00:54,980
+Örneğin, Amal kullanıcının adıdır.
+
+20
+00:00:54,980 --> 00:00:58,325
+Kullanıcı özelliği, bir sporcu olmasıdır.
+
+21
+00:00:58,325 --> 00:01:00,380
+Kullanıcı ihtiyacı,
+
+22
+00:01:00,380 --> 00:01:02,660
+bir egzersiz dersine kaydolmak istemesidir,
+
+23
+00:01:02,660 --> 00:01:05,000
+ve içgörü veya neden
+
+24
+00:01:05,000 --> 00:01:06,170
+ihtiyacı olduğu,
+
+25
+00:01:06,170 --> 00:01:09,050
+egzersiz derslerinin hızla dolmasıdır.
+
+26
+00:01:09,050 --> 00:01:12,815
+Etkili bir problem ifadesinden ne öğrenebiliriz?
+
+27
+00:01:12,815 --> 00:01:16,890
+İlk olarak, problem ifadeleri hedefler belirlememize yardımcı olur.
+
+28
+00:01:16,890 --> 00:01:18,845
+Etkili bir sorun ifad
+
+29
+00:01:18,845 --> 00:01:21,350
+esi, kullanıcının gerçekten neye ihtiyacı olduğunu söyler.
+
+30
+00:01:21,350 --> 00:01:24,695
+Hedefi net ve özlü bir şekilde tanım
+
+31
+00:01:24,695 --> 00:01:26,015
+lamak, tasarım ekibindeki
+
+32
+00:01:26,015 --> 00:01:28,570
+herkesi aynı şeye odaklar.
+
+33
+00:01:28,570 --> 00:01:30,710
+İkincisi, problem ifadeleri
+
+34
+00:01:30,710 --> 00:01:32,960
+kısıtlamaları anlamamıza yardımcı olur.
+
+35
+00:01:32,960 --> 00:01:34,670
+Kullanıcıların
+
+36
+00:01:34,670 --> 00:01:37,120
+ihtiyaçlarını karşılamasını engelleyen şeyin ne olduğunu bilmek istiyoruz.
+
+37
+00:01:37,120 --> 00:01:41,480
+Üçüncüsü, sorun ifadeleri, çıktıları tanımlamamıza yardımcı olur.
+
+38
+00:01:41,480 --> 00:01:43,895
+Sonunda sorunu çözdüğümüzde,
+
+39
+00:01:43,895 --> 00:01:45,680
+bunun için ne göstermeliyiz?
+
+40
+00:01:45,680 --> 00:01:48,925
+Çözümümüzün ne üreteceğini bilmek faydalıdır.
+
+41
+00:01:48,925 --> 00:01:51,350
+Son olarak, problem ifadeleri
+
+42
+00:01:51,350 --> 00:01:53,660
+başarı için kriterler oluşturmamıza yardımcı olur.
+
+43
+00:01:53,660 --> 00:01:56,150
+Başarılı olduğumuzu nasıl bileceğiz?
+
+44
+00:01:56,150 --> 00:01:59,419
+Örneğin amacınız bir kapı açmaksa, kapının
+
+45
+00:02:01,070 --> 00:02:03,065
+arkasında ne olduğunu görebildiğinizde başarılı olduğunuzu bileceksiniz.
+
+46
+00:02:03,065 --> 00:02:04,820
+Çoğu tasarım problemi
+
+47
+00:02:04,820 --> 00:02:06,980
+bir kapı açmaktan daha karmaşık olacaktır,
+
+48
+00:02:06,980 --> 00:02:08,180
+ancak
+
+49
+00:02:08,180 --> 00:02:11,520
+başarının ölçütü de aynı derecede basit olmalıdır.

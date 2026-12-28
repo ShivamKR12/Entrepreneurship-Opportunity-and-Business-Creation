@@ -1,0 +1,603 @@
+1
+00:00:00,430 --> 00:00:05,790
+Saya menunjukkan kepada Anda sebelumnya cara masuk dan mengedit templat kanvas model bisnis ini.
+
+2
+00:00:05,790 --> 00:00:08,405
+Sekarang, karena tulisan tangan saya yang malang,
+
+3
+00:00:08,405 --> 00:00:12,390
+saya pikir kita akan memiliki waktu yang lebih baik jika saya menunjukkan cara berjalan melalui kanvas menggunakan ini.
+
+4
+00:00:12,390 --> 00:00:15,500
+Tetapi saya biasanya menyarankan agar Anda mencetak
+
+5
+00:00:15,500 --> 00:00:18,765
+kanvas dan jenis sketsa di atasnya dengan kertas pada awalnya.
+
+6
+00:00:18,765 --> 00:00:21,230
+Jika tidak, Anda mungkin akan terlalu asyik
+
+7
+00:00:21,230 --> 00:00:24,305
+dengan seluk-beluk bagaimana memasukkan barang-barang ke dalam ini dan seterusnya.
+
+8
+00:00:24,305 --> 00:00:25,865
+Jadi bagaimanapun, dengan mengatakan itu,
+
+9
+00:00:25,865 --> 00:00:27,449
+mari kita lihat di sini.
+
+10
+00:00:27,449 --> 00:00:30,200
+Sekarang jika Anda akan ingat, ini memiliki slide berbeda yang dapat Anda
+
+11
+00:00:30,200 --> 00:00:33,405
+gunakan untuk menarik perhatian pada hal-hal yang berbeda dan sebagainya.
+
+12
+00:00:33,405 --> 00:00:37,130
+Tetapi jika Anda ingin mengedit elemen kanvas yang sebenarnya di sini, seperti yang dikatakan,
+
+13
+00:00:37,130 --> 00:00:42,160
+kita pergi ke view dan kita pergi ke master karena ini adalah slide latar belakang.
+
+14
+00:00:42,160 --> 00:00:43,310
+Dan seperti yang Anda lihat di sini,
+
+15
+00:00:43,310 --> 00:00:45,765
+kita benar-benar dapat mengedit item ini.
+
+16
+00:00:45,765 --> 00:00:49,310
+Contoh yang akan saya bahas adalah United Children's Theatre,
+
+17
+00:00:49,310 --> 00:00:54,098
+perusahaan pendidikan seni outsourcing yang kami lihat dalam contoh.
+
+18
+00:00:54,098 --> 00:00:57,635
+Sekarang, mereka sebenarnya memiliki sejumlah segmen berbeda yang mereka kerjakan.
+
+19
+00:00:57,635 --> 00:01:02,990
+Jadi, kita akan mulai dengan pengguna inti mereka yang merupakan anak-anak dari
+
+20
+00:01:02,990 --> 00:01:05,450
+sana mungkin ada berbagai jenis persona tetapi kita hanya akan memasukkan
+
+21
+00:01:05,450 --> 00:01:08,670
+segmen di sini dan orang tua.
+
+22
+00:01:08,670 --> 00:01:11,320
+Mungkin kita akan meninggalkan mereka dalam semacam paragraf bersama.
+
+23
+00:01:11,320 --> 00:01:16,270
+Dan kemudian guru, ini adalah orang-orang yang merekomendasikan dan jenis bekerja dengan mereka,
+
+24
+00:01:16,270 --> 00:01:17,835
+mereka bekerja di sekolah umum.
+
+25
+00:01:17,835 --> 00:01:20,840
+Dan administrator, jadi
+
+26
+00:01:20,840 --> 00:01:24,815
+kepala sekolah atau seseorang yang bertanggung jawab atas program seni secara keseluruhan di sekolah.
+
+27
+00:01:24,815 --> 00:01:26,113
+Dan kemudian mereka memiliki donor,
+
+28
+00:01:26,113 --> 00:01:28,765
+jadi ada donor individu,
+
+29
+00:01:28,765 --> 00:01:35,860
+dan kemudian ada organisasi amal dan
+
+30
+00:01:35,860 --> 00:01:44,896
+lembaga pemerintah yang mungkin mendukung kelompok seni.
+
+31
+00:01:44,896 --> 00:01:46,350
+Oke. Dan aku hanya akan mengambil garis-garis kecil itu.
+
+32
+00:01:46,350 --> 00:01:51,210
+Oke, sekarang hubungan pelanggan adalah cara mereka
+
+33
+00:01:51,210 --> 00:01:56,844
+berinteraksi dengan segmen yang berbeda ini untuk memberikan proposisi nilai mereka.
+
+34
+00:01:56,844 --> 00:01:59,700
+Sekarang, hubungan pelanggan adalah cara
+
+35
+00:01:59,700 --> 00:02:03,626
+United Children's Theatre dalam hal ini memberikan proposisi nilai mereka.
+
+36
+00:02:03,626 --> 00:02:06,010
+Dan mereka melakukan itu dengan beberapa cara berbeda.
+
+37
+00:02:06,010 --> 00:02:08,115
+Mereka memiliki layanan pribadi di mana
+
+38
+00:02:08,115 --> 00:02:11,455
+seorang guru dapat menelepon mereka dan berbicara dengan sejumlah orang.
+
+39
+00:02:11,455 --> 00:02:15,660
+Jadi, karena itu semacam hubungan satu lawan banyak,
+
+40
+00:02:15,660 --> 00:02:17,643
+itu bukan satu orang untuk satu orang tunggal,
+
+41
+00:02:17,643 --> 00:02:23,190
+kami hanya akan memanggil layanan pribadi itu karena mereka berbicara dengan seseorang yang
+
+42
+00:02:23,190 --> 00:02:26,045
+mereka beri nama dan mereka
+
+43
+00:02:26,045 --> 00:02:29,475
+berbicara dengan mereka dalam semacam percakapan orang ke orang biasa.
+
+44
+00:02:29,475 --> 00:02:33,445
+Dan kemudian hubungan siswa-guru di mana siswa memiliki guru tertentu.
+
+45
+00:02:33,445 --> 00:02:36,995
+Jadi, itulah yang kami sebut layanan pribadi langsung.
+
+46
+00:02:36,995 --> 00:02:41,670
+Siswa tertentu tahu bahwa Tuan atau Nyonya Carmichael adalah guru mereka.
+
+47
+00:02:41,670 --> 00:02:43,665
+Dan kemudian kami berbicara tentang bagaimana mereka
+
+48
+00:02:43,665 --> 00:02:46,560
+sering menggunakan grup Facebook sehingga kami akan mencatatnya di sini.
+
+49
+00:02:46,560 --> 00:02:52,763
+Komunitas online itulah cara orang tua mendapatkan jawaban pertanyaan dan sebagainya.
+
+50
+00:02:52,763 --> 00:02:54,043
+Jadi, sejauh yang saya tahu,
+
+51
+00:02:54,043 --> 00:02:56,410
+kita selalu bisa kembali ke ini dan mengubahnya. Itu baik-baik saja.
+
+52
+00:02:56,410 --> 00:02:59,955
+Itulah hubungan pelanggan yang mereka miliki.
+
+53
+00:02:59,955 --> 00:03:03,450
+Dan saluran adalah sarana yang melaluinya mereka
+
+54
+00:03:03,450 --> 00:03:07,395
+menyampaikan hubungan tersebut ke segmen pelanggan mereka.
+
+55
+00:03:07,395 --> 00:03:09,720
+Dalam hal ini, mereka memiliki beberapa hal yang berbeda.
+
+56
+00:03:09,720 --> 00:03:11,607
+Mereka memiliki pembantu orang tua,
+
+57
+00:03:11,607 --> 00:03:16,440
+jadi ini semacam orang tua seperti tipe PTA.
+
+58
+00:03:16,440 --> 00:03:20,155
+Mereka memiliki Facebook, grup Facebook mereka.
+
+59
+00:03:20,155 --> 00:03:24,640
+Dan kemudian mereka memiliki sekolah lokal yang mungkin merupakan saluran terpenting dari
+
+60
+00:03:24,640 --> 00:03:29,850
+sudut pandang pengiriman di mana mereka berhubungan dengan siswa dan siswa masa depan.
+
+61
+00:03:29,850 --> 00:03:33,250
+Oke, jadi sekarang mari kita pergi ke aliran pendapatan karena
+
+62
+00:03:33,250 --> 00:03:36,910
+kita telah menutupi belahan bumi yang menghadapi pelanggan dari semua ini.
+
+63
+00:03:36,910 --> 00:03:40,615
+Cara mereka menghasilkan uang adalah maksud saya mereka mengenakan biaya, sehingga mereka memiliki bantuan keuangan.
+
+64
+00:03:40,615 --> 00:03:42,733
+Jadi, mereka memiliki uang sekolah sebagai satu aliran pendapatan,
+
+65
+00:03:42,733 --> 00:03:47,590
+mereka memiliki sumbangan dan kemudian mereka mendapatkan hibah juga yang sedikit
+
+66
+00:03:47,590 --> 00:03:53,230
+seperti sumbangan tetapi tentu saja mereka memiliki piagam khusus dan mereka mengajukan permohonan untuk itu.
+
+67
+00:03:53,230 --> 00:03:54,910
+Jadi, itulah aliran pendapatan kami.
+
+68
+00:03:54,910 --> 00:03:59,725
+Sekarang kita pergi ke item penting semacam ini dari proposisi nilai.
+
+69
+00:03:59,725 --> 00:04:03,815
+Apa yang mereka lakukan untuk orang-orang yang mereka pedulikan, segmen pelanggan ini?
+
+70
+00:04:03,815 --> 00:04:05,758
+Mereka melakukan beberapa hal yang berbeda.
+
+71
+00:04:05,758 --> 00:04:11,170
+Jadi, kita akan mulai dengan anak-anak dan orang tua.
+
+72
+00:04:11,170 --> 00:04:15,270
+Jadi, mereka memberikan pendidikan seni berkualitas
+
+73
+00:04:15,270 --> 00:04:20,060
+dan mereka memberikan siswa ini kelompok sebaya yang unik.
+
+74
+00:04:20,060 --> 00:04:23,150
+Jadi, beberapa siswa mungkin merasa paling penting bukan karena mereka mendapatkan
+
+75
+00:04:23,150 --> 00:04:26,995
+pendidikan seni tetapi mereka tidak berhubungan dengan anak-anak yang bermain sepak bola atau sepak bola.
+
+76
+00:04:26,995 --> 00:04:32,055
+Mereka ingin bergaul dengan kru lain dan itu mungkin yang paling penting bagi mereka.
+
+77
+00:04:32,055 --> 00:04:36,415
+Keterjangkauan itu penting.
+
+78
+00:04:36,415 --> 00:04:40,220
+Dan bagi para guru dan administrator, mungkin gagasan
+
+79
+00:04:40,220 --> 00:04:45,368
+untuk dapat melakukan outsourcing fungsi seni itu penting.
+
+80
+00:04:45,368 --> 00:04:48,130
+Untuk donor, saya kira mereka mungkin mencari,
+
+81
+00:04:48,130 --> 00:04:50,200
+dari apa yang kita pahami, mengolah seni secara lokal.
+
+82
+00:04:50,200 --> 00:04:55,195
+Jadi, mengolah seni secara lokal adalah hal yang mereka pedulikan.
+
+83
+00:04:55,195 --> 00:04:57,760
+Dan mereka mungkin peduli untuk meningkatkan pendidikan
+
+84
+00:04:57,760 --> 00:05:06,595
+bagi siswa berpenghasilan rendah.
+
+85
+00:05:06,595 --> 00:05:11,910
+Baiklah, jadi saya pikir itu mungkin proposisi nilai inti mereka.
+
+86
+00:05:11,910 --> 00:05:13,125
+Pada slide lain,
+
+87
+00:05:13,125 --> 00:05:15,960
+Anda dapat menarik perhatian
+
+88
+00:05:15,960 --> 00:05:20,485
+segmen pelanggan mana yang menemukan proposisi nilai mana yang penting.
+
+89
+00:05:20,485 --> 00:05:23,268
+Jadi, sekarang kita sampai pada pengiriman setengah dari proposisi.
+
+90
+00:05:23,268 --> 00:05:27,192
+Bagaimana mereka memberikan proposisi nilai ini sebagai perusahaan?
+
+91
+00:05:27,192 --> 00:05:29,700
+Jadi, mereka memiliki beberapa kegiatan utama yang kita
+
+92
+00:05:29,700 --> 00:05:32,670
+bicarakan yang berkaitan dengan pendidikan seni itu sendiri,
+
+93
+00:05:32,670 --> 00:05:34,500
+mengumpulkan uang dan
+
+94
+00:05:34,500 --> 00:05:39,964
+menciptakan infrastruktur berulang untuk menyampaikan proposisi nilai ini.
+
+95
+00:05:39,964 --> 00:05:42,240
+Jadi, dalam hal kegiatan utama kita mungkin memiliki
+
+96
+00:05:42,240 --> 00:05:46,015
+hal-hal seperti baik mereka melakukan pengembangan kurikulum.
+
+97
+00:05:46,015 --> 00:05:49,725
+Mereka tidak membangun banyak kurikulum mereka sendiri, mereka pergi menemukannya di beberapa tempat.
+
+98
+00:05:49,725 --> 00:05:53,735
+Tapi itu masih merupakan bagian penting dari membangun infrastruktur mereka.
+
+99
+00:05:53,735 --> 00:05:57,710
+Perkembangan siswa atau mencari tahu bagaimana kita membawa Timmy atau
+
+100
+00:05:57,710 --> 00:06:01,998
+Tamra dari kelas satu ke kelas enam dalam pendidikan seni,
+
+101
+00:06:01,998 --> 00:06:05,420
+mungkin itulah yang mereka sebut pengembangan siswa.
+
+102
+00:06:05,420 --> 00:06:06,615
+Itu jelas merupakan kegiatan utama,
+
+103
+00:06:06,615 --> 00:06:11,300
+menciptakan kesinambungan dari tahun ke tahun bagi para siswa sehingga bukan hanya
+
+104
+00:06:11,300 --> 00:06:16,970
+satu hal melainkan semacam pengalaman seni yang berulang.
+
+105
+00:06:16,970 --> 00:06:19,148
+Lalu, apa lagi? Pemrograman sekolah,
+
+106
+00:06:19,148 --> 00:06:21,740
+sehingga mampu menyampaikan drama dan hal-hal ke sekolah karena
+
+107
+00:06:21,740 --> 00:06:25,400
+sekolah menghargai itu dan itulah cara mereka berada di depan audiens itu.
+
+108
+00:06:25,400 --> 00:06:27,620
+Pengembangan relawan karena begitu banyak
+
+109
+00:06:27,620 --> 00:06:30,320
+waktu yang mereka gunakan untuk
+
+110
+00:06:30,320 --> 00:06:33,620
+memberikan layanan diberikan oleh orang tua dan sukarelawan lainnya.
+
+111
+00:06:33,620 --> 00:06:39,470
+Dan keterlibatan donor, jadi pada dasarnya menjual donor untuk tetap terlibat dengan penyebabnya.
+
+112
+00:06:39,470 --> 00:06:45,444
+Lalu aset apa yang mereka miliki yang memungkinkan mereka melakukan ini?
+
+113
+00:06:45,444 --> 00:06:47,330
+Nah, fakta bahwa mereka memiliki rekam jejak
+
+114
+00:06:47,330 --> 00:06:49,825
+melakukan ini untuk sementara waktu sangat penting.
+
+115
+00:06:49,825 --> 00:06:53,200
+Fasilitas, bangunan fisik yang mereka miliki katakanlah
+
+116
+00:06:53,200 --> 00:06:58,030
+disumbangkan dan di bagian tengah kota yang dapat dijangkau banyak sekolah.
+
+117
+00:06:58,030 --> 00:06:59,840
+Mereka memiliki banyak donor berulang,
+
+118
+00:06:59,840 --> 00:07:02,780
+jadi hubungan donor itu sangat penting.
+
+119
+00:07:02,780 --> 00:07:06,290
+Kurikulum yang mereka miliki, itu sumber daya.
+
+120
+00:07:06,290 --> 00:07:08,495
+Dan basis sukarelawan mereka juga,
+
+121
+00:07:08,495 --> 00:07:12,583
+saya akan mengatakan, sumber daya, Oke.
+
+122
+00:07:12,583 --> 00:07:15,224
+Jadi, di sana kami punya ide tentang sumber daya.
+
+123
+00:07:15,224 --> 00:07:17,535
+Sekarang, kita akan melihat mitra ini.
+
+124
+00:07:17,535 --> 00:07:20,560
+Jadi, siapa orang-orang yang membantu
+
+125
+00:07:20,560 --> 00:07:25,036
+mereka menjalankan kegiatan utama mereka yang tidak benar-benar bekerja untuk perusahaan?
+
+126
+00:07:25,036 --> 00:07:28,735
+Dan kita dapat memikirkan beberapa dari mereka, mungkin orang tua,
+
+127
+00:07:28,735 --> 00:07:34,040
+sukarelawan, sekolah,
+
+128
+00:07:34,040 --> 00:07:40,985
+donor, pemerintah kota membantu mereka dengan sumbangan dan ruang,
+
+129
+00:07:40,985 --> 00:07:47,285
+penyedia konten memberi mereka drama dan musikal dan sebagainya.
+
+130
+00:07:47,285 --> 00:07:49,024
+Sekarang, dan struktur biaya mereka,
+
+131
+00:07:49,024 --> 00:07:50,150
+jadi apa pendorong biaya besar mereka?
+
+132
+00:07:50,150 --> 00:07:51,320
+Yah, mereka punya gaji guru,
+
+133
+00:07:51,320 --> 00:07:53,415
+itu yang besar.
+
+134
+00:07:53,415 --> 00:07:55,020
+Mereka memiliki gaji staf,
+
+135
+00:07:55,020 --> 00:07:59,025
+jadi orang-orang yang membantu menjalankan bisnis tetapi tidak terlibat dalam pengajaran.
+
+136
+00:07:59,025 --> 00:08:03,000
+Lisensi konten dari berbagai drama ini dan sebagainya.
+
+137
+00:08:03,000 --> 00:08:06,570
+Dan produksi, mereka telah memainkan drama ini.
+
+138
+00:08:06,570 --> 00:08:12,164
+Maksud saya, mereka harus mempromosikannya meskipun jelas orang-orang bertindak secara gratis.
+
+139
+00:08:12,164 --> 00:08:14,850
+Jadi, itu cara untuk membuat pensil ini.
+
+140
+00:08:14,850 --> 00:08:17,130
+Sekarang, memang, saya akrab dengan
+
+141
+00:08:17,130 --> 00:08:20,320
+perusahaan ini dan latihan ini jadi saya melewatinya dengan cukup cepat.
+
+142
+00:08:20,320 --> 00:08:24,000
+Tapi saya benar-benar berpikir bahwa setelah Anda mempraktikkan ini beberapa kali,
+
+143
+00:08:24,000 --> 00:08:27,420
+Anda akan menemukan bahwa Anda dapat melakukan Tanya Jawab dan Anda dapat membuat sketsa ini dalam waktu
+
+144
+00:08:27,420 --> 00:08:31,905
+sekitar 20 menit dengan kolaborator yang tahu tentang bisnis yang dimaksud.
+
+145
+00:08:31,905 --> 00:08:35,670
+Dan Anda mungkin akan menemukan bahwa cara yang sangat berguna untuk menambatkan,
+
+146
+00:08:35,670 --> 00:08:38,120
+khususnya, proyek TI Anda.
+
+147
+00:08:38,120 --> 00:08:41,010
+Dan kita akan berbicara tentang pelajaran tentang
+
+148
+00:08:41,010 --> 00:08:44,040
+bagaimana membawa kegiatan-kegiatan utama tersebut ke dalam
+
+149
+00:08:44,040 --> 00:08:47,820
+proses pembuatan prototipe sehingga Anda memastikan Anda mengarahkan hal-hal yang benar-benar
+
+150
+00:08:47,820 --> 00:08:49,830
+berharga untuk bisnis saat Anda menerapkan
+
+151
+00:08:49,830 --> 00:08:53,770
+TI Anda alih-alih membuat hal-hal yang tidak diinginkan siapa pun.

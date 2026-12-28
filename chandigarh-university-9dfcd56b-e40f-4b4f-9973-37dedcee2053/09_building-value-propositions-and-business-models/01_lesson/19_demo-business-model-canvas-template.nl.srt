@@ -1,0 +1,603 @@
+1
+00:00:00,430 --> 00:00:05,790
+Ik heb je eerder laten zien hoe je dit canvassjabloon voor een bedrijfsmodel kunt bewerken.
+
+2
+00:00:05,790 --> 00:00:08,405
+Nu, vanwege mijn ongelukkige handschrift,
+
+3
+00:00:08,405 --> 00:00:12,390
+denk ik dat we een betere tijd zullen hebben als ik je laat zien hoe je hiermee door het doek kunt lopen.
+
+4
+00:00:12,390 --> 00:00:15,500
+Maar over het algemeen zou ik aanraden om
+
+5
+00:00:15,500 --> 00:00:18,765
+eerst het canvas af te drukken en er een soort schets op te maken met papier.
+
+6
+00:00:18,765 --> 00:00:21,230
+Anders kan het zijn dat je te veel opgaat in
+
+7
+00:00:21,230 --> 00:00:24,305
+de fijne kneepjes van hoe je hier dingen in moet stoppen, enzovoort.
+
+8
+00:00:24,305 --> 00:00:25,865
+Dus goed, met dat gezegd,
+
+9
+00:00:25,865 --> 00:00:27,449
+laten we hier eens kijken.
+
+10
+00:00:27,449 --> 00:00:30,200
+Als je het je herinnert, zijn er verschillende slides die je kunt
+
+11
+00:00:30,200 --> 00:00:33,405
+gebruiken om de aandacht te vestigen op verschillende dingen, enzovoort.
+
+12
+00:00:33,405 --> 00:00:37,130
+Maar als je hier de eigenlijke canvaselementen wilt bewerken, zoals het zegt,
+
+13
+00:00:37,130 --> 00:00:42,160
+gaan we naar bekijken en gaan we naar master omdat dit een achtergronddia is.
+
+14
+00:00:42,160 --> 00:00:43,310
+En zoals je hier kunt zien,
+
+15
+00:00:43,310 --> 00:00:45,765
+kunnen we deze items ook daadwerkelijk bewerken.
+
+16
+00:00:45,765 --> 00:00:49,310
+Het voorbeeld dat ik zal bespreken is United Children's Theatre,
+
+17
+00:00:49,310 --> 00:00:54,098
+het uitbestede kunsteducatiebedrijf dat we in de voorbeelden hebben bekeken.
+
+18
+00:00:54,098 --> 00:00:57,635
+Nu hebben ze eigenlijk een aantal verschillende segmenten waarmee ze werken.
+
+19
+00:00:57,635 --> 00:01:02,990
+We beginnen dus met hun kerngebruikers, die kinderen
+
+20
+00:01:02,990 --> 00:01:05,450
+zijn van verschillende soorten personages, maar we zetten
+
+21
+00:01:05,450 --> 00:01:08,670
+hier alleen de segmenten en de ouders in.
+
+22
+00:01:08,670 --> 00:01:11,320
+Misschien laten we ze samen in een soort paragraaf achter.
+
+23
+00:01:11,320 --> 00:01:16,270
+En dan leraren, dit zijn mensen die hen aanbevelen en met hen samenwerken,
+
+24
+00:01:16,270 --> 00:01:17,835
+ze werken op de openbare scholen.
+
+25
+00:01:17,835 --> 00:01:20,840
+En bestuurders, dus een
+
+26
+00:01:20,840 --> 00:01:24,815
+directeur of iemand die in het algemeen verantwoordelijk is voor een kunstprogramma op een school.
+
+27
+00:01:24,815 --> 00:01:26,113
+En dan hebben ze donoren,
+
+28
+00:01:26,113 --> 00:01:28,765
+dus er zijn individuele donoren,
+
+29
+00:01:28,765 --> 00:01:35,860
+en dan zijn er charitatieve organisaties en
+
+30
+00:01:35,860 --> 00:01:44,896
+overheidsinstellingen die misschien de kunstgroepen steunen.
+
+31
+00:01:44,896 --> 00:01:46,350
+OK. En ik haal die kleine lijntjes er gewoon uit.
+
+32
+00:01:46,350 --> 00:01:51,210
+Oké, nu zijn klantrelaties de manier waarop ze
+
+33
+00:01:51,210 --> 00:01:56,844
+met deze verschillende segmenten communiceren om hun waardeproposities te leveren.
+
+34
+00:01:56,844 --> 00:01:59,700
+Nu zijn de klantrelaties de manier waarop
+
+35
+00:01:59,700 --> 00:02:03,626
+United Children's Theater in dit geval hun waardeproposities levert.
+
+36
+00:02:03,626 --> 00:02:06,010
+En dat doen ze op verschillende manieren.
+
+37
+00:02:06,010 --> 00:02:08,115
+Ze hebben persoonlijke service waarbij
+
+38
+00:02:08,115 --> 00:02:11,455
+een leraar ze kan bellen en met een willekeurig aantal mensen kan praten.
+
+39
+00:02:11,455 --> 00:02:15,660
+Dus, aangezien dat een soort
+
+40
+00:02:15,660 --> 00:02:17,643
+een-op-veel-relatie is, gaat het niet om één persoon op één persoon,
+
+41
+00:02:17,643 --> 00:02:23,190
+we noemen dat gewoon persoonlijke service, omdat ze met iemand praten die
+
+42
+00:02:23,190 --> 00:02:26,045
+ze een naam geven en ze
+
+43
+00:02:26,045 --> 00:02:29,475
+met hen praten in een soort van gewoon persoonlijk gesprek.
+
+44
+00:02:29,475 --> 00:02:33,445
+En dan de relatie leerling-leraar waarbij de student een specifieke leraar heeft.
+
+45
+00:02:33,445 --> 00:02:36,995
+Dus dat zouden we directe persoonlijke service noemen.
+
+46
+00:02:36,995 --> 00:02:41,670
+Een bepaalde student weet dat meneer of mevrouw Carmichael hun leraar was.
+
+47
+00:02:41,670 --> 00:02:43,665
+En toen spraken we over hoe ze
+
+48
+00:02:43,665 --> 00:02:46,560
+een Facebook-groep veel gebruiken, dus dat zouden we hier noteren.
+
+49
+00:02:46,560 --> 00:02:52,763
+Online community, dat is een manier waarop ouders vragen beantwoord krijgen, enzovoort.
+
+50
+00:02:52,763 --> 00:02:54,043
+Dus, voor zover ik weet,
+
+51
+00:02:54,043 --> 00:02:56,410
+kunnen we hier altijd op terugkomen en het veranderen. Dat is prima.
+
+52
+00:02:56,410 --> 00:02:59,955
+Dat zijn de klantrelaties die ze hebben.
+
+53
+00:02:59,955 --> 00:03:03,450
+En de kanalen zijn de middelen waarmee ze
+
+54
+00:03:03,450 --> 00:03:07,395
+die relaties aan hun klantsegmenten leveren.
+
+55
+00:03:07,395 --> 00:03:09,720
+In dit geval hebben ze een paar verschillende dingen.
+
+56
+00:03:09,720 --> 00:03:11,607
+Ze hebben de hulp van de ouders,
+
+57
+00:03:11,607 --> 00:03:16,440
+dus dit is een soort PTA-achtig ding van een ouder.
+
+58
+00:03:16,440 --> 00:03:20,155
+Ze hebben Facebook, hun Facebookgroep.
+
+59
+00:03:20,155 --> 00:03:24,640
+En dan hebben ze de lokale scholen, die waarschijnlijk het belangrijkste kanaal zijn vanuit het
+
+60
+00:03:24,640 --> 00:03:29,850
+oogpunt van levering, waar ze in contact komen met studenten en toekomstige studenten.
+
+61
+00:03:29,850 --> 00:03:33,250
+Oké, dus laten we nu naar de inkomstenstroom gaan, want
+
+62
+00:03:33,250 --> 00:03:36,910
+we hebben een beetje het klantgerichte halfrond van dit alles besproken.
+
+63
+00:03:36,910 --> 00:03:40,615
+De manier waarop ze geld verdienen is, ik bedoel dat ze kosten in rekening brengen, dus ze krijgen financiële hulp.
+
+64
+00:03:40,615 --> 00:03:42,733
+Ze hebben dus collegegeld als enige inkomstenstroom,
+
+65
+00:03:42,733 --> 00:03:47,590
+ze hebben donaties en dan krijgen ze ook subsidies die een beetje op
+
+66
+00:03:47,590 --> 00:03:53,230
+donaties lijken, maar ze hebben natuurlijk een specifiek charter en die vragen ze aan.
+
+67
+00:03:53,230 --> 00:03:54,910
+Dat zijn dus onze inkomstenstromen.
+
+68
+00:03:54,910 --> 00:03:59,725
+Nu gaan we naar dit soort cruciale item van de waardeproposities.
+
+69
+00:03:59,725 --> 00:04:03,815
+Wat doen ze voor deze mensen om wie ze geven, deze klantsegmenten?
+
+70
+00:04:03,815 --> 00:04:05,758
+Ze doen een paar verschillende dingen.
+
+71
+00:04:05,758 --> 00:04:11,170
+We beginnen dus met de kinderen en de ouders.
+
+72
+00:04:11,170 --> 00:04:15,270
+Ze leveren dus kwalitatief hoogstaand kunstonderwijs
+
+73
+00:04:15,270 --> 00:04:20,060
+en ze bieden deze studenten een unieke peergroup.
+
+74
+00:04:20,060 --> 00:04:23,150
+Sommige studenten vinden het dus misschien het belangrijkste dat ze niet zozeer een
+
+75
+00:04:23,150 --> 00:04:26,995
+kunstopleiding volgen, maar dat ze geen relatie hebben met de kinderen die voetbal of voetbal hebben gespeeld.
+
+76
+00:04:26,995 --> 00:04:32,055
+Ze wilden met een andere bemanning rondhangen en dat is misschien wel het belangrijkste voor hen.
+
+77
+00:04:32,055 --> 00:04:36,415
+Betaalbaarheid is belangrijk.
+
+78
+00:04:36,415 --> 00:04:40,220
+En voor de docenten en bestuurders is het waarschijnlijk dat idee om de
+
+79
+00:04:40,220 --> 00:04:45,368
+kunstfunctie te kunnen uitbesteden belangrijk is.
+
+80
+00:04:45,368 --> 00:04:48,130
+Voor donoren denk ik dat ze waarschijnlijk, voor zover
+
+81
+00:04:48,130 --> 00:04:50,200
+wij weten, de kunsten lokaal willen cultiveren. Het
+
+82
+00:04:50,200 --> 00:04:55,195
+is dus waar ze om geven om de kunsten lokaal te cultiveren.
+
+83
+00:04:55,195 --> 00:04:57,760
+En ze vinden het waarschijnlijk belangrijk om het onderwijs
+
+84
+00:04:57,760 --> 00:05:06,595
+voor studenten met een laag inkomen te verbeteren.
+
+85
+00:05:06,595 --> 00:05:11,910
+Goed, dus ik denk dat dat waarschijnlijk hun belangrijkste waardeproposities zijn.
+
+86
+00:05:11,910 --> 00:05:13,125
+Op de andere slides
+
+87
+00:05:13,125 --> 00:05:15,960
+kun je min of meer de aandacht vestigen op welke
+
+88
+00:05:15,960 --> 00:05:20,485
+klantsegmenten welke waardeproposities belangrijk vinden.
+
+89
+00:05:20,485 --> 00:05:23,268
+Dus nu komen we bij de levering van de helft van het voorstel.
+
+90
+00:05:23,268 --> 00:05:27,192
+Hoe leveren ze deze waardeproposities als bedrijf?
+
+91
+00:05:27,192 --> 00:05:29,700
+We hebben het er dus
+
+92
+00:05:29,700 --> 00:05:32,670
+over gehad dat ze een aantal belangrijke activiteiten hebben die te maken hebben met het kunsteducatie zelf, het
+
+93
+00:05:32,670 --> 00:05:34,500
+inzamelen van geld en het creëren van
+
+94
+00:05:34,500 --> 00:05:39,964
+een herhaalbare infrastructuur om deze waardepropositie waar te maken.
+
+95
+00:05:39,964 --> 00:05:42,240
+Wat kernactiviteiten betreft, hebben we misschien
+
+96
+00:05:42,240 --> 00:05:46,015
+dingen zoals: „Nou, ze doen de ontwikkeling van leerplannen”.
+
+97
+00:05:46,015 --> 00:05:49,725
+Ze bouwen niet veel van hun eigen curriculum, ze gaan het ergens zoeken.
+
+98
+00:05:49,725 --> 00:05:53,735
+Maar dat is nog steeds een belangrijk onderdeel van de opbouw van hun infrastructuur.
+
+99
+00:05:53,735 --> 00:05:57,710
+Ontwikkelingen van studenten of uitzoeken hoe we Timmy of
+
+100
+00:05:57,710 --> 00:06:01,998
+Tamra van groep één naar groep zes brengen binnen het kunstonderwijs,
+
+101
+00:06:01,998 --> 00:06:05,420
+dat is misschien wat ze studentenontwikkeling zouden noemen.
+
+102
+00:06:05,420 --> 00:06:06,615
+Dat is zeker een kernactiviteit, waarbij
+
+103
+00:06:06,615 --> 00:06:11,300
+van jaar tot jaar voor de studenten een continuïteit wordt gecreëerd, zodat het niet zomaar
+
+104
+00:06:11,300 --> 00:06:16,970
+een eenmalige activiteit is, maar eerder een soort herhaalbare reeks kunstervaringen.
+
+105
+00:06:16,970 --> 00:06:19,148
+En wat nog meer? Schoolprogrammering,
+
+106
+00:06:19,148 --> 00:06:21,740
+dus toneelstukken en dergelijke aan de scholen kunnen aanbieden, aangezien
+
+107
+00:06:21,740 --> 00:06:25,400
+de scholen dat waarderen en zo komen ze voor dat publiek terecht.
+
+108
+00:06:25,400 --> 00:06:27,620
+Vrijwilligersontwikkeling omdat zoveel van
+
+109
+00:06:27,620 --> 00:06:30,320
+hun tijd die ze gebruiken om
+
+110
+00:06:30,320 --> 00:06:33,620
+de dienst te verlenen, wordt verleend door ouders en andere vrijwilligers.
+
+111
+00:06:33,620 --> 00:06:39,470
+En donorbetrokkenheid, dus eigenlijk donoren verkopen door betrokken te blijven bij de zaak.
+
+112
+00:06:39,470 --> 00:06:45,444
+En wat zijn dan de middelen die ze hebben om dit te doen?
+
+113
+00:06:45,444 --> 00:06:47,330
+Nou, het feit dat ze dit al
+
+114
+00:06:47,330 --> 00:06:49,825
+een tijdje doen, is echt belangrijk.
+
+115
+00:06:49,825 --> 00:06:53,200
+De faciliteit, het fysieke gebouw dat ze hebben, is
+
+116
+00:06:53,200 --> 00:06:58,030
+gedoneerd en het ligt in een centraal deel van de stad dat veel scholen kunnen bereiken.
+
+117
+00:06:58,030 --> 00:06:59,840
+Ze hebben veel terugkerende donoren,
+
+118
+00:06:59,840 --> 00:07:02,780
+dus die donorrelaties zijn erg belangrijk.
+
+119
+00:07:02,780 --> 00:07:06,290
+Hun curriculum dat ze hebben, dat is een hulpmiddel.
+
+120
+00:07:06,290 --> 00:07:08,495
+En hun vrijwilligersbasis is ook,
+
+121
+00:07:08,495 --> 00:07:12,583
+zou ik zeggen, een hulpbron, oké.
+
+122
+00:07:12,583 --> 00:07:15,224
+Dus daar hebben we een idee over middelen.
+
+123
+00:07:15,224 --> 00:07:17,535
+Nu zullen we naar deze partners kijken.
+
+124
+00:07:17,535 --> 00:07:20,560
+Dus, wie zijn de mensen die hen helpen bij het uitvoeren van
+
+125
+00:07:20,560 --> 00:07:25,036
+hun belangrijkste activiteiten die niet echt voor het bedrijf werken?
+
+126
+00:07:25,036 --> 00:07:28,735
+En we kunnen er een paar bedenken, waarschijnlijk de ouders, de
+
+127
+00:07:28,735 --> 00:07:34,040
+vrijwilligers, de scholen,
+
+128
+00:07:34,040 --> 00:07:40,985
+donoren, het stadsbestuur helpt hen met donaties en ruimte,
+
+129
+00:07:40,985 --> 00:07:47,285
+leveranciers van inhoud geven hen toneelstukken en musicals, enzovoort.
+
+130
+00:07:47,285 --> 00:07:49,024
+Nu, en hun kostenstructuur,
+
+131
+00:07:49,024 --> 00:07:50,150
+dus wat zijn hun belangrijkste kostenfactoren?
+
+132
+00:07:50,150 --> 00:07:51,320
+Nou, ze hebben een salaris voor leraren,
+
+133
+00:07:51,320 --> 00:07:53,415
+dat is een groot salaris.
+
+134
+00:07:53,415 --> 00:07:55,020
+Ze hebben een personeelssalaris,
+
+135
+00:07:55,020 --> 00:07:59,025
+dus mensen die een beetje helpen bij het runnen van het bedrijf, maar niet betrokken zijn bij het onderwijs.
+
+136
+00:07:59,025 --> 00:08:03,000
+Inhoudslicenties voor deze verschillende toneelstukken, enzovoort.
+
+137
+00:08:03,000 --> 00:08:06,570
+En de productie, ze hebben deze toneelstukken opgevoerd.
+
+138
+00:08:06,570 --> 00:08:12,164
+Ik bedoel, ze moeten ze promoten, ook al handelen mensen duidelijk gratis.
+
+139
+00:08:12,164 --> 00:08:14,850
+Dus dat is een manier om dit in kaart te brengen.
+
+140
+00:08:14,850 --> 00:08:17,130
+Toegegeven, ik ken
+
+141
+00:08:17,130 --> 00:08:20,320
+dit bedrijf en deze oefening, dus ik heb het vrij snel gedaan.
+
+142
+00:08:20,320 --> 00:08:24,000
+Maar ik denk echt dat als je dit een paar keer hebt geoefend,
+
+143
+00:08:24,000 --> 00:08:27,420
+je zult merken dat je een Q&A kunt doen en dit in
+
+144
+00:08:27,420 --> 00:08:31,905
+ongeveer 20 minuten kunt schetsen met een medewerker die op de hoogte is van het bedrijf in kwestie.
+
+145
+00:08:31,905 --> 00:08:35,670
+En u zult dat waarschijnlijk een heel nuttige manier vinden om uw,
+
+146
+00:08:35,670 --> 00:08:38,120
+met name, uw IT-projecten te verankeren.
+
+147
+00:08:38,120 --> 00:08:41,010
+In de loop van de lessen bespreken we
+
+148
+00:08:41,010 --> 00:08:44,040
+hoe je die belangrijke activiteiten kunt omzetten in
+
+149
+00:08:44,040 --> 00:08:47,820
+een prototypingproces, zodat je bij de
+
+150
+00:08:47,820 --> 00:08:49,830
+implementatie van je IT de zaken aanstuurt die echt waardevol zijn voor
+
+151
+00:08:49,830 --> 00:08:53,770
+het bedrijf in plaats van dingen te creëren die niemand wil.
