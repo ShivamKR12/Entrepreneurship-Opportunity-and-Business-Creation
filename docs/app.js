@@ -98,6 +98,9 @@
       resources: document.querySelector("#resourcesPanel"),
     },
     documentViewer: document.querySelector("#documentViewer"),
+    docAudioBar: document.querySelector("#docAudioBar"),
+    docAudioPlayer: document.querySelector("#docAudioPlayer"),
+    docAudioDownload: document.querySelector("#docAudioDownload"),
     resourceModal: document.querySelector("#resourceModal"),
     resourceModalBackdrop: document.querySelector("#resourceModalBackdrop"),
     resourceModalTitle: document.querySelector("#resourceModalTitle"),
@@ -270,6 +273,9 @@
             type: "reading",
             htmlUrl: item.html ? join(item.html) : null,
             pdfUrl: item.pdf ? join(item.pdf) : null,
+            audioUrl: item.audio ? join(item.audio) : null,
+            audioName: item.audio || null,
+            resources: (item.resources || []).map((r) => ({ name: r.name, url: join(r.file) })),
             file: { name: item.html || item.pdf || "Reading material" },
           };
           lessons.push(entry);
@@ -761,12 +767,37 @@
     const mode = options.mode || "resource";
     for (const file of files) {
       const format = file.format || getPreviewFormat(file.name || file.url);
+      const ext = getFileExtension(file.name || file.url);
+      const isAudio = ["mp3", "wav", "m4a", "ogg", "aac"].includes(ext);
       const item = document.createElement("li");
+      if (isAudio) {
+        item.className = "resource-audio-item";
+        const header = document.createElement("div");
+        header.className = "resource-audio-header";
+        const label = document.createElement("span");
+        label.className = "resource-name";
+        label.textContent = file.name;
+        const dl = document.createElement("a");
+        dl.className = "resource-action";
+        dl.href = file.url;
+        dl.target = "_blank";
+        dl.rel = "noopener noreferrer";
+        dl.textContent = "Open";
+        header.append(label, dl);
+        const audio = document.createElement("audio");
+        audio.controls = true;
+        audio.preload = "metadata";
+        audio.src = file.url;
+        audio.className = "resource-audio-player";
+        item.append(header, audio);
+        elements.resourceList.append(item);
+        continue;
+      }
       const control = document.createElement(format ? "button" : "a");
       if (format) {
         control.type = "button";
         control.className = "resource-link";
-        if (mode === "reading") {
+        if (mode === "reading" && file.isPrimaryReadingFormat) {
           const active = format === options.activeFormat;
           control.dataset.readingFormat = format;
           control.classList.toggle("is-active", active);
@@ -881,20 +912,28 @@
     th, td { padding: 8px 12px; border: 1px solid #dfe3e8; text-align: left; vertical-align: top; }
     th { background: #f4f7fb; font-weight: 700; }
     hr { margin: 1.6em 0; border: 0; border-top: 1px solid #dfe3e8; }
-    .asset-chip {
+    a.asset-chip {
       display: inline-flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 6px;
-      margin: 0.35em 0;
-      padding: 6px 10px;
-      border: 1px solid #c8d7f0;
+      margin: 0.45em 0;
+      padding: 8px 12px;
+      border: 1px solid #adcfff;
       border-radius: 6px;
-      background: #f5f9ff;
-      color: #174ea6;
-      font-size: 0.86em;
+      background: #f0f6ff;
+      color: #0b408b;
+      font-size: 0.9em;
       font-weight: 600;
       line-height: 1.35;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+    a.asset-chip:hover {
+      border-color: #0056d2;
+      background: #e3eeff;
+      color: #0056d2;
     }
     .asset-chip-label {
       padding: 1px 6px;
@@ -924,7 +963,25 @@
     }
   `;
 
-  function buildHtmlDocument(source, title) {
+  function normalizeMatchKey(value) {
+    return String(value || "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+  }
+
+  function findLocalAssetResource(name, extension, resources) {
+    if (!Array.isArray(resources) || resources.length === 0) return null;
+    const ext = String(extension || "").toLowerCase().replace(/^\./, "");
+    const targetKey = normalizeMatchKey(name);
+    const sameExt = ext
+      ? resources.filter((r) => getFileExtension(r.name || r.url) === ext)
+      : resources;
+    if (sameExt.length === 1 && !targetKey) return sameExt[0];
+    const exact = sameExt.find((r) => normalizeMatchKey(r.name).includes(targetKey));
+    if (exact) return exact;
+    if (sameExt.length === 1) return sameExt[0];
+    return null;
+  }
+
+  function buildHtmlDocument(source, title, resources = []) {
     const parsed = new DOMParser().parseFromString(source, "text/html");
     const styles = [];
     for (const style of [...parsed.querySelectorAll("style")]) {
@@ -975,13 +1032,28 @@
 
     for (const asset of [...parsed.querySelectorAll("asset")]) {
       const name = asset.getAttribute("name") || "Attachment";
-      const extension = (asset.getAttribute("extension") || "").toUpperCase();
-      const chip = parsed.createElement("span");
+      const assetId = asset.getAttribute("id") || "";
+      const rawExt = (asset.getAttribute("extension") || "").toLowerCase();
+      const extension = rawExt.toUpperCase();
+      const localMatch = findLocalAssetResource(name, rawExt, resources);
+      const fallbackUrl = assetId && rawExt
+        ? `https://www.coursera.org/api/rest/v1/asset/download/${encodeURIComponent(rawExt)}/${encodeURIComponent(assetId)}?pageStart=&pageEnd=`
+        : null;
+      const href = localMatch ? localMatch.url : fallbackUrl;
+
+      const chip = parsed.createElement(href ? "a" : "span");
       chip.className = "asset-chip";
-      chip.title = "Referenced attachment (not included in the offline course files)";
+      if (href) {
+        chip.setAttribute("href", href);
+        chip.setAttribute("target", "_blank");
+        chip.setAttribute("rel", "noopener noreferrer");
+        chip.title = localMatch ? "Open saved course file" : "Open file on Coursera";
+      } else {
+        chip.title = "Referenced attachment (not included in the offline course files)";
+      }
       const label = parsed.createElement("span");
       label.className = "asset-chip-label";
-      label.textContent = "Attachment";
+      label.textContent = localMatch ? "Open file" : (href ? "Open on Coursera" : "Attachment");
       const nameSpan = parsed.createElement("span");
       nameSpan.textContent = name;
       chip.append(label, nameSpan);
@@ -1054,6 +1126,7 @@
       rotate: query("[data-pdf-rotate]"),
       open: query("[data-doc-open]"),
       download: query("[data-doc-download]"),
+      listen: query("[data-doc-listen]"),
       fullscreen: query("[data-doc-fullscreen]"),
       retry: query("[data-doc-retry]"),
       loading: query("[data-doc-loading]"),
@@ -1214,7 +1287,72 @@
       if (refs.pdfScroll) refs.pdfScroll.setAttribute("aria-busy", "false");
     }
 
+    let lastReadingText = "";
+    let isSpeaking = false;
+
+    function stopSpeech() {
+      if (isSpeaking && window.speechSynthesis) {
+        try {
+          window.speechSynthesis.cancel();
+        } catch {
+          // ignore
+        }
+      }
+      isSpeaking = false;
+      if (refs.listen) {
+        refs.listen.classList.remove("is-active");
+        refs.listen.setAttribute("aria-pressed", "false");
+        refs.listen.textContent = "Listen";
+      }
+    }
+
+    function syncListenButton() {
+      if (!refs.listen) return;
+      const supported = Boolean(
+        "speechSynthesis" in window &&
+        typeof window.SpeechSynthesisUtterance === "function",
+      );
+      const canListen = Boolean(
+        supported &&
+        current &&
+        current.format === "html" &&
+        lastReadingText.length > 0,
+      );
+      refs.listen.hidden = !canListen;
+      if (!canListen) stopSpeech();
+    }
+
+    function toggleListen() {
+      if (!("speechSynthesis" in window) || !lastReadingText) return;
+      if (isSpeaking) {
+        stopSpeech();
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new window.SpeechSynthesisUtterance(lastReadingText);
+        utterance.lang = "en-US";
+        utterance.rate = 1;
+        utterance.onend = () => stopSpeech();
+        utterance.onerror = () => stopSpeech();
+        isSpeaking = true;
+        if (refs.listen) {
+          refs.listen.classList.add("is-active");
+          refs.listen.setAttribute("aria-pressed", "true");
+          refs.listen.textContent = "Stop";
+        }
+        window.speechSynthesis.speak(utterance);
+      } catch {
+        stopSpeech();
+      }
+    }
+
+    if (refs.listen) {
+      refs.listen.addEventListener("click", toggleListen);
+    }
+
     function cancelAsync() {
+      stopSpeech();
       if (activeAbort) {
         activeAbort.abort();
         activeAbort = null;
@@ -1422,12 +1560,30 @@
         if (!resp.ok) throw new Error(`Server responded with ${resp.status}.`);
         const source = await resp.text();
         if (targetVersion !== version) return;
-        const html = buildHtmlDocument(source, current.title);
+        const stripped = source
+          .replace(/<style[\s\S]*?<\/style>/gi, "")
+          .replace(/<script[\s\S]*?<\/script>/gi, "")
+          .replace(/<[^>]+>/g, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+        lastReadingText = stripped;
+        // Auto-open pure-PDF wrapper readings (e.g. "How to Identify Your Riskiest Business Model")
+        if (
+          current.pdfUrl &&
+          !current.userForcedHtml &&
+          /<asset\b[^>]*extension=["']?pdf["']?/i.test(source) &&
+          stripped.length < 40
+        ) {
+          displayFormat("pdf");
+          return;
+        }
+        const html = buildHtmlDocument(source, current.title, current.resources || []);
         refs.frame.hidden = false;
         if (refs.pdfViewer) refs.pdfViewer.hidden = true;
         pendingFrameLoad = true;
         pendingFrameVersion = targetVersion;
         refs.frame.srcdoc = html;
+        syncListenButton();
       } catch (error) {
         if (targetVersion !== version) return;
         if (error && error.name === "AbortError") {
@@ -1523,6 +1679,10 @@
       pendingFrameLoad = false;
       pendingFrameVersion = 0;
       current.format = format;
+      if (format !== "html") {
+        lastReadingText = "";
+        syncListenButton();
+      }
       updateHeader();
       if (refs.frame) {
         refs.frame.hidden = true;
@@ -1558,6 +1718,8 @@
         title: spec.title || "Document",
         htmlUrl,
         pdfUrl,
+        resources: spec.resources || [],
+        userForcedHtml: false,
         downloadName: spec.downloadName || spec.title || "",
         format,
       };
@@ -1716,7 +1878,10 @@
 
     if (refs.formatButtons.length > 0) {
       for (const button of refs.formatButtons) {
-        button.addEventListener("click", () => switchFormat(button.dataset.docFormat));
+        button.addEventListener("click", () => {
+          if (current && button.dataset.docFormat === "html") current.userForcedHtml = true;
+          switchFormat(button.dataset.docFormat);
+        });
       }
     }
     if (refs.pdfPrev) refs.pdfPrev.addEventListener("click", () => goToPage(pdfPage - 1));
@@ -1885,6 +2050,12 @@
     elements.centerPlayButton.hidden = true;
     elements.playerLoading.hidden = true;
     mainDocViewer.close();
+    if (elements.docAudioPlayer) {
+      elements.docAudioPlayer.pause();
+      elements.docAudioPlayer.removeAttribute("src");
+      elements.docAudioPlayer.load();
+    }
+    if (elements.docAudioBar) elements.docAudioBar.hidden = true;
     elements.playerCard.classList.remove("is-reading");
 
     // Clear previous caption tracks
@@ -1988,6 +2159,7 @@
           name: fileNameFromUrl(entry.htmlUrl),
           url: entry.htmlUrl,
           format: "html",
+          isPrimaryReadingFormat: true,
         });
       }
       if (entry.pdfUrl) {
@@ -1995,7 +2167,20 @@
           name: fileNameFromUrl(entry.pdfUrl),
           url: entry.pdfUrl,
           format: "pdf",
+          isPrimaryReadingFormat: true,
         });
+      }
+      const seenUrls = new Set(readingFiles.map((f) => f.url));
+      for (const res of entry.resources || []) {
+        if (!seenUrls.has(res.url)) {
+          seenUrls.add(res.url);
+          readingFiles.push({
+            name: res.name,
+            url: res.url,
+            format: getPreviewFormat(res.name || res.url),
+            isPrimaryReadingFormat: false,
+          });
+        }
       }
       const activeReadingFile =
         readingFiles.find((file) => file.format === state.readingFormat) || readingFiles[0];
@@ -2006,10 +2191,24 @@
       });
       renderOutline();
       updateNavigation();
+      if (elements.docAudioBar && elements.docAudioPlayer) {
+        if (entry.audioUrl) {
+          elements.docAudioPlayer.src = entry.audioUrl;
+          elements.docAudioPlayer.load();
+          if (elements.docAudioDownload) {
+            elements.docAudioDownload.href = entry.audioUrl;
+            elements.docAudioDownload.download = entry.audioName || "narration.mp3";
+          }
+          elements.docAudioBar.hidden = false;
+        } else {
+          elements.docAudioBar.hidden = true;
+        }
+      }
       mainDocViewer.open({
         title: entry.title,
         htmlUrl: entry.htmlUrl,
         pdfUrl: entry.pdfUrl,
+        resources: entry.resources || [],
         format: state.readingFormat,
         downloadName: entry.file.name,
       });

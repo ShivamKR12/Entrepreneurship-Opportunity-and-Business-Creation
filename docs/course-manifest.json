@@ -1631,7 +1631,13 @@
           "title": "Entrepreneur vs. Small Business Owner, Defined",
           "type": "reading",
           "html": "09_entrepreneur-vs-small-business-owner-defined_instructions.html",
-          "pdf": "09_entrepreneur-vs-small-business-owner-defined_Entrepreneur_versus_Small_Business_Owner.pdf"
+          "pdf": "09_entrepreneur-vs-small-business-owner-defined_Entrepreneur_versus_Small_Business_Owner.pdf",
+          "resources": [
+            {
+              "name": "09_entrepreneur-vs-small-business-owner-defined_Entrepreneur_versus_Small_Business_Owner.pdf",
+              "file": "09_entrepreneur-vs-small-business-owner-defined_Entrepreneur_versus_Small_Business_Owner.pdf"
+            }
+          ]
         },
         {
           "index": 10,
@@ -2390,14 +2396,26 @@
           "title": "Top Ten Myths of Entrepreneurship",
           "type": "reading",
           "html": "14_top-ten-myths-of-entrepreneurship_instructions.html",
-          "pdf": "14_top-ten-myths-of-entrepreneurship_TOP_TEN_MYTHS_OF_ENTREPRENEURSHIP.pdf"
+          "pdf": "14_top-ten-myths-of-entrepreneurship_TOP_TEN_MYTHS_OF_ENTREPRENEURSHIP.pdf",
+          "resources": [
+            {
+              "name": "14_top-ten-myths-of-entrepreneurship_TOP_TEN_MYTHS_OF_ENTREPRENEURSHIP.pdf",
+              "file": "14_top-ten-myths-of-entrepreneurship_TOP_TEN_MYTHS_OF_ENTREPRENEURSHIP.pdf"
+            }
+          ]
         },
         {
           "index": 15,
           "title": "Are Entrepreneurs Born or Made",
           "type": "reading",
           "html": "15_are-entrepreneurs-born-or-made_instructions.html",
-          "pdf": "15_are-entrepreneurs-born-or-made_Are_Entrepreneurs_Born_or_Made.pdf"
+          "pdf": "15_are-entrepreneurs-born-or-made_Are_Entrepreneurs_Born_or_Made.pdf",
+          "resources": [
+            {
+              "name": "15_are-entrepreneurs-born-or-made_Are_Entrepreneurs_Born_or_Made.pdf",
+              "file": "15_are-entrepreneurs-born-or-made_Are_Entrepreneurs_Born_or_Made.pdf"
+            }
+          ]
         },
         {
           "index": 16,
@@ -4705,7 +4723,14 @@
           "index": 8,
           "title": "The Role of Mentors and Advisors",
           "type": "reading",
-          "html": "08_the-role-of-mentors-and-advisors_instructions.html"
+          "html": "08_the-role-of-mentors-and-advisors_instructions.html",
+          "audio": "08_the-role-of-mentors-and-advisors_narration.mp3",
+          "resources": [
+            {
+              "name": "08_the-role-of-mentors-and-advisors_narration.mp3",
+              "file": "08_the-role-of-mentors-and-advisors_narration.mp3"
+            }
+          ]
         },
         {
           "index": 9,
@@ -7537,7 +7562,14 @@
           "index": 12,
           "title": "Let’s help Georgia!",
           "type": "reading",
-          "html": "11_lets-help-georgia_instructions.html"
+          "html": "11_lets-help-georgia_instructions.html",
+          "audio": "11_lets-help-georgia_narration.mp3",
+          "resources": [
+            {
+              "name": "11_lets-help-georgia_narration.mp3",
+              "file": "11_lets-help-georgia_narration.mp3"
+            }
+          ]
         },
         {
           "index": 13,
@@ -7761,7 +7793,14 @@
           "index": 14,
           "title": "Is Georgia’s problem worth solving?",
           "type": "reading",
-          "html": "13_is-georgias-problem-worth-solving_instructions.html"
+          "html": "13_is-georgias-problem-worth-solving_instructions.html",
+          "audio": "13_is-georgias-problem-worth-solving_narration.mp3",
+          "resources": [
+            {
+              "name": "13_is-georgias-problem-worth-solving_narration.mp3",
+              "file": "13_is-georgias-problem-worth-solving_narration.mp3"
+            }
+          ]
         },
         {
           "index": 15,
@@ -8013,7 +8052,14 @@
           "index": 1,
           "title": "Introduction to the define phase",
           "type": "reading",
-          "html": "01_introduction-to-the-define-phase_instructions.html"
+          "html": "01_introduction-to-the-define-phase_instructions.html",
+          "audio": "01_introduction-to-the-define-phase_narration.mp3",
+          "resources": [
+            {
+              "name": "01_introduction-to-the-define-phase_narration.mp3",
+              "file": "01_introduction-to-the-define-phase_narration.mp3"
+            }
+          ]
         },
         {
           "index": 2,
@@ -8117,13 +8163,27 @@
           "index": 3,
           "title": "Define problem statements ",
           "type": "reading",
-          "html": "03_define-problem-statements_instructions.html"
+          "html": "03_define-problem-statements_instructions.html",
+          "audio": "03_define-problem-statements_narration.mp3",
+          "resources": [
+            {
+              "name": "03_define-problem-statements_narration.mp3",
+              "file": "03_define-problem-statements_narration.mp3"
+            }
+          ]
         },
         {
           "index": 4,
           "title": "Problem Statements in UX Discovery",
           "type": "reading",
-          "html": "04_problem-statements-in-ux-discovery_instructions.html"
+          "html": "04_problem-statements-in-ux-discovery_instructions.html",
+          "audio": "04_problem-statements-in-ux-discovery_narration.mp3",
+          "resources": [
+            {
+              "name": "04_problem-statements-in-ux-discovery_narration.mp3",
+              "file": "04_problem-statements-in-ux-discovery_narration.mp3"
+            }
+          ]
         },
         {
           "index": 5,
@@ -8371,7 +8431,14 @@
           "index": 6,
           "title": "The Problem Statement",
           "type": "reading",
-          "html": "06_the-problem-statement_instructions.html"
+          "html": "06_the-problem-statement_instructions.html",
+          "audio": "06_the-problem-statement_narration.mp3",
+          "resources": [
+            {
+              "name": "06_the-problem-statement_narration.mp3",
+              "file": "06_the-problem-statement_narration.mp3"
+            }
+          ]
         },
         {
           "index": 7,
@@ -10291,7 +10358,14 @@
           "index": 16,
           "title": "How to spot a signal",
           "type": "reading",
-          "html": "16_how-to-spot-a-signal_instructions.html"
+          "html": "16_how-to-spot-a-signal_instructions.html",
+          "audio": "16_how-to-spot-a-signal_narration.mp3",
+          "resources": [
+            {
+              "name": "16_how-to-spot-a-signal_narration.mp3",
+              "file": "16_how-to-spot-a-signal_narration.mp3"
+            }
+          ]
         },
         {
           "index": 17,
@@ -11813,7 +11887,14 @@
           "index": 4,
           "title": "Brainstorm to get plenty of ideas",
           "type": "reading",
-          "html": "04_brainstorm-to-get-plenty-of-ideas_instructions.html"
+          "html": "04_brainstorm-to-get-plenty-of-ideas_instructions.html",
+          "audio": "04_brainstorm-to-get-plenty-of-ideas_narration.mp3",
+          "resources": [
+            {
+              "name": "04_brainstorm-to-get-plenty-of-ideas_narration.mp3",
+              "file": "04_brainstorm-to-get-plenty-of-ideas_narration.mp3"
+            }
+          ]
         },
         {
           "index": 5,
@@ -12625,7 +12706,14 @@
           "index": 10,
           "title": "Best practices for How Might We",
           "type": "reading",
-          "html": "09_best-practices-for-how-might-we_instructions.html"
+          "html": "09_best-practices-for-how-might-we_instructions.html",
+          "audio": "09_best-practices-for-how-might-we_narration.mp3",
+          "resources": [
+            {
+              "name": "09_best-practices-for-how-might-we_narration.mp3",
+              "file": "09_best-practices-for-how-might-we_narration.mp3"
+            }
+          ]
         },
         {
           "index": 11,
@@ -12833,13 +12921,27 @@
           "index": 12,
           "title": "50 SCAMPER Sample Questions",
           "type": "reading",
-          "html": "11_50-scamper-sample-questions_instructions.html"
+          "html": "11_50-scamper-sample-questions_instructions.html",
+          "audio": "11_50-scamper-sample-questions_narration.mp3",
+          "resources": [
+            {
+              "name": "11_50-scamper-sample-questions_narration.mp3",
+              "file": "11_50-scamper-sample-questions_narration.mp3"
+            }
+          ]
         },
         {
           "index": 13,
           "title": "Phase 3: Ideate solutions",
           "type": "reading",
-          "html": "12_phase-3-ideate-solutions_instructions.html"
+          "html": "12_phase-3-ideate-solutions_instructions.html",
+          "audio": "12_phase-3-ideate-solutions_narration.mp3",
+          "resources": [
+            {
+              "name": "12_phase-3-ideate-solutions_narration.mp3",
+              "file": "12_phase-3-ideate-solutions_narration.mp3"
+            }
+          ]
         },
         {
           "index": 14,
@@ -13097,7 +13199,14 @@
           "index": 16,
           "title": "Unleash Creativity: Techniques and Tools for Effective Brainstorming",
           "type": "reading",
-          "html": "15_unleash-creativity-techniques-and-tools-for-effective-brainstorming_instructions.html"
+          "html": "15_unleash-creativity-techniques-and-tools-for-effective-brainstorming_instructions.html",
+          "audio": "15_unleash-creativity-techniques-and-tools-for-effective-brainstorming_narration.mp3",
+          "resources": [
+            {
+              "name": "15_unleash-creativity-techniques-and-tools-for-effective-brainstorming_narration.mp3",
+              "file": "15_unleash-creativity-techniques-and-tools-for-effective-brainstorming_narration.mp3"
+            }
+          ]
         },
         {
           "index": 17,
@@ -13345,13 +13454,27 @@
           "index": 18,
           "title": "Generate Solutions",
           "type": "reading",
-          "html": "17_generate-solutions_instructions.html"
+          "html": "17_generate-solutions_instructions.html",
+          "audio": "17_generate-solutions_narration.mp3",
+          "resources": [
+            {
+              "name": "17_generate-solutions_narration.mp3",
+              "file": "17_generate-solutions_narration.mp3"
+            }
+          ]
         },
         {
           "index": 19,
           "title": "Generate Solutions: Hybrid Work Environment Example",
           "type": "reading",
-          "html": "18_generate-solutions-hybrid-work-environment-example_instructions.html"
+          "html": "18_generate-solutions-hybrid-work-environment-example_instructions.html",
+          "audio": "18_generate-solutions-hybrid-work-environment-example_narration.mp3",
+          "resources": [
+            {
+              "name": "18_generate-solutions-hybrid-work-environment-example_narration.mp3",
+              "file": "18_generate-solutions-hybrid-work-environment-example_narration.mp3"
+            }
+          ]
         },
         {
           "index": 20,
@@ -13949,7 +14072,18 @@
           "index": 3,
           "title": "Review: Identify patterns and themes for the Gmail labels feature project",
           "type": "reading",
-          "html": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_instructions.html"
+          "html": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_instructions.html",
+          "audio": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_narration.mp3",
+          "resources": [
+            {
+              "name": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_Google_UX_Design_Certificate_-_Pattern_Identification_Template.docx",
+              "file": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_Google_UX_Design_Certificate_-_Pattern_Identification_Template.docx"
+            },
+            {
+              "name": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_narration.mp3",
+              "file": "03_review-identify-patterns-and-themes-for-the-gmail-labels-feature-project_narration.mp3"
+            }
+          ]
         },
         {
           "index": 4,
@@ -15899,7 +16033,18 @@
           "index": 14,
           "title": "Decision Matrix",
           "type": "reading",
-          "html": "14_decision-matrix_instructions.html"
+          "html": "14_decision-matrix_instructions.html",
+          "audio": "14_decision-matrix_narration.mp3",
+          "resources": [
+            {
+              "name": "14_decision-matrix_Decision_Matrix_Template.xlsx",
+              "file": "14_decision-matrix_Decision_Matrix_Template.xlsx"
+            },
+            {
+              "name": "14_decision-matrix_narration.mp3",
+              "file": "14_decision-matrix_narration.mp3"
+            }
+          ]
         },
         {
           "index": 15,
@@ -17305,7 +17450,18 @@
           "index": 3,
           "title": "Decision Matrix",
           "type": "reading",
-          "html": "03_decision-matrix_instructions.html"
+          "html": "03_decision-matrix_instructions.html",
+          "audio": "03_decision-matrix_narration.mp3",
+          "resources": [
+            {
+              "name": "03_decision-matrix_Decision_Matrix_Template.xlsx",
+              "file": "03_decision-matrix_Decision_Matrix_Template.xlsx"
+            },
+            {
+              "name": "03_decision-matrix_narration.mp3",
+              "file": "03_decision-matrix_narration.mp3"
+            }
+          ]
         },
         {
           "index": 4,
@@ -17557,7 +17713,14 @@
           "index": 6,
           "title": "Assessing the feasibility of your opportunity (Exercise 5)",
           "type": "reading",
-          "html": "05_assessing-the-feasibility-of-your-opportunity-exercise-5_instructions.html"
+          "html": "05_assessing-the-feasibility-of-your-opportunity-exercise-5_instructions.html",
+          "audio": "05_assessing-the-feasibility-of-your-opportunity-exercise-5_narration.mp3",
+          "resources": [
+            {
+              "name": "05_assessing-the-feasibility-of-your-opportunity-exercise-5_narration.mp3",
+              "file": "05_assessing-the-feasibility-of-your-opportunity-exercise-5_narration.mp3"
+            }
+          ]
         },
         {
           "index": 7,
@@ -17614,7 +17777,18 @@
           "title": "Customer Discovery Process",
           "type": "reading",
           "html": "07_customer-discovery-process_instructions.html",
-          "pdf": "07_customer-discovery-process_HBSRock-Customer-Discovery-Final.pdf"
+          "pdf": "07_customer-discovery-process_HBSRock-Customer-Discovery-Final.pdf",
+          "audio": "07_customer-discovery-process_narration.mp3",
+          "resources": [
+            {
+              "name": "07_customer-discovery-process_HBSRock-Customer-Discovery-Final.pdf",
+              "file": "07_customer-discovery-process_HBSRock-Customer-Discovery-Final.pdf"
+            },
+            {
+              "name": "07_customer-discovery-process_narration.mp3",
+              "file": "07_customer-discovery-process_narration.mp3"
+            }
+          ]
         },
         {
           "index": 9,
@@ -19404,7 +19578,18 @@
           "index": 4,
           "title": "Learn more about research methods ",
           "type": "reading",
-          "html": "04_learn-more-about-research-methods_instructions.html"
+          "html": "04_learn-more-about-research-methods_instructions.html",
+          "audio": "04_learn-more-about-research-methods_narration.mp3",
+          "resources": [
+            {
+              "name": "04_learn-more-about-research-methods_narration.mp3",
+              "file": "04_learn-more-about-research-methods_narration.mp3"
+            },
+            {
+              "name": "04_learn-more-about-research-methods_online-surveys.html",
+              "file": "04_learn-more-about-research-methods_online-surveys.html"
+            }
+          ]
         },
         {
           "index": 5,
@@ -20514,7 +20699,14 @@
           "index": 11,
           "title": "Learn more about reducing bias in interviews",
           "type": "reading",
-          "html": "10_learn-more-about-reducing-bias-in-interviews_instructions.html"
+          "html": "10_learn-more-about-reducing-bias-in-interviews_instructions.html",
+          "audio": "10_learn-more-about-reducing-bias-in-interviews_narration.mp3",
+          "resources": [
+            {
+              "name": "10_learn-more-about-reducing-bias-in-interviews_narration.mp3",
+              "file": "10_learn-more-about-reducing-bias-in-interviews_narration.mp3"
+            }
+          ]
         },
         {
           "index": 12,
@@ -20755,13 +20947,31 @@
           "title": "1.5 \"How to Ask the Right Questions: A Framework for Asking\"",
           "type": "reading",
           "html": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_instructions.html",
-          "pdf": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_Business_Analyst_-_How_to_Ask_the_Right_Questions_Part_3-_A_Framework_for_Asking.pdf"
+          "pdf": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_Business_Analyst_-_How_to_Ask_the_Right_Questions_Part_3-_A_Framework_for_Asking.pdf",
+          "audio": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_narration.mp3",
+          "resources": [
+            {
+              "name": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_Business_Analyst_-_How_to_Ask_the_Right_Questions_Part_3-_A_Framework_for_Asking.pdf",
+              "file": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_Business_Analyst_-_How_to_Ask_the_Right_Questions_Part_3-_A_Framework_for_Asking.pdf"
+            },
+            {
+              "name": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_narration.mp3",
+              "file": "12_1-5-how-to-ask-the-right-questions-a-framework-for-asking_narration.mp3"
+            }
+          ]
         },
         {
           "index": 14,
           "title": "1.7 Probing Question Stems",
           "type": "reading",
-          "html": "13_1-7-probing-question-stems_instructions.html"
+          "html": "13_1-7-probing-question-stems_instructions.html",
+          "audio": "13_1-7-probing-question-stems_narration.mp3",
+          "resources": [
+            {
+              "name": "13_1-7-probing-question-stems_narration.mp3",
+              "file": "13_1-7-probing-question-stems_narration.mp3"
+            }
+          ]
         },
         {
           "index": 15,
@@ -21829,13 +22039,43 @@
           "index": 20,
           "title": "Learn more about analyzing and synthesizing usability study results",
           "type": "reading",
-          "html": "19_learn-more-about-analyzing-and-synthesizing-usability-study-results_instructions.html"
+          "html": "19_learn-more-about-analyzing-and-synthesizing-usability-study-results_instructions.html",
+          "audio": "19_learn-more-about-analyzing-and-synthesizing-usability-study-results_narration.mp3",
+          "resources": [
+            {
+              "name": "19_learn-more-about-analyzing-and-synthesizing-usability-study-results_narration.mp3",
+              "file": "19_learn-more-about-analyzing-and-synthesizing-usability-study-results_narration.mp3"
+            }
+          ]
         },
         {
           "index": 21,
           "title": "Review: Analyze and synthesize the results of a usability study",
           "type": "reading",
-          "html": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_instructions.html"
+          "html": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_instructions.html",
+          "audio": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_narration.mp3",
+          "resources": [
+            {
+              "name": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_Google_UX_Design_Certificate_-_Case_study_slide_deck_Template.pptx",
+              "file": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_Google_UX_Design_Certificate_-_Case_study_slide_deck_Template.pptx"
+            },
+            {
+              "name": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_Google_UX_Design_Certificate_-_Insight_Identification_Template.docx",
+              "file": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_Google_UX_Design_Certificate_-_Insight_Identification_Template.docx"
+            },
+            {
+              "name": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_Google_UX_Design_Certificate_-_Pattern_Identification_Template_1.docx",
+              "file": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_Google_UX_Design_Certificate_-_Pattern_Identification_Template_1.docx"
+            },
+            {
+              "name": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_UX_Design_Certificate_-_Prioritized_Insights_Template.docx",
+              "file": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_UX_Design_Certificate_-_Prioritized_Insights_Template.docx"
+            },
+            {
+              "name": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_narration.mp3",
+              "file": "20_review-analyze-and-synthesize-the-results-of-a-usability-study_narration.mp3"
+            }
+          ]
         },
         {
           "index": 22,
@@ -24118,7 +24358,18 @@
           "title": "A Blank Business Model Canvas",
           "type": "reading",
           "html": "10_a-blank-business-model-canvas_instructions.html",
-          "pdf": "10_a-blank-business-model-canvas_business_model_canvas_poster.pdf"
+          "pdf": "10_a-blank-business-model-canvas_business_model_canvas_poster.pdf",
+          "audio": "10_a-blank-business-model-canvas_narration.mp3",
+          "resources": [
+            {
+              "name": "10_a-blank-business-model-canvas_business_model_canvas_poster.pdf",
+              "file": "10_a-blank-business-model-canvas_business_model_canvas_poster.pdf"
+            },
+            {
+              "name": "10_a-blank-business-model-canvas_narration.mp3",
+              "file": "10_a-blank-business-model-canvas_narration.mp3"
+            }
+          ]
         },
         {
           "index": 13,
@@ -26994,7 +27245,14 @@
           "index": 6,
           "title": "How to Identify Your Riskiest Business Model",
           "type": "reading",
-          "html": "06_how-to-identify-your-riskiest-business-model_instructions.html"
+          "html": "06_how-to-identify-your-riskiest-business-model_instructions.html",
+          "pdf": "06_how-to-identify-your-riskiest-business-model_How_to_Identify_Your_Riskiest_Business_Model_Assumptions.pdf",
+          "resources": [
+            {
+              "name": "06_how-to-identify-your-riskiest-business-model_How_to_Identify_Your_Riskiest_Business_Model_Assumptions.pdf",
+              "file": "06_how-to-identify-your-riskiest-business-model_How_to_Identify_Your_Riskiest_Business_Model_Assumptions.pdf"
+            }
+          ]
         },
         {
           "index": 7,
@@ -27493,7 +27751,22 @@
           "title": "Checking your solution is a good one",
           "type": "reading",
           "html": "10_checking-your-solution-is-a-good-one_instructions.html",
-          "pdf": "10_checking-your-solution-is-a-good-one_Ranked_Prioritisation.pdf"
+          "pdf": "10_checking-your-solution-is-a-good-one_Ranked_Prioritisation.pdf",
+          "audio": "10_checking-your-solution-is-a-good-one_narration.mp3",
+          "resources": [
+            {
+              "name": "10_checking-your-solution-is-a-good-one_Ranked_Prioritisation.pdf",
+              "file": "10_checking-your-solution-is-a-good-one_Ranked_Prioritisation.pdf"
+            },
+            {
+              "name": "10_checking-your-solution-is-a-good-one_Ranked_Prioritisation.xlsx",
+              "file": "10_checking-your-solution-is-a-good-one_Ranked_Prioritisation.xlsx"
+            },
+            {
+              "name": "10_checking-your-solution-is-a-good-one_narration.mp3",
+              "file": "10_checking-your-solution-is-a-good-one_narration.mp3"
+            }
+          ]
         },
         {
           "index": 11,
@@ -27695,7 +27968,14 @@
           "index": 13,
           "title": "Tips for defining project tasks",
           "type": "reading",
-          "html": "13_tips-for-defining-project-tasks_instructions.html"
+          "html": "13_tips-for-defining-project-tasks_instructions.html",
+          "audio": "13_tips-for-defining-project-tasks_narration.mp3",
+          "resources": [
+            {
+              "name": "13_tips-for-defining-project-tasks_narration.mp3",
+              "file": "13_tips-for-defining-project-tasks_narration.mp3"
+            }
+          ]
         },
         {
           "index": 14,
@@ -27934,14 +28214,35 @@
           "title": "How to Turn an Idea into a Startup-Begin with a Business Concept Statement",
           "type": "reading",
           "html": "18_how-to-turn-an-idea-into-a-startup-begin-with-a-business-concept-statement_instructions.html",
-          "pdf": "18_how-to-turn-an-idea-into-a-startup-begin-with-a-business-concept-statement_How_to_Turn_an_Idea_into_a_Startup-Begin_with_a_Business_Concept_Statement.pdf"
+          "pdf": "18_how-to-turn-an-idea-into-a-startup-begin-with-a-business-concept-statement_How_to_Turn_an_Idea_into_a_Startup-Begin_with_a_Business_Concept_Statement.pdf",
+          "resources": [
+            {
+              "name": "18_how-to-turn-an-idea-into-a-startup-begin-with-a-business-concept-statement_How_to_Turn_an_Idea_into_a_Startup-Begin_with_a_Business_Concept_Statement.pdf",
+              "file": "18_how-to-turn-an-idea-into-a-startup-begin-with-a-business-concept-statement_How_to_Turn_an_Idea_into_a_Startup-Begin_with_a_Business_Concept_Statement.pdf"
+            }
+          ]
         },
         {
           "index": 19,
           "title": "Project Activity - Napkin Pitch",
           "type": "reading",
           "html": "19_project-activity-napkin-pitch_instructions.html",
-          "pdf": "19_project-activity-napkin-pitch_Napkin_Pitch_Creation_Guide.pdf"
+          "pdf": "19_project-activity-napkin-pitch_Napkin_Pitch_Creation_Guide.pdf",
+          "audio": "19_project-activity-napkin-pitch_narration.mp3",
+          "resources": [
+            {
+              "name": "19_project-activity-napkin-pitch_Napkin_Pitch_Creation_Guide.pdf",
+              "file": "19_project-activity-napkin-pitch_Napkin_Pitch_Creation_Guide.pdf"
+            },
+            {
+              "name": "19_project-activity-napkin-pitch_Napkin_Pitch_Template.pdf",
+              "file": "19_project-activity-napkin-pitch_Napkin_Pitch_Template.pdf"
+            },
+            {
+              "name": "19_project-activity-napkin-pitch_narration.mp3",
+              "file": "19_project-activity-napkin-pitch_narration.mp3"
+            }
+          ]
         },
         {
           "index": 20,

@@ -240,6 +240,153 @@ def render_extra_item_html(title, item_type, module_name, lesson_name, web_url, 
 """
 
 
+def fetch_reading_audio_narrations(slug, cauth, dom):
+    """Fetch and download Coursera reading audio narration MP3s via graphql-gateway (fetchReadingAudio)."""
+    elements = dom.get("elements") or []
+    if not elements:
+        return 0, 0
+    course_id = elements[0].get("id")
+    module_order = elements[0].get("moduleIds") or []
+    linked = dom.get("linked") or {}
+    modules_by_id = {x["id"]: x for x in (linked.get("onDemandCourseMaterialModules.v1") or [])}
+    lessons_by_id = {x["id"]: x for x in (linked.get("onDemandCourseMaterialLessons.v1") or [])}
+    items_by_id = {x["id"]: x for x in (linked.get("onDemandCourseMaterialItems.v2") or [])}
+
+    query = (
+        "query fetchReadingAudio($courseId: ID!, $branchId: ID!, $itemId: ID!) { "
+        "lowStakesLearning { "
+        "readingAudio(courseId: $courseId, branchId: $branchId, itemId: $itemId) { audioUrl } "
+        "} }"
+    )
+    gql_url = "https://www.coursera.org/graphql-gateway?opname=fetchReadingAudio"
+
+    disk_mod_dirs = {}
+    if os.path.isdir(slug):
+        for d in sorted(os.listdir(slug)):
+            if os.path.isdir(os.path.join(slug, d)) and re.match(r"^\d{2}_", d):
+                disk_mod_dirs[int(d[:2])] = d
+
+    print(f"\nChecking Coursera reading audio narrations via graphql-gateway for {slug} ...")
+    downloaded = 0
+    skipped = 0
+    no_audio = 0
+    failed = 0
+
+    for m_idx, mid in enumerate(module_order, 1):
+        mod = modules_by_id.get(mid)
+        if not mod or m_idx not in disk_mod_dirs:
+            continue
+        mod_dir = os.path.join(slug, disk_mod_dirs[m_idx])
+        subdirs = [sd for sd in sorted(os.listdir(mod_dir)) if os.path.isdir(os.path.join(mod_dir, sd))]
+        if not subdirs:
+            continue
+        lesson_dir = os.path.join(mod_dir, subdirs[0])
+        all_files = sorted(os.listdir(lesson_dir))
+        lesson_obj = lessons_by_id.get((mod.get("lessonIds") or [None])[0])
+        if not lesson_obj:
+            continue
+
+        for item_id in (lesson_obj.get("itemIds") or lesson_obj.get("elementIds") or []):
+            item = items_by_id.get(item_id)
+            if not item or (item.get("contentSummary") or {}).get("typeName") != "supplement":
+                continue
+            item_slug = item.get("slug") or ""
+            htmls = [f for f in all_files if f.endswith("_instructions.html") and item_slug in f]
+            if not htmls:
+                continue
+            prefix = htmls[0].split("_instructions.html")[0]
+            dest = os.path.join(lesson_dir, f"{prefix}_narration.mp3")
+            if os.path.isfile(dest) and os.path.getsize(dest) > 0:
+                skipped += 1
+                continue
+
+            payload = json.dumps({
+                "operationName": "fetchReadingAudio",
+                "variables": {"courseId": course_id, "branchId": course_id, "itemId": item_id},
+                "query": query,
+            }).encode("utf-8")
+            req = urllib.request.Request(
+                gql_url,
+                data=payload,
+                headers={
+                    "Cookie": f"CAUTH={cauth}",
+                    "Content-Type": "application/json",
+                    "User-Agent": "Mozilla/5.0",
+                },
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    body = json.loads(resp.read().decode("utf-8", errors="replace"))
+                ra = ((body.get("data") or {}).get("lowStakesLearning") or {}).get("readingAudio")
+                audio_url = ra.get("audioUrl") if isinstance(ra, dict) else None
+                if not audio_url:
+                    no_audio += 1
+                    continue
+                mp3_req = urllib.request.Request(audio_url, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(mp3_req, timeout=60) as mr:
+                    data = mr.read()
+                with open(dest, "wb") as fh:
+                    fh.write(data)
+                downloaded += 1
+                print(f"  [AUDIO OK] {dest} ({len(data):,} bytes)")
+            except Exception as exc:
+                failed += 1
+                print(f"  [AUDIO FAIL] {dest}: {exc}")
+
+    print(
+        f"Reading audio narration check complete: {downloaded} downloaded, "
+        f"{skipped} already present, {no_audio} without narration, {failed} failed."
+    )
+    return downloaded, failed
+
+
+def fetch_missing_html_assets(slug, opener):
+    """Download any <asset> tags inside *_instructions.html that are missing on disk via Coursera's direct asset endpoint."""
+    if not os.path.isdir(slug):
+        return 0, 0
+    print(f"\nScanning *_instructions.html files in {slug}/ for missing <asset> attachments ...")
+    downloaded = 0
+    failed = 0
+    tag_re = re.compile(r"<asset\b([^>]*)>", re.I)
+    attr_re = lambda k: re.compile(rf'\b{k}=["\']([^"\']+)["\']', re.I)
+    id_re, ext_re, name_re = attr_re("id"), attr_re("extension"), attr_re("name")
+
+    for root, _, files in os.walk(slug):
+        file_set = set(files)
+        for fn in sorted(files):
+            if not fn.endswith("_instructions.html"):
+                continue
+            prefix = fn.split("_instructions.html")[0]
+            txt = open(os.path.join(root, fn), "r", encoding="utf-8", errors="replace").read()
+            for m in tag_re.finditer(txt):
+                attrs = m.group(1)
+                im, em, nm = id_re.search(attrs), ext_re.search(attrs), name_re.search(attrs)
+                if not (im and em):
+                    continue
+                aid, ext = im.group(1), em.group(1).lower()
+                raw_name = nm.group(1) if nm else aid
+                safe_title = sanitize_filename(raw_name.replace(" ", "_"))
+                present = any(
+                    f.startswith(prefix + "_") and f.lower().endswith("." + ext)
+                    for f in file_set
+                )
+                if present:
+                    continue
+                dest = os.path.join(root, f"{prefix}_{safe_title}.{ext}")
+                url = f"https://www.coursera.org/api/rest/v1/asset/download/{urllib.parse.quote(ext)}/{urllib.parse.quote(aid)}?pageStart=&pageEnd="
+                try:
+                    size = download_binary(opener, url, dest)
+                    print(f"  [ASSET OK] {dest} ({size:,} bytes)")
+                    file_set.add(os.path.basename(dest))
+                    downloaded += 1
+                except Exception as exc:
+                    print(f"  [ASSET FAIL] {dest}: {exc}")
+                    failed += 1
+    print(f"HTML <asset> check complete: {downloaded} downloaded, {failed} failed.")
+    return downloaded, failed
+
+
 def fetch_missing_syllabus_attachments(slug, opener):
     """Re-download any files listed in <slug>-syllabus-parsed.json that are missing on disk."""
     syllabus_file = f"{slug}-syllabus-parsed.json"
@@ -459,6 +606,8 @@ def fetch_extra_materials(slug, cauth):
     print(f"Index written to: {summary_path}")
 
     fetch_missing_syllabus_attachments(slug, opener)
+    fetch_missing_html_assets(slug, opener)
+    fetch_reading_audio_narrations(slug, cauth, dom)
 
 
 def parse_course_slugs(raw_slugs):
