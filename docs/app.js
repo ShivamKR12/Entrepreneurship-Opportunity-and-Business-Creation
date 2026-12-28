@@ -214,6 +214,7 @@
   function getPreviewFormat(name) {
     const extension = getFileExtension(name);
     if (extension === "pdf") return "pdf";
+    if (extension === "xlsx" || extension === "xls" || extension === "csv") return "xlsx";
     if (extension === "html" || extension === "htm") return "html";
     return null;
   }
@@ -771,6 +772,21 @@
       const isAudio = ["mp3", "wav", "m4a", "ogg", "aac"].includes(ext);
       const item = document.createElement("li");
       if (isAudio) {
+        if (options.primaryAudioUrl && file.url === options.primaryAudioUrl) {
+          item.className = "resource-audio-note";
+          const noteLabel = document.createElement("span");
+          noteLabel.className = "resource-name";
+          noteLabel.textContent = `${file.name} (playing in Audio Narration bar above)`;
+          const dl = document.createElement("a");
+          dl.className = "resource-action";
+          dl.href = file.url;
+          dl.target = "_blank";
+          dl.rel = "noopener noreferrer";
+          dl.textContent = "Open MP3";
+          item.append(noteLabel, dl);
+          elements.resourceList.append(item);
+          continue;
+        }
         item.className = "resource-audio-item";
         const header = document.createElement("div");
         header.className = "resource-audio-header";
@@ -981,18 +997,11 @@
     return null;
   }
 
-  function buildHtmlDocument(source, title, resources = []) {
+  function buildInlineHtmlFragment(source, resources = []) {
     const parsed = new DOMParser().parseFromString(source, "text/html");
-    const styles = [];
-    for (const style of [...parsed.querySelectorAll("style")]) {
-      const css = (style.textContent || "").replace(/@import[^;]+;?/gi, "");
-      if (css.trim()) styles.push(css);
-      style.remove();
-    }
-
     parsed
       .querySelectorAll(
-        "script, noscript, iframe, frame, frameset, object, embed, applet, base, link, form, meta[http-equiv]",
+        "script, style, noscript, iframe, frame, frameset, object, embed, applet, base, link, form, meta[http-equiv]",
       )
       .forEach((node) => node.remove());
 
@@ -1036,10 +1045,12 @@
       const rawExt = (asset.getAttribute("extension") || "").toLowerCase();
       const extension = rawExt.toUpperCase();
       const localMatch = findLocalAssetResource(name, rawExt, resources);
-      const fallbackUrl = assetId && rawExt
-        ? `https://www.coursera.org/api/rest/v1/asset/download/${encodeURIComponent(rawExt)}/${encodeURIComponent(assetId)}?pageStart=&pageEnd=`
-        : null;
+      const fallbackUrl =
+        assetId && rawExt
+          ? `https://www.coursera.org/api/rest/v1/asset/download/${encodeURIComponent(rawExt)}/${encodeURIComponent(assetId)}?pageStart=&pageEnd=`
+          : null;
       const href = localMatch ? localMatch.url : fallbackUrl;
+      const previewFmt = localMatch ? getPreviewFormat(localMatch.name || localMatch.url) : null;
 
       const chip = parsed.createElement(href ? "a" : "span");
       chip.className = "asset-chip";
@@ -1047,13 +1058,24 @@
         chip.setAttribute("href", href);
         chip.setAttribute("target", "_blank");
         chip.setAttribute("rel", "noopener noreferrer");
-        chip.title = localMatch ? "Open saved course file" : "Open file on Coursera";
-      } else {
-        chip.title = "Referenced attachment (not included in the offline course files)";
+        if (previewFmt === "pdf" || previewFmt === "xlsx") {
+          chip.dataset.previewFormat = previewFmt;
+          chip.dataset.previewName = localMatch.name;
+          chip.dataset.previewUrl = localMatch.url;
+          chip.title = `Preview ${extension || "file"} in-page`;
+        } else {
+          chip.title = localMatch ? "Open saved course file" : "Open file on Coursera";
+        }
       }
       const label = parsed.createElement("span");
       label.className = "asset-chip-label";
-      label.textContent = localMatch ? "Open file" : (href ? "Open on Coursera" : "Attachment");
+      label.textContent = previewFmt === "pdf" || previewFmt === "xlsx"
+        ? "Preview"
+        : localMatch
+          ? "Open file"
+          : href
+            ? "Open on Coursera"
+            : "Attachment";
       const nameSpan = parsed.createElement("span");
       nameSpan.textContent = name;
       chip.append(label, nameSpan);
@@ -1074,21 +1096,83 @@
       wrapper.append(table);
     }
 
-    const bodyHtml = parsed.body ? parsed.body.innerHTML : "";
-    return `<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; font-src data:; media-src data: blob:">
-<title>${escapeHtml(title || "Lesson reading")}</title>
-<style>${styles.join("\n")}</style>
-<style>${DOC_READER_CSS}</style>
-</head>
-<body>
-<main class="reading-root">${bodyHtml}</main>
-</body>
-</html>`;
+    const fragment = document.createDocumentFragment();
+    if (parsed.body) {
+      while (parsed.body.firstChild) {
+        fragment.append(document.importNode(parsed.body.firstChild, true));
+      }
+    }
+    return fragment;
+  }
+
+  function colIndexToLetter(index) {
+    let n = index + 1;
+    let out = "";
+    while (n > 0) {
+      const rem = (n - 1) % 26;
+      out = String.fromCharCode(65 + rem) + out;
+      n = Math.floor((n - 1) / 26);
+    }
+    return out;
+  }
+
+  function renderXlsxSheet(workbook, sheetName, scrollEl) {
+    scrollEl.replaceChildren();
+    const sheet = workbook.Sheets[sheetName];
+    if (!sheet || !window.XLSX) {
+      const empty = document.createElement("div");
+      empty.className = "xlsx-empty";
+      empty.textContent = "This sheet is empty.";
+      scrollEl.append(empty);
+      return;
+    }
+    const rows = window.XLSX.utils.sheet_to_json(sheet, { header: 1, defval: "", raw: false });
+    if (!rows.length) {
+      const empty = document.createElement("div");
+      empty.className = "xlsx-empty";
+      empty.textContent = "This sheet has no rows.";
+      scrollEl.append(empty);
+      return;
+    }
+    let maxCols = 0;
+    for (const row of rows) {
+      if (row.length > maxCols) maxCols = row.length;
+    }
+    maxCols = Math.min(maxCols, 60);
+    const maxRows = Math.min(rows.length, 500);
+
+    const table = document.createElement("table");
+    table.className = "xlsx-table";
+    const thead = document.createElement("thead");
+    const headRow = document.createElement("tr");
+    const corner = document.createElement("th");
+    corner.className = "xlsx-corner";
+    headRow.append(corner);
+    for (let c = 0; c < maxCols; c++) {
+      const th = document.createElement("th");
+      th.textContent = colIndexToLetter(c);
+      headRow.append(th);
+    }
+    thead.append(headRow);
+    table.append(thead);
+
+    const tbody = document.createElement("tbody");
+    for (let r = 0; r < maxRows; r++) {
+      const tr = document.createElement("tr");
+      const num = document.createElement("td");
+      num.className = "xlsx-row-num";
+      num.textContent = String(r + 1);
+      tr.append(num);
+      const rowData = rows[r] || [];
+      for (let c = 0; c < maxCols; c++) {
+        const td = document.createElement("td");
+        td.textContent = rowData[c] === null || rowData[c] === undefined ? "" : String(rowData[c]);
+        tr.append(td);
+      }
+      tbody.append(tr);
+    }
+    table.append(tbody);
+    scrollEl.append(table);
   }
 
   function createDocumentViewer(root, options = {}) {
@@ -1132,7 +1216,10 @@
       loading: query("[data-doc-loading]"),
       error: query("[data-doc-error]"),
       errorText: query("[data-doc-error-text]"),
-      frame: query("[data-html-frame]"),
+      htmlInline: query("[data-html-inline]"),
+      xlsxViewer: query("[data-xlsx-viewer]"),
+      xlsxTabs: query("[data-xlsx-tabs]"),
+      xlsxScroll: query("[data-xlsx-scroll]"),
       pdfViewer: query("[data-pdf-viewer]"),
       pdfScroll: query("[data-pdf-scroll]"),
       pdfPageShell: query("[data-pdf-page-shell]"),
@@ -1240,12 +1327,15 @@
         button.setAttribute("aria-pressed", String(active));
         button.disabled = !available;
       }
-      const url = format === "pdf" ? current.pdfUrl : format === "html" ? current.htmlUrl : null;
+      const url = format === "pdf"
+        ? current.pdfUrl
+        : format === "xlsx"
+          ? current.xlsxUrl
+          : format === "html"
+            ? current.htmlUrl
+            : null;
       setLink(refs.open, url, false);
       setLink(refs.download, url, true);
-      if (refs.frame) {
-        refs.frame.title = current.title ? `${current.title} reading` : "Lesson reading";
-      }
     }
 
     function teardownPdf() {
@@ -1316,6 +1406,7 @@
         supported &&
         current &&
         current.format === "html" &&
+        !current.hasAudioNarration &&
         lastReadingText.length > 0,
       );
       refs.listen.hidden = !canListen;
@@ -1371,8 +1462,9 @@
     function showError(message) {
       setStatus("error");
       if (refs.errorText) refs.errorText.textContent = message || DOC_ERROR_FALLBACK;
-      if (refs.retry) refs.retry.hidden = !current || !(current.htmlUrl || current.pdfUrl);
-      if (refs.frame) refs.frame.hidden = true;
+      if (refs.retry) refs.retry.hidden = !current || !(current.htmlUrl || current.pdfUrl || current.xlsxUrl);
+      if (refs.htmlInline) refs.htmlInline.hidden = true;
+      if (refs.xlsxViewer) refs.xlsxViewer.hidden = true;
       if (refs.pdfViewer) refs.pdfViewer.classList.remove("is-rendering");
       if (refs.pdfScroll) refs.pdfScroll.setAttribute("aria-busy", "false");
     }
@@ -1577,12 +1669,24 @@
           displayFormat("pdf");
           return;
         }
-        const html = buildHtmlDocument(source, current.title, current.resources || []);
-        refs.frame.hidden = false;
+        const fragment = buildInlineHtmlFragment(source, current.resources || []);
+        if (refs.htmlInline) {
+          refs.htmlInline.replaceChildren(fragment);
+          refs.htmlInline.querySelectorAll("a[data-preview-format]").forEach((anchor) => {
+            anchor.addEventListener("click", (event) => {
+              event.preventDefault();
+              openResourceModal({
+                name: anchor.dataset.previewName || "Document",
+                url: anchor.dataset.previewUrl || anchor.href,
+                format: anchor.dataset.previewFormat,
+              });
+            });
+          });
+          refs.htmlInline.hidden = false;
+        }
+        if (refs.xlsxViewer) refs.xlsxViewer.hidden = true;
         if (refs.pdfViewer) refs.pdfViewer.hidden = true;
-        pendingFrameLoad = true;
-        pendingFrameVersion = targetVersion;
-        refs.frame.srcdoc = html;
+        setStatus("ready");
         syncListenButton();
       } catch (error) {
         if (targetVersion !== version) return;
@@ -1602,12 +1706,83 @@
       }
     }
 
+    async function loadXlsx(targetVersion) {
+      if (!window.XLSX) {
+        showError("The spreadsheet viewer could not be loaded. Download the file instead.");
+        return;
+      }
+      if (refs.htmlInline) refs.htmlInline.hidden = true;
+      if (refs.pdfViewer) refs.pdfViewer.hidden = true;
+      if (refs.xlsxViewer) refs.xlsxViewer.hidden = false;
+      if (refs.xlsxTabs) {
+        refs.xlsxTabs.replaceChildren();
+        refs.xlsxTabs.hidden = true;
+      }
+      if (refs.xlsxScroll) refs.xlsxScroll.replaceChildren();
+
+      const controller = new AbortController();
+      activeAbort = controller;
+      const timer = setTimeout(() => controller.abort(), 60000);
+      fetchTimer = timer;
+      try {
+        const resp = await fetch(current.xlsxUrl, { signal: controller.signal });
+        if (targetVersion !== version) return;
+        if (!resp.ok) throw new Error(`Server responded with ${resp.status}.`);
+        const buffer = await resp.arrayBuffer();
+        if (targetVersion !== version) return;
+        const workbook = window.XLSX.read(buffer, { type: "array" });
+        const sheetNames = workbook.SheetNames || [];
+        if (sheetNames.length === 0) {
+          showError("This spreadsheet contains no sheets.");
+          return;
+        }
+        if (refs.xlsxTabs && sheetNames.length > 1) {
+          refs.xlsxTabs.hidden = false;
+          sheetNames.forEach((name, idx) => {
+            const tab = document.createElement("button");
+            tab.type = "button";
+            tab.role = "tab";
+            tab.className = "xlsx-tab" + (idx === 0 ? " is-active" : "");
+            tab.setAttribute("aria-selected", String(idx === 0));
+            tab.textContent = name;
+            tab.addEventListener("click", () => {
+              refs.xlsxTabs.querySelectorAll(".xlsx-tab").forEach((b) => {
+                const active = b === tab;
+                b.classList.toggle("is-active", active);
+                b.setAttribute("aria-selected", String(active));
+              });
+              renderXlsxSheet(workbook, name, refs.xlsxScroll);
+            });
+            refs.xlsxTabs.append(tab);
+          });
+        }
+        renderXlsxSheet(workbook, sheetNames[0], refs.xlsxScroll);
+        setStatus("ready");
+      } catch (error) {
+        if (targetVersion !== version) return;
+        if (error && error.name === "AbortError") {
+          showError("Loading the spreadsheet timed out. Check your connection and try again.");
+        } else {
+          showError(
+            error && error.message
+              ? `Could not load this spreadsheet (${error.message})`
+              : "Could not load this spreadsheet.",
+          );
+        }
+      } finally {
+        clearTimeout(timer);
+        if (fetchTimer === timer) fetchTimer = null;
+        if (activeAbort === controller) activeAbort = null;
+      }
+    }
+
     async function loadPdf(targetVersion) {
       if (!window.pdfjsLib) {
         showError("The PDF renderer could not be loaded. Open or download the PDF instead.");
         return;
       }
-      refs.frame.hidden = true;
+      if (refs.htmlInline) refs.htmlInline.hidden = true;
+      if (refs.xlsxViewer) refs.xlsxViewer.hidden = true;
       refs.pdfViewer.hidden = false;
       refs.pdfScroll.scrollTop = 0;
       refs.pdfScroll.scrollLeft = 0;
@@ -1671,7 +1846,11 @@
 
     function displayFormat(format) {
       if (!current) return;
-      const url = format === "pdf" ? current.pdfUrl : current.htmlUrl;
+      const url = format === "pdf"
+        ? current.pdfUrl
+        : format === "xlsx"
+          ? current.xlsxUrl
+          : current.htmlUrl;
       if (!url) return;
       version++;
       const targetVersion = version;
@@ -1683,14 +1862,19 @@
         lastReadingText = "";
         syncListenButton();
       }
-      updateHeader();
-      if (refs.frame) {
-        refs.frame.hidden = true;
-        refs.frame.removeAttribute("srcdoc");
+      if (typeof options.onFormatChange === "function") {
+        options.onFormatChange(format);
       }
+      updateHeader();
+      if (refs.htmlInline) {
+        refs.htmlInline.hidden = true;
+        refs.htmlInline.replaceChildren();
+      }
+      if (refs.xlsxViewer) refs.xlsxViewer.hidden = true;
       if (refs.pdfViewer) refs.pdfViewer.hidden = true;
       setStatus("loading");
       if (format === "html") loadHtml(targetVersion);
+      else if (format === "xlsx") loadXlsx(targetVersion);
       else loadPdf(targetVersion);
     }
 
@@ -1699,25 +1883,30 @@
       cancelAsync();
       pendingFrameLoad = false;
       pendingFrameVersion = 0;
-      if (refs.frame) {
-        refs.frame.hidden = true;
-        refs.frame.removeAttribute("srcdoc");
+      if (refs.htmlInline) {
+        refs.htmlInline.hidden = true;
+        refs.htmlInline.replaceChildren();
       }
+      if (refs.xlsxViewer) refs.xlsxViewer.hidden = true;
       if (refs.pdfViewer) refs.pdfViewer.hidden = true;
       if (refs.errorText) refs.errorText.textContent = "";
       root.hidden = false;
 
       const htmlUrl = spec.htmlUrl || null;
       const pdfUrl = spec.pdfUrl || null;
-      let format = spec.format === "pdf" ? "pdf" : spec.format === "html" ? "html" : null;
-      if (format === "pdf" && !pdfUrl) format = htmlUrl ? "html" : null;
-      if (format === "html" && !htmlUrl) format = pdfUrl ? "pdf" : null;
-      if (!format) format = htmlUrl ? "html" : pdfUrl ? "pdf" : null;
+      const xlsxUrl = spec.xlsxUrl || null;
+      let format = ["pdf", "xlsx", "html"].includes(spec.format) ? spec.format : null;
+      if (format === "pdf" && !pdfUrl) format = htmlUrl ? "html" : xlsxUrl ? "xlsx" : null;
+      if (format === "xlsx" && !xlsxUrl) format = htmlUrl ? "html" : pdfUrl ? "pdf" : null;
+      if (format === "html" && !htmlUrl) format = pdfUrl ? "pdf" : xlsxUrl ? "xlsx" : null;
+      if (!format) format = htmlUrl ? "html" : pdfUrl ? "pdf" : xlsxUrl ? "xlsx" : null;
 
       current = {
         title: spec.title || "Document",
         htmlUrl,
         pdfUrl,
+        xlsxUrl,
+        hasAudioNarration: Boolean(spec.hasAudioNarration),
         resources: spec.resources || [],
         userForcedHtml: false,
         downloadName: spec.downloadName || spec.title || "",
@@ -1738,10 +1927,11 @@
       cancelAsync();
       pendingFrameLoad = false;
       pendingFrameVersion = 0;
-      if (refs.frame) {
-        refs.frame.hidden = true;
-        refs.frame.removeAttribute("srcdoc");
+      if (refs.htmlInline) {
+        refs.htmlInline.hidden = true;
+        refs.htmlInline.replaceChildren();
       }
+      if (refs.xlsxViewer) refs.xlsxViewer.hidden = true;
       if (refs.pdfViewer) refs.pdfViewer.hidden = true;
       if (refs.loading) refs.loading.hidden = true;
       if (refs.error) refs.error.hidden = true;
@@ -1766,12 +1956,15 @@
     }
 
     function switchFormat(format) {
-      if (!current || (format !== "html" && format !== "pdf")) return;
-      const url = format === "pdf" ? current.pdfUrl : current.htmlUrl;
+      if (!current || !["html", "pdf", "xlsx"].includes(format)) return;
+      const url = format === "pdf"
+        ? current.pdfUrl
+        : format === "xlsx"
+          ? current.xlsxUrl
+          : current.htmlUrl;
       if (!url) return;
       if (current.format === format && (status === "ready" || status === "loading")) return;
       displayFormat(format);
-      if (typeof options.onFormatChange === "function") options.onFormatChange(format);
     }
 
     function retry() {
@@ -1868,14 +2061,6 @@
       return false;
     }
 
-    if (refs.frame) {
-      refs.frame.addEventListener("load", () => {
-        if (!pendingFrameLoad || pendingFrameVersion !== version) return;
-        pendingFrameLoad = false;
-        if (current && current.format === "html") setStatus("ready");
-      });
-    }
-
     if (refs.formatButtons.length > 0) {
       for (const button of refs.formatButtons) {
         button.addEventListener("click", () => {
@@ -1905,7 +2090,11 @@
     if (refs.download) {
       refs.download.addEventListener("click", async (event) => {
         if (!current) return;
-        const url = current.format === "pdf" ? current.pdfUrl : current.htmlUrl;
+        const url = current.format === "pdf"
+          ? current.pdfUrl
+          : current.format === "xlsx"
+            ? current.xlsxUrl
+            : current.htmlUrl;
         if (!url) {
           event.preventDefault();
           return;
@@ -1961,6 +2150,7 @@
     onFormatChange(format) {
       if (state.selectedType === "reading") {
         state.readingFormat = format;
+        elements.playerCard.classList.toggle("is-reading-html", format === "html");
         updateReadingResourceStates(format);
         const entry = state.videos.find((item) => item.id === state.selectedId);
         const url = entry ? (format === "pdf" ? entry.pdfUrl : entry.htmlUrl) : null;
@@ -2009,6 +2199,7 @@
       title: file.name,
       htmlUrl: format === "html" ? file.url : null,
       pdfUrl: format === "pdf" ? file.url : null,
+      xlsxUrl: format === "xlsx" ? file.url : null,
       format,
       downloadName: file.name,
     });
@@ -2056,7 +2247,7 @@
       elements.docAudioPlayer.load();
     }
     if (elements.docAudioBar) elements.docAudioBar.hidden = true;
-    elements.playerCard.classList.remove("is-reading");
+    elements.playerCard.classList.remove("is-reading", "is-reading-html");
 
     // Clear previous caption tracks
     elements.videoPlayer.querySelectorAll("track").forEach((track) => {
@@ -2188,6 +2379,7 @@
       renderResources(readingFiles, {
         mode: "reading",
         activeFormat: state.readingFormat,
+        primaryAudioUrl: entry.audioUrl || null,
       });
       renderOutline();
       updateNavigation();
@@ -2204,10 +2396,12 @@
           elements.docAudioBar.hidden = true;
         }
       }
+      elements.playerCard.classList.toggle("is-reading-html", state.readingFormat === "html");
       mainDocViewer.open({
         title: entry.title,
         htmlUrl: entry.htmlUrl,
         pdfUrl: entry.pdfUrl,
+        hasAudioNarration: Boolean(entry.audioUrl),
         resources: entry.resources || [],
         format: state.readingFormat,
         downloadName: entry.file.name,

@@ -17,6 +17,7 @@
     >
     <link rel="stylesheet" href="./styles.css">
     <script src="./vendor/pdf.min.js" defer></script>
+    <script src="./vendor/xlsx.full.min.js" defer></script>
     <script src="./app.js" defer></script>
   </head>
   <body>
@@ -607,8 +608,8 @@
                       <svg class="doc-icon-enter" viewBox="0 0 20 20" aria-hidden="true">
                         <path d="M4 8V4h4m4 0h4v4m0 4v4h-4m-4 0H4v-4"></path>
                       </svg>
-                      <svg class="doc-icon-exit" viewBox="0 0 20 20" aria-hidden="true">
-                        <path d="M8 4v4H4m8 0V4h4m0 8h-4v4m-4 0v-4H4"></path>
+                      <svg class="doc-icon-exit" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                        <path d="M4.667 15.333H2.889a.86.86 0 01-.633-.255.86.86 0 01-.256-.634.86.86 0 01.256-.633.86.86 0 01.633-.255h2.667a.86.86 0 01.633.255.86.86 0 01.255.633v2.667a.86.86 0 01-.255.633.86.86 0 01-.633.256.86.86 0 01-.634-.256.86.86 0 01-.255-.633v-1.778zm10.666 0v1.778a.86.86 0 01-.255.633.86.86 0 01-.634.256.86.86 0 01-.633-.256.86.86 0 01-.255-.633v-2.667a.86.86 0 01.255-.633.86.86 0 01.633-.255h2.667a.86.86 0 01.633.255.86.86 0 01.256.633.86.86 0 01-.256.634.86.86 0 01-.633.255h-1.778zM4.667 4.667V2.889a.86.86 0 01.255-.633A.86.86 0 015.556 2a.86.86 0 01.633.256.86.86 0 01.255.633v2.667a.86.86 0 01-.255.633.86.86 0 01-.633.255H2.889a.86.86 0 01-.633-.255A.86.86 0 012 5.556a.86.86 0 01.256-.634.86.86 0 01.633-.255h1.778zm10.666 0h1.778a.86.86 0 01.633.255.86.86 0 01.256.634.86.86 0 01-.256.633.86.86 0 01-.633.255h-2.667a.86.86 0 01-.633-.255.86.86 0 01-.255-.633V2.889a.86.86 0 01.255-.633.86.86 0 01.633-.256.86.86 0 01.634.256.86.86 0 01.255.633v1.778z" fill="currentColor"></path>
                       </svg>
                     </button>
                   </div>
@@ -648,14 +649,12 @@
                     <button class="doc-retry-button" type="button" data-doc-retry>Try again</button>
                   </div>
 
-                  <iframe
-                    class="html-viewer-frame"
-                    data-html-frame
-                    title="Lesson reading"
-                    sandbox="allow-popups allow-popups-to-escape-sandbox"
-                    referrerpolicy="no-referrer"
-                    hidden
-                  ></iframe>
+                  <article class="reading-article" data-html-inline hidden></article>
+
+                  <div class="xlsx-viewer" data-xlsx-viewer hidden>
+                    <div class="xlsx-tabs" data-xlsx-tabs role="tablist" aria-label="Spreadsheet sheets" hidden></div>
+                    <div class="xlsx-scroll" data-xlsx-scroll tabindex="0" aria-label="Spreadsheet content"></div>
+                  </div>
 
                   <div class="pdf-viewer" data-pdf-viewer hidden>
                     <div class="pdf-scroll" data-pdf-scroll tabindex="0" aria-label="PDF document">
@@ -940,8 +939,8 @@
                 <svg class="doc-icon-enter" viewBox="0 0 20 20" aria-hidden="true">
                   <path d="M4 8V4h4m4 0h4v4m0 4v4h-4m-4 0H4v-4"></path>
                 </svg>
-                <svg class="doc-icon-exit" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M8 4v4H4m8 0V4h4m0 8h-4v4m-4 0v-4H4"></path>
+                <svg class="doc-icon-exit" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4.667 15.333H2.889a.86.86 0 01-.633-.255.86.86 0 01-.256-.634.86.86 0 01.256-.633.86.86 0 01.633-.255h2.667a.86.86 0 01.633.255.86.86 0 01.255.633v2.667a.86.86 0 01-.255.633.86.86 0 01-.633.256.86.86 0 01-.634-.256.86.86 0 01-.255-.633v-1.778zm10.666 0v1.778a.86.86 0 01-.255.633.86.86 0 01-.634.256.86.86 0 01-.633-.256.86.86 0 01-.255-.633v-2.667a.86.86 0 01.255-.633.86.86 0 01.633-.255h2.667a.86.86 0 01.633.255.86.86 0 01.256.633.86.86 0 01-.256.634.86.86 0 01-.633.255h-1.778zM4.667 4.667V2.889a.86.86 0 01.255-.633A.86.86 0 015.556 2a.86.86 0 01.633.256.86.86 0 01.255.633v2.667a.86.86 0 01-.255.633.86.86 0 01-.633.255H2.889a.86.86 0 01-.633-.255A.86.86 0 012 5.556a.86.86 0 01.256-.634.86.86 0 01.633-.255h1.778zm10.666 0h1.778a.86.86 0 01.633.255.86.86 0 01.256.634.86.86 0 01-.256.633.86.86 0 01-.633.255h-2.667a.86.86 0 01-.633-.255.86.86 0 01-.255-.633V2.889a.86.86 0 01.255-.633.86.86 0 01.633-.256.86.86 0 01.634.256.86.86 0 01.255.633v1.778z" fill="currentColor"></path>
                 </svg>
               </button>
             </div>
@@ -962,14 +961,12 @@
               <button class="doc-retry-button" type="button" data-doc-retry>Try again</button>
             </div>
 
-            <iframe
-              class="html-viewer-frame"
-              data-html-frame
-              title="Lesson file"
-              sandbox="allow-popups allow-popups-to-escape-sandbox"
-              referrerpolicy="no-referrer"
-              hidden
-            ></iframe>
+            <article class="reading-article" data-html-inline hidden></article>
+
+            <div class="xlsx-viewer" data-xlsx-viewer hidden>
+              <div class="xlsx-tabs" data-xlsx-tabs role="tablist" aria-label="Spreadsheet sheets" hidden></div>
+              <div class="xlsx-scroll" data-xlsx-scroll tabindex="0" aria-label="Spreadsheet content"></div>
+            </div>
 
             <div class="pdf-viewer" data-pdf-viewer hidden>
               <div class="pdf-scroll" data-pdf-scroll tabindex="0" aria-label="PDF document">
